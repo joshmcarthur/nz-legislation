@@ -9,9 +9,9 @@ assent: "1989-09-29"
 
 # Education Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2012-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2013-06-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2012
+**Version as at:** 13 June 2013
 
 **Assent:** 29 September 1989
 
@@ -99,15 +99,24 @@ An Act to reform the administration of education
 - (c) a school that is registered under [section 35A](#DLM178265), other than a school registered under that section only as a primary school:
 - (d) a special school that is a relevant school within the meaning of [section 246](#DLM185968)
 
+**partnership school contract** means a contract for the operation of a partnership school kura hourua entered into under [section 158D](#DLM5292487) and, in relation to a sponsor, means the partnership school contract to which the sponsor is a party
+
+**partnership school kura hourua** means a school in respect of which—
+
+- (a) the Minister has approved a sponsor under [section 158B](#DLM5292484); and
+- (b) a partnership school contract is in force
+
+**primary partnership school kura hourua** means a partnership school kura hourua designated as a primary partnership school kura hourua by notice under [section 158B](#DLM5292484)
+
 **primary school** has the same meaning as in [section 145(1)](#DLM182064)
 
-**principal** means the chief executive of a State school or an institution established under this Act; and, in relation to a school or an institution, a person enrolled at a school or institution, or the enrolment of a person at a school or institution, means the principal of the school or institution
+**principal** means the chief executive of a State school; and, in relation to a school, a person enrolled at the school, or the enrolment of a person at a school, means the principal of the school
 
 **provider group** means a group of providers of secondary-tertiary programmes that is recognised by the Minister by notice in the *Gazette* under [section 31B](#DLM3487012) as a provider group
 
 **registered establishment** has the same meaning as it has in [section 159](#DLM182904)
 
-**registered school** means a school that is a State school, or a school registered under [section 35A](#DLM178265)
+**registered school** means a school that is a State school, a partnership school kura hourua, or a school registered under [section 35A](#DLM178265)
 
 **review officer** has the same meaning as it has in [section 323](#DLM187389)
 
@@ -122,6 +131,8 @@ An Act to reform the administration of education
 **serious criminal activity** means any offence involving fraud, violence, or harm to children, any sexual offence, or any crime involving dishonesty
 
 **special education** means education or help from a special school, special class, special clinic, or special service
+
+**sponsor** means a body approved by the Minister under [section 158B](#DLM5292484) to operate a partnership school kura hourua
 
 **State school** means a school that is a primary school, a composite school, a secondary school, or a special school
 
@@ -184,15 +195,20 @@ An Act to reform the administration of education
 - Section 2(1) **Ministry**: substituted, on 1 January 1992, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 2(1) **overcrowding**: inserted, on 20 June 1991, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/43-education-amendment-act-1991.md) of the Education Amendment Act 1991 (1991 No 43).
 - Section 2(1) **participating student**: inserted, on 21 December 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 2(1) **partnership school contract**: inserted, on 13 June 2013, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+- Section 2(1) **partnership school kura hourua**: inserted, on 13 June 2013, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+- Section 2(1) **primary partnership school kura hourua**: inserted, on 13 June 2013, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Section 2(1) **primary school**: substituted, on 1 January 1990, by [section 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
+- Section 2(1) **principal**: replaced, on 13 June 2013, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Section 2(1) **provider group**: inserted, on 21 December 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 2(1) **registered establishment**: inserted, on 21 December 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 2(1) **registered school**: substituted, on 1 January 1990, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
+- Section 2(1) **registered school**: replaced, on 13 June 2013, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Section 2(1) **review officer**: inserted, on 21 December 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 2(1) **secondary component**: inserted, on 21 December 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 2(1) **secondary school**: substituted, on 1 January 1990, by [section 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
 - Section 2(1) **secondary-tertiary programme**: inserted, on 21 December 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 2(1) **serious criminal activity**: inserted, on 21 December 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 2(1) **sponsor**: inserted, on 13 June 2013, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Section 2(1) **State school**: amended, on 20 May 2010, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 - Section 2(1) **tertiary component**: inserted, on 21 December 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 2(2): substituted, on 20 May 2010, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
@@ -208,12 +224,13 @@ An Act to reform the administration of education
 
 #### 3 Right to free primary and secondary education
 
-Except as provided in this Act or the [Private Schools Conditional Integration Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/129-private-schools-conditional-integration-act-1975.md), every person who is not an international student is entitled to free enrolment and free education at any State school during the period beginning on the person's fifth birthday and ending on 1 January after the person's 19th birthday.
+Except as provided in this Act or the [Private Schools Conditional Integration Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/129-private-schools-conditional-integration-act-1975.md), every person who is not an international student is entitled to free enrolment and free education at any State school or partnership school kura hourua during the period beginning on the person's fifth birthday and ending on 1 January after the person's 19th birthday.
 
 1964 No 135 [ss 75(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md), [85(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 3: amended, on 13 June 2013, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Section 3: amended, on 30 August 2011, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
@@ -500,7 +517,7 @@ the board shall cancel the enrolment.
 (1) No—
 
 - (a) domestic student who has turned 16 and is not enrolled full-time at a registered school; or
-- (ab) domestic student enrolled at a registered school that is not a State school; or
+- (ab) domestic student enrolled at a school registered under [section 35A](#DLM178265); or
 - (b) domestic student for whom a current certificate under [section 21(1)](#DLM178227) is held,—
 
 shall be or continue to be enrolled in a course, class, or programme at a correspondence school unless there has been paid to the board the appropriate fee (if any) for the time being prescribed by the board with the Minister's consent.
@@ -513,7 +530,7 @@ shall be or continue to be enrolled in a course, class, or programme at a corres
 - Section 7A heading: amended, on 23 July 1990, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 7A(1)(a): substituted, on 23 July 1990, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 7A(1)(a): amended, on 1 January 1993, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
-- Section 7A(1)(ab): inserted, on 23 July 1990, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 7A(1)(ab): replaced, on 13 June 2013, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 
 </details>
 
@@ -1333,17 +1350,28 @@ The purpose of the provisions of this Act concerning the standing-down, suspensi
 
 - (a) if satisfied that it is not inappropriate for the student to return to the school from which the student has been excluded, lift the exclusion; or
 - (b) arrange for and, if necessary, direct the board of any other State school (that is not an integrated school) to enrol the student at the other school; or
+- (ba) arrange for and, if necessary, direct the sponsor of a partnership school kura hourua to enrol the student at the partnership school kura hourua; or
 - (c) direct a parent of the student to enrol the student at a correspondence school.
 
 (2) The Secretary may not give a direction under subsection (1)(b) or lift an exclusion under subsection (1)(a) unless the Secretary has also made all reasonable attempts to consult the student, the student's parents, the board, and any other person or organisation that, in the opinion of the Secretary, may be interested in, or able to advise on or help with, the student's education or welfare.
+
+(2A) The Secretary may not give a direction under subsection (1)(ba) unless—
+
+- (a) the student's parents agree to the direction; and
+- (b) the Secretary has made all reasonable attempts to consult the student, the sponsor, and any other person or organisation that, in the opinion of the Secretary, may be interested in, or be able to advise on or help with, the student's education or welfare.
 
 (3) If the board of the school from which the student has been excluded also controls another school, the Secretary (in exercising the power conferred by subsection (1)(b)) may direct the board to enrol the student at that other school.
 
 (4) A board must comply with a direction under subsection (1)(b), and the direction overrides the provisions of any enrolment scheme the school may have in place.
 
+(5) A sponsor must comply with a direction under subsection (1)(ba), and the direction overrides any enrolment process the partnership school kura hourua may have in place.
+
 <details><summary>Amendment history</summary>
 
 - Section 16: substituted, on 12 July 1999, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 16(1)(ba): inserted, on 13 June 2013, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+- Section 16(2A): inserted, on 13 June 2013, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+- Section 16(5): inserted, on 13 June 2013, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 
 </details>
 
@@ -1430,18 +1458,30 @@ If a student has been suspended, the student, the student's parents, and their r
 
 (1) The board of a State school from which a student has ever been excluded or expelled (whether under [section 15](#DLM177888) or [section 17](#DLM177895)) may refuse to enrol the student at the school (unless, in the case of an exclusion, the Secretary has lifted the exclusion under [section 16(1)(a)](#DLM177890)).
 
-(2) Subject to [section 16(1)(b)](#DLM177890), the board of a State school may refuse to enrol a student who is for the time being excluded or expelled (whether under [section 15](#DLM177888) or [section 17](#DLM177895)) from another State school.
+(2) Subject to [sections 16(1)(b)](#DLM177890) and [158R(1)(b)](#DLM5292710), the board of a State school may refuse to enrol a student who is for the time being excluded or expelled (whether under [section 15](#DLM177888) or [17](#DLM177895)) from another State school or a partnership school kura hourua.
 
 (3) The Secretary may, in the case of a student who has turned 16, direct the board of another State school (that is not an integrated school) to enrol a student at the school if—
 
-- (a) the student has been expelled under [section 17](#DLM177895); and
+- (a) the student has been expelled from a State school under [section 17](#DLM177895); and
 - (b) the Secretary has made all reasonable attempts to consult the student, the student's parents, the board, and any other person or organisation that, in the opinion of the Secretary, may be interested in, or able to advise on or help with, the student's education or welfare.
 
+(3A) The Secretary may, in the case of a student who has turned 16, direct the sponsor of a partnership school kura hourua to enrol the student at the school if—
+
+- (a) the student has been expelled from a State school under [section 17](#DLM177895); and
+- (b) the student's parents agree to the enrolment; and
+- (c) the Secretary has made all reasonable attempts to consult the student, the sponsor, and any other person or organisation that, in the opinion of the Secretary, may be interested in, or be able to advise on or help with, the student's education or welfare.
+
 (4) A board must comply with a direction under subsection (3), and the direction overrides the provisions of any enrolment scheme the school may have in place.
+
+(5) A sponsor must comply with a direction under subsection (3A), and the direction overrides any enrolment process the partnership school kura hourua may have in place.
 
 <details><summary>Amendment history</summary>
 
 - Sections 17D: inserted, on 12 July 1999, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 17D(2): replaced, on 13 June 2013, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+- Section 17D(3)(a): amended, on 13 June 2013, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+- Section 17D(3A): inserted, on 13 June 2013, by [section 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+- Section 17D(5): inserted, on 13 June 2013, by [section 8(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 
 </details>
 
@@ -1746,7 +1786,7 @@ For so long as a certificate under [section 21](#DLM178227) or [section 22](#DLM
 
 (1) Except as provided in this Act, every student of a registered school (other than a correspondence school) who is required by [section 20](#DLM178225) to be enrolled at a registered school shall attend the school whenever it is open.
 
-(2) Every board shall take all reasonable steps to ensure that students who are required by subsection (1) to attend the school whenever it is open do so.
+(2) Every board and every sponsor of a partnership school kura hourua shall take all reasonable steps to ensure that students who are required by subsection (1) to attend the school whenever it is open do so.
 
 (3) For the purposes of this section, a student attends a school on any day if, on the day,—
 
@@ -1755,11 +1795,28 @@ For so long as a certificate under [section 21](#DLM178227) or [section 22](#DLM
 
 (4) Nothing in subsections (1) to (3) applies to a participating student who is enrolled at a registered school for the purposes of the secondary component of his or her secondary-tertiary programme, but he or she must attend the school for any portion of the programme as notified by the provider group or lead provider under [section 31J](#DLM3487021).
 
+(5) Nothing in subsections (1) to (3) applies to an affected student.
+
+(6) An affected student must attend school for the whole of the time period (or periods) each day during which the student's timetable is running.
+
+(7) A board or a sponsor that is running a multiple timetable arrangement must take all reasonable steps to ensure that an affected student attends the school for the whole of the time period (or periods) each day during which the student's timetable is running.
+
+(8) In this section,—
+
+**affected student** means a student who is required to attend school in accordance with a multiple timetable arrangement
+
+**multiple timetable arrangement** means an arrangement under which more than 1 timetable is run on the same day (whether consecutively or concurrently).
+
 1964 No 135 [s 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 25(2): amended, on 13 June 2013, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Section 25(4): substituted, on 21 December 2010, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 25(5): inserted, on 13 June 2013, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+- Section 25(6): inserted, on 13 June 2013, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+- Section 25(7): inserted, on 13 June 2013, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+- Section 25(8): inserted, on 13 June 2013, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 
 </details>
 
@@ -1984,9 +2041,13 @@ commits an offence, and is liable on summary conviction to a fine not exceeding 
 
 (1) Any board may appoint any person to be an attendance officer for the schools or institutions it administers.
 
-(2) A person may be appointed an attendance officer by 2 or more boards.
+(1A) A sponsor of a partnership school kura hourua may appoint any person to be an attendance officer for the school.
+
+(2) A person may be appointed an attendance officer by 2 or more boards or sponsors, or a board and a sponsor jointly.
 
 (3) Every board shall, by any means it thinks appropriate, take all reasonable steps to ensure the attendance of students enrolled at its school or schools (or institution or institutions).
+
+(3A) Every sponsor must, by any means the sponsor thinks appropriate, take all reasonable steps to ensure the attendance of students enrolled at its school.
 
 (4) An attendance officer, on producing a distinctive badge or other evidence of appointment, or a constable may at any time detain any person who appears to have turned 5 and not to have turned 16, and who is not then at school, and question the person as to the person's name and address, the school (if any) at which the person is enrolled and its address, and the reason for the person's absence from school.
 
@@ -1997,22 +2058,33 @@ commits an offence, and is liable on summary conviction to a fine not exceeding 
 
 (6) A person who, after an attendance officer has produced evidence of appointment, obstructs or interferes with the officer in the exercise of powers under this section, commits an offence, and is liable on summary conviction to a fine not exceeding $1,000.
 
-(7) Any attendance officer, a principal, the Secretary, or any person appointed by a board or the Secretary for the purpose may lay informations, conduct prosecutions, and take any other proceedings, under this Part.
+(7) Any attendance officer, a sponsor, a principal, the Secretary, or any person appointed by a board, a sponsor, or the Secretary for the purpose may lay informations, conduct prosecutions, and take any other proceedings, under this Part.
 
 (8) A certificate sealed by a board showing that a person named in it is appointed for any purpose under this section is sufficient evidence of the matters specified in the certificate; and the authenticity of, and validity of the affixing of, a board's seal shall not in any proceedings under this Part be inquired into or disputed.
 
+(8A) A certificate signed on behalf of a sponsor showing that a person named in it is appointed for any purpose under this section is sufficient evidence of the matters specified in the certificate; and the authenticity or authority of any signature on behalf of a sponsor may not in any proceedings under this Part of this Act be inquired into or disputed.
+
 (9) This section applies to a participating student only in relation to any portion of his or her secondary-tertiary programme during which he or she is required to attend school, as notified by the provider group or lead provider under [section 31J](#DLM3487021).
 
-[1964 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) s [123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md)
+(10) This section applies to an affected student (within the meaning of [section 25(8)](#DLM178240)) only in relation to the time period (or periods) each day during which his or her timetable is running.
+
+1964 No 135 [s 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 31(1A): inserted, on 13 June 2013, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+- Section 31(2): amended, on 13 June 2013, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+- Section 31(3A): inserted, on 13 June 2013, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Section 31(4): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 31(4): amended, on 1 January 1993, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 31(5): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 31(5)(b): repealed, on 1 January 1992, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 31(7): amended, on 13 June 2013, by [section 10(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+- Section 31(7): amended, on 13 June 2013, by [section 10(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Section 31(7): amended, on 17 December 2008, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/108-education-national-standards-amendment-act-2008.md) of the Education (National Standards) Amendment Act 2008 (2008 No 108).
+- Section 31(8A): inserted, on 13 June 2013, by [section 10(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Section 31(9): added, on 21 December 2010, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 31(10): inserted, on 13 June 2013, by [section 10(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 
 </details>
 
@@ -2039,6 +2111,7 @@ A **secondary-tertiary programme** means a full-time programme for a participati
 
 - (a) any 1 or more of the following:
   - (i) a board of a secondary school, a composite school, or a special school that is a relevant school within the meaning of [section 246](#DLM185968):
+  - (ia) a sponsor of a partnership school kura hourua, other than a partnership school kura hourua that is only a primary partnership school kura hourua:
   - (ii) a body corporate that is the manager of a school registered under [section 35A](#DLM178265), other than a school registered under that section only as a primary school; and
 - (b) any 1 or more of the following:
   - (i) a government training establishment:
@@ -2053,6 +2126,7 @@ A **secondary-tertiary programme** means a full-time programme for a participati
 <details><summary>Amendment history</summary>
 
 - Section 31B: inserted, on 21 December 2010, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 31B(1)(a)(ia): inserted, on 13 June 2013, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 
 </details>
 
@@ -2120,6 +2194,7 @@ A **secondary-tertiary programme** means a full-time programme for a participati
 The Minister may, by notice in the *Gazette*, recognise as a lead provider of secondary-tertiary programmes any of the following:
 
 - (a) a board of a secondary school, a composite school, or a special school that is a relevant school within the meaning of [section 246](#DLM185968):
+- (ab) a sponsor of a partnership school kura hourua, other than a partnership school kura hourua that is only a primary partnership school kura hourua:
 - (b) a body corporate that is the manager of a school registered under [section 35A](#DLM178265), other than a school registered under that section only as a primary school:
 - (c) a government training establishment:
 - (d) an industry training organisation:
@@ -2129,6 +2204,7 @@ The Minister may, by notice in the *Gazette*, recognise as a lead provider of se
 <details><summary>Amendment history</summary>
 
 - Section 31F: inserted, on 21 December 2010, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 31F(ab): inserted, on 13 June 2013, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 
 </details>
 
@@ -2144,6 +2220,7 @@ The Minister may, by notice in the *Gazette*, recognise as a lead provider of se
 (2) Any of the following may provide a secondary component or a tertiary component of a secondary-tertiary programme, after making an arrangement as specified in subsection (1) with the lead provider of the programme:
 
 - (a) a board of a secondary school, a composite school, or a special school that is a relevant school within the meaning of [section 246](#DLM185968):
+- (ab) a sponsor of a partnership school kura hourua, other than a partnership school kura hourua that is only a primary partnership school kura hourua:
 - (b) the managers of a school registered under [section 35A](#DLM178265), other than a school registered under that section only as a primary school:
 - (c) a government training establishment:
 - (d) an institution:
@@ -2155,6 +2232,7 @@ The Minister may, by notice in the *Gazette*, recognise as a lead provider of se
 <details><summary>Amendment history</summary>
 
 - Section 31G: inserted, on 21 December 2010, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 31G(2)(ab): inserted, on 13 June 2013, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 
 </details>
 
@@ -2191,6 +2269,7 @@ The Minister may, by notice in the *Gazette*, recognise as a lead provider of se
 
 - (a) a secondary school:
 - (b) a composite school:
+- (ba) a partnership school kura hourua, other than a partnership school kura hourua that is only a primary partnership school kura hourua:
 - (c) a school that is registered under [section 35A](#DLM178265), other than a school registered under that section only as a primary school:
 - (d) a special school that is a relevant school within the meaning of [section 246](#DLM185968).
 
@@ -2199,6 +2278,7 @@ The Minister may, by notice in the *Gazette*, recognise as a lead provider of se
 <details><summary>Amendment history</summary>
 
 - Section 31I: inserted, on 21 December 2010, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 31I(1)(ba): inserted, on 13 June 2013, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 
 </details>
 
@@ -3694,6 +3774,30 @@ Subject to [Part 8A](#DLM180186) and [section 120A](#DLM181143), a board may fro
 
 </details>
 
+<a id="DLM5290689"></a>
+
+#### 65DA Multiple timetable arrangements
+
+(1) The Minister may authorise a board to run a multiple timetable arrangement for a specified period at a specified school if—
+
+- (a) the Minister is satisfied that the board has adequately consulted parents, staff, and the local community about the proposed multiple timetable arrangement; and
+- (b) the Minister considers that the proposed multiple timetable arrangement is appropriate in the circumstances.
+
+(2) An authorisation under subsection (1) must be given either unconditionally or subject to any conditions that the Minister considers appropriate.
+
+(3) A board must take all reasonable steps to notify every affected student and his or her parents in writing of—
+
+- (a) a multiple timetable arrangement authorised under subsection (1); and
+- (b) the time periods for each day during which the affected student's timetable will run.
+
+(4) In this section, **affected student** and **multiple timetable arrangement** have the meanings given by [section 25(8)](#DLM178240).
+
+<details><summary>Amendment history</summary>
+
+- Section 65DA: inserted, on 13 June 2013, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+
+</details>
+
 <a id="DLM179513"></a>
 
 #### 65E Emergencies
@@ -4124,9 +4228,17 @@ and for the other to pay the board acquiring and supplying the materials or doin
 
 <a id="DLM179565"></a>
 
-#### 75 Boards to control management of schools
+#### 75 Functions and powers of boards
 
-Except to the extent that any enactment or the general law of New Zealand provides otherwise, a school's board has complete discretion to control the management of the school as it thinks fit.
+(1) A school's board must perform its functions and exercise its powers in such a way as to ensure that every student at the school is able to attain his or her highest possible standard in educational achievement.
+
+(2) Except to the extent that any enactment or the general law of New Zealand provides otherwise, a school's board has complete discretion to control the management of the school as it thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Section 75: replaced, on 13 June 2013, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+
+</details>
 
 <a id="DLM179566"></a>
 
@@ -4169,9 +4281,15 @@ The principal of a State school shall take all reasonable steps to ensure that�
 
 (4) A principal of a registered school must comply with rules for the time being in force under subsection (3).
 
+(5) In this section, **principal**, in relation to a partnership school kura hourua, means the person to whom the sponsor of the school has assigned the role of managing enrolment records.
+
+(6) In subsection (5), **partnership school kura hourua** and **sponsor** have the meanings given by [section 2(1)](#DLM175965).
+
 <details><summary>Amendment history</summary>
 
 - Section 77A: inserted, on 19 December 1998, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 77A(5): inserted, on 13 June 2013, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+- Section 77A(6): inserted, on 13 June 2013, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 
 </details>
 
@@ -4973,13 +5091,15 @@ Notwithstanding [sections 79 to 81](#DLM180131),—
 
 (1) A board must provide its audited annual financial statements to the Secretary no later than 31 May in the year after the previous financial year.
 
-(2) The Minister must in each year send to each member of Parliament copies of the statements provided to the Secretary under subsection (1) by the boards in respect of schools situated in the member's electoral district.
+(2) The Minister must make available (including, without limitation, by electronic means) to a member of Parliament on request from that member of Parliament any statement provided to the Secretary under subsection (1).
 
-(3) Those copies must be sent no later than 1 month after the date on which the statements were provided to the Secretary.
+(3) The statement must be made available not later than 1 month after the request was received by the Minister.
 
 <details><summary>Amendment history</summary>
 
 - Section 87C: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 87C(2): replaced, on 13 June 2013, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+- Section 87C(3): replaced, on 13 June 2013, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 
 </details>
 
@@ -5673,25 +5793,26 @@ if the effect of the appointment of the maximum number of trustees under such ap
 
 #### 98 Boards of newly established schools
 
-(1) Notwithstanding [section 94](#DLM180521), until a newly established State school is opened and the members described in paragraphs (a), (c), and (f) of that section have been elected, its members are,—
+(1) Despite [section 94](#DLM180521), the trustees of the board of a newly established State school are,—
 
-- (a) at the option of the Minister, either—
+- (a) at the option of the Minister,—
   - (i) 5 people appointed by the Minister; or
-  - (ii) 5 people elected by parents of students (other than adult students) likely to be enrolled at the school in the year it opens or the next year; and
+  - (ii) 5 people elected by the parents of students (other than adult students) likely to be enrolled at the school in the year it opens or the next year; and
 - (b) the principal or principal designate (if any); and
-- (c) not more than 4 persons co-opted by the board.
+- (c) not more than 4 people co-opted by the board.
 
-(2) Any trustee appointed, elected, or co-opted under subsection (1),—
+(2) Subsection (1) continues to apply to the membership of the board until the trustees go out of office under subsection (3).
 
-- (a) goes out of office at the close of the day before the day on which the trustees who have been elected under [section 101](#DLM180558) take office under [section 102](#DLM180569); but
-- (b) shall (subject to [section 103](#DLM180586)) be eligible to be appointed, elected, or co-opted as a trustee.
+(3) A trustee appointed, elected, or co-opted under subsection (1) goes out of office—
 
-1989 No 3 s 7
+- (a) at the close of the day before the date on which the trustees who have been elected under [section 101](#DLM180558) take office under [section 102](#DLM180569); or
+- (b) at the close of the day before the date on which the trustees who have been elected, appointed, or co-opted in accordance with a notice issued under [section 105A](#DLM180829) take office.
+
+(4) Subject to [section 103](#DLM180586), any trustee appointed, elected, or co-opted under subsection (1) is eligible to be appointed, elected, or co-opted as a trustee.
 
 <details><summary>Amendment history</summary>
 
-- Section 98(1): amended, on 20 May 2010, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
-- Section 98(2)(a): substituted, on 19 December 1998, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 98: replaced, on 13 June 2013, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 
 </details>
 
@@ -5766,9 +5887,11 @@ are held after 31 October in the year before an election year and before 31 Dece
 
 no person may both stand or vote in one of the elections and stand or vote in the other.
 
-(7) Subject to subsection (8), the first elections for and first meetings of boards of schools and institutions established or integrated after the commencement of this Act shall be held on days fixed by the Minister by notice in the *Gazette*.
+(7) Subject to subsections (8) and (8A), the first elections for and first meetings of boards of schools and institutions established or integrated after the commencement of this Act shall be held on days fixed by the Minister by notice in the *Gazette*.
 
 (8) The days fixed by the Minister under subsection (7) for the first elections for and first meeting of the board of a school integrated after the commencement of this Act shall be days before the day on which the integration of the school takes effect.
+
+(8A) If the Minister approves an alternative constitution for a newly established school under [section 105A](#DLM180829), subsection (7) does not apply and the first elections (if any) for, and the first meeting of, the board of such a school must be held in accordance with a notice under section 105A.
 
 (9) The first elections (if any) for and first meeting of the board of a special institution (being a special institution that was established before the commencement of this section but that had not had a first election or meeting before that commencement) shall be held on a day or days specified by the Minister by notice in the *Gazette*.
 
@@ -5785,6 +5908,8 @@ no person may both stand or vote in one of the elections and stand or vote in th
 - Section 101(4A): inserted, on 20 May 2010, by [section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 - Section 101(5)(b): amended, on 25 October 2001, by [section 82(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 101(6): amended, on 25 October 2001, by [section 82(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 101(7): amended, on 13 June 2013, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+- Section 101(8A): inserted, on 13 June 2013, by [section 20(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Section 101(10): added, on 8 July 2000, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
 - Section 101(10): amended, on 20 May 2010, by [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 
@@ -6118,13 +6243,23 @@ every unfilled vacancy is a casual vacancy, and shall be deemed to have arisen o
 
 #### 105A Minister may approve alternative constitution in certain cases
 
-(1) The Minister may from time to time, by notice in the *Gazette*, approve an alternative constitution under this section for the board of a State school, or the combined board of State schools, if—
+(1) The Minister may from time to time, by notice in the *Gazette*, approve an alternative constitution under this section for the board of a State school, or a combined board of State schools.
 
-- (a) the Minister has reasonable cause to believe that an alternative constitution is in the best interests of the school or schools governed by the board, and—
-  - (i) the Chief Review Officer, in a written report, recommends the Minister consider devising an alternative constitution; or
+(1A) The Minister may not approve an alternative constitution for a board unless the Minister has reasonable cause to believe that an alternative constitution is in the best interests of the school or schools governed by the board.
+
+(1B) Subject to subsections (1A) and (1C), the Minister may not approve an alternative constitution unless—
+
+- (a) 1 of the following applies:
+  - (i) the Chief Review Officer, in a written report, recommends that the Minister consider devising an alternative constitution; or
   - (ii) 20% or more of the parents of children enrolled at the school or schools have requested an alternative constitution; or
   - (iii) the board has requested an alternative constitution; and
-- (b) the Minister has consulted such persons or organisations as the Minister considers appropriate about whether an alternative constitution is in the best interests of the school or schools.
+- (b) the Minister has consulted such persons or organisations as the Minister considers appropriate.
+
+(1C) Subsection (1B) does not apply if—
+
+- (a) the alternative constitution is the successor constitution for a board that was appointed or elected under [section 98(1)](#DLM180548); or
+- (b) the alternative constitution is approved for a combined board before the date specified in a notice under [section 110(1)](#DLM180849); or
+- (c) the alternative constitution is for the board of a continuing school and the Minister has given notice under [section 156A(4)(b)](#DLM182470).
 
 (2) In the case of an integrated school, the Minister must consult with the proprietor of the school when conducting the consultation required under subsection (1)(b).
 
@@ -6144,6 +6279,10 @@ every unfilled vacancy is a casual vacancy, and shall be deemed to have arisen o
 <details><summary>Amendment history</summary>
 
 - Section 105A: inserted, on 8 July 2000, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
+- Section 105A(1): replaced, on 13 June 2013, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+- Section 105A(1A): inserted, on 13 June 2013, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+- Section 105A(1B): inserted, on 13 June 2013, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+- Section 105A(1C): inserted, on 13 June 2013, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 
 </details>
 
@@ -6223,7 +6362,7 @@ every unfilled vacancy is a casual vacancy, and shall be deemed to have arisen o
 
 - (a) each of the boards concerned has made reasonable efforts to consult the parents of students (other than adult students) enrolled full-time at its school or schools (or institution or institutions) about combining with the other boards; and
 - (b) the consultation that has in fact taken place has been adequate in all the circumstances; and
-- (ba) the number of trustees on the board who are parent representatives will exceed the number of other trustees on the board; and
+- (ba) *\[Repealed\]*
 - (c) *\[Repealed\]*
 - (d) *\[Repealed\]*
 - (e) the proposed combined board is appropriate in all the circumstances,—
@@ -6245,7 +6384,7 @@ the Minister may, by notice in the *Gazette*, establish a single board (called a
 <details><summary>Amendment history</summary>
 
 - Section 110(1): amended, on 17 May 2006, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 110(1)(ba): inserted, on 8 July 2000, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
+- Section 110(1)(ba): repealed, on 13 June 2013, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Section 110(1)(c): repealed, on 19 December 1998, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 110(1)(d): repealed, on 19 December 1998, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 110(3)(b): amended, on 17 May 2006, by [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
@@ -6534,6 +6673,7 @@ In this Part and [Schedule 7](#DLM187941), unless the context otherwise requires
 **employer** means any one of the following who employs, or intends to employ, 1 or more teachers or authorised persons in a teaching position:
 
 - (a) the board of trustees of a State school:
+- (ab) the sponsor of a partnership school kura hourua:
 - (b) the managers of a school registered under [section 35A](#DLM178265):
 - (c) the person or body who appoints staff at an early childhood education and care service:
 - (d) the Secretary, in his or her capacity as an employer under [section 91N](#DLM180446)
@@ -6550,11 +6690,14 @@ In this Part and [Schedule 7](#DLM187941), unless the context otherwise requires
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Part
 
+**partnership school kura hourua** has the meaning given by [section 2(1)](#DLM175965)
+
 **practising certificate** means a certificate issued under section [130(1A)](#DLM181318) or (6)
 
 **professional leader** means,—
 
-- (a) in the case of a school, the principal:
+- (a) in the case of a school other than a partnership school kura hourua, the principal:
+- (ab) in the case of a partnership school kura hourua, the person to whom the sponsor has assigned the role of supervising teaching practice:
 - (b) in the case of an early childhood service, the professional leader of the service:
 - (c) in the case of any other educational institution, the chief executive or person occupying an equivalent position
 
@@ -6568,6 +6711,8 @@ In this Part and [Schedule 7](#DLM187941), unless the context otherwise requires
 - (b) a period of employment of 2 years (or some shorter period or periods approved by the Teachers Council for the person), in a position (or positions) that (or each of which) was in the Teachers Council's opinion equivalent to a teaching position, in an educational institution in New Zealand approved by the Teachers Council for the purposes of this Part—
 
 satisfactorily completed by the person during the 5 years before that time
+
+**sponsor** has the meaning given by [section 2(1)](#DLM175965)
 
 **Teachers Council** means the New Zealand Teachers Council established under [Part 10A](#DLM181706)
 
@@ -6586,14 +6731,18 @@ satisfactorily completed by the person during the 5 years before that time
 - Section 120 **early childhood education and care service** paragraph (b): substituted, on 17 May 2006, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 120 **early childhood service**: substituted, on 1 December 2008, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 120 **employer**: inserted, on 1 February 2002, by [section 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 120 **employer** paragraph (ab): inserted, on 13 June 2013, by [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Section 120 **employer** paragraph (c): substituted, on 1 December 2008, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 120 **free kindergarten**: inserted, on 1 February 2002, by [section 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 120 **free kindergarten**: amended, on 1 December 2008, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 120 **general education system**: substituted, on 1 February 2002, by [section 25(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 120 **list of authorised people**: inserted, on 1 January 1997, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
 - Section 120 **Minister**: substituted, on 1 January 1992, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 120 **partnership school kura hourua**: inserted, on 13 June 2013, by [section 23(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Section 120 **practising certificate**: amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 120 **professional leader**: inserted, on 1 February 2002, by [section 25(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 120 **professional leader** paragraph (a): amended, on 13 June 2013, by [section 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+- Section 120 **professional leader** paragraph (ab): inserted, on 13 June 2013, by [section 23(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Section 120 **registered private school**: repealed, on 1 February 2002, by [section 25(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 120 **Registration Board**: repealed, on 1 February 2002, by [section 25(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 120 **satisfactory recent teaching experience**: inserted, on 1 January 1997, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
@@ -6601,6 +6750,7 @@ satisfactorily completed by the person during the 5 years before that time
 - Section 120 **satisfactory recent teaching experience** paragraph (b): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 120 **school authority**: repealed, on 1 February 2002, by [section 25(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 120 **school board**: repealed, on 1 February 2002, by [section 25(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 120 **sponsor**: inserted, on 13 June 2013, by [section 23(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Section 120 **State school**: repealed, on 1 February 2002, by [section 25(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 120 **Teachers Council**: inserted, on 1 February 2002, by [section 25(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 120 **teaching position**: added, on 1 January 1997, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
@@ -6632,7 +6782,7 @@ satisfactorily completed by the person during the 5 years before that time
   - (ii) been registered as a teacher; or
 - (d) any person whose limited authority to teach is suspended under [section 139AU](#DLM181789) or [139AW(1)(d)](#DLM181796).
 
-(2) No employer shall permanently appoint to any teaching position any person who does not hold a practising certificate.
+(2) No employer, other than a sponsor, shall permanently appoint to any teaching position any person who does not hold a practising certificate.
 
 (3) *\[Repealed\]*
 
@@ -6640,6 +6790,7 @@ satisfactorily completed by the person during the 5 years before that time
 
 - Section 120A: inserted, on 1 January 1997, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
 - Section 120A(1): substituted, on 21 December 2010, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 120A(2): amended, on 13 June 2013, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Section 120A(2): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 120A(3): repealed, on 1 February 2002, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 
@@ -6660,9 +6811,9 @@ satisfactorily completed by the person during the 5 years before that time
   - (ii) been registered as a teacher; or
 - (d) any person whose limited authority to teach is suspended under [section 139AW(1)(d)](#DLM181796).
 
-(2) No employer shall continue to employ in any teaching position any person who holds neither a practising certificate nor an authorisation, if that person is not under the general supervision of a person who holds a practising certificate.
+(2) No employer, other than a sponsor, shall continue to employ in any teaching position any person who holds neither a practising certificate nor an authorisation, if that person is not under the general supervision of a person who holds a practising certificate.
 
-(3) No employer shall in any calendar year continue to employ in any teaching position any person who holds neither a practising certificate nor an authorisation, if the sum of—
+(3) No employer, other than a sponsor, shall in any calendar year continue to employ in any teaching position any person who holds neither a practising certificate nor an authorisation, if the sum of—
 
 - (a) the period or periods for which that person has already during that year been employed by the employer in a teaching position or positions; and
 - (b) any period or periods (of which the employer is aware) for which that person has already during that year been employed by any other employer in a teaching position or positions; and
@@ -6683,7 +6834,9 @@ each being a half-day on which the school or early childhood education and care 
 
 - Section 120B: inserted, on 1 January 1997, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
 - Section 120B(1): substituted, on 21 December 2010, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 120B(2): amended, on 13 June 2013, by [section 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Section 120B(2): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 120B(3): amended, on 13 June 2013, by [section 25(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Section 120B(3): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 120B(3)(a): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 120B(3)(b): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
@@ -7414,10 +7567,10 @@ The management of any registered early childhood centre that is not an early chi
 - (e) falsely represents a document that is not a limited authority to teach to be a limited authority to teach; or
 - (f) is appointed to or continues to be employed in a position, knowing that the appointment or employment is contrary to [section 120A](#DLM181143) or [section 120B](#DLM181148); or
 - (fa) being the employer of a person to whom [section 120C(1)](#DLM3487086) applies, fails or refuses to ensure that the person does not carry out any of the duties of the teaching position in which he or she is employed; or
-- (fb) being the employer of a person to whom [section 120C(1)](#DLM3487086) applies, and the board of a State school, the managers of a school registered under [section 35A](#DLM178265), or the person or body who appoints staff at an early childhood education and care service, fails or refuses to take all reasonably practicable steps to ensure that the person does not undertake any activities that might bring him or her into contact with students enrolled at the school or, as the case may be, children who attend the service; or
+- (fb) being the employer of a person to whom [section 120C(1)](#DLM3487086) applies, fails or refuses to take all reasonably practicable steps to ensure that the person does not undertake any activities that might bring him or her into contact with students enrolled at the school or, as the case may be, children who attend the service; or
 - (fc) being a person to whom [section 120C(1)](#DLM3487086) applies, carries out any of the duties of the teaching position in which he or she is employed; or
 - (g) *\[Repealed\]*
-- (h) being a person who holds neither a practising certificate nor a limited authority to teach, in any calendar year continues in the employment of an employer in a teaching position after the sum of—
+- (h) being a person who holds neither a practising certificate nor a limited authority to teach, in any calendar year continues in the employment of an employer other than a sponsor in a teaching position after the sum of—
   - (i) the period or periods for which that person has already during that year been employed by the employer in a teaching position or positions; and
   - (ii) any period or periods for which that person has already during that year been employed by any other employer in a teaching position or positions; and
   - (iii) any period or periods for which that person has during that year been employed as a teacher by the employer at an early childhood education and care service,—
@@ -7443,9 +7596,11 @@ The management of any registered early childhood centre that is not an early chi
 - Section 137(1)(f): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 137(1)(fa): inserted, on 21 December 2010, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 137(1)(fb): inserted, on 21 December 2010, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 137(1)(fb): amended, on 13 June 2013, by [section 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Section 137(1)(fc): inserted, on 21 December 2010, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 137(1)(g): repealed, on 1 February 2002, by [section 34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 137(1)(h): added, on 1 January 1997, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
+- Section 137(1)(h): amended, on 13 June 2013, by [section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Section 137(1)(h): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 137(1)(h)(i): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 137(1)(h)(ii): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
@@ -8466,6 +8621,7 @@ Following an investigation of a complaint under [section 139AZC](#DLM182014), or
 
 - (a) is employed by a board (within the meaning of section 2(1)) at or in respect of a school or institution administered by the board; or
 - (b) is employed by the managers of a school registered under [section 35A](#DLM178265) at or in respect of the school; or
+- (ba) is employed by the sponsor of a partnership school kura hourua at or in respect of the school; or
 - (c) is employed at an early childhood service (as defined in [section 309](#DLM187091)); or
 - (d) owns, manages, or controls an early childhood service (as so defined),—
 
@@ -8475,6 +8631,7 @@ shall use force, by way of correction or punishment, towards any student or chil
 
 - (a) on behalf of a board (within the meaning of [section 2(1)](#DLM175965)) any student enrolled at or attending a school or institution administered by the board; or
 - (b) on behalf of the managers of a school registered under [section 35A](#DLM178265) any student enrolled at or attending the school; or
+- (ba) on behalf of a sponsor of a partnership school kura hourua any student enrolled at or attending the school; or
 - (c) on behalf of the service provider of an early childhood service (as defined in [section 309](#DLM187091)) any child enrolled at or attending the service,—
 
 shall use force, by way of correction or punishment, towards the student or child.
@@ -8486,10 +8643,12 @@ shall use force, by way of correction or punishment, towards the student or chil
 - Section 139A(1): amended, on 1 December 2008, by [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 139A(1): amended, on 21 June 2007, by [section 6(2)](../2007/18-crimes-substituted-section-59-amendment-act-2007.md#DLM407673) of the Crimes (Substituted Section 59) Amendment Act 2007 (2007 No 18).
 - Section 139A(1)(b): amended, on 21 December 2010, by [section 27(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 139A(1)(ba): inserted, on 13 June 2013, by [section 27(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Section 139A(1)(c): substituted, on 1 December 2008, by [section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 139A(1)(d): substituted, on 1 December 2008, by [section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 139A(2): amended, on 21 June 2007, by [section 6(2)](../2007/18-crimes-substituted-section-59-amendment-act-2007.md#DLM407673) of the Crimes (Substituted Section 59) Amendment Act 2007 (2007 No 18).
 - Section 139A(2)(b): amended, on 21 December 2010, by [section 27(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 139A(2)(ba): inserted, on 13 June 2013, by [section 27(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Section 139A(2)(c): substituted, on 1 December 2008, by [section 26(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
@@ -8656,10 +8815,11 @@ to the Department of Education, or to the Director-General or Director of Educat
 (1) The Secretary may, by written notice to—
 
 - (a) the board of any State school (within the meaning of [section 2(1)](#DLM175965)); or
+- (ab) the sponsor of any partnership school kura hourua; or
 - (b) the service provider who operates any licensed early childhood service (within the meaning of [section 309](#DLM187091)) or any certificated playgroup; or
 - (c) the managers of any school registered under [section 35A](#DLM178265),—
 
-require the board, service provider, or managers to give the Secretary, within a time specified in the notice, any information specified in the notice; and the board, service provider, or managers shall within that time give the Secretary in writing all information so required that is reasonably necessary or desirable for the Secretary to have for the proper administration of this Act.
+require the board, sponsor, service provider, or managers to give the Secretary, within a time specified in the notice, any information specified in the notice; and the board, sponsor, service provider, or managers shall within that time give the Secretary in writing all information so required that is reasonably necessary or desirable for the Secretary to have for the proper administration of this Act.
 
 (1A) Information required by the Secretary under this section that identifies individuals may be used only for the following purposes:
 
@@ -8676,8 +8836,10 @@ require the board, service provider, or managers to give the Secretary, within a
 
 - Section 144A: inserted, on 23 July 1990, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 144A heading: amended, on 25 October 2001, by [section 38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 144A(1): amended, on 13 June 2013, by [section 29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Section 144A(1): amended, on 1 December 2008, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 144A(1): amended, on 25 October 2001, by [section 38(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 144A(1)(ab): inserted, on 13 June 2013, by [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Section 144A(1)(b): substituted, on 1 December 2008, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 144A(1)(c): amended, on 21 December 2010, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 144A(1A): inserted, on 25 October 2001, by [section 38(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
@@ -9334,13 +9496,13 @@ After the commencement of the [Education (Te Aho Matua) Amendment Act 1999](http
 
 #### 156A Minister may merge schools
 
-(1) Subject to [sections 156B](#DLM182476) and [157](#DLM182482), the Minister may, by notice in the *Gazette*, merge 1 or more State schools (**merging schools**) that are not integrated schools with another State school (**the continuing school**) that is not an integrated school, if satisfied that—
+(1) Subject to [sections 156B](#DLM182476) and [157](#DLM182482), the Minister may, by notice in the *Gazette*, merge 1 or more State schools (**merging schools**) that are not integrated schools with another State school (the **continuing school**) that is not an integrated school, if the Minister is satisfied that—
 
 - (a) each board of a school concerned has made reasonable efforts to consult the parents of students (other than adult students) enrolled full-time at the school about the proposed merger; and
-- (b) the consultation that has in fact taken place has been adequate in all the circumstances; and
+- (b) the consultation that has taken place has been adequate in all the circumstances; and
 - (c) the creation of a single school by the proposed merger is appropriate in the circumstances.
 
-(2) A notice under subsection (1) takes effect on a day (no earlier than the end of the term after the term during which the notice is published) specified in the notice, and has effect as follows:
+(2) A notice under subsection (1) takes effect on a day (not earlier than the end of the term after the term during which the notice is published) specified in the notice, and has effect as follows:
 
 - (a) the merging schools are part of the continuing school:
 - (b) if the continuing school and each merging school are not already administered by a single board,—
@@ -9350,47 +9512,68 @@ After the commencement of the [Education (Te Aho Matua) Amendment Act 1999](http
 
 (3) A notice under subsection (1) does not affect the name of the continuing school.
 
-(3A) Before a notice under subsection (1) takes effect, the Minister must give notice in the *Gazette* of whether, during the period between a date specified in the notice and the date on which new trustees take office following an election (in this section called the **interim period**), the board of the continuing school is to be—
+(4) Before a notice under subsection (1) takes effect, the Minister must give notice in the *Gazette* of whether—
 
-- (a) the board of the continuing school plus co-opted trustees representing each merging school, as provided for in subsection (3B); or
-- (b) a board appointed by the Minister, in which case subsection (3C) applies.
-
-(3B) If the notice under subsection (3A) provides that the board of the continuing school must include co-opted trustees representing each merging school,—
-
-- (a) the board of the continuing school must, within 28 days after the notice under subsection (3A), co-opt at least 1 trustee in respect of each of the merging schools, so that each merging school is represented on the board; and
-- (b) each of those co-opted trustees holds office until the end of the interim period (unless replaced earlier); and
-- (c) [section 94C](#DLM180537) (which limits the co-option and appointment of trustees) does not apply to trustees co-opted for an interim period.
-
-(3C) If the notice under subsection (3A) provides that the board of the continuing school is to be appointed by the Minister,—
-
-- (a) the notice must specify the constitution of the board during the interim period, including how many trustees (if any) the board may co-opt; and
-- (b) the Minister is not bound by [section 94](#DLM180521) in determining the constitution of the board.
-
-(3D) When a board is appointed by the Minister,—
-
-- (a) the trustees of the continuing school go out of office at the close of the day before the start of the interim period; and
-- (b) the trustees appointed by the Minister to the board of the continuing school take office on the date of the start of the interim period.
-
-(3E) During an interim period, the board of the continuing school may make decisions and exercise powers both for the purposes of the continuing school before the merger and for the purpose of providing and preparing for the continuing school after the merger has taken effect.
-
-(4) Unless it was (immediately before the merger took effect) a combined board established under [section 110](#DLM180849), then, subject to subsection (6), the board of the continuing school must hold elections for a new board on a day that is not later than 3 months after the day the merger took effect.
-
-(4A) *\[Repealed\]*
-
-(5) If the board of the continuing school is required by subsection (4) to hold elections for a new board, all its elected, appointed, and co-opted trustees holding office immediately before the election day go out of office on the close of the day before the day on which the newly elected trustees are to take office.
-
-(6) If the merger takes effect after 31 October in the year before an election year and before 31 December in that election year, the board of the continuing school does not have to hold an election until the next election year.
+- (a) during the period between a date specified in the notice and the date on which new trustees take office following an election (the **interim period**), the board of the continuing school is to be—
+  - (i) the board of the continuing school plus co-opted trustees representing each merging school (a **continuing board**); or
+  - (ii) a board appointed by the Minister (an **appointed board**); or
+- (b) the board of the continuing school is to have an alternative constitution approved under [section 105A](#DLM180829).
 
 <details><summary>Amendment history</summary>
 
-- Section 156A: substituted, on 19 December 1998, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
-- Section 156A(3A): inserted, on 17 May 2006, by [section 40(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 156A(3B): inserted, on 17 May 2006, by [section 40(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 156A(3C): inserted, on 17 May 2006, by [section 40(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 156A(3D): inserted, on 17 May 2006, by [section 40(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 156A(3E): inserted, on 17 May 2006, by [section 40(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 156A(4): substituted, on 8 July 2000, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
-- Section 156A(4A): repealed, on 17 May 2006, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 156A: replaced, on 13 June 2013, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+
+</details>
+
+<a id="DLM5292453"></a>
+
+#### 156AB Election or appointment of boards of continuing schools
+
+(1) If the notice under [section 156A(4)](#DLM182470) provides that the board of the continuing school is to be a continuing board,—
+
+- (a) the board of the continuing school must, within 28 days after the date of that notice, co-opt at least 1 trustee in respect of each of the merging schools so that each merging school is represented on the continuing board; and
+- (b) each of those co-opted trustees holds office until the end of the interim period (unless replaced earlier); and
+- (c) [section 94C](#DLM180537) (which limits the co-option and appointment of trustees) does not apply to trustees co-opted for an interim period.
+
+(2) If the notice under [section 156A(4)](#DLM182470) provides that the board of the continuing school is to be an appointed board,—
+
+- (a) the notice must specify the constitution of the appointed board during the interim period, including how many trustees (if any) the board may co-opt; and
+- (b) the Minister is not bound by [section 94](#DLM180521) in determining the constitution of the appointed board.
+
+(3) When a board is appointed by the Minister,—
+
+- (a) the trustees of the continuing school go out of office at the close of the day before the start of the interim period; and
+- (b) the trustees of the appointed board take office on the date of the start of the interim period.
+
+(4) A continuing board or an appointed board may make decisions and exercise powers during the interim period both for the purposes of the continuing school before the merger and for the purpose of providing and preparing for the continuing school after the merger has taken effect.
+
+(5) Unless the board of the continuing school was (immediately before the merger took effect) a combined board established under [section 110](#DLM180849), an appointed board or a continuing board that replaces it must hold elections for a new board on a day that is not later than 3 months after the date the merger takes effect.
+
+(6) If an appointed board or a continuing board is required by subsection (5) to hold elections for a new board, all its elected, appointed, and co-opted trustees holding office immediately before the election day go out of office on the close of the day before the date on which the newly elected trustees are to take office.
+
+(7) If the merger takes effect after 31 October in the year before an election year and before 31 December in that election year, a board that is required to hold an election under subsection (5) does not have to hold the election until the next election year.
+
+<details><summary>Amendment history</summary>
+
+- Section 156AB: inserted, on 13 June 2013, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+
+</details>
+
+<a id="DLM5292454"></a>
+
+#### 156AC Alternative constitutions for continuing schools
+
+(1) If a notice under [section 156A(4)](#DLM182470) provides that the board of the continuing school is to have an alternative constitution approved under [section 105A](#DLM180829), the notice must specify the date on which the alternative constitution is to take effect.
+
+(2) The date in subsection (1) must be before the date that the notice under [section 156A(1)](#DLM182470) takes effect.
+
+(3) The trustees of the continuing school go out of office at the close of the day before the date specified under subsection (1).
+
+(4) A board established under [section 105A](#DLM180829) may make decisions and exercise powers both for the purposes of the continuing school before the merger and for the purpose of providing and preparing for the continuing school after the merger has taken effect.
+
+<details><summary>Amendment history</summary>
+
+- Section 156AC: inserted, on 13 June 2013, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 
 </details>
 
@@ -9557,6 +9740,620 @@ and in that case the Minister may refuse to consider whether or not to take the 
 
 - Section 158: added, on 1 January 1990, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
 - Section 158(4): repealed, on 19 December 1998, by [section 41(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+
+</details>
+
+<a id="DLM5292469"></a>
+
+## Part 12A Partnership schools kura hourua
+
+<details><summary>Amendment history</summary>
+
+- Part 12A: inserted, on 13 June 2013, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+
+</details>
+
+<a id="DLM5292470"></a>
+
+#### 158A Interpretation
+
+In this Part, unless the context otherwise requires,—
+
+**body** means a body corporate, corporation sole, or limited partnership
+
+**composite partnership school kura hourua** means a partnership school kura hourua designated as a composite partnership school kura hourua by notice under [section 158B](#DLM5292484)
+
+**partnership school contract** has the meaning given by [section 2(1)](#DLM175965)
+
+**primary partnership school kura hourua** has the meaning given by [section 2(1)](#DLM175965)
+
+**secondary partnership school kura hourua** means a partnership school kura hourua designated as a secondary partnership school kura hourua by notice under [section 158B](#DLM5292484)
+
+**sponsor** has the meaning given by [section 2(1)](#DLM175965).
+
+<details><summary>Amendment history</summary>
+
+- Section 158A: inserted, on 13 June 2013, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+
+</details>
+
+### Approval and operation of partnership schools kura hourua
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 June 2013, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+
+</details>
+
+<a id="DLM5292484"></a>
+
+#### 158B Minister may approve sponsors
+
+(1) The Minister may by notice in the *Gazette* approve a body to be a sponsor of a partnership school kura hourua.
+
+(2) The Minister has absolute discretion to refuse to approve a body to be a sponsor under subsection (1).
+
+(3) A notice under subsection (1) must include—
+
+- (a) the name of the sponsor; and
+- (b) the place where the school is to be located; and
+- (c) the name of the school; and
+- (d) whether the school is to be a primary, secondary, or composite partnership school kura hourua; and
+- (e) the class levels for which education may be given at the school; and
+- (f) any religious, philosophical, or other distinguishing characteristic of the school; and
+- (g) whether all or any (and if so, which) class levels of the school are to be single-sex.
+
+(4) A notice under subsection (1) may provide for different class levels to be phased in over a specified period or specified periods.
+
+<details><summary>Amendment history</summary>
+
+- Section 158B: inserted, on 13 June 2013, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+
+</details>
+
+<a id="DLM5292485"></a>
+
+#### 158C Minister must appoint advisory group
+
+(1) The Minister must appoint an advisory group, consisting of 1 or more members, for the purpose of advising the Minister in relation to—
+
+- (a) the approval of sponsors under [section 158B](#DLM5292484); and
+- (b) the educational performance of partnership schools kura hourua.
+
+(2) The members of the advisory group must be appointed by the Minister, on terms and conditions to be determined by the Minister, by written notice to each member.
+
+(3) The Minister may define and vary the terms of reference of the advisory group as the Minister thinks fit.
+
+(4) The advisory group must comply with any terms of reference determined by the Minister under subsection (3).
+
+(5) The advisory group may determine its own procedure.
+
+(6) Every member of an advisory group appointed under subsection (1) is entitled—
+
+- (a) to receive remuneration not within paragraph (b) for services as a member of the advisory group at a rate and of a kind determined by the Minister in accordance with the fees framework; and
+- (b) in accordance with the fees framework, to be reimbursed for actual and reasonable travelling and other expenses incurred in carrying out his or her duties as a member of the advisory group.
+
+(7) For the purposes of subsection (6), **fees framework** means the framework determined by the Government from time to time for the classification and remuneration of statutory and other bodies in which the Crown has an interest.
+
+<details><summary>Amendment history</summary>
+
+- Section 158C: inserted, on 13 June 2013, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+
+</details>
+
+<a id="DLM5292487"></a>
+
+#### 158D Partnership school contracts
+
+(1) The Minister may from time to time, in the name and on behalf of the Crown, enter into a contract with a sponsor for the operation, by that sponsor, of a partnership school kura hourua.
+
+(2) A partnership school contract must be for a fixed term.
+
+(3) A partnership school contract must provide for—
+
+- (a) objectives and performance standards for the sponsor in relation to the operation of the school; and
+- (b) reporting requirements of the sponsor in relation to—
+  - (i) the objectives and performance standards of the sponsor under the contract; and
+  - (ii) any relevant national standards published under [section 60A(1)(ba)](#DLM179254); and
+- (c) the maximum roll of the school; and
+- (d) the number or percentage of teaching positions (within the meaning of [section 120](#DLM180872)) that must be filled by registered teachers or holders of limited authority to teach; and
+- (e) the curriculum to be taught at the school; and
+- (f) the qualifications to be offered by the school (if it is a secondary or composite partnership school kura hourua); and
+- (g) a procedure for the independent review of complaints against the school; and
+- (h) powers of intervention in the school by the Minister and the Secretary; and
+- (i) the termination of the contract for breach of contract; and
+- (j) the obligations of the sponsor, in the event of the termination or expiry of the contract, to co-operate with the Minister and to comply with any instructions issued by the Minister in order to ensure the orderly and efficient transfer of the operation of the school.
+
+(4) A partnership school contract may contain other provisions, as agreed between the Minister and the sponsor, that are not inconsistent with—
+
+- (a) this Act; or
+- (b) any regulations made under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 158D: inserted, on 13 June 2013, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+
+</details>
+
+<a id="DLM5292488"></a>
+
+#### 158E Complaints
+
+(1) A person who refers a complaint about a sponsor to the Ombudsman may refer a complaint to a reviewer in respect of the same matter.
+
+(2) Subsection (1) applies—
+
+- (a) irrespective of whether or not the Ombudsman's investigation is complete at the time of the referral to the reviewer; and
+- (b) if that investigation is complete at the time of the referral to the reviewer, irrespective of the outcome of that investigation.
+
+(3) A person who refers a complaint to a reviewer about a matter that is within the jurisdiction of the Ombudsman may refer a complaint to the Ombudsman in respect of the same matter.
+
+(4) Subsection (3) applies—
+
+- (a) irrespective of whether or not the reviewer's investigation is complete at the time of the referral to the Ombudsman; and
+- (b) if that investigation is complete at the time of the referral to the Ombudsman, irrespective of the outcome of that investigation.
+
+(5) Subsection (3) is subject to [section 17](../1975/9-ombudsmen-act-1975.md#DLM431136) of the Ombudsmen Act 1975.
+
+(6) In this section,—
+
+**Ombudsman** means an Ombudsman appointed under the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983)
+
+**reviewer** means the person or body responsible under a partnership school contract for the independent review of complaints against a partnership school kura hourua.
+
+<details><summary>Amendment history</summary>
+
+- Section 158E: inserted, on 13 June 2013, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+
+</details>
+
+<a id="DLM5292493"></a>
+
+#### 158F Prohibitions on operation of partnership schools kura hourua
+
+(1) A body that is not approved to be a sponsor under [section 158B](#DLM5292484) may not operate or purport to operate a partnership school kura hourua.
+
+(2) A sponsor may not operate a partnership school kura hourua unless there is in place a partnership school contract between the Minister and the sponsor.
+
+<details><summary>Amendment history</summary>
+
+- Section 158F: inserted, on 13 June 2013, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+
+</details>
+
+<a id="DLM5292494"></a>
+
+#### 158G Sponsor's duties
+
+A sponsor of a partnership school kura hourua must—
+
+- (a) provide a safe physical and emotional environment for students; and
+- (b) ensure that the school delivers a curriculum that is in line with any foundation curriculum policy statements published under [section 60A(1)(aa)](#DLM179254); and
+- (c) assign the functions of the principal under the sections specified in [section 158U(1)](#DLM5292715) to an appropriately qualified person or to appropriately qualified persons; and
+- (d) assign the role of supervising teaching practice to an appropriately qualified person; and
+- (e) at intervals specified in the partnership school contract, inform parents of—
+  - (i) the progress of their children at the school; and
+  - (ii) any barriers to progress.
+
+<details><summary>Amendment history</summary>
+
+- Section 158G: inserted, on 13 June 2013, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+
+</details>
+
+<a id="DLM5292495"></a>
+
+#### 158H Sponsor to control management of partnership school kura hourua
+
+(1) A sponsor of a partnership school kura hourua must perform the sponsor's functions and exercise the sponsor's powers in such a way as to ensure that every student at the school is able to attain his or her highest possible standard in educational achievement.
+
+(2) A sponsor of a partnership school kura hourua has complete discretion to control the management of the school as the sponsor thinks fit.
+
+(3) Subsection (2) is subject to any enactment, the general law of New Zealand, and the partnership school contract.
+
+<details><summary>Amendment history</summary>
+
+- Section 158H: inserted, on 13 June 2013, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+
+</details>
+
+<a id="DLM5292496"></a>
+
+#### 158I School rules
+
+(1) A sponsor of a partnership school kura hourua may make any rules the sponsor thinks necessary or desirable for the control and management of the school.
+
+(2) Subsection (1) is subject to any enactment, the general law of New Zealand, and the partnership school contract.
+
+<details><summary>Amendment history</summary>
+
+- Section 158I: inserted, on 13 June 2013, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+
+</details>
+
+<a id="DLM5292497"></a>
+
+#### 158J Sponsor's power to delegate
+
+(1) A sponsor may delegate any of the functions or powers of the sponsor under this Act, either generally or specifically, to any person or group of persons.
+
+(2) A delegation under this section must be in writing.
+
+(3) The sponsor must not delegate the general power of delegation.
+
+(4) The sponsor must not delegate the functions of the sponsor in [sections 13 to 18](#DLM177883) (as applied by [section 158U](#DLM5292715), with the exception of [sections 16](#DLM177890) and [17D](#DLM178204)) and any rules made under [section 18AA](#DLM178210) (as applied by [section 158V](#DLM5292719)) to the person to whom the sponsor has assigned the functions of the principal in those sections and rules.
+
+(5) A delegate to whom any functions or powers of a sponsor are delegated may,—
+
+- (a) unless the delegation provides otherwise, perform the function or exercise the power in the same manner, subject to the same restrictions, and with the same effect as if the delegate were the sponsor; and
+- (b) delegate the function or power only—
+  - (i) with the prior written consent of the sponsor; and
+  - (ii) subject to the same restrictions and with the same effect as if the subdelegate were the delegate.
+
+(6) A delegate who purports to perform a function or exercise a power under a delegation—
+
+- (a) is, in the absence of proof to the contrary, presumed to do so in accordance with the terms of that delegation; and
+- (b) must produce evidence of his or her authority to do so, if reasonably requested to do so.
+
+(7) No delegation in accordance with this Act—
+
+- (a) affects or prevents the performance of any function or the exercise of any power by the sponsor; or
+- (b) affects the responsibility of the sponsor for the actions of any delegate acting under the delegation; or
+- (c) is affected by any change in the constitution of the sponsor.
+
+(8) A delegation may be revoked at will by written notice to the delegate.
+
+(9) A delegation under subsection (5)(b) may be revoked at will by written notice of the delegate to the subdelegate.
+
+<details><summary>Amendment history</summary>
+
+- Section 158J: inserted, on 13 June 2013, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+
+</details>
+
+<a id="DLM5292498"></a>
+
+#### 158K Annual financial statements of partnership schools kura hourua
+
+(1) On a date specified in the partnership school contract, a sponsor of a partnership school kura hourua must give to the Secretary annual financial statements relating to the school for the year ending on a date specified in the contract.
+
+(2) The financial statements must be prepared in accordance with the partnership school contract.
+
+(3) The financial statements must have been audited by a chartered accountant.
+
+<details><summary>Amendment history</summary>
+
+- Section 158K: inserted, on 13 June 2013, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+
+</details>
+
+<a id="DLM5292499"></a>
+
+#### 158L Partnership school kura hourua may participate in school risk management scheme
+
+(1) A sponsor may, with the consent of the Secretary, participate in a school risk management scheme established under [section 78D(2)](#DLM179588).
+
+(2) [Sections 78D to 78G](#DLM179588), any regulations made under [section 78F](#DLM179596), and any legal instrument by which a school risk management scheme is established apply to any sponsor that participates in the scheme as if it were a participating school board.
+
+<details><summary>Amendment history</summary>
+
+- Section 158L: inserted, on 13 June 2013, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+
+</details>
+
+<a id="DLM5292700"></a>
+
+#### 158M Intervention in partnership school kura hourua by Secretary
+
+(1) This section applies if the Secretary has reasonable grounds to believe—
+
+- (a) that—
+  - (i) there exists in respect of a partnership school kura hourua an emergency affecting the education or welfare of its students; or
+  - (ii) there is an imminent threat of such an emergency; and
+- (b) that the sponsor of the school is unwilling or unable to immediately deal with that emergency or, as the case requires, that threat to the satisfaction of the Secretary.
+
+(2) If this section applies, the Secretary may take over the management of the school from the sponsor for any period that the Secretary considers necessary in order to deal with the emergency or threatened emergency, and for that purpose the Secretary—
+
+- (a) has and may exercise and perform, in respect of the school, all of the powers and functions that would otherwise be exercisable or performed by the sponsor:
+- (b) has all other powers necessary or desirable.
+
+(3) If the Secretary takes over the management of a school under this section, the Secretary must immediately give written notice to the sponsor of that action, and of the reasons for that action.
+
+(4) This section applies despite anything in any partnership school contract, and nothing in this section limits or affects—
+
+- (a) any other right or remedy available to the Secretary or the Crown, whether under any partnership school contract or otherwise; or
+- (b) any liability of the sponsor under the partnership school contract or otherwise.
+
+(5) Neither the Secretary, nor the Crown, nor any other person acting by or under the authority of the Secretary is under any civil or criminal liability for anything the Secretary or any such person may do or fail to do in the course of the exercise or performance or intended exercise or performance of any powers or functions under this section, unless it is shown that the Secretary or that other person acted, or failed to act, in bad faith.
+
+<details><summary>Amendment history</summary>
+
+- Section 158M: inserted, on 13 June 2013, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+
+</details>
+
+### Enrolment in partnership schools kura hourua
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 June 2013, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+
+</details>
+
+<a id="DLM5292702"></a>
+
+#### 158N Enrolment in partnership schools kura hourua
+
+(1) If a partnership school kura hourua receives more applications than there are places at the school, the order of priority in which applicants are to be offered places at the school is as follows:
+
+- (a) first priority must be given to any applicant who is the sibling of a current student of the school:
+- (b) second priority must be given to any student who is the sibling of a former student of the school:
+- (c) third priority must be given to all other applicants.
+
+(2) If there are more applicants in any of the priority groups than there are places available, selection within the priority group must be by ballot.
+
+(3) If 2 or more siblings apply for places at the school at the same time, the applications of those siblings must be dealt with as a single application for the purposes of the ballot.
+
+(4) In this section, **sibling** has the meaning given by [section 11F(3)](#DLM177816).
+
+<details><summary>Amendment history</summary>
+
+- Section 158N: inserted, on 13 June 2013, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+
+</details>
+
+<a id="DLM5292703"></a>
+
+#### 158O Equal rights to primary and secondary education in partnership schools kura hourua
+
+(1) People who have special educational needs (whether because of disability or otherwise) have the same rights to enrol and receive education at partnership schools kura hourua as people who do not.
+
+(2) Nothing in subsection (1) affects or limits—
+
+- (a) those provisions of [Part 2](#DLM177480) and this Part that relate to the suspension, expulsion, and exclusion of students from partnership schools kura hourua; and
+- (b) [section 158N](#DLM5292702) (enrolment in partnership schools kura hourua).
+
+<details><summary>Amendment history</summary>
+
+- Section 158O: inserted, on 13 June 2013, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+
+</details>
+
+<a id="DLM5292704"></a>
+
+#### 158P Special education in partnership schools kura hourua
+
+Despite [sections 5](#DLM177460) and [6](#DLM177462) (as applied by [section 158U](#DLM5292715)), if the Secretary and the person's parents agree,—
+
+- (a) a person with special educational needs who is under 21 and who turns 14 in any year may, in any later year, be or continue to be enrolled at a primary partnership school kura hourua, or in a class below form 3 at a composite partnership school kura hourua; and
+- (b) a person under 21 with special educational needs may be or continue to be enrolled at a secondary partnership school kura hourua, or in a class above form 2 at a composite partnership school kura hourua, who, in the opinion of the Secretary,—
+  - (i) has not completed the work of form 2; and
+  - (ii) has not completed work equivalent to the work of form 2; and
+- (c) a person under 21 with special educational needs may be or continue to be enrolled at a secondary partnership school kura hourua, or in a class above form 2 at a composite partnership school kura hourua, on or after 1 January after the person's 19th birthday.
+
+<details><summary>Amendment history</summary>
+
+- Section 158P: inserted, on 13 June 2013, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+
+</details>
+
+### Multiple timetable arrangements
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 June 2013, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+
+</details>
+
+<a id="DLM5292706"></a>
+
+#### 158Q Multiple timetable arrangements in partnership schools kura hourua
+
+(1) A sponsor may run a multiple timetable arrangement at a partnership school kura hourua for a specified period if the sponsor is satisfied that the arrangement is appropriate in the circumstances.
+
+(2) A sponsor must take all reasonable steps to notify every affected student and his or her parents in writing of—
+
+- (a) the multiple timetable arrangement; and
+- (b) the time periods for each day during which the affected student's timetable will run.
+
+(3) In this section, **affected student** and **multiple timetable arrangement** have the meanings given by [section 25(8)](#DLM178240).
+
+<details><summary>Amendment history</summary>
+
+- Section 158Q: inserted, on 13 June 2013, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+
+</details>
+
+### Exclusions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 June 2013, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+
+</details>
+
+<a id="DLM5292710"></a>
+
+#### 158R Secretary's powers when student younger than 16 is excluded from partnership school kura hourua
+
+(1) If the Secretary is satisfied that the sponsor of a partnership school kura hourua has excluded a student who is younger than 16 from the school under [section 15(1)(c)](#DLM177888) (as applied by [section 158U](#DLM5292715)), and that no person to whom the sponsor has assigned the functions of the principal under section 15(5) (as so applied) has arranged for the student to attend another school, the Secretary must,—
+
+- (a) if satisfied that it is appropriate for the student to return to the school from which the student has been excluded, lift the exclusion; or
+- (b) arrange for and, if necessary, direct the board of a State school (that is not an integrated school) to enrol the student at the State school; or
+- (c) arrange for and, if necessary, direct a sponsor of another partnership school kura hourua to enrol the student at the other school; or
+- (d) direct a parent of the student to enrol the student at a correspondence school.
+
+(2) The Secretary may not give a direction under subsection (1)(b), or lift an exclusion under subsection (1)(a), unless the Secretary has also made all reasonable attempts to consult the student, the student's parents, the board, and any other person or organisation that, in the opinion of the Secretary, may be interested in, or be able to advise on or help with, the student's education or welfare.
+
+(3) The Secretary may not give a direction under subsection (1)(c) unless—
+
+- (a) the student's parents agree; and
+- (b) the Secretary has made all reasonable attempts to consult the student, the sponsor, and any other person or organisation that, in the opinion of the Secretary, may be interested in, or be able to advise on or help with, the student's education or welfare.
+
+(4) If the sponsor of the school from which the student has been excluded is also the sponsor of another school, the Secretary (in exercising the power conferred by subsection (1)(c)) may direct the sponsor to enrol the student at that other school.
+
+(5) A board must comply with a direction under subsection (1)(b), and the direction overrides the provisions of any enrolment scheme the school may have in place.
+
+(6) A sponsor must comply with a direction under subsection (1)(c), and the direction overrides the provisions of any enrolment scheme the school may have in place.
+
+<details><summary>Amendment history</summary>
+
+- Section 158R: inserted, on 13 June 2013, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+
+</details>
+
+<a id="DLM5292711"></a>
+
+#### 158S Re-enrolment by partnership school kura hourua of student excluded or expelled
+
+(1) The sponsor of a partnership school kura hourua from which a student has ever been excluded or expelled (whether under [section 15](#DLM177888) or [17](#DLM177895) as applied by [section 158U](#DLM5292715)) may refuse to enrol the student at the school (unless, in the case of an exclusion, the Secretary has lifted the exclusion under [section 158R(1)(a)](#DLM5292710)).
+
+(2) Subject to [sections 16(1)(ba)](#DLM177890) and [158R(1)(c)](#DLM5292710), the sponsor of a partnership school kura hourua may refuse to enrol a student who is for the time being excluded or expelled (whether under [section 15](#DLM177888) or [17](#DLM177895) as applied by [section 158U](#DLM5292715)) from a State school or another partnership school kura hourua.
+
+(3) The Secretary may, in the case of a student who has turned 16, direct the sponsor of another partnership school kura hourua to enrol the student at the school if—
+
+- (a) the student has been expelled from a partnership school kura hourua under [section 17](#DLM177895) (as so applied); and
+- (b) the student's parents agree to the enrolment; and
+- (c) the Secretary has made all reasonable attempts to consult the student, the sponsor, and any other person or organisation that, in the opinion of the Secretary, may be interested in, or be able to advise on or help with, the student's education or welfare.
+
+(4) The Secretary may, in the case of a student who has turned 16, direct the board of a State school to enrol the student at the school if—
+
+- (a) the student has been expelled from a partnership school kura hourua under [section 17](#DLM177895) (as so applied); and
+- (b) the Secretary has made all reasonable attempts to consult the student, the student's parents, the board, and any other person or organisation that, in the opinion of the Secretary, may be interested in, or be able to advise on or help with, the student's education or welfare.
+
+<details><summary>Amendment history</summary>
+
+- Section 158S: inserted, on 13 June 2013, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+
+</details>
+
+### Courses and visits
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 June 2013, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+
+</details>
+
+<a id="DLM5292713"></a>
+
+#### 158T Courses and visits outside partnership school kura hourua premises
+
+A sponsor of a partnership school kura hourua may authorise any students to do any of the following outside the school premises:
+
+- (a) undertake courses of education; or
+- (b) obtain work experience; or
+- (c) make visits.
+
+<details><summary>Amendment history</summary>
+
+- Section 158T: inserted, on 13 June 2013, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+
+</details>
+
+### Application of Act to partnership schools kura hourua
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 June 2013, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+
+</details>
+
+<a id="DLM5292715"></a>
+
+#### 158U Application of this Act to partnership schools kura hourua
+
+(1) [Sections 4 to 6](#DLM177444), [13 to 15](#DLM177883), [17 to 17C](#DLM177895), [18 to 19](#DLM178206), [25A](#DLM178242) (except subsection (1B)), [25AA](#DLM178247), [25B](#DLM178249), [27](#DLM178252), [33](#DLM178262), [78C to 78CD](#DLM179580), and 139AAA to 139AAI (except section 139AAE(1)(a)) apply to partnership schools kura hourua with any necessary modifications.
+
+(2) In their application to partnership schools kura hourua under subsection (1), [sections 4 to 6](#DLM177444), [13 to 15](#DLM177883), [17 to 17C](#DLM177895), [18 to 19](#DLM178206), [25A](#DLM178242) (except subsection (1B)), [25AA](#DLM178247), [25B](#DLM178249), [27](#DLM178252), [33](#DLM178262), [78C to 78CD](#DLM179580), and 139AAA to 139AAI (except section 139AAE(1)(a)) must be read as if—
+
+- (a) any references to a State school were references to a partnership school kura hourua; and
+- (b) any references to a board or a board of a State school were references to a sponsor; and
+- (c) any references to a principal were references to the person or persons to whom a sponsor has assigned the function or functions of the principal under the section in question; and
+- (d) any references to a primary school were references to a primary partnership school kura hourua; and
+- (e) any references to a secondary school were references to a secondary partnership school kura hourua; and
+- (f) any references to a composite school were references to a composite partnership school kura hourua.
+
+(3) In its application to partnership schools kura hourua under subsection (1), [section 17B](#DLM178200) must also be read as if the reference to a meeting of the board were a reference to a meeting with the sponsor.
+
+(4) In its application to partnership schools kura hourua under subsection (1), [section 25AA](#DLM178247) must also be read as if references to the health curriculum were references to the health curriculum delivered by a partnership school kura hourua.
+
+(5) In their application to partnership schools kura hourua under subsection (1), sections 139AAA to 139AAI must also be read as if the definition of **teacher** in section 139AAA(9) were replaced with the following definition:
+
+**teacher** means—
+
+- (a) a person holding a teaching position (within the meaning of [section 120](#DLM180872)) at a partnership school kura hourua; or
+- (b) a person to whom the sponsor of the partnership school kura hourua has assigned any of the functions of the principal.
+
+<details><summary>Amendment history</summary>
+
+- Section 158U: inserted, on 13 June 2013, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+
+</details>
+
+<a id="DLM5292719"></a>
+
+#### 158V Application of Education (Stand-Down, Suspension, Exclusion, and Expulsion) Rules 1999 to partnership schools kura hourua
+
+(1) The [Education (Stand-Down, Suspension, Exclusion, and Expulsion) Rules 1999](../../../secondary-legislation/pco-drafted/1999/202-education-stand-down-suspension-exclusion-and-expulsion-rules-1999.md#DLM288424) (except [rule 3](../../../secondary-legislation/pco-drafted/1999/202-education-stand-down-suspension-exclusion-and-expulsion-rules-1999.md#DLM288448)) apply to partnership schools kura hourua with any necessary modifications.
+
+(2) In their application to partnership schools kura hourua under subsection (1), the [Education (Stand-Down, Suspension, Exclusion, and Expulsion) Rules 1999](../../../secondary-legislation/pco-drafted/1999/202-education-stand-down-suspension-exclusion-and-expulsion-rules-1999.md#DLM288424) must be read as if—
+
+- (a) any references to a State school were references to a partnership school kura hourua; and
+- (b) any references to a board or a board of a State school were references to a sponsor; and
+- (c) any references to a principal were references to the person to whom a sponsor has assigned the function or functions of the principal under the rules.
+
+<details><summary>Amendment history</summary>
+
+- Section 158V: inserted, on 13 June 2013, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+
+</details>
+
+### Application of other Acts to partnership schools kura hourua
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 June 2013, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+
+</details>
+
+<a id="DLM5292721"></a>
+
+#### 158W Application of New Zealand Bill of Rights Act 1990 to partnership schools kura hourua
+
+[Section 3(b)](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224799) of the New Zealand Bill of Rights Act 1990 applies to the following persons when performing functions under this Act or in relation to a partnership school contract:
+
+- (a) a sponsor of a partnership school kura hourua:
+- (b) a person employed by a sponsor of a partnership school kura hourua in a position at the school:
+- (c) a person who works at a partnership school kura hourua under contract.
+
+<details><summary>Amendment history</summary>
+
+- Section 158W: inserted, on 13 June 2013, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+
+</details>
+
+<a id="DLM5292722"></a>
+
+#### 158X Application of Privacy Act 1993 to partnership schools kura hourua
+
+When performing functions under this Act or a partnership school contract, a sponsor of a partnership school kura hourua is to be treated as a public sector agency for the purposes of [sections 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) and [36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+
+<details><summary>Amendment history</summary>
+
+- Section 158X: inserted, on 13 June 2013, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+
+</details>
+
+<a id="DLM5292723"></a>
+
+#### 158Y Official Information Act 1982 not to apply to partnership schools kura hourua
+
+The [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) does not apply to a sponsor of a partnership school kura hourua when the sponsor is performing functions under this Act or a partnership school contract.
+
+<details><summary>Amendment history</summary>
+
+- Section 158Y: inserted, on 13 June 2013, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 
 </details>
 
@@ -15998,6 +16795,7 @@ In this Part, unless the context otherwise requires,—
 
 - (a) a secondary school (as that term is defined in [section 2(1)](#DLM175965)); or
 - (b) a composite school (as that term is defined in [section 2(1)](#DLM175965)); or
+- (ba) a partnership school kura hourua (as that term is defined in [section 2(1)](#DLM175965)), other than a partnership school kura hourua that is only a primary partnership school kura hourua (as that term is defined in section 2(1)); or
 - (c) a school that is registered under [section 35A](#DLM178265), but does not include any school registered under that section only as a primary school (as that term is defined in [section 2(1)](#DLM175965)); or
 - (d) a special school (as that term is defined in [section 2(2)](#DLM175965), except that a special school is not deemed to be a primary school for the purposes of this Part, despite the proviso to [section 98(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Act 1964)
 
@@ -16006,6 +16804,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 246: substituted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 246 **relevant school** paragraph (ba): inserted, on 13 June 2013, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 
 </details>
 
@@ -16028,7 +16827,7 @@ In this Part, unless the context otherwise requires,—
 - (c) to maintain mechanisms for the recognition of learning (for example, the recognition of learning through qualifications gained and standards met):
 - (d) to maintain the Qualifications Framework and Directory of Assessment Standards:
 - (e) to make rules, not inconsistent with this Act, under any provision of this Part that empowers the Authority to make rules:
-- (f) to ensure there are mechanisms in place to guarantee that secondary schools and tertiary education providers that provide programmes or training schemes that, in the view of the Authority, require national consistency have assessment and moderation procedures that are fair, equitable, and consistent, and comply with the appropriate standards:
+- (f) to ensure there are mechanisms in place to guarantee that relevant schools and tertiary education providers that provide programmes or training schemes that, in the view of the Authority, require national consistency have assessment and moderation procedures that are fair, equitable, and consistent, and comply with the appropriate standards:
 - (g) to assist overseas governments, and agencies of those governments, by—
   - (i) conducting examinations and assessments:
   - (ii) approving programmes and training schemes:
@@ -16046,6 +16845,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 246A: inserted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 246A(1)(f): amended, on 13 June 2013, by [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 
 </details>
 
@@ -19918,29 +20718,32 @@ Every person commits an offence, and is liable on summary conviction to a fine n
 
 <a id="DLM187354"></a>
 
-#### 319J Centres situated on property owned by the Crown
+#### 319J Centres situated on property owned by, or leased to, the Crown
 
-(1) Where an early childhood education and care centre is situated on land owned by the Crown, the following provisions apply:
+(1) The continued operation of an early childhood education and care centre on land owned by, or leased to, the Crown, and the occupation by an early childhood education and care centre of any building on any such land, may be governed by—
 
-- (a) the Secretary may direct the building of any capital works on that land intended for the centre's use:
+- (a) a lease or tenancy or licence between the Crown and the service provider who operates the centre under [section 45](../1981/35-public-works-act-1981.md#DLM46096) of the Public Works Act 1981; or
+- (b) a lease or licence between a board and the service provider under [section 70B](#DLM179552) of the Education Act 1989; or
+- (c) a lease between a third party (to whom a lease has been granted by the Crown) and the service provider; or
+- (d) an occupancy document notified to the service provider who operates the centre by the Secretary.
+
+(2) If subsection (1)(d) applies to an early childhood education and care centre, the following provisions also apply:
+
+- (a) the Secretary may direct the building of any capital works on that land that are intended for the centre's use:
 - (b) the service provider who operates the centre must—
   - (i) pay to the Secretary the rent for the time being charged by the Secretary; and
-  - (ii) comply with standards of maintenance and capital works determined by the Secretary:
+  - (ii) comply with standards of maintenance and capital works as determined by the Secretary:
 - (c) the service provider who operates the centre must not, without the Secretary's approval,—
   - (i) carry out any capital works on the land; or
   - (ii) grant any lease or sublease of, or grant any licence or permit in respect of, or assign any rights in respect of, or part with possession or control of, or allow any other person to share possession, control, or use of, the land or any other property of the Crown.
 
-(2) The continued operation of an early childhood education and care centre on land owned by the Crown, and the occupation by an early childhood education and care centre of any building on land owned by the Crown, may be governed by—
+(3) The Secretary may from time to time amend an occupancy document by written notice to the service provider who operates the early childhood education and care centre.
 
-- (a) a lease or tenancy or licence under [section 45](../1981/35-public-works-act-1981.md#DLM46096) of the Public Works Act 1981; or
-- (b) a lease or licence under [section 70B](#DLM179552) of the Education Act 1989; or
-- (c) an occupancy document notified to the service provider who operates the centre by the Secretary.
-
-(3) The Secretary may from time to time amend an occupancy document by written notice to the service provider who operates the centre.
+(4) In this section, **lease** includes a sublease.
 
 <details><summary>Amendment history</summary>
 
-- Section 319J: inserted, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 319J: replaced, on 13 June 2013, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 
 </details>
 
@@ -20695,9 +21498,11 @@ In this Part,—
 - (e) the Service continued by [section 279](#DLM186484); and
 - (f) any other agency or body declared by regulations made under [section 347](#DLM187624) to be an authorised user
 
+**early childhood service** means a licensed early childhood service (as defined in [section 309](#DLM187091))
+
 **education provider** means—
 
-- (a) an early childhood service as defined in [section 120](#DLM180872); and
+- (a) an early childhood service; and
 - (b) a registered school as defined in [section 2](#DLM175965); and
 - (c) a tertiary education organisation, being an organisation as defined in [section 159B(1)](#DLM183164)
 
@@ -20708,6 +21513,8 @@ In this Part,—
 <details><summary>Amendment history</summary>
 
 - Section 342: added, on 17 May 2006, by [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 342 **early childhood service**: inserted, on 13 June 2013, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+- Section 342 **education provider** paragraph (a): amended, on 13 June 2013, by [section 35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 
 </details>
 
@@ -20720,11 +21527,17 @@ In this Part,—
 - (a) is enrolled with an education provider; or
 - (b) has been granted an exemption under [section 21](#DLM178227) or [section 22](#DLM178232).
 
+(1A) The Secretary may also assign a national student number to any child under the age of 6 years if the Secretary has reasonable grounds to believe that—
+
+- (a) the child is unlikely to attend an early childhood service; and
+- (b) the child is likely to benefit from attending such a service.
+
 (2) On the date on which this Part comes into force, every national student number that is already assigned to a person is deemed to be a national student number assigned under this section to that person.
 
 <details><summary>Amendment history</summary>
 
 - Section 343: added, on 17 May 2006, by [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 343(1A): inserted, on 13 June 2013, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 
 </details>
 
@@ -20737,6 +21550,7 @@ In this Part,—
 (2) The Secretary may authorise or require an authorised user to use national student numbers only for the purpose of, or for a specific purpose falling within, any 1 or more of the following:
 
 - (a) monitoring and ensuring student enrolment and attendance:
+- (ab) encouraging attendance at early childhood services:
 - (b) ensuring education providers and students receive appropriate resourcing:
 - (c) statistical purposes:
 - (d) research purposes:
@@ -20756,18 +21570,21 @@ In this Part,—
 <details><summary>Amendment history</summary>
 
 - Section 344: added, on 17 May 2006, by [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 344(2)(ab): inserted, on 13 June 2013, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 
 </details>
 
 <a id="DLM187620"></a>
 
-#### 345 Student may use or disclose own national student number
+#### 345 Person may use or disclose own national student number
 
-Despite anything in this Part, a student may use or disclose his or her own national student number for any purpose.
+Despite anything in this Part, a person may use or disclose his or her own national student number for any purpose.
 
 <details><summary>Amendment history</summary>
 
 - Section 345: added, on 17 May 2006, by [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 345 heading: amended, on 13 June 2013, by [section 38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+- Section 345: amended, on 13 June 2013, by [section 38(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 
 </details>
 
@@ -20777,11 +21594,12 @@ Despite anything in this Part, a student may use or disclose his or her own nati
 
 (1) An authorised user commits an offence, and is liable on summary conviction to a fine not exceeding $15,000, who uses or discloses a person's national student number otherwise than in accordance with the authorisations under [section 344](#DLM187618) that apply to that user.
 
-(2) A person who is not an authorised user commits an offence, and is liable on summary conviction to a fine not exceeding $15,000, who, without reasonable excuse, keeps a record of, or requires the disclosure of, a student's national student number if the number is, or is capable by the person of being, linked to any information that may lead the person to the identification of the student.
+(2) A person (**person A**) who is not an authorised user commits an offence, and is liable on conviction to a fine not exceeding $15,000, who, without reasonable excuse, keeps a record of, or requires the disclosure of, the national student number of another person **(person B**) if the number is, or is capable by person A of being, linked to any information that may lead person A to the identification of person B.
 
 <details><summary>Amendment history</summary>
 
 - Section 346: added, on 17 May 2006, by [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 346(2): replaced, on 13 June 2013, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 
 </details>
 
@@ -22946,7 +23764,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 ### Transitional provision in relation to Police vetting
 
-<a id="DLM6622002"></a>
+<a id="DLM5292919"></a>
 
 #### 75 Transitional provision in relation to Police vetting
 
@@ -22959,7 +23777,7 @@ Despite sections 78C, 78CA, 319D, and 319E of the Education Act 1989 (as substit
 
 ### Validations
 
-<a id="DLM6622004"></a>
+<a id="DLM5292921"></a>
 
 #### 76 Validation in respect of Part 20
 
@@ -22970,7 +23788,7 @@ The validity of any action of the Authority must be determined as if at all mate
   - (ii) did not contain the definition of **secondary school**, as repealed by section 52 of this Act; and
 - (b) every other reference in Part 20 of the Education Act 1989 to a **secondary school** were a reference to a **relevant school**, within the meaning of that term as inserted in section 246 of that Act by section 52 of this Act.
 
-<a id="DLM6622005"></a>
+<a id="DLM5292922"></a>
 
 #### 77 Validation in respect of change of proprietor of integrated school
 
@@ -23131,6 +23949,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Education Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) (2013 No 34)
 
 [Education (Student Allowances Indexation—Budget Measures) Amendment Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/79-education-student-allowances-indexationbudget-measures-amendment-act-2012.md) (2012 No 79)
 
