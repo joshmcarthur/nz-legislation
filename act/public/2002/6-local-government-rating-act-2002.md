@@ -9,9 +9,9 @@ assent: "2002-03-30"
 
 # Local Government (Rating) Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/6-local-government-rating-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/6-local-government-rating-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/6-local-government-rating-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/6/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/6-local-government-rating-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/6-local-government-rating-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/6-local-government-rating-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/6/en/2013-06-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2011
+**Version as at:** 13 June 2013
 
 **Assent:** 30 March 2002
 
@@ -266,9 +266,9 @@ This Act binds the Crown.
 
 #### 8 Non-rateable land
 
-(1) The land described in [Part 1](#DLM131398) of Schedule 1 is non-rateable.
+(1) The land described in [Part 1](#DLM133513) of Schedule 1 is non-rateable.
 
-(2) Rates assessed for the land described in [Part 2](#DLM132250) of Schedule 1 must not exceed 50% of the rates that would otherwise have been assessed if the land were not described in that schedule.
+(2) Rates assessed for the land described in [Part 2](#DLM133531) of Schedule 1 must not exceed 50% of the rates that would otherwise have been assessed if the land were not described in that schedule.
 
 (3) Subsections (1) and (2) are subject to [section 9](#DLM132209).
 
@@ -3384,11 +3384,13 @@ Land owned or used by, and for the purposes of,—
   - (iii) a special institution under [section 92(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989:
   - (iv) an early childhood education and care centre under [section 309](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, excluding any early childhood centres that operate for profit:
   - (v) a school under [section 35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, excluding any registered schools that operate for profit:
+  - (vi) a partnership school kura hourua (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989), excluding any partnership school kura hourua that operates for profit:
 - (c) an institution under [section 159(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 Part 1 clause 6(b)(iv): amended, on 1 December 2008, by [section 60(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Schedule 1 Part 1 clause 6(b)(vi): inserted, on 13 June 2013, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 
 </details>
 
@@ -4691,7 +4693,7 @@ Any amendments made by this Act that have the effect of requiring an amendment t
 
 ### 1 General
 
-This is a reprint of the Local Government (Rating) Act 2002. The reprint incorporates all the amendments to the Act as at 1 April 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Government (Rating) Act 2002. The reprint incorporates all the amendments to the Act as at 13 June 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -4731,6 +4733,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Education Amendment Act 2013 (2013 No 34): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md)
 
 Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3): [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476)
 
