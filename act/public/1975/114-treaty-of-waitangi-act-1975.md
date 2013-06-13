@@ -9,9 +9,9 @@ assent: "1975-10-10"
 
 # Treaty of Waitangi Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/114/en/2013-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/114/en/2013-06-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2013
+**Version as at:** 13 June 2013
 
 **Assent:** 10 October 1975
 
@@ -1489,6 +1489,8 @@ Ngāti Tuwharetoa (Bay of Plenty) Claims Settlement Act 2005, [section 15(3) and
 
 Ngāti Whare Claims Settlement Act 2012, [section 13(3) to (6)](../2012/28-ngati-whare-claims-settlement-act-2012.md#DLM4339900)
 
+Ngāti Whātua o Kaipara Claims Settlement Act 2013, [section 14(4) and (5)](../2013/37-ngati-whatua-o-kaipara-claims-settlement-act-2013.md#DLM4653152)
+
 Ngāti Whātua Ōrākei Claims Settlement Act 2012, [section 13(4) and (5)](../2012/91-ngati-whatua-orakei-claims-settlement-act-2012.md#DLM4326111)
 
 Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009, [section 10(4) and (5)](../2009/26-port-nicholson-block-taranaki-whanui-ki-te-upoko-o-te-ika-claims-settlement-act.md#DLM1525860)
@@ -1507,8 +1509,12 @@ Waikato Raupatu Claims Settlement Act 1995, [section 9(2)](../1995/58-waikato-ra
 
 Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010, [section 90(2)](../2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM1630166)
 
+Waitaha Claims Settlement Act 2013, [section 12(4) and (5)](../2013/38-waitaha-claims-settlement-act-2013.md#DLM4732469)
+
 <details><summary>Amendment history</summary>
 
+- Schedule 3: amended, on 13 June 2013, by [section 13](../2013/38-waitaha-claims-settlement-act-2013.md#DLM4732471) of the Waitaha Claims Settlement Act 2013 (2013 No 38).
+- Schedule 3: amended, on 13 June 2013, by [section 15](../2013/37-ngati-whatua-o-kaipara-claims-settlement-act-2013.md#DLM4653154) of the Ngāti Whātua o Kaipara Claims Settlement Act 2013 (2013 No 37)
 - Schedule 3: amended, on 1 February 2013, by [section 14](../2012/91-ngati-whatua-orakei-claims-settlement-act-2012.md#DLM4326112) of the Ngāti Whātua Ōrākei Claims Settlement Act 2012 (2012 No 91).
 - Schedule 3: amended, on 20 November 2012, by [section 15](../2012/90-ngati-manuhiri-claims-settlement-act-2012.md#DLM4326769) of the Ngāti Manuhiri Claims Settlement Act 2012 (2012 No 90).
 - Schedule 3: amended, on 1 August 2012, by [section 14](../2012/55-ngai-tamanuhiri-claims-settlement-act-2012.md#DLM3947198) of the Ngai Tāmanuhiri Claims Settlement Act 2012 (2012 No 55).
@@ -1532,7 +1538,7 @@ Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010, [section 90(2
 
 ### 1 General
 
-This is a reprint of the Treaty of Waitangi Act 1975. The reprint incorporates all the amendments to the Act as at 1 February 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Treaty of Waitangi Act 1975. The reprint incorporates all the amendments to the Act as at 13 June 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1572,6 +1578,10 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Waitaha Claims Settlement Act 2013 (2013 No 38): [section 13](../2013/38-waitaha-claims-settlement-act-2013.md#DLM4732471)
+
+Ngāti Whātua o Kaipara Claims Settlement Act 2013 (2013 No 37): [section 15](../2013/37-ngati-whatua-o-kaipara-claims-settlement-act-2013.md#DLM4653154)
 
 Ngāti Whātua Ōrākei Claims Settlement Act 2012 (2012 No 91): [section 14](../2012/91-ngati-whatua-orakei-claims-settlement-act-2012.md#DLM4326112)
 
