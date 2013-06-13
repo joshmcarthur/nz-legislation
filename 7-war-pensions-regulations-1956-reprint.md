@@ -10,9 +10,9 @@ gazetted: "1956-02-02"
 
 # War Pensions Regulations 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1956/7/en/2013-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1956/7/en/2013-06-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2013
+**Version as at:** 13 June 2013
 
 C W M Norrie, Governor-General
 
@@ -852,13 +852,14 @@ The journeys for which refunds are available to people entitled to, or granted, 
 - (a) are for personal or private purposes, and not for purposes associated with employment or self-employment; and
 - (b) are one-way trips of 80 km or more, or return trips of 160 km or more; and
 - (c) are taken by—
-  - (i) a public transport service (as defined in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008); or
+  - (i) a public transport service (as defined in [section 5(1)](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM226238) of the Land Transport Management Act 2003); or
   - (ii) a scheduled air service; or
   - (iii) private vehicle (such as a car, motorbike, or van).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 43B: replaced, on 13 May 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/86-war-pensions-amendment-regulations-no-2-2010.md) of the War Pensions Amendment Regulations (No 2) 2010 (SR 2010/86).
+- Regulation 43B(c)(i): amended, on 13 June 2013, by [section 72](../../../act/public/2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
@@ -1508,7 +1509,7 @@ Date of notification in *Gazette*: 2 February 1956.
 
 ### 1 General
 
-This is a reprint of the War Pensions Regulations 1956. The reprint incorporates all the amendments to the regulations as at 1 April 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the War Pensions Regulations 1956. The reprint incorporates all the amendments to the regulations as at 13 June 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1548,6 +1549,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Land Transport Management Amendment Act 2013 (2013 No 35): [section 72](../../../act/public/2013/35-land-transport-management-amendment-act-2013.md#DLM4663359)
 
 [War Pensions Amendment Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/31-war-pensions-amendment-regulations-2013.md) (SR 2013/31)
 
