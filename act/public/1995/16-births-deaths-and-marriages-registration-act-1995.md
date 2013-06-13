@@ -9,9 +9,9 @@ assent: "1995-03-31"
 
 # Births, Deaths, Marriages, and Relationships Registration Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/16/en/2013-02-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/16/en/2013-06-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 February 2013
+**Version as at:** 13 June 2013
 
 **Former title:** Births, Deaths, and Marriages Registration Act 1995
 
@@ -3185,7 +3185,7 @@ The enactments specified in [Schedule 2](#DLM365014) are hereby repealed.
 | Government Superannuation Fund Authority | Birth information, marriage information, civil union information, name change information, and death information | To verify the identity of a member or beneficiary of the Government Superannuation Fund, and the eligibility or continuing eligibility of a member or beneficiary for payments under the Fund |
 | Inland Revenue Department | Birth information, marriage information, civil union information, and name change information | To verify the identity of a person to establish—<br>- (a) the tax file number of the person:<br>- (b) the details of an applicant for child support |
 |  | Death information | To identify deceased taxpayers and verify their details |
-| Ministry of Education | Birth information, name change information, and death information | To verify and update student information on the National Student Index |
+| Ministry of Education | Birth information, name change information, and death information | To verify and update information on the National Student Index |
 | Ministry of Health | Birth information, name change information, and death information | To verify and update health information on the National Health Index |
 |  | Birth information and death information | To compile mortality statistics |
 | Ministry of Justice | Marriage information and civil union information | To verify a fine defaulter's name change |
@@ -3198,6 +3198,7 @@ The enactments specified in [Schedule 2](#DLM365014) are hereby repealed.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1A : amended, on 13 June 2013, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Schedule 1A: amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Schedule 1A: amended, on 24 January 2009, pursuant to [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Transport Management Amendment Act 2008 (2008 No 47).
 
@@ -3393,7 +3394,7 @@ Applications under the Births, Deaths, and Marriages Registration Act 1995 made 
 
 ### 1 General
 
-This is a reprint of the Births, Deaths, Marriages, and Relationships Registration Act 1995. The reprint incorporates all the amendments to the Act as at 27 February 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Births, Deaths, Marriages, and Relationships Registration Act 1995. The reprint incorporates all the amendments to the Act as at 13 June 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3433,6 +3434,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Education Amendment Act 2013 (2013 No 34): [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md)
 
 [Births, Deaths, Marriages, and Relationships Registration Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/3-births-deaths-marriages-and-relationships-registration-amendment-act-2013.md) (2013 No 3)
 
