@@ -9,9 +9,9 @@ assent: "2011-04-18"
 
 # Canterbury Earthquake Recovery Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/12/en/2012-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/12/en/2013-06-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2012
+**Version as at:** 13 June 2013
 
 **Assent:** 18 April 2011
 
@@ -467,9 +467,9 @@ The chief executive has the following functions for the purpose of giving effect
 (2) Subsection (1) applies to—
 
 - (a) annual plans, long-term plans, and triennial agreements under the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872), except a funding impact statement in an annual plan or a long-term plan:
-- (b) regional land transport strategies and regional land transport programmes under the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229):
+- (b) regional land transport plans under the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229):
 - (c) the New Zealand Transport Agency's recommendations under [section 18I](../2003/118-land-transport-management-act-2003.md#DLM1471094) of the Land Transport Management Act 2003:
-- (d) regional public transport plans adopted under [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008:
+- (d) regional public transport plans adopted under [section 119](../2003/118-land-transport-management-act-2003.md#DLM5285418) of the Land Transport Management Act 2003 or [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008:
 - (e) all or any of the following:
   - (i) general policies approved under [section 17B](../1987/65-conservation-act-1987.md#DLM104294) of the Conservation Act 1987 and general policies approved under [section 15A](../1977/66-reserves-act-1977.md#DLM444488) of the Reserves Act 1977:
   - (ii) conservation management strategies approved under [section 17F](../1987/65-conservation-act-1987.md#DLM104608) of the Conservation Act 1987 and [section 40A](../1977/66-reserves-act-1977.md#DLM444675) of the Reserves Act 1977:
@@ -487,6 +487,13 @@ The chief executive has the following functions for the purpose of giving effect
 
 (5) A responsible entity must make the amendments referred to in subsection (4) in accordance with a process (if any) determined by the Minister.
 
+<details><summary>Amendment history</summary>
+
+- Section 26(2)(b): replaced, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 26(2)(d): replaced, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
 ### Provisions affecting councils and others
 
 <a id="DLM3653603"></a>
@@ -497,7 +504,7 @@ The chief executive has the following functions for the purpose of giving effect
 
 - (a) an RMA document:
 - (b) a plan or policy of a council under the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872), except a funding impact statement in an annual plan or a long-term plan:
-- (c) a regional land transport strategy or regional land transport programme under the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229):
+- (c) a regional land transport plan under the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229):
 - (d) all or any of the following:
   - (i) general policies approved under [section 17B](../1987/65-conservation-act-1987.md#DLM104294) of the Conservation Act 1987 and general policies approved under [section 15A](../1977/66-reserves-act-1977.md#DLM444488) of the Reserves Act 1977:
   - (ii) conservation management strategies approved under [section 17F](../1987/65-conservation-act-1987.md#DLM104608) of the Conservation Act 1987 and [section 40A](../1977/66-reserves-act-1977.md#DLM444675) of the Reserves Act 1977:
@@ -528,6 +535,12 @@ The chief executive has the following functions for the purpose of giving effect
 (6) The Minister may, by public notice, vary or revoke a notice given under subsection (1), (2), or (4).
 
 (7) No compensation is payable under this Act in respect of any action taken under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 27(1)(c): replaced, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
 
 <a id="DLM3653604"></a>
 
@@ -1577,7 +1590,7 @@ Date:
 
 ### 1 General
 
-This is a reprint of the Canterbury Earthquake Recovery Act 2011. The reprint incorporates all the amendments to the Act as at 1 August 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Canterbury Earthquake Recovery Act 2011. The reprint incorporates all the amendments to the Act as at 13 June 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1617,6 +1630,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Land Transport Management Amendment Act 2013 (2013 No 35): [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359)
 
 Road User Charges Act 2012 (2012 No 1): [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080)
 
