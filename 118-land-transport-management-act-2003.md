@@ -9,9 +9,9 @@ assent: "2003-11-12"
 
 # Land Transport Management Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2012-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2013-06-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2012
+**Version as at:** 13 June 2013
 
 **Assent:** 12 November 2003
 
@@ -51,25 +51,11 @@ This Act is the Land Transport Management Act 2003.
 
 #### 3 Purpose
 
-(1) The purpose of this Act is to contribute to the aim of achieving an affordable, integrated, safe, responsive, and sustainable land transport system.
-
-(2) To contribute to that purpose, this Act—
-
-- (a) provides an integrated approach to land transport funding and management; and
-- (b) improves social and environmental responsibility in land transport funding, planning, and management; and
-- (c) provides the Agency with a broad land transport focus; and
-- (d) improves long-term planning and investment in land transport, including planning and investment in coastal shipping and rail; and
-- (e) ensures that land transport funding is allocated in an efficient and effective manner; and
-- (f) improves the flexibility of land transport funding by providing for alternative funding mechanisms.
-- (g) *\[Repealed\]*
+The purpose of this Act is to contribute to an effective, efficient, and safe land transport system in the public interest.
 
 <details><summary>Amendment history</summary>
 
-- Section 3(1): amended, on 1 August 2008, by [section 4(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313309) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 3(2)(c): substituted, on 1 August 2008, by [section 4(2)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313309) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 3(2)(d): amended, on 1 August 2008, by [section 4(3)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313309) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 3(2)(f): substituted, on 1 August 2008, by [section 4(4)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313309) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 3(2)(g): repealed, on 1 August 2008, by [section 4(5)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313309) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 3: replaced, on 13 June 2013, by [section 4](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662919) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
@@ -77,11 +63,12 @@ This Act is the Land Transport Management Act 2003.
 
 #### 4 Treaty of Waitangi
 
-In order to recognise and respect the Crown’s responsibility to take appropriate account of the principles of the Treaty of Waitangi and to maintain and improve opportunities for Māori to contribute to land transport decision-making processes, [sections 18](#DLM227170), [18A](#DLM1471085), [18G](#DLM1471091), [18H](#DLM1471092), [49](#DLM227554), [59](#DLM227567), [65H](#DLM1472475), [65I](#DLM1472476), [78](#DLM228011), and [100(1)(f)](#DLM228051) and [clause 6](#DLM1474992) of Schedule 7 provide principles and requirements that are intended to facilitate participation by Māori in land transport decision-making processes.
+In order to recognise and respect the Crown’s responsibility to take appropriate account of the principles of the Treaty of Waitangi and to maintain and improve opportunities for Māori to contribute to land transport decision-making processes, [sections 18](#DLM227170), [18A](#DLM1471085), [18G](#DLM1471091), [18H](#DLM1471092), and [100(1)(f)](#DLM228051) provide principles and requirements that are intended to facilitate participation by Māori in land transport decision-making processes.
 
 <details><summary>Amendment history</summary>
 
 - Section 4: substituted, on 1 August 2008, by [section 5](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313310) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 4: amended, on 13 June 2013, by [section 5](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662921) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
@@ -91,13 +78,14 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 
 (1) In this Act, unless the context otherwise requires,—
 
-**activity** means a land transport output or capital project, or both
+**activity**—
+
+- (a) means a land transport output or capital project; and
+- (b) includes any combination of activities
 
 **activity class** means a grouping of similar activities
 
 **administration** means the activities or components of activities that in the opinion of the Agency are, or reasonably ought to be, provided in administering the delivery of land transport-related activities
-
-**affected community**, in relation to a proposed activity, means a group of people who are affected by the proposed activity because of living, studying, or working in close geographical proximity to the proposed activity
 
 **Agency** means the New Zealand Transport Agency established under [section 93](#DLM228044)
 
@@ -114,9 +102,18 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 
 **Auckland** has the same meaning as in [section 4(1)](../2009/32-local-government-auckland-council-act-2009.md#DLM2044916) of the Local Government (Auckland Council) Act 2009
 
-**Auckland Council** has the same meaning as in [section 4(1)](../2009/32-local-government-auckland-council-act-2009.md#DLM2044916) of the Local Government (Auckland Council) Act 2009
+**Auckland Council** means the governing body of the Auckland Council
 
 **Auckland Transport** means the entity established under [section 38](../2009/32-local-government-auckland-council-act-2009.md#DLM2044961) of the Local Government (Auckland Council) Act 2009
+
+**bus service** means a service—
+
+- (a) for the carriage of passengers for hire or reward by means of—
+  - (i) a large passenger service vehicle; or
+  - (ii) a small passenger service vehicle; and
+- (b) that is neither—
+  - (i) an excluded passenger service; nor
+  - (ii) a shuttle service
 
 **capital project**—
 
@@ -134,13 +131,14 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 - (a) the same activity class:
 - (b) 2 or more activity classes
 
+**commercial public transport service**—
+
+- (a) means a public transport service that is not supplied under contract with the regional council; and
+- (b) includes, to the extent that the regional council has not contracted for the supply of only a part of the service, only that part
+
 **Commissioner** means the Commissioner of Police
 
-**concession agreement** means an agreement or a suite of agreements approved under [section 56](#DLM227563) between a public road controlling authority and 1 or more other persons, being an agreement or agreements in respect of an activity that involves the leasing of land for roading purposes under [Part 2](#DLM227127) (whether or not the public road controlling authority is the lessor)
-
-**concession road** means a formed or unformed road to which a concession agreement applies
-
-**concessionaire** means a person who has a concession agreement with a public road controlling authority
+**company** has the same meaning as in [section 2(1)](../1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993
 
 **council-controlled organisation** has the same meaning as in [section 6](../2002/84-local-government-act-2002.md#DLM171482) of the Local Government Act 2002
 
@@ -157,13 +155,24 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 
 **enforcement officer** has the same meaning as in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
 
+**event** includes a sporting, cultural, religious, or entertainment event, conference, meeting, convention, or exhibition
+
 **excise duty** means any excise duty payable on motor spirits, compressed natural gas, or liquefied petroleum gas under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
 
 **excise-equivalent duty** means any excise-equivalent duty payable on motor spirits, compressed natural gas, or liquefied petroleum gas under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
 
+**excluded passenger service** means a service for the carriage of passengers for hire or reward, and that—
+
+- (a) is contracted or funded by the Ministry of Education for the sole or primary purpose of transporting school children to and from school; or
+- (b) is not available to the public generally, and is operated for the sole or primary purpose of transporting to or from a predetermined event all the passengers carried by the service; or
+- (c) is not available to the public generally, and is operated for the sole or primary purpose of tourism; or
+- (d) does not fall within any of paragraphs (a) to (c), and is not operated to a schedule
+
+**exempt service** means a public transport service that is exempt under [section 130(2)](#DLM5285432) or treated as exempt under [section 153(2)](#DLM5285464)
+
 **financial year** means a period of 12 months beginning on 1 July and ending on 30 June
 
-**GPS** means a government policy statement issued under [section 86](#DLM228032)
+**GPS on land transport** means the government policy statement on land transport issued under [section 66](#DLM227581); and includes any amendments made to the statement under [section 90](#DLM228040)
 
 **impact** means the contribution made to an objective or outcome, including by a specified activity class or activity classes
 
@@ -181,6 +190,10 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 **land transport options and alternatives** includes land transport demand management options and alternatives
 
 **land transport revenue** has the meaning given to it by [section 6](#DLM227124)
+
+**large passenger service vehicle** has the same meaning as in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
+
+**listed company** means a company whose shares are quoted on an official list of a recognised exchange
 
 **local authority** has the same meaning as in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
 
@@ -207,15 +220,17 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 
 **national land transport fund** or **fund** means the fund established under [section 10](#DLM227138)
 
-**national land transport programme** means a national land transport programme adopted under [section 19](#DLM227174), as from time to time amended or varied
-
-**national land transport strategy** means a national land transport strategy prepared under [Part 3](#DLM227577)
+**national land transport programme** means a national land transport programme adopted under [section 19A](#DLM1471450), as from time to time amended or varied
 
 **new road** includes a lane that is added to an existing road
+
+**notify** means to notify in writing or electronically; and **notification** has a corresponding meaning
 
 **outcome** has the same meaning as in [section 2](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989
 
 **outputs** means goods or services
+
+**passenger service** has the same meaning as in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
 
 **personal information** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993
 
@@ -239,38 +254,47 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 - (b) a territorial authority; or
 - (c) Auckland Transport
 
-**public transport service** means the carriage of passengers for hire or reward by means of—
+**public transport service**—
 
-- (a) a large passenger service vehicle as defined in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998; or
-- (b) a small passenger service vehicle as defined in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998; or
-- (c) a ferry; or
-- (d) a rail vehicle as defined in [section 4(1)](../2005/37-railways-act-2005.md#DLM341575) of the Railways Act 2005; or
-- (e) a hovercraft; or
-- (f) any other mode of transport (other than air transport) available to the public generally
+- (a) means, subject to paragraph (b), a service for the carriage of passengers for hire or reward by means of—
+  - (i) a large passenger service vehicle; or
+  - (ii) a small passenger service vehicle; or
+  - (iii) a ferry; or
+  - (iv) a hovercraft; or
+  - (v) a rail vehicle; or
+  - (vi) any other mode of transport (other than air transport) that is available to the public generally; but
+- (b) in relation to [Part 5](#DLM5285410), does not include—
+  - (i) an excluded passenger service; or
+  - (ii) a shuttle service
+
+**rail vehicle** has the same meaning as in [section 4(1)](../2005/37-railways-act-2005.md#DLM341575) of the Railways Act 2005
+
+**railway line access provider** means a person who controls the use of a railway line by rail operators (including that person if it is also a rail operator), whether or not that person engages rail personnel to exercise or assist in exercising that control on its behalf; but does not include those rail personnel
 
 **regional council**—
 
 - (a) means a regional council within the meaning of [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002; but
 - (b) when used in—
-  - (i) [subparts 1](#DLM227128) and [2](#DLM227548) of Part 2, includes a unitary authority except the Auckland Council:
-  - (ii) [subpart 3](#DLM1472443) of Part 2 and [Part 3](#DLM227577), includes a unitary authority
+  - (i) [Parts 2](#DLM227127) and [4](#DLM1473931), includes a unitary authority except the Auckland Council:
+  - (ii) [Part 3](#DLM227577), includes a unitary authority:
+  - (iii) [Part 5](#DLM5285410), includes Auckland Transport, a unitary authority except the Auckland Council, and any territorial authority to which the regional council has transferred the functions, powers, and duties of a regional council under that Part
 
-**regional land transport programme** means a regional land transport programme prepared under [Part 2](#DLM227127), as from time to time amended or varied
+**regional land transport plan** means a regional land transport plan prepared under [Part 2](#DLM227127), as from time to time amended or varied
 
-**regional land transport strategy** means a regional land transport strategy prepared under [Part 3](#DLM227577)
+**regional public transport plan** means a regional public transport plan adopted under [section 119](#DLM5285418), as from time to time varied or renewed
 
-**regional public transport plan** has the same meaning as in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008
+**regional transport committee** means—
 
-**regional transport committee** means a regional transport committee established under [section 105](#DLM228058)
-
-**registered service** has the same meaning as in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008
+- (a) a regional transport committee established under [section 105](#DLM228058); or
+- (b) in the case of Auckland,—
+  - (i) the governing body of Auckland Transport; or
+  - (ii) a joint regional transport committee that includes Auckland Transport as a member
 
 **road**—
 
 - (a) means a road as defined in [section 2(1)](../1989/75-transit-new-zealand-act-1989.md#DLM173374) of the Government Roading Powers Act 1989; and
-- (b) despite the terms of that definition, in [subpart 2](#DLM227548) of Part 2, includes a motorway as defined in that section; and
-- (c) includes toll booths and other toll-related infrastructure on a road; and
-- (d) includes a motorway
+- (b) despite the terms of that definition, includes a motorway as defined in that section; and
+- (c) includes toll booths and other toll-related infrastructure on a road
 
 **road controlling authority**,—
 
@@ -279,18 +303,34 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 
 **road tolling scheme** means a road tolling scheme established by Order in Council under [section 46](#DLM227550)
 
+**Route K** has the same meaning as in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2000/1-tauranga-district-council-route-k-toll-empowering-act-2000.md) of the Tauranga District Council (Route K Toll) Empowering Act 2000 (despite the repeal of that Act or any subsequent renaming of the road)
+
 **Secretary** means the chief executive of the Ministry
+
+**service** includes an operation carried out on 1 occasion only
+
+**shuttle** means a motor vehicle that—
+
+- (a) is a small passenger vehicle that was originally designed to carry at least 8 persons but not more than 12 persons (including the driver); and
+- (b) is used for hire or reward for the carriage of passengers who must begin or end their journey at an airport, a bus or ferry terminal, or a railway station
+
+**shuttle service** means a passenger service carried on by means of a shuttle or shuttles
+
+**small passenger service vehicle** has the same meaning as in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
 
 **State highway** means a road, whether or not constructed or vested in the Crown, that is declared to be a State highway under section 11 of the National Roads Act 1953, [section 60](../1989/75-transit-new-zealand-act-1989.md#DLM175415) of the Government Roading Powers Act 1989 (formerly known as the Transit New Zealand Act 1989), or under [section 103](#DLM228055); and includes—
 
 - (a) all land along or contiguous with its route that is the road; and
 - (b) any part of an intersection that is within the route of the State highway; and
-- (c) for the purposes of regional land transport programmes, the national land transport programme, and any expenditures approved under [section 20](#DLM227180) by the Agency, a proposed State highway
+- (c) for the purposes of regional land transport plans, the national land transport programme, and any expenditures approved under [section 20](#DLM227180) by the Agency, a proposed State highway; and
+- (d) land that becomes a State highway under [section 88(2)](../1989/75-transit-new-zealand-act-1989.md#DLM175464) of the Government Roading Powers Act 1989
 
 **statutorily independent function** means,—
 
 - (a) in the case of the Agency, a function specified in [section 95(2)](#DLM228046):
 - (b) a matter in respect of which this Act provides must be carried out independently
+
+**taxi service** has the same meaning as in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
 
 **territorial authority** has the same meaning as in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
 
@@ -298,9 +338,26 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 
 **toll operator**, in relation to a toll road, means the public road controlling authority or concessionaire who operates the toll road under a road tolling scheme
 
+**toll payment point** means the point at which a vehicle enters a tolling area of a road described in an Order in Council made under [section 46](#DLM227550) or 48A as a road that may be tolled
+
 **toll road** means a road or part of a road that is subject to tolling under a road tolling scheme
 
-**unitary authority** has the same meaning as in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002.
+**traffic management**, in relation to a public transport service, includes—
+
+- (a) the capacity of transport infrastructure to accommodate the vehicles or other modes of transport operated as part of the service; and
+- (b) the compatibility of the transport infrastructure intended to support the service with vehicles or other modes of transport operated as part of the service
+
+**transport-disadvantaged** means people who the regional council has reasonable grounds to believe are the least able to travel to basic community activities and services (for example, work, education, health care, welfare, and shopping)
+
+**unit** means a public transport service, or group of public transport services,—
+
+- (a) that a regional council identifies as integral to the region's public transport network; and
+- (b) that operates, or will operate, on the entire length of 1 or more routes specified in the regional council's regional public transport plan; and
+- (c) that includes all of the public transport services operating to a timetable that applies to the entire route or routes specified for the unit
+
+**unitary authority** has the same meaning as in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
+
+**working day** has the same meaning as in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002.
 
 (2) Every reference in this Act to a road or a State highway, unless the context otherwise requires, includes the land on which the road or State highway exists, and also includes all bridges, culverts, ferries, fords, signs, signals, barriers, or other structures forming or intended by the territorial authority or the Agency to form part of the road, State highway, or land.
 
@@ -310,17 +367,21 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 
 (5) All references to a main highway in any other Act, or in any regulation, rule, bylaw, order, or other enactment, or in any contract, agreement, deed, instrument, application, licence, notice, declaration, or other document are, unless inconsistent with the context or with the provisions of this Act or the [Government Roading Powers Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368), to be read as references to a State highway.
 
+(6) All references to a regional land transport programme in any other Act, or in any regulation, rule, bylaw, order, or other enactment, or in any contract, agreement, deed, instrument, application, licence, notice, declaration, or other document are, unless inconsistent with the context or with the provisions of this Act, to be read as references to a regional land transport plan.
+
 <details><summary>Amendment history</summary>
 
+- Section 5(1) **activity**: replaced, on 13 June 2013, by [section 6(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) **activity class**: substituted, on 1 August 2008, by [section 6(3)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) **administration**: amended, on 1 August 2008, by [section 6(5)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) **administration**: amended, on 1 December 2004, by [section 16](../2004/97-land-transport-management-amendment-act-2004.md#DLM321835) of the Land Transport Management Amendment Act 2004 (2004 No 97).
+- Section 5(1) **affected community**: repealed, on 13 June 2013, by [section 6(11)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) **Agency**: inserted, on 1 August 2008, by [section 6(3)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) **approved organisation** paragraph (a): repealed, on 1 August 2008, by [section 6(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) **approved safety administration programme**: repealed, on 1 December 2004, by [section 3(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321299) of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Section 5(1) **ARTA**: repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 5(1) **Auckland**: inserted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 5(1) **Auckland Council**: inserted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 5(1) **Auckland Council**: replaced, on 13 June 2013, by [section 6(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) **Auckland local authority**: repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 5(1) **Auckland Region**: repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 5(1) **Auckland Regional Council**: repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
@@ -329,16 +390,28 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 - Section 5(1) **Authority**: repealed, on 1 August 2008, by [section 6(3)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) **board**: repealed, on 1 August 2008, by [section 6(2)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) **board member**: repealed, on 1 August 2008, by [section 6(2)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) **bus service**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) **collecting body**: repealed, on 1 August 2008, by [section 6(2)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) **combination of activities**: inserted, on 1 August 2008, by [section 6(4)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) **commercial public transport service**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) **company**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) **concession agreement**: repealed, on 13 June 2013, by [section 6(11)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) **concession road**: repealed, on 13 June 2013, by [section 6(11)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) **concessionaire**: repealed, on 13 June 2013, by [section 6(11)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) **entity**: repealed, on 1 August 2008, by [section 6(2)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) **event**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) **excluded passenger service**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) **exempt service**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) **fees and charges**: repealed, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 5(1) **financial year**: substituted, on 1 August 2008, by [section 6(3)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) **GPS**: inserted, on 1 August 2008, by [section 6(4)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) **GPS**: repealed, on 13 June 2013, by [section 6(11)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) **GPS on land transport**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) **impact**: inserted, on 1 August 2008, by [section 6(4)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) **interested**: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 5(1) **land transport**: substituted, on 1 December 2004, by [section 3(2)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321299) of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Section 5(1) **land transport programme**: repealed, on 1 August 2008, by [section 6(2)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) **large passenger service vehicle**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) **listed company**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) **Minister** or **responsible Minister**: substituted, on 1 December 2004, by [section 3](../2004/97-land-transport-management-amendment-act-2004.md#DLM321299) of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Section 5(1) **minor and ancillary works** paragraph (a): amended, on 1 August 2008, by [section 6(6)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) **minor and ancillary works**: amended, on 1 December 2004, by [section 16](../2004/97-land-transport-management-amendment-act-2004.md#DLM321835) of the Land Transport Management Amendment Act 2004 (2004 No 97).
@@ -346,43 +419,60 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 - Section 5(1) **national energy efficiency and conservation strategy**: inserted, on 1 August 2008, by [section 6(4)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) **national land transport account**: repealed, on 1 August 2008, by [section 6(2)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) **national land transport fund** or **fund**: substituted, on 1 August 2008, by [section 6(3)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) **national land transport strategy**: substituted, on 1 August 2008, by [section 6(3)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) **national land transport programme**: amended, on 13 June 2013, by [section 6(4)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) **national land transport strategy**: repealed, on 13 June 2013, by [section 6(11)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) **notify**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) **outcome**: inserted, on 1 August 2008, by [section 6(4)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) **passenger service**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) **performance agreement**: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 5(1) **Police**: inserted, on 1 August 2008, by [section 6(4)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) **Police**: amended, on 1 October 2008, pursuant to [section 130(4)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Section 5(1) **public organisation** paragraph (c): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 5(1) **public organisation** paragraph (ca): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 5(1) **public road controlling authority**: substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 5(1) **public transport service**: substituted, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
-- Section 5(1) **regional council**: substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 5(1) **public transport service**: replaced, on 13 June 2013, by [section 6(5)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) **rail vehicle**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) **railway line access provider**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) **regional council**: replaced, on 13 June 2013, by [section 6(6)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) **regional land transport committee**: repealed, on 1 August 2008, by [section 6(3)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) **regional land transport programme**: inserted, on 1 August 2008, by [section 6(4)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) **regional land transport strategy**: substituted, on 1 August 2008, by [section 6(3)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) **regional public transport plan**: inserted, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
-- Section 5(1) **regional transport committee**: inserted, on 1 August 2008, by [section 6(3)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) **regional transport committee**: amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 5(1) **regional land transport plan**: inserted, on 13 June 2013, by [section 6(7)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) **regional land transport programme**: repealed, on 13 June 2013, by [section 6(7)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) **regional land transport strategy**: repealed, on 13 June 2013, by [section 6(11)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) **regional public transport plan**: replaced, on 13 June 2013, by [section 6(8)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) **regional transport committee**: replaced, on 13 June 2013, by [section 6(9)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) **registered owner**: repealed, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 5(1) **registered service**: substituted, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
-- Section 5(1) **road** paragraph (a): amended, on 1 August 2008, by [section 6(8)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) **road** paragraph (c): amended, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 5(1) **road** paragraph (d): added, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 5(1) **road** second definition: repealed, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 5(1) **registered service**: repealed, on 13 June 2013, by [section 6(11)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) **road**: replaced, on 13 June 2013, by [section 6(10)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) **road controlling authority**: substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 5(1) **Route K**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) **safety administration**: repealed, on 1 December 2004, by [section 3(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321299) of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Section 5(1) **safety administration programme**: repealed, on 1 December 2004, by [section 3(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321299) of the Land Transport Management Amendment Act 2004 (2004 No 97).
+- Section 5(1) **service**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) **shuttle**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) **shuttle service**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) **small passenger service vehicle**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) **State highway**: substituted, on 1 August 2008, by [section 6(3)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) **State highway** paragraph (c): amended, on 13 June 2013, by [section 6(12)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) **State highway** paragraph (c): amended, on 13 June 2013, by [section 6(13)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) **State highway** paragraph (d): inserted, on 13 June 2013, by [section 6(14)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) **statutorily independent function** paragraph (a): amended, on 1 August 2008, by [section 6(9)(a)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) **statutorily independent function** paragraph (a): amended, on 1 August 2008, by [section 6(9)(b)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) **statutorily independent function** paragraph (a): amended, on 1 December 2004, by [section 16](../2004/97-land-transport-management-amendment-act-2004.md#DLM321835) of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Section 5(1) **statutorily independent function** paragraph (b): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 5(1) **taxi service**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) **toll payment point**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) **traffic management**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) **Transfund**: repealed, on 1 December 2004, by [section 3(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321299) of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Section 5(1) **Transit**: repealed, on 1 August 2008, by [section 6(2)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) **transport-disadvantaged**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) **unit**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) **unitary authority**: inserted, on 1 August 2008, by [section 6(4)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) **working day**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(2): added, on 1 August 2008, by [section 6(10)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(3): added, on 1 August 2008, by [section 6(10)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(4): added, on 1 August 2008, by [section 6(10)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(5): added, on 1 August 2008, by [section 6(10)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(6): inserted, on 13 June 2013, by [section 6(15)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
@@ -418,18 +508,17 @@ This Act binds the Crown.
 
 (1) Except as expressly provided in this Act, this Act applies to the Chatham Islands as if the Chatham Islands Council were a unitary authority.
 
-(2) [Sections 12 to 18H](#DLM227153) (which relate to regional land transport programmes) apply with the necessary modifications to the Chatham Islands Council as if that Council were a unitary authority to which paragraph (b) of the definition of regional council applies, except that—
+(2) [Sections 13 to 18H](#DLM227160) (which relate to regional land transport plans) apply with the necessary modifications to the Chatham Islands Council as if that council were a unitary authority to which paragraph (b)(i) of the definition of regional council in [section 5(1)](#DLM226238) applies, except that the Chatham Islands Council, rather than a regional transport committee, prepares and consults on a regional land transport plan for the Chatham Islands.
 
-- (a) the Chatham Islands Council, rather than a regional transport committee, prepares and consults on a regional land transport programme for the Chatham Islands; and
-- (b) in preparing its regional land transport programme, the Chatham Islands Council does not have a regional land transport strategy to take into account.
-
-(3) Nothing in [sections 73 to 83](#DLM228002) (which relate to regional land transport strategies) applies to the Chatham Islands Council.
+(3) *\[Repealed\]*
 
 (4) Nothing in [sections 105 to 107](#DLM228058) (which relate to regional transport committees) applies to the Chatham Islands Council.
 
 <details><summary>Amendment history</summary>
 
 - Section 7A: inserted, on 1 August 2008, by [section 8](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313382) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 7A(2): replaced, on 13 June 2013, by [section 7(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662960) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 7A(3): repealed, on 13 June 2013, by [section 7(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662960) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
@@ -478,7 +567,17 @@ This Act binds the Crown.
 - (c) maritime safety services that benefit the users of pleasure craft; and
 - (d) administration by the Secretary in relation to the activities and services described in paragraphs (a) to (c).
 
-(2) The Crown may utilise land transport revenue to fund Police activities or combinations of Police activities up to the amount approved by the responsible Minister under [section 18L](#DLM1471097).
+(2) The Crown may utilise land transport revenue to fund—
+
+- (a) Police activities or combinations of Police activities up to the amount approved by the responsible Minister under [section 18L](#DLM1471097):
+- (b) activities carried out by the Ministry or the Agency that are related to the protection of the land transport revenue base and the maintenance of the integrity of the revenue system (up to the amount approved by the responsible Minister and the Minister of Finance), including—
+  - (i) the management of—
+    - (A) fuel excise duty refunds under [section 41](#DLM227543) of this Act:
+    - (B) road user charges refunds under [sections 30 to 33](../2012/1-road-user-charges-act-2012.md#DLM3394985) of the Road User Charges Act 2012:
+  - (ii) the assessment of unpaid road user charges under [Part 3](../2012/1-road-user-charges-act-2012.md#DLM3395012) of the Road User Charges Act 2012 (including administrative and legal work associated with the independent review of, and appeal against, assessments of unpaid road user charges):
+  - (iii) forecasting of land transport revenue:
+  - (iv) land transport revenue-related strategy and policy activities:
+  - (v) monitoring the performance of the land transport revenue system.
 
 (3) The Crown may, without further appropriation than this subsection, incur expenses or capital expenditure up to an amount equal to the land transport revenue for that financial year less the amounts for the year that are referred to in subsections (1) and (2) for—
 
@@ -492,7 +591,7 @@ This Act binds the Crown.
 
 (5) The amount referred to in subsection (4) is to be calculated in accordance with the following formula:
 
-a – b = c
+a − b = c
 
 where—
 
@@ -505,6 +604,7 @@ where—
 <details><summary>Amendment history</summary>
 
 - Section 9: substituted, on 1 August 2008, by [section 12](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313390) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 9(2): replaced, on 13 June 2013, by [section 8](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662961) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
@@ -523,7 +623,7 @@ where—
 (1) The national land transport fund is the cumulative balance of—
 
 - (a) the inflows specified in subsection (2), less any expenses and capital expenditure and repayment items of the type outlined in subsection (3) that have been accrued at any point in time; and
-- (b) the proceeds of any borrowing undertaken for the purpose of managing cashflow for the national land transport programme by—
+- (b) the proceeds of any borrowing undertaken for the purpose of managing the national land transport programme, including (but not limited to) its cashflow, by—
   - (i) the Agency, in accordance with [section 162](../2004/115-crown-entities-act-2004.md#DLM330567) of the Crown Entities Act 2004; or
   - (ii) the Crown, in accordance with [subpart 1](../1989/44-public-finance-act-1989.md#DLM162729) of Part 6 of the Public Finance Act 1989.
 
@@ -531,6 +631,9 @@ where—
 
 - (a) land transport revenue, less any expenses or capital expenditure incurred under [section 9(1)](#DLM227132):
 - (b) any revenue received by the Agency for the management of Crown land, including leases and licences:
+- (ba) any toll revenue collected in respect of a road tolling scheme if—
+  - (i) the Minister has approved that toll revenue inflow in writing; and
+  - (ii) the activities to be funded by that toll revenue inflow are specified, in accordance with [section 46(3)(g)](#DLM227550), in an Order in Council made under section 46(1)(a):
 - (c) any proceeds from the sale of land held or acquired for the purposes of a State highway or any proposed State highway:
 - (d) any interest earned by the Agency from the investment of cash from the moneys referred to in paragraphs (a) to (c):
 - (e) any other public money provided to meet expenses or capital expenditure, incurred or to be incurred in accordance with an appropriation or other authority by or under an Act in respect of approved activities or combinations of activities of a type described in subsection (3).
@@ -549,14 +652,16 @@ where—
 
 (5) *\[Repealed\]*
 
-(6) The Auckland Council may receive funds from the Agency only in respect of activities or combinations of activities approved under [section 20](#DLM227180) in respect of the preparation (including consultation) and approval of a regional land transport strategy for Auckland.
+(6) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 10: substituted, on 1 August 2008, by [section 14](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313394) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 10(1)(b): amended, on 13 June 2013, by [section 9(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662962) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 10(2)(ba): inserted, on 13 June 2013, by [section 9(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662962) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 10(4): repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 10(5): repealed, on  1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 10(6): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 10(6): repealed, on 13 June 2013, by [section 9(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662962) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
@@ -573,7 +678,7 @@ where—
 - (c) a statement of the financial position of the national land transport fund (including its closing balance):
 - (d) a statement of commitments:
 - (e) a statement of performance for each activity class funded by the national land transport fund for the financial year to which the report relates, unless the Minister has approved the inclusion of the information in the Agency's annual report under [section 150](../2004/115-crown-entities-act-2004.md#DLM330552) of the Crown Entities Act 2004:
-- (f) an explanation of how the funding of activities or combinations of activities under the national land transport programme has contributed to the achievement of any outcomes, objectives or impacts set out in any national land transport strategy or the relevant GPS:
+- (f) an explanation of how the funding of activities or combinations of activities under the national land transport programme has contributed to the achievement of any outcomes, objectives or impacts set out in the relevant GPS on land transport:
 - (g) an explanation of how the national land transport fund has been managed with respect to the closing balance.
 
 (3) The provisions of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) in respect of the preparation, audit, presentation, and publication of a Crown entity’s annual report (including its financial statements) apply, with all necessary modifications, to the annual report required under subsection (1).
@@ -583,14 +688,16 @@ where—
 <details><summary>Amendment history</summary>
 
 - Section 11: substituted, on 1 August 2008, by [section 15](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313398) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 11(2)(f): amended, on 13 June 2013, by [section 10](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662963) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
-### Regional land transport programmes
+### Regional land transport plans
 
 <details><summary>Amendment history</summary>
 
 - Heading: substituted, on 1 August 2008, by [section 16](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313400) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Heading: amended, on 13 June 2013, by [section 11](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662964) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
@@ -598,25 +705,13 @@ where—
 
 #### 12 Overview of regional land transport programmes
 
-(1) A regional land transport programme allows approved organisations and the Agency to recommend funding for land transport activities or combinations of activities from the national land transport fund that will contribute to—
-
-- (a) a region’s outcomes that are identified in the relevant regional land transport strategy; and
-- (b) any outcomes, objectives and impacts identified by the Crown in any national land transport strategy or the relevant GPS.
-
-(2) Regional land transport programmes, which are prepared by regional transport committees (or, in the case of Auckland, Auckland Transport), include—
-
-- (a) proposed activities and combinations of activities for 3 financial years; and
-- (b) an indication of significant activities for the following 3 financial years; and
-- (c) a 10-year financial forecast.
-
-(3) This section is intended by way of explanation only, and if this section is inconsistent with another provision of this Act or any other Act, then the other provision prevails.
-
 <details><summary>Amendment history</summary>
 
-- Section 12: substituted, on 1 August 2008, by [section 16](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313400) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 12(2): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 12: repealed, on 13 June 2013, by [section 12](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662965) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM227158"></a>
 
@@ -632,65 +727,62 @@ where—
 
 <a id="DLM227160"></a>
 
-#### 13 Responsibility for preparing and approving regional land transport programmes
+#### 13 Responsibility for preparing and approving regional land transport plans
 
-(1) Every 3 financial years, each regional council, in the case of every region except Auckland, must—
+(1) Every 6 financial years, each regional council, in the case of every region except Auckland, must—
 
-- (a) ensure that the relevant regional transport committee prepares, on the regional council’s behalf, a regional land transport programme; and
-- (b) approve the regional land transport programme by a date appointed by the Agency.
+- (a) ensure that the relevant regional transport committee prepares, on the regional council’s behalf, a regional land transport plan; and
+- (b) approve the regional land transport plan by a date appointed by the Agency.
 
-(2) Every 3 financial years, Auckland Transport, in the case of Auckland, must—
+(2) Every 6 financial years, Auckland Transport, in the case of Auckland, must—
 
-- (a) prepare an Auckland regional land transport programme; and
-- (b) approve the Auckland regional land transport programme by a date appointed by the Agency.
+- (a) prepare an Auckland regional land transport plan; and
+- (b) approve the Auckland regional land transport plan by a date appointed by the Agency.
 
 (3) *\[Repealed\]*
 
-(4) A regional council or regional transport committee may—
+(4) *\[Repealed\]*
 
-- (a) prepare and approve a regional land transport programme at the same time as it prepares and approves a regional land transport strategy; and
-- (b) use a single consultation process that complies with [sections 18](#DLM227170), [18A](#DLM1471085), and [78](#DLM228011) when preparing its programme and strategy.
-
-(5) A regional council may publish a regional land transport programme and a regional land transport strategy as a single document.
+(5) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 13: substituted, on 1 August 2008, by [section 16](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313400) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 13 heading: amended, on 13 June 2013, by [section 13(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662966) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 13(1): amended, on 13 June 2013, by [section 13(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662966) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 13(1): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 13(1)(a): amended, on 13 June 2013, by [section 13(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662966) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 13(1)(b): amended, on 13 June 2013, by [section 13(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662966) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 13(2): amended, on 13 June 2013, by [section 13(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662966) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 13(2): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 13(2)(a): amended, on 13 June 2013, by [section 13(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662966) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 13(2)(b): amended, on 13 June 2013, by [section 13(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662966) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 13(3): repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 13(4): repealed, on 13 June 2013, by [section 13(4)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662966) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 13(5): repealed, on 13 June 2013, by [section 13(4)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662966) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
 <a id="DLM227162"></a>
 
-#### 14 Core requirements of regional land transport programmes prepared by regional transport committees
+#### 14 Core requirements of regional land transport plans
 
-When a regional transport committee prepares a regional land transport programme on behalf of the relevant regional council, the regional transport committee must—
+Before a regional transport committee submits a regional land transport plan to a regional council or Auckland Transport (as the case may be) for approval, the regional transport committee must—
 
-- (a) be satisfied that the regional land transport programme—
-  - (i) contributes to the aim of achieving an affordable, integrated, safe, responsive, and sustainable land transport system; and
-  - (ii) contributes to each of the following:
-    - (A) assisting economic development:
-    - (B) assisting safety and personal security:
-    - (C) improving access and mobility:
-    - (D) protecting and promoting public health:
-    - (E) ensuring environmental sustainability; and
-  - (iii) is consistent with—
-    - (A) the relevant GPS; and
-    - (B) any relevant regional land transport strategy; and
-- (b) take into account any—
-  - (i) national land transport strategy; and
-  - (ii) national energy efficiency and conservation strategy; and
-  - (iii) relevant national policy statement and any relevant regional policy statements or plans that are for the time being in force under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
-  - (iv) relevant regional public transport plan; and
-  - (v) likely funding from any source.
+- (a) be satisfied that the regional land transport plan—
+  - (i) contributes to the purpose of this Act; and
+  - (ii) is consistent with the GPS on land transport; and
+- (b) have considered—
+  - (i) alternative regional land transport objectives that would contribute to the purpose of this Act; and
+  - (ii) the feasibility and affordability of those alternative objectives; and
+- (c) have taken into account any—
+  - (i) national energy efficiency and conservation strategy; and
+  - (ii) relevant national policy statements and any relevant regional policy statements or plans that are for the time being in force under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
+  - (iii) likely funding from any source.
 
 <details><summary>Amendment history</summary>
 
-- Section 14: substituted, on 1 August 2008, by [section 16](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313400) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 14(b)(iv): substituted, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
-- Section 14(b)(v): added, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
+- Section 14: replaced, on 13 June 2013, by [section 14](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662967) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
@@ -698,86 +790,67 @@ When a regional transport committee prepares a regional land transport programme
 
 #### 15 Core requirements of regional land transport programmes prepared by Auckland Transport
 
-Auckland Transport must, in preparing an Auckland regional land transport programme,—
-
-- (a) be satisfied that the Auckland regional land transport programme—
-  - (i) contributes to the aim of achieving an affordable, integrated, safe, responsive, and sustainable land transport system; and
-  - (ii) contributes to each of the following:
-    - (A) assisting economic development:
-    - (B) assisting safety and personal security:
-    - (C) improving access and mobility:
-    - (D) protecting and promoting public health:
-    - (E) ensuring environmental sustainability; and
-  - (iii) is consistent with the relevant GPS and the Auckland regional land transport strategy; and
-- (b) *\[Repealed\]*
-- (c) take into account any—
-  - (i) national land transport strategy; and
-  - (ii) national energy efficiency and conservation strategy; and
-  - (iii) relevant national policy statement and any relevant regional policy statements or plans that are for the time being in force under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
-  - (iv) relevant regional public transport plan; and
-  - (v) likely funding from any source.
-
 <details><summary>Amendment history</summary>
 
-- Section 15: substituted, on 1 August 2008, by [section 16](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313400) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 15 heading: amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 15: amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 15(a)(iii): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 15(b): repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 15(c)(iv): substituted, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
-- Section 15(c)(v): added, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
+- Section 15: repealed, on 13 June 2013, by [section 15](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662969) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM227168"></a>
 
-#### 16 Form and content of regional land transport programmes (for regions other than Auckland)
+#### 16 Form and content of regional land transport plans
 
-(1) For the purpose of seeking payment from the national land transport fund, a regional land transport programme (for regions other than Auckland) must contain, for the 3 financial years to which the programme relates,—
+(1) A regional land transport plan must set out the region’s land transport objectives, policies, and measures for at least 10 financial years from the start of the regional land transport plan.
 
-- (a) activities or combinations of activities, identified by approved organisations in the region, relating to local road maintenance, local road renewals and local road minor capital works, and existing public transport services; and
-- (b) the following activities or combinations of activities that the regional transport committee decides to include in the regional land transport programme:
-  - (i) activities or combinations of activities proposed by approved organisations in the region, other than those identified under paragraph (a); and
-  - (ii) activities or combinations of activities relating to State highways in the region that are proposed by the Agency; and
-  - (iii) activities or combinations of activities, other than those relating to State highways, that the Agency may propose for the region and that the Agency wishes to see included in the regional land transport programme; and
-- (c) the order of priority, as determined by the regional transport committee, of the activities or combinations of activities that the committee decides to include in the committee's regional land transport programme under paragraph (b); and
-- (d) an assessment of each activity or combination of activities, prepared in accordance with subsection (5) by the organisation that identified or proposed the activity or combination of activities under paragraph (a) or (b), to include—
-  - (i) the objective or objectives to be achieved; and
+(2) A regional land transport plan must include—
+
+- (a) a statement of transport priorities for the region for the 10 financial years from the start of the regional land transport plan; and
+- (b) a financial forecast of anticipated revenue and expenditure on activities for the 10 financial years from the start of the regional land transport plan; and
+- (c) all regionally significant expenditure on land transport activities to be funded from sources other than the national land transport fund during the 6 financial years from the start of the regional land transport plan; and
+- (d) an identification of those activities (if any) that have inter-regional significance.
+
+(3) For the purpose of seeking payment from the national land transport fund, a regional land transport plan must contain, for the first 6 financial years to which the plan relates,—
+
+- (a) for regions other than Auckland, activities proposed by approved organisations in the region relating to local road maintenance, local road renewals, local road minor capital works, and existing public transport services; and
+- (b) in the case of Auckland, activities proposed by Auckland Transport; and
+- (c) the following activities that the regional transport committee decides to include in the regional land transport plan:
+  - (i) activities proposed by approved organisations in the region or, in the case of Auckland, by the Auckland Council, other than those activities specified in paragraphs (a) and (b); and
+  - (ii) activities relating to State highways in the region that are proposed by the Agency; and
+  - (iii) activities, other than those relating to State highways, that the Agency may propose for the region and that the Agency wishes to see included in the regional land transport plan; and
+- (d) the order of priority of the significant activities that a regional transport committee includes in the regional land transport plan under paragraphs (a), (b), and (c); and
+- (e) an assessment of each activity prepared by the organisation that proposes the activity under paragraph (a), (b), or (c) that includes—
+  - (i) the objective or policy to which the activity will contribute; and
   - (ii) an estimate of the total cost and the cost for each year; and
-  - (iii) the expected duration; and
-  - (iv) any proposed sources of funding other than the national land transport fund (including, but not limited to, tolls, regional fuel taxes, funding from approved organisations, and contributions from other parties); and
-  - (v) any other relevant information.
+  - (iii) the expected duration of the activity; and
+  - (iv) any proposed sources of funding other than the national land transport fund (including, but not limited to, tolls, funding from approved organisations, and contributions from other parties); and
+  - (v) any other relevant information; and
+- (f) the measures that will be used to monitor the performance of the activities.
 
-(2) A regional land transport programme must contain assessments by the regional transport committee of—
+(4) An organisation may only propose an activity for inclusion in the regional land transport plan if it or another organisation accepts financial responsibility for the activity.
 
-- (a) how the programme complies with [section 14](#DLM227162); and
-- (b) the relationship of Police activities or combinations of Police activities to the regional land transport programme.
+(5) For the purpose of the inclusion of activities in a national land transport programme,—
 
-(3) A regional land transport programme must also include—
+- (a) a regional land transport plan must be in the form and contain the detail that the Agency may prescribe in writing to regional transport committees; and
+- (b) the assessment under subsection (3)(e) must be in a form and contain the detail required by the regional transport committee, taking account of any prescription made by the Agency under paragraph (a).
 
-- (a) a statement of transport priorities for the region for the 6 financial years from the start of the programme, for which funding will be sought from the national land transport fund; and
-- (b) all significant expenditure on land transport activities to be funded from sources other than the national land transport fund; and
-- (c) a list of each activity or combination of activities that have been approved under [section 20](#DLM227180) but are not yet completed; and
-- (d) an identification of those activities or combinations of activities (if any) that have inter-regional significance; and
-- (e) an explanation of the proposed action if it is proposed that an activity or combination of activities be varied, suspended, or abandoned; and
-- (f) an indication of any nationally or regionally significant activities that are likely to be recommended for inclusion in the national land transport programme over the 3 financial years following the regional land transport programme; and
-- (g) a financial forecast of anticipated revenue and expenditure on activities for the 10 financial years from the start of the regional land transport programme; and
-- (h) a description of how monitoring will be undertaken to assess implementation of the regional land transport programme; and
-- (i) a summary of the consultation carried out in the preparation of the regional land transport programme; and
-- (j) a summary of the policy relating to significance adopted by the regional transport committee under[section 106](#DLM228060); and
-- (k) any other relevant matters.
+(6) A regional land transport plan must also include—
 
-(4) For the purpose of the inclusion of activities or combinations of activities in a national land transport programme, a regional land transport programme must be in the form and contain the detail that the Agency may prescribe in writing to regional transport committees.
+- (a) an assessment of how the plan complies with [section 14](#DLM227162); and
+- (b) an assessment of the relationship of Police activities to the regional land transport plan; and
+- (c) a list of activities that have been approved under [section 20](#DLM227180) but are not yet completed; and
+- (d) an explanation of the proposed action, if it is proposed that an activity be varied, suspended, or abandoned; and
+- (e) a description of how monitoring will be undertaken to assess implementation of the regional land transport plan; and
+- (f) a summary of the consultation carried out in the preparation of the regional land transport plan; and
+- (g) a summary of the policy relating to significance adopted by the regional transport committee under [section 106(2)](#DLM228060); and
+- (h) any other relevant matters.
 
-(5) The assessment under subsection (1)(d) must be in a form and contain the detail required by the regional transport committee, taking account of any prescription made by the Agency under subsection (4).
-
-(6) For the purposes of this section, **existing public transport services** means the level of public transport services in place in the financial year before the commencement of the regional land transport programme, and any minor changes to those services.
+(7) For the purposes of this section, **existing public transport services** means the level of public transport services in place in the financial year before the commencement of the regional land transport plan, and any minor changes to those services.
 
 <details><summary>Amendment history</summary>
 
-- Section 16: substituted, on 1 August 2008, by [section 16](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313400) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 16 heading: amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 16(1): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 16: replaced, on 13 June 2013, by [section 16](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662970) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
@@ -785,102 +858,44 @@ Auckland Transport must, in preparing an Auckland regional land transport progra
 
 #### 17 Form and content of Auckland Transport's regional land transport programmes
 
-(1) Auckland Transport's regional land transport programme must contain, for the 3 financial years to which the programme relates,—
-
-- (a) the following activities and combinations of activities that Auckland Transport decides to include in the programme:
-  - (i) activities or combinations of activities proposed by Auckland Transport or the governing body of the Auckland Council; and
-  - (ii) activities or combinations of activities relating to State highways in the region that are proposed by the Agency; and
-  - (iii) activities or combinations of activities, other than those relating to State highways, that the Agency may propose for Auckland and that it wishes to see included in the programme; and
-- (b) any activities or combinations of activities that are proposed by the governing body of the Auckland Council or any other approved organisation to be—
-  - (i) included in the programme; and
-  - (ii) fully funded from sources other than the national land transport fund; and
-- (c) the order of priority, as determined by Auckland Transport, of the activities or combinations of activities that it decides to include in the programme under paragraph (a); and
-- (d) an assessment of each activity or combination of activities, prepared in accordance with subsection (5) by the organisation that proposed the activity or combination of activities under paragraph (a), which must include—
-  - (i) the objective or objectives to be achieved; and
-  - (ii) an estimate of the total cost and the cost for each year; and
-  - (iii) the expected duration; and
-  - (iv) any proposed sources of funding (including, but not limited to, the national land transport fund, tolls, funding from approved organisations, and contributions from other parties); and
-  - (v) any other relevant information; and
-- (e) an assessment of each activity or combination of activities, prepared in accordance with subsection (6) by the approved organisation that proposed the activity or combination of activities under paragraph (b), which must include—
-  - (i) an estimate of the total cost and the cost for each year; and
-  - (ii) the expected duration.
-
-(2) The programme must contain assessments by Auckland Transport of—
-
-- (a) how the programme complies with [section 15](#DLM227164); and
-- (b) the relationship of Police activities or combinations of Police activities to the programme.
-
-(3) The programme must also include—
-
-- (a) a statement of transport priorities for the region for the 6 financial years from the start of the programme; and
-- (b) a list of each activity or combination of activities that have been started but are not yet completed; and
-- (c) an identification of those activities or combinations of activities (if any) that have inter-regional significance; and
-- (d) an explanation of the proposed action if it is proposed that an activity or combination of activities be varied, suspended, or abandoned; and
-- (e) an indication of any nationally or regionally significant activities that are likely to be recommended for inclusion in the national land transport programme over the 3 financial years following the programme; and
-- (f) a financial forecast of revenue and expenditure on activities for the 10 financial years from the start of the programme; and
-- (g) a description of how monitoring will be undertaken to assess implementation of the programme; and
-- (h) a summary of the consultation carried out in the preparation of the programme; and
-- (i) a summary of the policy relating to significance adopted by Auckland Transport under [section 106(2)](#DLM228060); and
-- (j) any other relevant matters.
-
-(4) To include activities or combinations of activities in a national land transport programme, the programme must be in the form and contain the detail that the Agency prescribes in writing to Auckland Transport.
-
-(5) The assessment under subsection (1)(d) must be in a form and contain the detail required by Auckland Transport, taking account of any prescription made by the Agency under subsection (4).
-
-(6) The assessment under subsection (1)(e) must be in a form and contain the detail required by Auckland Transport.
-
 <details><summary>Amendment history</summary>
 
-- Section 17: substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 17: repealed, on 13 June 2013, by [section 17](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662973) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM227170"></a>
 
 #### 18 Consultation requirements
 
-(1) When preparing a regional land transport programme, a regional transport committee or Auckland Transport (as the case may require) must consult—
+(1) When preparing a regional land transport plan, a regional transport committee—
 
-- (a) every affected regional council; and
-- (ab) the Auckland Council, if affected; and
-- (b) every affected territorial authority; and
-- (c) every affected approved public organisation; and
-- (d) the Agency; and
-- (e) the Commissioner; and
-- (f) affected district health boards; and
-- (g) the Accident Compensation Corporation; and
-- (h) the New Zealand Historic Places Trust; and
-- (i) the New Zealand Railways Corporation; and
-- (j) representative groups of land transport users and providers (including representative groups of coastal shipping users and providers); and
-- (k) affected communities; and
-- (l) Māori of the region; and
-- (m) the public in the region.
+- (a) must consult in accordance with the consultation principles specified in [section 82](../2002/84-local-government-act-2002.md#DLM172327) of the Local Government Act 2002; and
+- (b) may use the special consultative procedure specified in [section 83](../2002/84-local-government-act-2002.md#DLM172328) of the Local Government Act 2002.
 
 (2) If consulting the Auckland Council, a regional land transport committee or Auckland Transport must consult both the governing body and each affected local board of the Council.
 
 <details><summary>Amendment history</summary>
 
 - Section 18: substituted, on 1 August 2008, by [section 16](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313400) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 18(1): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 18(1)(ab): inserted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 18(1): replaced, on 13 June 2013, by [section 18](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662974) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 18(2): added, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
 
 <a id="DLM1471085"></a>
 
-#### 18A Consultation principles
+#### 18A Combining consultation processes
 
-(1) In carrying out the consultation required under [section 18](#DLM227170), a regional transport committee or Auckland Transport (as the case may require) must—
+(1) *\[Repealed\]*
 
-- (a) act in accordance with the consultation principles set out in [section 82](../2002/84-local-government-act-2002.md#DLM172327) of the Local Government Act 2002; and
-- (b) use the special consultative procedure under [sections 83](../2002/84-local-government-act-2002.md#DLM172328), [87(2)(a)](../2002/84-local-government-act-2002.md#DLM172336), and [89](../2002/84-local-government-act-2002.md#DLM172338) of the Local Government Act 2002.
+(2) A regional transport committee complies with [section 18(1)](#DLM227170) if the required consultation on the regional land transport plan is carried out in conjunction with the relevant regional council's consultation on its long-term plan or its annual plan under the Local Government Act 2002.
 
-(2) A regional transport committee complies with subsection (1) if the required consultation on the regional land transport programme is carried out in conjunction with the relevant regional council's consultation on its long-term plan or its annual plan under the Local Government Act 2002.
+(3) Auckland Transport complies with [section 18(1)](#DLM227170) if the required consultation on the regional land transport plan is carried out in conjunction with the Auckland Council's consultation on its long-term plan or its annual plan under the Local Government Act 2002.
 
-(3) Auckland Transport complies with subsection (1) if the required consultation on the regional land transport programme is carried out in conjunction with the Auckland Council's consultation on its long-term plan or its annual plan under the Local Government Act 2002.
-
-(4) Auckland Transport is not required to consult, under section 18 and this section, any organisation or person referred to in section 18 if the Auckland Council has already consulted the organisation or person—
+(4) Auckland Transport is not required to consult any organisation or person if the Auckland Council has already consulted the organisation or person—
 
 - (a) in the course of preparing the Council's current long-term plan or annual plan; and
 - (b) in accordance with the Local Government Act 2002.
@@ -888,73 +903,109 @@ Auckland Transport must, in preparing an Auckland regional land transport progra
 <details><summary>Amendment history</summary>
 
 - Section 18A: inserted, on 1 August 2008, by [section 16](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313400) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 18A(1): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 18A heading: replaced, on 13 June 2013, by [section 19(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662975) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 18A(1): repealed, on 13 June 2013, by [section 19(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662975) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 18A(2): substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 18A(2): amended, on 13 June 2013, by [section 19(3)(a)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662975) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 18A(2): amended, on 13 June 2013, by [section 19(3)(b)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662975) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 18A(2): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 18A(3): substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 18A(3): amended, on 13 June 2013, by [section 19(4)(a)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662975) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 18A(3): amended, on 13 June 2013, by [section 19(4)(b)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662975) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 18A(3): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 18A(4): added, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 18A(4): amended, on 13 June 2013, by [section 19(5)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662975) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 18A(4)(a): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 
 </details>
 
 <a id="DLM1471086"></a>
 
-#### 18B Process for approving regional land transport programmes prepared by regional transport committees
+#### 18B Process for approving regional land transport plans prepared for regional councils
 
-(1) A regional transport committee that has prepared a regional land transport programme on behalf of a regional council must, after it has consulted under [sections 18](#DLM227170) and [18A](#DLM1471085), lodge the regional land transport programme with the regional council.
+(1) A regional transport committee that has prepared a regional land transport plan on behalf of a regional council must, after it has consulted under [sections 18](#DLM227170) and [18A](#DLM1471085), lodge the regional land transport plan with the regional council.
 
-(2) If a regional transport committee decides not to include in its regional land transport programme an activity or combination of activities proposed by an approved organisation or the Agency, the regional transport committee must, at the same time as it lodges the programme with the regional council under subsection (1), give the approved organisation or the Agency (as the case may require) written advice of the decision and the reasons for the decision.
+(2) If a regional transport committee decides not to include in its regional land transport plan an activity or combination of activities proposed by an approved organisation or the Agency, the regional transport committee must, at the same time as it lodges the plan with the regional council under subsection (1), give the approved organisation or the Agency (as the case may require) written advice of the decision and the reasons for the decision.
 
-(3) The relevant regional council may, after considering a regional land transport programme that has been lodged with it under subsection (1), decide—
+(3) The relevant regional council may, after considering a regional land transport plan that has been lodged with it under subsection (1), decide—
 
-- (a) to approve the regional land transport programme, without modification; or
-- (b) to refer the regional land transport programme back to the regional transport committee with a request that the regional transport committee reconsider 1 or more aspects of the regional land transport programme.
+- (a) to approve the regional land transport plan, without modification; or
+- (b) to refer the regional land transport plan back to the regional transport committee with a request that the regional transport committee reconsider 1 or more aspects of the regional land transport plan.
 
-(4) If a regional council refers a regional land transport programme back to its regional transport committee, the regional transport committee may, after reconsidering the aspects referred back to it by the regional council in its request, forward to the regional council either or both of the following:
+(4) If a regional council refers a regional land transport plan back to its regional transport committee, the regional transport committee may, after reconsidering the aspects referred back to it by the regional council in its request, forward to the regional council either or both of the following:
 
-- (a) an amended regional land transport programme that has been consulted on in accordance with [sections 18](#DLM227170) and [18A](#DLM1471085):
+- (a) an amended regional land transport plan that has been consulted on in accordance with [sections 18](#DLM227170) and [18A](#DLM1471085):
 - (b) any additional information that has been requested by the regional council or that the regional transport committee considers will help the regional council with its decision.
 
-(5) Despite subsection (4)(a), a regional transport committee may forward an amended regional land transport programme to the regional council without consulting in accordance with [sections 18](#DLM227170) and [18A](#DLM1471085) if the amendment or amendments to the regional land transport programme are not significant.
+(5) Despite subsection (4)(a), a regional transport committee may forward an amended regional land transport plan to the regional council without consulting in accordance with [sections 18](#DLM227170) and [18A](#DLM1471085) if the amendment or amendments to the regional land transport plan are not significant.
 
-(6) If a regional council receives an amended regional land transport programme, or a regional land transport programme with additional information, under subsection (4), it must—
+(6) If a regional council receives an amended regional land transport plan, or a regional land transport plan with additional information, under subsection (4), it must—
 
-- (a) approve the programme or amended programme and forward it to the Agency; or
-- (b) forward the programme or amended programme to the Agency stating that it is not approved along with a statement of its reasons.
+- (a) approve the plan or amended plan and forward it to the Agency; or
+- (b) forward the plan or amended plan to the Agency stating that it is not approved along with a statement of its reasons.
 
-(7) If the Agency receives an amended regional land transport programme, or a regional land transport programme with additional information, under subsection (6)(b), the Agency must, when developing the national land transport programme,—
+(7) If the Agency receives an amended regional land transport plan, or a regional land transport plan with additional information, under subsection (6)(b), the Agency must, when developing the national land transport programme,—
 
-- (a) treat the regional land transport programme or amended regional land transport programme as approved; and
+- (a) treat the regional land transport plan or amended regional land transport plan as approved; and
 - (b) consider the regional council's statement of reasons.
 
-(8) [Section 18F](#DLM1471090) applies, with the necessary modifications, to any programme or amended programme and statement of reasons forwarded under subsection (6).
+(8) [Section 18F](#DLM1471090) applies, with the necessary modifications, to any plan or amended plan and statement of reasons forwarded under subsection (6).
 
 <details><summary>Amendment history</summary>
 
 - Section 18B: inserted, on 1 August 2008, by [section 16](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313400) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 18B heading: amended, on 13 June 2013, by [section 20(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662977) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 18B(1): amended, on 13 June 2013, by [section 20(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662977) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 18B(2): amended, on 13 June 2013, by [section 20(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662977) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 18B(3): amended, on 13 June 2013, by [section 20(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662977) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 18B(3)(a): amended, on 13 June 2013, by [section 20(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662977) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 18B(3)(b): amended, on 13 June 2013, by [section 20(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662977) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 18B(4): amended, on 13 June 2013, by [section 20(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662977) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 18B(4)(a): amended, on 13 June 2013, by [section 20(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662977) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 18B(5): amended, on 13 June 2013, by [section 20(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662977) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 18B(6): amended, on 13 June 2013, by [section 20(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662977) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 18B(6)(a): amended, on 13 June 2013, by [section 20(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662977) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 18B(6)(b): amended, on 13 June 2013, by [section 20(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662977) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 18B(7): amended, on 13 June 2013, by [section 20(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662977) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 18B(7)(a): amended, on 13 June 2013, by [section 20(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662977) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 18B(8): amended, on 13 June 2013, by [section 20(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662977) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
 <a id="DLM1471087"></a>
 
-#### 18C Auckland Transport must give Agency reasons for not including in its regional land transport programme activities or combinations of activities proposed by Agency
+#### 18C Reasons for not including activities in Auckland's regional land transport plan
 
-When forwarding its regional land transport programme to the Agency, Auckland Transport must give the Agency written reasons for any decision not to include in its regional land transport programme an activity or combination of activities proposed by the Agency for inclusion in the programme.
+If Auckland Transport decides not to include in its regional land transport plan an activity proposed by the Auckland Council or the Agency, Auckland Transport must, when forwarding its plan to the Agency, give the Auckland Council or the Agency (as the case may require) written advice of the decision and the reasons for the decision.
 
 <details><summary>Amendment history</summary>
 
-- Section 18C: inserted, on 1 August 2008, by [section 16](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313400) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 18C heading: amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 18C: amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 18C: replaced, on 13 June 2013, by [section 21](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662978) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+<a id="DLM5287750"></a>
+
+#### 18CA Review of regional land transport plans
+
+(1) A regional transport committee must complete a review of the regional land transport plan during the 6-month period immediately before the expiry of the third year of the plan.
+
+(2) In carrying out the review, the regional transport committee must have regard to the views of representative groups of land transport users and providers.
+
+<details><summary>Amendment history</summary>
+
+- Section 18CA: inserted, on 13 June 2013, by [section 21](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662978) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
 <a id="DLM1471088"></a>
 
-#### 18D Variation of regional land transport programmes
+#### 18D Variation of regional land transport plans
 
-(1) If good reason exists to do so, a regional transport committee or Auckland Transport may prepare a variation to its regional land transport programme during the 3 years to which it applies.
+(1) A regional transport committee may prepare a variation to its regional land transport plan during the 6 years to which it applies if—
+
+- (a) the variation addresses an issue raised by a review carried out under [section 18CA](#DLM5287750); or
+- (b) good reason exists for making the variation.
 
 (2) A variation may be prepared by a regional transport committee—
 
@@ -963,33 +1014,39 @@ When forwarding its regional land transport programme to the Agency, Auckland Tr
 
 (3) A variation may be prepared by Auckland Transport—
 
-- (a) at the request of the Agency; or
+- (a) at the request of the Agency or the Auckland Council; or
 - (b) on Auckland Transport's own motion.
 
 (4) The regional transport committee or Auckland Transport must consider any variation request promptly.
 
-(5) The provisions of this Act that apply to the preparation of a regional land transport programme apply with the necessary modifications to a variation of a regional land transport programme; however, consultation is not required for any variation that—
+(5) The provisions of this Act that apply to the preparation of a regional land transport plan apply with the necessary modifications to a variation of a regional land transport plan; however, consultation is not required for any variation that—
 
 - (a) is not significant; or
 - (b) arises from the declaration or revocation of a State highway.
 
-(6) [Section 18B](#DLM1471086) applies, with the necessary modifications, to the approval by a regional council or Auckland Transport of a variation of a regional land transport programme.
+(6) [Section 18B](#DLM1471086) applies, with the necessary modifications, to the approval by a regional council of a variation of a regional land transport plan.
 
-(7) The Agency must consider promptly whether to vary the national land transport programme after receiving a varied regional land transport programme forwarded to it by a regional council or Auckland Transport.
+(7) The Agency must consider promptly whether to vary the national land transport programme after receiving a varied regional land transport plan forwarded to it by a regional council or Auckland Transport.
 
-(8) A variation of a regional land transport programme does not create an obligation on the Agency to vary the national land transport programme, but the Agency must give written reasons for any decision not to do so.
+(8) A variation of a regional land transport plan does not create an obligation on the Agency to vary the national land transport programme, but the Agency must give written reasons for any decision not to do so.
 
 (9) This section does not apply if [section 18E](#DLM1471089) applies.
 
 <details><summary>Amendment history</summary>
 
 - Section 18D: inserted, on 1 August 2008, by [section 16](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313400) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 18D(1): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 18D heading: amended, on 13 June 2013, by [section 22(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662981) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 18D(1): replaced, on 13 June 2013, by [section 22(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662981) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 18D(3): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 18D(3)(a): amended, on 13 June 2013, by [section 22(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662981) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 18D(3)(b): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 18D(4): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 18D(6): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 18D(5): amended, on 13 June 2013, by [section 22(4)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662981) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 18D(6): amended, on 13 June 2013, by [section 22(4)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662981) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 18D(6): amended, on 13 June 2013, by [section 22(5)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662981) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 18D(7): amended, on 13 June 2013, by [section 22(6)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662981) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 18D(7): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 18D(8): amended, on 13 June 2013, by [section 22(6)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662981) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
@@ -997,7 +1054,7 @@ When forwarding its regional land transport programme to the Agency, Auckland Tr
 
 #### 18E Changes to certain activities or combinations of activities
 
-(1) This section applies to any activities or combinations of activities that have been identified by an approved organisation under [section 16(1)(a)](#DLM227168) and included in a regional land transport programme.
+(1) This section applies to any activities or combinations of activities that have been identified by an approved organisation under [section 16(3)(a)](#DLM227168) and included in a regional land transport plan.
 
 (2) If an approved organisation has good reason to change any activities or combinations of activities to which this section applies, it may request the Agency to vary the national land transport programme to take account of that change, and must inform the regional transport committee that it has made that request.
 
@@ -1007,31 +1064,35 @@ When forwarding its regional land transport programme to the Agency, Auckland Tr
 
 (5) A request made under this section does not create an obligation to vary the national land transport programme but the Agency must give written reasons for any decision not to do so.
 
-(6) If the Agency approves a variation under subsection (4), the relevant regional land transport programme is to be read as if the approved variation had been included in the approved programme.
+(6) If the Agency approves a variation under subsection (4), the relevant regional land transport plan is to be read as if the approved variation had been included in the approved plan.
 
 (7) This section does not apply to approved organisations in Auckland.
 
 <details><summary>Amendment history</summary>
 
 - Section 18E: inserted, on 1 August 2008, by [section 16](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313400) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 18E(1): amended, on 13 June 2013, by [section 23(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662982) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 18E(1): amended, on 13 June 2013, by [section 23(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662982) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 18E(6): amended, on 13 June 2013, by [section 23(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662982) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 18E(7): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
 
 <a id="DLM1471090"></a>
 
-#### 18F Availability of regional land transport programmes
+#### 18F Availability of regional land transport plans
 
 (1) A regional council or Auckland Transport (as the case may require) must, by a date or dates appointed by the Agency,—
 
-- (a) forward copies of its approved regional land transport programme to—
+- (a) forward copies of its approved regional land transport plan to—
   - (i) the Secretary; and
   - (ii) the Agency; and
   - (iii) the Commissioner; and
   - (iv) approved organisations in the region; and
-- (b) make the approved regional land transport programme publicly available in accordance with [section 108](#DLM228062).
+  - (v) in the case of Auckland, the Auckland Council; and
+- (b) make the approved regional land transport plan publicly available in accordance with [section 108](#DLM228062).
 
-(2) In addition, Auckland Transport must make available information about the current funding arrangements, or proposed funding arrangements, in respect of each activity or combination of activities included in its regional land transport programme—
+(2) In addition, Auckland Transport must make available information about the current funding arrangements, or proposed funding arrangements, in respect of each activity or combination of activities included in its regional land transport plan—
 
 - (a) for inspection by the public, free of charge; and
 - (b) on an Internet site in a format that is readily accessible and, if practicable, that can be used by the visually impaired.
@@ -1039,7 +1100,12 @@ When forwarding its regional land transport programme to the Agency, Auckland Tr
 <details><summary>Amendment history</summary>
 
 - Section 18F: inserted, on 1 August 2008, by [section 16](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313400) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 18F heading: amended, on 13 June 2013, by [section 24(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662983) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 18F(1): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 18F(1)(a): amended, on 13 June 2013, by [section 24(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662983) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 18F(1)(a)(v): inserted, on 13 June 2013, by [section 24(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662983) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 18F(1)(b): amended, on 13 June 2013, by [section 24(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662983) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 18F(2): amended, on 13 June 2013, by [section 24(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662983) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 18F(2): added, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
@@ -1048,17 +1114,19 @@ When forwarding its regional land transport programme to the Agency, Auckland Tr
 
 #### 18G Separate consultation with Māori on particular activities
 
-(1) An approved organisation or the Agency (as the case may require) must do everything reasonably practicable to separately consult Māori affected by any activity proposed by the approved organisation or the Agency that affects or is likely to affect—
+(1) An approved organisation, the Auckland Council, or the Agency (as the case may require) must do everything reasonably practicable to separately consult Māori affected by any activity proposed by the approved organisation, the Auckland Council, or the Agency that affects or is likely to affect—
 
 - (a) Māori land; or
 - (b) land subject to any Māori claims settlement Act; or
 - (c) Māori historical, cultural, or spiritual interests.
 
-(2) The relevant approved organisation or the Agency (as the case may be) must consult the land holding trustee (as defined in [section 7](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM370508) of the Waikato Raupatu Claims Settlement Act 1995) about any proposed activity that affects or is likely to affect land registered in the name of Pootatau Te Wherowhero under [section 19](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM370572) of that Act.
+(2) The relevant approved organisation, the Auckland Council, or the Agency (as the case may be) must consult the land holding trustee (as defined in [section 7](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM370508) of the Waikato Raupatu Claims Settlement Act 1995) about any proposed activity that affects or is likely to affect land registered in the name of Pootatau Te Wherowhero under [section 19](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM370572) of that Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 18G: inserted, on 1 August 2008, by [section 16](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313400) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 18G(1): amended, on 13 June 2013, by [section 25(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662984) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 18G(2): amended, on 13 June 2013, by [section 25(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662984) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
@@ -1109,26 +1177,18 @@ Every 3 financial years the Agency must, by a date appointed by the Minister, pr
 (2) The Agency must, in recommending any Police activities or combinations of Police activities for funding under [section 10(3)(a)](#DLM227138),—
 
 - (a) be satisfied that those Police activities or combinations of Police activities—
-  - (i) contribute to the aim of achieving an affordable, integrated, safe, responsive, and sustainable land transport system; and
-  - (ii) contribute to each of the following:
-    - (A) assisting economic development:
-    - (B) assisting safety and personal security:
-    - (C) improving access and mobility:
-    - (D) protecting and promoting public health:
-    - (E) ensuring environmental sustainability; and
-- (b) give effect to the relevant GPS; and
-- (c) take into account any—
-  - (i) national land transport strategy; and
-  - (ii) regional land transport strategies; and
-  - (iii) national energy efficiency and conservation strategy; and
-  - (iv) relevant national policy statement and any relevant regional policy statements or plans that are for the time being in force under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
-  - (v) regional public transport plans.
+  - (i) contribute to the purpose of this Act; and
+  - (ii) are consistent with the GPS on land transport.
+- (b) *\[Repealed\]*
+- (c) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 18J: inserted, on 1 August 2008, by [section 16](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313400) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 18J(2)(c)(iv): amended, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
-- Section 18J(2)(c)(v): added, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
+- Section 18J(2)(a)(i): replaced, on 13 June 2013, by [section 26(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662985) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 18J(2)(a)(ii): replaced, on 13 June 2013, by [section 26(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662985) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 18J(2)(b): repealed, on 13 June 2013, by [section 26(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662985) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 18J(2)(c): repealed, on 13 June 2013, by [section 26(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662985) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
@@ -1186,22 +1246,13 @@ The Agency must ensure that its recommendations under [section 18I](#DLM1471094)
 
 #### 19 Overview of national land transport programme
 
-(1) The Agency may include activities and combinations of activities from regional land transport programmes, and research, education, training, and other activities that the Agency is responsible for delivering, in the national land transport programme, so that the national land transport programme contributes to—
-
-- (a) the aim of achieving an affordable, integrated, safe, responsive, and sustainable land transport system; and
-- (b) the outcomes, objectives and impacts identified by the Crown in any national land transport strategy or the relevant GPS.
-
-(2) The national land transport programme also lists Police activities and combinations of Police activities that have been approved for funding by the Minister.
-
-(3) The national land transport programme includes approved activities or combinations of activities and those proposed for funding over the following 3 financial years, an assessment of regionally and nationally significant activities for the following 3 financial years, and a financial forecast.
-
-(4) This section is intended by way of explanation only, and if this section is inconsistent with another provision of this Act or any other Act, then the other provision prevails.
-
 <details><summary>Amendment history</summary>
 
-- Section 19: substituted, on 1 August 2008, by [section 17](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313428) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 19: repealed, on 13 June 2013, by [section 27](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662986) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1471450"></a>
 
@@ -1209,17 +1260,20 @@ The Agency must ensure that its recommendations under [section 18I](#DLM1471094)
 
 (1) Every 3 financial years, the Agency must prepare and adopt a national land transport programme for the following 3 financial years.
 
-(2) The Agency must adopt a national land transport programme before the start of the first financial year to which it applies.
+(2) The Agency must adopt a national land transport programme before 1 September of the first financial year to which it applies.
 
-(3) Despite subsection (2), the Agency may, with the written agreement of the Minister, adopt a national land transport programme before 1 September of the first financial year to which it applies.
+(3) *\[Repealed\]*
 
-(4) A national land transport programme adopted under subsection (3) is to be treated as if it were adopted before the start of the financial year to which it applies.
+(4) A national land transport programme adopted under this section is to be treated as if it were adopted before the start of the financial year to which it applies.
 
 (5) Following the adoption of a national land transport programme under this section, the Agency must consider whether to amend its statement of intent, under [section 148](../2004/115-crown-entities-act-2004.md#DLM330549) of the Crown Entities Act 2004, to take into account any relevant particulars of the national land transport programme.
 
 <details><summary>Amendment history</summary>
 
 - Section 19A: inserted, on 1 August 2008, by [section 17](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313428) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 19A(2): amended, on 13 June 2013, by [section 28(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662987) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 19A(3): repealed, on 13 June 2013, by [section 28(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662987) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 19A(4): amended, on 13 June 2013, by [section 28(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662987) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
@@ -1230,27 +1284,28 @@ The Agency must ensure that its recommendations under [section 18I](#DLM1471094)
 The Agency must, in preparing a national land transport programme,—
 
 - (a) ensure that the national land transport programme—
-  - (i) contributes to the aim of achieving an affordable, integrated, safe, responsive, and sustainable land transport system; and
-  - (ii) contributes to each of the following:
-    - (A) assisting economic development:
-    - (B) assisting safety and personal security:
-    - (C) improving access and mobility:
-    - (D) protecting and promoting public health:
-    - (E) ensuring environmental sustainability; and
-  - (iii) gives effect to the relevant GPS; and
+  - (i) contributes to the purpose of this Act; and
+  - (ii) *\[Repealed\]*
+  - (iii) gives effect to the GPS on land transport; and
 - (b) take into account any—
-  - (i) national land transport strategy; and
-  - (ii) regional land transport strategies; and
-  - (iii) regional land transport programmes; and
+  - (i) *\[Repealed\]*
+  - (ii) *\[Repealed\]*
+  - (iii) regional land transport plans; and
   - (iv) national energy efficiency and conservation strategy; and
   - (v) relevant national policy statement and any relevant regional policy statements or plans that are for the time being in force under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
-  - (vi) regional public transport plans.
+  - (vi) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 19B: inserted, on 1 August 2008, by [section 17](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313428) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 19B(a)(i): replaced, on 13 June 2013, by [section 29(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662988) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 19B(a)(ii): repealed, on 13 June 2013, by [section 29(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662988) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 19B(a)(iii): amended, on 13 June 2013, by [section 29(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662988) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 19B(b)(i): repealed, on 13 June 2013, by [section 29(4)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662988) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 19B(b)(ii): repealed, on 13 June 2013, by [section 29(4)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662988) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 19B(b)(iii): amended, on 13 June 2013, by [section 29(5)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662988) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 19B(b)(v): amended, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
-- Section 19B(b)(vi): added, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
+- Section 19B(b)(vi): repealed, on 13 June 2013, by [section 29(4)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662988) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
@@ -1262,11 +1317,11 @@ A national land transport programme must include the following matters:
 
 - (a) an indication of any significant forthcoming national land transport issues known to the Agency; and
 - (b) an assessment as to how the programme complies with [section 19B](#DLM1471451); and
-- (c) a list of the activity classes identified in the relevant GPS to be funded from the national land transport fund, and their proposed level of funding; and
+- (c) a list of the activity classes identified in the GPS on land transport to be funded from the national land transport fund, and their proposed level of funding; and
 - (d) approved activities and combinations of activities; and
 - (e) any Police activities or combinations of Police activities approved under [section 18L](#DLM1471097) to be delivered by the Commissioner; and
 - (f) activities and combinations of activities that the Agency anticipates being funded from the national land transport fund if they are—
-  - (i) included in a regional land transport programme; or
+  - (i) included in a regional land transport plan; or
   - (ii) activities or combinations of activities (other than those relating to State highways) for which the Agency is responsible for delivery or managing delivery; and
 - (g) an indication of any nationally or regionally significant activities that are likely to be considered for funding in the 3 financial years that follow the 3 financial years covered by the national land transport programme; and
 - (h) a statement of the Agency’s anticipated revenue and expenditure in respect of the national land transport programme for 10 financial years from the start of the programme; and
@@ -1275,6 +1330,8 @@ A national land transport programme must include the following matters:
 <details><summary>Amendment history</summary>
 
 - Section 19C: inserted, on 1 August 2008, by [section 17](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313428) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 19C(c): amended, on 13 June 2013, by [section 30(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662989) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 19C(f)(i): amended, on 13 June 2013, by [section 30(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662989) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
@@ -1285,13 +1342,14 @@ A national land transport programme must include the following matters:
 (1) This section applies to the following decisions by the Agency in relation to an activity or combination of activities:
 
 - (a) a decision not to include an activity or a combination of activities in the national land transport programme:
-- (b) a decision to include an activity or a combination of activities in the national land transport programme, but at a different level of priority to that accorded to the activity or combination of activities in the relevant regional land transport programme.
+- (b) a decision to include an activity or a combination of activities in the national land transport programme, but at a different level of priority to that accorded to the activity or combination of activities in the relevant regional land transport plan.
 
 (2) If this section applies, the Agency must give the relevant regional transport committee or Auckland Transport (as the case may require) written advice of the Agency’s decision and its reasons for making that decision.
 
 <details><summary>Amendment history</summary>
 
 - Section 19D: inserted, on 1 August 2008, by [section 17](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313428) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 19D(1)(b): amended, on 13 June 2013, by [section 31](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662990) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 19D(2): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
@@ -1304,13 +1362,14 @@ A national land transport programme must include the following matters:
 
 (2) The provisions of this Act that apply to the preparation of the national land transport programme apply with the necessary modifications to a variation of the national land transport programme.
 
-(3) If a current GPS is amended under [section 90(1)](#DLM228040), the Agency must vary the national land transport programme as soon as practicable to give effect to that amendment.
+(3) If the GPS on land transport is amended under [section 90(1)](#DLM228040), the Agency must vary the national land transport programme as soon as practicable if necessary to give effect to the amendment.
 
 (4) Despite subsection (2), the Agency need not make a varied national land transport programme publicly available under [section 108](#DLM228062) if it is satisfied that the variation is not significant.
 
 <details><summary>Amendment history</summary>
 
 - Section 19E: inserted, on 1 August 2008, by [section 17](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313428) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 19E(3): replaced, on 13 June 2013, by [section 32](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662991) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
@@ -1344,24 +1403,19 @@ The Agency must make a copy of the national land transport programme publicly av
 
 - (a) the activity or combination of activities is included in the national land transport programme or qualifies under subsection (4); and
 - (b) the national land transport programme continues to meet the requirements of [section 19B](#DLM1471451); and
-- (c) the following objectives have been taken into account in respect of the activity or combination of activities:
-  - (i) assisting economic development; and
-  - (ii) assisting safety and personal security; and
-  - (iii) improving access and mobility; and
-  - (iv) protecting and promoting public health; and
-  - (v) ensuring environmental sustainability; and
-- (d) the activity or combination of activities contributes to the Agency’s objective, including its social and environmental responsibility, in an efficient and effective manner; and
+- (c) the activity or combination of activities is—
+  - (i) consistent with the GPS on land transport; and
+  - (ii) efficient and effective; and
+- (d) the activity or combination of activities contributes to the Agency’s objective; and
 - (e) the activity or combination of activities has, to the extent practicable, been assessed against other land transport options and alternatives; and
 - (f) the relevant consultation requirements of this Act have been complied with.
 
-(3) In approving a proposed activity or combination of activities, the Agency must take into account—
+(3) In approving a proposed activity or combination of activities, the Agency must—
 
-- (a) the relevant GPS; and
-- (b) any national land transport strategy; and
-- (c) any relevant regional land transport strategy; and
-- (d) any national energy efficiency and conservation strategy; and
-- (e) any relevant national policy statement and any relevant regional policy statements that are for the time being in force under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
-- (f) any relevant regional public transport plan.
+- (a) take into account—
+  - (i) any national energy efficiency and conservation strategy; and
+  - (ii) any relevant national policy statements and relevant regional policy statements that are for the time being in force under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
+- (b) act in accordance with its operating principles.
 
 (4) Despite subsections (2) and (3), the Agency may approve for payment under subsection (1) any activity or combination of activities that, in the opinion of the Agency,—
 
@@ -1370,17 +1424,20 @@ The Agency must make a copy of the national land transport programme publicly av
 
 (5) When approving an activity or combination of activities as qualifying for payments from the national land transport fund, the Agency must be satisfied that the expenditure on the national land transport programme and any expenses associated with any borrowing undertaken in accordance with [section 10(1)(b)](#DLM227138) in the relevant financial year will not exceed the lesser of—
 
-- (a) the maximum level of expenditure for the national land transport programme outlined in the relevant GPS for that financial year and the actual or anticipated amount of the closing balance of the national land transport fund at the end of the previous financial year; or
+- (a) the maximum level of expenditure for the national land transport programme outlined in the GPS on land transport for that financial year and the actual or anticipated amount of the closing balance of the national land transport fund at the end of the previous financial year; or
 - (b) the sum of—
   - (i) the anticipated inflows to the national land transport fund in that financial year; and
   - (ii) the actual or anticipated amount of the closing balance of the national land transport fund at the end of the previous financial year; and
-  - (iii) the allowable variation for that financial year specified in the relevant GPS.
+  - (iii) the allowable variation for that financial year specified in the GPS on land transport.
 
 <details><summary>Amendment history</summary>
 
 - Section 20: substituted, on 1 August 2008, by [section 18](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313438) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 20(3)(e): amended, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
-- Section 20(3)(f): added, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
+- Section 20(2)(c): replaced, on 13 June 2013, by [section 33(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662992) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 20(2)(d): replaced, on 13 June 2013, by [section 33(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662992) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 20(3): replaced, on 13 June 2013, by [section 33(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662992) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 20(5)(a): amended, on 13 June 2013, by [section 33(4)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662992) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 20(5)(b)(iii): amended, on 13 June 2013, by [section 33(5)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662992) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
@@ -1463,7 +1520,7 @@ The Agency must set the rate of funding assistance from the national land transp
 
 (2) The Agency may, in accordance with this Part, approve an activity relating to a Māori roadway as qualifying for payments to a territorial authority from the national land transport fund as if the roadway were a local road.
 
-(3) The Agency and territorial authorities may receive funding for a Māori roadway if the activity is included in a regional land transport programme.
+(3) The Agency and territorial authorities may receive funding for a Māori roadway if the activity is included in a regional land transport plan.
 
 <details><summary>Amendment history</summary>
 
@@ -1474,6 +1531,7 @@ The Agency must set the rate of funding assistance from the national land transp
 - Section 22(2): amended, on 1 August 2008, by [section 20(4)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313452) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 22(2): amended, on 1 December 2004, by [section 16](../2004/97-land-transport-management-amendment-act-2004.md#DLM321835) of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Section 22(3): substituted, on 1 August 2008, by [section 20(5)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313452) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 22(3): amended, on 13 June 2013, by [section 34](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662993) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
@@ -1586,9 +1644,7 @@ The Agency must set the rate of funding assistance from the national land transp
   - (ii) undertaken by the Agency or an approved organisation using the Agency's or approved organisation’s own staff and assets; or
 - (d) made under the land transport disbursement account of an approved organisation if the payment is made to the land transport disbursement account of another approved organisation to enable that other organisation to exercise delegated functions and powers under this Act of that first-mentioned approved organisation; or
 - (da) made from Auckland Transport's land transport disbursement account if the payment is made to the Auckland Council's land transport disbursement account; or
-- (e) made in respect of any registered service of any public transport operator in relation to any 12-month period that follows—
-  - (i) the withdrawal or proposed withdrawal of that operator from the provision of the service; or
-  - (ii) the withdrawal of any other operator from the provision of the same or a similar service; or
+- (e) made in respect of any public transport service identified as integral to a public transport network in relation to any 12-month period that follows the withdrawal or proposed withdrawal of the operator from the provision of the service; or
 - (f) made in respect of any expenditure that is necessary in the urgent interests of public safety; or
 - (g) made in respect of any expenditure that is necessary for the immediate or temporary repair of damage caused by a sudden and unexpected event.
 
@@ -1605,7 +1661,7 @@ The Agency must set the rate of funding assistance from the national land transp
 - Section 26(c)(i): amended, on 1 December 2004, by [section 16](../2004/97-land-transport-management-amendment-act-2004.md#DLM321835) of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Section 26(c)(ii): substituted, on 1 August 2008, by [section 24(5)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313460) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 26(da): substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 26(e): amended, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
+- Section 26(e): replaced, on 13 June 2013, by [section 35](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662994) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
@@ -1737,14 +1793,17 @@ If the Agency grants itself an exemption under [section 26(a)](#DLM227502) or ap
 
 <a id="DLM227525"></a>
 
-#### 35 Needs of transport disadvantaged must be considered
+#### 35 Needs of transport-disadvantaged must be considered
 
-In preparing any programme under this Part, the Agency, the Commissioner, the Secretary, every local authority, Auckland Transport, and every approved public organisation must consider the needs of persons who are transport disadvantaged.
+In preparing any programme or plan under this Part, the Agency, the Commissioner, the Secretary, every local authority, Auckland Transport, and every approved public organisation must consider the needs of persons who are transport-disadvantaged.
 
 [1989 No 75](../1989/75-transit-new-zealand-act-1989.md#DLM173368) [s 42K](../1989/75-transit-new-zealand-act-1989.md#DLM175215)
 
 <details><summary>Amendment history</summary>
 
+- Section 35 heading: amended, on 13 June 2013, by [section 36(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662995) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 35: amended, on 13 June 2013, by [section 36(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662995) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 35: amended, on 13 June 2013, by [section 36(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662995) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 35: amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 35: amended, on 1 August 2008, by [section 28(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313462) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 35: amended, on 1 December 2004, by [section 16](../2004/97-land-transport-management-amendment-act-2004.md#DLM321835) of the Land Transport Management Amendment Act 2004 (2004 No 97).
@@ -1864,16 +1923,13 @@ In preparing any programme under this Part, the Agency, the Commissioner, the Se
 
 #### 38A Good reasons for refusing to supply requested information
 
-(1) The Agency may refuse a request for information under [section 78(4)](#DLM228011) or [83(2)](#DLM228023) or [clause 10(2)](#DLM1474996) of Schedule 7 only if the information may, in the Agency's opinion, be withheld under [section 6](../1982/156-official-information-act-1982.md#DLM65366) or [section 9(2)(a)](../1982/156-official-information-act-1982.md#DLM65371), (b), (ba), (h), (i), or (j) of the Official Information Act 1982.
-
-(2) Subsection (1) applies only if the Agency is satisfied that the reason for the refusal is not outweighed by the regional transport committee's or Auckland Transport's need to have the information in order to discharge its functions.
-
 <details><summary>Amendment history</summary>
 
-- Section 38A: inserted, on 1 August 2008, by [section 32](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313466) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 38A(2): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 38A: repealed, on 13 June 2013, by [section 37](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662996) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 ### Infrastructure Auckland
 
@@ -1901,9 +1957,13 @@ In preparing any programme under this Part, the Agency, the Commissioner, the Se
 
 #### 40 Apportionment of excise duty and excise-equivalent duty
 
-Of the excise duty and excise-equivalent duty paid into the Crown Bank Account, after deducting any relevant refunds or drawbacks of duties under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), there must be paid to the national land transport fund the amounts prescribed for the purpose by regulations made under [section 45](#DLM227547).
+<details><summary>Amendment history</summary>
 
-[1989 No 75](../1989/75-transit-new-zealand-act-1989.md#DLM173368) [s 100](../1989/75-transit-new-zealand-act-1989.md#DLM175487)
+- Section 40: repealed, on 13 June 2013, by [section 38](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662997) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM227543"></a>
 
@@ -1976,7 +2036,13 @@ The Governor-General may, from time to time, by Order in Council, make regulatio
 
 <a id="DLM227548"></a>
 
-### Subpart 2 Road tolling schemes and concession agreements
+### Subpart 2 Road tolling schemes
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2 heading: amended, on 13 June 2013, by [section 39](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662998) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
 
 ### Road tolling schemes
 
@@ -2007,7 +2073,7 @@ The Governor-General may, from time to time, by Order in Council, make regulatio
 - (d) state how the tolls are to be collected:
 - (e) specify any information that the toll operator or the public road controlling authority is required to provide to the Minister or any other specified person or organisation:
 - (f) authorise the enforcement authority to have access to law enforcement information held by a holder agency under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), and set out terms and conditions governing that access:
-- (g) require the public road controlling authority to prepare a demand management plan in accordance with the order:
+- (g) specify, in relation to a new road, the purposes under subsection (1) for which toll revenue inflow may be used (including reimbursement of the costs related to the new road):
 - (h) specify civil penalties for breach of conditions referred to in subsection (2)(b)(ii), and establish a procedure for resolving disputes about the application of those penalties:
 - (i) require notice of the Minister's confirmation of the matters referred to in subsection (2)(c) to be published in the manner set out in the order.
 
@@ -2016,6 +2082,12 @@ The Governor-General may, from time to time, by Order in Council, make regulatio
 (5) Before recommending that an order made under subsection (1) be amended or revoked, the Minister must consult the relevant public road controlling authority about his or her proposal.
 
 (6) This section does not limit any other Act that provides for tolls to be levied or collected in respect of any road.
+
+<details><summary>Amendment history</summary>
+
+- Section 46(3)(g): replaced, on 13 June 2013, by [section 40](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662999) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
 
 <a id="DLM227551"></a>
 
@@ -2037,45 +2109,30 @@ The Governor-General may, from time to time, by Order in Council, make regulatio
 
 #### 48 Procedure for recommending making of order under section 46
 
-(1) The Minister must not recommend the making of an Order in Council under [section 46(1)](#DLM227550) unless—
+(1) The Minister must not recommend the making of an Order in Council under [section 46(1)](#DLM227550) unless he or she is satisfied—
 
-- (a) he or she is satisfied that the activity contributes to the purpose of this Act; and
-- (b) he or she has taken into account how the activity—
-  - (i) assists economic development; and
-  - (ii) assists safety and personal security; and
-  - (iii) improves access and mobility; and
-  - (iv) protects and promotes public health; and
-  - (v) ensures environmental sustainability; and
-- (c) he or she has taken into account—
-  - (i) any current national land transport strategy, relevant regional land transport strategies, relevant regional public transport plans, any relevant GPS, and National Energy Efficiency and Conservation Strategy; and
-  - (ii) the availability of alternative land transport options and the impact of the activity on those options; and
-  - (iii) the land transport options and alternatives that have been considered by the public road controlling authority; and
-  - (iv) whether the activity is consistent with current priorities for land transport expenditure; and
-  - (v) the outcome of consultation undertaken by the public road controlling authority; and
-- (d) either—
-  - (i) the activity is included in the current national land transport programme; or
-  - (ii) the Minister is satisfied that there is a high degree of support from affected communities; and
-- (e) he or she is satisfied that—
-  - (i) the requirement in subsection (2) (if applicable) is met; and
-  - (ii) there is available to road users a feasible, untolled, alternative route.
+- (a) that the relevant public road controlling authority or authorities have carried out adequate consultation on the proposed tolling scheme; and
+- (b) with the level of community support for the proposed tolling scheme in the relevant region or regions; and
+- (c) that the requirement in subsection (2) (if applicable) is met; and
+- (d) that a feasible, untolled, alternative route is available to road users; and
+- (e) that the proposed tolling scheme is efficient and effective.
 
 (2) The Minister, must not recommend that an existing road or part of it be tolled unless he or she is satisfied that the existing road or part is located near, and is physically or operationally integral to, the new road in respect of which the tolling revenue will be applied.
 
-(3) If the Agency has assessed an activity against any criterion in subsection (1) in the course of performing its functions and duties under [section 19](#DLM227174) or [section 20](#DLM227180), the Minister is entitled to rely on that assessment and need not separately assess the activity against that criterion for the purpose of this section.
+(3) *\[Repealed\]*
 
 (4) The Minister may, at his or her discretion,—
 
 - (a) recommend or decline to recommend the making of an order under [section 46(1)](#DLM227550):
 - (b) after consulting the public road controlling authority about his or her proposal, recommend the making of an order under [section 46(1)](#DLM227550) that contains provisions different from those requested by the public road controlling authority.
 
-(5) The application of subsection (1)(d)(i) is subject to [section 109](#DLM228063).
+(5) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Section 48(1)(c)(i): amended, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
-- Section 48(1)(c)(i): amended, on 1 August 2008, by [section 36(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313473) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 48(3): amended, on 1 August 2008, by [section 36(2)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313473) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 48(3): amended, on 1 December 2004, by [section 16](../2004/97-land-transport-management-amendment-act-2004.md#DLM321835) of the Land Transport Management Amendment Act 2004 (2004 No 97).
+- Section 48(1): replaced, on 13 June 2013, by [section 41(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663300) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 48(3): repealed, on 13 June 2013, by [section 41(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663300) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 48(5): repealed, on 13 June 2013, by [section 41(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663300) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
@@ -2083,16 +2140,13 @@ The Governor-General may, from time to time, by Order in Council, make regulatio
 
 #### 49 Consultation requirements
 
-(1) A public road controlling authority that seeks funding by way of a road tolling scheme must consult in accordance with [sections 15 to 18](#DLM227164) as if the public road controlling authority were seeking funding from the Agency, and those sections apply with the necessary modifications.
-
-(2) However, a public road controlling authority need not consult any person or organisation referred to in those sections about any matter if it has already consulted them about the matter in the course of carrying out consultation under any provision of this Act, other than this section, or under or for the purposes of any other Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 49(1): amended, on 1 August 2008, by [section 37](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313474) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 49(1): amended, on 1 December 2004, by [section 16](../2004/97-land-transport-management-amendment-act-2004.md#DLM321835) of the Land Transport Management Amendment Act 2004 (2004 No 97).
+- Section 49: repealed, on 13 June 2013, by [section 43](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663304) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM227556"></a>
 
@@ -2110,6 +2164,21 @@ Linked to s 6 of the Privacy Act, which contains Info. Privacy Principles (SH)
 
 (5) The toll operator and enforcement authority must each outline their privacy policies in a document and make the document available for inspection by the public free of charge during usual working hours or for purchase at a reasonable price.
 
+(6) Personal information to which this section applies may be retained only for as long as is reasonably necessary to—
+
+- (a) collect the tolls that relate to that personal information:
+- (b) enforce the provisions of this Act in relation to unpaid tolls that relate to that personal information:
+- (c) comply with any information retention requirements specified in any other enactment that relate to that personal information.
+
+(7) For the purposes of this section, **personal information** includes any tolling information linked to registration plates.
+
+<details><summary>Amendment history</summary>
+
+- Section 50(6): inserted, on 13 June 2013, by [section 44](../2013/35-land-transport-management-amendment-act-2013.md#DLM5051109) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 50(7): inserted, on 13 June 2013, by [section 44](../2013/35-land-transport-management-amendment-act-2013.md#DLM5051109) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
 <a id="DLM227557"></a>
 
 #### 51 Payment of tolls
@@ -2118,9 +2187,15 @@ Linked to s 6 of the Privacy Act, which contains Info. Privacy Principles (SH)
 
 (2) A toll must be paid by a method required by the toll operator, and the toll operator may offer alternative methods of payment.
 
-(3) At least 1 of the methods of payment must be a method that does not record personal information in relation to the person paying the toll.
+(3) *\[Repealed\]*
 
 (4) The toll operator may impose reasonable charges in connection with the administration of any method of payment.
+
+<details><summary>Amendment history</summary>
+
+- Section 51(3): repealed, on 13 June 2013, by [section 45](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663305) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
 
 <a id="DLM227558"></a>
 
@@ -2135,20 +2210,38 @@ Linked to s 6 of the Privacy Act, which contains Info. Privacy Principles (SH)
 - (a) the name and address of the driver of the vehicle or any other particulars within the knowledge of the registered person that may lead to the identification of the person who was in charge or control of the vehicle at the relevant time; or
 - (b) a statement that the vehicle was a stolen vehicle at the relevant time.
 
+(3A) Notice under subsection (3) may be given by—
+
+- (a) ordinary post delivered to the street address of the registered person's usual or last known place of business or residence:
+- (b) electronic means of communication delivered to the registered person's electronic address if the toll operator complies with the [Electronic Transactions Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md).
+
+(3B) Unless the registered person proves that the registered person did not (through no fault of the registered person) receive the notice given under subsection (3), a notice delivered by—
+
+- (a) ordinary post is to be treated as having been delivered 5 working days after the date on which it was posted:
+- (b) electronic means of communication is to be treated as having been delivered on the day after the date on which it was delivered to the person's electronic address.
+
 (4) Tolls (and the associated enforcement costs) are recoverable in a court of competent jurisdiction as a debt due to the toll operator.
 
 (5) Tolls are not payable in respect of any motor vehicle that—
 
-- (a) is a Police vehicle; or
-- (b) is a fire engine; or
-- (c) is an ambulance; or
-- (d) is exempt by virtue of an Order in Council made under [section 46(1)](#DLM227550).
+- (a) is an emergency vehicle; or
+- (b) is exempt by virtue of an Order in Council made under [section 46(1)](#DLM227550).
+
+(6) For the purposes of subsection (5), **emergency vehicle** means a vehicle that is used for attendance at emergencies and operated—
+
+- (a) as a Police vehicle:
+- (b) as an ambulance service vehicle:
+- (c) as a fire service vehicle.
 
 <details><summary>Amendment history</summary>
 
 - Section 52(2): amended, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 52(3): amended, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 52(3)(a): amended, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 52(3A): inserted, on 13 June 2013, by [section 46(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663306) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 52(3B): inserted, on 13 June 2013, by [section 46(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663306) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 52(5): replaced, on 13 June 2013, by [section 46(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663306) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 52(6): inserted, on 13 June 2013, by [section 46(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663306) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
@@ -2172,7 +2265,7 @@ A toll operator may deny a motor vehicle physical access to its toll road, or pa
 
 #### 54 Offences and penalties
 
-(1) A person commits an offence if the person, without reasonable excuse, refuses or fails to pay a toll payable by that person.
+(1) A person commits an offence if the person, without reasonable excuse, fails to pay a toll payable by that person.
 
 (2) An offence against subsection (1) is a moving vehicle offence under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612).
 
@@ -2182,6 +2275,12 @@ A toll operator may deny a motor vehicle physical access to its toll road, or pa
 
 (5) Subsection (3) does not limit [section 111](../1961/43-crimes-act-1961.md#DLM328799) of the Crimes Act 1961.
 
+<details><summary>Amendment history</summary>
+
+- Section 54(1): amended, on 13 June 2013, by [section 47](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663308) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
 <a id="DLM227561"></a>
 
 #### 55 Application of Fair Trading Act 1986
@@ -2190,145 +2289,105 @@ A toll operator may deny a motor vehicle physical access to its toll road, or pa
 
 (2) For the purposes of the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438), a toll operator is supplying services to those by whom the tolls are payable and is accordingly in trade.
 
-### Concession agreements for roads
+### Delegation
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 13 June 2013, by [section 48](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663309) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
 
 <a id="DLM227563"></a>
 
 #### 56 Concession agreements
 
-(1) An activity described in the definition of concession agreement in [section 5](#DLM226238) must not be undertaken by a public road controlling authority except under a concession agreement.
+<details><summary>Amendment history</summary>
 
-(2) Before entering into a concession agreement, a public road controlling authority must—
+- Section 56: repealed, on 13 June 2013, by [section 49](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663311) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
-- (a) obtain the Minister's prior written approval in principle; and
-- (b) satisfy the Minister that the conditions referred to in subsection (3)(b)(i) that are attached to that approval have been met.
+</details>
 
-(3) In granting an approval in principle under subsection (2), the Minister—
-
-- (a) must set conditions that protect public access to the associated new road:
-- (b) may make the approval subject to any other conditions the Minister thinks fit, including (without limitation) conditions that—
-  - (i) must be met before the public road controlling authority may enter into a concession agreement:
-  - (ii) relate to the apportionment of risk as between the parties:
-  - (iii) relate to the responsibilities of the parties:
-  - (iv) relate to the rights of the parties:
-- (c) may specify civil penalties for breach of the conditions referred to in paragraph (b), and establish a procedure for resolving disputes about the application of those penalties.
-
-(4) Conditions imposed under subsection (3) form part of the relevant concession agreement.
-
-(5) The term of a concession agreement must not exceed 35 years from the date on which the associated new road is opened to the public, except that the Minister may, before the expiry of the agreement, approve an extension of the agreement once only by up to 10 years if he or she is satisfied that—
-
-- (a) there are exceptional circumstances justifying the extension; and
-- (b) the extension is justified in terms of the criteria set out in [section 58(1)(a) and (b)](#DLM227565); and
-- (c) the concession agreement has been in effect for at least two-thirds of its term.
-
-(6) A concession agreement must not include any provision that provides a disincentive for a person to pursue other sustainable transport options (for example, public transport or the implementation of demand management strategies).
-
-(7) In performing functions, exercising rights or powers, or providing services under a concession agreement, a concessionaire must act in accordance with the agreement and this Part.
-
-(8) This section does not empower any person to levy a toll.
+*\[Repealed\]*
 
 <a id="DLM227564"></a>
 
 #### 57 When concession agreement may be entered into
 
-A public road controlling authority that has an approval in principle to enter into a concession agreement may enter into a concession agreement if the Minister has notified the public road controlling authority that he or she is satisfied that it has met the relevant conditions attached to the approval under [section 56(3)(b)(i)](#DLM227563).
+<details><summary>Amendment history</summary>
+
+- Section 57: repealed, on 13 June 2013, by [section 49](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663311) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM227565"></a>
 
 #### 58 Approval process and relationship to national land transport programme
 
-(1) In considering whether to grant an approval under [section 56](#DLM227563), the Minister must—
-
-- (a) be satisfied that the activity contributes to the purpose of this Act; and
-- (b) take into account how the activity—
-  - (i) assists economic development; and
-  - (ii) assists safety and personal security; and
-  - (iii) improves access and mobility; and
-  - (iv) protects and promotes public health; and
-  - (v) ensures environmental sustainability; and
-- (c) take into account any current national land transport strategy, relevant regional land transport strategy, relevant regional public transport plan, any relevant GPS, and National Energy Efficiency and Conservation Strategy; and
-- (d) take into account the availability of alternative land transport options and the impact of the activity on those options; and
-- (e) take into account the land transport options and alternatives that have been considered by the public road controlling authority; and
-- (f) take into account whether the activity is consistent with current priorities for land transport expenditure; and
-- (g) take into account the outcome of consultation undertaken by the public road controlling authority.
-
-(2) The Minister must not approve a public road controlling authority entering into a concession agreement in respect of an activity unless—
-
-- (a) either—
-  - (i) the activity is included in the current national land transport programme; or
-  - (ii) the Minister is satisfied that the activity has a high degree of support from affected communities; and
-- (b) the land and road comprised in the agreement will be owned by a road controlling authority during the term of the agreement.
-
-(3) The fact that an approval has been granted under [section 56](#DLM227563) in respect of an activity does not of itself make the activity an approved activity.
-
-(4) If the Agency has assessed an activity against any criterion in subsection (1) in the course of performing its functions and duties under [section 19](#DLM227174) or [section 20](#DLM227180), the Minister is entitled to rely on that assessment and need not separately assess the activity against that criterion for the purpose of this section.
-
-(5) The application of subsection (2)(a)(i) is subject to [section 109](#DLM228063).
-
 <details><summary>Amendment history</summary>
 
-- Section 58(1)(c): amended, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
-- Section 58(1)(c): amended, on 1 August 2008, by [section 38(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313475) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 58(4): amended, on 1 August 2008, by [section 38(2)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313475) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 58(4): amended, on 1 December 2004, by [section 16](../2004/97-land-transport-management-amendment-act-2004.md#DLM321835) of the Land Transport Management Amendment Act 2004 (2004 No 97).
+- Section 58: repealed, on 13 June 2013, by [section 49](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663311) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM227567"></a>
 
 #### 59 Consultation requirements
 
-(1) A public road controlling authority that seeks funding by way of a concession agreement must consult in accordance with [sections 15 to 18](#DLM227164) as if the public road controlling authority were seeking funding from the Agency, and those sections apply with the necessary modifications.
-
-(2) However, a public road controlling authority need not consult any person or organisation referred to in those sections about any matter if it has already consulted them about the matter in the course of carrying out consultation under any provision of this Act, other than this section, or under or for the purposes of any other Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 59(1): amended, on 1 August 2008, by [section 39](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313476) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 59(1): amended, on 1 December 2004, by [section 16](../2004/97-land-transport-management-amendment-act-2004.md#DLM321835) of the Land Transport Management Amendment Act 2004 (2004 No 97).
+- Section 59: repealed, on 13 June 2013, by [section 49](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663311) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM227569"></a>
 
 #### 60 Terms of concession agreements
 
-(1) A concession agreement may include any terms and conditions agreed by the parties that are not inconsistent with—
-
-- (a) the terms and conditions of the Minister's approval under [section 56](#DLM227563); or
-- (b) the provisions of, or requirements under, this Act or any other enactment.
-
-(2) In addition, a concession agreement must include the functions, duties, and powers under [Part 21](../1974/66-local-government-act-1974.md#DLM420324) of the Local Government Act 1974 or [Part 4](../1989/75-transit-new-zealand-act-1989.md#DLM175231) of the Government Roading Powers Act 1989 that are delegated under [section 61](#DLM227570).
-
 <details><summary>Amendment history</summary>
 
-- Section 60(2): amended, on 1 August 2008, by [section 40](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313477) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 60: repealed, on 13 June 2013, by [section 49](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663311) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM227570"></a>
 
-#### 61 Delegation of roading functions and powers to concessionaires
+#### 61 Delegation of roading functions and powers
 
-(1) A road controlling authority may, with the prior approval of the Minister, delegate in writing to a concessionaire all or any of its functions and powers under—
+(1) For the purpose of enabling another person to construct or operate a new road, a road controlling authority may, with the prior approval of the Minister, delegate in writing to that person all or any of its functions and powers under—
 
 - (a) [Part 21](../1974/66-local-government-act-1974.md#DLM420324) of the Local Government Act 1974; or
-- (b) [Part 4](../1989/75-transit-new-zealand-act-1989.md#DLM175231) of the Government Roading Powers Act 1989, other than the power under [section 61(3)](#DLM227570) to make bylaws or the power under [section 62](#DLM227571) to delegate.
+- (b) [Part 4](../1989/75-transit-new-zealand-act-1989.md#DLM175231) of the Government Roading Powers Act 1989, other than the power under [section 61(3)](../1989/75-transit-new-zealand-act-1989.md#DLM175419) of that Act to make bylaws or the power under [section 62](../1989/75-transit-new-zealand-act-1989.md#DLM175425) of that Act to delegate.
 
-(2) While functions or powers of a road controlling authority are delegated to a concessionaire under subsection [(1)](#DLM227570),—
+(2) While functions or powers of a road controlling authority are delegated to another person under subsection (1),—
 
-- (a) the concessionaire must perform or exercise the delegated functions, duties, or powers in its own name and is liable accordingly; and
-- (b) neither the road controlling authority nor the Crown is answerable for any act or default of the concessionaire in the performance or exercise of any functions, duties, or powers so delegated; and
+- (a) the person must perform or exercise the delegated functions, duties, or powers in its own name and is liable accordingly; and
+- (b) neither the road controlling authority nor the Crown is answerable for any act or default of the person in the performance or exercise of any functions, duties, or powers so delegated; and
 - (c) the road controlling authority may not perform or exercise any of the functions, duties, or powers so delegated without first revoking that delegation.
 
-(3) A concessionaire to whom any functions or powers are delegated under subsection (1) may, with the prior approval in writing of the Minister and the road controlling authority, delegate to any other person such of those functions or powers as are so approved.
+(3) A person to whom any functions or powers are delegated under subsection (1) may, with the prior approval in writing of the Minister and the road controlling authority, delegate to any other person such of those functions or powers as are so approved.
 
 (4) *\[Repealed\]*
 
+(5) For the purposes of this section, **person** includes (but is not limited to) any private sector person that has entered into a written agreement with a road controlling authority to construct or operate a new road.
+
 <details><summary>Amendment history</summary>
 
-- Section 61(1)(b): amended, on 1 August 2008, by [section 41(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313478) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 61 heading: amended, on 13 June 2013, by [section 50(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663312) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 61(1): replaced, on 13 June 2013, by [section 50(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663312) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 61(2): amended, on 13 June 2013, by [section 50(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663312) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 61(2)(a): amended, on 13 June 2013, by [section 50(4)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663312) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 61(2)(b): amended, on 13 June 2013, by [section 50(5)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663312) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 61(3): amended, on 13 June 2013, by [section 50(6)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663312) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 61(4): repealed, on 1 August 2008, by [section 41(2)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313478) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 61(5): inserted, on 13 June 2013, by [section 50(7)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663312) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
@@ -2345,7 +2404,7 @@ A public road controlling authority that has an approval in principle to enter i
 - (a) to a specified person or to persons of a specified class; or
 - (b) to the holder or holders for the time being of a specified office or specified class of office.
 
-(4) A delegation must be given for a specified period but in any event is revocable on the terms and conditions agreed in the relevant concession agreement.
+(4) A delegation must be given for a specified period but in any event is revocable at any time.
 
 (5) Until it is revoked or it expires, a delegation continues in force according to its tenor, despite the fact that the person by whom it was made may cease to hold office, and continues to have effect as if it were made by the person for the time being holding that office.
 
@@ -2353,28 +2412,34 @@ A public road controlling authority that has an approval in principle to enter i
 
 (7) A person purporting to act under a delegation is, in the absence of proof to the contrary, presumed to be acting in accordance with the terms of the delegation.
 
+<details><summary>Amendment history</summary>
+
+- Section 62(4): amended, on 13 June 2013, by [section 51](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663315) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
 <a id="DLM227572"></a>
 
 #### 63 Leasing
 
-(1) A road controlling authority may, for the purpose of enabling a concessionaire to discharge any responsibilities under a concession agreement or this Part, grant a lease for a term not longer than 35 years over any land under the control of the road controlling authority.
+(1) A road controlling authority may, for the purpose of enabling another person to construct or operate a new road and with the prior written approval of the Minister, grant a lease for a term not longer than 49 years over any land under the control of the road controlling authority.
 
-(2) However, a road controlling authority may extend the lease once only by up to 10 years in order to align the term of the lease as closely as practicable with the term of a related concession agreement (as provided for in [section 56(5)](#DLM227563)).
+(2) *\[Repealed\]*
 
 (3) In subsection (1), **land** includes—
 
 - (a) an estate, right, title, or interest in land; and
-- (b) a road or portion of a road; and
+- (b) an existing road or a new road or a portion of an existing road or a new road; and
 - (c) land acquired by the road controlling authority under the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426).
 
 (4) The lease—
 
-- (a) may be set out in the concession agreement or in a separate deed or agreement:
-- (b) may be for the whole or any part of any period or periods within the concession agreement and on any terms and conditions that the road controlling authority thinks fit:
+- (a) *\[Repealed\]*
+- (b) may be for the whole or any part of any period or periods within the written agreement and on any terms and conditions that the road controlling authority thinks fit:
 - (c) if so required by the Minister, must include provisions setting out the rights and responsibilities of the lessor and lessee, including provisions about matters such as fees:
 - (d) must include provisions relating to the protection of public access to the land.
 
-(5) While the concession has effect, the grant of the lease—
+(5) While the written agreement has effect, the grant of the lease—
 
 - (a) is not a subdivision for the purposes of [section 218](../1991/69-resource-management-act-1991.md#DLM236787) of the Resource Management Act 1991; and
 - (b) is not subject to [sections 40 to 42](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981.
@@ -2382,6 +2447,20 @@ A public road controlling authority that has an approval in principle to enter i
 (6) For the purposes of the Rating Powers Act 1988 and the [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393), land subject to a lease under subsection (1) and formed and used for a road is not rateable property.
 
 (7) A licence must not be granted for the purpose referred to in subsection (1).
+
+(8) For the purposes of this section, **written agreement** includes (but is not limited to) a written agreement that a private sector person has entered into with a road controlling authority to construct or operate a new road.
+
+<details><summary>Amendment history</summary>
+
+- Section 63(1): replaced, on 13 June 2013, by [section 52(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663316) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 63(2): repealed, on 13 June 2013, by [section 52(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663316) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 63(3)(b): replaced, on 13 June 2013, by [section 52(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663316) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 63(4)(a): repealed, on 13 June 2013, by [section 52(4)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663316) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 63(4)(b): amended, on 13 June 2013, by [section 52(5)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663316) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 63(5): amended, on 13 June 2013, by [section 52(6)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663316) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 63(8): inserted, on 13 June 2013, by [section 52(7)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663316) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
 
 <a id="DLM227574"></a>
 
@@ -2393,22 +2472,25 @@ Despite anything in the [Land Transfer Act 1952](https://github.com/joshmcarthur
 
 <a id="DLM227576"></a>
 
-#### 65 This Part and other land transport legislation enforceable in relation to concession roads and toll roads
+#### 65 This Part and other land transport legislation enforceable in relation to toll roads
 
 (1) This section applies in relation to persons who are enforcement officers under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612).
 
-(2) In relation to a concession road or toll road and to any person, vehicle, or animal on that road,—
+(2) In relation to a toll road and to any person, vehicle, or animal on that road,—
 
-- (a) enforcement officers who are constables and enforcement officers who are a Police employee who is not a constable authorised for the purpose by the Commissioner may enforce the provisions of this Part and the other enactments referred to in [section 113(1)](../1998/110-land-transport-act-1998.md#DLM435099) of the Land Transport Act 1998, and, to avoid doubt, the road must be regarded for this purpose as a road as defined in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of that Act; and
-- (b) other enforcement officers who are appointed for the purposes of this Part under [section 208(1)](../1998/110-land-transport-act-1998.md#DLM435637) of the Land Transport Act 1998 may enforce the provisions of this Part relating to tolls, and, to avoid doubt, the road must be regarded for this purpose as a road as defined in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of that Act; and
+- (a) enforcement officers who are not constables but who are Police employees authorised for the purpose by the Commissioner may enforce the provisions of this Part and the other enactments referred to in [section 113(1)](../1998/110-land-transport-act-1998.md#DLM435099) of the Land Transport Act 1998, and, to avoid doubt, the road must be regarded for this purpose as a road as defined in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of that Act; and
+- (b) other enforcement officers who are appointed for the purposes of this Part under [section 208(1) or (3)(a)(iii)](../1998/110-land-transport-act-1998.md#DLM435637) of the Land Transport Act 1998 may enforce the provisions of this Part relating to tolls, and, to avoid doubt, the road must be regarded for this purpose as a road as defined in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of that Act; and
 - (c) the provisions of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) and the regulations in force under that Act apply accordingly.
 
-(3) For the purposes of [sections 52(1)(c)](../1998/110-land-transport-act-1998.md#DLM434682) and [53](../1998/110-land-transport-act-1998.md#DLM434687) of the Land Transport Act 1998, an enforcement officer who gives or imposes any lawful requirement, direction, notice, request, or prohibition in relation to a person, vehicle, or animal on a concession road or toll road must be regarded as acting in the execution of his or her functions or powers under that Act.
+(3) For the purposes of [sections 52(1)(c)](../1998/110-land-transport-act-1998.md#DLM434682) and [53](../1998/110-land-transport-act-1998.md#DLM434687) of the Land Transport Act 1998, an enforcement officer who gives or imposes any lawful requirement, direction, notice, request, or prohibition in relation to a person, vehicle, or animal on a toll road must be regarded as acting in the execution of his or her functions or powers under that Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 65(2)(a): amended, on 1 October 2008, pursuant to [section 116(a)(vii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 65(2)(a): amended, on 1 October 2008, pursuant to [section 116(d)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 65 heading: amended, on 13 June 2013, by [section 53(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663318) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 65(2): amended, on 13 June 2013, by [section 53(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663318) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 65(2)(a): amended, on 13 June 2013, by [section 53(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663318) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 65(2)(b): amended, on 13 June 2013, by [section 53(4)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663318) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 65(3): amended, on 13 June 2013, by [section 53(5)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663318) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
@@ -2418,7 +2500,7 @@ Despite anything in the [Land Transfer Act 1952](https://github.com/joshmcarthur
 
 <details><summary>Amendment history</summary>
 
-- Subpart 3: inserted, on 1 August 2008, by [section 42](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313479) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Subpart 3: repealed, on 13 June 2013, by [section 54](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663319) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
@@ -2426,7 +2508,7 @@ Despite anything in the [Land Transfer Act 1952](https://github.com/joshmcarthur
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 August 2008, by [section 42](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313479) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Heading: repealed, on 13 June 2013, by [section 54](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663319) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
@@ -2434,129 +2516,55 @@ Despite anything in the [Land Transfer Act 1952](https://github.com/joshmcarthur
 
 #### 65A Overview of subpart
 
-(1) This subpart enables a region to obtain, by the imposition of a fuel tax for the region (known as a **regional fuel tax**), the funding that it needs to contribute to capital projects that—
-
-- (a) will result in a net benefit to the region; and
-- (b) are a priority for the region; and
-- (c) will not reasonably be fully funded from sources other than a regional fuel tax within the time frame desired by the region.
-
-(2) This subpart—
-
-- (a) provides a process for a region to develop and establish a regional fuel tax scheme ([sections 65E to 65P](#DLM1472472)), that—
-  - (i) forms the basis for imposing a regional fuel tax in a particular region; and
-  - (ii) is approved by Order in Council made under [section 65O(1)](#DLM1472482):
-- (b) provides for the review of a regional fuel tax scheme ([section 65Q](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313479)):
-- (c) provides for—
-  - (i) the collection of regional fuel tax from any person who supplies fuel to a retail destination in a region that is subject to a regional fuel tax scheme ([sections 65T to 65Y](#DLM1472489)); and
-  - (ii) refunds of regional fuel tax ([sections 65ZB](#DLM1472499) and [65ZC](#DLM1472900)):
-- (d) provides for the distribution of regional fuel tax to project agencies, which are responsible for the capital projects included in the relevant regional fuel tax scheme ([sections 65Z](#DLM1472496) and [65ZA](#DLM1472497)).
-
-(3) This section is intended only as a guide to the general scheme and effect of this subpart.
-
 <details><summary>Amendment history</summary>
 
-- Section 65A: inserted, on 1 August 2008, by [section 42](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313479) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 65A: repealed, on 13 June 2013, by [section 54](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663319) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1472446"></a>
 
 #### 65B Purposes of subpart
 
-The purposes of this subpart are—
-
-- (a) to contribute to an affordable, integrated, safe, responsive, and sustainable land transport system; and
-- (b) to provide funding from regional fuel tax for capital projects in a region that—
-  - (i) will result in a net benefit to the region; and
-  - (ii) are a priority for the region; and
-  - (iii) will not reasonably be fully funded from sources other than a regional fuel tax within the time frame desired by the region.
-
 <details><summary>Amendment history</summary>
 
-- Section 65B: inserted, on 1 August 2008, by [section 42](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313479) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 65B: repealed, on 13 June 2013, by [section 54](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663319) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1472447"></a>
 
 #### 65C Interpretation
 
-In this subpart, unless the context otherwise requires,—
-
-**capital project** includes a group of capital projects
-
-**diesel** means a refined distillate from petroleum or biological material having a viscosity and distillation range that is intermediate between that of kerosene and that of light lubricating oil, whether or not it contains additives, and that is intended for use as fuel in internal combustion engines ignited by compression
-
-**fuel**—
-
-- (a) means petrol or diesel; and
-- (b) includes any other class of fuel specified by regulations made under [section 65ZE](#DLM1472903) as fuel for the purposes of this subpart; but
-- (c) does not include—
-  - (i) any class of fuel excluded by regulations made under [section 65ZE](#DLM1472903) from being fuel for the purposes of this subpart; or
-  - (ii) jet A1 fuel; or
-  - (iii) avgas fuel
-
-**petrol** means a refined distillate from petroleum or biological material, normally boiling within the range of 15°C to 220°C, whether or not it contains additives, that is intended for use as a fuel in spark-ignition internal combustion engines
-
-**petroleum** means—
-
-- (a) any naturally occurring hydrocarbon (other than coal) whether in a gaseous, liquid, or solid state; or
-- (b) any naturally occurring mixture of hydrocarbons (other than coal) whether in a gaseous, liquid, or solid state; or
-- (c) any naturally occurring mixture of 1 or more hydrocarbons (other than coal) whether in a gaseous, liquid, or solid state, and 1 or more of the following, namely, hydrogen sulphide, nitrogen, helium, or carbon dioxide
-
-**project agency**, in relation to a capital project under a scheme or a proposed scheme, means any of the following that is responsible for the capital project:
-
-- (a) an approved organisation:
-- (b) in the case of a capital project for railway infrastructure (within the meaning of [section 4(1)](../2005/37-railways-act-2005.md#DLM341575) of the Railways Act 2005), the New Zealand Railways Corporation:
-- (c) in the case of a capital project for a State highway, the Agency
-- (d) *\[Repealed\]*
-
-**regional fuel tax** means the regional fuel tax that is payable under this subpart exclusive of goods and services tax payable under the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034)
-
-**regional fuel tax scheme** or **scheme** means a regional fuel tax scheme established by Order in Council made under [section 65O(1)](#DLM1472482)
-
-**regional transport committee**, in relation to Auckland, means the Auckland Council
-
-**responsible Ministers** means the Minister of Finance and the Minister responsible for this Act
-
-**retail destination** means any location where fuel is supplied for end use.
-
 <details><summary>Amendment history</summary>
 
-- Section 65C: inserted, on 1 August 2008, by [section 42](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313479) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 65C **project agency** paragraph (d): repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 65C **regional transport committee**: inserted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 65C: repealed, on 13 June 2013, by [section 54](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663319) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1472469"></a>
 
 #### 65D Application of subpart
 
-(1) This subpart does not apply in the Chatham Islands, or to fuel sold, or agreed to be sold, or disposed of, for delivery within the Chatham Islands or used there by any fuel distributor.
-
-(2) Despite anything in [section 105(11), (12), and (13)](#DLM228058), a regional fuel tax scheme prepared under this subpart must be prepared in relation to a region.
-
-(3) For the purposes of subsection (2), **region**—
-
-- (a) has the same meaning as in the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872); but
-- (b) in relation to Auckland, means Auckland (as defined in [section 4(1)](../2009/32-local-government-auckland-council-act-2009.md#DLM2044916) of the Local Government (Auckland Council) Act 2009.
-
-(4) *\[Repealed\]*
-
 <details><summary>Amendment history</summary>
 
-- Section 65D: inserted, on 1 August 2008, by [section 42](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313479) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 65D(3)(b): substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 65D(4): repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 65D: repealed, on 13 June 2013, by [section 54](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663319) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 ### Regional fuel tax schemes
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 August 2008, by [section 42](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313479) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Heading: repealed, on 13 June 2013, by [section 54](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663319) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
@@ -2564,301 +2572,151 @@ In this subpart, unless the context otherwise requires,—
 
 #### 65E Preparation of proposed regional fuel tax scheme
 
-(1) Subject to subsection (3), this section applies if a regional transport committee on behalf of a regional council considers that—
-
-- (a) its region needs funding for 1 or more capital projects that it considers are a priority for the region, which may include capital projects located in another region; and
-- (b) full funding for those capital projects from any other source is not reasonably available within the time frame desired by the regional transport committee.
-
-(2) If this section applies, a proposed regional fuel tax scheme may be prepared by the relevant regional transport committee on behalf of the relevant regional council.
-
-(3) *\[Repealed\]*
-
-(4) *\[Repealed\]*
-
-(5) *\[Repealed\]*
-
 <details><summary>Amendment history</summary>
 
-- Section 65E: inserted, on 1 August 2008, by [section 42](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313479) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 65E(3): repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 65E(4): repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 65E(5): repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 65E: repealed, on 13 June 2013, by [section 54](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663319) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1472473"></a>
 
 #### 65F Capital projects
 
-A proposed regional fuel tax scheme must—
-
-- (a) identify and describe each capital project that is included in the proposed scheme, which may include capital projects located in another region; and
-- (b) state the anticipated timing and costs of each of those capital projects; and
-- (c) state how each of those capital projects is to be funded, including—
-  - (i) the expenditure to be funded from regional fuel tax; and
-  - (ii) the expenditure to be funded from sources other than regional fuel tax; and
-- (d) provide the details of every project agency that has accepted responsibility for each of those capital projects.
-
 <details><summary>Amendment history</summary>
 
-- Section 65F: inserted, on 1 August 2008, by [section 42](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313479) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 65F: repealed, on 13 June 2013, by [section 54](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663319) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1472474"></a>
 
 #### 65G General information about proposed regional fuel tax scheme
 
-(1) A proposed regional fuel tax scheme must—
-
-- (a) include a statement of the expected contribution to the region’s outcomes that are identified in any relevant regional land transport strategy; and
-- (b) provide for the proposed scheme's intended start date, which—
-  - (i) must not be earlier than 9 months after the commencement of this subpart; and
-  - (ii) must fall on the first day of January, April, July, or October; and
-  - (iii) must allow for a reasonable period in which retailers may prepare for the introduction of a regional fuel tax scheme; and
-- (c) provide the date that the proposed scheme ends; and
-- (d) state the rate or rates of regional fuel tax that are required under the proposed scheme, which,—
-  - (i) in the case of Auckland, may not exceed 5 cents per litre of fuel for all of the capital projects that have been identified by Auckland as priorities for that region, subject to [section 65M](#DLM1472480); and
-  - (ii) in every other case, may not exceed 10 cents per litre of fuel for all of the capital projects that have been identified by any other region as priorities for that region; and
-- (e) provide the date that the rate applies (if there is only 1 rate) or the dates that each of the rates applies (if there is more than 1 rate), provided that the rate or rates may only apply from the first day of January, April, July, or October; and
-- (f) state the duration of the regional fuel tax contribution to each capital project that is included in the proposed scheme; and
-- (g) state the allocation of revenue between each of the capital projects covered by the proposed scheme; and
-- (h) include any other information or other matter that may be prescribed by regulations made under this subpart.
-
-(2) The maximum duration of a regional fuel tax contribution referred to in subsection (1)(f) is 30 years.
-
-(3) However, the maximum duration referred to in subsection (2) may be extended by 5 years, but only if the additional 5 years arises out of a material change in circumstances that results in a replacement of the scheme under [section 65S](#DLM1472487).
-
-(4) Despite subsection (1)(d),—
-
-- (a) in all cases no more than a maximum of 5 cents per litre of fuel may be used for carriageways for general traffic; and
-- (b) the total rate of any regional fuel tax scheme may not exceed—
-  - (i) 2 cents per litre of fuel in 2009; and
-  - (ii) 5 cents per litre of fuel in 2010.
-
 <details><summary>Amendment history</summary>
 
-- Section 65G: inserted, on 1 August 2008, by [section 42](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313479) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 65G(1)(d)(i): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 65G: repealed, on 13 June 2013, by [section 54](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663319) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1472475"></a>
 
 #### 65H Persons that must be consulted
 
-When preparing a proposed regional fuel tax scheme, a regional transport committee must consult—
-
-- (a) every affected approved organisation (which, for the avoidance of doubt, in Auckland, includes Auckland Transport); and
-- (b) the Agency; and
-- (c) the Commissioner; and
-- (d) the Ministry of Health; and
-- (e) affected district health boards; and
-- (f) the Accident Compensation Corporation; and
-- (g) the New Zealand Historic Places Trust; and
-- (h) the New Zealand Railways Corporation; and
-- (i) representative groups of land transport users and providers (including representative groups of coastal shipping users and providers); and
-- (j) affected communities; and
-- (k) Māori of the region; and
-- (l) the public in the region.
-
 <details><summary>Amendment history</summary>
 
-- Section 65H: inserted, on 1 August 2008, by [section 42](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313479) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 65H(a): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 65H: repealed, on 13 June 2013, by [section 54](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663319) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1472476"></a>
 
 #### 65I Consultation principles and procedures
 
-(1) In carrying out the consultation required by [section 65H](#DLM1472475), a regional transport committee must—
-
-- (a) act in accordance with the consultation principles set out in [section 82](../2002/84-local-government-act-2002.md#DLM172327) of the Local Government Act 2002; and
-- (b) use the special consultative procedure under [sections 83](../2002/84-local-government-act-2002.md#DLM172328), [87(2)(a)](../2002/84-local-government-act-2002.md#DLM172336), and [89](../2002/84-local-government-act-2002.md#DLM172338) of the Local Government Act 2002.
-
-(2) A regional transport committee complies with subsection (1) if the required consultation on its proposed regional fuel tax scheme is carried out in conjunction with—
-
-- (a) the relevant regional council’s consultation on its long-term plan or its annual plan under the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872); or
-- (b) any other consultation under this Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 65I: inserted, on 1 August 2008, by [section 42](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313479) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 65I(2)(a): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 65I: repealed, on 13 June 2013, by [section 54](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663319) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1472477"></a>
 
 #### 65J Proposed regional fuel tax scheme to be lodged with relevant regional council
 
-The relevant regional transport committee may lodge its proposed regional fuel tax scheme with the relevant regional council if the regional transport committee is satisfied that—
-
-- (a) the proposed regional fuel tax scheme would contribute to an affordable, integrated, safe, responsive, and sustainable land transport system and will result in a net benefit to the region; and
-- (b) the following matters have been taken into account:
-  - (i) any relevant GPS:
-  - (ii) any relevant national land transport strategy and any relevant national energy efficiency and conservation strategy:
-  - (iii) any relevant regional land transport strategies:
-  - (iv) any relevant regional public transport plans:
-  - (v) the consultation undertaken under [section 65H](#DLM1472475); and
-- (c) the capital projects included in the proposed scheme are consistent with the region’s priorities for land transport expenditure; and
-- (d) full funding for those capital projects from any other source will not reasonably be available within the time frame desired by the regional transport committee; and
-- (e) forecast regional fuel tax revenue and regional fuel tax expenditure have been aligned; and
-- (f) adequate consideration has been given to phasing the proposed regional fuel tax to mitigate the financial impact of the proposed regional fuel tax scheme on people resident in the region; and
-- (g) retailers will have a reasonable period in which to prepare for the introduction of a regional fuel tax scheme.
-
 <details><summary>Amendment history</summary>
 
-- Section 65J: inserted, on 1 August 2008, by [section 42](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313479) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 65J(b)(iv): substituted, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
-- Section 65J(b)(v): added, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
+- Section 65J: repealed, on 13 June 2013, by [section 54](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663319) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1472478"></a>
 
 #### 65K Relevant regional council’s decision concerning proposed regional fuel tax scheme
 
-(1) The relevant regional council may, after considering a proposed regional fuel tax scheme that has been lodged with it under [section 65J](#DLM1472477), decide—
-
-- (a) to lodge the proposed scheme with the responsible Ministers; or
-- (b) to refer the proposed scheme back to the regional transport committee with a request that the regional transport committee reconsider 1 or more aspects of the proposed scheme.
-
-(2) A proposed scheme that is lodged with the responsible Ministers must include a statement of how the matters set out in [section 65J](#DLM1472477) have been addressed.
-
-(3) If a regional council refers the proposed regional fuel tax scheme back to its regional transport committee, the regional transport committee may, after reconsidering the aspects referred to it by the regional council in its request, forward to the regional council either or both of the following:
-
-- (a) an amended proposed scheme:
-- (b) any additional information that has been requested by the regional council or that the regional transport committee considers will help the regional council with its decision.
-
 <details><summary>Amendment history</summary>
 
-- Section 65K: inserted, on 1 August 2008, by [section 42](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313479) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 65K: repealed, on 13 June 2013, by [section 54](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663319) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1472479"></a>
 
 #### 65L Functions of Agency under this subpart
 
-The Agency’s functions under this subpart include—
-
-- (a) providing the responsible Ministers with any advice, as requested by the responsible Ministers, relating to the effect that a proposed regional fuel tax scheme may have on the national land transport programme; and
-- (b) the following functions in respect of regional fuel tax:
-  - (i) collection; and
-  - (ii) distribution; and
-  - (iii) providing refunds; and
-  - (iv) prosecution of offences specified in [section 65ZD](#DLM1472902).
-
 <details><summary>Amendment history</summary>
 
-- Section 65L: inserted, on 1 August 2008, by [section 42](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313479) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 65L: repealed, on 13 June 2013, by [section 54](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663319) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1472480"></a>
 
 #### 65M Additional capital projects may be included in proposed regional fuel tax scheme for Auckland
 
-(1) If the proposed regional fuel tax scheme that is lodged with the responsible Ministers under [section 65K](#DLM1472478) is for Auckland, the responsible Ministers may amend the proposed scheme by including 1 or more capital projects that the responsible Ministers have identified as priorities for Auckland, provided that the responsible Ministers are satisfied that the projects are consistent with the Auckland regional land transport strategy.
-
-(2) However, the rate of regional fuel tax at any one time under a regional fuel tax scheme for Auckland may not exceed 10 cents per litre of fuel, which is made up as follows:
-
-- (a) a maximum of 5 cents per litre of fuel for capital projects specified by the relevant region; and
-- (b) a maximum of 5 cents per litre of fuel for any capital projects specified by the responsible Ministers.
-
-(3) Despite subsection (2), no more than a combined maximum of 5 cents per litre of fuel may be used for carriageways for general traffic in Auckland.
-
 <details><summary>Amendment history</summary>
 
-- Section 65M: inserted, on 1 August 2008, by [section 42](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313479) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 65M heading: amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 65M(1): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 65M(2): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 65M(3): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 65M: repealed, on 13 June 2013, by [section 54](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663319) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1472481"></a>
 
 #### 65N Decisions of Ministers concerning proposed regional fuel tax scheme
 
-(1) The responsible Ministers may, after considering a proposed regional fuel tax scheme, or a proposed scheme that they have amended under [section 65M](#DLM1472480), decide—
-
-- (a) to recommend to the Governor-General the making of an Order in Council to approve the proposed regional fuel tax scheme and prescribe the rate or rates of regional fuel tax under that proposed scheme; or
-- (b) to refer the proposed regional fuel tax scheme back to the regional council with a request that the relevant regional transport committee reconsider 1 or more of the aspects of the proposed scheme; or
-- (c) to decline to recommend the making of an Order in Council under [section 65O(1)](#DLM1472482).
-
-(2) If the responsible Ministers refer the proposed regional fuel tax scheme back to the regional council, the regional council must refer the proposed scheme back to the relevant regional transport committee under [section 65K(1)(b)](#DLM1472478).
-
 <details><summary>Amendment history</summary>
 
-- Section 65N: inserted, on 1 August 2008, by [section 42](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313479) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 65N: repealed, on 13 June 2013, by [section 54](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663319) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1472482"></a>
 
 #### 65O Order in Council establishing regional fuel tax scheme
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the responsible Ministers,—
-
-- (a) approve a regional fuel tax scheme; and
-- (b) prescribe the rate or rates of regional fuel tax that apply under that scheme; and
-- (c) provide the date that the rate applies (if there is only 1 rate) or the dates that each of the rates applies (if there is more than 1 rate), provided that—
-  - (i) the rate or rates may only apply from the first day of January, April, July, or October; and
-  - (ii) must not apply earlier than 9 months after the commencement of this subpart.
-
-(2) There may be only 1 regional fuel tax scheme for each region.
-
-(3) An Order in Council under subsection (1) must include a copy of the regional fuel tax scheme that it approves.
-
-(4) If an Order in Council under subsection (1) prescribes 1 or more rates of regional fuel tax that are to apply over the period covered by the scheme,—
-
-- (a) only 1 rate of regional fuel tax may apply at any one time; and
-- (b) the applicable rate must not exceed 10 cents per litre of fuel.
-
-(5) An Order in Council made under subsection (1) is a regulation for the purposes of—
-
-- (a) the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md); and
-- (b) the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
-
 <details><summary>Amendment history</summary>
 
-- Section 65O: inserted, on 1 August 2008, by [section 42](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313479) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 65O: repealed, on 13 June 2013, by [section 54](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663319) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1472483"></a>
 
 #### 65P Procedure for recommending making of Order in Council under section 65O(1)
 
-(1) The responsible Ministers must not recommend the making of an Order in Council under [section 65O(1)](#DLM1472482) unless the responsible Ministers are satisfied that the following have been correctly considered:
-
-- (a) the matters set out in [section 65J](#DLM1472477); and
-- (b) the impact of the proposed regional fuel tax scheme on the national land transport programme; and
-- (c) in respect of a proposed scheme amended under [section 65M(1)](#DLM1472480), whether the proposed scheme will—
-  - (i) contribute to an affordable, integrated, safe, responsive, and sustainable land transport system; and
-  - (ii) result in a net benefit to the Auckland Region.
-
-(2) The responsible Ministers may, at their discretion,—
-
-- (a) recommend or decline to recommend the making of an Order in Council under [section 65O(1)](#DLM1472482):
-- (b) after consulting the relevant region about its proposal, recommend the making of an Order in Council under [section 65O(1)](#DLM1472482) that contains provisions different from those contained in the proposed regional fuel tax scheme prepared by the region.
-
 <details><summary>Amendment history</summary>
 
-- Section 65P: inserted, on 1 August 2008, by [section 42](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313479) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 65P: repealed, on 13 June 2013, by [section 54](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663319) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 ### Review of regional fuel tax scheme
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 August 2008, by [section 42](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313479) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Heading: repealed, on 13 June 2013, by [section 54](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663319) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
@@ -2866,59 +2724,43 @@ The Agency’s functions under this subpart include—
 
 #### 65Q Review of regional fuel tax scheme
 
-(1) At any time after its regional fuel tax scheme has started, the relevant regional transport committee, on behalf of the relevant regional council, may review the scheme.
-
-(2) As a result of the review, the regional transport committee may decide to—
-
-- (a) leave the scheme unchanged; or
-- (b) vary the scheme under [section 65R](#DLM1472486), to change the allocation of regional fuel tax revenue between the capital projects already included in the scheme; or
-- (c) replace the scheme under [section 65S](#DLM1472487), provided that a scheme may not be replaced more than once every 3 years.
-
-(3) If the regional transport committee decides to vary or replace a scheme in accordance with subsection (2), the allocation of regional fuel tax revenue to a capital project included in the scheme must not be reduced without the prior agreement of the relevant project agency.
-
 <details><summary>Amendment history</summary>
 
-- Section 65Q: inserted, on 1 August 2008, by [section 42](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313479) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 65Q: repealed, on 13 June 2013, by [section 54](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663319) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1472486"></a>
 
 #### 65R Variation of allocation of regional fuel tax revenue between capital projects
 
-(1) If the regional transport committee decides to vary the allocation of regional fuel tax revenue between the capital projects included in a regional fuel tax scheme under [section 65Q](#DLM1472485), the regional transport committee must act in accordance with [sections 65J to 65P](#DLM1472477).
-
-(2) The requirements set out in [sections 65J to 65P](#DLM1472477) that apply to a proposed regional fuel tax scheme apply, with all necessary modifications, to varying a regional fuel tax scheme.
-
-(3) To avoid doubt, the consultation requirements as set out in [sections 65H](#DLM1472475) and [65I](#DLM1472476) do not apply to a variation of a regional fuel tax scheme.
-
 <details><summary>Amendment history</summary>
 
-- Section 65R: inserted, on 1 August 2008, by [section 42](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313479) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 65R: repealed, on 13 June 2013, by [section 54](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663319) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1472487"></a>
 
 #### 65S Replacement of regional fuel tax scheme
 
-(1) Subject to subsection (3), if the regional transport committee decides to replace a regional fuel tax scheme with a new scheme under [section 65Q(2)(c)](#DLM1472485), the regional transport committee must act in accordance with [sections 65E to 65P](#DLM1472472).
-
-(2) The requirements of [sections 65E to 65P](#DLM1472472) that apply to a proposed regional fuel tax scheme apply, with all necessary modifications, to replacing a regional fuel tax scheme.
-
-(3) A regional fuel tax scheme may be replaced not more than once every 3 years.
-
 <details><summary>Amendment history</summary>
 
-- Section 65S: inserted, on 1 August 2008, by [section 42](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313479) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 65S: repealed, on 13 June 2013, by [section 54](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663319) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 ### Collection of regional fuel tax
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 August 2008, by [section 42](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313479) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Heading: repealed, on 13 June 2013, by [section 54](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663319) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
@@ -2926,104 +2768,79 @@ The Agency’s functions under this subpart include—
 
 #### 65T When power to collect regional fuel tax is exercisable
 
-(1) The Agency may start collecting regional fuel tax in relation to a regional fuel tax scheme that is approved by Order in Council made under [section 65O(1)](#DLM1472482) from the date specified in the Order in Council, which must be the first day of January, April, July, or October.
-
-(2) The power of the Agency to collect regional fuel tax in relation to the relevant regional fuel tax scheme is exercisable—
-
-- (a) during the period specified for the purpose in the relevant Order in Council made under [section 65O(1)](#DLM1472482); or
-- (b) if no period is specified in that Order in Council, while the relevant scheme remains in force.
-
 <details><summary>Amendment history</summary>
 
-- Section 65T: inserted, on 1 August 2008, by [section 42](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313479) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 65T: repealed, on 13 June 2013, by [section 54](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663319) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1472490"></a>
 
 #### 65U Persons who must pay regional fuel tax
 
-(1) Any fuel sold from a retail destination in a region that is subject to a regional fuel tax scheme is liable to regional fuel tax.
-
-(2) Any person who supplies fuel to a retail destination in a region that is subject to a regional fuel tax scheme must pay to the Agency the appropriate amount of regional fuel tax on the fuel.
-
 <details><summary>Amendment history</summary>
 
-- Section 65U: inserted, on 1 August 2008, by [section 42](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313479) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 65U: repealed, on 13 June 2013, by [section 54](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663319) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1472491"></a>
 
 #### 65V Returns
 
-(1) Every person who must pay a regional fuel tax under [section 65U](#DLM1472490) must send to the Agency a monthly return as prescribed in regulations made under this Act.
-
-(2) A monthly return must be sent to the Agency within 28 days after the end of the month in which fuel was supplied to a retail destination in a region subject to a regional fuel tax scheme.
-
-(3) The regional fuel tax payable (as outlined in a monthly return) must be paid within 20 days after the end of the month in which a monthly return was sent to the Agency.
-
-(4) If a regional fuel tax that has become payable remains unpaid after the date on which it became payable under subsection (3), 10% of the amount of the tax unpaid must be added to it by way of additional tax, and must be paid accordingly.
-
-(5) The amount of any unpaid regional fuel tax (including any associated enforcement costs) is recoverable in any court of competent jurisdiction as a debt due to the Agency.
-
-(6) The Agency may reasonably request any person to provide information relevant to compliance with the payment of regional fuel tax.
-
 <details><summary>Amendment history</summary>
 
-- Section 65V: inserted, on 1 August 2008, by [section 42](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313479) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 65V: repealed, on 13 June 2013, by [section 54](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663319) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1472492"></a>
 
 #### 65W Confirmation of tax
 
-(1) The Agency may, in confirming the regional fuel tax paid by a person under [section 65U](#DLM1472490), rely on the information set out in the monthly return submitted under [section 65V](#DLM1472491) or may make an assessment of the correct amount payable.
-
-(2) In making an assessment of the correct amount payable, the Agency may reasonably request any person to provide information relevant to the assessment of regional fuel tax payable.
-
-(3) For the purposes of this subpart, the Auditor-General has, in respect of the records relating to the supply of fuel by any person who is liable to pay regional fuel tax, the same powers as the Auditor-General has under [Part 4](../2001/10-public-audit-act-2001.md#DLM88908) of the Public Audit Act 2001.
-
-(4) The Agency must comply with any requirement by the Auditor-General to make an assessment or amended assessment for the purpose of this subpart.
-
 <details><summary>Amendment history</summary>
 
-- Section 65W: inserted, on 1 August 2008, by [section 42](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313479) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 65W: repealed, on 13 June 2013, by [section 54](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663319) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1472493"></a>
 
 #### 65X Assessment presumed to be correct
 
-Every assessment made by the Agency under this subpart is taken to be correct, and the tax is payable accordingly, unless, on an appeal under [section 65Y](#DLM1472494), a different amount is proved to be the tax payable on the fuel, or it is proved that no tax is payable, as the case may be.
-
 <details><summary>Amendment history</summary>
 
-- Section 65X: inserted, on 1 August 2008, by [section 42](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313479) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 65X: repealed, on 13 June 2013, by [section 54](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663319) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1472494"></a>
 
 #### 65Y Appeal against assessment
 
-(1) Within 14 days after a demand for the tax is made by the Agency in accordance with the Agency’s assessment, any person may appeal to a District Court against the assessment.
-
-(2) On the hearing of the appeal, the District Court, whose decision is final, may confirm or amend the assessment made by the Agency.
-
 <details><summary>Amendment history</summary>
 
-- Section 65Y: inserted, on 1 August 2008, by [section 42](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313479) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 65Y: repealed, on 13 June 2013, by [section 54](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663319) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 ### Distribution of proceeds of regional fuel tax
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 August 2008, by [section 42](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313479) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Heading: repealed, on 13 June 2013, by [section 54](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663319) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
@@ -3031,62 +2848,31 @@ Every assessment made by the Agency under this subpart is taken to be correct, a
 
 #### 65Z Accounting for regional fuel tax
 
-(1) In respect of a regional fuel tax, the Agency must account for—
-
-- (a) revenue received; and
-- (b) refunds; and
-- (c) revenue held for future refunds; and
-- (d) administration and enforcement costs; and
-- (e) interest received.
-
-(2) Each financial year, there is payable out of the regional fuel tax received by the Agency—
-
-- (a) payments to project agencies for capital projects that are included in a regional fuel tax scheme; and
-- (b) any costs and expenses of the Agency that—
-  - (i) arise out of the performance of its functions and duties and the exercise of its powers under this subpart; and
-  - (ii) have been approved by the responsible Ministers; and
-- (c) all refunds of regional fuel tax under regulations made under [section 65ZE](#DLM1472903) to the extent specified in the regulations without further appropriation than this paragraph.
-
 <details><summary>Amendment history</summary>
 
-- Section 65Z: inserted, on 1 August 2008, by [section 42](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313479) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 65Z: repealed, on 13 June 2013, by [section 54](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663319) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1472497"></a>
 
 #### 65ZA Regional fuel tax disbursement account
 
-(1) Every project agency must—
-
-- (a) operate a regional fuel tax disbursement account into which must be paid all funds received by the project agency under [section 65Z](#DLM1472496); and
-- (b) ensure that all payments are made in accordance with a procurement procedure unless exempt under [section 26](#DLM227502).
-
-(2) The Agency need not have a regional fuel tax disbursement account, but must—
-
-- (a) comply with [section 96](#DLM228047); and
-- (b) ensure that all payments by the Agency, in its capacity as a project agency, are made in accordance with a procurement procedure unless exempt under [section 26](#DLM227502).
-
-(3) All expenditure from a regional fuel tax disbursement account must be accounted for in a manner prescribed by the Agency after consultation with the Controller and Auditor-General.
-
-(4) Payments may be made from a regional fuel tax disbursement account only in respect of capital projects that are included in a regional fuel tax scheme.
-
-(5) A project agency may—
-
-- (a) carry forward to any later financial year any amount of the credit balance in its regional fuel tax disbursement account at the close of any financial year; and
-- (b) use that money at any time for payments in accordance with this section.
-
 <details><summary>Amendment history</summary>
 
-- Section 65ZA: inserted, on 1 August 2008, by [section 42](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313479) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 65ZA: repealed, on 13 June 2013, by [section 54](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663319) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 ### Refunds
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 August 2008, by [section 42](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313479) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Heading: repealed, on 13 June 2013, by [section 54](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663319) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
@@ -3094,59 +2880,31 @@ Every assessment made by the Agency under this subpart is taken to be correct, a
 
 #### 65ZB Refund of regional fuel tax
 
-(1) Persons using any fuel are, if they have applied for a refund in accordance with [section 65ZC](#DLM1472900), entitled to a refund of regional fuel tax to the extent—
-
-- (a) that the refund is for regional fuel tax actually paid; and
-- (b) that the fuel has been used or will be used for—
-  - (i) commercial non-road purposes; or
-  - (ii) non-road purposes by a charitable entity registered under the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367); or
-  - (iii) non-road purposes by a public sector organisation as defined in the [Protected Disclosures Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md); and
-- (c) specified in regulations made under [section 65ZE](#DLM1472903).
-
-(2) Nothing in this section applies to any fuel used for any purpose declared by regulations made under [section 65ZE](#DLM1472903) to be exempt from this section.
-
-(3) Every refund of regional fuel tax will be calculated in accordance with the rate of regional fuel tax in effect on the date the fuel was purchased.
-
 <details><summary>Amendment history</summary>
 
-- Section 65ZB: inserted, on 1 August 2008, by [section 42](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313479) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 65ZB: repealed, on 13 June 2013, by [section 54](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663319) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1472900"></a>
 
 #### 65ZC Procedure for obtaining refund
 
-(1) Every application for a refund under [section 65ZB](#DLM1472499) must be—
-
-- (a) made to the Agency; and
-- (b) supported by any documentary evidence and any other information that the Agency may require or as may be prescribed in regulations made under this Act.
-
-(2) Applications for refunds must be made in respect of periods ending with the date or dates approved by the Agency.
-
-(3) No refund may be allowed unless application for the refund is made within 12 months following the close of the period in respect of which the application is made.
-
-(4) If the application for a refund is made after the expiration of 3 months from the close of the relevant period but within 12 months after the close of that period, the amount of the refund otherwise payable must be reduced by 10% unless a full refund is allowed under subsection (5).
-
-(5) If application for a refund is made after the expiration of 3 months from the close of the relevant period, whether or not it is made within 12 months after the close of that period, the Agency may, at its discretion, allow a full refund.
-
-(6) The Agency may, at its discretion, allow a refund in any special case before the close of any period in respect of fuel supplied within that period.
-
-(7) The Agency may reclaim an overpayment of a refund.
-
-(8) The Agency may reasonably request any person to provide information relating to an application for a refund of regional fuel tax.
-
 <details><summary>Amendment history</summary>
 
-- Section 65ZC: inserted, on 1 August 2008, by [section 42](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313479) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 65ZC: repealed, on 13 June 2013, by [section 54](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663319) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 ### Miscellaneous
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 August 2008, by [section 42](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313479) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Heading: repealed, on 13 June 2013, by [section 54](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663319) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
@@ -3154,52 +2912,25 @@ Every assessment made by the Agency under this subpart is taken to be correct, a
 
 #### 65ZD Offences and penalties
 
-(1) A person commits an offence if the person knowingly—
-
-- (a) refuses or fails to file a monthly return under [section 65V](#DLM1472491); or
-- (b) refuses or fails to provide information, as reasonably requested by the Agency, relevant to—
-  - (i) the compliance with or enforcement of regional fuel tax under [section 65V](#DLM1472491); or
-  - (ii) the assessment of regional fuel tax payable under [section 65W](#DLM1472492); or
-  - (iii) the application for a refund of regional fuel tax under [section 65ZC](#DLM1472900); or
-- (c) refuses or fails to pay any regional fuel tax payable by that person under this subpart; or
-- (d) provides altered, false, incomplete, or misleading information under [section 65V](#DLM1472491); or
-- (e) evades the payment of any regional fuel tax that the person is liable to pay under this Act.
-
-(2) A person commits an offence who, for the purposes of [sections 65V](#DLM1472491), [65W](#DLM1472492), [65ZB](#DLM1472499), or [65ZC](#DLM1472900), makes any application or provides any information that the person knows is false in any material particular.
-
-(3) A person who commits an offence against subsection (1) or (2) is liable on summary conviction,—
-
-- (a) in the case of an individual, to a fine not exceeding $10,000; or
-- (b) in the case of a body corporate, to a fine not exceeding $100,000.
-
-(4) Despite anything in the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), any information for an offence against subsection (1) or (2) may be laid at any time within 3 years after the date of the offence.
-
 <details><summary>Amendment history</summary>
 
-- Section 65ZD: inserted, on 1 August 2008, by [section 42](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313479) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 65ZD: repealed, on 13 June 2013, by [section 54](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663319) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1472903"></a>
 
 #### 65ZE Regulations
 
-The Governor-General may from time to time, by Order in Council, make regulations for 1 or more of the following purposes:
-
-- (a) providing for the assessment and collection of regional fuel tax:
-- (b) specifying any information that the Agency is required to provide to the responsible Ministers or any other specified person or organisation:
-- (c) specifying any information that a project agency is required to provide to the Agency or any other specified person or organisation:
-- (d) providing for exemptions from, or waivers or refunds of, any regional fuel tax under this subpart, in whole or in part, in any class of case:
-- (e) prescribing forms to be used for the purposes of this subpart:
-- (f) prescribing the matters that must be included in forms (other than prescribed forms) used in connection with regional fuel tax schemes:
-- (g) prescribing matters to be included in any returns to be made or accounts or records to be kept by any person for any purpose under this subpart:
-- (h) providing for any other matter contemplated by this subpart, necessary for its administration, or necessary for giving it full effect.
-
 <details><summary>Amendment history</summary>
 
-- Section 65ZE: inserted, on 1 August 2008, by [section 42](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313479) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 65ZE: repealed, on 13 June 2013, by [section 54](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663319) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM227577"></a>
 
@@ -3211,139 +2942,148 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 </details>
 
-### National land transport strategy
+### GPS on land transport
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 August 2008, by [section 43](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313549) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Heading: replaced, on 13 June 2013, by [section 55(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663320) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
 <a id="DLM227581"></a>
 
-#### 66 Overview of national land transport strategy
+#### 66 Minister must issue GPS on land transport
 
-(1) A national land transport strategy, which is completed by the Minister every 6 financial years and covers a period of at least 30 financial years, enables the Minister to provide guidance to the land transport sector on the Crown’s outcomes and objectives in relation to land transport in New Zealand.
+(1) The Minister must issue a GPS on land transport—
 
-(2) This section is intended by way of explanation only, and if this section is inconsistent with another provision of this Act or any other Act, then the other provision prevails.
+- (a) before the start of the first financial year to which it applies; and
+- (b) that covers a period of 6 financial years.
+
+(2) The Minister must issue a replacement GPS on land transport under subsection (1) before the current GPS on land transport expires.
+
+(3) If a GPS on land transport that is issued under subsection (1) is replaced, the GPS on land transport that is replaced expires on the date that it is replaced.
 
 <details><summary>Amendment history</summary>
 
-- Section 66: substituted, on 1 August 2008, by [section 43](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313549) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 66: replaced, on 13 June 2013, by [section 55(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663320) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
 <a id="DLM227583"></a>
 
-#### 67 Responsibility for completing national land transport strategy
+#### 67 Preparation or review of GPS on land transport
 
-(1) The Minister may, on behalf of the Crown, complete a national land transport strategy that—
+(1) When preparing or reviewing a GPS on land transport, the Minister must—
 
-- (a) takes effect on—
-  - (i) the 28th day after the date of its notification in the *Gazette*; or
-  - (ii) any later date specified in the national land transport strategy; and
-- (b) covers a period of at least 30 financial years.
+- (a) be satisfied that the GPS on land transport contributes to the purpose of this Act; and
+- (b) take into account—
+  - (i) any national energy efficiency and conservation strategy; and
+  - (ii) any relevant national policy statement that is in force under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
+- (c) have regard to the views of Local Government New Zealand and representative groups of land transport users and providers.
 
-(2) At least once in every 6 financial years after the first national land transport strategy takes effect, the Minister—
+(2) For the purposes of subsection (1), the Minister must, at least once in every period of 3 financial years, review the Crown's land transport investment strategy required under [section 68(1)(b)](#DLM227586).
 
-- (a) must review the national land transport strategy; and
-- (b) may amend or replace the national land transport strategy.
+(3) To avoid doubt, nothing in subsection (2) limits [section 90(1)](#DLM228040).
 
-(3) The Minister may amend or replace a national land transport strategy by following, with any necessary modifications, the procedure provided in [sections 70](#DLM227592) and [71](#DLM227595).
-
-(4) An amendment forms part of the national land transport strategy it amends.
-
-1998 No 110 [ss 170(1)](../1998/110-land-transport-act-1998.md#DLM435424), [172(1)](../1998/110-land-transport-act-1998.md#DLM435427), [173](../1998/110-land-transport-act-1998.md#DLM435428)
+(4) Before issuing a GPS on land transport, the Minister must consult the Agency about the proposed GPS on land transport.
 
 <details><summary>Amendment history</summary>
 
-- Section 67: substituted, on 1 August 2008, by [section 43](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313549) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 67: replaced, on 13 June 2013, by [section 55(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663320) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
 <a id="DLM227586"></a>
 
-#### 68 Core requirements of national land transport strategy
+#### 68 Content of GPS on land transport
 
-The Minister must, in preparing a national land transport strategy,—
+(1) The GPS on land transport must include—
 
-- (a) ensure that the national land transport strategy—
-  - (i) contributes to the aim of achieving an affordable, integrated, safe, responsive, and sustainable land transport system; and
-  - (ii) contributes to each of the following:
-    - (A) assisting economic development:
-    - (B) assisting safety and personal security:
-    - (C) improving access and mobility:
-    - (D) protecting and promoting public health:
-    - (E) ensuring environmental sustainability; and
-- (b) take into account any—
-  - (i) national energy efficiency and conservation strategy; and
-  - (ii) relevant national policy statement that is for the time being in force under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+- (a) the results that the Crown wishes to achieve from the allocation of funding from the national land transport fund over a period of at least 10 consecutive financial years; and
+- (b) the Crown's land transport investment strategy; and
+- (c) the Crown's policy on borrowing for the purpose of managing the national land transport programme.
 
-1998 No 110[s 170(3)](../1998/110-land-transport-act-1998.md#DLM435424)
+(2) The Crown's land transport investment strategy—
+
+- (a) must link the amount of revenue raised from road users with the planned levels of expenditure from the national land transport fund; and
+- (b) must, for the first 6 financial years of the GPS on land transport and any subsequent years that the Minister considers relevant, address the following matters:
+  - (i) the short-term to medium-term results that the Crown wishes to achieve through the allocation of funding from the national land transport fund:
+  - (ii) the activity classes to be funded from the national land transport fund:
+  - (iii) likely revenue, including changes to the duties, fees, and charges paid into the national land transport fund:
+  - (iv) the identification of an expenditure target for the national land transport programme for each year:
+  - (v) a maximum and a minimum level of expenditure for the national land transport programme for each year (subject to the ability to carry forward funds from the closing balance of the national land transport fund for a financial year to a future financial year):
+  - (vi) an allowable variation between expenses and capital expenditure incurred under the national land transport programme and the inflows received by the national land transport fund:
+  - (vii) funding ranges for each activity class:
+  - (viii) the allowable reasons for varying the expenditure target identified under subparagraph (iv) when making funding allocation decisions:
+  - (ix) a statement of the Minister's expectations of how the Agency gives effect to the GPS on land transport; and
+- (c) must specify the forecast funding ranges for each activity class for the period of 4 financial years following the first 6 financial years of the GPS on land transport; and
+- (d) must state the overall investment likely to be made in the land transport sector over a period of 10 financial years and the likely or proposed funding sources.
+
+(3) The GPS on land transport—
+
+- (a) may set out national land transport objectives, policies, and measures for a period of at least 10 financial years beginning on the date that the GPS on land transport is issued; and
+- (b) must, subject to the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808), specify any additional expected funding for land transport activities, including (but not limited to) any money that Parliament may appropriate for the purpose.
 
 <details><summary>Amendment history</summary>
 
-- Section 68: substituted, on 1 August 2008, by [section 43](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313549) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 68: replaced, on 13 June 2013, by [section 55(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663320) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
 <a id="DLM227588"></a>
 
-#### 69 Form and content of national land transport strategy
+#### 69 Status of GPS on land transport
 
-(1) A national land transport strategy may be produced in the form that the Minister considers appropriate.
+To avoid doubt, a GPS on land transport is not—
 
-(2) A national land transport strategy—
+- (a) a direction for the purposes of [Part 3](../2004/115-crown-entities-act-2004.md#DLM330348) of the Crown Entities Act 2004; or
+- (b) a regulation for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md); or
+- (c) a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
 
-- (a) must include the following matters:
-  - (i) the Crown’s outcomes and objectives in relation to land transport in New Zealand over a period of at least 30 financial years; and
-  - (ii) the measurable targets to achieve those outcomes and objectives; and
-- (b) may contain any other details that the Minister considers relevant.
+2013-08-05
+
+[Land Transport Management Act 2003](#DLM226229)
+
+Section 55(3) of the Land Transport Management Amendment Act 2013 (which replaces s69(b) & (c)) takes effect on the date that the Acts and Regulations Publication Act 1989 and the Regulations (Disallowance) Act 1989 are repealed (5 August 2013 by SR 2013/242). (SHR)
 
 <details><summary>Amendment history</summary>
 
-- Section 69: substituted, on 1 August 2008, by [section 43](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313549) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 69: replaced, on 13 June 2013, by [section 55(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663320) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
 <a id="DLM1473476"></a>
 
-#### 70 Procedure for completing national land transport strategy
+#### 70 Agency to give effect to GPS on land transport in respect of funding of land transport system
 
-Before completing the national land transport strategy, the Minister must—
+(1) The Agency must give effect to the GPS on land transport when performing its functions under [subpart 1](#DLM227128) of Part 2 in respect of land transport planning and funding.
 
-- (a) publish in the relevant daily newspapers a notice of the Minister’s proposal to complete the strategy, and also publish the notice in the *Gazette*; and
-- (b) give interested persons a reasonable time, which must be specified in the notice published under paragraph (a), to make submissions on the proposal; and
-- (c) consult such persons, representative groups within the land transport system or elsewhere, government departments, local authorities, and Crown entities as the Minister in each case considers appropriate.
-
-1998 No 110 [s 171(1)](../1998/110-land-transport-act-1998.md#DLM435425)
+(2) To avoid doubt, the GPS on land transport may not impose an obligation on the Agency to approve or decline funding for a particular activity or any combination of activities under [section 20](#DLM227180).
 
 <details><summary>Amendment history</summary>
 
-- Section 70: substituted, on 1 August 2008, by [section 43](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313549) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 70: replaced, on 13 June 2013, by [section 55(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663320) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
 <a id="DLM1473479"></a>
 
-#### 71 Availability of national land transport strategy
+#### 71 Availability of GPS on land transport
 
-As soon as practicable after completing a national land transport strategy, the Minister must—
+As soon as practicable after issuing a GPS on land transport, the Minister must—
 
-- (a) make a copy of the national land transport strategy publicly available in accordance with [section 108](#DLM228062); and
-- (b) present a copy of the national land transport strategy to the House of Representatives; and
-- (c) arrange for a copy of the national land transport strategy to be given to each of the following:
+- (a) present a copy of the GPS on land transport to the House of Representatives; and
+- (b) arrange for a copy of the GPS on land transport to be given to each of the following:
   - (i) the Secretary:
   - (ii) the Agency:
   - (iii) the Commissioner:
-  - (iv) every regional transport committee:
-  - (v) every approved organisation.
-
-1998 No 110[s 171(2)](../1998/110-land-transport-act-1998.md#DLM435425)
+  - (iv) every approved organisation:
+  - (v) the Auckland Council; and
+- (c) make a copy of the GPS on land transport publicly available in accordance with [section 108](#DLM228062).
 
 <details><summary>Amendment history</summary>
 
-- Section 71: substituted, on 1 August 2008, by [section 43](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313549) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 71: replaced, on 13 June 2013, by [section 55(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663320) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
@@ -3351,25 +3091,19 @@ As soon as practicable after completing a national land transport strategy, the 
 
 #### 72 Effect of national land transport strategy
 
-(1) The Secretary must ensure that the actions of the Ministry take into account any national land transport strategy.
-
-(2) In exercising its powers or performing its functions and duties, the Agency must take into account any national land transport strategy.
-
-(3) The Commissioner must, except to the extent that his or her statutory functions or duties or common law obligations in any particular case otherwise require, ensure that in exercising his or her powers or performing his or her functions and duties he or she takes into account any national land transport strategy.
-
-1998 No 110 [s 174](../1998/110-land-transport-act-1998.md#DLM435429)
-
 <details><summary>Amendment history</summary>
 
-- Section 72: substituted, on 1 August 2008, by [section 43](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313549) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 72: repealed, on 13 June 2013, by [section 56](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663328) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 ### Regional land transport strategies
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 August 2008, by [section 43](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313549) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Heading: repealed, on 13 June 2013, by [section 56](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663328) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
@@ -3377,46 +3111,25 @@ As soon as practicable after completing a national land transport strategy, the 
 
 #### 73 Overview of regional land transport strategy
 
-(1) A regional land transport strategy, which is prepared by the relevant regional transport committee for each region on behalf of the relevant regional council (or by the Auckland Council for Auckland) every 6 financial years and covers a period of at least 30 financial years, enables each regional council to provide guidance on the land transport outcomes sought by the region.
-
-(2) This section is intended by way of explanation only, and if this section is inconsistent with another provision of this Act or any other Act, then the other provision prevails.
-
 <details><summary>Amendment history</summary>
 
-- Section 73: substituted, on 1 August 2008, by [section 43](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313549) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 73(1): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 73: repealed, on 13 June 2013, by [section 56](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663328) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM228004"></a>
 
 #### 74 Responsibility for preparing and approving regional land transport strategies
 
-(1) At least once in every 6 financial years, each regional council except the Auckland Council must—
-
-- (a) ensure that the relevant regional transport committee prepares, on the regional council’s behalf, a regional land transport strategy that covers a period of at least 30 financial years; and
-- (b) approve the regional land transport strategy.
-
-(2) At least once in every 6 financial years, the Auckland Council must prepare and approve a regional land transport strategy for Auckland that covers a period of at least 30 financial years.
-
-(3) The Auckland Council must appoint a representative of the Agency (nominated by the Agency) to be a special adviser to the Council when preparing the strategy.
-
-(4) The special adviser may attend any meetings of the Council or any meetings of any subcommittee of the Council relating to the preparation or approval of the strategy and, for this purpose, must be—
-
-- (a) given reasonable notice of the time and place of every meeting of the Council or the subcommittee and given any documents that relate to the meeting; and
-- (b) treated as a non-voting member of the Council or subcommittee.
-
-1998 No 110 [s 175(5)](../1998/110-land-transport-act-1998.md#DLM435433)
-
 <details><summary>Amendment history</summary>
 
-- Section 74: substituted, on 1 August 2008, by [section 43](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313549) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 74(1): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 74(2): substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 74(3): substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 74(4): substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 74: repealed, on 13 June 2013, by [section 56](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663328) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 ### Transit
 
@@ -3430,255 +3143,115 @@ As soon as practicable after completing a national land transport strategy, the 
 
 #### 75 Core requirements for regional land transport strategies
 
-A regional transport committee must, when preparing a regional land transport strategy on behalf of a regional council,—
-
-- (a) ensure that the regional land transport strategy—
-  - (i) contributes to the aim of achieving an affordable, integrated, safe, responsive, and sustainable land transport system; and
-  - (ii) contributes to each of the following:
-    - (A) assisting economic development:
-    - (B) assisting safety and personal security:
-    - (C) improving access and mobility:
-    - (D) protecting and promoting public health:
-    - (E) ensuring environmental sustainability; and
-  - (iii) is consistent with any—
-    - (A) national land transport strategy; and
-    - (B) relevant national policy statement or any relevant regional policy statement or regional plan that is for the time being in force under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
-  - (iv) avoids, to the extent reasonable in the circumstances, adverse effects on the environment; and
-- (b) take into account—
-  - (i) the relevant GPS; and
-  - (ii) any national energy efficiency and conservation strategy; and
-  - (iii) any relevant district plans.
-
-1998 No 110 [s 175(2)(e)](../1998/110-land-transport-act-1998.md#DLM435433), (3), (4)
-
 <details><summary>Amendment history</summary>
 
-- Section 75: substituted, on 1 August 2008, by [section 43](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313549) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 75: repealed, on 13 June 2013, by [section 56](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663328) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM228008"></a>
 
 #### 76 Other matters that must be taken into account
 
-When a regional transport committee or the Auckland Council prepares a regional land transport strategy, it must also take into account—
-
-- (a) any guidelines issued by the Minister for regional land transport strategies; and
-- (b) the land transport funding likely to be available within the region for implementing the strategy during the period covered by the strategy; and
-- (c) the views of affected communities; and
-- (d) the views of land transport network providers in the region; and
-- (e) the need to give early and full consideration to land transport options and alternatives in a way that contributes to the matters referred to in [section 75(a)(iv)](#DLM228007), and paragraph (c); and
-- (f) the need to provide early and full opportunities for persons and organisations listed in [section 78(1)](#DLM228011) to contribute to the development of those regional land transport strategies; and
-- (g) the need to take account of the relevant regional council's function under [section 30(1)(gb)](../1991/69-resource-management-act-1991.md#DLM232560) of the Resource Management Act 1991 to consider the strategic integration of transport infrastructure with land use through objectives, policies, and methods.
-
-1998 No 110 [s 175(2)(b)–(d), (f)–(i), (q)](../1998/110-land-transport-act-1998.md#DLM435433)
-
 <details><summary>Amendment history</summary>
 
-- Section 76: substituted, on 1 August 2008, by [section 43](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313549) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 76: amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 76: repealed, on 13 June 2013, by [section 56](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663328) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM228010"></a>
 
 #### 77 Contents of regional land transport strategies
 
-A regional land transport strategy must contain the following matters:
-
-- (a) inter-regional and intra-regional transport outcomes relevant to the region; and
-- (b) the strategic options for achieving those outcomes; and
-- (c) an assessment as to how the regional land transport strategy complies with [sections 75](#DLM228007) and [76](#DLM228008); and
-- (d) a statement of any relevant regional economic or land-use considerations, and the likely funding of any land transport infrastructure associated with those considerations; and
-- (e) a demand management strategy; and
-- (f) an assessment of the appropriate role for each land transport mode in the region; and
-- (g) an assessment of the role of education and enforcement in contributing to the land transport outcomes; and
-- (h) *\[Repealed\]*
-- (i) a statement that identifies any strategic option for which co-operation is required with other regions; and
-- (j) a statement that identifies persons or organisations who should be involved in the further development of strategic options; and
-- (k) measurable targets to be achieved to meet the outcomes of the regional land transport strategy; and
-- (l) a statement provided by an independent auditor of how the process followed by the regional transport committee or the Auckland Council complied with the requirements of this Act; and
-- (m) a summary of the policy relating to significance adopted by the regional transport committee or the Auckland Council under [section 106](#DLM228060).
-
-1998 No 110 [s 175(2)(j)–(p)](../1998/110-land-transport-act-1998.md#DLM435433); 2004 No 57 [s 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 77: substituted, on 1 August 2008, by [section 43](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313549) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 77(h): repealed, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
-- Section 77(l): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 77(m): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 77: repealed, on 13 June 2013, by [section 56](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663328) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM228011"></a>
 
 #### 78 Consultation requirements
 
-(1) When a regional transport committee or the Auckland Council prepares a proposed regional land transport strategy, it must consult—
-
-- (a) the adjoining regional councils and territorial authorities; and
-- (b) the approved organisations in the region; and
-- (c) the Secretary; and
-- (d) the Agency; and
-- (e) the Commissioner; and
-- (f) the New Zealand Historic Places Trust; and
-- (g) the New Zealand Railways Corporation; and
-- (h) representative groups of land transport users and providers (including representative groups of coastal shipping users and providers); and
-- (i) the Ministry of Health; and
-- (j) the Accident Compensation Corporation; and
-- (k) the district health boards in the region; and
-- (l) affected communities; and
-- (m) Māori of the region; and
-- (n) the public in the region.
-
-(2) In carrying out the consultation required by subsection (1), a regional transport committee or the Auckland Council must—
-
-- (a) act in accordance with the consultation principles set out in [section 82](../2002/84-local-government-act-2002.md#DLM172327) of the Local Government Act 2002; and
-- (b) use the special consultative procedure under [sections 83](../2002/84-local-government-act-2002.md#DLM172328), [87(2)(a)](../2002/84-local-government-act-2002.md#DLM172336), and [89](../2002/84-local-government-act-2002.md#DLM172338) of the Local Government Act 2002.
-
-(3) A regional transport committee complies with subsection (2) if the required consultation on the regional land transport strategy is carried out in conjunction with the relevant regional council’s consultation on its long-term plan or its annual plan under the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872).
-
-(3A) The Auckland Council complies with subsection (2) if the required consultation on the regional land transport strategy is carried out in conjunction with the Council's consultation on its long-term plan or its annual plan under the Local Government Act 2002.
-
-(4) When a regional transport committee or the Auckland Council is preparing a regional land transport strategy, an approved organisation and the Agency must assist the committee or the Council by giving it any reasonably requested information that it needs in order to prepare its strategy.
-
-1998 No 110 [s 179](../1998/110-land-transport-act-1998.md#DLM435448)
-
 <details><summary>Amendment history</summary>
 
-- Section 78: substituted, on 1 August 2008, by [section 43](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313549) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 78(1): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 78(2): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 78(3): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
-- Section 78(3A): inserted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 78(3A): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
-- Section 78(4): substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 78: repealed, on 13 June 2013, by [section 56](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663328) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1473907"></a>
 
 #### 79 Process for approving regional land transport strategies
 
-(1) A regional transport committee that has prepared a regional land transport strategy on behalf of a regional council must, after it has consulted under [section 78](#DLM228011), lodge the regional land transport strategy with the regional council.
-
-(2) The relevant regional council may, after considering a regional land transport strategy that has been lodged with it under subsection (1) or (3), decide—
-
-- (a) to approve the regional land transport strategy without modification; or
-- (b) to refer the regional land transport strategy back to the regional transport committee with a request that the regional transport committee reconsider 1 or more of the aspects of the regional land transport strategy.
-
-(3) If a regional council refers a regional land transport strategy back to its regional transport committee, the regional transport committee may, after reconsidering the aspects referred back to it by the regional council in its request, forward to the regional council either or both of the following:
-
-- (a) an amended regional land transport strategy that has been consulted on in accordance with [section 78](#DLM228011):
-- (b) any additional information that has been requested by the regional council or that the regional transport committee considers will help the regional council with its decision.
-
 <details><summary>Amendment history</summary>
 
-- Section 79: substituted, on 1 August 2008, by [section 43](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313549) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 79: repealed, on 13 June 2013, by [section 56](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663328) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1473911"></a>
 
 #### 80 Availability of regional land transport strategy
 
-As soon as practicable after it has approved a regional land transport strategy, a regional council must—
-
-- (a) forward copies of it to—
-  - (i) the Secretary; and
-  - (ii) the Agency; and
-  - (iii) the Commissioner; and
-  - (iv) the approved organisations in the region; and
-- (b) make a copy of the approved regional land transport strategy publicly available in accordance with [section 108](#DLM228062).
-
-1998 No 110 [s 177](../1998/110-land-transport-act-1998.md#DLM435439)
-
 <details><summary>Amendment history</summary>
 
-- Section 80: substituted, on 1 August 2008, by [section 43](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313549) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 80: repealed, on 13 June 2013, by [section 56](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663328) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM228019"></a>
 
 #### 81 Variation of regional land transport strategy
 
-(1) Subject to subsection (2), a regional council may vary its regional land transport strategy at any time.
-
-(2) The provisions of this Act that apply to the preparation and approval of a regional land transport strategy apply, with the necessary modifications, to a variation of a regional land transport strategy.
-
-(3) A variation forms part of the regional land transport strategy it varies.
-
-(4) Subsection (2) does not apply to any variations that are not significant.
-
-(5) A regional council must—
-
-- (a) monitor its regional land transport strategy; and
-- (b) promptly vary its regional land transport strategy if necessary to ensure that it is consistent with the national land transport strategy.
-
-1998 No 110 [s 176](../1998/110-land-transport-act-1998.md#DLM435436)
-
 <details><summary>Amendment history</summary>
 
-- Section 81: substituted, on 1 August 2008, by [section 43](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313549) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 81: repealed, on 13 June 2013, by [section 56](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663328) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM228022"></a>
 
 #### 82 Effect of regional land transport strategies
 
-(1) The Secretary must ensure that the actions of the Ministry take into account any relevant regional land transport strategies and any relevant regional public transport plans.
-
-(2) In exercising its powers or performing its functions and duties, the Agency must ensure that it takes into account any relevant regional land transport strategies and any relevant regional public transport plans.
-
-(3) The Commissioner must, except to the extent that his or her statutory functions or duties or common law obligations in any particular case otherwise require, ensure that in exercising or performing his or her functions, duties, and powers he or she takes into account any relevant regional land transport strategies and any relevant regional public transport plans.
-
-1998 No 110 [s 181](../1998/110-land-transport-act-1998.md#DLM435452)
-
 <details><summary>Amendment history</summary>
 
-- Section 82: substituted, on 1 August 2008, by [section 43](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313549) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 82(1): amended, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
-- Section 82(2): amended, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
-- Section 82(3): amended, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
+- Section 82: repealed, on 13 June 2013, by [section 56](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663328) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM228023"></a>
 
 #### 83 Progress reports on regional land transport strategy
 
-(1) Every 3 financial years a regional transport committee and the Auckland Council must prepare a progress report on the implementation of any regional land transport strategy in place during the previous 3 financial years.
-
-(2) The Secretary, the Agency, the Commissioner, and the approved organisations in the relevant region must supply to the regional transport committee, or the Auckland Council, as the case may be, such information within its or his or her possession or control as may be reasonably requested by the regional transport committee or the Auckland Council for the purposes of preparing its progress report.
-
-(3) Within 3 months after the close of the third financial year to which its progress report relates, the regional transport committee, on behalf of the relevant regional council or the Auckland Council, must—
-
-- (a) forward copies of the report to—
-  - (i) the Secretary; and
-  - (ii) the Agency; and
-  - (iii) the Commissioner; and
-  - (iv) the territorial authorities in the region; and
-- (b) make a copy of the progress report publicly available in accordance with [section 108](#DLM228062).
-
-1998 No 110 [s 182](../1998/110-land-transport-act-1998.md#DLM435455)
-
 <details><summary>Amendment history</summary>
 
-- Section 83: substituted, on 1 August 2008, by [section 43](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313549) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 83(1): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 83(2): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 83(3): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 83: repealed, on 13 June 2013, by [section 56](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663328) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 ### GPS
 
 <details><summary>Amendment history</summary>
 
-- Heading: substituted, on 1 August 2008, by [section 43](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313549) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Heading: repealed, on 13 June 2013, by [section 56](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663328) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
@@ -3686,78 +3259,49 @@ As soon as practicable after it has approved a regional land transport strategy,
 
 #### 84 Overview of GPS
 
-(1) A GPS, which is issued by the Minister every 3 financial years, enables the Minister to—
-
-- (a) guide the Agency and land transport sector on the outcomes and objectives, and the short- to medium-term impacts, that the Crown wishes to achieve—
-  - (i) through the national land transport programme; and
-  - (ii) from the allocation of the national land transport fund; and
-- (b) link the amount of revenue raised from road users with the planned levels of expenditure from the national land transport fund.
-
-(2) This section is intended by way of explanation only, and if this section is inconsistent with another provision of this Act or any other Act, then the other provision prevails.
-
 <details><summary>Amendment history</summary>
 
-- Section 84: substituted, on 1 August 2008, by [section 43](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313549) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 84: repealed, on 13 June 2013, by section 56 of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1473919"></a>
 
 #### 85 Status of GPS
 
-To avoid doubt, a GPS is not—
-
-- (a) a direction for the purposes of [Part 3](../2004/115-crown-entities-act-2004.md#DLM330348) of the Crown Entities Act 2004; and
-- (b) a regulation for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md); and
-- (c) a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
-
 <details><summary>Amendment history</summary>
 
-- Section 85: substituted, on 1 August 2008, by [section 43](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313549) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 85: repealed, on 13 June 2013, by [section 56](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663328) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1473924"></a>
 
 #### 86 Minister must issue GPS before national land transport programme
 
-(1) The Minister must issue a new GPS in advance of the expiry of the current national land transport programme.
-
-(2) A GPS must be in effect at all times over the same period as the current national land transport programme.
-
 <details><summary>Amendment history</summary>
 
-- Section 86: substituted, on 1 August 2008, by [section 43](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313549) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 86: repealed, on 13 June 2013, by [section 56](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663328) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM228034"></a>
 
 #### 87 Preparation of GPS
 
-(1) The Minister must, in preparing the GPS,—
-
-- (a) be satisfied that the GPS—
-  - (i) contributes to the aim of achieving an affordable, integrated, safe, responsive, and sustainable land transport system; and
-  - (ii) contributes to each of the following:
-    - (A) assisting economic development:
-    - (B) assisting safety and personal security:
-    - (C) improving access and mobility:
-    - (D) protecting and promoting public health:
-    - (E) ensuring environmental sustainability; and
-  - (iii) is consistent with any—
-    - (A) national land transport strategy:
-    - (B) national energy efficiency and conservation strategy; and
-- (b) take into account any relevant national policy statement that is in force under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
-- (c) have regard to the views of Local Government New Zealand and representative groups of land transport users and providers (including representative groups of coastal shipping users and providers).
-
-(2) Before issuing a GPS, the Minister must consult with the Agency about the proposed GPS.
-
 <details><summary>Amendment history</summary>
 
-- Section 87: substituted, on 1 August 2008, by [section 43](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313549) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 87: repealed, on 13 June 2013, by [section 56](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663328) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 ### Miscellaneous provisions
 
@@ -3771,48 +3315,25 @@ To avoid doubt, a GPS is not—
 
 #### 88 Content of GPS
 
-(1) The GPS sets out how land transport funding is intended to improve the land transport sector in the context of land transport policy.
-
-(2) The GPS must include the following:
-
-- (a) the short- to medium-term impacts that the Crown wishes to achieve through the allocation of funding from the national land transport fund:
-- (b) the activity classes to be funded from the national land transport fund:
-- (c) likely changes to the duties, fees, and charges paid into the national land transport fund for the first 3 years of the period covered by the GPS:
-- (d) an expenditure target for the national land transport programme for each of the first 3 years and any subsequent years that the Minister considers relevant:
-- (e) a maximum and minimum level of expenditure for the national land transport programme for each of the first 3 years and any subsequent years that the Minister considers relevant (subject to the ability to carry forward funds from the closing balance of the national land transport fund for a financial year to a future financial year):
-- (f) an allowable variation between expenses and capital expenditure incurred under the national land transport programme and the inflows received in the national land transport fund:
-- (g) funding ranges for each activity class for a period of 6 financial years:
-- (h) forecast funding ranges for each activity class for the period of 4 financial years following the first 6 financial years:
-- (i) overall investment likely to be made in the land transport sector over a period of 10 financial years and the likely or proposed funding sources:
-- (j) allowable reasons for varying the expenditure target identified in paragraph (d) when making funding allocation decisions:
-- (k) a statement of the Minister's expectations of how the Agency gives effect to the GPS.
-
-(3) The GPS may include the following:
-
-- (a) background, including any relevant transport outcomes and objectives and any relevant land transport policies:
-- (b) any relevant funding policy:
-- (c) subject to the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808), any additional expected funding for land transport activities, including (but not limited to) any money that Parliament may appropriate for the purpose:
-- (d) any other relevant matters.
-
 <details><summary>Amendment history</summary>
 
-- Section 88: substituted, on 1 August 2008, by [section 43](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313549) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 88: repealed, on 13 June 2013, by [section 56](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663328) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM228038"></a>
 
 #### 89 Agency to give effect to GPS in respect of funding of land transport system
 
-(1) The Agency must give effect to the GPS when performing its functions under [subpart 1](#DLM227128) of Part 2 in respect of land transport planning and funding.
-
-(2) To avoid doubt, the GPS may not impose an obligation on the Agency to approve or decline funding for a particular activity or any combinations of activities under [section 20](#DLM227180).
-
 <details><summary>Amendment history</summary>
 
-- Section 89: substituted, on 1 August 2008, by [section 43](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313549) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 89: repealed, on 13 June 2013, by [section 56](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663328) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 ### Amendments and repeals
 
@@ -3824,42 +3345,46 @@ To avoid doubt, a GPS is not—
 
 <a id="DLM228040"></a>
 
-#### 90 Amending current GPS
+#### 90 Amending GPS on land transport
 
-(1) The Minister may amend the current GPS at any time.
+(1) The Minister may amend the GPS on land transport at any time.
 
-(2) The provisions of this Act regarding the preparation and availability of a GPS—
+(2) The provisions of this Act regarding the preparation and availability of a GPS on land transport—
 
-- (a) apply with the necessary modifications to an amendment to the current GPS; but
-- (b) do not apply if the amendment to the current GPS is not significant.
-
-(3) An amendment forms part of the GPS it amends.
-
-(4) For the purposes of this section, **current GPS** means the GPS that is in effect over the same period as the current national land transport programme.
+- (a) apply with the necessary modifications to an amendment to the GPS on land transport; but
+- (b) do not apply if the amendment to the GPS on land transport is not significant.
 
 <details><summary>Amendment history</summary>
 
-- Section 90: substituted, on 1 August 2008, by [section 43](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313549) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 90: replaced, on 13 June 2013, by [section 57](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663329) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
 <a id="DLM228041"></a>
 
-#### 91 Availability of GPS
+#### 91 Availability of amended GPS on land transport
 
-As soon as practicable after issuing a GPS, the Minister must—
+As soon as practicable after issuing an amended GPS on land transport, the Minister must—
 
-- (a) present a copy of the GPS to the House of Representatives; and
-- (b) arrange for a copy of the GPS to be given to each of the following:
+- (a) present a copy of the amended GPS on land transport to the House of Representatives; and
+- (b) arrange for a copy of the amended GPS on land transport to be given to each of the following:
   - (i) the Secretary:
   - (ii) the Agency:
   - (iii) the Commissioner:
-  - (iv) every approved organisation; and
-- (c) make a copy of the GPS publicly available in accordance with [section 108](#DLM228062).
+  - (iv) every approved organisation:
+  - (v) the Auckland Council; and
+- (c) make a copy of the amended GPS on land transport publicly available in accordance with [section 108](#DLM228062).
 
 <details><summary>Amendment history</summary>
 
 - Section 91: substituted, on 1 August 2008, by [section 43](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313549) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 91 heading: amended, on 13 June 2013, by [section 58(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663331) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 91: amended, on 13 June 2013, by [section 58(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663331) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 91(a): amended, on 13 June 2013, by [section 58(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663331) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 91(b): amended, on 13 June 2013, by [section 58(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663331) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 91(b)(iv): replaced, on 13 June 2013, by [section 58(4)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663331) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 91(b)(v): inserted, on 13 June 2013, by [section 58(4)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663331) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 91(c): amended, on 13 June 2013, by [section 58(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663331) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
@@ -3900,10 +3425,10 @@ As soon as practicable after issuing a GPS, the Minister must—
 (2) This Act contains a range of accountability provisions relevant to the Agency's functions, duties, and powers under this Act, including the following:
 
 - (a) [section 11](#DLM227150), which concerns the annual report on the national land transport fund; and
-- (b) [sections 16](#DLM227168) and [17](#DLM227169), which concern the form and content of regional land transport programmes, and include procedures for the Agency to propose activities or combinations of activities for inclusion in a programme; and
+- (b) [section 16](#DLM227168), which concerns the form and content of regional land transport plans, and includes procedures for the Agency to propose activities for inclusion in a plan; and
 - (c) [section 19D](#DLM1471453), which concerns notification by the Agency about decisions not to include activities or combinations of activities in a national land transport programme; and
 - (d) [section 20D](#DLM1471917), which concerns the giving of reasons by the Agency for any decision to approve or decline funding for an activity or combination of activities under [section 20](#DLM227180); and
-- (e) [section 89](#DLM228038), which concerns the requirement for the Agency to give effect to the GPS when exercising its functions under [subpart 1](#DLM227128) of Part 2; and
+- (e) [section 70](#DLM1473476), which concerns the requirement for the Agency to give effect to the GPS on land transport when exercising its functions under [subpart 1](#DLM227128) of Part 2; and
 - (f) [section 96](#DLM228047), which concerns the Agency’s operating principles, systems, and procedures; and
 - (g) [section 100](#DLM228051), which concerns the Agency’s statement of intent; and
 - (h) [section 101](#DLM228053), which concerns monitoring and review of specified activities and procedures of the Agency by the Secretary; and
@@ -3914,6 +3439,8 @@ As soon as practicable after issuing a GPS, the Minister must—
 <details><summary>Amendment history</summary>
 
 - Section 92: substituted, on 1 August 2008, by [section 43](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313549) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 92(2)(b): replaced, on 13 June 2013, by [section 59(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663332) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 92(2)(e): replaced, on 13 June 2013, by [section 59(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663332) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
@@ -3937,11 +3464,12 @@ As soon as practicable after issuing a GPS, the Minister must—
 
 #### 94 Objective of Agency
 
-The objective of the Agency is to undertake its functions in a way that contributes to an affordable, integrated, safe, responsive, and sustainable land transport system.
+The objective of the Agency is to undertake its functions in a way that contributes to an effective, efficient, and safe land transport system in the public interest.
 
 <details><summary>Amendment history</summary>
 
 - Section 94: substituted, on 1 August 2008, by [section 43](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313549) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 94: amended, on 13 June 2013, by [section 60](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663333) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
@@ -3951,12 +3479,12 @@ The objective of the Agency is to undertake its functions in a way that contribu
 
 (1) The Agency has the following functions:
 
-- (a) to promote an affordable, integrated, safe, responsive, and sustainable land transport system:
+- (a) to contribute to an effective, efficient, and safe land transport system in the public interest:
 - (b) to investigate and review accidents and incidents involving transport on land in its capacity as the responsible safety authority, subject to any limitations set out in the [Transport Accident Investigation Commission Act 1990](../1990/99-transport-accident-investigation-commission-act-1990.md#DLM219710):
 - (c) to manage the State highway system, including planning, funding, design, supervision, construction, and maintenance and operations, in accordance with this Act and the [Government Roading Powers Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368):
-- (d) to deliver or manage the delivery of its other activities and combinations of activities, including (but not limited to) those relating to research, education, training, and coastal shipping:
+- (d) to deliver or manage the delivery of its other activities, including (but not limited to) those relating to research, education, and training:
 - (e) to manage funding of the land transport system, including (but not limited to)—
-  - (i) administration of land transport revenue and regional fuel taxes; and
+  - (i) administration of land transport revenue; and
   - (ii) auditing the performance of approved organisations in relation to activities approved by the Agency and the operation of the land transport disbursement accounts of approved organisations:
 - (f) to manage regulatory requirements for transport on land, including (but not limited to) maintaining and preserving records and documents concerning activities within the land transport system, and maintaining registers:
 - (g) to assist, advise, and co-operate with approved organisations:
@@ -3983,6 +3511,9 @@ The objective of the Agency is to undertake its functions in a way that contribu
 <details><summary>Amendment history</summary>
 
 - Section 95: substituted, on 1 August 2008, by [section 43](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313549) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 95(1)(a): replaced, on 13 June 2013, by [section 61(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663334) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 95(1)(d): replaced, on 13 June 2013, by [section 61(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663334) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 95(1)(e)(i): amended, on 13 June 2013, by [section 61(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663334) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 95(1)(ia): inserted, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
 
 </details>
@@ -3993,13 +3524,7 @@ The objective of the Agency is to undertake its functions in a way that contribu
 
 (1) In meeting its objective and undertaking its functions, the Agency must—
 
-- (a) exhibit a sense of social and environmental responsibility, which includes—
-  - (i) avoiding, to the extent reasonable in the circumstances, adverse effects on the environment; and
-  - (ii) ensuring, in relation to its functions under [section 95](#DLM228046), and to the extent practicable, that persons or organisations preparing regional land transport programmes—
-    - (A) take into account the views of affected communities; and
-    - (B) give land transport options and alternatives an early and full consideration in a manner that contributes to the matters in subparagraph (i) and subsubparagraph (A); and
-    - (C) provide early and full opportunities to the persons and organisations who are required to be consulted in order to contribute to the development of regional land transport programmes; and
-  - (iii) meeting the requirements of [section 18H](#DLM1471092) (Māori contribution to decision making); and
+- (a) exhibit a sense of social and environmental responsibility; and
 - (b) use its revenue in a manner that seeks value for money, and,—
   - (i) if the revenue is part of the national land transport fund, in accordance with [section 10(3)](#DLM227138); and
   - (ii) in all other cases, for the purpose for which it is collected; and
@@ -4018,6 +3543,7 @@ The objective of the Agency is to undertake its functions in a way that contribu
 <details><summary>Amendment history</summary>
 
 - Section 96: substituted, on 1 August 2008, by [section 43](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313549) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 96(1)(a): replaced, on 13 June 2013, by [section 62](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663335) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
@@ -4077,7 +3603,7 @@ In the course of performing its functions and exercising its powers, the Agency 
 
 (1) The Agency must, if so required by the Minister, include 1 or more of the following matters in its statement of intent under [section 139](../2004/115-crown-entities-act-2004.md#DLM330540) of the Crown Entities Act 2004:
 
-- (a) the basis on which the Agency will prepare the national land transport programme and how that programme will give effect to the GPS:
+- (a) the basis on which the Agency will prepare the national land transport programme and how that programme will give effect to the GPS on land transport:
 - (b) any requirement to review or revise the national land transport programme and the basis on which that review or revision is to be carried out:
 - (c) the basis on which the Agency will approve procurement procedures under [section 25](#DLM227500):
 - (d) any directions under [section 95(1)(j)](#DLM228046) or under [Part 3](../2004/115-crown-entities-act-2004.md#DLM330348) of the Crown Entities Act 2004:
@@ -4090,14 +3616,15 @@ In the course of performing its functions and exercising its powers, the Agency 
 <details><summary>Amendment history</summary>
 
 - Section 100: substituted, on 1 August 2008, by [section 43](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313549) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 100(1)(a): amended, on 13 June 2013, by [section 63](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663336) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
 <a id="DLM228053"></a>
 
-#### 101 Secretary must monitor and review specified activities and procedures
+#### 101 Secretary may monitor and review specified activities and procedures
 
-(1) The Secretary, for the purpose of evaluating the performance of the land transport funding and planning system, must monitor and review—
+(1) The Secretary, for the purpose of evaluating the performance of the land transport funding and planning system, may monitor and review—
 
 - (a) samples of activities or combinations of activities approved under [section 20](#DLM227180); and
 - (b) the Agency’s evaluation procedures under [sections 18J](#DLM1471095), [19A](#DLM1471450), [19B](#DLM1471451), and [20](#DLM227180); and
@@ -4121,6 +3648,8 @@ In the course of performing its functions and exercising its powers, the Agency 
 <details><summary>Amendment history</summary>
 
 - Section 101: substituted, on 1 August 2008, by [section 43](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313549) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 101 heading: amended, on 13 June 2013, by [section 64(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663337) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 101(1): amended, on 13 June 2013, by [section 64(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663337) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
@@ -4128,7 +3657,7 @@ In the course of performing its functions and exercising its powers, the Agency 
 
 #### 102 Monitoring and reporting on delivery of approved Police activities or combinations of Police activities
 
-(1) The Secretary, or the Agency if designated for the purpose by the Secretary, must monitor the delivery of Police activities or combinations of Police activities that the responsible Minister has approved under [section 18L](#DLM1471097).
+(1) The Agency must monitor the delivery of Police activities or combinations of Police activities that the responsible Minister has approved under [section 18L](#DLM1471097).
 
 (2) With respect to the matters approved under [section 18L](#DLM1471097), the Commissioner must, as agreed in writing by the responsible Minister and the Minister of Police, provide information relevant to those matters to any or all of the following:
 
@@ -4137,37 +3666,41 @@ In the course of performing its functions and exercising its powers, the Agency 
 - (c) the Secretary:
 - (d) the Agency.
 
-(3) The Secretary must provide the Minister and the Agency with a report on the performance of the Police in relation to the matters that the responsible Minister has approved under [section 18L](#DLM1471097).
+(3) The Agency must provide the Minister with a report on the performance of the Police in relation to the matters that the responsible Minister has approved under [section 18L](#DLM1471097).
 
-(4) If the Agency carries out the monitoring required under subsection (1), the Agency must assist the Secretary with the production of the report required under subsection (3).
+(4) *\[Repealed\]*
 
-(5) The Secretary must provide the Agency with a copy of the report referred to in subsection (3) before the Agency prepares its annual report on the national land transport fund under [section 11](#DLM227150).
+(5) *\[Repealed\]*
 
 (6) An agreement entered into by the responsible Minister and the Minister of Police under subsection (2) must be published or made available to the public in the manner that those Ministers jointly consider appropriate.
 
 <details><summary>Amendment history</summary>
 
 - Section 102: substituted, on 1 August 2008, by [section 43](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313549) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 102(1): amended, on 13 June 2013, by [section 65(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663338) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 102(3): amended, on 13 June 2013, by [section 65(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663338) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 102(4): repealed, on 13 June 2013, by [section 65(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663338) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 102(5): repealed, on 13 June 2013, by [section 65(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663338) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
 <a id="DLM228055"></a>
 
-#### 103 Secretary may declare State highways
+#### 103 Agency may declare State highways
 
-(1) After considering the recommendations of the Agency, the Secretary—
+(1) The Agency, with the consent of the Secretary,—
 
 - (a) may, by notice in the *Gazette*, declare a road to be a State highway; and
 - (b) must, by the same or a subsequent notice, define the route of the State highway by town, road name, or route position.
 
 (2) A road declared to be a State highway may include land that was not previously constituted as part of the road.
 
-(3) In determining the route of a State highway, the Secretary—
+(3) In determining the route of a State highway, the Agency—
 
 - (a) is not constrained to accept the route of an existing road; and
-- (b) may, if the Secretary thinks fit, declare, either permanently or temporarily, more than 1 State highway between any 2 places.
+- (b) may, if the Agency thinks fit, declare, either permanently or temporarily, more than 1 State highway between any 2 places.
 
-(4) The Secretary may vary or revoke a declaration made under subsection (1) in the manner that a declaration is made under subsection (1).
+(4) The Agency may vary or revoke a declaration made under subsection (1) in the manner that a declaration is made under subsection (1).
 
 (5) A revocation of a State highway constitutes the road as a local road for the purposes of this or any other Act.
 
@@ -4181,7 +3714,7 @@ In the course of performing its functions and exercising its powers, the Agency 
 
 (7) Subsection (6) does not limit the ability of the Agency to take similar action in respect of any other population group.
 
-(8) Before making a recommendation under subsection (1), the Agency must consult with any regional council or territorial authority that may be affected by the proposed declaration or revocation and, if the road concerned is within Auckland, the Agency must also consult Auckland Transport.
+(8) Before making a declaration under subsection (1) or varying or revoking a declaration under subsection (4), the Agency must consult any regional council or territorial authority that may be affected by the proposed declaration, variation, or revocation and, if the road concerned is within Auckland, the Agency must also consult Auckland Transport and the Auckland Council.
 
 (9) A declaration, variation, or revocation made under this section comes into force on a date to be specified in the relevant *Gazette* notice.
 
@@ -4190,7 +3723,12 @@ In the course of performing its functions and exercising its powers, the Agency 
 <details><summary>Amendment history</summary>
 
 - Section 103: substituted, on 1 August 2008, by [section 43](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313549) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 103(8): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 103 heading: amended, on 13 June 2013, by [section 66(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663339) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 103(1): replaced, on 13 June 2013, by [section 66(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663339) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 103(3): amended, on 13 June 2013, by [section 66(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663339) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 103(3)(b): amended, on 13 June 2013, by [section 66(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663339) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 103(4): amended, on 13 June 2013, by [section 66(4)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663339) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 103(8): replaced, on 13 June 2013, by [section 66(5)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663339) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
@@ -4292,21 +3830,27 @@ In the course of performing its functions and exercising its powers, the Agency 
 
 <a id="DLM228060"></a>
 
-#### 106 Functions of regional transport committee
+#### 106 Functions of regional transport committees
 
-(1) The functions of each regional transport committee are to prepare for approval by the relevant regional council—
+(1) The functions of each regional transport committee (other than the regional transport committee for Auckland) are—
 
-- (a) a regional land transport strategy for its region, or any variations to the strategy, or any reports on the strategy prepared under [subpart 1](#DLM1473932) of this Part; and
-- (b) a regional land transport programme for its region, or any variations to the programme prepared under [subpart 1](#DLM227128) of Part 2; and
-- (c) a regional fuel tax scheme for its region if the regional transport committee decides to recommend a scheme; and
-- (d) to provide the regional council with any advice and assistance the regional council may request in relation to its transport responsibilities.
+- (a) to prepare a regional land transport plan, or any variation to the plan, for the approval of the relevant regional council; and
+- (b) to provide the regional council with any advice and assistance the regional council may request in relation to its transport responsibilities.
 
-(2) Each regional transport committee and, in the case of Auckland, the Auckland Council and Auckland Transport must adopt a policy that determines significance in respect of variations made to regional land transport programmes and regional land transport strategies under [sections 18D](#DLM1471088) and [81](#DLM228019) (as the case may require).
+(2) Each regional transport committee, including the regional transport committee for Auckland, must adopt a policy that determines significance in respect of—
+
+- (a) variations made to regional land transport plans under [section 18D](#DLM1471088); and
+- (b) the activities that are included in the regional land transport plan under [section 16](#DLM227168).
+
+(3) A joint regional transport committee established under [section 105(9)](#DLM228058) must—
+
+- (a) prepare the joint regional land transport plan in accordance with [sections 14](#DLM227162) and [16](#DLM227168); and
+- (b) consult in accordance with [sections 18](#DLM227170) and [18A](#DLM1471085); and
+- (c) lodge the joint regional land transport plan with the relevant regional councils or Auckland Transport (as the case may be) in accordance with [section 18B](#DLM1471086).
 
 <details><summary>Amendment history</summary>
 
-- Section 106: substituted, on 1 August 2008, by [section 43](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313549) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 106(2): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 106: replaced, on 13 June 2013, by [section 68](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663341) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
@@ -4314,7 +3858,7 @@ In the course of performing its functions and exercising its powers, the Agency 
 
 #### 107 Procedure of committee
 
-(1) The persons appointed under [section 105(2)(d)](#DLM228058) to (i) and (3)(c) to (h) have full speaking rights but are not entitled to vote on matters related to regional land transport programmes.
+(1) *\[Repealed\]*
 
 (2) The provisions of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) and the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) concerning the meetings of committees of regional councils, so far as they are applicable and with the necessary modifications, apply in respect of meetings of the regional transport committees.
 
@@ -4323,9 +3867,13 @@ In the course of performing its functions and exercising its powers, the Agency 
 - (a) include any matter in a national land transport programme under [section 19C](#DLM1471452); or
 - (b) approve an activity or a combination of activities under [section 20](#DLM227180).
 
+(4) Despite [section 43(2)(b)](../2009/32-local-government-auckland-council-act-2009.md#DLM2044962) of the Local Government (Auckland Council) Act 2009, in the case of the regional transport committee for Auckland, the representative of the Agency has the same voting rights as that representative would have as a member of any other regional transport committee, including (but not limited to) voting rights for the purpose of preparing a regional land transport plan.
+
 <details><summary>Amendment history</summary>
 
 - Section 107: substituted, on 1 August 2008, by [section 43](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313549) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 107(1): repealed, on 13 June 2013, by [section 69(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663343) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 107(4): inserted, on 13 June 2013, by [section 69(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663343) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
@@ -4444,6 +3992,1154 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 
 *\[Repealed\]*
 
+<a id="DLM5285410"></a>
+
+## Part 5 Regulation of public transport
+
+<details><summary>Amendment history</summary>
+
+- Part 5: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+<a id="DLM5285411"></a>
+
+#### 114 Application of certain provisions of Local Government Act 2002 to Auckland Transport
+
+For the purposes of this Act, [sections 76 to 83A](../2002/84-local-government-act-2002.md#DLM172319), [87](../2002/84-local-government-act-2002.md#DLM172336), and [89](../2002/84-local-government-act-2002.md#DLM172338) of the Local Government Act 2002 apply, with any necessary modifications, to Auckland Transport as if it were a local authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 114: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+<a id="DLM5285412"></a>
+
+#### 115 Principles
+
+(1) All persons exercising powers or performing functions under this Part in relation to public transport services must be guided by each of the following principles to the extent relevant to the particular power or function:
+
+- (a) regional councils and public transport operators should work in partnership and collaborate with territorial authorities to deliver the regional public transport services and infrastructure necessary to meet the needs of passengers:
+- (b) the provision of public transport services should be coordinated with the aim of achieving the levels of integration, reliability, frequency, and coverage necessary to encourage passenger growth:
+- (c) competitors should have access to regional public transport markets to increase confidence that public transport services are priced efficiently:
+- (d) incentives should exist to reduce reliance on public subsidies to cover the cost of providing public transport services:
+- (e) the planning and procurement of public transport services should be transparent.
+
+(2) Without limiting subsection (1), the principles specified in subsection (1) must be taken into account by—
+
+- (a) the Agency when—
+  - (i) approving procurement procedures under [section 25(1)](#DLM227500):
+  - (ii) preparing guidelines to be issued under [section 95(1)](#DLM228046):
+  - (iii) approving the approach to procurement under [section 120(3)](#DLM5285419):
+- (b) the Environment Court when it considers an appeal against a regional public transport plan under [section 140](#DLM5285447):
+- (c) the Minister when the Minister considers making a recommendation under [section 150](#DLM5285459).
+
+2004 No 92 [s 4](../2004/92-human-assisted-reproductive-technology-act-2004.md#DLM319248)
+
+<details><summary>Amendment history</summary>
+
+- Section 115: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+<a id="DLM5285413"></a>
+
+#### 116 Public transport services must be provided under contract
+
+(1) Any public transport service operated in a region must be provided under contract with a regional council as part of a unit unless it is an exempt service.
+
+(2) A regional council must contract for the provision of every unit on an exclusive basis.
+
+<details><summary>Amendment history</summary>
+
+- Section 116: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+<a id="DLM5285414"></a>
+
+### Subpart 1 Regional public transport plan
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+<a id="DLM5285415"></a>
+
+#### 117 Purpose of regional public transport plans
+
+The purpose of a regional public transport plan is to provide—
+
+- (a) a means for encouraging regional councils and public transport operators to work together in developing public transport services and infrastructure; and
+- (b) an instrument for engaging with the public in the region on the design and operation of the public transport network; and
+- (c) a statement of—
+  - (i) the public transport services that are integral to the public transport network; and
+  - (ii) the policies and procedures that apply to those services; and
+  - (iii) the information and infrastructure that support those services.
+
+<details><summary>Amendment history</summary>
+
+- Section 117: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+<a id="DLM5285416"></a>
+
+#### 118 Validity of regional public transport plans not affected by certain events
+
+A regional public transport plan is not invalid merely because the regional council—
+
+- (a) has failed to complete the review of the regional public transport plan within the time required by [section 126(1)(b)](#DLM5285425); or
+- (b) has included any matter that is not within the scope of the regional land transport plan so long as the regional public transport plan is otherwise consistent with the regional land transport plan.
+
+<details><summary>Amendment history</summary>
+
+- Section 118: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+### General requirements
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+<a id="DLM5285418"></a>
+
+#### 119 Adoption of regional public transport plans
+
+(1) A regional council must, by resolution on or before 1 July 2015, adopt a regional public transport plan unless it does not intend to—
+
+- (a) enter into any contract for the supply of any public transport service:
+- (b) provide any financial assistance to any operator or user of—
+  - (i) a taxi service:
+  - (ii) a shuttle service.
+
+(2) A regional council may, by resolution at any time, vary or renew a regional public transport plan previously adopted by it.
+
+(3) The production in proceedings of a copy of a regional public transport plan purporting to have been adopted, varied, or renewed by a regional council under this section is, in the absence of evidence to the contrary, sufficient evidence of the plan and of the fact that it has been adopted, varied, or renewed in accordance with this section.
+
+(4) A regional council (or a territorial authority to which the responsibility is transferred under the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)) may not delegate the responsibility for adopting, varying, or renewing a regional public transport plan to a committee or other subordinate decision-making body, or a member or an officer of the council (or territorial authority, as the case may be), or any other person.
+
+(5) If a territorial authority has joined a regional transport committee under [section 105(11)](#DLM228058), the plan applying in the region of the regional transport committee applies to the entire area of the territorial authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 119: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+<a id="DLM5285419"></a>
+
+#### 120 Contents of regional public transport plans
+
+(1) A regional council, in a regional public transport plan,—
+
+- (a) must—
+  - (i) identify the public transport services that are integral to the public transport network that the regional council proposes to provide; and
+  - (ii) provide an outline of the routes, frequency, and hours of operation of the services identified under subparagraph (i); and
+  - (iii) arrange all of the public transport services identified under subparagraph (i) into units; and
+  - (iv) indicate the date by which a unit is expected to start operating; and
+  - (v) indicate the date by which any exempt service that is to be replaced by a unit is to be deregistered; and
+  - (vi) identify any units for which the regional council intends to provide financial assistance; and
+  - (vii) identify any taxi services or shuttle services for which the regional council intends to provide financial assistance; and
+  - (viii) describe how the network of public transport services and the services referred to in subparagraph (vii) will assist the transport-disadvantaged; and
+- (b) must specify any objectives and policies that are to apply to—
+  - (i) any units; and
+  - (ii) any services referred to in paragraph (a)(vii); and
+- (c) may describe exempt services but may not make them subject to the objectives and policies described in paragraph (b); and
+- (d) may state or describe any other matters that the regional council thinks fit.
+
+(2) Without limiting subsection (1)(b), a regional council must, in relation to any units, include in a regional public transport plan policies on—
+
+- (a) accessibility, quality, and performance; and
+- (b) fares and the method or formula or other basis for setting and reviewing those fares; and
+- (c) the process for establishing units; and
+- (d) the approach that will be taken to procuring the delivery of the service or services in a unit; and
+- (e) how the procurement of units will be phased in over time; and
+- (f) managing, monitoring, and evaluating the performance of units.
+
+(3) The approach to procurement specified in subsection (2)(d) must, in relation to a public transport service for which the regional council does not intend to provide financial assistance, be approved by the Agency.
+
+(4) A regional public transport plan must set out the policy the regional council will apply in determining whether a proposed variation to the regional public transport plan is significant for the purpose of [section 126(4)](#DLM5285425).
+
+(5) A regional public transport plan may—
+
+- (a) provide that an action described in the plan must or may be done by a regional council or a committee or other subordinate decision-making body or a member or officer of the regional council; and
+- (b) specify conditions that apply to that action.
+
+(6) Subsection (5) does not limit or affect anything in the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872).
+
+<details><summary>Amendment history</summary>
+
+- Section 120: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+<a id="DLM5285420"></a>
+
+#### 121 Notification and provision of copies of plans
+
+(1) If a regional council adopts or varies a regional public transport plan, the regional council must—
+
+- (a) ensure that notice is given, as soon as practicable, in the relevant newspaper circulating in the region of the adoption or variation of the plan and its availability for inspection and purchase; and
+- (b) give, as soon as practicable, to the operator of every public transport service in the region, and to every person who has notified the regional council of a proposal to operate an exempt service in the region, written or electronic notice of the adoption and a copy of the plan (or variation); and
+- (c) within 20 working days of adopting or varying a regional public transport plan,—
+  - (i) notify, in writing or electronically, each of the following of the regional public transport plan or variation:
+    - (A) the Agency:
+    - (B) the Secretary:
+    - (C) the Minister of Education:
+    - (D) the relevant railway line access provider:
+    - (E) territorial authorities in the region:
+    - (F) the relevant regional transport committee:
+    - (G) in the case of a plan or a variation adopted by Auckland Transport, the Auckland Council; and
+  - (ii) ensure that—
+    - (A) copies of the plan or variation are kept at the regional council’s principal office and such other places that the regional council appoints and made available for public inspection, free of charge, and for purchase at a reasonable price; and
+    - (B) a copy of the plan or variation is made available on the regional council’s Internet site.
+
+(2) A regional council may publish a regional public transport plan and a regional land transport plan as a single document.
+
+<details><summary>Amendment history</summary>
+
+- Section 121: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+<a id="DLM5285421"></a>
+
+#### 122 When regional public transport plans take effect
+
+A regional public transport plan takes effect on the day that is 20 working days after the date on which the regional council adopts the plan.
+
+<details><summary>Amendment history</summary>
+
+- Section 122: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+<a id="DLM5285422"></a>
+
+#### 123 Good-faith exclusion of regional councils from liability to pay compensation
+
+(1) Nothing included in a regional public transport plan in good faith makes a regional council liable to pay compensation to any person.
+
+(2) Nothing makes a regional council liable to pay compensation to any person for anything that is done in good faith by the regional council in—
+
+- (a) removing an exempt service from the register; or
+- (b) removing details of a variation to an exempt service from the register; or
+- (c) declining to register an exempt service; or
+- (d) declining to record a variation to an exempt service in the register.
+
+<details><summary>Amendment history</summary>
+
+- Section 123: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+<a id="DLM5285423"></a>
+
+#### 124 Matters to take into account when adopting regional public transport plans
+
+A regional council must, before adopting a regional public transport plan,—
+
+- (a) be satisfied that the plan—
+  - (i) contributes to the purpose of this Act; and
+  - (ii) has been prepared in accordance with any relevant guidelines that the Agency has issued; and
+  - (iii) is, if it includes a matter that is not within the scope of the regional land transport plan, otherwise consistent with that plan; and
+- (b) be satisfied that it has applied the principles specified in [section 115(1)](#DLM5285412); and
+- (c) take into account—
+  - (i) any national energy efficiency and conservation strategy; and
+  - (ii) any relevant regional policy statement, regional plan, district plan, or proposed regional plan or district plan under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
+  - (iii) the public transport funding likely to be available within the region; and
+  - (iv) the need to obtain the best value for money, having regard to the desirability of encouraging a competitive and efficient market for public transport services; and
+  - (v) the views of public transport operators in the region; and
+- (d) consider the needs of persons who are transport-disadvantaged.
+
+<details><summary>Amendment history</summary>
+
+- Section 124: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+<a id="DLM5285424"></a>
+
+#### 125 Consultation requirements for regional public transport plans
+
+(1) When preparing a draft regional public transport plan, a regional council must consult—
+
+- (a) the relevant regional transport committee (and, in the case of Auckland Transport, the Auckland Council and each affected local board of the Auckland Council); and
+- (b) the Agency; and
+- (c) every operator of a public transport service in the region; and
+- (d) every person who has notified the regional council of a proposal to operate an exempt service in the region; and
+- (e) the Minister of Education; and
+- (f) the territorial authorities in the region; and
+- (g) the relevant railway line access provider.
+
+(2) Before adopting a regional public transport plan, a regional council or Auckland Transport (as the case may be)—
+
+- (a) must consult in accordance with the consultative principles specified in [section 82](../2002/84-local-government-act-2002.md#DLM172327) of the Local Government Act 2002; and
+- (b) may use the special consultative procedure specified in [sections 83](../2002/84-local-government-act-2002.md#DLM172328), [87](../2002/84-local-government-act-2002.md#DLM172336), and [89](../2002/84-local-government-act-2002.md#DLM172338) of the Local Government Act 2002, and those sections apply for the purposes of this section with the necessary modifications.
+
+(3) A regional council that is preparing a regional public transport plan may request any information from any territorial authority within its region that the regional council considers necessary to perform its functions under this Act in relation to that plan, and the territorial authority must promptly comply with that request.
+
+(4) A regional council may carry out consultation on a proposal to adopt a regional public transport plan in conjunction with the relevant regional transport committee’s consultation on its regional land transport plan under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 125: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+<a id="DLM5285425"></a>
+
+#### 126 Currency and variation of regional public transport plans
+
+(1) A regional public transport plan adopted under [section 119](#DLM5285418)—
+
+- (a) must, at all times, be kept current for a period of not less than 3 years in advance, but not more than 10 years in advance; and
+- (b) may be reviewed by the regional council from time to time, but must be reviewed and, if necessary, renewed or varied at the same time as, or as soon as practicable after, the public transport service components of a regional land transport plan are approved or varied.
+
+(2) Subject to subsections (4) and (5), the provisions of this Act that apply to the adoption of a regional public transport plan apply with the necessary modifications to a variation or renewal of a regional public transport plan.
+
+(3) A variation forms part of the regional public transport plan it varies.
+
+(4) [Section 125(1)](#DLM5285424) does not apply in respect of a proposed variation to a regional public transport plan if the variation is not significant, in which case, for the purposes of section 125(2)(a), the persons who will or may be affected by, or have an interest in, the proposed variation include public transport operators and those persons who have notified the regional council of a proposal to operate a public transport service in the region.
+
+(5) Subsection (4) does not apply to a variation that would alter the policy that the regional council applies in determining whether a proposed variation to a regional public transport plan is significant.
+
+(6) A regional council may, by resolution publicly notified, correct minor errors in a regional public transport plan but only if the correction does not affect an existing right, interest, or duty of any person or organisation that is affected by or has an interest in the regional public transport plan.
+
+<details><summary>Amendment history</summary>
+
+- Section 126: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+<a id="DLM5285426"></a>
+
+#### 127 Power to require information from operators of public transport services
+
+(1) A regional council—
+
+- (a) may require an operator of a unit to provide the regional council with patronage data and fare revenue data for that unit; and
+- (b) must publish—
+  - (i) patronage data provided under paragraph (a); and
+  - (ii) data that shows the extent to which the unit is subsidised; and
+- (c) may disclose the fare revenue data provided under paragraph (a) to any person who is registered by the regional council to tender for the provision of a unit.
+
+(2) A regional council may require the information required under subsection (1) to be provided to the regional council in any specified form in which, having regard to the manner in which the information is kept by the operator, it is reasonable to expect the operator to provide it.
+
+<details><summary>Amendment history</summary>
+
+- Section 127: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+<a id="DLM5285427"></a>
+
+#### 128 Power to require information from regional councils and Auckland Transport
+
+(1) The Agency may require a regional council to provide it with information related to public transport planning, contracting, and monitoring that is necessary to enable the Agency to perform its functions under this Act, including information provided to the regional council under [section 127](#DLM5285426).
+
+(2) If the Agency requires the regional council to provide information under subsection (1), the regional council must provide the information as soon as is reasonably practicable.
+
+(3) The Auckland Council may require Auckland Transport to provide it with any information related to the preparation of Auckland Transport’s regional public transport plan that is necessary to enable the Auckland Council to perform its function of providing funds to Auckland Transport for land transport purposes under the [Local Government (Auckland Council) Act 2009](../2009/32-local-government-auckland-council-act-2009.md#DLM2044900), including information provided to Auckland Transport under [section 127](#DLM5285426).
+
+(4) If the Auckland Council requires Auckland Transport to provide any information under subsection (3), Auckland Transport must provide the information as soon as is reasonably practicable.
+
+<details><summary>Amendment history</summary>
+
+- Section 128: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+<a id="DLM5285428"></a>
+
+#### 129 Disclosure of information received under sections 127 and 128
+
+(1) If a regional council or the Auckland Council (an **organisation**) receives under [section 127](#DLM5285426) or [128](#DLM5285427) fare revenue data that may, in the organisation’s opinion, be withheld under [section 7(2)(b)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122287) of the Local Government Official Information and Meetings Act 1987 or that has been described by the operator of the unit that provided it as commercially sensitive, the organisation must not disclose the fare revenue data without the operator’s consent except—
+
+- (a) to registered tenderers under [section 127(1)(c)](#DLM5285426); or
+- (b) to the organisation’s professional advisers; or
+- (c) in the case of information received by an organisation that is a regional council, to those persons or entities engaged by the regional council to carry out public transport planning, contracting, or monitoring; or
+- (d) to the Agency, in accordance with [section 128(2)](#DLM5285427); or
+- (e) in the case of information received by Auckland Transport, to the Auckland Council, in accordance with [section 128(4)](#DLM5285427); or
+- (f) subject to subsection (2), in response to a request made under the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241); or
+- (g) where the fare revenue data was provided to the organisation 5 years or more before the date of the disclosure; or
+- (h) where—
+  - (i) the operator of the unit (the **former operator**) no longer exists; and
+  - (ii) the former operator’s public transport business has not been disposed of as a going concern to any other person.
+
+(2) If an organisation receives a request under the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) to release any information described in subsection (1),—
+
+- (a) the organisation must make all reasonable efforts to notify immediately the person who provided the information to the organisation that a request to release the information has been received; and
+- (b) the person must, within 10 working days after receiving the notice, advise the organisation whether that person believes the information should be withheld under [section 7(2)(b)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122287) of the Local Government Official Information and Meetings Act 1987 and give reasons for that belief; and
+- (c) the organisation may release the information after the expiry of the period specified in paragraph (b) if, having complied with its obligations under this subsection and having regard to the person’s response (if any), the organisation cannot identify any reason for withholding the information under the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241).
+
+(3) If the Agency receives under [section 128(1)](#DLM5285427) fare revenue data that was provided to a regional council under [section 127](#DLM5285426) and that may, in the Agency’s opinion, be withheld under [section 9(2)(b)](../1982/156-official-information-act-1982.md#DLM65371) of the Official Information Act 1982 or has been described by the operator of the unit that provided it as commercially sensitive, the Agency must not disclose that information without the operator’s consent except—
+
+- (a) to the Agency’s professional advisers; or
+- (b) subject to subsection (4), in response to a request made under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784); or
+- (c) where the information received from the regional council was provided to the regional council 5 years or more before the date of the Agency’s disclosure; or
+- (d) where—
+  - (i) the operator of the unit (the **former operator**) no longer exists; and
+  - (ii) the former operator’s public transport business has not been disposed of as a going concern to any other person.
+
+(4) If the Agency receives a request under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) to release any information described in subsection (3),—
+
+- (a) the Agency must make all reasonable efforts to notify immediately the person who provided the information to the regional council that a request to release the information has been received by the Agency; and
+- (b) the person must, within 10 working days after receiving the notice, advise the Agency whether that person believes the information should be withheld under [section 9(2)(b)](../1982/156-official-information-act-1982.md#DLM65371) of the Official Information Act 1982 and give reasons for that belief; and
+- (c) the Agency may release the information after the expiry of the period specified in paragraph (b) if, having complied with its obligations under this subsection and having regard to the person’s response (if any), the Agency cannot identify any reason for withholding the information under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784).
+
+<details><summary>Amendment history</summary>
+
+- Section 129: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+<a id="DLM5285430"></a>
+
+### Subpart 2 Registration of exempt services
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+### Register of exempt services
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+<a id="DLM5285432"></a>
+
+#### 130 All exempt services to be registered
+
+(1) No person may operate an exempt service specified in subsection (2) in a region unless, at the time it is operated, the service is registered with the regional council of that region.
+
+(2) The following public transport services are exempt services:
+
+- (a) an inter-regional public transport service:
+- (b) a public transport service,—
+  - (i) in a region that is required to have a regional public transport plan, that—
+    - (A) begins, or is to begin, operating after the plan is adopted; and
+    - (B) is not identified in the plan as integral to the public transport network; and
+    - (C) operates without a subsidy for the provision of the service:
+  - (ii) in a region that is not required to have a regional public transport plan, that operates within the region:
+- (c) a public transport service that is specified as an exempt service by an Order in Council made under [section 150](#DLM5285459).
+
+(3) For the purposes of subsection (2)(b)(i)(C), **subsidy** does not include anything done under an agreement between a regional council and an operator to reduce passenger fares.
+
+<details><summary>Amendment history</summary>
+
+- Section 130: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+<a id="DLM5285434"></a>
+
+#### 131 Register of exempt services
+
+(1) A regional council must keep a current register of all public transport services that are exempt services.
+
+(2) A regional council must record in the register—
+
+- (a) the name of the operator of the exempt service; and
+- (b) if the operator is a company that is not a listed company, the name of each shareholder of the operator (or, if the operator is a subsidiary within the meaning of [section 5](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993, the name of its ultimate holding company); and
+- (c) the contact details of the operator of the exempt service, including the operator’s business address, telephone number, email address (if any), and Internet site (if any); and
+- (d) the routes of the exempt service; and
+- (e) the date the exempt service is intended to begin.
+
+(3) Despite subsection (1), a public transport service that was operating as a registered exempt service before it was identified in the regional council’s regional public transport plan as integral to the public transport network must remain on the register and may continue operating as if it were an exempt service until it is deregistered under [section 137](#DLM5285442).
+
+<details><summary>Amendment history</summary>
+
+- Section 131: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+<a id="DLM5285435"></a>
+
+#### 132 Contents of register to be made available to public
+
+A regional council that keeps a register of exempt services under this subpart must ensure that—
+
+- (a) the information on the register is reasonably readily available for public inspection, whether in written or electronic form, free of charge and during normal office hours; and
+- (b) a copy of the information that is on the register can be made available for purchase by the public at a reasonable price.
+
+<details><summary>Amendment history</summary>
+
+- Section 132: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+<a id="DLM5285436"></a>
+
+#### 133 Notification of proposal to operate or vary exempt services
+
+(1) In accordance with the applicable period referred to in subsection (4), a person who proposes to—
+
+- (a) operate an exempt service must notify every regional council in whose region the proposed service is to operate of—
+  - (i) the name of the operator; and
+  - (ii) the name of each shareholder of the operator (or, if the operator is a subsidiary within the meaning of [section 5](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993, the name of its ultimate holding company) if the operator is a company that is not a listed company; and
+  - (iii) the contact details of the operator (including the operator’s business address, telephone number, email address, and Internet site address (if any)); and
+  - (iv) the proposed route or routes of the service; and
+  - (v) the date the service is intended to commence; and
+  - (vi) the timetables for the service; and
+  - (vii) the stops, stations, or terminals for the service:
+- (b) vary any of the details of an exempt service described in paragraph (a)(i) to (iv), (vi), and (vii) must notify that regional council of—
+  - (i) the variation; and
+  - (ii) the date the variation is intended to take effect; and
+  - (iii) the intended duration of the variation.
+
+(2) With the consent of the regional council concerned, any notice required by this section to be given by any person may—
+
+- (a) be given by an organisation on behalf of the person; and
+- (b) relate to any number of exempt services.
+
+(3) The regional council may, with the agreement of the operator, reduce or waive the period of notice required by subsection (1) if it is satisfied that the public would not be unreasonably disadvantaged by the earlier commencement or variation of the exempt service.
+
+(4) For the purposes of subsection (1), **applicable period** means not less than 15 working days before the exempt service or variation is intended to commence.
+
+(5) For the purposes of subsection (1)(b), **exempt service** includes a service that—
+
+- (a) was registered under the [Public Transport Management Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md); and
+- (b) will continue to operate as an exempt service under this Part.
+
+<details><summary>Amendment history</summary>
+
+- Section 133: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+<a id="DLM5285439"></a>
+
+#### 134 Grounds for declining registration or variation of exempt services
+
+(1) A regional council may, on the grounds set out in subsection (2), decline to—
+
+- (a) register an exempt service; or
+- (b) record in the register a variation of the route or routes of an exempt service.
+
+(2) The grounds are that—
+
+- (a) the exempt service, or the variation of the route or routes, is—
+  - (i) likely to have a material adverse effect on the financial viability of any unit; or
+  - (ii) likely to increase the net cost to the regional council of any unit; or
+  - (iii) contrary to sound traffic management or any environmental factor identified by the regional council as important to its region; or
+- (b) the regional council is yet to adopt its regional public transport plan; or
+- (c) the regional council has adopted a regional public transport plan and it identifies the service as integral to the public transport network.
+
+<details><summary>Amendment history</summary>
+
+- Section 134: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+<a id="DLM5285440"></a>
+
+#### 135 Process for declining registrations or variations of exempt services
+
+If a regional council declines to register an exempt service or record in the register a variation of a route of an exempt service under [section 134](#DLM5285439), it must, within 15 working days (or such longer period as the regional council and operator may agree) of receiving notice under [section 133(1)](#DLM5285436), give written notice to the operator of—
+
+- (a) the decision; and
+- (b) the reasons for the decision and a summary of the information supporting the decision; and
+- (c) the operator's right under [section 141](#DLM5285448) to appeal against the decision.
+
+<details><summary>Amendment history</summary>
+
+- Section 135: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+<a id="DLM5285441"></a>
+
+#### 136 Registration of and variation to exempt services
+
+(1) Within 15 working days (or such longer period as the regional council and operator may agree) of receiving a notice under [section 133(1)](#DLM5285436), a regional council must (as the case may be)—
+
+- (a) register the exempt service to which the notice relates, unless the regional council declines to register the service under [section 134](#DLM5285439); or
+- (b) record in the register the variation of the details of the exempt service to which the notice relates, unless the variation relates to the route or routes of the exempt service and is declined by the regional council under [section 134](#DLM5285439).
+
+(2) The registration of an exempt service or the variation of an exempt service under this section remains in effect until the service is deregistered, or the details of the variation are removed, in accordance with [section 137(1), (2), or (4)](#DLM5285442), or [139(3)](#DLM5285444).
+
+<details><summary>Amendment history</summary>
+
+- Section 136: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+<a id="DLM5285442"></a>
+
+#### 137 Deregistration of exempt services and removing details of variations
+
+(1) A regional council may, at any time, deregister all or part of an exempt service if the regional council is satisfied that the operator—
+
+- (a) has persistently failed to operate the exempt service or part of the exempt service; or
+- (b) has failed to commence operating the exempt service within 90 days after the registration of the exempt service.
+
+(2) A regional council may, at any time, remove the details of a variation to the route or routes of an exempt service from the register, if the regional council is satisfied that the exempt service has failed to commence operating in accordance with the variation within 90 days after the regional council records the details of the variation in the register.
+
+(3) A regional council may not deregister all or part of an exempt service under subsection (1) or remove the details of a variation under subsection (2) if the operator has failed to operate the exempt service owing to circumstances beyond the reasonable control of the operator.
+
+(4) A regional council must, on the date specified by the regional council in a notice to the operator, deregister a public transport service that was operating as an exempt service before it was—
+
+- (a) required, by Order in Council, to be replaced by a unit; and
+- (b) identified in the regional council's regional public transport plan as integral to the public transport network.
+
+<details><summary>Amendment history</summary>
+
+- Section 137: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+<a id="DLM5285443"></a>
+
+#### 138 Process for deregistering exempt services or removing details of variations
+
+(1) A regional council may not deregister all or part of an exempt service or remove the details of a variation to an exempt service from the register under [section 137](#DLM5285442) unless it has first—
+
+- (a) notified the operator of the service of its intention to deregister all or part of the service or remove the details of the variation to the service from the register, and of—
+  - (i) the reasons for its intention and a summary of the information supporting those reasons; and
+  - (ii) the procedure to be followed in making a final decision; and
+  - (iii) the operator's right under [section 141](#DLM5285448) to appeal against a final decision; and
+- (b) given the operator the opportunity to make written submissions and, if the operator wishes, be heard within 30 working days after receiving the notice from the regional council (or such longer period as the regional council and operator may agree).
+
+(2) If the operator requests a hearing, the regional council must—
+
+- (a) appoint a time and place for the hearing and give reasonable notice of this to the operator; and
+- (b) hear the matter in public, unless permitted to do otherwise by the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241); and
+- (c) establish a procedure for hearing the matter that is appropriate and fair in the circumstances.
+
+(3) In determining an appropriate procedure for a hearing, the regional council must—
+
+- (a) avoid any unnecessary formality; and
+- (b) not permit anyone other than the chairperson or a member of the regional council to question the operator; and
+- (c) permit the operator to be heard (either in person or by a representative) and submit evidence; and
+- (d) permit an officer of the council to present advice and reports; and
+- (e) not permit any other person to be heard at the hearing except by agreement with the operator.
+
+(4) If the regional council makes a final decision to deregister an exempt service or remove from the register the details of a variation to an exempt service, the regional council must give written notice to the operator of—
+
+- (a) the decision; and
+- (b) the reasons for the decision and a summary of the information supporting the decision; and
+- (c) the date on which the deregistration or the removal of the details of the variation takes effect (which may not be earlier than the date of notification); and
+- (d) the operator's right under [section 141](#DLM5285448) to appeal against the decision.
+
+(5) This section does not apply to the deregistration of a public transport service under [section 137(4)](#DLM5285442).
+
+<details><summary>Amendment history</summary>
+
+- Section 138: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+<a id="DLM5285444"></a>
+
+#### 139 Withdrawal of exempt services
+
+(1) The operator of an exempt service who proposes to withdraw from providing the exempt service must notify the regional council in whose region the exempt service is registered of that proposal not less than 15 working days before the exempt service is to cease operating.
+
+(2) The regional council may reduce or waive the period of notice required by subsection (1), if it is satisfied that the public would not be unreasonably disadvantaged by the earlier withdrawal of the exempt service.
+
+(3) The regional council must remove the withdrawn exempt service from the register of exempt services within 15 working days after the date that the exempt service ceases to operate.
+
+<details><summary>Amendment history</summary>
+
+- Section 139: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+<a id="DLM5285445"></a>
+
+### Subpart 3 Miscellaneous
+
+<details><summary>Amendment history</summary>
+
+- Subpart 3: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+### Appeals
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+<a id="DLM5285447"></a>
+
+#### 140 Right to appeal to Environment Court
+
+(1) An operator of a public transport service may appeal to the Environment Court against the arrangement of public transport services into units and the allocation of those units in a regional public transport plan if affected by the arrangement or allocation.
+
+(2) An operator of a public transport service who wishes to appeal must lodge a notice of appeal with the Environment Court within 15 working days after receiving notice of the adoption and a copy of the plan under [section 121(1)(b)](#DLM5285420) or a longer time that the court allows.
+
+(3) An operator of a public transport service who lodges a notice of appeal with the Environment Court under subsection (2) must serve a copy of the notice on the regional council and every other operator of a public transport service in the region within 5 working days after the appeal is lodged.
+
+(4) The New Zealand Transport Agency has the right to appear and be heard during any appeal under this section.
+
+(5) The court must hear the appeal on the merits of the case and do 1 or more of the following:
+
+- (a) dismiss the appeal:
+- (b) refer the plan back to the regional council to modify in accordance with any directions of the court.
+
+(6) The court may not direct a regional council to modify a plan in a manner that would impose an additional financial obligation on the regional council or any other person, unless the regional council or other person consents to that modification of the plan.
+
+(7) [Part 11](../1991/69-resource-management-act-1991.md#DLM237637) of the Resource Management Act 1991, and any regulations made under that Act that relate to that Part, apply to an appeal under this section with all necessary modifications.
+
+(8) A notice of appeal must state any matters that regulations made under the Resource Management Act 1991 require to be stated in the case of an appeal under [section 120](../1991/69-resource-management-act-1991.md#DLM234891) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 140: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+<a id="DLM5285448"></a>
+
+#### 141 Appeals to District Court
+
+(1) A person may appeal to a District Court against an adverse decision relating to that person if the person is an operator of an exempt service or a proposed exempt service that is the subject of the decision.
+
+(2) For the purposes of subsection (1), **adverse decision** means a decision of a regional council to—
+
+- (a) decline to register an exempt service under [section 134](#DLM5285439); or
+- (b) decline to record in the register a variation of the route or routes of an exempt service under [section 134](#DLM5285439); or
+- (c) deregister an exempt service under [section 137](#DLM5285442); or
+- (d) remove the details of a variation of the route or routes of an exempt service from the register under [section 137](#DLM5285442).
+
+<details><summary>Amendment history</summary>
+
+- Section 141: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+<a id="DLM5285449"></a>
+
+#### 142 Procedure for appeals to District Court
+
+(1) An appeal under [section 141](#DLM5285448) must be brought, in accordance with the procedure under [Part 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009, no later than 20 working days after the date on which the appellant was notified under this Act of the decision appealed against or within any further period that the District Court may allow.
+
+(2) Subject to subsection (1), an appeal must be made and determined in accordance with [Part 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 and the rules of the District Court made under that Act.
+
+(3) Subject to [sections 144](#DLM5285451) and [145](#DLM5285452), the decision of the District Court on an appeal under [section 141](#DLM5285448) is final.
+
+<details><summary>Amendment history</summary>
+
+- Section 142: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+<a id="DLM5285450"></a>
+
+#### 143 Decisions of regional councils to continue in force pending appeals, etc
+
+(1) Subject to subsection (2), a decision of a regional council appealed against under [section 141](#DLM5285448), [144](#DLM5285451), or [145](#DLM5285452) continues in force pending the determination of the appeal, and no person is excused from complying with a provision of this Act on the grounds that an appeal is pending.
+
+(2) Pending the outcome of an appeal, a District Court may suspend the regional council’s decision if the court is satisfied that public safety would not be compromised.
+
+<details><summary>Amendment history</summary>
+
+- Section 143: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+<a id="DLM5285451"></a>
+
+#### 144 Appeals to High Court on questions of law
+
+(1) A party to an appeal under [section 141](#DLM5285448) who is dissatisfied with the decision of the District Court on the ground that it is erroneous in law may appeal to the High Court on that question of law.
+
+(2) The High Court Rules and [sections 74 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 144: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+<a id="DLM5285452"></a>
+
+#### 145 Further appeals to Court of Appeal
+
+(1) A party to an appeal under [section 144](#DLM5285451) who is dissatisfied with the decision of the High Court in respect of the appeal may, with the leave of the High Court or (if that leave is declined) with special leave of the Court of Appeal, appeal to the Court of Appeal on that question of law.
+
+(2) The Court of Appeal may make any order or determination that it thinks fit in relation to the appeal.
+
+(3) Except as provided in this section, the procedure in respect of an appeal under this section must be in accordance with the applicable provisions of the High Court Rules or the Court of Appeal Rules, as the case may be.
+
+<details><summary>Amendment history</summary>
+
+- Section 145: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+### Offences
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+<a id="DLM5285454"></a>
+
+#### 146 Operating unregistered exempt services
+
+(1) A person who, without reasonable excuse, operates, in a region, an exempt service that is not registered under [section 136](#DLM5285441) in that region commits an offence and is liable on summary conviction to a fine not exceeding—
+
+- (a) $30,000, in the case of a first offence against this section; and
+- (b) $60,000, in the case of a second or subsequent offence against this section.
+
+(2) However, subsection (1) does not apply if the person was operating in accordance with [section 131(3)](#DLM5285434), [153(2)](#DLM5285464), or [154(2)](#DLM5285465).
+
+<details><summary>Amendment history</summary>
+
+- Section 146: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+<a id="DLM5285455"></a>
+
+#### 147 Operating public transport services that are not exempt or contracted
+
+(1) A person who, without reasonable excuse, operates, in a region, a public transport service that is not an exempt service and is not provided as a unit or part of a unit under contract with the regional council commits an offence and is liable on summary conviction to a fine not exceeding—
+
+- (a) $30,000, in the case of a first offence against this section; and
+- (b) $60,000, in the case of a second or subsequent offence against this section.
+
+(2) However, subsection (1) does not apply if the person was operating—
+
+- (a) in accordance with [section 131(3)](#DLM5285434), [153(2)](#DLM5285464), [154(2)](#DLM5285465), or [157](#DLM5285468); or
+- (b) under a contract that is funded in accordance with [section 26(e)](#DLM227502).
+
+<details><summary>Amendment history</summary>
+
+- Section 147: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+<a id="DLM5285456"></a>
+
+#### 148 Varying registered exempt services without giving notice required by section 133
+
+A person who, without reasonable excuse, operates, in a region, a registered exempt service and varies the route or routes, timetables, or stops, stations, or terminals of the registered exempt service without giving the notice required under [section 133](#DLM5285436) commits an offence and is liable on summary conviction to a fine not exceeding—
+
+- (a) $30,000, in the case of a first offence against this section; and
+- (b) $60,000, in the case of a second or subsequent offence against this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 148: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+<a id="DLM5285457"></a>
+
+#### 149 Power to inspect records
+
+(1) For the purpose of ascertaining whether the provisions of this Part have been or are being complied with by any person to whom this Part applies, any enforcement officer in uniform or in possession of a warrant or other evidence of his or her authority as an enforcement officer may require that person to produce for inspection any relevant documents, books, or records in that person’s possession or over which that person has control (whether written or electronic), including (but not limited to) logbooks, financial records relating to revenue or expenditure, vehicle maintenance records, and driver roster and time records.
+
+(2) The enforcement officer may take extracts from or make copies of any documents, books, or records so produced.
+
+<details><summary>Amendment history</summary>
+
+- Section 149: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+### Regulations
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+<a id="DLM5285459"></a>
+
+#### 150 Regulations
+
+(1) The Governor-General may, by Order in Council, on the recommendation of the Minister tendered on the request of the Agency, make regulations—
+
+- (a) specifying that a public transport service is an exempt service for the purposes of this Part:
+- (b) requiring an exempt service to be replaced by a unit or part of a unit to be provided under contract:
+- (c) requiring an inter-regional service operating before the commencement of this Part to be contracted as part of a unit, provided the service was receiving a subsidy.
+
+(2) Before recommending the making of an Order in Council under subsection (1), the Minister must be satisfied that the Agency has consulted any relevant regional council and,—
+
+- (a) in the case of an Order in Council under subsection (1)(a), that the Agency has consulted the operator of the public transport service, and that—
+  - (i) the public transport service, while operating as an exempt service,—
+    - (A) will not receive a subsidy for the provision of the service; and
+    - (B) will not be an integral part of the relevant region’s public transport network; and
+    - (C) will not need its fares to be regulated; or
+  - (ii) the public transport service is being provided as part of the local roading network:
+- (b) in the case of an Order in Council under subsection (1)(b), that the Agency has consulted the operator of the public transport service, and that the public transport service—
+  - (i) is an integral part of the relevant region’s public transport network; and
+  - (ii) needs its fares to be regulated:
+- (c) in the case of an Order in Council under subsection (1)(c), that the Agency has obtained the agreement of the operator of the public transport service.
+
+(3) For the purposes of subsections (1)(c) and (2)(a)(i)(A), **subsidy** does not include anything done under an agreement between a regional council and an operator to reduce passenger fares.
+
+(4) To avoid doubt, the Minister may refuse the Agency's request that the Minister recommend the making of an Order in Council under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 150: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+<a id="DLM5285461"></a>
+
+## Part 6 Transitional and savings provisions
+
+<details><summary>Amendment history</summary>
+
+- Part 6: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+<a id="DLM5285462"></a>
+
+#### 151 Interpretation
+
+For the purposes of [sections 152](#DLM5285463), [153](#DLM5285464), and [154](#DLM5285465), a service that was registered as a commercial public transport service includes a service that was treated as a registered commercial public transport service under the [Public Transport Management Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md).
+
+<details><summary>Amendment history</summary>
+
+- Section 151: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+<a id="DLM5285463"></a>
+
+#### 152 Transitional provisions for certain existing operators
+
+(1) This section applies to any operator that, immediately before the commencement of this section, operated a public transport service that was,—
+
+- (a) on 30 June 2011, a bus service that—
+  - (i) was registered as a commercial public transport service under the [Public Transport Management Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md); and
+  - (ii) offered fares set by a regional council:
+- (b) on 30 June 2011, a ferry service that—
+  - (i) was registered as a commercial public transport service under the [Public Transport Management Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md); and
+  - (ii) comprised 1 or more, but not all, of the trips conducted by a ferry on a route operated by the service:
+- (c) a bus service or ferry service that was registered after 30 June 2011 as a commercial public transport service under the [Public Transport Management Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md).
+
+(2) An operator to which this section applies must, if requested in writing by a regional council in whose region the bus service or ferry service operates, provide patronage data and fare revenue data relating to the service for the 3 years preceding the date on which the regional council makes the request.
+
+(3) A regional council—
+
+- (a) must publish patronage data provided under subsection (2); and
+- (b) may disclose the fare revenue data provided under subsection (2) to any person who is registered by the regional council to tender for the provision of a unit.
+
+<details><summary>Amendment history</summary>
+
+- Section 152: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+<a id="DLM5285464"></a>
+
+#### 153 Transitional provisions for existing registered public transport services that will become exempt services
+
+(1) This section applies to a public transport service that,—
+
+- (a) immediately before the commencement of this section, was—
+  - (i) an inter-regional public transport service that was registered as a commercial public transport service under the [Public Transport Management Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md); or
+  - (ii) a public transport service carried on by a rail vehicle that was registered as a commercial public transport service under the [Public Transport Management Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md):
+- (b) as of 30 June 2011, was—
+  - (i) a bus service that—
+    - (A) was registered as a commercial public transport service under the [Public Transport Management Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md); and
+    - (B) did not offer fares set by a regional council:
+  - (ii) a ferry service that—
+    - (A) was registered as a commercial public transport service under the [Public Transport Management Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md); and
+    - (B) comprised all of the trips conducted by a ferry on every route operated by the service.
+
+(2) A public transport service to which this section applies is to be treated as an exempt service that has been registered under section 136.
+
+<details><summary>Amendment history</summary>
+
+- Section 153: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+<a id="DLM5285465"></a>
+
+#### 154 Transitional provisions for other existing public transport services that will stop operating
+
+(1) This section applies to a public transport service that,—
+
+- (a) as of 30 June 2011, was—
+  - (i) a bus service that—
+    - (A) was registered as a commercial public transport service under the [Public Transport Management Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md); and
+    - (B) offered fares set by a regional council:
+  - (ii) a ferry service that—
+    - (A) was registered as a commercial public transport service under the [Public Transport Management Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md); and
+    - (B) comprised 1 or more, but not all, of the trips conducted by a ferry on a route operated by the service:
+- (b) was a bus service or ferry service that was registered after 30 June 2011 as a commercial public transport service under the [Public Transport Management Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md).
+
+(2) Despite [section 116](#DLM5285413), a public transport service to which this section applies may continue operating without a contract with the regional council as if it were a registered exempt service until the date specified by the regional council in a notice to the operator.
+
+(3) The regional public transport plan must indicate the date by which any public transport service to which this section applies is expected to stop operating.
+
+<details><summary>Amendment history</summary>
+
+- Section 154: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+<a id="DLM5285466"></a>
+
+#### 155 Transitional provisions for certain notifications
+
+(1) This section applies to any unprocessed notice given under [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) (proposal to operate a commercial public transport service), [36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) (proposed variation of a commercial public transport service), or [46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) (withdrawal of a commercial public transport service) of the Public Transport Management Act 2008 before the commencement of this section.
+
+(2) If this section applies, a notice that is given under [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md), [36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md), or [46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 is to be treated as a notice given to operate, vary, or withdraw an exempt service under [Part 5](#DLM5285410) if the service is—
+
+- (a) an inter-regional service; or
+- (b) a service that operates in a region that is not required to adopt a regional public transport plan.
+
+(3) Subject to subsection (2)(a), in a region that is required to adopt a regional public transport plan, an unprocessed notice given under—
+
+- (a) [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) or [36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 is to be treated as having lapsed:
+- (b) [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 is to be treated as a notice to withdraw an exempt service under [Part 5](#DLM5285410).
+
+<details><summary>Amendment history</summary>
+
+- Section 155: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+<a id="DLM5285467"></a>
+
+#### 156 Transitional provisions for certain existing documents or activities
+
+(1) Any regional public transport plan adopted under the [Public Transport Management Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md)—
+
+- (a) continues in existence until whichever is the earlier of the following:
+  - (i) a regional public transport plan is adopted under [section 119](#DLM5285418):
+  - (ii) the close of 30 June 2015; and
+- (b) may be varied during the period beginning with the commencement of this section and ending with the close of 30 June 2015 in accordance with this Act (as amended by the [Land Transport Management Amendment Act 2013](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662906)).
+
+(2) The regional public transport plan that is adopted or varied on or before 30 June 2015 must take the public transport components of the relevant regional land transport strategy into account and must not be inconsistent with the relevant regional land transport programme.
+
+(3) Any regional land transport programme in existence immediately before this section commences—
+
+- (a) is to continue in existence until the close of 30 June 2015; and
+- (b) is deemed to expire on the close of 30 June 2015; and
+- (c) may be varied during the period beginning with the commencement of this section and ending with the close of 30 June 2015 in accordance with this Act (as amended by the [Land Transport Management Amendment Act 2013](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662906)) as if it were a regional land transport plan.
+
+(4) Any regional land transport strategy in existence immediately before this section commences—
+
+- (a) is to continue in existence until the close of 30 June 2015; and
+- (b) is deemed to expire on the close of 30 June 2015; and
+- (c) may not be varied during the period beginning with the commencement of this section and ending with the close of 30 June 2015.
+
+(5) A GPS in existence immediately before this section commences—
+
+- (a) is to be treated as a GPS on land transport issued under [section 66(1)](#DLM227581); and
+- (b) expires on 1 July 2015; and
+- (c) may be amended in accordance with this Act (as amended by the [Land Transport Management Amendment Act 2013](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662906)).
+
+(6) Despite anything in [section 66](#DLM227581), the Minister may, at any time before 1 July 2015, replace a GPS specified in subsection (5) with a GPS on land transport issued under section 66 that is to take effect on 1 July 2015.
+
+(7) When arranging public transport services into units, a regional council must make all reasonable endeavours to ensure that any operator of a commercial public transport service in existence immediately before the commencement of this section is not unreasonably disadvantaged.
+
+<details><summary>Amendment history</summary>
+
+- Section 156: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+<a id="DLM5285468"></a>
+
+#### 157 Transitional provision for existing contracted public transport services
+
+A public transport service provided under contract to the regional council before the commencement of this section may continue to be provided by that operator under that contract (or a variation of that contract) until it is replaced by a unit, or part of a unit, in accordance with the regional public transport plan.
+
+<details><summary>Amendment history</summary>
+
+- Section 157: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+<a id="DLM5285469"></a>
+
+#### 158 Savings provisions
+
+(1) Despite the repeal or amendment of the provisions specified in subsection (2), those provisions continue to apply (as if those sections had not been repealed or amended by the [Land Transport Management Amendment Act 2013](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662906)) during the period beginning with the commencement of this section and ending with the close of 30 June 2015.
+
+(2) The specified provisions referred to in subsection (1) are—
+
+- (a) [sections 26(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) and [27(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Canterbury Earthquake Recovery Act 2011; and
+- (b) [sections 7A(2)(b)](#DLM1471031), [13(5)](#DLM227160), [18J(2)(c)(ii)](#DLM1471095), [19B(b)(ii)](#DLM1471451), [20(3)(c)](#DLM227180), [48(1)(c)(i)](#DLM227552) (in so far as it relates to taking regional land transport strategies into account), [82](#DLM228022), and [105(13)](#DLM228058) of this Act (immediately before being amended or repealed by the Land Transport Management Amendment Act 2013); and
+- (c) [sections 64(1)(d)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016751), [65(1)(d)(ii)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016752), and [82(3)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016794) of the Local Government (Auckland Transitional Provisions) Act 2010.
+
+(3) A person who, immediately before the commencement of [section 71(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663358) of the Land Transport Management Amendment Act 2013, was liable under the [Tauranga District Council (Route K Toll) Empowering Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2000/1-tauranga-district-council-route-k-toll-empowering-act-2000.md) to pay a toll under that Act remains liable to pay the toll as if that Act were still in force.
+
+(4) A person who fails to pay a toll that the person was liable to pay under the [Tauranga District Council (Route K Toll) Empowering Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2000/1-tauranga-district-council-route-k-toll-empowering-act-2000.md) may be proceeded against under that Act as if that Act were still in force.
+
+(5) A proceeding commenced, before the commencement of [section 71(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663358) of the Land Transport Management Amendment Act 2013, under the [Tauranga District Council (Route K Toll) Empowering Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2000/1-tauranga-district-council-route-k-toll-empowering-act-2000.md) may continue under that Act as if that Act were still in force.
+
+(6) A toll collected, before the commencement of [section 71(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663358) of the Land Transport Management Amendment Act 2013, under the [Tauranga District Council (Route K Toll) Empowering Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2000/1-tauranga-district-council-route-k-toll-empowering-act-2000.md) may only be applied for the purposes specified in that Act as if that Act were still in force.
+
+(7) Any contract entered into by the Tauranga City Council under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2000/1-tauranga-district-council-route-k-toll-empowering-act-2000.md) of the Tauranga District Council (Route K Toll) Empowering Act 2000 is terminated on the date that [section 71(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663358) of the Land Transport Management Amendment Act 2013 comes into force.
+
+(8) Despite subsection (7),—
+
+- (a) a person who, immediately before the commencement of [section 71(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663358) of the Land Transport Management Amendment Act 2013, was liable under a contract entered into by the Tauranga City Council to pay a toll under the [Tauranga District Council (Route K Toll) Empowering Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2000/1-tauranga-district-council-route-k-toll-empowering-act-2000.md) remains liable to pay the toll as if that Act were still in force:
+- (b) the Tauranga City Council must refund any unused prepayment or transponder hire.
+
+<details><summary>Amendment history</summary>
+
+- Section 158: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+<a id="DLM5285470"></a>
+
+#### 159 Transitional regulations
+
+(1) For the purposes of [Part 5](#DLM5285410), the Governor-General may, by Order in Council on the recommendation of the Minister, make regulations for transitional or savings purposes that—
+
+- (a) prescribe transitional and savings provisions concerning the coming into force of this Act that may be in addition to, or in place of, the transitional and savings provisions in this Act:
+- (b) provide that, during a specified transitional period and subject to any specified conditions,—
+  - (i) specified provisions of this Act (including definitions) do not apply:
+  - (ii) specified terms of this Act have the meaning given to them by regulations made under this Act:
+  - (iii) specified provisions repealed or amended or revoked by this Act are to continue to apply.
+
+(2) The Minister must, before making any recommendation,—
+
+- (a) have regard to the principles specified in [section 115](#DLM5285412); and
+- (b) be satisfied that the proposed regulations are necessary or desirable to facilitate an orderly transition from the provisions of the [Public Transport Management Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) to [Part 5](#DLM5285410).
+
+(3) Any regulations made under this section may, for the transitional or savings purposes specified in subsection (1) (and without limiting that subsection), apply only to, or in respect of, 1 or more specified regions, services, or both.
+
+(4) Any regulations made under this section are revoked on the close of 31 December 2015.
+
+(5) This section is repealed on 1 January 2016.
+
+2016-01-01
+
+[Land Transport Management Act 2003](#DLM226229)
+
+<details><summary>Amendment history</summary>
+
+- Section 159: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
 <a id="DLM228068"></a>
 
 ## Schedule 1 Provisions relating to programmes
@@ -4534,13 +5230,9 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 
 see section 2
 
-<a id="DLM1475340"></a>
-
 #### 1 Title
 
-This Act is the Land Transport Management Amendment Act 2008.
-
-<a id="DLM1475341"></a>
+This Act is the [Land Transport Management Amendment Act 2008](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313300).
 
 #### 2 Commencement
 
@@ -4548,55 +5240,45 @@ This Act comes into force on 1 August 2008.
 
 ## Part 2 Miscellaneous provisions
 
-<a id="DLM1476025"></a>
-
 #### 47 Consequences of establishment of New Zealand Transport Agency
 
 (1) On 1 July 2008,—
 
 - (a) Land Transport New Zealand and Transit New Zealand are dissolved; and
 - (b) the office of the Director of Land Transport ceases to exist; and
-- (c) the [Transit New Zealand Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368) is called the Government Roading Powers Act 1989.
+- (c) the Transit New Zealand Act 1989 is called the Government Roading Powers Act 1989.
 
-(2) [Schedule 2](#DLM1475344) applies to this section.
-
-<a id="DLM1475342"></a>
+(2) Schedule 2 applies to this section.
 
 #### 48 Transitional and savings provisions
 
-Other transitional and savings provisions relating to the coming into force of this Act are set out in [Schedule 2](#DLM1475344).
-
-<a id="DLM2158104"></a>
+Other transitional and savings provisions relating to the coming into force of this Act are set out in Schedule 2.
 
 #### 52 Existing rights under Government Superannuation Fund Act 1956 unaffected
 
-(1) Despite any thing in any other Act or any change in the majority shareholding of the company, any person who, immediately before 30 June 2008, is employed by the company and is a contributor to the Government Superannuation Fund under [Part 2](../1956/47-superannuation-act-1956.md#DLM446395) or [2A](../1956/47-superannuation-act-1956.md#DLM446842) of the Government Superannuation Fund Act 1956 is, for the purposes of that Act, deemed to be an employee in the Government service so long as that person continues to be an employee of the company.
+(1) Despite any thing in any other Act or any change in the majority shareholding of the company, any person who, immediately before 30 June 2008, is employed by the company and is a contributor to the Government Superannuation Fund under Part 2 or 2A of the Government Superannuation Fund Act 1956 is, for the purposes of that Act, deemed to be an employee in the Government service so long as that person continues to be an employee of the company.
 
-(2) The [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) applies to that person in all respects as if that person's service as an employee of the company is Government service.
+(2) The Government Superannuation Fund Act 1956 applies to that person in all respects as if that person's service as an employee of the company is Government service.
 
 (3) Nothing in subsections (1) and (2) entitles any person to become a contributor to the Government Superannuation Fund after that person has ceased to be a contributor.
 
-(4) For the purposes of applying the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), in accordance with this section, to all employees of the company who are contributors to the Government Superannuation Fund, **controlling authority**, in relation to the those employees, means the company's board.
+(4) For the purposes of applying the Government Superannuation Fund Act 1956, in accordance with this section, to all employees of the company who are contributors to the Government Superannuation Fund, **controlling authority**, in relation to the those employees, means the company's board.
 
 (5) For the purposes of this section, **company** means Toll NZ Consolidated Limited; and includes any successor company into which all or some of its assets, liabilities, and employees are transferred or merged, provided the Crown wholly owns (either directly or indirectly) the successor company or companies.
 
-<a id="DLM1475344"></a>
-
 ## Schedule 2 Transitional and savings provisions
 
-[ss 47](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313614), [48](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313615)
+ss 47, 48
 
 ### Interpretation
-
-<a id="DLM1475346"></a>
 
 #### 1 Interpretation
 
 (1) In this schedule, unless the context otherwise requires,—
 
-**Authority** has the same meaning as in [section 5](#DLM226238) of the Land Transport Management Act 2003 as in force immediately before 1 August 2008
+**Authority** has the same meaning as in section 5 of the Land Transport Management Act 2003 as in force immediately before 1 August 2008
 
-**board**, in relation to the new Agency, means the board specified in [section 98](#DLM228049) of the Land Transport Management Act 2003
+**board**, in relation to the new Agency, means the board specified in section 98 of the Land Transport Management Act 2003
 
 **Director** means the Director of Land Transport
 
@@ -4605,9 +5287,9 @@ Other transitional and savings provisions relating to the coming into force of t
 - (a) Land Transport New Zealand:
 - (b) Transit New Zealand
 
-**land transport programme** has the same meaning as in [section 5](#DLM226238) of the Land Transport Management Act 2003 as in force immediately before 1 August 2008
+**land transport programme** has the same meaning as in section 5 of the Land Transport Management Act 2003 as in force immediately before 1 August 2008
 
-**new Agency** means the New Zealand Transport Agency established under [section 93](#DLM228044) of the Land Transport Management Act 2003
+**new Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
 
 **property**—
 
@@ -4624,163 +5306,19 @@ Other transitional and savings provisions relating to the coming into force of t
 **transferred employee** means a person who,—
 
 - (a) immediately before 1 August 2008, is employed by a former agency; and
-- (b) is transferred to the new Agency under [clause 26(1)(h)](#DLM1476002).
+- (b) is transferred to the new Agency under clause 26(1)(h).
 
-(2) Any term or expression that is defined in the [Land Transport Management Act 2003](#DLM226229) and used, but not defined, in this schedule has, unless the context otherwise requires, the same meaning as in that Act.
+(2) Any term or expression that is defined in the Land Transport Management Act 2003 and used, but not defined, in this schedule has, unless the context otherwise requires, the same meaning as in that Act.
 
-2004 No 97 Schedule 2 [cl 1](../2004/97-land-transport-management-amendment-act-2004.md#DLM321875)
-
-### National land transport fund
-
-<a id="DLM1475366"></a>
-
-#### 2 Treatment of certain land transport revenue
-
-(1) This clause applies to—
-
-- (a) all land transport revenue referred to in [section 9(6)](#DLM227132) of the Land Transport Management Act 2003 (as in force immediately before 1 August 2008) and held in the national land transport fund immediately before that date; and
-- (b) all amounts referred to in [section 10(3)(a)](#DLM227138) of the Land Transport Management Act 2003 (as in force immediately before 1 August 2008) and held by the Authority in the national land transport account immediately before that date.
-
-(2) On 1 August 2008, all land transport revenue and all amounts to which this clause applies must be treated as being part of the national land transport fund referred to in [section 10(1)](#DLM227138) of the Land Transport Management Act 2003 (as in force on and from that date).
-
-<a id="DLM1475367"></a>
-
-#### 3 Crown may pay new Agency for certain liabilities incurred before 1 August 2008
-
-(1) This clause applies to all land transport revenue referred to in [section 9(6)](#DLM227132) of the Land Transport Management Act 2003 (as in force immediately before 1 August 2008) that has not been paid to the Authority before that date, in respect of the 2007/08 financial year.
-
-(2) Without limiting [clause 26(1)(d)](#DLM1476002), the Crown may, without further appropriation than this clause, pay to the new Agency an amount equal to the land transport revenue to which this clause applies, as if the 2007/08 financial year ended on 31 July 2008.
-
-<a id="DLM1475368"></a>
-
-#### 4 Crown’s authority to pay for certain expenditure using land transport revenue
-
-(1) The Crown may use land transport revenue to pay to—
-
-- (a) the Secretary the following amount in each of the following financial years for the purposes of Waikato rail works:
-
-  |  |  |
-  | --- | --- |
-  | **Financial** **year** | **Amount** <br>**($)** |
-  | 2008/09 | 5,000,000 |
-  | 2009/10 | 5,000,000 |
-
-- (b) the Secretary to the Treasury the following amount in each of the following financial years for the purposes of upgrades and renewal of the below track Auckland rail infrastructure:
-
-  |  |  |
-  | --- | --- |
-  | **Financial year** | **Amount** <br>**($)** |
-  | 2008/09 | 155,000,000 |
-  | 2009/10 | 130,000,000 |
-
-(2) In respect of the 2008/09 and 2009/10 financial years, the amount referred to in [section 9(3)](#DLM227132) of the Land Transport Management Act 2003 is an amount equal to the land transport revenue for the relevant financial year less—
-
-- (a) any amounts that have been paid in respect of that year under subclause (1); and
-- (b) the amounts for that year that are referred to in [section 9(1) and (2)](#DLM227132) of the Land Transport Management Act 2003.
-
-(3) In each of the 2008/09 and 2009/10 financial years, the amounts paid under subclause (1) must be deducted from the amount of land transport revenue that constitutes an inflow of the national land transport fund for the relevant financial year under [section 10(2)(a)](#DLM227138) of the Land Transport Management Act 2003.
-
-(4) The Governor-General may, by Order in Council, reduce or increase any or all amounts or financial years specified in subclause (1), and this clause will apply or continue to apply (as the case may be), with the necessary modifications, in respect of any amended amount or financial year.
-
-### Land transport programmes
-
-<a id="DLM1475372"></a>
-
-#### 5 Completed land transport programmes for 2008/09 financial year to have effect until 1 July 2009
-
-(1) This clause applies to the following land transport programmes (as defined immediately before 1 August 2008):
-
-- (a) the land transport programme completed by an approved organisation for the 2008/09 financial year under [section 12](#DLM227153) of the Land Transport Management Act 2003 (as in force immediately before 1 August 2008):
-- (b) the land transport programme completed by the Authority for the 2008/09 financial year under [section 12A](#DLM227158) of the Land Transport Management Act 2003 (as in force immediately before 1 August 2008).
-
-(2) A land transport programme to which this clause applies has effect until 1 July 2009.
-
-(3) Subject to [clause 6](#DLM1475373), the relevant provisions of the Land Transport Management Act 2003 that were in force immediately before 1 August 2008 continue to apply, with all necessary modifications, to a land transport programme that is continued in effect by subclause (2) as if—
-
-- (a) a reference to the Authority were a reference to the new Agency; and
-- (b) the land transport programme completed by each of the former agencies for the 2008/09 financial year were completed by the new Agency.
-
-<a id="DLM1475373"></a>
-
-#### 6 Treatment of Police activities and combinations of Police activities in Authority’s completed land transport programme for 2008/09 financial year
-
-(1) This clause applies to the land transport programme referred to in [clause 5(1)(b)](#DLM1475372).
-
-(2) Police activities and combinations of Police activities that are included in the land transport programme to which this clause applies are to be treated as if they were recommendations of the new Agency that had been approved by the responsible Minister under [section 18L(1)](#DLM1471097) of the Land Transport Management Act 2003.
-
-(3) However, to avoid doubt, the Police activities and combinations of Police activities referred to in subclause (2) are not to be treated as if they were the first approval referred to in [clause 9](#DLM1475378).
-
-<a id="DLM1475374"></a>
-
-#### 7 Completion of draft land transport programmes for 2008/09 financial year
-
-(1) This clause applies to any draft land transport programme under [section 12](#DLM227153) or [12A](#DLM227158) of the Land Transport Management Act 2003 (as in force immediately before 1 August 2008) that was in existence (but not completed) immediately before 1 August 2008.
-
-(2) Approved organisations must, unless it is impracticable to do so, comply with the relevant provisions of the [Land Transport Management Act 2003](#DLM226229) (as in force immediately before 1 August 2008) when completing their land transport programmes for the 2008/09 financial year.
-
-(3) The new Agency must, unless it is impracticable to do so, comply with the relevant provisions of the [Land Transport Management Act 2003](#DLM226229) (as in force immediately before 1 July 2008) when completing the land transport programme for each former agency for the 2008/09 financial year.
-
-(4) A land transport programme that is completed under this clause continues to have effect until 30 June 2009.
-
-(5) Subject to [clause 6](#DLM1475373), the relevant provisions of the [Land Transport Management Act 2003](#DLM226229) that were in force immediately before 1 August 2008 continue to apply, with all necessary modifications, to a land transport programme that is continued in effect by subclause (4) as if—
-
-- (a) a reference to the Authority were a reference to the new Agency; and
-- (b) the land transport programme completed by each of the former agencies for the 2008/09 financial year were completed by the new Agency.
-
-### First regional land transport programmes
-
-<a id="DLM1475376"></a>
-
-#### 8 First regional land transport programmes
-
-Each regional council and ARTA must ensure that their first regional land transport programmes are in place for the 3 financial years commencing on and from 1 July 2009.
-
-### Police activities or combinations of Police activities
-
-<a id="DLM1475378"></a>
-
-#### 9 First approval of recommendations
-
-The Minister must ensure that the first approval under [section 18L(1)](#DLM1471097) is for the 3 financial years commencing on and from 1 July 2009.
-
-### National land transport programme
-
-<a id="DLM1475380"></a>
-
-#### 10 National land transport programme for 2008/09 financial year to have effect until 1 July 2009
-
-(1) This clause applies to the national land transport programme that has been prepared and adopted by the Authority for the 2008/09 financial year under [section 19](#DLM227174) of the Land Transport Management Act 2003 (as in force immediately before 1 August 2008).
-
-(2) The national land transport programme to which this clause applies has effect until 1 July 2009.
-
-(3) The relevant provisions of the [Land Transport Management Act 2003](#DLM226229) (as in force immediately before 1 August 2008) continue to apply, with all necessary modifications, to a national land transport programme that is continued in effect by subclause (2) as if—
-
-- (a) a reference to the Authority were a reference to the new Agency; and
-- (b) the national land transport programme prepared and adopted by Land Transport New Zealand for the 2008/09 financial year were prepared and adopted by the new Agency.
-
-<a id="DLM1475381"></a>
-
-#### 11 First national land transport programme of new Agency
-
-The new Agency must ensure that its first national land transport programme is in place for the 3 financial years commencing on and from 1 July 2009.
+2004 No 97 Schedule 2 cl 1
 
 ### Approval of activities or combinations of activities
 
-<a id="DLM1475383"></a>
-
 #### 12 Approvals in effect immediately before 1 August 2008
 
-Subject to [clause 42](#DLM1476020), approvals in effect under [sections 20](#DLM227180) and [21](#DLM227185) of the Land Transport Management Act 2003 immediately before 1 August 2008 continue to have effect.
+Subject to clause 42, approvals in effect under sections 20 and 21 of the Land Transport Management Act 2003 immediately before 1 August 2008 continue to have effect.
 
-2004 No 97 Schedule 2 [cl 16](../2004/97-land-transport-management-amendment-act-2004.md#DLM322111)
-
-<a id="DLM1475384"></a>
-
-#### 13 Approval of activities and combinations of activities for 2008/09 financial year
-
-Subject to [clauses 12](#DLM1475383) and [14 to 17](#DLM1475385), the new Agency must, unless it is impracticable to do so (for example, because there is no GPS), comply with the relevant provisions of the [Land Transport Management Act 2003](#DLM226229) when approving activities and combinations of activities for the 2008/09 financial year.
-
-<a id="DLM1475385"></a>
+2004 No 97 Schedule 2 cl 16
 
 #### 14 Approval of certain activities or combinations of activities
 
@@ -4790,127 +5328,31 @@ Subject to [clauses 12](#DLM1475383) and [14 to 17](#DLM1475385), the new Agency
 | --- | --- |
 | Auckland Land Transport—contribution to implementing Auckland’s regional land transport strategy: the Crown’s commitment was originally $898,000,000 over 2004/05–2014/15, including rail funding | 130,000,000 by 2012/13 |
 | Bay of Plenty—to address congestion and improve access and safety through investment in strategic roading, passenger transport, transport demand management, and walking and cycling: the Crown’s commitment was originally $150,000,000 over 2006/07–2014/15 | 135,000,000 by 2015/16 |
-| Waikato Land Transport—contribution to implementing Waikato’s regional land transport strategy: the Crown’s commitment was originally $215,000,000 over 2007/08– 2016/17, including rail funding | 188,000,000 by 2017/18 |
-| Wellington Land Transport—contribution to implementing Wellington's regional land transport strategy: the Crown's commitment was originally $225,000,000 over 2005/06–2014/15 | 163,000,000 by 2015/16 |
-| Wellington Land Transport (Western Corridor)—contribution to improve safety and access reliability of the Wellington Western Corridor: the Crown's commitment was originally $660,000,000 over 2006/07–2015/16 | 640,000,000 by 2016/17 made up as follows:<br>- (a) up to 405,000,000 to be applied to advance a long-term solution to address access reliability for State Highway 1 between Kapiti and Wellington<br>- (b) up to 235,000,000 to be applied to passenger transport and roading to address congestion and to improve safety and access reliability of the Wellington Western Corridor. |
+| Waikato Land Transport—contribution to implementing Waikato’s regional land transport strategy: the Crown’s commitment was originally $215,000,000 over 2007/08–2016/17, including rail funding | 188,000,000 by 2017/18 |
+| Wellington Land Transport—contribution to implementing Wellington's regional land transport strategy: the Crown's commitment was originally $225,000,000 over 2005/06–2014/15 | 91,951,000 by 2015/16 |
+| Wellington Land Transport (Western Corridor)—contribution to improve safety and access reliability of the Wellington Western Corridor: the Crown's commitment was originally $660,000,000 over 2006/07–2015/16 | 625,152,000 by 2016/17 made up as follows:<br>- (a) up to 405,000,000 to be applied to advance a long-term solution to address access reliability for State Highway 1 between Kapiti and Wellington<br>- (b) up to 220,152,000 to be applied to passenger transport and roading to address congestion and to improve safety and access reliability of the Wellington Western Corridor. |
 
 (2) The Governor-General may, by Order in Council, increase any or all of the amounts or periods specified in the second column of the table in subclause (1).
 
-(3) The new Agency must include in its annual report on the national land transport fund under [section 11](#DLM227150) of the Land Transport Management Act 2003 a statement of the total expenses or capital expenditure incurred from the 2008/09 financial year to date in fulfilling each of the Crown's commitments listed in subclause (1).
+(3) The new Agency must include in its annual report on the national land transport fund under section 11 of the Land Transport Management Act 2003 a statement of the total expenses or capital expenditure incurred from the 2008/09 financial year to date in fulfilling each of the Crown's commitments listed in subclause (1).
 
 (4) The reporting requirement in subclause (3) applies until all of the Crown's commitments listed in subclause (1) have been fulfilled.
 
-(5) To avoid doubt, compliance by the new Agency with this clause does not constitute a breach of [section 95(2)](#DLM228046) of the Land Transport Management Act 2003.
+(5) To avoid doubt, compliance by the new Agency with this clause does not constitute a breach of section 95(2) of the Land Transport Management Act 2003.
 
-<a id="DLM1475387"></a>
+<details><summary>Amendment history</summary>
 
-#### 15 Approval of new Agency’s activities and combinations of activities (excluding those relating to State highways) for 2008/09 financial year
+- Schedule 2 clause 14(1): amended, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
-(1) This clause applies to activities and combinations of activities (excluding those relating to State highways)—
-
-- (a) that the new Agency proposes to deliver, or to manage the delivery of, in the 2008/09 financial year; and
-- (b) for which funding is sought from the national land transport fund; and
-- (c) whether or not those activities or combinations of activities have been included in a land transport programme for the 2008/09 financial year that has been completed by the Authority under [section 12A](#DLM227158) of the Land Transport Management Act 2003 (as in force immediately before 1 August 2008).
-
-(2) Despite [section 20(2)(a)](#DLM227180), (b), (e), and (f) of the Land Transport Management Act 2003, the new Agency may approve any activities or combinations of activities to which this clause applies as qualifying for payment from the national land transport fund.
-
-<a id="DLM1475388"></a>
-
-#### 16 Treatment of certain costs and expenses of new Agency for 2008/09 financial year
-
-(1) This clause applies to costs and expenses of the new Agency for the 2008/09 financial year that arise out of the performance of its functions and duties under [subpart 1](#DLM227128) of Part 2 of the Land Transport Management Act 2003.
-
-(2) Despite [section 20(2)(a), (b), (e), and (f)](#DLM227180) of the Land Transport Management Act 2003, the new Agency may approve any costs and expenses of the new Agency to which this clause applies as qualifying for payment from the national land transport fund.
-
-<a id="DLM1475389"></a>
-
-#### 17 No Ministerial approval required for costs and expenses of new Agency for 2008/09 financial year
-
-(1) This clause applies despite anything to the contrary in the [Land Transport Management Act 2003](#DLM226229) (as in force immediately before 1 August 2008 and as in force on and from that date).
-
-(2) The Minister’s approval of the costs and expenses of the new Agency for the 2008/09 financial year is not required.
-
-<a id="DLM1475390"></a>
+</details>
 
 #### 18 Approved procurement procedures
 
-Subject to [clause 42](#DLM1476020), approved procurement procedures in effect under [section 25](#DLM227500) or [95(1)](#DLM228046) of the Land Transport Management Act 2003 immediately before 1 August 2008 continue to have effect as approved procurement procedures under that Act.
+Subject to clause 42, approved procurement procedures in effect under section 25 or 95(1) of the Land Transport Management Act 2003 immediately before 1 August 2008 continue to have effect as approved procurement procedures under that Act.
 
-2004 No 97 Schedule 2 [cl 21](../2004/97-land-transport-management-amendment-act-2004.md#DLM322116)
-
-<a id="DLM1475391"></a>
-
-#### 19 Reporting requirements for new Agency in 2008/09 and 2009/10 financial years
-
-Despite [section 26(2)(a)](#DLM227502), the new Agency is required to report on the statement of inflows and expenses and capital expenditure of the national land transport fund as follows:
-
-- (a) for the 2008/09 financial year, for that financial year:
-- (b) for the 2009/10 financial year, for that financial year and the 2008/09 financial year.
-
-### Regional land transport committees and first regional transport committees
-
-<a id="DLM1475393"></a>
-
-#### 20 Temporary continuation of regional land transport committees (other than Auckland regional transport committee)
-
-(1) This clause applies to any regional land transport committee (other than the Auckland regional transport committee) that—
-
-- (a) was established under [section 178](../1998/110-land-transport-act-1998.md#DLM435441) of the Land Transport Act 1998 (as in force immediately before 1 August 2008); and
-- (b) was in existence immediately before that date.
-
-(2) A regional land transport committee to which this clause applies continues in existence until whichever is the earlier of the following:
-
-- (a) a regional transport committee for the region concerned is established under [section 105](#DLM228058) of the Land Transport Management Act 2003:
-- (b) the close of 30 September 2008 or on a date, no later than 31 December 2008, that the Minister agrees.
-
-<a id="DLM1475394"></a>
-
-#### 21 Establishment of first regional transport committees for each region (excluding Auckland Region)
-
-(1) Every regional council, or unitary authority, must establish a regional transport committee, under [section 105](#DLM228058) of the Land Transport Management Act 2003, for its region before 1 October 2008 or on a date, no later than 31 December 2008, that the Minister agrees.
-
-(2) If [section 105(11)](#DLM228058) of the Land Transport Management Act 2003 applies, the relevant territorial authority must decide which regional transport committee to join before 1 October 2008.
-
-<a id="DLM1475395"></a>
-
-#### 22 Continuation of Auckland regional land transport committee
-
-The Auckland regional land transport committee established under [section 178 of the Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM435441) (as in force immediately before 1 August 2008), and in existence immediately before that date, continues in existence as the Auckland regional transport committee under [clause 11](#DLM1474997) of Schedule 7 (as in force from 1 August 2008).
-
-### Regional land transport strategies
-
-<a id="DLM1475397"></a>
-
-#### 23 Existing regional land transport strategies
-
-(1) This clause applies to regional land transport strategies in force under [Part 13](../1998/110-land-transport-act-1998.md#DLM435422) of the Land Transport Act 1998 immediately before the commencement of [Part 3](#DLM227577) of the Land Transport Management Act 2003.
-
-(2) Subject to subclause (3) and [clause 42](#DLM1476020), a regional land transport strategy to which this clause applies continues to have effect until it would have ceased to be current under [section 176](../1998/110-land-transport-act-1998.md#DLM435436) of the Land Transport Act 1998 (as in force immediately before the commencement of [Part 3](#DLM227577) of the Land Transport Management Act 2003).
-
-(3) The Minister may approve the extension of a regional land transport strategy to which this clause applies by a period of up to 18 months.
-
-<a id="DLM1475398"></a>
-
-#### 24 First progress reports on regional land transport strategy
-
-Each regional transport committee must ensure that its first progress report on its regional land transport strategy is for the 3 consecutive financial years ending on 30 June 2011.
-
-### First GPS
-
-<a id="DLM1476000"></a>
-
-#### 25 First GPS
-
-(1) Despite [section 86](#DLM1473924) of the Land Transport Management Act 2003, the first GPS must be issued with effect on and from 1 July 2009.
-
-(2) Despite [section 87(1)(c)](#DLM228034) and (2) of the Land Transport Management Act 2003, in preparing the first GPS, the Minister may, but need not,—
-
-- (a) have regard to the views of Local Government New Zealand and representative groups of land transport users and providers (including representative groups of coastal shipping users and providers):
-- (b) consult with the new Agency.
+2004 No 97 Schedule 2 cl 21
 
 ### Dissolution of Land Transport New Zealand and Transit New Zealand
-
-<a id="DLM1476002"></a>
 
 #### 26 Consequences of dissolution
 
@@ -4922,15 +5364,15 @@ Each regional transport committee must ensure that its first progress report on 
 - (d) all money payable to or by the former agencies becomes payable to or by the new Agency; and
 - (e) all rights, liabilities, contracts, entitlements, and engagements of the former agencies become the rights, liabilities, contracts, entitlements, and engagements of the new Agency; and
 - (f) all directions to the former agencies in effect immediately before 1 August 2008 become directions to the new Agency; and
-- (g) any delegation by Transit under [section 62](../1989/75-transit-new-zealand-act-1989.md#DLM175425) of the Transit New Zealand Act 1989 has effect as if it were a delegation by the new Agency; and
-- (h) subject to [clause 31](#DLM1476007), every employee of the former agencies becomes an employee of the new Agency on the same terms and conditions as applied immediately before becoming an employee of the new Agency; and
+- (g) any delegation by Transit under section 62 of the Transit New Zealand Act 1989 has effect as if it were a delegation by the new Agency; and
+- (h) subject to clause 31, every employee of the former agencies becomes an employee of the new Agency on the same terms and conditions as applied immediately before becoming an employee of the new Agency; and
 - (i) anything done, or omitted to be done, or that is to be done, by, or in relation to, the former agencies is to be treated as having been done, or having been omitted to be done, or to be done, by, or in relation to, the new Agency; and
 - (j) the commencement, continuation, or enforcement of proceedings by or against the former agencies may instead be commenced, continued, or enforced by or against the new Agency without amendment to the proceedings; and
 - (k) the completion of a matter or thing that would, but for this clause, have been completed by the former agencies, may be completed by the new Agency.
 
 (2) Despite anything in subclause (1), the board of the new Agency may appoint a new chief executive after 1 August 2008.
 
-(3) The transfer of information from the former agencies to the new Agency under subclause (1)(c) does not constitute an action that is an interference with the privacy of an individual under [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+(3) The transfer of information from the former agencies to the new Agency under subclause (1)(c) does not constitute an action that is an interference with the privacy of an individual under section 66 of the Privacy Act 1993.
 
 (4) The dissolution of the former agencies does not, by itself, affect any of the following matters:
 
@@ -4938,19 +5380,7 @@ Each regional transport committee must ensure that its first progress report on 
 - (b) any proceedings commenced by or against a former agency:
 - (c) any other matter or thing arising out of a former agency’s performance or exercise, or purported performance or exercise, of the former agency’s functions, duties, or powers under any enactment.
 
-2004 No 97 Schedule 2 [cl 2](../2004/97-land-transport-management-amendment-act-2004.md#DLM321897)
-
-<a id="DLM1476003"></a>
-
-#### 27 Operating principles
-
-(1) Despite [section 96(1)(b)(ii)](#DLM228047) of the Land Transport Management Act 2003, for the 2008/09 and 2009/10 financial years the new Agency must, but only if and to the extent that it is practicable and reasonable to do so, comply with the operating principle set out in that provision.
-
-(2) However, the Minister may extend the application of subclause (1) to the new Agency for the 2010/11 financial year.
-
-(3) Despite [section 96(2)](#DLM228047) of the Land Transport Management Act 2003, the new Agency is only required to comply with that provision after 30 September 2008 or on a date, no later than 31 October 2008, that the Minister agrees.
-
-<a id="DLM1476004"></a>
+2004 No 97 Schedule 2 cl 2
 
 #### 28 References to former agency
 
@@ -4961,35 +5391,21 @@ Each regional transport committee must ensure that its first progress report on 
 
 (2) If this clause applies, every reference in any thing specified in subclause (1) to a former agency is, on or after 1 August 2008, to be read as a reference to the new Agency unless the context otherwise requires.
 
-2004 No 97 Schedule 2 [cl 3](../2004/97-land-transport-management-amendment-act-2004.md#DLM321898)
-
-<a id="DLM1476005"></a>
+2004 No 97 Schedule 2 cl 3
 
 #### 29 New Agency replaces Transit New Zealand as requiring authority
 
 (1) This clause applies to any Order in Council, notice, or other instrument that approves of Transit New Zealand as a requiring authority and that was in effect immediately before 1 August 2008, including (without limitation)—
 
-- (a) the [Resource Management (Approval of Transit New Zealand as Requiring Authority) Order 1992](../../../secondary-legislation/pco-drafted/1992/348-resource-management-approval-of-transit-new-zealand-as-requiring-authority.md#DLM169162); and
+- (a) the Resource Management (Approval of Transit New Zealand as Requiring Authority) Order 1992; and
 - (b) the Resource Management (Approval of Transit as Requiring Authority) Notice 1994.
 
-Not linked because not in LENZ (SH)
-
-(2) Without limiting [clauses 26](#DLM1476002) and [28](#DLM1476004), on 1 August 2008,—
+(2) Without limiting clauses 26 and 28, on 1 August 2008,—
 
 - (a) the new Agency replaces Transit New Zealand as a requiring authority under any Order in Council, notice, or other instrument to which this clause applies; and
 - (b) every reference to Transit New Zealand in any Order in Council, notice, or other instrument to which this clause applies, is, unless the context otherwise requires, to be read as a reference to the new Agency; and
 - (c) anything done, or omitted to be done, or that is to be or may be done (under or in relation to an Order in Council, notice, or other instrument to which this clause applies) by Transit New Zealand is to be treated as having been done, or having been omitted to be done, or to be or may be done, by the new Agency; and
 - (d) every notice of requirement and designation of Transit New Zealand is transferred to and held by the new Agency, with the same status and priority as if Transit New Zealand and the new Agency were the same entity.
-
-<a id="DLM1476006"></a>
-
-#### 30 First members of new Agency
-
-In appointing the first members of the new Agency, the Minister may, but need not, consult in accordance with [section 98(2)](#DLM228049) of the Land Transport Management Act 2003.
-
-2004 No 97 Schedule 2 [cl 4](../2004/97-land-transport-management-amendment-act-2004.md#DLM321899)
-
-<a id="DLM1476007"></a>
 
 #### 31 Transferred employees
 
@@ -5003,7 +5419,7 @@ In appointing the first members of the new Agency, the Minister may, but need no
 - (a) the employment agreement of that employee is to be treated as unbroken; and
 - (b) the employee’s period of service with a former agency, and every other period of service of that employee that is recognised by a former agency as continuous service, is to be treated as a period of service with the new Agency.
 
-(3) To avoid doubt, the employment of a transferred employee by the new Agency does not constitute new employment for the purposes of the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371).
+(3) To avoid doubt, the employment of a transferred employee by the new Agency does not constitute new employment for the purposes of the KiwiSaver Act 2006.
 
 (4) A transferred employee is not entitled to receive any payment or any other benefit because—
 
@@ -5011,105 +5427,37 @@ In appointing the first members of the new Agency, the Minister may, but need no
 - (b) the employee has ceased (as a result of the transfer to the new Agency) to be an employee of a former agency; or
 - (c) the employee has been transferred to a suitable alternative position.
 
-2004 No 97 Schedule 2 [cls 5–8](../2004/97-land-transport-management-amendment-act-2004.md#DLM322100)
-
-<a id="DLM1476008"></a>
+2004 No 97 Schedule 2 cls 5–8
 
 #### 32 Government Superannuation Fund
 
 (1) This clause applies to every person who, immediately before 1 August 2008, was an employee of a former agency.
 
-(2) Nothing in this Act affects any entitlement under the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) of a person to whom this clause applies.
+(2) Nothing in this Act affects any entitlement under the Government Superannuation Fund Act 1956 of a person to whom this clause applies.
 
 (3) This clause is for the avoidance of doubt.
 
-2004 No 97 Schedule 2 [cl 9](../2004/97-land-transport-management-amendment-act-2004.md#DLM322104)
-
-<a id="DLM1476009"></a>
-
-#### 33 Final reports and accounts
-
-(1) As soon as practicable after the commencement of this Act, the new Agency must arrange for the final report of each former agency to be delivered to the Minister.
-
-(2) The report must—
-
-- (a) describe the former agency’s operation for the period beginning on 1 July 2007 and ending with 30 June 2008; and
-- (b) include—
-  - (i) financial statements of that agency prepared, in accordance with [Part 4](../2004/115-crown-entities-act-2004.md#DLM330504) of the Crown Entities Act 2004, for that period; and
-  - (ii) an audit report prepared by the Auditor-General and a statement of responsibility relating to those financial statements.
-
-(3) The Minister must present a copy of the final report of each former agency to the House of Representatives as soon as is reasonably practicable after receiving it from the new Agency.
-
-2004 No 97 Schedule 2 [cl 10](../2004/97-land-transport-management-amendment-act-2004.md#DLM322105)
-
-<a id="DLM1476010"></a>
-
-#### 34 Responsibility for reports and accounts of former agencies from 1 July 2008
-
-(1) The new Agency must include in its initial annual report the information in respect of each former agency for the period commencing 1 July 2008 and ending on 31 July 2008 that each former agency would have had to include in the former agency's annual report under [section 151](../2004/115-crown-entities-act-2004.md#DLM330553) of the Crown Entities Act 2004 had it continued in existence.
-
-(2) To avoid doubt, the new Agency may, if it so decides, present the information referred to in subclause (1) in a combined form for the whole of the financial year ended 30 June 2009.
-
-(3) For the purposes of subclause (1), [section 45J(1)](../1989/44-public-finance-act-1989.md#DLM162713) of the Public Finance Act 1989 does not apply to each former agency in respect of the period commencing 1 July 2008 and ending on 31 July 2008.
-
-<a id="DLM1476011"></a>
-
-#### 35 Statements of intent
-
-A former agency is not required to produce a statement of intent for the financial year commencing 1 July 2008.
-
-2004 No 97 Schedule 2 [cl 12](../2004/97-land-transport-management-amendment-act-2004.md#DLM322107)
-
-<a id="DLM1476012"></a>
+2004 No 97 Schedule 2 cl 9
 
 #### 36 Directions to former agencies continue to have effect as directions to new Agency
 
-Subject to [clause 42](#DLM1476020), directions to any former agency in effect immediately before 1 August 2008 under any enactment continue to have effect as directions to the new Agency.
+Subject to clause 42, directions to any former agency in effect immediately before 1 August 2008 under any enactment continue to have effect as directions to the new Agency.
 
-2004 No 97 Schedule 2 [cl 13](../2004/97-land-transport-management-amendment-act-2004.md#DLM322108)
-
-<a id="DLM1476013"></a>
+2004 No 97 Schedule 2 cl 13
 
 #### 37 Delegations
 
-Subject to [clause 42](#DLM1476020), delegations in effect immediately before 1 August 2008 under the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) or any other Act continue to have effect despite the dissolution of Land Transport New Zealand or Transit New Zealand or the disestablishment of the office of the Director of Land Transport.
+Subject to clause 42, delegations in effect immediately before 1 August 2008 under the Crown Entities Act 2004 or any other Act continue to have effect despite the dissolution of Land Transport New Zealand or Transit New Zealand or the disestablishment of the office of the Director of Land Transport.
 
-2004 No 97 Schedule 2 [cl 14](../2004/97-land-transport-management-amendment-act-2004.md#DLM322109)
-
-<a id="DLM1476014"></a>
+2004 No 97 Schedule 2 cl 14
 
 #### 38 Continuation of certain appointments
 
-A person who holds office as an enforcement officer or a dangerous goods enforcement officer under [section 208](../1998/110-land-transport-act-1998.md#DLM435637) of the Land Transport Act 1998 immediately before the commencement of this Act is to continue in office and holds office, until his or her appointment would have expired under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), as if this Act had not been passed.
+A person who holds office as an enforcement officer or a dangerous goods enforcement officer under section 208 of the Land Transport Act 1998 immediately before the commencement of this Act is to continue in office and holds office, until his or her appointment would have expired under the Land Transport Act 1998, as if this Act had not been passed.
 
-2004 No 97 Schedule 2 [cl 15(2)](../2004/97-land-transport-management-amendment-act-2004.md#DLM322110)
+2004 No 97 Schedule 2 cl 15(2)
 
 ### Disestablishment of office of Director of Land Transport
-
-<a id="DLM1476016"></a>
-
-#### 39 Consequences of disestablishing office of Director of Land Transport
-
-(1) On 1 August 2008,—
-
-- (a) the functions, duties, and powers of the Director under any enactment vest in the new Agency; and
-- (b) all property belonging to the Director vests in the new Agency; and
-- (c) all information held by the Director is held by the new Agency; and
-- (d) all money payable to or by the Director becomes payable to or by the new Agency; and
-- (e) all rights, liabilities, contracts, entitlements, and engagements of the Director become the rights, liabilities, contracts, entitlements, and engagements of the new Agency; and
-- (f) anything done, or omitted to be done, or that is to be done, by, or in relation to, the Director is to be treated as having been done, or having been omitted to be done, or to be done, by, or in relation to, the new Agency; and
-- (g) the commencement, continuation, or enforcement of proceedings by or against the Director may instead be commenced, continued, or enforced by or against the new Agency without amendment to the proceedings; and
-- (h) the completion of a matter or thing that would, but for this clause, have been completed by the Director, may be completed by the new Agency.
-
-(2) The transfer of information from the Director to the new Agency under subclause (1)(c) does not constitute an action that is an interference with the privacy of an individual under [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
-
-(3) The disestablishment of the office of the Director of Land Transport does not, by itself, affect any of the following matters:
-
-- (a) any decision made, or anything done, or omitted to be done, by the Director in relation to the performance or the exercise of the Director’s functions, duties, or powers under any enactment:
-- (b) any proceedings commenced by or against the Director:
-- (c) any other matter or thing arising out of the Director’s performance or exercise, or purported performance or exercise, of the Director’s functions, duties, or powers under any enactment.
-
-<a id="DLM1476017"></a>
 
 #### 40 References to Director
 
@@ -5122,122 +5470,23 @@ A person who holds office as an enforcement officer or a dangerous goods enforce
 
 ### Miscellaneous
 
-<a id="DLM1476019"></a>
-
 #### 41 General savings provision
 
 Except as otherwise expressly provided in this Act, nothing in this Act affects the completion of a matter or thing, or the bringing or completion of proceedings, that relates to an existing right, liability, contract, entitlement, interest, title, immunity, or duty.
 
-2004 No 97 [s 20](../2004/97-land-transport-management-amendment-act-2004.md#DLM322115)
-
-<a id="DLM1476020"></a>
+2004 No 97 s 20
 
 #### 42 Matters continued by this Act have effect until replaced or revoked
 
 If a matter or thing is continued with a specified effect by this Act, the matter or thing continues to have that effect until revoked or replaced under the relevant empowering enactment.
 
-2003 No 118 [s 111](#DLM228065)
-
-<a id="DLM1476021"></a>
-
-#### 43 Transitional regulations
-
-(1) The Governor-General may, by Order in Council, make regulations—
-
-- (a) prescribing transitional and savings provisions concerning the coming into force of this Act that may be in addition to, or in place of, the transitional and savings provisions in this Act:
-- (b) providing that, subject to such conditions as may be specified in the regulations, during a specified transitional period,—
-  - (i) specified provisions of this Act (including definitions) do not apply:
-  - (ii) specified terms have the meaning given to them by the regulations:
-  - (iii) specified provisions repealed or amended or revoked by this Act are to continue to apply.
-
-(2) This clause expires on 1 January 2012.
-
-**Public Transport Management Act 2008**
-
-2008-09-25
-
-see section 2
-
-<a id="DLM1790140"></a>
-
-#### 1 Title
-
-This Act is the Public Transport Management Act 2008.
-
-<a id="DLM1790141"></a>
-
-#### 2 Commencement
-
-This Act comes into force on 1 January 2009.
-
-## Part 2 Regulation of public transport
-
-### Subpart 3 Miscellaneous
-
-### Transitional and savings provisions
-
-<a id="DLM1790143"></a>
-
-#### 64 Transitional provision for existing registered services
-
-(1) A passenger service (or any part of a passenger service) that, before the commencement of this Act, was not a contracted service under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Transport Services Licensing Act 1989 but was registered under [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Transport Services Licensing Act 1989 is to be treated as a registered commercial public transport service under this Act.
-
-(2) Subsection (1) does not apply to the following services:
-
-- (a) taxi services; and
-- (b) shuttle services; and
-- (c) private hire services.
-
-(3) A passenger service that, before the commencement of this Act, was a contracted service under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Transport Services Licensing Act 1989, and a registered service under that Act, is to be treated as a contracted public transport service that is a registered service under this Act.
-
-(4) For the purposes of this section, **passenger service** means a passenger service as defined in [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Transport Services Licensing Act 1989, as if that Act were still in force.
-
-<a id="DLM1790145"></a>
-
-#### 65 Transitional provision for notifications received but not processed before commencement of Act
-
-A notification received under the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) but not processed before the commencement of this Act is to be treated as a notification received under [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md), [36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md), or [46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md), as the case may require.
-
-<a id="DLM1790146"></a>
-
-#### 66 Transitional provision for existing regional passenger transport plans
-
-(1) Except in the Auckland Region, a regional council must adopt a regional public transport plan under [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) at the same time or as soon as is reasonably practicable after the regional council has approved a regional land transport strategy for the first time after the commencement of this Act but in any case not later than 3 years after the commencement of this Act, if section 9(1) applies.
-
-(2) In the Auckland Region, ARTA must adopt a regional public transport plan under [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) as soon as is reasonably practicable after the Auckland Regional Council has approved a regional land transport strategy for the first time after the commencement of this Act but in any case not later than 3 years after the commencement of this Act, if section 9(1) applies.
-
-(3) A regional passenger transport plan prepared by a regional council under the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) expires when the regional council adopts a regional public transport plan in accordance with subsection (1) or (2) or 3 years after the commencement of this Act, whichever is earlier.
-
-(4) Subject to subsection (5) or (6), until a regional council’s regional passenger transport plan prepared under the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) expires under subsection (3), that regional passenger transport plan remains in effect as if that Act (immediately before the commencement of this Act) was still in force.
-
-(5) If a regional passenger transport plan remains in effect under subsection (4), a regional council may not vary the plan to include a control under [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md).
-
-(6) [Sections 14(a)(iii)(B)](#DLM227162), [18J(2)(c)(ii)](#DLM1471095), [19B(b)(ii)](#DLM1471451), [20(3)(c)](#DLM227180), [48(1)(c)(i)](#DLM227552), [58(1)(c)](#DLM227565), [65J(b)(iii)](#DLM1472477), [82](#DLM228022), [105(13)](#DLM228058) of the Land Transport Management Act 2003 apply as if [section 77(h)](#DLM228010) of that Act were not repealed under [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) if a regional passenger transport plan (other than a plan that relates to the Auckland Region) continues in effect under subsection (4) and—
-
-- (a) is or, immediately before the commencement of this Act, was contained in a regional land transport strategy that has been approved or continued in accordance with the [Land Transport Management Act 2003](#DLM226229); or
-- (b) would have been required to be contained in a regional land transport strategy but for the repeal of [section 77(h)](#DLM228010) of the Land Transport Management Act 2003.
-
-<a id="DLM1790147"></a>
-
-#### 67 Transitional provisions for register of services
-
-(1) Subject to subsection (2), the register of services established under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Transport Services Licensing Act 1989 is to be treated as the register of services established under this Act.
-
-(2) All entries in the register of services established under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Transport Services Licensing Act 1989 in relation to taxi services, shuttle services, and private hire services are to be treated as expunged and deleted.
-
-<a id="DLM1790148"></a>
-
-#### 68 Transitional provisions for regional councils and ARTA
-
-(1) Except in the Auckland Region, a regional council may adopt a regional public transport plan for the first time under this Act at the same time as it approves a regional land transport programme under the [Land Transport Management Act 2003](#DLM226229).
-
-(2) ARTA may prepare and adopt a regional public transport plan for the first time under this Act at the same time as it prepares and approves a regional land transport programme under the [Land Transport Management Act 2003](#DLM226229).
+2003 No 118 s 111
 
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Land Transport Management Act 2003. The reprint incorporates all the amendments to the Act as at 1 August 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport Management Act 2003. The reprint incorporates all the amendments to the Act as at 13 June 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5277,6 +5526,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Land Transport Management Amendment Act 2013](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662906) (2013 No 35)
 
 Road User Charges Act 2012 (2012 No 1): [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080)
 
