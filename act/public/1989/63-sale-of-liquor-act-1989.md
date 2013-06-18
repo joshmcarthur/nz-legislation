@@ -9,9 +9,9 @@ assent: "1989-08-17"
 
 # Sale of Liquor Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/63-sale-of-liquor-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/63-sale-of-liquor-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/63/en/2012-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/63-sale-of-liquor-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/63-sale-of-liquor-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/63/en/2013-06-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 December 2012
+**Version as at:** 18 June 2013
 
 **Assent:** 17 August 1989
 
@@ -227,9 +227,13 @@ This Act binds the Crown.
 
 #### 4 Object of Act
 
-(1) The object of this Act is to establish a reasonable system of control over the sale and supply of liquor to the public with the aim of contributing to the reduction of liquor abuse, so far as that can be achieved by legislative means.
+<details><summary>Amendment history</summary>
 
-(2) The Licensing Authority, every District Licensing Agency, and any court hearing any appeal against any decision of the Licensing Authority, shall exercise its jurisdiction, powers, and discretions under this Act in the manner that is most likely to promote the object of this Act.
+- Section 4: repealed, on 18 June 2013, by [section 418(2)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339985) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM165342"></a>
 
@@ -381,54 +385,25 @@ An on-licence authorises the holder of the licence—
 
 #### 10 Objections
 
-(1) Any person who has a greater interest in the application than the public generally may object to the grant of an on-licence.
-
-(2) Every objection shall be in writing, and shall be filed with the District Licensing Agency within 10 working days after the first publication of the public notice of the making of the application.
-
-(3) No objection may be made in relation to any matter other than one specified in [section 13(1)](#DLM165374).
-
-(4) In any case where—
-
-- (a) the application relates to any premises or conveyance in respect of which an on-licence is presently in force; and
-- (b) the applicant seeks the same conditions as those presently applying to that licence,—
-
-an objection may be made only in relation to the suitability of the applicant.
-
-(5) The Secretary shall send a copy of every objection to the applicant.
-
 <details><summary>Amendment history</summary>
 
-- Section 10(1): amended, on 1 April 2000, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 10(2): amended, on 1 April 2000, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 10: repealed, on 18 June 2013, by [section 418(2)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339985) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM165365"></a>
 
 #### 11 Reports
 
-(1) On receiving an application for an on-licence, the Secretary must send a copy of it, and of each document filed with it, to—
-
-- (a) the constable in charge of the Police station nearest to—
-  - (i) the premises in respect of which the licence is sought; or
-  - (ii) the Secretary's office, where the licence is sought in respect of a conveyance; and
-- (b) an inspector; and
-- (c) where the licence is sought in respect of any premises, the Medical Officer of Health in whose district the premises are situated.
-
-(2) The inspector must inquire into and file with the District Licensing Agency a report on the application.
-
-(3) The Police and the Medical Officer of Health must each inquire into and, if they have any matters in opposition, file with the District Licensing Agency a report on the application within 15 working days after receiving the application.
-
-(4) The District Licensing Agency may assume that, if no report is received from the Police or Medical Officer of Health within 20 working days after sending the application to them, the Police and the Medical Officer of Health have no matters in opposition to the application.
-
-(5) The Secretary must send to the applicant a copy of any reports filed with the District Licensing Agency under this section.
-
 <details><summary>Amendment history</summary>
 
-- Section 11: substituted, on 1 April 2000, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 11(1)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 11: repealed, on 18 June 2013, by [section 418(2)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339985) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM165369"></a>
 
@@ -461,33 +436,13 @@ an objection may be made only in relation to the suitability of the applicant.
 
 #### 13 Criteria for on-licences
 
-(1) In considering any application for an on-licence, the Licensing Authority or District Licensing Agency, as the case may be, must have regard to the following matters:
-
-- (a) the suitability of the applicant:
-- (b) the days on which and the hours during which the applicant proposes to sell liquor:
-- (c) the areas of the premises or conveyance, if any, that the applicant proposes should be designated as restricted areas or supervised areas:
-- (d) the steps proposed to be taken by the applicant to ensure that the requirements of this Act in relation to the sale of liquor to prohibited persons are observed:
-- (e) the applicant's proposals relating to—
-  - (i) the sale and supply of non-alcoholic refreshments and food; and
-  - (ii) the sale and supply of low-alcohol beverages; and
-  - (iii) the provision of assistance with or information about alternative forms of transport from the licensed premises:
-- (f) whether the applicant is engaged, or proposes to engage, in—
-  - (i) the sale or supply of any other goods besides liquor and food; or
-  - (ii) the provision of any services other than those directly related to the sale or supply of liquor and food,—
-
-  and, if so, the nature of those goods or services:
-
-- (g) any matters dealt with in any report made under [section 11](#DLM165365).
-
-(2) The Licensing Authority or District Licensing Agency, as the case may be, must not take into account any prejudicial effect that the grant of the licence may have on the business conducted pursuant to any other licence.
-
 <details><summary>Amendment history</summary>
 
-- Section 13(1): amended, on 1 April 2000, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 13(1)(e): substituted, on 1 April 2000, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 13(2): amended, on 1 April 2000, by [section 12(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 13: repealed, on 18 June 2013, by [section 418(2)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339985) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM165378"></a>
 
@@ -627,47 +582,25 @@ an objection may be made only in relation to the suitability of the applicant.
 
 #### 19 Objections to renewal
 
-(1) Any person who has a greater interest in the application than the public generally may object to the renewal of an on-licence.
-
-(2) Every objection shall be in writing, and shall be filed with the District Licensing Agency within 10 working days after the first publication of the public notice of the making of the application.
-
-(3) No objection may be made in relation to any matter other than one specified in [section 22](#DLM165607).
-
-(4) The Secretary shall send a copy of every objection to the applicant.
-
 <details><summary>Amendment history</summary>
 
-- Section 19(1): amended, on 1 April 2000, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 19(2): amended, on 1 April 2000, by [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 19: repealed, on 18 June 2013, by [section 418(2)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339985) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM165397"></a>
 
 #### 20 Reports on applications for renewals
 
-(1) On receiving an application for the renewal of an on-licence, the Secretary must send a copy of it, and of each document filed with it, to—
-
-- (a) the constable in charge of the Police station nearest to—
-  - (i) the premises in respect of which the licence is in force; or
-  - (ii) the Secretary's office, where the licence is in force in respect of a conveyance; and
-- (b) an inspector; and
-- (c) where the licence is in force in respect of any premises, the Medical Officer of Health in whose district the premises are situated.
-
-(2) The inspector must inquire into and file with the District Licensing Agency a report on the application.
-
-(3) The Police and the Medical Officer of Health must each inquire into and, if they have any matters in opposition, file with the District Licensing Agency a report on the application within 15 working days after receiving the application.
-
-(4) The District Licensing Agency may assume that, if no report is received from the Police or Medical Officer of Health within 20 working days after sending the application to them, the Police and the Medical Officer of Health have no matters in opposition to the application.
-
-(5) The Secretary must send to the applicant a copy of any reports filed with the District Licensing Agency under this section.
-
 <details><summary>Amendment history</summary>
 
-- Section 20: substituted, on 1 April 2000, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 20(1)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 20: repealed, on 18 June 2013, by [section 418(2)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339985) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM165601"></a>
 
@@ -710,10 +643,18 @@ the District Licensing Agency shall renew the licence for a further period of 3 
 
 In considering any application for the renewal of an on-licence, the Licensing Authority shall have regard to the following matters:
 
-- (a) the suitability of the licensee:
+- (a) *\[Repealed\]*
 - (b) the conditions attaching to the licence:
-- (c) the manner in which the licensee has conducted the sale and supply of liquor pursuant to the licence:
-- (d) any matters dealt with in any report made under [section 20](#DLM165397).
+- (c) *\[Repealed\]*
+- (d) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 22(a): repealed, on 18 June 2013, by [section 418(2)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339985) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+- Section 22(c): repealed, on 18 June 2013, by [section 418(2)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339985) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+- Section 22(d): repealed, on 18 June 2013, by [section 418(2)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339985) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+
+</details>
 
 <a id="DLM165608"></a>
 
@@ -881,54 +822,25 @@ In considering any application for the renewal of an on-licence, the Licensing A
 
 #### 32 Objections
 
-(1) Any person who has a greater interest in the application than the public generally may object to the grant of an off-licence.
-
-(2) Every objection shall be in writing, and shall be filed with the District Licensing Agency within 10 working days after the first publication of the public notice of the making of the application.
-
-(3) No objection may be made in relation to any matter other than one specified in [section 35(1)](#DLM165637).
-
-(4) In any case where—
-
-- (a) the application relates to any premises in respect of which an off-licence is presently in force; and
-- (b) the applicant seeks the same conditions as those presently applying to that licence,—
-
-an objection may be made only in relation to the suitability of the applicant.
-
-(5) The Secretary shall send a copy of every objection to the applicant.
-
 <details><summary>Amendment history</summary>
 
-- Section 32(1): amended, on 1 April 2000, by [section 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 32(2): amended, on 1 April 2000, by [section 25(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 32: repealed, on 18 June 2013, by [section 418(2)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339985) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM165630"></a>
 
 #### 33 Reports
 
-(1) On receiving an application for an off-licence, the Secretary shall send a copy of it, and of each document filed with it, to—
-
-- (a) the constable in charge of the Police station nearest to the premises in respect of which the licence is sought; and
-- (b) an inspector.
-
-(2) The inspector must inquire into and file with the District Licensing Agency a report on the application.
-
-(3) The Police must inquire into and, if they have any matters in opposition, file with the District Licensing Agency a report on the application within 15 working days after receiving the application.
-
-(4) The District Licensing Agency may assume that, if no report is received from the Police within 20 working days after sending the application to them, the Police have no matters in opposition to the application.
-
-(5) The Secretary must send to the applicant a copy of any reports filed with the District Licensing Agency under this section.
-
 <details><summary>Amendment history</summary>
 
-- Section 33(1)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 33(2): substituted, on 1 April 2000, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 33(3): substituted, on 1 April 2000, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 33(4): added, on 1 April 2000, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 33(5): added, on 1 April 2000, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 33: repealed, on 18 June 2013, by [section 418(2)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339985) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM165632"></a>
 
@@ -961,28 +873,13 @@ an objection may be made only in relation to the suitability of the applicant.
 
 #### 35 Criteria for off-licences
 
-(1) In considering any application for an off-licence, the Licensing Authority or District Licensing Agency, as the case may be, must have regard to the following matters:
-
-- (a) the suitability of the applicant:
-- (b) the days on which and the hours during which the applicant proposes to sell liquor:
-- (c) the areas of the premises, if any, that the applicant proposes should be designated as restricted areas or supervised areas:
-- (d) the steps proposed to be taken by the applicant to ensure that the requirements of this Act in relation to the sale of liquor to prohibited persons are observed:
-- (e) whether the applicant is engaged, or proposes to engage, in—
-  - (i) the sale or supply of any other goods besides liquor; or
-  - (ii) the provision of any services other than those directly related to the sale or supply of liquor,—
-
-  and, if so, the nature of those goods or services:
-
-- (f) any matters dealt with in any report made under [section 33](#DLM165630).
-
-(2) The Licensing Authority or District Licensing Agency, as the case may be, must not take into account any prejudicial effect that the grant of the licence may have on the business conducted pursuant to any other licence.
-
 <details><summary>Amendment history</summary>
 
-- Section 35(1): amended, on 1 April 2000, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 35(2): amended, on 1 April 2000, by [section 28(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 35: repealed, on 18 June 2013, by [section 418(2)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339985) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM165640"></a>
 
@@ -1177,47 +1074,25 @@ an objection may be made only in relation to the suitability of the applicant.
 
 #### 42 Objections to renewal
 
-(1) Any person who has a greater interest in the application than the public generally may object to the renewal of an off-licence.
-
-(2) Every objection shall be in writing, and shall be filed with the District Licensing Agency within 10 working days after the first publication of the public notice of the making of the application.
-
-(3) No objection may be made in relation to any matter other than one specified in [section 45](#DLM165687).
-
-(4) The Secretary shall send a copy of every objection to the applicant.
-
 <details><summary>Amendment history</summary>
 
-- Section 42(1): amended, on 1 April 2000, by [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 42(2): amended, on 1 April 2000, by [section 33(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 42: repealed, on 18 June 2013, by [section 418(2)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339985) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM165678"></a>
 
 #### 43 Reports on applications for renewals
 
-(1) On receiving an application for the renewal of an off-licence, the Secretary shall send a copy of it, and of each document filed with it, to—
-
-- (a) the constable in charge of the Police station nearest to the premises in respect of which the licence is in force; and
-- (b) an inspector.
-
-(2) The inspector must inquire into and file with the District Licensing Agency a report on the application.
-
-(3) The Police must inquire into and, if they have any matters in opposition, file with the District Licensing Agency a report on the application within 15 working days after receiving the application.
-
-(4) The District Licensing Agency may assume that, if no report is received from the Police within 20 working days after sending the application to them, the Police have no matters in opposition to the application.
-
-(5) The Secretary must send to the applicant a copy of any reports filed with the District Licensing Agency under this section.
-
 <details><summary>Amendment history</summary>
 
-- Section 43(1)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 43(2): substituted, on 1 April 2000, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 43(3): substituted, on 1 April 2000, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 43(4): added, on 1 April 2000, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 43(5): added, on 1 April 2000, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 43: repealed, on 18 June 2013, by [section 418(2)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339985) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM165680"></a>
 
@@ -1261,10 +1136,18 @@ the District Licensing Agency shall renew the licence for a further period of 3 
 
 In considering any application for the renewal of an off-licence, the Licensing Authority shall have regard to the following matters:
 
-- (a) the suitability of the licensee:
+- (a) *\[Repealed\]*
 - (b) the conditions attaching to the licence:
-- (c) the manner in which the licensee has conducted the sale and delivery of liquor pursuant to the licence:
-- (d) any matters dealt with in any report made under [section 43](#DLM165678).
+- (c) *\[Repealed\]*
+- (d) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 45(a): repealed, on 18 June 2013, by [section 418(2)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339985) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+- Section 45(c): repealed, on 18 June 2013, by [section 418(2)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339985) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+- Section 45(d): repealed, on 18 June 2013, by [section 418(2)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339985) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+
+</details>
 
 <a id="DLM165688"></a>
 
@@ -1429,45 +1312,25 @@ A club licence may be held by any club.
 
 #### 56 Objections
 
-(1) Any person who has a greater interest in the application than the public generally may object to the grant of a club licence.
-
-(2) Every objection shall be in writing, and shall be filed with the District Licensing Agency within 10 working days after the first publication of the public notice of the making of the application.
-
-(3) No objection may be made in relation to any matter other than one specified in [section 59(1)](#DLM165722).
-
-(4) The Secretary shall send a copy of every objection to the applicant.
-
 <details><summary>Amendment history</summary>
 
-- Section 56(1): amended, on 1 April 2000, by [section 41(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 56(2): amended, on 1 April 2000, by [section 41(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 56: repealed, on 18 June 2013, by [section 418(2)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339985) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM165713"></a>
 
 #### 57 Reports
 
-(1) On receiving an application for a club licence, the Secretary must send a copy of it, and of each document filed with it, to—
-
-- (a) the constable in charge of the Police station nearest to the premises in respect of which the licence is sought; and
-- (b) an inspector; and
-- (c) the Medical Officer of Health in whose district the premises are situated.
-
-(2) The inspector must inquire into and file with the District Licensing Agency a report on the application.
-
-(3) The Police and the Medical Officer of Health must each inquire into and, if they have any matters in opposition, file with the District Licensing Agency a report on the application within 15 working days after receiving the application.
-
-(4) The District Licensing Agency may assume that, if no report is received from the Police or Medical Officer of Health within 20 working days after sending the application to them, the Police and the Medical Officer of Health have no matters in opposition to the application.
-
-(5) The Secretary must send to the applicant a copy of any reports filed with the District Licensing Agency under this section.
-
 <details><summary>Amendment history</summary>
 
-- Section 57: substituted, on 1 April 2000, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 57(1)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 57: repealed, on 18 June 2013, by [section 418(2)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339985) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM165717"></a>
 
@@ -1499,31 +1362,13 @@ A club licence may be held by any club.
 
 #### 59 Criteria for club licences
 
-(1) In considering any application for a club licence, the Licensing Authority or District Licensing Agency, as the case may be, must have regard to the following matters:
-
-- (a) the suitability of the applicant:
-- (b) the days on which and the hours during which the applicant proposes to sell liquor:
-- (c) the days on which and the hours during which the premises are used for the club's activities:
-- (d) the areas of the premises, if any, that the applicant proposes should be designated as restricted areas or supervised areas:
-- (e) the proportion of the membership of the club who are prohibited persons:
-- (f) the steps proposed to be taken by the applicant to ensure that the requirements of this Act in relation to the sale of liquor to prohibited persons are observed:
-- (g) the applicant's proposals relating to—
-  - (i) the sale and supply of non-alcoholic refreshments and food; and
-  - (ii) the sale and supply of low-alcohol beverages; and
-  - (iii) the provision of assistance with or information about alternative forms of transport from the licensed premises:
-- (h) any matters dealt with in any report made under [section 57](#DLM165713).
-
-(2) Before granting an application for a club licence, the Licensing Authority or District Licensing Agency, as the case may be, must require to be satisfied that the predominant purpose for which the premises are or will be used is other than the consumption of liquor.
-
-(3) The Licensing Authority shall not take into account any prejudicial effect that the grant of the licence may have on the business conducted pursuant to any other licence.
-
 <details><summary>Amendment history</summary>
 
-- Section 59(1): amended, on 1 April 2000, by [section 44(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 59(1)(g): substituted, on 1 April 2000, by [section 44(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 59(2): amended, on 1 April 2000, by [section 44(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 59: repealed, on 18 June 2013, by [section 418(2)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339985) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM165725"></a>
 
@@ -1665,45 +1510,25 @@ A club licence may be held by any club.
 
 #### 65 Objections to renewal
 
-(1) Any person who has a greater interest in the application than the public generally may object to the renewal of a club licence.
-
-(2) Every objection shall be in writing, and shall be filed with the District Licensing Agency within 10 working days after the first publication of the public notice of the making of the application.
-
-(3) No objection may be made in relation to any matter other than one specified in [section 68](#DLM165755).
-
-(4) The Secretary shall send a copy of every objection to the applicant.
-
 <details><summary>Amendment history</summary>
 
-- Section 65(1): amended, on 1 April 2000, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 65(2): amended, on 1 April 2000, by [section 48(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 65: repealed, on 18 June 2013, by [section 418(2)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339985) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM165745"></a>
 
 #### 66 Reports on applications for renewals
 
-(1) On receiving an application for the renewal of a club licence, the Secretary must send a copy of it, and of each document filed with it, to—
-
-- (a) the constable in charge of the Police station nearest to the premises in respect of which the licence is in force; and
-- (b) an inspector; and
-- (c) the Medical Officer of Health in whose district the premises are situated.
-
-(2) The inspector must inquire into and file with the District Licensing Agency a report on the application.
-
-(3) The Police and the Medical Officer of Health must each inquire into and, if they have any matters in opposition, file with the District Licensing Agency a report on the application within 15 working days after receiving the application.
-
-(4) The District Licensing Agency may assume that, if no report is received from the Police or Medical Officer of Health within 20 working days after sending the application to them, the Police and the Medical Officer of Health have no matters in opposition to the application.
-
-(5) The Secretary must send to the applicant a copy of any reports filed with the District Licensing Agency under this section.
-
 <details><summary>Amendment history</summary>
 
-- Section 66: substituted, on 1 April 2000, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 66(1)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 66: repealed, on 18 June 2013, by [section 418(2)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339985) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM165749"></a>
 
@@ -1746,10 +1571,18 @@ the District Licensing Agency shall renew the licence for a further period of 3 
 
 In considering any application for the renewal of a club licence, the Licensing Authority shall have regard to the following matters:
 
-- (a) the suitability of the licensee:
+- (a) *\[Repealed\]*
 - (b) the conditions attaching to the licence:
-- (c) the manner in which the licensee has conducted the sale and supply of liquor pursuant to the licence:
-- (d) any matters dealt with in any report made under [section 66](#DLM165745).
+- (c) *\[Repealed\]*
+- (d) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 68(a): repealed, on 18 June 2013, by [section 418(2)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339985) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+- Section 68(c): repealed, on 18 June 2013, by [section 418(2)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339985) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+- Section 68(d): repealed, on 18 June 2013, by [section 418(2)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339985) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+
+</details>
 
 <a id="DLM165756"></a>
 
@@ -1875,75 +1708,37 @@ A special licence may be held by—
 
 #### 77 Objections
 
-(1) In any case where public notice of an application for a special licence is required to be given under [section 76(4)](#DLM165770), any person who has a greater interest in the application than the public generally may object to the grant of a special licence.
-
-(2) Every objection shall be in writing, and shall be filed with the District Licensing Agency within such period after the first publication of the public notice of the making of the application as the Secretary may require.
-
-(3) No objection may be made in relation to any matter other than one specified in [section 79(1)](#DLM165777).
-
-(4) The Secretary shall send a copy of every objection to the applicant.
-
 <details><summary>Amendment history</summary>
 
-- Section 77(1): amended, on 1 April 2000, by [section 56(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 77(2): amended, on 1 April 2000, by [section 56(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 77: repealed, on 18 June 2013, by [section 418(2)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339985) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM165775"></a>
 
 #### 78 Reports
 
-(1) On receiving an application for a special licence, the Secretary shall send a copy of it, and of each document filed with it, to—
-
-- (a) the constable in charge of the Police station nearest to—
-  - (i) the premises in respect of which the licence is sought; or
-  - (ii) the Secretary's office, where the licence is sought in respect of a conveyance; and
-- (b) an inspector.
-
-(2) The inspector must inquire into and file with the District Licensing Agency a report on the application.
-
-(3) The Police must inquire into and, if they have any matters in opposition, file with the District Licensing Agency a report on the application within 15 working days after receiving the application.
-
-(4) The District Licensing Agency may assume that, if no report is received from the Police within 20 working days after sending the application to them, the Police have no matters in opposition to the application.
-
-(5) The Secretary must send to the applicant a copy of any reports filed with the District Licensing Agency under this section.
-
 <details><summary>Amendment history</summary>
 
-- Section 78(1)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 78(2): substituted, on 1 April 2000, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 78(3): substituted, on 1 April 2000, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 78(4): substituted, on 1 April 2000, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 78(5): added, on 1 April 2000, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 78: repealed, on 18 June 2013, by [section 418(2)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339985) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM165777"></a>
 
 #### 79 Criteria for special licences
 
-(1) In considering any application for a special licence, the District Licensing Agency shall have regard to the following matters:
-
-- (a) the nature of the particular occasion or event or series of occasions or events in respect of which the licence is sought:
-- (b) the suitability of the applicant:
-- (c) the days on which and the hours during which the applicant proposes to sell liquor:
-- (d) the areas of the premises or conveyance, if any, that the applicant proposes should be designated as restricted areas or supervised areas:
-- (e) the steps proposed to be taken by the applicant to ensure that the requirements of this Act in relation to the sale of liquor to prohibited persons are observed:
-- (f) the applicant's proposals relating to—
-  - (i) the sale and supply of non-alcoholic refreshments and food; and
-  - (ii) the sale and supply of low-alcohol beverages; and
-  - (iii) the provision of assistance with or information about alternative forms of transport from the licensed premises:
-- (g) any reports made under [section 78](#DLM165775).
-
-(2) The District Licensing Agency shall not take into account any prejudicial effect that the grant of the licence may have on the business conducted pursuant to any other licence.
-
 <details><summary>Amendment history</summary>
 
-- Section 79(1)(f): substituted, on 1 April 2000, by [section 58(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 79(1)(g): amended, on 1 April 2000, by [section 58(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 79: repealed, on 18 June 2013, by [section 418(2)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339985) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM165780"></a>
 
@@ -6798,7 +6593,7 @@ Constituted by clause 2 of the Wiri Licensing Trust Constitution Notice 1969 (*G
 
 ### 1 General
 
-This is a reprint of the Sale of Liquor Act 1989. The reprint incorporates all the amendments to the Act as at 19 December 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Sale of Liquor Act 1989. The reprint incorporates all the amendments to the Act as at 18 June 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -6839,7 +6634,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-Sale and Supply of Alcohol Act 2012 (2012 No 120): [section 418(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339985)
+Sale and Supply of Alcohol Act 2012 (2012 No 120): [section 418(1), (2)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339985)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 301](../2012/24-search-and-surveillance-act-2012.md#DLM2137072)
 
