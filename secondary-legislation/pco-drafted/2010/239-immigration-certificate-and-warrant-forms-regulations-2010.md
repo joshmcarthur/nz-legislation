@@ -10,9 +10,9 @@ gazetted: "2010-08-12"
 
 # Immigration (Certificate and Warrant Forms) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/239-immigration-certificate-and-warrant-forms-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/239-immigration-certificate-and-warrant-forms-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/239-immigration-certificate-and-warrant-forms-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/239/en/2012-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/239-immigration-certificate-and-warrant-forms-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/239-immigration-certificate-and-warrant-forms-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/239-immigration-certificate-and-warrant-forms-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/239/en/2013-06-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 September 2012
+**Version as at:** 19 June 2013
 
 Anand Satyanand, Governor-General
 
@@ -69,6 +69,14 @@ A certificate prepared by an immigration officer under [section 274(1)(b)](../..
 (1) A warrant of commitment issued by a District Court Judge or a High Court Judge under [section 317(1)(b)(i)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441109), [318(3)(a)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441110) (in relation to an application described in subsection (1)(a) of that section), or [323(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441115) of the Act must be in [form 3](#DLM3158325) of the Schedule.
 
 (2) A warrant of commitment issued by a District Court Judge or a High Court Judge under [section 318(3)(a)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441110) of the Act (in relation to an application described in subsection (1)(b) of that section) must be in [form 4](#DLM3158327) of the Schedule.
+
+(3) A warrant of commitment issued by a District Court Judge under [section 317B(3)](../../../act/public/2009/51-immigration-act-2009.md#DLM5296637) or [317E(1)(a)](../../../act/public/2009/51-immigration-act-2009.md#DLM5296640) of the Act must be in [form 5](#DLM5298803) of the Schedule.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(3): inserted, on 19 June 2013, by [section 18(2)](../../../act/public/2013/39-immigration-amendment-act-2013.md#DLM4439249) of the Immigration Amendment Act 2013 (2013 No 39).
+
+</details>
 
 <a id="DLM3158373"></a>
 
@@ -210,6 +218,76 @@ District Court Judge/High Court Judge (acting under [section 326](../../../act/p
 
 </details>
 
+<a id="DLM5298803"></a>
+
+### 5 Warrant of commitment (mass arrival warrant)
+
+[r 6(3)](#DLM3158345)
+
+[Sections 317B(3)](../../../act/public/2009/51-immigration-act-2009.md#DLM5296637), [317E(2)(b)](../../../act/public/2009/51-immigration-act-2009.md#DLM5296640), Immigration Act 2009
+
+**To** every constable/\[*name*\], constable\*
+
+|  |
+| --- |
+| \*Select one. |
+
+and
+
+\***To** Manager(s) of \[*specified prison(s)*\]
+
+|  |
+| --- |
+| \*Omit if inapplicable. |
+
+and
+
+\***To** Person(s) in charge of \[*specified premises*\]
+
+|  |
+| --- |
+| \*Omit if inapplicable. |
+
+- (1) \[*Names or other identity information of persons to be detained under the warrant*\] were detained in custody under [Part 9](../../../act/public/2009/51-immigration-act-2009.md#DLM1441096) of the Immigration Act 2009.
+
+  An application for a mass arrival warrant under [section 317A](../../../act/public/2009/51-immigration-act-2009.md#DLM5296635) of that Act/A further application for a mass arrival warrant under [section 317E(1)(a)](../../../act/public/2009/51-immigration-act-2009.md#DLM5296640) of that Act\* has been made in relation to the persons.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (2) Subject to paragraph 3, **I order** that the persons referred to in paragraph 1 be detained until \[*date (no more than 6 months from date warrant signed for warrant issued under [section 317B](../../../act/public/2009/51-immigration-act-2009.md#DLM5296637) of the Immigration Act 2009 and no more than 28 days from date warrant signed for warrant issued under [section 317E](../../../act/public/2009/51-immigration-act-2009.md#DLM5296640) of that Act)*\].
+- (3) In respect of any individual referred to in paragraph 1, if one of the following events occurs before \[*restate the date stated in paragraph 2*\] in relation to that individual, he or she must be detained only until the date that the event occurs:
+  - (a) he or she is ordered to be released by any court; or
+  - (b) he or she is required to be delivered up to an immigration officer or constable under [section 335(1)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441135) of the Immigration Act 2009 for the purpose of executing his or her deportation or effecting his or her departure from New Zealand; or
+  - (c) written notice is received from an immigration officer that he or she has ceased to be liable to arrest and detention under [Part 9](../../../act/public/2009/51-immigration-act-2009.md#DLM1441096) of the Immigration Act 2009.
+- (4) **I direct you**, the constable(s), to deliver each person named or identified in the following table to the place specified in the table:
+
+  |  |  |
+  | --- | --- |
+  | **Name or other identity information of person to be detained under the warrant** | **Place to which person is to be delivered** |
+  | \[*specify*\] | \[*specify*\] |
+
+- (5) **I direct you**, the Manager(s)/Person(s) in charge/Manager(s) and Person(s) in charge\* of the place(s) specified in paragraph 4, to receive the person(s) to be detained at that place/those places\* specified in that paragraph into your custody and detain them—
+  - (a) for the period specified in paragraph 2; or
+  - (b) in relation to an individual to whom paragraph 3 applies, until the date of the relevant event referred to in that paragraph.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+Dated at: \[*place, day, month, year*\]
+
+Signature:
+
+(District Court Judge)
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 5: inserted, on 19 June 2013, by [section 18(3)](../../../act/public/2013/39-immigration-amendment-act-2013.md#DLM4439249) of the Immigration Amendment Act 2013 (2013 No 39).
+
+</details>
+
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
@@ -220,7 +298,7 @@ Date of notification in *Gazette*: 12 August 2010.
 
 ### 1 General
 
-This is a reprint of the Immigration (Certificate and Warrant Forms) Regulations 2010. The reprint incorporates all the amendments to the regulations as at 3 September 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Immigration (Certificate and Warrant Forms) Regulations 2010. The reprint incorporates all the amendments to the regulations as at 19 June 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -260,5 +338,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Immigration Amendment Act 2013 (2013 No 39): [section 18](../../../act/public/2013/39-immigration-amendment-act-2013.md#DLM4439249)
 
 [Immigration (Certificate and Warrant Forms) Amendment Regulations 2012](../2012/198-immigration-certificate-and-warrant-forms-amendment-regulations-2012.md#DLM4614212) (SR 2012/198)
