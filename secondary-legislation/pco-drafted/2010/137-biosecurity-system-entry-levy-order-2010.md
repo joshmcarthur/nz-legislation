@@ -10,9 +10,9 @@ gazetted: "2010-06-03"
 
 # Biosecurity (System Entry Levy) Order 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/137-biosecurity-system-entry-levy-order-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/137-biosecurity-system-entry-levy-order-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/137-biosecurity-system-entry-levy-order-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/137/en/2010-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/137-biosecurity-system-entry-levy-order-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/137-biosecurity-system-entry-levy-order-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/137-biosecurity-system-entry-levy-order-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/137/en/2013-06-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 November 2010
+**Version as at:** 21 June 2013
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This order is administered by the Ministry of Agriculture and Forestry.
+This order is administered by the Ministry for Primary Industries.
 
 Pursuant to [section 137](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316373) of the Biosecurity Act 1993, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for Biosecurity, makes the following order.
 
@@ -105,6 +105,44 @@ The chief executive must—
 - (a) collect the levy from an importer on behalf of the Director-General; and
 - (b) pay the levy to the Director-General.
 
+### Provisions relating to levy year beginning with 1 July 2013
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 June 2013, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/273-biosecurity-system-entry-levy-amendment-order-2013.md) of the Biosecurity (System Entry Levy) Amendment Order 2013 (SR 2013/273).
+
+</details>
+
+<a id="DLM5301102"></a>
+
+#### 6A Levy rate for year beginning with 1 July 2013
+
+(1) The rate of the levy for the year beginning with 1 July 2013 is as follows:
+
+- (a) $12.77 per leviable importation in the period beginning with 1 July 2013 and ending on the close of 31 July 2013; and
+- (b) for each leviable importation in the period beginning with 1 August 2013 and ending with the close of 30 June 2014,—
+  - (i) $12.77 per importation for which an inward cargo transaction fee is payable under [regulation 13A(2)(a)](../1996/232-customs-and-excise-regulations-1996.md#DLM220076) of the Customs and Excise Regulations 1996 in respect of cargo or goods carried on a ship or boat:
+  - (ii) $12.77 per importation for which an inward cargo transaction fee is payable under [regulation 13A(2)(b)](../1996/232-customs-and-excise-regulations-1996.md#DLM220076) of those regulations in respect of goods or cargo carried on an aircraft:
+  - (iii) $17.63 per importation for which an import entry transaction fee is payable under [regulation 24A](../1996/232-customs-and-excise-regulations-1996.md#DLM220500) of those regulations.
+
+(2) The levy is inclusive of goods and services tax.
+
+(3) [Clauses 7 to 11](#DLM3000061) and [14](#DLM3000069) do not apply to the levy for which the rate is fixed in this clause.
+
+<details><summary>Amendment history</summary>
+
+- Clause 6A: inserted, on 21 June 2013, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/273-biosecurity-system-entry-levy-amendment-order-2013.md) of the Biosecurity (System Entry Levy) Amendment Order 2013 (SR 2013/273).
+
+</details>
+
+### Provisions relating to levy for levy year beginning with 1 July 2014 and subsequent years
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 June 2013, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/273-biosecurity-system-entry-levy-amendment-order-2013.md) of the Biosecurity (System Entry Levy) Amendment Order 2013 (SR 2013/273).
+
+</details>
+
 <a id="DLM3000061"></a>
 
 #### 7 Basis of calculation of levy
@@ -136,18 +174,27 @@ The chief executive must—
 
 #### 8 Maximum rate of levy
 
-The maximum rate of the levy is $18 (inclusive of goods and services tax) per leviable importation.
+The maximum rate of the levy is $18.40 (inclusive of goods and services tax) per leviable importation.
+
+<details><summary>Amendment history</summary>
+
+- Clause 8: amended, on 21 June 2013, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/273-biosecurity-system-entry-levy-amendment-order-2013.md) of the Biosecurity (System Entry Levy) Amendment Order 2013 (SR 2013/273).
+
+</details>
 
 <a id="DLM3000018"></a>
 
 #### 9 Director-General must fix actual rate
 
-(1) The actual rate of levy—
+(1) The Director-General must fix the actual rate of levy for each levy year beginning on or after 1 July 2014 after consulting, if he or she proposes to increase the rate of levy, those persons whom he or she considers to be representatives of importers likely to be substantially affected by the levy.
 
-- (a) for the levy year ending on 30 June 2011 is fixed by the Director-General at $12.50 (inclusive of goods and services tax) per leviable importation; and
-- (b) for each subsequent levy year must be fixed by the Director-General after consulting persons he or she considers to be representatives of importers likely to be substantially affected by the levy.
+(2) The levy is inclusive of goods and services tax.
 
-(2) However, subclause (1)(b) does not apply unless the Director-General proposes to increase the levy.
+<details><summary>Amendment history</summary>
+
+- Clause 9: replaced, on 21 June 2013, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/273-biosecurity-system-entry-levy-amendment-order-2013.md) of the Biosecurity (System Entry Levy) Amendment Order 2013 (SR 2013/273).
+
+</details>
 
 <a id="DLM3000065"></a>
 
@@ -163,6 +210,14 @@ If the Director-General does not fix the actual rate of levy before the beginnin
 
 (2) For each subsequent year, the Director-General must, before the beginning of a levy year, notify the rate of levy by notice in the *Gazette*.
 
+### General provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 June 2013, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/273-biosecurity-system-entry-levy-amendment-order-2013.md)of the Biosecurity (System Entry Levy) Amendment Order 2013 (SR 2013/273).
+
+</details>
+
 <a id="DLM3000067"></a>
 
 #### 12 When and how levy payable
@@ -171,7 +226,17 @@ If the Director-General does not fix the actual rate of levy before the beginnin
 
 (2) The importer or the person responsible for the importation, as the case may be, must pay the levy.
 
-(3) The levy, plus any goods and services tax payable on the levy, is payable at the same time as the import entry transaction fee payable under [regulation 24A(1)](../1996/232-customs-and-excise-regulations-1996.md#DLM220500) of the Customs and Excise Regulations 1996.
+(3) The levy is payable at the same time as—
+
+- (a) the inward cargo transaction fee is payable, in the case of leviable importations for which that fee is payable under [regulation 13A(2)(a)](../1996/232-customs-and-excise-regulations-1996.md#DLM220076) of the Customs and Excise Regulations 1996 in respect of cargo or goods carried on a ship or boat:
+- (b) the inward cargo transaction fee is payable, in the case of leviable importations for which that fee is payable under [regulation 13A(2)(b)](../1996/232-customs-and-excise-regulations-1996.md#DLM220076) of those regulations in respect of goods or cargo carried on an aircraft:
+- (c) the import entry transaction fee is payable, in the case of leviable importations for which that fee is payable under [regulation 24A](../1996/232-customs-and-excise-regulations-1996.md#DLM220500) of those regulations.
+
+<details><summary>Amendment history</summary>
+
+- Clause 12(3): replaced, on 21 June 2013, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/273-biosecurity-system-entry-levy-amendment-order-2013.md) of the Biosecurity (System Entry Levy) Amendment Order 2013 (SR 2013/273).
+
+</details>
 
 <a id="DLM3000068"></a>
 
@@ -299,16 +364,6 @@ The following orders are revoked:
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM3000080"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order, which comes into force on 1 July 2010, imposes a levy on goods imported into New Zealand. The levy must be collected by the chief executive of the New Zealand Customs Service, on behalf of the Director-General of the Ministry of Agriculture and Forestry.
-
-This order revokes and replaces the [Biosecurity (Gypsy Moth Levy) Order 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/352-biosecurity-gypsy-moth-levy-order-2004.md), the [Biosecurity (Risk Screening Levy) Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/217-biosecurity-risk-screening-levy-order-2006.md), and the [Biosecurity (Shipping Container Levy) Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/218-biosecurity-shipping-container-levy-order-2006.md).
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 3 June 2010.
@@ -317,7 +372,7 @@ Date of notification in *Gazette*: 3 June 2010.
 
 ### 1 General
 
-This is a reprint of the Biosecurity (System Entry Levy) Order 2010. The reprint incorporates all the amendments to the order as at 27 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Biosecurity (System Entry Levy) Order 2010. The reprint incorporates all the amendments to the order as at 21 June 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -357,5 +412,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Biosecurity (System Entry Levy) Amendment Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/273-biosecurity-system-entry-levy-amendment-order-2013.md) (SR 2013/273)
 
 Subordinate Legislation (Confirmation and Validation) Act 2010 (2010 No 127): [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/127-subordinate-legislation-confirmation-and-validation-act-2010.md)
