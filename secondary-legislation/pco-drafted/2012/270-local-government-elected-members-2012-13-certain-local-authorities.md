@@ -10,9 +10,9 @@ gazetted: "2012-09-06"
 
 # Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/270-local-government-elected-members-2012-13-certain-local-authorities.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/270-local-government-elected-members-2012-13-certain-local-authorities.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/270-local-government-elected-members-2012-13-certain-local-authorities.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/270/en/2012-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/270-local-government-elected-members-2012-13-certain-local-authorities.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/270-local-government-elected-members-2012-13-certain-local-authorities.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/270-local-government-elected-members-2012-13-certain-local-authorities.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/270/en/2013-06-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 December 2012
+**Version as at:** 21 June 2013
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -786,7 +786,7 @@ In this determination, unless the context requires another meaning,—
 
 | **Office** | **Annual salary ($)** |
 | --- | --- |
-| Mayor | 77,600 |
+| Mayor | 80,600 |
 | Deputy Mayor | 15,150 |
 | Committee Chair (3) | 15,150 |
 | Councillor | 8,500 |
@@ -794,7 +794,7 @@ In this determination, unless the context requires another meaning,—
 |  |  |
 | --- | --- |
 | **Meeting fees** | **Conditions** |
-| $173 per day | Total maximum amount payable for all councillors for period beginning 1 July 2012 and ending 30 June 2013 must not exceed $73,500. |
+| $175 per day | Total maximum amount payable for all councillors for period beginning 1 July 2012 and ending 30 June 2013 must not exceed $73,500. |
 
 |  |
 | --- |
@@ -1789,10 +1789,10 @@ In this determination, unless the context requires another meaning,—
 | **Office** | **Annual salary ($)** |
 | --- | --- |
 | Mayor | 74,793 |
-| Deputy Mayor | 26,436 |
-| Committee Chair, Category A | 25,080 |
-| Committee Chair, Category B | 21,349 |
-| Councillor | 18,889 |
+| Deputy Mayor | 32,405 |
+| Committee Chair, Category A | 30,743 |
+| Committee Chair, Category B | 26,170 |
+| Councillor | 23,154 |
 
 |  |
 | --- |
@@ -2127,10 +2127,10 @@ In this determination, unless the context requires another meaning,—
 | **Office** | **Annual salary ($)** |
 | --- | --- |
 | Mayor | 94,132 |
-| Deputy Mayor/Chair, Pleasant Point Community Board | 41,490 |
-| Committee Chair/Chair, Temuka Community Board | 37,310 |
-| Committee Chair (3) | 37,310 |
-| Councillor | 28,000 |
+| Deputy Mayor/Chair, Pleasant Point Community Board | 40,200 |
+| Committee Chair/Chair, Temuka Community Board | 36,300 |
+| Committee Chair (3) | 36,300 |
+| Councillor | 27,200 |
 
 |  |
 | --- |
@@ -2572,6 +2572,8 @@ In this determination, unless the context requires another meaning,—
 - Schedule 2 Buller District Council: amended (with effect on 1 July 2012), on 21 December 2012, by [clause 10(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/423-local-government-elected-members-2012-13-certain-local-authorities.md) of the Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012 (SR 2012/423).
 - Schedule 2 Buller District Council: amended (with effect on 1 July 2012), on 21 December 2012, by [clause 10(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/423-local-government-elected-members-2012-13-certain-local-authorities.md) of the Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012 (SR 2012/423).
 - Schedule 2 Buller District Council: amended (with effect on 1 July 2012), on 21 December 2012, by [clause 10(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/423-local-government-elected-members-2012-13-certain-local-authorities.md) of the Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012 (SR 2012/423).
+- Schedule 2 Clutha District Council: amended (with effect on 1 July 2012), on 21 June 2013, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/279-local-government-elected-members-2012-2013-certain-local-authorities.md) of the Local Government Elected Members (2012/2013) (Certain Local Authorities) Determination 2012 Amendment Determination 2013 (SR 2013/279).
+- Schedule 2 Clutha District Council: amended (with effect on 1 July 2012), on 21 June 2013, by [clause 4(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/279-local-government-elected-members-2012-2013-certain-local-authorities.md) of the Local Government Elected Members (2012/2013) (Certain Local Authorities) Determination 2012 Amendment Determination 2013 (SR 2013/279).
 - Schedule 2 Hurunui District Council: amended (with effect on 1 July 2012), on 21 December 2012, by [clause 10(2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/423-local-government-elected-members-2012-13-certain-local-authorities.md) of the Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012 (SR 2012/423).
 - Schedule 2 Hurunui District Council: amended (with effect on 1 July 2012), on 21 December 2012, by [clause 10(2)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/423-local-government-elected-members-2012-13-certain-local-authorities.md) of the Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012 (SR 2012/423).
 - Schedule 2 Invercargill City Council: amended (with effect on 31 July 2012), on 21 December 2012, by [clause 10(2)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/423-local-government-elected-members-2012-13-certain-local-authorities.md) of the Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012 (SR 2012/423).
@@ -2581,9 +2583,21 @@ In this determination, unless the context requires another meaning,—
 - Schedule 2 Ruapehu District Council: amended (with effect on 1 July 2012), on 21 December 2012, by [clause 10(2)(h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/423-local-government-elected-members-2012-13-certain-local-authorities.md) of the Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012 (SR 2012/423).
 - Schedule 2 Ruapehu District Council: amended (with effect on 1 July 2012), on 21 December 2012, by [clause 10(2)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/423-local-government-elected-members-2012-13-certain-local-authorities.md) of the Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012 (SR 2012/423).
 - Schedule 2 Selwyn District Council: amended (with effect on 1 July 2012), on 21 December 2012, by [clause 10(2)(j)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/423-local-government-elected-members-2012-13-certain-local-authorities.md) of the Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012 (SR 2012/423).
+- Schedule 2 South Waikato District Council: amended (with effect on 23 October 2012), on 21 June 2013, by [clause 4(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/279-local-government-elected-members-2012-2013-certain-local-authorities.md) of the Local Government Elected Members (2012/2013) (Certain Local Authorities) Determination 2012 Amendment Determination 2013 (SR 2013/279).
+- Schedule 2 South Waikato District Council: further amended (with effect on 30 May 2013), on 21 June 2013, by [clause 4(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/279-local-government-elected-members-2012-2013-certain-local-authorities.md) of the Local Government Elected Members (2012/2013) (Certain Local Authorities) Determination 2012 Amendment Determination 2013 (SR 2013/279).
+- Schedule 2 South Waikato District Council: amended (with effect on 23 October 2012), on 21 June 2013, by [clause 4(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/279-local-government-elected-members-2012-2013-certain-local-authorities.md) of the Local Government Elected Members (2012/2013) (Certain Local Authorities) Determination 2012 Amendment Determination 2013 (SR 2013/279).
+- Schedule 2 South Waikato District Council: further amended (with effect on 30 May 2013), on 21 June 2013, by [clause 4(h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/279-local-government-elected-members-2012-2013-certain-local-authorities.md) of the Local Government Elected Members (2012/2013) (Certain Local Authorities) Determination 2012 Amendment Determination 2013 (SR 2013/279).
+- Schedule 2 South Waikato District Council: amended (with effect on 23 October 2012), on 21 June 2013, by [clause 4(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/279-local-government-elected-members-2012-2013-certain-local-authorities.md) of the Local Government Elected Members (2012/2013) (Certain Local Authorities) Determination 2012 Amendment Determination 2013 (SR 2013/279).
+- Schedule 2 South Waikato District Council: further amended (with effect on 30 May 2013), on 21 June 2013, by [clause 4(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/279-local-government-elected-members-2012-2013-certain-local-authorities.md) of the Local Government Elected Members (2012/2013) (Certain Local Authorities) Determination 2012 Amendment Determination 2013 (SR 2013/279).
+- Schedule 2 South Waikato District Council: amended (with effect on 23 October 2012), on 21 June 2013, by [clause 4(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/279-local-government-elected-members-2012-2013-certain-local-authorities.md) of the Local Government Elected Members (2012/2013) (Certain Local Authorities) Determination 2012 Amendment Determination 2013 (SR 2013/279).
+- Schedule 2 South Waikato District Council: further amended (with effect on 30 May 2013), on 21 June 2013, by [clause 4(j)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/279-local-government-elected-members-2012-2013-certain-local-authorities.md) of the Local Government Elected Members (2012/2013) (Certain Local Authorities) Determination 2012 Amendment Determination 2013 (SR 2013/279).
 - Schedule 2 South Wairarapa District Council: inserted (with effect on 1 July 2012), on 21 December 2012, by [clause 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/423-local-government-elected-members-2012-13-certain-local-authorities.md) of the Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012 (SR 2012/423).
 - Schedule 2 Southland District Council: amended (with effect on 29 August 2012), on 21 December 2012, by [clause 10(2)(k)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/423-local-government-elected-members-2012-13-certain-local-authorities.md) of the Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012 (SR 2012/423).
 - Schedule 2 Southland District Council: amended (with effect on 29 August 2012), on 21 December 2012, by [clause 10(2)(l)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/423-local-government-elected-members-2012-13-certain-local-authorities.md) of the Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012 (SR 2012/423).
+- Schedule 2 Timaru District Council: amended (with effect on 11 December 2012), on 21 June 2013, by [clause 4(k)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/279-local-government-elected-members-2012-2013-certain-local-authorities.md) of the Local Government Elected Members (2012/2013) (Certain Local Authorities) Determination 2012 Amendment Determination 2013 (SR 2013/279).
+- Schedule 2 Timaru District Council: amended (with effect on 11 December 2012), on 21 June 2013, by [clause 4(l)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/279-local-government-elected-members-2012-2013-certain-local-authorities.md) of the Local Government Elected Members (2012/2013) (Certain Local Authorities) Determination 2012 Amendment Determination 2013 (SR 2013/279).
+- Schedule 2 Timaru District Council: amended (with effect on 11 December 2012), on 21 June 2013, by [clause 4(m)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/279-local-government-elected-members-2012-2013-certain-local-authorities.md) of the Local Government Elected Members (2012/2013) (Certain Local Authorities) Determination 2012 Amendment Determination 2013 (SR 2013/279).
+- Schedule 2 Timaru District Council: amended (with effect on 11 December 2012), on 21 June 2013, by [clause 4(n)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/279-local-government-elected-members-2012-2013-certain-local-authorities.md) of the Local Government Elected Members (2012/2013) (Certain Local Authorities) Determination 2012 Amendment Determination 2013 (SR 2013/279).
 - Schedule 2 Timaru District Council: amended (with effect on 18 September 2012), on 21 December 2012, by [clause 10(2)(m)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/423-local-government-elected-members-2012-13-certain-local-authorities.md) of the Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012 (SR 2012/423).
 - Schedule 2 Timaru District Council: amended (with effect on 18 September 2012), on 21 December 2012, by [clause 10(2)(n)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/423-local-government-elected-members-2012-13-certain-local-authorities.md) of the Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012 (SR 2012/423).
 - Schedule 2 Timaru District Council: amended (with effect on 18 September 2012), on 21 December 2012, by [clause 10(2)(o)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/423-local-government-elected-members-2012-13-certain-local-authorities.md) of the Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012 (SR 2012/423).
@@ -2606,7 +2620,8 @@ D Morcom,<br>Member.
 
 **Note: the following explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to:**
 
-- **Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012**
+- [Local Government Elected Members (2012/2013) (Certain Local Authorities) Determination 2012 Amendment Determination 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/279-local-government-elected-members-2012-2013-certain-local-authorities.md)
+- Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012
 
 *This memorandum is not part of the determination, but is intended to indicate its general effect.*
 
@@ -2626,7 +2641,8 @@ The travel time allowance and communication allowance are unchanged from last ye
 
 **Note: The preceding explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
 
-- **Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012**
+- [Local Government Elected Members (2012/2013) (Certain Local Authorities) Determination 2012 Amendment Determination 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/279-local-government-elected-members-2012-2013-certain-local-authorities.md)
+- Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
@@ -2636,7 +2652,7 @@ Date of notification in *Gazette*: 6 September 2012.
 
 ### 1 General
 
-This is a reprint of the Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012. The reprint incorporates all the amendments to the determination as at 21 December 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012. The reprint incorporates all the amendments to the determination as at 21 June 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2676,5 +2692,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Local Government Elected Members (2012/2013) (Certain Local Authorities) Determination 2012 Amendment Determination 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/279-local-government-elected-members-2012-2013-certain-local-authorities.md) (SR 2013/279)
 
 [Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/423-local-government-elected-members-2012-13-certain-local-authorities.md) (SR 2012/423)
