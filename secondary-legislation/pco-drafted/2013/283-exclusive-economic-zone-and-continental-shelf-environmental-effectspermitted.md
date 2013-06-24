@@ -1,0 +1,681 @@
+---
+title: "Exclusive Economic Zone and Continental Shelf (Environmental Effects—Permitted Activities) Regulations 2013"
+work: "secondary-legislation/pco-drafted/2013/283"
+number: "SR 2013/283"
+made: "2013-06-24"
+gazetted: "2013-06-27"
+---
+
+<a id="DLM5270600"></a>
+
+# Exclusive Economic Zone and Continental Shelf (Environmental Effects—Permitted Activities) Regulations 2013
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/283-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/283-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/283-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/283/en/2013-06-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+Jerry Mateparae, Governor-General
+
+**Order in Council**
+
+At Wellington this 24th day of June 2013
+
+Present:<br>His Excellency the Governor-General in Council
+
+Pursuant to [sections 27(1)](../../../act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956172), [30(1)](../../../act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956176), and [35](../../../act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956184) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012, His Excellency the Governor-General makes the following regulations, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for the Environment given after the requirements of [sections 32](../../../act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956179), [33](../../../act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956180), and [34](../../../act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM4464016) of that Act have been met.
+
+**Regulations**
+
+<a id="DLM5270604"></a>
+
+#### 1 Title
+
+These regulations are the Exclusive Economic Zone and Continental Shelf (Environmental Effects—Permitted Activities) Regulations 2013.
+
+<a id="DLM5270605"></a>
+
+#### 2 Commencement
+
+These regulations come into force on 28 June 2013.
+
+<a id="DLM5270606"></a>
+
+#### 3 Interpretation
+
+In these regulations, unless the context otherwise requires,—
+
+**Act** means the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../../../act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410)
+
+**customary marine title group** has the meaning given in [section 9(1)](../../../act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the Marine and Coastal Area (Takutai Moana) Act 2011
+
+**EPA** means the Environmental Protection Authority
+
+**exploration**—
+
+- (a) means any activity (including research) undertaken for the purpose of—
+  - (i) identifying mineral deposits or occurrences:
+  - (ii) evaluating the feasibility of mining particular deposits or occurrences of 1 or more minerals; and
+- (b) includes any drilling except drilling for petroleum, any dredging, or any excavation (whether surface or subsurface) that is reasonably necessary to determine the nature or size of a mineral deposit or occurrence; but
+- (c) excludes seismic surveying
+
+**marine scientific research**—
+
+- (a) means research (whether fundamental or applied) carried out for the purpose of increasing knowledge about the marine environment, marine resources, or living marine organisms; and
+- (b) includes any related scientific activity; but
+- (c) excludes—
+  - (i) any research carried out in relation to prospecting, exploration, or mining; and
+  - (ii) seismic surveying
+
+**mining** has the meaning given in [section 2(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991
+
+**permitted marine structure** means a structure constructed or placed on the seabed during, or for the purpose of carrying out, a permitted activity
+
+**prospecting**—
+
+- (a) means any activity (including research) undertaken for the purpose of identifying seabed or subsoil likely to contain mineral deposits or occurrences; and
+- (b) includes the following activities:
+  - (i) geological, geochemical, and geophysical surveying; and
+  - (ii) taking samples by hand or handheld methods; and
+  - (iii) taking small samples offshore by low-impact mechanical methods; but
+- (c) excludes seismic surveying
+
+**seismic survey** means a survey of the geology of the seabed, or the structures beneath the seabed, carried out by projecting pressure waves into the layers beneath the seabed and detecting and measuring the reflected signals; and **seismic surveying** has a corresponding meaning
+
+**sensitive environment**, in relation to the exclusive economic zone or continental shelf, means an area that contains any of the habitats listed in the first column of [Schedule 6](#DLM5270660) (as described in the second column of that schedule)
+
+**submarine cable** means a submarine cable within the meaning of [section 2](../../../act/public/1996/22-submarine-cables-and-pipelines-protection-act-1996.md#DLM375809) of the Submarine Cables and Pipelines Protection Act 1996.
+
+<a id="DLM5270630"></a>
+
+#### 4 Purpose
+
+These regulations—
+
+- (a) prescribe certain activities that are permitted activities for the purposes of [section 20](../../../act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM4312100) of the Act; and
+- (b) prescribe conditions for undertaking certain permitted activities; and
+- (c) require the EPA to monitor compliance with those conditions.
+
+### Permitted activities
+
+<a id="DLM5270632"></a>
+
+#### 5 Marine scientific research, prospecting, and exploration
+
+(1) Marine scientific research, prospecting, and exploration are permitted activities if the person undertaking the activity concerned complies with the conditions in subclause (2).
+
+(2) The conditions are that the person—
+
+- (a) complies with the pre-activity requirements in [Schedule 1](#DLM5270641); and
+- (b) at least 5 working days before commencing the activity,—
+  - (i) carries out an initial environmental assessment; and
+  - (ii) provides the EPA with an initial environmental assessment and sensitive environments contingency plan for the area that complies with the requirements in [Schedule 2](#DLM5270644); and
+- (c) notifies the EPA, within 24 hours, of the date on which the person commences the marine scientific research, prospecting, or exploration (as the case may be); and
+- (d) complies with the logbook requirements in [Schedule 3](#DLM5270648); and
+- (e) ensures that all reasonable measures are taken to avoid, mitigate, or remedy adverse effects of the activity on any sensitive environment encountered; and
+- (f) ensures that no more material is removed from the seabed or subsoil than is reasonably necessary to undertake the activity; and
+- (g) ensures that no person sells any non-living natural material that was removed from the seabed or subsoil during, or for the purpose of, undertaking the activity; and
+- (h) notifies the EPA, within 24 hours, of the date on which the person completes the marine scientific research, prospecting, or exploration (as the case may be); and
+- (i) complies with the post-activity requirements in [Schedule 4](#DLM5270652).
+
+(3) To avoid doubt, this regulation does not apply to activities described in [section 20(5)](../../../act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM4312100) of the Act.
+
+**Example**
+
+**Examples of kinds of measures that could be taken to avoid, mitigate, or remedy adverse effects of an activity**
+
+The kinds of measures include—
+
+- (a) carrying out the activity in another place:
+- (b) reducing contact with the seabed:
+- (c) carrying out alternative lower-impact activities:
+- (d) changing the method(s) of operation to lower the impact of the activity on the environment.
+
+<a id="DLM5270633"></a>
+
+#### 6 Permitted marine structures
+
+(1) The maintenance or repair of a permitted marine structure is a permitted activity.
+
+(2) The alteration, extension, or removal of a permitted marine structure is a permitted activity if the person undertaking the activity concerned complies with the conditions in subclause (3).
+
+(3) The conditions referred to in subclause (2) are that the person—
+
+- (a) complies with the pre-activity requirements in [Schedule 1](#DLM5270641); and
+- (b) complies with the post-activity requirements in [Schedule 4](#DLM5270652).
+
+<a id="DLM5270634"></a>
+
+#### 7 Seismic surveys
+
+Seismic surveying is a permitted activity if the person undertaking the seismic survey complies with the Department of Conservation's *2012 Code of Conduct for Minimising Acoustic Disturbance to Marine Mammals from Seismic Survey Operations*.
+
+<a id="DLM5270635"></a>
+
+#### 8 Submarine cables
+
+(1) The placement of a submarine cable on or under the seabed, or the removal of a submarine cable from the seabed, is a permitted activity if the person undertaking the activity concerned complies with the conditions in subclause (2).
+
+(2) The conditions are that the person—
+
+- (a) complies with the pre-activity requirements in [Schedule 1](#DLM5270641); and
+- (b) notifies the EPA, within 24 hours, of the date on which the person commences the activity concerned; and
+- (c) notifies the EPA, within 24 hours, of the date on which the person completes the activity concerned; and
+- (d) complies with the post-activity requirements in [Schedule 4](#DLM5270652).
+
+(3) The maintenance, repair, alteration, or extension of an existing submarine cable is a permitted activity.
+
+(4) In subclause (3), **existing submarine cable** means a submarine cable that was placed on or under the seabed—
+
+- (a) in accordance with subclause (1); or
+- (b) before the date on which these regulations came into force.
+
+### Miscellaneous provisions
+
+<a id="DLM5270638"></a>
+
+#### 9 EPA to monitor permitted activities
+
+The EPA must monitor permitted activities to determine whether the activities are being undertaken in accordance with conditions imposed by these regulations.
+
+<a id="DLM5297700"></a>
+
+#### 10 EPA to notify relevant iwi, hapū, customary marine title group, and protected customary rights group of permitted activity
+
+(1) As soon as practicable after the EPA has been notified under regulation 5(2)(c) or 8(2)(b) that a person has commenced a permitted activity, the EPA must notify every iwi, hapū, customary marine title group, and protected customary rights group that it identified under Schedule 1, clause 1(3) that the activity has commenced.
+
+(2) As soon as practicable after the EPA has been notified under regulation 5(2)(h) or 8(2)(c) that a person has completed a permitted activity, the EPA must notify every iwi, hapū, customary marine title group, and protected customary rights group that it identified under Schedule 1, clause 1(3) that the activity has been completed.
+
+<a id="DLM5270639"></a>
+
+#### 11 Forms
+
+The forms set out in [Schedule 5](#DLM5270655) are prescribed for the following purposes under the Act:
+
+- (a) a pre-activity notice ([form 1](#DLM5270656)):
+- (b) a report of pre-activity notification of relevant iwi ([form 2](#DLM5270657)):
+- (c) an initial environmental assessment and sensitive environments contingency plan ([form 3](#DLM5270658)):
+- (d) a post-activity report ([form 4](#DLM5270659)).
+
+<a id="DLM5270640"></a>
+
+#### 12 Transitional provision
+
+The following provisions of [Schedule 1](#DLM5270641) do not apply to an activity that commences on or before 26 August 2013:
+
+- (a) [clause 1(2)(a) and (4)](#DLM5270642); and
+- (b) [clause 2(2) and (4)(a)](#DLM5270643).
+
+<a id="DLM5270641"></a>
+
+## Schedule 1 Pre-activity requirements
+
+[r 5(2)(a)](#DLM5270632)
+
+<a id="DLM5270642"></a>
+
+#### 1 Pre-activity notification to EPA
+
+(1) A person who intends to undertake a permitted activity must provide the EPA with the following information:
+
+- (a) a description of the activity; and
+- (b) the date on which the activity is expected to begin; and
+- (c) the activity's expected duration; and
+- (d) the co-ordinates of the area within which the activity will be conducted.
+
+(2) The information in subclause (1) must be provided—
+
+- (a) no less than 40 working days before the activity commences; and
+- (b) in [form 1](#DLM5270656) set out in Schedule 5.
+
+(3) The EPA must provide the person who intends to undertake the permitted activity with a list of iwi, hapū, customary marine title groups, and protected customary rights groups whose existing interests the EPA considers may be affected by the activity.
+
+(4) The EPA must provide the information in subclause (3) within 10 working days after receiving a notice under subclause (1).
+
+<a id="DLM5270643"></a>
+
+#### 2 Pre-activity notification of relevant iwi
+
+(1) A person who intends to undertake a permitted activity must—
+
+- (a) notify every iwi, hapū, customary marine title group, and protected customary rights group that the EPA has identified under [clause 1(3)](#DLM5270642) that he or she proposes to undertake the activity; and
+- (b) provide those persons with a copy of the information provided to the EPA under clause 1(1) in [form 1](#DLM5270656) set out in Schedule 5.
+
+(2) The notification in subclause (1) must be made at least 25 working days before the activity commences.
+
+(3) The person who intends to undertake the permitted activity must provide the EPA with—
+
+- (a) a report detailing—
+  - (i) the persons notified under subclause (1); and
+  - (ii) how and when those persons were contacted; and
+  - (iii) the information that was provided to them; and
+  - (iv) the name and contact details of every respondent; and
+  - (v) a copy, or accurate summary, of every response received; and
+  - (vi) the outcome of any dialogue that was entered into between the person who intends to undertake the permitted activity and the respondents; and
+- (b) details of any change that is proposed to the activity as a result of the notification process.
+
+(4) The information in subclause (3) must be provided—
+
+- (a) no less than 5 working days before the activity commences; and
+- (b) in [form 2](#DLM5270657) set out in Schedule 5.
+
+(5) The information in subclause (3)(a)(v) must include a copy or accurate summary of any information provided by a respondent regarding—
+
+- (a) the respondent's environmental policies or environmental strategy plans; and
+- (b) any culturally sensitive areas, including waahi tapu, that may be affected by the proposed permitted activity; and
+- (c) the likely impacts of the proposed permitted activity; and
+- (d) the respondent's concerns about the proposed permitted activity.
+
+<a id="DLM5270644"></a>
+
+## Schedule 2 Contents of initial environmental assessment and sensitive environments contingency plan
+
+[r 5(2)(b)](#DLM5270632)
+
+<a id="DLM5270645"></a>
+
+#### 1 Contents of plan
+
+(1) An initial environmental assessment and sensitive environments contingency plan must—
+
+- (a) describe the activity concerned; and
+- (b) state the co-ordinates of the area within which the activity will be conducted; and
+- (c) describe in general terms (using the best available information) the environment likely to be encountered when the activity is being undertaken; and
+- (d) identify and describe any sensitive environments that are likely to exist within the area; and
+- (e) detail the methods that will be used to undertake the activity; and
+- (f) in relation to any sensitive environment that is likely to be encountered,—
+  - (i) assess the feasibility of carrying out the activity in another location; and
+  - (ii) assess, in the following order, the feasibility of measures that could be taken to—
+    - (A) reduce the amount of contact with the seabed:
+    - (B) carry out alternative lower-impact activities:
+    - (C) change the methods of operation to lower the impact of the activity on the environment.
+
+(2) In this clause, **best available information** means the best information that, in the particular circumstances, is available without unreasonable cost, effort, or time.
+
+<a id="DLM5270647"></a>
+
+#### 2 Form of plan
+
+The initial environmental assessment and sensitive environments contingency plan must be provided in [form 3](#DLM5270658) set out in Schedule 5.
+
+<a id="DLM5270648"></a>
+
+## Schedule 3 Permitted activity logbook
+
+[r 5(2)(d)](#DLM5270632)
+
+<a id="DLM5270649"></a>
+
+#### 1 Permitted activity logbook
+
+A person who undertakes marine scientific research, prospecting, or exploration must—
+
+- (a) keep a permitted activity logbook in an electronic form approved by the EPA; and
+- (b) ensure that a copy of the information recorded in the logbook is provided to the EPA every week for the duration of the activity.
+
+<a id="DLM5270650"></a>
+
+#### 2 Logbook entries
+
+(1) The person must ensure that the following entries are made in the logbook:
+
+- (a) the particulars stated in items 1, 2, and 3 of the table below, on the first page or pages; and
+- (b) the particulars stated in item 4 of the table below, every time a sensitive environment is encountered; and
+- (c) the particulars stated in item 5 of the table below, for every day on which no sensitive environment is encountered.
+
+(2) Every entry must—
+
+- (a) state the date on which it is made and, if different, the date of the occurrence to which it relates; and
+- (b) be entered into the logbook as soon as practicable after the occurrence to which it relates.
+
+|  |  |
+| --- | --- |
+| **Table—Logbook entries** |  |
+| 1 | Details of person undertaking permitted activity, including—<br>- name:<br>- address:<br>- phone number:<br>- email address:<br>- fax number:<br>- period covered:<br>- contact person. |
+| 2 | Detailed description of permitted activity, including—<br>- type of activity:<br>- description of methods to be used to undertake the activity. |
+| 3 | Location of permitted activity, including co-ordinates of area where activity will be undertaken. |
+| 4 | Details of every sensitive environment encountered, including—<br>- general description (including co-ordinates) of the area where the sensitive environment was encountered:<br>- detailed description of activity being undertaken when sensitive environment encountered:<br>- description of any sensitive environment encountered:<br>- description of likely effects of the activity on the environment:<br>- details of measures taken to avoid, mitigate, or remedy adverse effects on the sensitive environment. |
+| 5 | Statement that no sensitive environment encountered, including—<br>- general description (including co-ordinates) of the area or areas where activity was undertaken on the relevant day:<br>- statement to the effect that no sensitive environment was encountered. |
+
+<a id="DLM5270652"></a>
+
+## Schedule 4 Post-activity requirements
+
+[r 5(2)(i)](#DLM5270632)
+
+<a id="DLM5270653"></a>
+
+#### 1 Post-activity reports
+
+(1) A person who has undertaken a permitted activity must, within 60 working days after completing the activity, provide the EPA with a report containing—
+
+- (a) a description of the activity undertaken; and
+- (b) the dates on which the activity began and ended; and
+- (c) the co-ordinates of the area(s) within which the activity was conducted; and
+- (d) quantifiable estimates of the activity's environmental footprint, including an estimate of the volume of any material removed from the seabed.
+
+(2) In the case of marine scientific research, prospecting, or exploration, the report must also include—
+
+- (a) a description and the location of every sensitive environment that was encountered; and
+- (b) details of the actions taken to avoid, mitigate, or remedy adverse effects of the activity on every sensitive environment encountered, and the reasons for choosing those particular actions.
+
+<a id="DLM5270654"></a>
+
+#### 2 Form of post-activity reports
+
+The post-activity report must be provided in [form 4](#DLM5270659) set out in Schedule 5.
+
+<a id="DLM5270655"></a>
+
+## Schedule 5 Forms
+
+[r 11](#DLM5270639)
+
+<a id="DLM5270656"></a>
+
+### 1 Pre-activity notice
+
+[Regulation 11(a)](#DLM5270639), Exclusive Economic Zone and Continental Shelf (Environmental Effects—Permitted Activities) Regulations 2013
+
+**To** the Environmental Protection Authority, Private Bag 63002, Wellington 6140
+
+###### Details of person undertaking permitted activity
+
+Name:
+
+Address:
+
+Telephone number:
+
+Email address:
+
+Fax number:
+
+Contact person:
+
+###### General description of permitted activity
+
+Type of activity:
+
+Description of methods to be used to undertake the activity:
+
+###### Timing of permitted activity
+
+Proposed commencement date:
+
+Approximate duration of activity (in days):
+
+Timetable:
+
+###### Location of permitted activity
+
+Co-ordinates of area where activity will be undertaken:
+
+Description of the current state of the area and the surrounding environment, including any known sensitive environments:
+
+Description of the likely effects of the activity on the environment:
+
+###### Other information
+
+Name of ship or ships involved in activity:
+
+International call sign or vessel number of the ship or ships involved:
+
+Associated licence number (under the [Continental Shelf Act 1964](../../../act/public/1964/28-continental-shelf-act-1964.md#DLM351638)):
+
+Associated permit number (under the [Crown Minerals Act 1991](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM242535)):
+
+Date:
+
+Signature of authorised contact person:
+
+Name:
+
+Title:
+
+<a id="DLM5270657"></a>
+
+### 2 Report of pre-activity notification of relevant iwi
+
+[Regulation 11(b)](#DLM5270639), Exclusive Economic Zone and Continental Shelf (Environmental Effects—Permitted Activities) Regulations 2013
+
+**To** the Environmental Protection Authority, Private Bag 63002, Wellington 6140
+
+###### Details of person undertaking permitted activity
+
+Name:
+
+Address:
+
+Telephone number:
+
+Email address:
+
+Fax number:
+
+Contact person:
+
+###### General description of permitted activity
+
+Type of activity:
+
+Commencement date (proposed in the pre-activity notice):
+
+Co-ordinates of area of the permitted activity (proposed in the pre-activity notice):
+
+###### Other information
+
+Persons notified:
+
+How and when persons were notified:
+
+Information provided:
+
+Responses received:
+
+\[*Attach copies, or accurate summaries, of submissions, including name and contact details of the respondents*.\]
+
+Summary of dialogue with every iwi, hapū, customary marine title group, and protected customary rights group identified by the EPA:
+
+\[*Attach copies, or accurate summaries, of the following information (if provided): the respondent's environmental policies or environmental strategy plans, culturally sensitive areas or waahi tapu identified by the respondent, likely impacts identified by the respondent, and the respondent's concerns about the permitted activity*.\]
+
+###### Changes to pre-activity notice (if applicable)
+
+Revised commencement date:
+
+Revised duration of activity (in days):
+
+Revised timetable:
+
+Revised co-ordinates of the area where the activity will be undertaken:
+
+Revised description of the current state of the area and the surrounding environment, including any known sensitive environments:
+
+Revised description of the likely effects of the activity on the environment:
+
+Revised description of methods to be used to undertake activity:
+
+Other revised information:
+
+Date:
+
+Signature of authorised contact person:
+
+Name:
+
+Title:
+
+<a id="DLM5270658"></a>
+
+### 3 Initial environmental assessment and sensitive environments contingency plan
+
+[Regulation 11(c)](#DLM5270639), Exclusive Economic Zone and Continental Shelf (Environmental Effects—Permitted Activities) Regulations 2013
+
+**To** the Environmental Protection Authority, Private Bag 63002, Wellington 6140
+
+###### Details of person undertaking permitted activity
+
+Name:
+
+Address:
+
+Telephone number:
+
+Email address:
+
+Fax number:
+
+Contact person:
+
+###### General description of permitted activity
+
+Type of activity:
+
+Description of methods to be used to undertake the activity:
+
+###### Location of permitted activity
+
+Co-ordinates of area where activity will be undertaken:
+
+Description of current state of the area and the surrounding environment, including any sensitive environments:
+
+Description of likely effects of the activity on the environment:
+
+###### Identification of sensitive environments
+
+Description of any sensitive environments likely to exist in the area where the activity will be undertaken:
+
+###### Contingency plan
+
+Specify measures that could be taken to avoid, remedy, or mitigate the adverse effects of the activity on sensitive environments:
+
+- (1) Can the activity be undertaken in another place? Yes/No\*
+
+  Explain:
+
+- (2) Can the activity be undertaken in a way that reduces the amount of contact with the seabed? Yes/No\*
+
+  Explain:
+
+- (3) Can different methods be used in undertaking the activity to lessen its effects on the sensitive environment? Yes/No\*
+
+  Explain:
+
+- (4) Can the activity be undertaken in a way that lessens its effects on the sensitive environment? Yes/No\*
+
+  Explain:
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+Date:
+
+Signature of authorised contact person:
+
+Name:
+
+Title:
+
+<a id="DLM5270659"></a>
+
+### 4 Post-activity report
+
+[Regulation 11(d)](#DLM5270639), Exclusive Economic Zone and Continental Shelf (Environmental Effects—Permitted Activities) Regulations 2013
+
+**To** the Environmental Protection Authority, Private Bag 63002, Wellington 6140
+
+###### Details of person undertaking permitted activity
+
+Name:
+
+Address:
+
+Telephone number:
+
+Email address:
+
+Fax number:
+
+Contact person:
+
+###### Description of permitted activity
+
+Type of activity:
+
+Period during which activity was undertaken:
+
+###### Location of permitted activity
+
+Co-ordinates of area where activity was undertaken:
+
+###### Details of environment of area where activity undertaken
+
+General description of the environment:
+
+Description of any sensitive environment that was encountered in the area where the activity was undertaken:
+
+###### Environmental footprint of activity
+
+Estimation of the volume of material removed:
+
+Estimation of the areas of seabed affected by each component of, or sample taken as part of, the activity (m<sup>2</sup>):
+
+###### Details of measures taken to avoid, mitigate, or remedy adverse effects on the sensitive environment
+
+Did you implement the contingency plan submitted to the EPA? Yes/No\*
+
+Explain:
+
+|  |
+| --- |
+| \*Select one. |
+
+Provide details of, and the reasons for, the measures taken to avoid, mitigate, or remedy the effects of the activity:
+
+Date:
+
+Signature of authorised contact person:
+
+Name:
+
+Title:
+
+<a id="DLM5270660"></a>
+
+## Schedule 6 Sensitive environments
+
+[r 3](#DLM5270606)
+
+| **Sensitive environment** | **Indicator of existence of sensitive environment** |
+| --- | --- |
+| Stony coral thickets or reefs | A stony coral reef or thicket exists if—<br>- a colony of a structure-forming species (ie, *Madrepora oculata*, *Solenosmilia variabilis*, *Goniocorella dumosa*, *Enallopsammia rostrata*, *Oculina virgosa*) covers 15% or more of the seabed in a visual imaging survey of 100 m<sup>2</sup> or more; or<br>- a specimen of a thicket-forming species is found in 2 successive point samples; or<br>- a specimen of a structure-forming species is found in a sample collected using towed gear. |
+| Xenophyophores (sessile protozoan) beds | A xenophyophore bed exists if average densities of all species of xenophyophore found (including fragments) equal or exceed 1 specimen per m<sup>2</sup> sampled. |
+| Bryozoan thickets | A bryozoan thicket exists if—<br>- colonies of large frame-building bryozoan species cover at least 50% of the of an area between 10 m<sup>2</sup> and 100 m<sup>2</sup>; or<br>- colonies of large frame-building bryozoan species cover at least 40% of an area that exceeds 10 km<sup>2</sup>; or<br>- a specimen of a large frame-building bryozoan species is found in a sample collected using towed gear; or<br>- 1 or more large frame-building bryozoan species is found in successive point samples. |
+| Calcareous tube worm thickets | A sensitive tube worm thicket exists if—<br>- 1 or more tube worm mounds per 250 m<sup>2</sup> are visible in a seabed imaging survey; or<br>- 2 or more specimens of a mound-forming species of tube worm are found in a point sample; or<br>- mound-forming species of tube worm comprise 10% or more by weight or volume of a towed sample. |
+| Chaetopteridae worm fields | A sensitive chaetopteridae worm field exists if worm tubes or epifaunal species—<br>- cover 25% or more of the seabed in a visual imaging survey of 500 m<sup>2</sup> or more; or<br>- make up 25% or more of the volume of a sample collected using towed gear; or<br>- are found in 2 successive point samples. |
+| Sea pen field | A sea pen field exists if—<br>- a specimen of sea pen is found in successive point samples; or<br>- 2 or more specimens of sea pen per m<sup>2</sup> are found in a visual imaging survey or a survey collected using towed gear. |
+| Rhodolith (maerl) beds | A rhodolith bed—<br>- exists if living coralline thalli are found to cover more than 10% of an area in a visual imaging survey:<br>- is to be taken to exist if a single specimen of a rhodolith species is found in any sample. |
+| Sponge gardens | A sponge garden exists if metazoans of classes Demospongiae, Hexactinellida, Calcerea, or Homoscleromorpha—<br>- comprise 25% or more by volume of successive point samples; or<br>- comprise 20% or more by volume of any sample collected using towed gear; or<br>- cover 25% or more of the seabed over an area of 100 m<sup>2</sup> or more in a visual imaging survey. |
+| Beds of large bivalve molluscs | A bed of large bivalve molluscs exists if living and dead specimens—<br>- cover 30% or more of the seabed in a visual imaging survey; or<br>- comprise 30% or more by weight or volume of the catch in a sample collected using towed gear; or<br>- comprise 30% or more by weight or volume in successive point samples. |
+| Macro-algae beds | A macro-algae bed exists if a specimen of a red, green, or brown macro-algae is found in a visual imaging survey or any sample. |
+| Brachiopods | A brachiopod bed exists if 1 or more live brachiopods—<br>- are found per m<sup>2</sup> sampled using towed gear; or<br>- are found in successive point samples. |
+| Deep-sea hydrothermal vents | A sensitive hydrothermal vent exists if a live specimen of a known vent species is found in a visual imaging survey or any sample.<br>The following vent species are known to exist in New Zealand waters:<br>- *Vulcanolepis osheai*:<br>- *Ashinkailepas kermadecensis*:<br>- *Gigantidas gladius*:<br>- *Vulcanidas insolatus*:<br>- *Alvinocaris niwa*:<br>- *A. longirostris*:<br>- *A. alexander*:<br>- *Lebbeus wera*:<br>- *Nautilocaris saintlaurentae*:<br>- *Gandalfus puia*:<br>- *Xenograpsus ngatama*:<br>- *Paralomis hirtella*:<br>- *Bathyaustriella thionipta*:<br>- *Siboglinum* sp:<br>- *Oasisia fujikurai*:<br>- *Lamellibrachia juni*:<br>- *Sclerasterias eructans*:<br>- *Parachnoidea rowdeni*:<br>- *Pyrolycus moelleri*:<br>- *Symphurus thermophiles*. |
+| Methane or cold seeps | A methane or cold seep exists if a single occurrence of one of the following taxa is found in a visual imaging survey or any sample:<br>- large siboglinid tubeworms *Lamellibrachia* sp:<br>- vesicomyid clams *Calyptogena* sp:<br>- mussels in the family Bathymodiolinae:<br>- solemyid clams (*Acharax clarificata*):<br>- the sponges *Stelletta* n sp and *Pseudosuberites* sp:<br>- ampharetid, dorvilleid, and pogonophoran (*Siboglinum* sp) polychaete worms. |
+
+Rebecca Kitteridge,<br>Clerk of the Executive Council.
+
+<a id="DLM5270663"></a>
+
+## Explanatory note
+
+*This note is not part of the regulations, but is intended to indicate their general effect.*
+
+These regulations, which come into force on 28 June 2013, state which activities are permitted activities for the purpose of the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../../../act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410) and the conditions for undertaking those activities without a marine consent.
+
+For most activities, the regulations prescribe pre-activity notification of the EPA, pre-activity consultation with Māori, and post-activity reporting to the EPA. In addition, operators who carry out marine scientific research or mineral prospecting or exploration are required to carry out initial environmental assessments and to have contingency plans for encountering sensitive marine environments.
+
+The regulations also prohibit the sale of material that has been removed from the seabed during a permitted activity and prescribe forms for use in relation to these regulations.
+
+Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+
+Date of notification in *Gazette*: 27 June 2013.
+
+These regulations are administered by the Ministry for the Environment.
