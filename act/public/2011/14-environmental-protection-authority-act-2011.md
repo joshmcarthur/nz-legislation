@@ -9,9 +9,9 @@ assent: "2011-05-17"
 
 # Environmental Protection Authority Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/14-environmental-protection-authority-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/14-environmental-protection-authority-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/14-environmental-protection-authority-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/14/en/2011-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/14-environmental-protection-authority-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/14-environmental-protection-authority-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/14-environmental-protection-authority-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/14/en/2013-06-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2011
+**Version as at:** 28 June 2013
 
 **Assent:** 17 May 2011
 
@@ -87,6 +87,7 @@ In this Act, unless the context otherwise requires,—
 **environmental Act** means—
 
 - (a) the [Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583):
+- (ab) the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410):
 - (b) the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221):
 - (c) the [Imports and Exports (Restrictions) Act 1988](../1988/157-import-control-act-1988.md#DLM137587):
 - (d) the [Ozone Layer Protection Act 1996](../1996/40-ozone-layer-protection-act-1996.md#DLM391468):
@@ -109,6 +110,12 @@ In this Act, unless the context otherwise requires,—
 **Nga Kaihautu Tikanga Taiao** means the committee established by [section 24A](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM383149) of the Hazardous Substances and New Organisms Act 1996
 
 **previous employer** has the meaning given to it by [section 39(4)](#DLM3366900).
+
+<details><summary>Amendment history</summary>
+
+- Section 5 **environmental Act** paragraph (ab): inserted, on 28 June 2013, by [section 174](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956365) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
+
+</details>
 
 <a id="DLM3366847"></a>
 
@@ -1433,7 +1440,7 @@ Subclause (1): omit “Minister appealed against under regulation 41 shall conti
 
 ### 1 General
 
-This is a reprint of the Environmental Protection Authority Act 2011. The reprint incorporates all the amendments to the Act as at 5 December 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Environmental Protection Authority Act 2011. The reprint incorporates all the amendments to the Act as at 28 June 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1445,7 +1452,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1473,6 +1480,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72): [section 174](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956365)
 
 [Environmental Protection Authority Act Commencement Order (No 2) 2011](../../../secondary-legislation/pco-drafted/2011/321-environmental-protection-authority-act-commencement-order-no-2-2011.md#DLM3995000) (SR 2011/321)
 
