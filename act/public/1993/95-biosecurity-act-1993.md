@@ -9,9 +9,9 @@ assent: "1993-08-26"
 
 # Biosecurity Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2013-06-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 28 June 2013
 
 **Assent:** 26 August 1993
 
@@ -590,10 +590,10 @@ A provision in this Act that applies in the territorial sea must be interpreted 
 
 (2) Except—
 
-- (a) to the extent provided in subsections (1), (5), and (6) and [section 7A](#DLM315235); and
+- (a) to the extent provided in subsections (1), (5), and (6), and [sections 7A to 7D](#DLM315235); and
 - (b) to the extent that those enactments are expressly amended by [section 168(1)](#DLM316769),—
 
-this Act must not be construed so as to affect or derogate in any way from the provisions of the [Soil Conservation and Rivers Control Act 1941](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230364), the [Forests Act 1949](../1949/19-forests-act-1949.md#DLM255625), the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813), the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839), the [Animal Welfare Act 1999](../1999/142-animal-welfare-act-1999.md#DLM49663), the [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622), the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304), the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962), the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609), the [Trade in Endangered Species Act 1989](../1989/18-trade-in-endangered-species-act-1989.md#DLM145965), or the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+this Act must not be construed so as to affect or derogate in any way from the provisions of the [Soil Conservation and Rivers Control Act 1941](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230364), the [Forests Act 1949](../1949/19-forests-act-1949.md#DLM255625), the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813), the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839), the [Animal Welfare Act 1999](../1999/142-animal-welfare-act-1999.md#DLM49663), the [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622), the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304), the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962), the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609), the [Trade in Endangered Species Act 1989](../1989/18-trade-in-endangered-species-act-1989.md#DLM145965), the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), or the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410).
 
 (3) This Act must not be construed so as to affect or derogate in any way from the provisions of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and, in particular, the provisions of this Act do not affect the obligations of any person under the Customs and Excise Act 1996 in relation to goods.
 
@@ -614,7 +614,9 @@ that may be transmitted by any animal to which the [Wild Animal Control Act 1977
 <details><summary>Amendment history</summary>
 
 - Section 7: substituted, on 26 November 1997, by [section 4](../1997/89-biosecurity-amendment-act-1997.md#DLM415921) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 7(2): amended, on 28 June 2013, by [section 169(2)](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM4670816) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
 - Section 7(2): amended, on 1 January 2000, by [section 194](../1999/142-animal-welfare-act-1999.md#DLM51965) of the Animal Welfare Act 1999 (1999 No 142).
+- Section 7(2)(a): amended, on 28 June 2013, by [section 169(1)](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM4670816) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
 - Section 7(2)(a): amended, on 8 July 2003, by [section 4(1)](../2003/38-biosecurity-amendment-act-2003.md#DLM199735) of the Biosecurity Amendment Act 2003 (2003 No 38).
 - Section 7(5): amended, on 8 July 2003, by [section 4(2)](../2003/38-biosecurity-amendment-act-2003.md#DLM199735) of the Biosecurity Amendment Act 2003 (2003 No 38).
 - Section 7(6): added, on 8 July 2003, by [section 4(3)](../2003/38-biosecurity-amendment-act-2003.md#DLM199735) of the Biosecurity Amendment Act 2003 (2003 No 38).
@@ -625,37 +627,106 @@ that may be transmitted by any animal to which the [Wild Animal Control Act 1977
 
 #### 7A Relationship with Resource Management Act 1991
 
-(1) Where any action taken in accordance with any provision in [Part 6](#DLM316048) in an attempt to eradicate any organism would be in breach of the provisions of [Part 3](../1991/69-resource-management-act-1991.md#DLM231916) of the Resource Management Act 1991, the responsible Minister may exempt the actions taken in relation to that organism from the provisions of Part 3 of the Resource Management Act 1991 for up to 20 working days if that Minister is satisfied that it is likely that—
+(1) The responsible Minister may exempt an action from the provisions of [Part 3](../1991/69-resource-management-act-1991.md#DLM231916) of the Resource Management Act 1991 if the action is taken in accordance with [Part 6](#DLM316048) of this Act in an attempt to eradicate an organism and if—
 
-- (a) the organism is not established in New Zealand, the organism is not known to be established in New Zealand, or the organism is established in New Zealand but is restricted to certain parts of New Zealand; and
-- (b) the organism has the potential to cause all or any of significant economic loss, significant adverse effects on human health, or significant environmental loss if it becomes established in New Zealand or if it becomes established throughout New Zealand; and
-- (c) it is in the public interest that action be taken immediately in an attempt to eradicate the organism.
+- (a) the action would be in breach of [Part 3](../1991/69-resource-management-act-1991.md#DLM231916) of the Resource Management Act 1991; and
+- (b) the responsible Minister is satisfied that it is likely that—
+  - (i) the organism is not established in New Zealand, the organism is not known to be established in New Zealand, or the organism is established in New Zealand but is restricted to certain parts of New Zealand; and
+  - (ii) the organism has the potential to cause 1 or more of significant economic loss, significant adverse effects on human health, or significant environmental loss if it becomes established in New Zealand, or if it becomes established throughout New Zealand; and
+  - (iii) it is in the public interest that action be taken immediately in an attempt to eradicate the organism.
 
-(2) Before making a decision under subsection (1), the responsible Minister must consult the relevant consent authority (to the extent that is possible in the circumstances), and may consult such other persons as the responsible Minister considers are representative of the persons likely to be affected by the eradication attempt.
+(2) The exemption of an action under subsection (1) may last for up to 20 working days.
 
-(3) After making a decision under subsection (1), the responsible Minister must give public notice of the Minister's decision in such a manner as the Minister thinks fit.
+(3) Before making a decision under subsection (1), the responsible Minister—
 
-(4) The public notice must specify—
+- (a) must consult the relevant consent authority (to the extent that is possible in the circumstances); and
+- (b) may consult such other persons as the responsible Minister considers are representative of the persons likely to be affected by the eradication attempt.
 
-- (a) the organism to be eradicated; and
-- (b) the principal actions that may be taken in the attempt to eradicate the organism; and
-- (c) the areas affected by the action.
+(4) If an exemption is granted under subsection (1) or continued by regulations made under [section 7D](#DLM5307712), [Part 3](../1991/69-resource-management-act-1991.md#DLM231916) of the Resource Management Act 1991 does not apply to the action while the exemption continues.
 
-(5) A failure to comply with the provisions of subsections (2) and (3) does not affect the validity of any exemption given under this section.
+(5) After the exemption ends,—
 
-(6) Where any action has been exempted from [Part 3](../1991/69-resource-management-act-1991.md#DLM231916) of the Resource Management Act 1991 under subsection (1) and the responsible Minister considers that it is necessary to continue action beyond the duration of the exemption to attempt to eradicate the organism, that Minister may recommend that regulations be made continuing the exemption and the Governor-General may from time to time, by Order in Council, make regulations for that purpose.
+- (a) the provisions of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) apply to the action and its adverse effects to the same extent as those provisions would have applied but for the exemption; and
+- (b) the responsible Minister must remedy or mitigate the adverse effects to which the provisions of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) would have applied if not for the exemption.
 
-(7) Regulations made under this section come into force on the date of notification in the *Gazette*, or at the time specified in the regulations, whichever is the later, and continue in force until revoked or until a date not later than the day 2 years after the regulations came into force when the regulations expire and are deemed to have been revoked.
-
-(8) Where an exemption is granted under subsection (1) or by regulations made under subsection (6), the provisions of [Part 3](../1991/69-resource-management-act-1991.md#DLM231916) of the Resource Management Act 1991 do not apply to the actions taken to eradicate the organism while the exemption is in force.
-
-(9) Where an exemption from the provisions of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) has been granted under subsection (1) or by regulations made under subsection (6) and that exemption has ended (either by the expiry of the exemption under subsection (1) or by the revocation of the regulations, as the case may be), the provisions of the Resource Management Act 1991 then apply and the responsible Minister must remedy or mitigate the adverse effects of any actions taken under [Part 6](#DLM316048) and to which the provisions of the Resource Management Act 1991, but for the exemption under this section, would otherwise have applied.
-
-(10) For the purposes of this section, **consent authority** has the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991.
+(6) For the purposes of this section, **consent authority** has the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991.
 
 <details><summary>Amendment history</summary>
 
-- Section 7A: inserted, on 26 November 1997, by [section 4](../1997/89-biosecurity-amendment-act-1997.md#DLM415921) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 7A: replaced, on 28 June 2013, by [section 170](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM4670817) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
+
+</details>
+
+<a id="DLM5307710"></a>
+
+#### 7B Relationship with Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012
+
+(1) The responsible Minister may exempt an action from the provisions of [Part 2](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM4464009) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 if the action is taken in an attempt to eradicate or manage an organism under this Act and if—
+
+- (a) the action would be in breach of [Part 2](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM4464009) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012; and
+- (b) the responsible Minister is satisfied that it is likely that—
+  - (i) the organism is not established in the exclusive economic zone, the organism is not known to be established in the exclusive economic zone, or the organism is established in the exclusive economic zone but is restricted to certain parts of the exclusive economic zone; and
+  - (ii) the organism has the potential to cause 1 or more of significant economic loss, significant adverse effects on human health, or significant environmental loss if it becomes established in the exclusive economic zone, or if it becomes established throughout the exclusive economic zone, or if it spreads to New Zealand; and
+  - (iii) it is in the public interest that action be taken immediately in an attempt to eradicate or manage the organism.
+
+(2) The exemption of an action under subsection (1) may last for up to 20 working days.
+
+(3) Before making a decision under subsection (1), the responsible Minister—
+
+- (a) must consult the Authority (to the extent that is possible in the circumstances); and
+- (b) may consult such other persons as the responsible Minister considers are representative of the persons likely to be affected by the eradication or management attempt.
+
+(4) If an exemption is granted under subsection (1) or continued by regulations made under [section 7D](#DLM5307712), [Part 2](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM4464009) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 does not apply to the action while the exemption continues.
+
+(5) After the exemption ends,—
+
+- (a) the provisions of the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410) apply to the action and its adverse effects to the same extent as those provisions would have applied but for the exemption; and
+- (b) the responsible Minister must remedy or mitigate the adverse effects to which the provisions of the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410) would have applied if not for the exemption.
+
+<details><summary>Amendment history</summary>
+
+- Section 7B: inserted, on 28 June 2013, by [section 170](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM4670817) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
+
+</details>
+
+<a id="DLM5307711"></a>
+
+#### 7C Public notice of decision to exempt action
+
+(1) After making a decision under [section 7A](#DLM315235) or [7B](#DLM5307710), the responsible Minister must give public notice of the Minister's decision in such a manner as the Minister thinks fit.
+
+(2) The public notice must specify—
+
+- (a) the organism to be eradicated or managed; and
+- (b) the principal actions that may be taken in the attempt to eradicate or manage the organism; and
+- (c) the areas affected by the action.
+
+(3) A failure to comply with the provisions of this section or [section 7A(3)](#DLM315235) or [7B(3)](#DLM5307710) does not affect the validity of any exemption given under section 7A or 7B.
+
+<details><summary>Amendment history</summary>
+
+- Section 7C: inserted, on 28 June 2013, by [section 170](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM4670817) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
+
+</details>
+
+<a id="DLM5307712"></a>
+
+#### 7D Regulations may continue exemption
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the responsible Minister, make regulations—
+
+- (a) continuing the exemption under [section 7A](#DLM315235) of an action from [Part 3](../1991/69-resource-management-act-1991.md#DLM231916) of the Resource Management Act 1991:
+- (b) continuing the exemption under [section 7B](#DLM5307710) of an action from [Part 2](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM4464009) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012.
+
+(2) The responsible Minister must not make a recommendation for the purposes of subsection (1) unless he or she considers that it is necessary to continue the action to attempt to eradicate or manage the organism beyond the duration of the exemption.
+
+(3) Regulations made under this section come into force on the date of notification in the *Gazette*, or at the time specified in the regulations, whichever is the later.
+
+(4) The regulations expire on the day that is 2 years after the date on which the regulations come into force unless they are revoked earlier.
+
+<details><summary>Amendment history</summary>
+
+- Section 7D: inserted, on 28 June 2013, by [section 170](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM4670817) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
 
 </details>
 
@@ -11435,7 +11506,7 @@ The purpose of this Act is to facilitate the monitoring of compliance with the l
 
 ### 1 General
 
-This is a reprint of the Biosecurity Act 1993. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Biosecurity Act 1993. The reprint incorporates all the amendments to the Act as at 28 June 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -11475,6 +11546,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72): [sections 169](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM4670816), [170](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM4670817)
 
 Biosecurity Law Reform Act 2012 (2012 No 73): [Part 1](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388109)
 
