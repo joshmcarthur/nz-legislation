@@ -10,7 +10,15 @@ gazetted: "2013-03-28"
 
 # Securities Act (Overseas Companies) Exemption Notice 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/66-securities-act-overseas-companies-exemption-notice-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/66-securities-act-overseas-companies-exemption-notice-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/66-securities-act-overseas-companies-exemption-notice-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/66/en/2013-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/66-securities-act-overseas-companies-exemption-notice-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/66-securities-act-overseas-companies-exemption-notice-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/66-securities-act-overseas-companies-exemption-notice-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/66/en/2013-06-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 28 June 2013
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This notice is administered by the Financial Markets Authority.
 
 Pursuant to [sections 70B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and [70D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978, the Financial Markets Authority gives the following notice (to which is appended a statement of reasons of the Financial Markets Authority).
 
@@ -64,9 +72,15 @@ This notice is revoked on the close of 30 September 2017.
 - (a) the other body is its holding company or subsidiary:
 - (b) there is another body corporate to which both bodies are related by virtue of paragraph (a)
 
-**specified exchange** means a stock exchange in the United Kingdom, the Commonwealth of Australia, Canada, the United States of America, Spain, Hong Kong, or Austria.
+**specified exchange** means a stock exchange in the United Kingdom, the Commonwealth of Australia, Canada, the United States of America, Spain, Hong Kong, Austria, or Germany.
 
-(2) Any term or expression that is defined in the [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) or the [Regulations](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) and used, but not defined, in this notice has the same meaning as in the Act or the Regulations.
+(2) Any term or expression that is defined in the Act or the Regulations and used, but not defined, in this notice has the same meaning as in the Act or the Regulations.
+
+<details><summary>Amendment history</summary>
+
+- Clause 4(1) **specified exchange**: amended, on 28 June 2013, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/285-securities-act-overseas-companies-exemption-amendment-notice-2013.md) of the Securities Act (Overseas Companies) Exemption Amendment Notice 2013 (SR 2013/285).
+
+</details>
 
 ### Exemptions
 
@@ -74,7 +88,7 @@ This notice is revoked on the close of 30 September 2017.
 
 #### 5 Exemptions for quoted securities offered to existing security holders
 
-(1) Every overseas company, every holder of securities previously allotted by an overseas company, and every person acting on behalf of that overseas company or that holder is exempted from [sections 33(2) and (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [37A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [38A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), and [51 to 54B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act and the [Regulations](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) (except [regulation 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md)) in respect of any securities of which that overseas company is the issuer if—
+(1) Every overseas company, every holder of securities previously allotted by an overseas company, and every person acting on behalf of that overseas company or that holder is exempted from [sections 33(2) and (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [37A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [38A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), and [51 to 54B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act and the Regulations (except [regulation 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md)) in respect of any securities of which that overseas company is the issuer if—
 
 - (a) the securities are quoted securities or it is a term of the offer of the securities that the securities will be quoted on a specified exchange at the time of allotment; and
 - (b) the only members of the public to whom the securities are offered in New Zealand are—
@@ -96,7 +110,7 @@ This notice is revoked on the close of 30 September 2017.
 
 #### 6 Exemptions for securities that vary quoted securities
 
-Every overseas company and every person acting on behalf an overseas company is exempted from [sections 33(2) and (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [37A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [38A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), and [51 to 54B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act and the [Regulations](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) (except [regulation 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md)) in respect of any security (the **variation security**) that varies the terms or conditions of an existing security of which the overseas company is an issuer, if the existing security is a quoted security and the variation security does not—
+Every overseas company and every person acting on behalf an overseas company is exempted from [sections 33(2) and (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [37A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [38A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), and [51 to 54B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act and the Regulations (except [regulation 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md)) in respect of any security (the **variation security**) that varies the terms or conditions of an existing security of which the overseas company is an issuer, if the existing security is a quoted security and the variation security does not—
 
 - (a) change the issuer of the existing security; or
 - (b) change the terms of the existing security to—
@@ -110,7 +124,7 @@ Every overseas company and every person acting on behalf an overseas company is 
 
 #### 7 Exemptions for quoted securities offered in exchange for quoted securities
 
-Every overseas company, every holder of securities previously allotted by an overseas company, and every person acting on behalf of either that overseas company or that holder is exempted from [sections 33(2) and (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [37A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [38A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), and [51 to 54B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act and the [Regulations](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) (except [regulation 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md)) in respect of any securities of which that overseas company is the issuer if—
+Every overseas company, every holder of securities previously allotted by an overseas company, and every person acting on behalf of either that overseas company or that holder is exempted from [sections 33(2) and (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [37A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [38A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), and [51 to 54B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act and the Regulations (except [regulation 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md)) in respect of any securities of which that overseas company is the issuer if—
 
 - (a) the securities are quoted securities or it is a term of the offer of the securities that the securities will be quoted on a specified exchange on allotment; and
 - (b) the securities—
@@ -121,7 +135,7 @@ Every overseas company, every holder of securities previously allotted by an ove
 
 #### 8 Exemptions for quoted securities that will be exchanged for quoted securities on allotment
 
-(1) Every overseas company, every holder of securities previously allotted by that overseas company, and every person acting on behalf of either that overseas company or that holder is exempted from [sections 33(2) and (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [37A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [38A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), and [51 to 54B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act and the [Regulations](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) (except [regulation 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md)) in respect of any securities of which that overseas company is the issuer if—
+(1) Every overseas company, every holder of securities previously allotted by that overseas company, and every person acting on behalf of either that overseas company or that holder is exempted from [sections 33(2) and (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [37A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [38A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), and [51 to 54B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act and the Regulations (except [regulation 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md)) in respect of any securities of which that overseas company is the issuer if—
 
 - (a) the securities—
   - (i) are offered as all or part of the consideration for the acquisition or cancellation of any quoted securities of which another overseas company is the issuer; or
@@ -242,17 +256,21 @@ Sue Brown,<br>Head of Primary Regulatory Operations.
 
 ## Statement of reasons
 
+**Note: the following statement of reasons should be read in conjunction with the statement(s) of reasons appended to:**
+
+- Securities Act (Overseas Companies) Exemption Amendment Notice 2013
+
 This notice, which comes into force on 1 April 2013 and is revoked on the close of 30 September 2017, replaces the [Securities Act (Overseas Companies) Exemption Notice 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/299-securities-act-overseas-companies-exemption-notice-2002.md) (the **2002 notice**). The notice exempts, subject to conditions, overseas companies who issue quoted securities to existing security holders in New Zealand from—
 
-- the requirements in [section 33(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978 (the **Act**) that no debt security may be offered to the public unless the issuer has appointed a trustee and registered a signed trust deed that complies with the [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and the [Securities Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) (the **regulations**):
-- the requirements in [section 33(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act that no participatory security may be offered to the public unless the issuer has appointed a statutory supervisor and registered a deed of participation that complies with the [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and the [regulations](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md):
+- the requirements in [section 33(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978 (the **Act**) that no debt security may be offered to the public unless the issuer has appointed a trustee and registered a signed trust deed that complies with the Act and the [Securities Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) (the **regulations**):
+- the requirements in [section 33(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act that no participatory security may be offered to the public unless the issuer has appointed a statutory supervisor and registered a deed of participation that complies with the Act and the regulations:
 - the requirements of [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act that securities offered to the public for subscription may not be allotted unless at the time of the subscription for the security there was a registered prospectus in relation to the security:
 - the requirements in [section 37A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act in relation to the provision of investment statements, the prohibition on false or misleading statements in investment statements and prospectuses, and the date of allotment:
 - the requirements of [section 38A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act in relation to statements in advertisements by experts:
 - the requirements in [sections 51 to 54B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act in relation to registers of securities, accounting records, financial statements, security certificates, and the disclosure of information to investors:
-- the [regulations](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) (except [regulation 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md)):
+- the regulations (except [regulation 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md)):
 
-The provisions of the [2002 notice](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/299-securities-act-overseas-companies-exemption-notice-2002.md) are carried forward with the following amendments:
+The provisions of the 2002 notice are carried forward with the following amendments:
 
 - Austria is included in the definition of **specified exchange** as an additional jurisdiction:
 - the following types of offers are permitted:
@@ -275,8 +293,57 @@ The Financial Markets Authority, after satisfying itself as to the matters set o
 - the exemptions under the notice have been in place a number of years and the policy reasons for the notice remain valid and relevant. Consultation with market participants demonstrates continued reliance on these exemptions:
 - in consideration of the matters noted above, the Financial Markets Authority considers that the exemptions will not cause significant detriment to subscribers, and that they are not broader than reasonably necessary to address the matters that gave rise to the exemptions.
 
+**Note: the preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to:**
+
+- Securities Act (Overseas Companies) Exemption Amendment Notice 2013
+
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 28 March 2013.
 
-This notice is administered by the Financial Markets Authority.
+**Notes**
+
+### 1 General
+
+This is a reprint of the Securities Act (Overseas Companies) Exemption Notice 2013. The reprint incorporates all the amendments to the notice as at 28 June 2013, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Securities Act (Overseas Companies) Exemption Amendment Notice 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/285-securities-act-overseas-companies-exemption-amendment-notice-2013.md) (SR 2013/285)
