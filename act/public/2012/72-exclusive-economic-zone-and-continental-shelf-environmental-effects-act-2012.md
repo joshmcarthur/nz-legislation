@@ -9,9 +9,9 @@ assent: "2012-09-03"
 
 # Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/72/en/2013-05-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/72/en/2013-06-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 May 2013
+**Version as at:** 28 June 2013
 
 **Assent:** 3 September 2012
 
@@ -38,6 +38,12 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 (1) This Act comes into force on a date appointed by the Governor-General by Order in Council; and 1 or more orders may be made bringing different provisions into force on different dates.
 
 (2) Any provision that has not earlier been brought into force comes into force on 1 July 2014.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): this Act brought into force, on 28 June 2013, by the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act Commencement Order 2013](../../../secondary-legislation/pco-drafted/2013/282-exclusive-economic-zone-and-continental-shelf-environmental-effects-act.md#DLM5266200) (SR 2013/282).
+
+</details>
 
 <a id="DLM3955433"></a>
 
@@ -216,7 +222,7 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 **regional council**—
 
 - (a) has the same meaning as in [section 5](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002; and
-- (b) includes a unitary authority within the meaning of that [Act](../2002/84-local-government-act-2002.md#DLM170872)
+- (b) includes a unitary authority within the meaning of that Act
 
 **regulations** means regulations made under this Act
 
@@ -2029,7 +2035,7 @@ The parties to an appeal before the High Court are—
 (1) The following persons may be a party to any proceedings before the High Court under this Act:
 
 - (a) the Attorney-General, representing a relevant aspect of the public interest:
-- (b) the relevant consent authority in relation to proceedings affecting a cross-boundary activity to which [subpart 3 of Part 3](#DLM3956244) applies.
+- (b) the relevant consent authority in relation to proceedings affecting a cross-boundary activity to which [subpart 3](#DLM3956244) of Part 3 applies.
 
 (2) A person described in subsection (1) may become a party to the proceedings by giving notice to the High Court and to all other parties within 15 working days after—
 
@@ -2237,7 +2243,7 @@ After considering an application for an enforcement order, the Environment Court
 (1) No person may apply to the Environment Court for an enforcement order of a kind specified in any of [section 115(1)(a) to (c)](#DLM3956297) in respect of anything done or to be done—
 
 - (a) by or on behalf of the Director of Maritime New Zealand under [section 248](../1994/104-maritime-transport-act-1994.md#DLM337335) or [249](../1994/104-maritime-transport-act-1994.md#DLM337336) of the Maritime Transport Act 1994; or
-- (b) by or on behalf of any person in accordance with any instructions issued under either of those sections of that [Act](../1994/104-maritime-transport-act-1994.md#DLM334659); or
+- (b) by or on behalf of any person in accordance with any instructions issued under either of those sections of that Act; or
 - (c) by or on behalf of any on-scene commander under [section 305](../1994/104-maritime-transport-act-1994.md#DLM337689) or [311](../1994/104-maritime-transport-act-1994.md#DLM337696) of that Act or in accordance with a direction given under [section 310](../1994/104-maritime-transport-act-1994.md#DLM337694) of that Act; or
 - (d) by or on behalf of the master or owner of any ship, or the owner or operator of any oil transfer site or offshore installation, or any other person, in accordance with a direction given under [section 305](../1994/104-maritime-transport-act-1994.md#DLM337689) of that Act.
 
@@ -3285,7 +3291,7 @@ Brought into force on 28 June 2013 by SR 2013/282
 
 ### 1 General
 
-This is a reprint of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012. The reprint incorporates all the amendments to the Act as at 24 May 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012. The reprint incorporates all the amendments to the Act as at 28 June 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3297,7 +3303,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -3325,5 +3331,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act Commencement Order 2013](../../../secondary-legislation/pco-drafted/2013/282-exclusive-economic-zone-and-continental-shelf-environmental-effects-act.md#DLM5266200) (SR 2013/282)
 
 Crown Minerals Amendment Act 2013 (2013 No 14): [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570)
