@@ -9,9 +9,9 @@ assent: "1964-11-03"
 
 # Continental Shelf Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/28-continental-shelf-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/28-continental-shelf-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/28-continental-shelf-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/28/en/2013-05-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/28-continental-shelf-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/28-continental-shelf-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/28-continental-shelf-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/28/en/2013-06-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 May 2013
+**Version as at:** 28 June 2013
 
 **Assent:** 3 November 1964
 
@@ -236,20 +236,31 @@ provided that a person so charged may be arrested or a warrant for his arrest ma
 
 (1) The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
-- (a) regulating the construction, erection, or use of installations or devices in, on, or above the continental shelf, or any specified part thereof, in connection with the exploration of the shelf or that part thereof or the exploitation of its natural resources:
-- (b) prohibiting the construction, erection, placing, or use of installations or devices in, on, or above the continental shelf in places where they could cause interference with the use of recognised sea lanes essential to coastwise or international navigation:
+- (a) *\[Repealed\]*
+- (b) *\[Repealed\]*
 - (c) establishing safety zones, extending to a distance not exceeding 500 metres measured from each point of the outer edge of the installation or device, around any such installations or devices in, on, or above the continental shelf:
 - (d) prescribing such measures as the Governor-General considers necessary in any such safety zone for the protection of the installation or device with respect to which the safety zone is established:
 - (e) regulating or prohibiting the entry of ships into any such safety zone:
-- (f) prescribing measures to be taken in any such safety zone for the protection of the living resources of the sea and the natural resources of the continental shelf from harmful agents:
-- (g) prescribing the notice to be given of the construction, erection, or placing of installations or devices in, on, or above the continental shelf:
+- (f) *\[Repealed\]*
+- (g) *\[Repealed\]*
 - (h) prescribing the permanent means to be installed for the purpose of giving warning to shipping and aircraft of the presence of installations or devices in, on, or above the continental shelf:
-- (i) providing for the removal of installations or devices constructed, erected, or placed in, on, or above the continental shelf which have been abandoned or become disused:
-- (j) prohibiting or restricting any exploration of the continental shelf or any specified part thereof or any exploitation of its natural resources which in the opinion of the Governor-General could result in an unjustifiable interference with navigation, fishing, or the conservation of the living resources of the sea, or could interfere with national defence or with oceanographic or other scientific research or with submarine cables or pipelines:
+- (i) *\[Repealed\]*
+- (j) *\[Repealed\]*
 - (k) providing for such matters as are necessary for giving full effect to the provisions of this Act and for the due administration thereof:
 - (l) prescribing penalties for breaches of the regulations, not exceeding a fine of £500.
 
 (2) In this section the term **continental shelf** includes the seabed and subsoil of the submarine areas within the territorial limits of New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 8(1)(a): repealed, on 28 June 2013, by [section 171](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956359) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
+- Section 8(1)(b): repealed, on 28 June 2013, by [section 171](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956359) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
+- Section 8(1)(f): repealed, on 28 June 2013, by [section 171](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956359) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
+- Section 8(1)(g): repealed, on 28 June 2013, by [section 171](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956359) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
+- Section 8(1)(i): repealed, on 28 June 2013, by [section 171](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956359) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
+- Section 8(1)(j): repealed, on 28 June 2013, by [section 171](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956359) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
+
+</details>
 
 <a id="DLM351685"></a>
 
@@ -276,7 +287,7 @@ provided that a person so charged may be arrested or a warrant for his arrest ma
 
 ### 1 General
 
-This is a reprint of the Continental Shelf Act 1964. The reprint incorporates all the amendments to the Act as at 24 May 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Continental Shelf Act 1964. The reprint incorporates all the amendments to the Act as at 28 June 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -316,6 +327,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72): [section 171](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956359)
 
 [Continental Shelf Amendment Act 2013](../2013/16-continental-shelf-amendment-act-2013.md#DLM5138003) (2013 No 16)
 
