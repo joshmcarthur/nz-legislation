@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2013-06-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2013-06-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 June 2013
+**Version as at:** 28 June 2013
 
 **Assent:** 22 July 1991
 
@@ -4056,7 +4056,8 @@ The purpose of a regional policy statement is to achieve the purpose of the Act 
 
   to the extent that their content has a bearing on resource management issues of the region; and
 
-- (b) the extent to which the regional policy statement needs to be consistent with the policy statements and plans of adjacent regional councils.
+- (b) the extent to which the regional policy statement needs to be consistent with the policy statements and plans of adjacent regional councils; and
+- (c) the extent to which the regional policy statement needs to be consistent with regulations made under the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410); and
 
 (2A) When a regional council is preparing or changing a regional policy statement, it must deal with the following documents, if they are lodged with the council, in the manner specified, to the extent that their content has a bearing on the resource management issues of the region:
 
@@ -4074,6 +4075,8 @@ The purpose of a regional policy statement is to achieve the purpose of the Act 
 - Section 61(2)(a)(iia): inserted, on 1 July 1993, by [section 118(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993 (1993 No 38).
 - Section 61(2)(a)(iii): replaced, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
 - Section 61(2)(a)(iv): repealed, on 1 August 2003, by [section 24(1)](../2003/23-resource-management-amendment-act-2003.md#DLM195975) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 61(2)(b): amended, on 28 June 2013, by [section 176(2)](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956370) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
+- Section 61(2)(c): inserted, on 28 June 2013, by [section 176(2)](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956370) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
 - Section 61(2A): replaced, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 61(3): inserted, on 17 December 1997, by [section 11](../1997/104-resource-management-amendment-act-1997.md#DLM421713) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 61(3): amended, on 1 October 2009, by [section 55](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218582) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -4250,7 +4253,8 @@ whether or not a coastal occupation charging regime applying to persons who occu
 
   to the extent that their content has a bearing on resource management issues of the region; and
 
-- (d) the extent to which the regional plan needs to be consistent with the regional policy statements and plans, or proposed regional policy statements and proposed plans, of adjacent regional councils.
+- (d) the extent to which the regional plan needs to be consistent with the regional policy statements and plans, or proposed regional policy statements and proposed plans, of adjacent regional councils; and
+- (e) to the extent to which the regional plan needs to be consistent with regulations made under the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410); and
 
 (2A) When a regional council is preparing or changing a regional plan, it must deal with the following documents, if they are lodged with the council, in the manner specified, to the extent that their content has a bearing on the resource management issues of the region:
 
@@ -4271,6 +4275,8 @@ whether or not a coastal occupation charging regime applying to persons who occu
 - Subsection (2)(c)(iia): inserted, on 1 July 1993, by [section 118(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993 (1993 No 38).
 - Section 66(2)(c)(iii): replaced, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
 - Section 66(2)(c)(iv): repealed, on 1 August 2003, by [section 27(1)](../2003/23-resource-management-amendment-act-2003.md#DLM195979) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 66(2)(d): amended, on 28 June 2013, by [section 176(3)](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956370) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
+- Section 66(2)(e): inserted, on 28 June 2013, by [section 176(3)](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956370) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
 - Section 66(2A): replaced, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 66(3): inserted, on 17 December 1997, by [section 13](../1997/104-resource-management-amendment-act-1997.md#DLM421715) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 66(3): amended, on 1 October 2009, by [section 56](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218583) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -23869,7 +23875,7 @@ The amendments made by this Act apply to a national policy statement whether the
 
 ### 1 General
 
-This is a reprint of the Resource Management Act 1991. The reprint incorporates all the amendments to the Act as at 13 June 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Resource Management Act 1991. The reprint incorporates all the amendments to the Act as at 28 June 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -23919,6 +23925,8 @@ Crown Minerals Amendment Act 2013 (2013 No 14): [section 65](../2013/14-crown-mi
 Ngāti Whātua Ōrākei Claims Settlement Act 2012 (2012 No 91): [section 41](../2012/91-ngati-whatua-orakei-claims-settlement-act-2012.md#DLM4326157)
 
 Ngāti Manuhiri Claims Settlement Act 2012 (2012 No 90): [section 41](../2012/90-ngati-manuhiri-claims-settlement-act-2012.md#DLM4326816)
+
+Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72): [section 176](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956370)
 
 Ngai Tāmanuhiri Claims Settlement Act 2012 (2012 No 55): [section 40](../2012/55-ngai-tamanuhiri-claims-settlement-act-2012.md#DLM3947234)
 
