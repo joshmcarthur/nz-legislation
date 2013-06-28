@@ -9,9 +9,9 @@ assent: "1986-12-18"
 
 # Environment Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/127-environment-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/127-environment-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/127-environment-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/127/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/127-environment-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/127-environment-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/127-environment-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/127/en/2013-06-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 28 June 2013
 
 **Assent:** 18 December 1986
 
@@ -651,6 +651,8 @@ and the provisions of that Act shall apply accordingly.
 
 [Electricity Act 1992](../1992/122-electricity-act-1992.md#DLM281857)
 
+[Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410)
+
 [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md)
 
 [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191)
@@ -718,6 +720,7 @@ Transport Act 1962: [section 70AA](https://github.com/joshmcarthur/nz-legislatio
 - Schedule Electric Power Boards Act 1925: repealed, on 7 October 1994, by [section 96(1)](../1992/56-energy-companies-act-1992.md#DLM268395) of the Energy Companies Act 1992 (1992 No 56).
 - Schedule Electricity Act 1968: repealed, on 1 April 1993, by [section 173(2)](../1992/122-electricity-act-1992.md#DLM284137) of the Electricity Act 1992 (1992 No 122).
 - Schedule Electricity Act 1992: inserted, on 1 April 1993, by [section 173(2)](../1992/122-electricity-act-1992.md#DLM284137) of the Electricity Act 1992 (1992 No 122).
+- Schedule Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012: inserted, on 28 June 2013, by [section 173](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956363) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
 - Schedule Fisheries Act 1996: inserted, on 1 January 2005, by [section 21(a)](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324321) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 - Schedule Gas Act 1992: inserted, on 1 April 1993, by [section 58(2)](../1992/124-gas-act-1992.md#DLM286566) of the Gas Act 1992 (1992 No 124).
 - Schedule Geothermal Energy Act 1953: repealed, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
@@ -748,7 +751,7 @@ Transport Act 1962: [section 70AA](https://github.com/joshmcarthur/nz-legislatio
 
 ### 1 General
 
-This is a reprint of the Environment Act 1986. The reprint incorporates all the amendments to the Act as at 1 August 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Environment Act 1986. The reprint incorporates all the amendments to the Act as at 28 June 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -789,6 +792,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72): [section 173](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956363)
+
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
 Public Finance Amendment Act 2004 (2004 No 113): [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867)
@@ -817,7 +822,7 @@ Environment Amendment Act 1996 (1996 No 11)
 
 Antarctica (Environmental Protection) Act 1994 (1994 No 119): [section 56(1)](../1994/119-antarctica-environmental-protection-act-1994.md#DLM343623)
 
-Maritime Transport Act 1994 (1994 No 104):[section 480](../1994/104-maritime-transport-act-1994.md#DLM339220)
+Maritime Transport Act 1994 (1994 No 104): [section 480](../1994/104-maritime-transport-act-1994.md#DLM339220)
 
 Biosecurity Act 1993 (1993 No 95): [section 168(1)](../1993/95-biosecurity-act-1993.md#DLM316769)
 
