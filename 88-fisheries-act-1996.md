@@ -9,9 +9,9 @@ assent: "1996-08-13"
 
 # Fisheries Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2013-01-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2013-06-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 January 2013
+**Version as at:** 28 June 2013
 
 **Assent:** 13 August 1996
 
@@ -851,6 +851,7 @@ All persons exercising or performing functions, duties, or powers under this Act
 - (a) any regional policy statement, regional plan, or proposed regional plan under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
 - (b) any management strategy or management plan under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609); and
 - (c) [sections 7](../2000/1-hauraki-gulf-marine-park-act-2000.md#DLM53131) and [8](../2000/1-hauraki-gulf-marine-park-act-2000.md#DLM53132) of the Hauraki Gulf Marine Park Act 2000 (for the Hauraki Gulf as defined in that Act); and
+- (ca) regulations made under the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410); and
 - (d) a planning document lodged with the Minister of Fisheries by a customary marine title group under [section 91](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213422) of the Marine and Coastal Area (Takutai Moana) Act 2011—
 
 that apply to the coastal marine area and are considered by the Minister to be relevant.
@@ -882,6 +883,7 @@ that apply to the coastal marine area and are considered by the Minister to be r
 
 - Section 11(2)(b): amended, on 27 February 2000, by [section 12](../2000/1-hauraki-gulf-marine-park-act-2000.md#DLM53148) of the Hauraki Gulf Marine Park Act 2000 (2000 No 1).
 - Section 11(2)(c): substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 11(2)(ca): inserted, on 28 June 2013, by [section 175](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956368) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
 - Section 11(2)(d): added, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 11(2A): inserted, on 9 September 1999, by [section 5(1)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39293) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 11(4)(b): substituted, on 9 September 1999, by [section 5(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39293) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
@@ -18540,7 +18542,7 @@ Any recognition of a person as a notified user under section 104(2) of the princ
 
 ### 1 General
 
-This is a reprint of the Fisheries Act 1996. The reprint incorporates all the amendments to the Act as at 3 January 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries Act 1996. The reprint incorporates all the amendments to the Act as at 28 June 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -18582,6 +18584,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Fisheries (Schedules 5A and 6) Order 2012](../../../secondary-legislation/pco-drafted/2012/353-fisheries-schedules-5a-and-6-order-2012.md#DLM4896356) (SR 2012/353)
+
+Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72): [section 175](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956368)
 
 [Fisheries Amendment Act 2012](../2012/63-fisheries-amendment-act-2012.md#DLM4444100) (2012 No 63)
 
