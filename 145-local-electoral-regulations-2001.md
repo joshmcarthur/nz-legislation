@@ -10,9 +10,9 @@ gazetted: "2001-06-28"
 
 # Local Electoral Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/145/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/145/en/2013-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2012
+**Version as at:** 29 June 2013
 
 Silvia Cartwright, Governor-General
 
@@ -57,8 +57,6 @@ These regulations are the Local Electoral Regulations 2001.
 
 #### 3 Expiry
 
-[Regulations 141](#DLM2916617) and [142](#DLM2916618) continue in force until the close of 1 November 2010 and then expire and are deemed to be revoked.
-
 2010-11-02
 
 [Local Electoral Regulations 2001](#DLM49293)
@@ -67,9 +65,11 @@ expire regs 141 and 142 of these regulations as indicated above.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 3: substituted, on 22 April 2010, by [regulation 4](../2010/69-local-electoral-amendment-regulations-2010.md#DLM2811207) of the Local Electoral Amendment Regulations 2010 (SR 2010/69).
+- Regulation 3: revoked, on 29 June 2013, by [section 46](../../../act/public/2013/40-local-electoral-amendment-act-2013.md#DLM4803602) of the Local Electoral Amendment Act 2013 (2013 No 40).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM55100"></a>
 
@@ -214,16 +214,18 @@ The voting methods that may be used at an election or poll are—
 
 (2) Ratepayer electors are entitled to be included on the electoral roll (if compiled for use at a triennial general election) if, in the period beginning on 2 March and ending with the close of 6 July in the year in which a triennial general election is to be held, they are qualified under [section 24](../../../act/public/2001/35-local-electoral-act-2001.md#DLM93949) of the Act.
 
-(3) Residential electors are entitled to be included in the electoral roll (if compiled for use at an election to fill an extraordinary vacancy or vacancies, or at a poll that is not held in conjunction with a triennial general election) if, as at the 50th day before polling day, they are qualified under [section 23](../../../act/public/2001/35-local-electoral-act-2001.md#DLM93948) of the Act.
+(3) Residential electors are entitled to be included on the electoral roll (if compiled for use at an election to fill an extraordinary vacancy or vacancies, or at a poll that is not held in conjunction with a triennial general election) if, as at the 57th day before polling day, they are qualified under [section 23](../../../act/public/2001/35-local-electoral-act-2001.md#DLM93948) of the Act.
 
-(4) Ratepayer electors are entitled to be included on the electoral roll (if compiled for use at an election to fill an extraordinary vacancy or vacancies, or at a poll that is not held in conjunction with a triennial general election) if, as at the 50th day before polling day, they are qualified under [section 24](../../../act/public/2001/35-local-electoral-act-2001.md#DLM93949) of the Act.
+(4) Ratepayer electors are entitled to be included on the electoral roll (if compiled for use at an election to fill an extraordinary vacancy or vacancies, or at a poll that is not held in conjunction with a triennial general election) if, as at the 57th day before polling day, they are qualified under [section 24](../../../act/public/2001/35-local-electoral-act-2001.md#DLM93949) of the Act.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 10(1): amended, on 16 October 2001, by [regulation 3(1)](315-local-electoral-amendment-regulations-2001.md#DLM88638) of the Local Electoral Amendment Regulations 2001 (SR 2001/315).
 - Regulation 10(2): amended, on 16 October 2001, by [regulation 3(2)](315-local-electoral-amendment-regulations-2001.md#DLM88638) of the Local Electoral Amendment Regulations 2001 (SR 2001/315).
 - Regulation 10(3): added, on 16 October 2001, by [regulation 3(3)](315-local-electoral-amendment-regulations-2001.md#DLM88638) of the Local Electoral Amendment Regulations 2001 (SR 2001/315).
+- Regulation 10(3): amended, on 29 June 2013, by [section 46](../../../act/public/2013/40-local-electoral-amendment-act-2013.md#DLM4803602) of the Local Electoral Amendment Act 2013 (2013 No 40).
 - Regulation 10(4): added, on 16 October 2001, by [regulation 3(3)](315-local-electoral-amendment-regulations-2001.md#DLM88638) of the Local Electoral Amendment Regulations 2001 (SR 2001/315).
+- Regulation 10(4): amended, on 29 June 2013, by [section 46](../../../act/public/2013/40-local-electoral-amendment-act-2013.md#DLM4803602) of the Local Electoral Amendment Act 2013 (2013 No 40).
 
 </details>
 
@@ -317,7 +319,7 @@ For the purpose of [section 39(1)(a)](../../../act/public/2001/35-local-electora
 
 the electoral officer must, before the end of April in that year, send an enrolment confirmation form to the person or persons listed on the valuation roll as the ratepayer or ratepayers of each rating unit in respect of which any such name is entered or any such application or nomination has been made.
 
-(2) The ratepayer or ratepayers of any rating unit may, at any time in the period specified in [regulation 10(2)](#DLM55147), confirm the enrolment of any person as a ratepayer elector of the rateable unit by delivering to the electoral officer a completed enrolment confirmation form for the person and the rateable unit.
+(2) The ratepayer or ratepayers of any rating unit may, at any time in the period specified in [regulation 10(2)](#DLM55147), confirm the enrolment of any person as a ratepayer elector of the rating unit by delivering to the electoral officer a completed enrolment confirmation form for the person and the rating unit.
 
 (3) If 2 or more persons are listed on the valuation roll as the ratepayer of a rating unit within the local government area, it is sufficient for the purposes of subclause (1) if the electoral officer sends an enrolment confirmation form to 1 of those persons.
 
@@ -325,6 +327,7 @@ the electoral officer must, before the end of April in that year, send an enrolm
 
 - Regulation 16(1): amended, on 7 July 2004, by [section 14(3)](../../../act/public/2004/66-local-government-rating-amendment-act-2004.md#DLM304050) of the Local Government (Rating) Amendment Act 2004 (2004 No 66).
 - Regulation 16(2): substituted, on 7 July 2004, by [section 14(4)](../../../act/public/2004/66-local-government-rating-amendment-act-2004.md#DLM304050) of the Local Government (Rating) Amendment Act 2004 (2004 No 66).
+- Regulation 16(2): amended, on 29 June 2013, by [section 46](../../../act/public/2013/40-local-electoral-amendment-act-2013.md#DLM4803602) of the Local Electoral Amendment Act 2013 (2013 No 40).
 - Regulation 16(3): amended, on 7 July 2004, by [section 14(5)](../../../act/public/2004/66-local-government-rating-amendment-act-2004.md#DLM304050) of the Local Government (Rating) Amendment Act 2004 (2004 No 66).
 
 </details>
@@ -410,7 +413,13 @@ Every application or nomination for enrolment as a ratepayer elector must be in 
 
 #### 21 Closing of roll
 
-Every electoral roll is to be treated as closed at the close of business on the 50th day before polling day.
+Every electoral roll is to be treated as closed at the close of business on the 57th day before polling day.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 21: amended, on 29 June 2013, by [section 46](../../../act/public/2013/40-local-electoral-amendment-act-2013.md#DLM4803602) of the Local Electoral Amendment Act 2013 (2013 No 40).
+
+</details>
 
 <a id="DLM55176"></a>
 
@@ -484,7 +493,13 @@ If, under [section 61(2)](../../../act/public/2001/35-local-electoral-act-2001.m
 
 (1) Every voting document for an election that is issued to a voter in person, or posted or otherwise delivered to an elector, must be accompanied by those candidate profile statements that comply with [section 61](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94355) of the Act submitted at the election for the local government area or subdivision, as the case may be.
 
-(2) In addition to subclause (1), a local authority may, during the voting period, publish or display candidate profile statements in any manner that it considers appropriate.
+(2) In addition to subclause (1), a local authority may, at any time after the close of nominations, publish or display candidate profile statements in any manner that it considers appropriate.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 29(2): amended, on 29 June 2013, by [section 46](../../../act/public/2013/40-local-electoral-amendment-act-2013.md#DLM4803602) of the Local Electoral Amendment Act 2013 (2013 No 40).
+
+</details>
 
 ### Further notice of election or poll
 
@@ -895,13 +910,14 @@ During the voting period, the electoral officer must keep his or her offices ope
 
 #### 56 Processing voting documents during voting period
 
-(1) If a local authority has made a determination under [section 79](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94389) of the Act, an electoral officer may process voting documents during the voting period.
+(1) An electoral officer may process voting documents during the voting period in accordance with [section 80](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94394) of the Act.
 
 (2) An electoral officer may not act under subclause (1) with respect to a voting document before he or she has acted under [regulation 55(1)(b)](#DLM55655) with respect to that voting document.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 56: substituted, on 1 January 2004, by [regulation 10](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237947) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 56(1): replaced, on 29 June 2013, by [section 46](../../../act/public/2013/40-local-electoral-amendment-act-2013.md#DLM4803602) of the Local Electoral Amendment Act 2013 (2013 No 40).
 
 </details>
 
@@ -909,11 +925,11 @@ During the voting period, the electoral officer must keep his or her offices ope
 
 #### 57 Processing voting documents after voting period
 
-If a local authority has not made a determination under [section 79](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94389) of the Act, the electoral officer must process voting documents as soon as practicable after the close of voting.
+The electoral officer must process voting documents as soon as practicable after the close of voting if the voting documents have not already been processed during the voting period.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 57: substituted, on 1 January 2004, by [regulation 10](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237947) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 57: replaced, on 29 June 2013, by [section 46](../../../act/public/2013/40-local-electoral-amendment-act-2013.md#DLM4803602) of the Local Electoral Amendment Act 2013 (2013 No 40).
 
 </details>
 
@@ -964,7 +980,7 @@ The electoral officer must apply a checking system to the operations under [regu
 
 #### 60 Performance standard for checking systems
 
-(1) The checking system must ensure that the results of the counting specified in [regulation 58(3)](#DLM55663) are as least as accurate as those that would be produced by—
+(1) The checking system must ensure that the results of the counting specified in [regulation 58(3)](#DLM55663) are at least as accurate as those that would be produced by—
 
 - (a) carrying out the following operations manually:
   - (i) rejecting blank voting documents and informal voting documents:
@@ -977,6 +993,7 @@ The electoral officer must apply a checking system to the operations under [regu
 <details><summary>Amendment history</summary>
 
 - Regulation 60: substituted, on 1 January 2004, by [regulation 10](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237947) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 60(1): amended, on 29 June 2013, by [section 46](../../../act/public/2013/40-local-electoral-amendment-act-2013.md#DLM4803602) of the Local Electoral Amendment Act 2013 (2013 No 40).
 
 </details>
 
@@ -1068,7 +1085,7 @@ For the purposes of [section 86](../../../act/public/2001/35-local-electoral-act
   - (i) the name of the local authority and the local government area; and
   - (ii) the voting period; and
   - (iii) the number of used voting documents in the container; and
-  - (iv) the number of votes in the container received by each candidate; and
+  - (iv) the number of votes in the container received by each candidate.
   - (v) *\[Revoked\]*
 
 (2) For the purpose of [section 89(5)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94722) of the Act, the specified materials that must be secured with the voting documents are—
@@ -1082,6 +1099,7 @@ For the purposes of [section 86](../../../act/public/2001/35-local-electoral-act
 <details><summary>Amendment history</summary>
 
 - Regulation 65(1): amended, on 7 July 2004, by [section 19(4)](../../../act/public/2004/62-local-electoral-amendment-act-2004.md#DLM303185) of the Local Electoral Amendment Act 2004 (2004 No 62).
+- Regulation 65(1)(b)(iv): amended, on 29 June 2013, by [section 46](../../../act/public/2013/40-local-electoral-amendment-act-2013.md#DLM4803602) of the Local Electoral Amendment Act 2013 (2013 No 40).
 - Regulation 65(1)(b)(iv): amended, on 1 January 2004, by [regulation 15(1)](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237960) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 - Regulation 65(1)(b)(v): revoked, on 1 January 2004, by [regulation 15(2)](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237960) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 - Regulation 65(2)(c): amended, on 1 January 2004, by [regulation 15(3)](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237960) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
@@ -1279,7 +1297,7 @@ The electoral officer must apply a checking system to the operations under [regu
 
 #### 79B Performance standard for checking system
 
-(1) The checking system must ensure that the results of the determination specified in [regulation 79(3)](#DLM56213) are as least as accurate as those that would be produced by—
+(1) The checking system must ensure that the results of the determination specified in [regulation 79(3)](#DLM56213) are at least as accurate as those that would be produced by—
 
 - (a) carrying out the following operations manually:
   - (i) rejecting blank voting documents and informal voting documents:
@@ -1292,6 +1310,7 @@ The electoral officer must apply a checking system to the operations under [regu
 <details><summary>Amendment history</summary>
 
 - Regulation 79B: inserted, on 1 January 2004, by [regulation 18](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237963) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 79B(1): amended, on 29 June 2013, by [section 46](../../../act/public/2013/40-local-electoral-amendment-act-2013.md#DLM4803602) of the Local Electoral Amendment Act 2013 (2013 No 40).
 
 </details>
 
@@ -1567,7 +1586,7 @@ This Part applies if the electoral system to be used at an election or poll is t
 
 - (a) a blank voting document; or
 - (b) an informal voting document; or
-- (b) precluded from being a valid voting document under [regulation 105(2)](#DLM56622) or [regulation 125(2)](#DLM56678)
+- (c) precluded from being a valid voting document under [regulation 105(2)](#DLM56622) or [125(2)](#DLM56678)
 
 **votes** means ordinary votes or special votes.
 
@@ -1579,6 +1598,7 @@ This Part applies if the electoral system to be used at an election or poll is t
 
 - Regulation 91: substituted, on 1 January 2004, by [regulation 26](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237979) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 - Regulation 91(1) **informal voting document** paragraph (b): amended, on 7 July 2004, by [section 19(6)](../../../act/public/2004/62-local-electoral-amendment-act-2004.md#DLM303185) of the Local Electoral Amendment Act 2004 (2004 No 62).
+- Regulation 91(1) **valid** second paragraph (b): replaced, on 29 June 2013, by [section 46](../../../act/public/2013/40-local-electoral-amendment-act-2013.md#DLM4803602) of the Local Electoral Amendment Act 2013 (2013 No 40).
 
 </details>
 
@@ -1730,13 +1750,14 @@ During the voting period, the electoral officer must keep his or her offices ope
 
 #### 101 Processing voting documents during voting period
 
-(1) If a local authority has made a determination under [section 79](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94389) of the Act, an electoral officer may process voting documents during the voting period.
+(1) An electoral officer may process voting documents during the voting period in accordance with [section 80](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94394) of the Act.
 
 (2) An electoral officer must not act under subclause (1) with respect to a voting document before he or she has acted under [regulation 100(1)(b)](#DLM56605) with respect to that voting document.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 101: substituted, on 1 January 2004, by [regulation 29](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238406) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 101(1): replaced, on 29 June 2013, by [section 46](../../../act/public/2013/40-local-electoral-amendment-act-2013.md#DLM4803602) of the Local Electoral Amendment Act 2013 (2013 No 40).
 
 </details>
 
@@ -1744,11 +1765,11 @@ During the voting period, the electoral officer must keep his or her offices ope
 
 #### 102 Processing voting documents after voting period
 
-If a local authority has not made a determination under [section 79](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94389) of the Act, the electoral officer must process voting documents as soon as practicable after the close of voting.
+The electoral officer must process voting documents as soon as practicable after the close of voting if the voting documents have not already been processed during the voting period.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 102: substituted, on 1 January 2004, by [regulation 29](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238406) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 102: replaced, on 29 June 2013, by [section 46](../../../act/public/2013/40-local-electoral-amendment-act-2013.md#DLM4803602) of the Local Electoral Amendment Act 2013 (2013 No 40).
 
 </details>
 
@@ -1797,7 +1818,7 @@ The electoral officer must apply a checking system to the operations under [regu
 
 #### 104A Performance standard for checking systems
 
-(1) The checking system must ensure the preferences recorded under [regulation 101](#DLM56608) or [regulation 102](#DLM56611) are as least as accurate as those that would be recorded by—
+(1) The checking system must ensure the preferences recorded under [regulation 101](#DLM56608) or [regulation 102](#DLM56611) are at least as accurate as those that would be recorded by—
 
 - (a) carrying out the following operations manually:
   - (i) rejecting blank voting documents and informal voting documents:
@@ -1810,6 +1831,7 @@ The electoral officer must apply a checking system to the operations under [regu
 <details><summary>Amendment history</summary>
 
 - Regulation 104A: inserted, on 1 January 2004, by [regulation 29](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238406) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 104A(1): amended, on 29 June 2013, by [section 46](../../../act/public/2013/40-local-electoral-amendment-act-2013.md#DLM4803602) of the Local Electoral Amendment Act 2013 (2013 No 40).
 
 </details>
 
@@ -1841,13 +1863,14 @@ The electoral officer must apply a checking system to the operations under [regu
   - (iii) the full names of any candidates who were hopeful candidates when counting was complete, in descending order of their number of votes; and
   - (iv) the full names of the excluded candidates in the reverse of the order in which they became excluded.
 
-(2) The announcement required by subsection (1) may be made by any means that the electoral officer considers appropriate.
+(2) The announcement required by subclause (1) may be made by any means that the electoral officer considers appropriate.
 
 (3) Nothing in this regulation prevents the electoral officer from making other announcements about an election at other times after the close of voting.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 105A: inserted, on 1 January 2004, by [regulation 31](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238414) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 105A(2): amended, on 29 June 2013, by [section 46](../../../act/public/2013/40-local-electoral-amendment-act-2013.md#DLM4803602) of the Local Electoral Amendment Act 2013 (2013 No 40).
 
 </details>
 
@@ -2206,7 +2229,7 @@ The electoral officer must apply a checking system to the operations under [regu
 
 #### 124A Performance standard for checking system
 
-(1) The checking system must ensure the preferences recorded under [regulation 123](#DLM56668) are as least as accurate as those that would be recorded by—
+(1) The checking system must ensure the preferences recorded under [regulation 123](#DLM56668) are at least as accurate as those that would be recorded by—
 
 - (a) carrying out the following operations manually:
   - (i) rejecting blank voting documents and informal voting documents:
@@ -2219,6 +2242,7 @@ The electoral officer must apply a checking system to the operations under [regu
 <details><summary>Amendment history</summary>
 
 - Regulation 124A: inserted, on 1 January 2004, by [regulation 36](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238421) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 124A(1): amended, on 29 June 2013, by [section 46](../../../act/public/2013/40-local-electoral-amendment-act-2013.md#DLM4803602) of the Local Electoral Amendment Act 2013 (2013 No 40).
 
 </details>
 
@@ -2250,13 +2274,14 @@ The electoral officer must apply a checking system to the operations under [regu
   - (iii) the full names of any candidates who were hopeful candidates when counting was complete, in descending order of their number of votes; and
   - (iv) the full names of the excluded candidates in the reverse of the order in which they became excluded.
 
-(2) The announcement required by subsection (1) may be made by any means that the electoral officer considers appropriate.
+(2) The announcement required by subclause (1) may be made by any means that the electoral officer considers appropriate.
 
 (3) Nothing in this regulation prevents the electoral officer making announcements about an election at other times after the close of voting.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 125A: inserted, on 1 January 2004, by [regulation 38](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238427) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 125A(2): amended, on 29 June 2013, by [section 46](../../../act/public/2013/40-local-electoral-amendment-act-2013.md#DLM4803602) of the Local Electoral Amendment Act 2013 (2013 No 40).
 
 </details>
 
@@ -2854,7 +2879,13 @@ This clause applies if, at the commencement of step 1, there are fewer candidate
 
 #### 22
 
-A candidate becomes withdrawn if, at the commencement of step 1, any of the following provisions apply to him or her: [section 71(2)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94377) of the Act (which relates to retirement, death, incapacity, or invalid nomination), [section 88(1)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94707) of the Act (which relates to a candidate being elected as both mayor and member), or [section 88A](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94710) of the Act (which relates to a candidate being elected as both member and community board member).
+A candidate becomes withdrawn if, at the commencement of step 1, any of the following provisions apply to him or her: [section 71(2)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94377) of the Act (which relates to death, incapacity, or invalid or cancelled nomination), [section 88(1)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94707) of the Act (which relates to a candidate being elected as both mayor and member), or [section 88A](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94710) of the Act (which relates to a candidate being elected as both member and community board member).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A clause 22: amended, on 29 June 2013, by [section 46](../../../act/public/2013/40-local-electoral-amendment-act-2013.md#DLM4803602) of the Local Electoral Amendment Act 2013 (2013 No 40).
+
+</details>
 
 ### *Stable state in counting*
 
@@ -3348,7 +3379,7 @@ Date of notification in *Gazette*: 28 June 2001.
 
 ### 1 General
 
-This is a reprint of the Local Electoral Regulations 2001. The reprint incorporates all the amendments to the regulations as at 1 July 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Electoral Regulations 2001. The reprint incorporates all the amendments to the regulations as at 29 June 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3388,6 +3419,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Local Electoral Amendment Act 2013 (2013 No 40): [section 46](../../../act/public/2013/40-local-electoral-amendment-act-2013.md#DLM4803602)
 
 Electoral (Administration) Amendment Act 2011 (2011 No 57): [section 63](../../../act/public/2011/57-electoral-administration-amendment-act-2011.md#DLM3367710)
 
