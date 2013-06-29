@@ -9,9 +9,9 @@ assent: "2001-05-29"
 
 # Local Electoral Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/35-local-electoral-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/35-local-electoral-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/35-local-electoral-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/35/en/2012-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/35-local-electoral-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/35-local-electoral-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/35-local-electoral-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/35/en/2013-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2012
+**Version as at:** 29 June 2013
 
 **Assent:** 29 May 2001
 
@@ -103,7 +103,12 @@ The purpose of this Act is to modernise the law governing the conduct of local e
 
 (1) In this Act, unless the context otherwise requires,—
 
-**anonymous**, in relation to an electoral donation (as defined in [section 104](#DLM94743)), means a donation that is made in such a way that the candidate concerned does not know who made the donation
+**allotment** has the meaning given by [section 218(2)](../1991/69-resource-management-act-1991.md#DLM236787) of the Resource Management Act 1991
+
+**candidate**—
+
+- (a) means a person who has been nominated as a candidate in any election; and
+- (b) includes, in [Parts 5](#DLM94742) and [5A](#DLM5324018), a person who has declared his or her intention of becoming a candidate
 
 **census** means the census of population and dwellings carried out by Statistics New Zealand under the [Statistics Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md)
 
@@ -172,7 +177,7 @@ The purpose of this Act is to modernise the law governing the conduct of local e
 
 **New Zealand method of counting single transferable votes** means the method of counting votes described in [Schedule 1A](../../../secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md#DLM57125) of the Local Electoral Regulations 2001
 
-**nomination day** means the 50th day before polling day
+**nomination day** means the 57th day before polling day
 
 **official document** includes any facsimile, electronic document, or electronic message created or transmitted by or to an electoral officer or other electoral official under this Act or regulations made under this Act
 
@@ -232,7 +237,9 @@ The purpose of this Act is to modernise the law governing the conduct of local e
 
 <details><summary>Amendment history</summary>
 
-- Section 5(1) **anonymous**: inserted, on 25 December 2002, by [section 4(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM179990) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 5(1) **allotment**: inserted, on 29 June 2013, by [section 4(2)](../2013/40-local-electoral-amendment-act-2013.md#DLM4803514) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 5(1) **anonymous**: repealed, on 29 June 2013, by [section 4(1)](../2013/40-local-electoral-amendment-act-2013.md#DLM4803514) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 5(1) **candidate**: inserted, on 29 June 2013, by [section 4(2)](../2013/40-local-electoral-amendment-act-2013.md#DLM4803514) of the Local Electoral Amendment Act 2013 (2013 No 40).
 - Section 5(1) **census**: inserted, on 25 December 2002, by [section 4(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM179990) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 5(1) **Chief Registrar of Electors**: repealed, on 1 July 2012, by [section 58(2)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367693) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 5(1) **Commission**: inserted, on 25 December 2002, by [section 4(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM179990) of the Local Electoral Amendment Act 2002 (2002 No 85).
@@ -254,6 +261,7 @@ The purpose of this Act is to modernise the law governing the conduct of local e
 - Section 5(1) **Meek's method of counting votes**: repealed, on 25 December 2002, by [section 4(3)](../2002/85-local-electoral-amendment-act-2002.md#DLM179990) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 5(1) **New Zealand method of counting single transferable votes**: inserted, on 25 December 2002, by [section 4(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM179990) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 5(1) **New Zealand method of counting single transferable votes**: amended, on 7 July 2004, by [section 3(2)](../2004/62-local-electoral-amendment-act-2004.md#DLM303160) of the Local Electoral Amendment Act 2004 (2004 No 62).
+- Section 5(1) **nomination day**: amended, on 29 June 2013, by [section 4(3)](../2013/40-local-electoral-amendment-act-2013.md#DLM4803514) of the Local Electoral Amendment Act 2013 (2013 No 40).
 - Section 5(1) **region**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 5(1) **regional council**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 5(1) **Single Transferable Voting**: inserted, on 7 July 2004, by [section 3(3)](../2004/62-local-electoral-amendment-act-2004.md#DLM303160) of the Local Electoral Amendment Act 2004 (2004 No 62).
@@ -467,12 +475,18 @@ Despite [section 10](#DLM93441), if a general election of any local authority or
 - (d) issuing and receiving ordinary and special votes and other official documents:
 - (e) the processing and counting of votes:
 - (f) the declaration of results:
-- (g) receiving returns of electoral expenses:
+- (g) receiving returns of electoral donations and expenses:
 - (h) investigating possible offences and reporting alleged offences to the Police.
 
 (3) The electoral officer has all the powers and duties conferred on the electoral officer by this Act or any other enactment.
 
 (4) Subsections (1) and (2) are subject to [sections 16 to 19](#DLM93450).
+
+<details><summary>Amendment history</summary>
+
+- Section 15(2)(g): amended, on 29 June 2013, by [section 5](../2013/40-local-electoral-amendment-act-2013.md#DLM5066601) of the Local Electoral Amendment Act 2013 (2013 No 40).
+
+</details>
 
 <a id="DLM93450"></a>
 
@@ -718,7 +732,9 @@ Every governing body of a regional council is to consist of not fewer than 6 mem
 (2) The determination required by subsection (1) must be made by a territorial authority,—
 
 - (a) on the first occasion, either in 2003 or in 2006; and
-- (b) subsequently, at least once in every period of 6 years after the first determination.
+- (b) subsequently, at least once in every period of 6 years after the year in which the first determination was made.
+
+(2A) To avoid doubt, subsection (2) is subject to [sections 19K(1AA)](#DLM93483) and [19M(1)](#DLM93487).
 
 (3) This section must be read in conjunction with [section 19ZH](#DLM93938) and [Schedule 1A](#DLM95358).
 
@@ -727,6 +743,8 @@ Every governing body of a regional council is to consist of not fewer than 6 mem
 <details><summary>Amendment history</summary>
 
 - Section 19H: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 19H(2)(b): replaced, on 29 June 2013, by [section 6(1)](../2013/40-local-electoral-amendment-act-2013.md#DLM5066602) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 19H(2A): inserted, on 29 June 2013, by [section 6(2)](../2013/40-local-electoral-amendment-act-2013.md#DLM5066602) of the Local Electoral Amendment Act 2013 (2013 No 40).
 
 </details>
 
@@ -743,7 +761,9 @@ Every governing body of a regional council is to consist of not fewer than 6 mem
 (2) The determination required by subsection (1) must be made by the regional council,—
 
 - (a) on the first occasion, either in 2003 or in 2006; and
-- (b) subsequently, at least once in every period of 6 years after the first determination.
+- (b) subsequently, at least once in every period of 6 years after the year in which the first determination was made.
+
+(2A) To avoid doubt, subsection (2) is subject to [sections 19K(1AA)](#DLM93483) and [19M(1)](#DLM93487).
 
 (3) This section must be read in conjunction with [section 19ZH](#DLM93938) and [Schedule 1A](#DLM95358).
 
@@ -752,6 +772,8 @@ Every governing body of a regional council is to consist of not fewer than 6 mem
 <details><summary>Amendment history</summary>
 
 - Section 19I: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 19I(2)(b): replaced, on 29 June 2013, by [section 7(1)](../2013/40-local-electoral-amendment-act-2013.md#DLM5066603) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 19I(2A): inserted, on 29 June 2013, by [section 7(2)](../2013/40-local-electoral-amendment-act-2013.md#DLM5066603) of the Local Electoral Amendment Act 2013 (2013 No 40).
 
 </details>
 
@@ -791,9 +813,101 @@ Every governing body of a regional council is to consist of not fewer than 6 mem
 
 </details>
 
+<a id="DLM5313925"></a>
+
+#### 19JA Minor alterations to boundaries by territorial authority
+
+(1) A territorial authority may, in accordance with this section, determine by resolution new proposed boundaries of wards, communities, or subdivisions of communities of the district of the territorial authority.
+
+(2) The territorial authority must be satisfied that,—
+
+- (a) since the existing boundaries of the wards, communities, or subdivisions of communities took effect as the basis for election at the last triennial general election, there have been changes at or near those boundaries to the boundaries of 1 or more allotments; and
+- (b) the proposed boundaries of the wards, communities, or subdivisions constitute only minor alterations to the existing boundaries; and
+- (c) the minor alterations will maintain the effective representation of communities of interest affected by the changes to the boundaries of the allotments; and
+- (d) so far as is practicable, the proposed boundaries of the wards, communities, or subdivisions coincide with the boundaries of allotments; and
+- (e) so far as is practicable, ward boundaries coincide with community boundaries (if applicable).
+
+(3) Every meeting at which the territorial authority deliberates on the proposals contained in the resolution must be open to the public, except as provided by [Part 7](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123071) of the Local Government Official Information and Meetings Act 1987.
+
+(4) The territorial authority must refer the resolution to the Commission, together with the information concerning the communities of interest and population of the district or community, and the proposed wards, communities, or subdivisions, that is held by the territorial authority and is necessary for the purposes of subsection (6).
+
+(5) However, the territorial authority must not refer the resolution and information to the Commission after 15 January in the year of a triennial general election.
+
+(6) On receiving the reference, the Commission must—
+
+- (a) consider the resolution and information forwarded to it; and
+- (b) determine whether to uphold the proposed boundaries of the wards, communities, or subdivisions.
+
+(7) For the purposes of making its determination, the Commission may make any inquiries that it considers appropriate.
+
+(8) The Commission may determine to uphold the proposed boundaries only if it is satisfied of the matters specified in subsection (2).
+
+(9) The Commission must make its determination under subsection (6)(b) before 11 April in the year of the next triennial general election.
+
+(10) [Section 19S](#DLM93499) applies to the Commission's determination as if it were made under [section 19R(1)(b)](#DLM93497), and [section 19Y(3) to (6)](#DLM93912) apply with any necessary modifications.
+
+(11) A territorial authority must not use this section if the territorial authority—
+
+- (a) is required to make a resolution under [section 19H](#DLM93477) before the next triennial general election; or
+- (b) has, since the last triennial general election, made a resolution under [section 19H](#DLM93477); or
+- (c) has, since the last triennial general election, already made a resolution under this section that was upheld by the Commission under subsection (6)(b).
+
+<details><summary>Amendment history</summary>
+
+- Section 19JA: inserted, on 29 June 2013, by [section 8](../2013/40-local-electoral-amendment-act-2013.md#DLM4803521) of the Local Electoral Amendment Act 2013 (2013 No 40).
+
+</details>
+
+<a id="DLM5313926"></a>
+
+#### 19JB Minor alterations to boundaries by regional council
+
+(1) A regional council may, in accordance with this section, determine by resolution new proposed boundaries of constituencies of the region of the regional council.
+
+(2) The regional council must be satisfied that,—
+
+- (a) since the existing boundaries of the constituencies took effect as the basis for election at the last triennial general election, there have been changes at or near those boundaries to the boundaries of 1 or more allotments; and
+- (b) the proposed boundaries of the constituencies constitute only minor alterations to the existing boundaries; and
+- (c) the minor alterations will maintain the effective representation of communities of interest affected by the changes to the boundaries of the allotments; and
+- (d) so far as is practicable, the proposed boundaries of the constituencies coincide with the boundaries of allotments; and
+- (e) so far as is practicable, constituency boundaries coincide with the boundaries of 1 or more territorial authority districts or the boundaries of wards.
+
+(3) Every meeting at which the regional council deliberates on the proposals contained in the resolution must be open to the public, except as provided by [Part 7](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123071) of the Local Government Official Information and Meetings Act 1987.
+
+(4) The regional council must refer the resolution to the Commission, together with the information concerning the communities of interest and population of the region, and the proposed constituencies, that is held by the regional council and is necessary for the purposes of subsection (6).
+
+(5) However, the regional council must not refer the resolution and information to the Commission after 15 January in the year of a triennial general election.
+
+(6) On receiving the reference, the Commission must—
+
+- (a) consider the resolution and information forwarded to it; and
+- (b) determine whether to uphold the proposed boundaries of the constituencies.
+
+(7) For the purposes of making its determination, the Commission may make any inquiries that it considers appropriate.
+
+(8) The Commission may determine to uphold the proposed boundaries only if it is satisfied of the matters specified in subsection (2).
+
+(9) The Commission must make its determination under subsection (6)(b) before 11 April in the year of the next triennial general election.
+
+(10) [Section 19S](#DLM93499) applies to the Commission's determination as if it were made under [section 19R(1)(b)](#DLM93497), and [section 19Y(3) to (6)](#DLM93912) apply with any necessary modifications.
+
+(11) A regional council must not use this section if the regional council—
+
+- (a) is required to make a resolution under [section 19I](#DLM93479) before the next triennial general election; or
+- (b) has, since the last triennial general election, made a resolution under [section 19I](#DLM93479); or
+- (c) has, since the last triennial general election, already made a resolution under this section that was upheld by the Commission under subsection (6)(b).
+
+<details><summary>Amendment history</summary>
+
+- Section 19JB: inserted, on 29 June 2013, by [section 8](../2013/40-local-electoral-amendment-act-2013.md#DLM4803521) of the Local Electoral Amendment Act 2013 (2013 No 40).
+
+</details>
+
 <a id="DLM93483"></a>
 
 #### 19K Requirements for resolution
+
+(1AA) A resolution under [section 19H](#DLM93477), [19I](#DLM93479), or [19J](#DLM93481) that affects the next triennial general election of members of a territorial authority, regional council, or community board must be passed no earlier than 1 March of the year before the year of the election.
 
 (1) Every resolution specified in subsection (3) must include or be accompanied by a description of each proposed ward, constituency, community, or subdivision, and its proposed boundaries, so as to make each proposed ward, constituency, community, or subdivision readily identifiable to the public.
 
@@ -806,6 +920,7 @@ Every governing body of a regional council is to consist of not fewer than 6 mem
 <details><summary>Amendment history</summary>
 
 - Section 19K: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 19K(1AA): inserted, on 29 June 2013, by [section 9](../2013/40-local-electoral-amendment-act-2013.md#DLM4803524) of the Local Electoral Amendment Act 2013 (2013 No 40).
 
 </details>
 
@@ -819,7 +934,7 @@ If a territorial authority or regional council makes a resolution under [section
   - (i) the Commission; and
   - (ii) the Surveyor-General; and
   - (iii) the Government Statistician; and
-  - (iv) the Higher Salaries Commission or the Remuneration Authority.
+  - (iv) the Remuneration Authority; and
 - (b) in the case of a resolution made by a regional council, send a copy of that resolution to every territorial authority whose district or a part of whose district is within the region; and
 - (c) in the case of a resolution made by a territorial authority, send a copy of that resolution to any regional council for a region in which the district of the territorial authority or any part of that district is situated.
 
@@ -828,6 +943,7 @@ If a territorial authority or regional council makes a resolution under [section
 <details><summary>Amendment history</summary>
 
 - Section 19L: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 19L(a)(iv): replaced, on 29 June 2013, by [section 10](../2013/40-local-electoral-amendment-act-2013.md#DLM4803525) of the Local Electoral Amendment Act 2013 (2013 No 40).
 
 </details>
 
@@ -876,6 +992,8 @@ If a territorial authority or regional council makes a resolution under [section
 
 - (a) incorporate any amendments resolved under subsection (1)(a); and
 - (b) state both the reasons for the amendments and the reasons for any rejection of submissions; and
+- (ba) specify the communities of interest considered by the territorial authority (as required by [sections 19T](#DLM93901) and [19V](#DLM93905)) or regional council (as required by [sections 19U](#DLM93903) and 19V); and
+- (bb) specify the ratio of population to proposed members for each proposed ward, constituency, or subdivision, and the reasons for those proposals in terms of [section 19V(2)](#DLM93905) and, if applicable, section 19V(3); and
 - (c) specify the right of appeal conferred by [section 19O](#DLM93491), including the place and closing date for the receipt of appeals; and
 - (d) if the territorial authority or regional council has amended its proposals under subsection (1)(a), specify the right of objection conferred by [section 19P](#DLM93493), including the place and closing date for the receipt of objections.
 
@@ -885,7 +1003,7 @@ If a territorial authority or regional council makes a resolution under [section
   - (i) the Commission; and
   - (ii) the Surveyor-General; and
   - (iii) the Government Statistician; and
-  - (iv) the Higher Salaries Commission or the Remuneration Authority.
+  - (iv) the Remuneration Authority; and
 - (b) if that notice was given by a territorial authority, send a copy of that notice to any regional council for a region in which the district of the territorial authority or any part of that district is situated; and
 - (c) if that notice was given by a regional council, send a copy of that notice to every territorial authority whose district or a part of whose district is within the region.
 
@@ -894,6 +1012,9 @@ If a territorial authority or regional council makes a resolution under [section
 <details><summary>Amendment history</summary>
 
 - Section 19N: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 19N(2)(ba): inserted, on 29 June 2013, by [section 11(1)](../2013/40-local-electoral-amendment-act-2013.md#DLM4803526) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 19N(2)(bb): inserted, on 29 June 2013, by [section 11(1)](../2013/40-local-electoral-amendment-act-2013.md#DLM4803526) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 19N(3)(a)(iv): replaced, on 29 June 2013, by [section 11(2)](../2013/40-local-electoral-amendment-act-2013.md#DLM4803526) of the Local Electoral Amendment Act 2013 (2013 No 40).
 
 </details>
 
@@ -994,7 +1115,7 @@ If the territorial authority or regional council receives any appeal under [sect
 
 - (a) the Surveyor-General; and
 - (b) the Government Statistician; and
-- (c) the Higher Salaries Commission or the Remuneration Authority; and
+- (c) the Remuneration Authority; and
 - (d) the Secretary for Local Government.
 
 (3) Subject to [Part 2AA](../1974/66-local-government-act-1974.md#DLM416656) of the Local Government Act 1974 or [Schedule 5](../2002/84-local-government-act-2002.md#DLM175622) of the Local Government Act 2002, the determination of the Commission made under [section 19R(1)(b)](#DLM93497) is final and comes into force for the next triennial general election, and continues in effect until a subsequent determination under this Part comes into effect.
@@ -1004,6 +1125,7 @@ If the territorial authority or regional council receives any appeal under [sect
 <details><summary>Amendment history</summary>
 
 - Section 19S: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 19S(2)(c): amended, on 29 June 2013, by [section 12](../2013/40-local-electoral-amendment-act-2013.md#DLM4803527) of the Local Electoral Amendment Act 2013 (2013 No 40).
 
 </details>
 
@@ -1053,16 +1175,19 @@ In determining the matters specified in paragraphs (a) to (c) of [section 19I(1)
 
 (3) Despite subsection (2),—
 
-- (a) if the territorial authority or the Commission considers that the effective representation of communities of interest within island communities or isolated communities situated within the district of the territorial authority so requires, wards and subdivisions of a community may be defined and membership distributed between them in a way that does not comply with subsection (2):
+- (a) if the territorial authority or the Commission considers that 1 or more of the following apply, wards and subdivisions of a community may be defined and membership distributed between them in a way that does not comply with subsection (2):
+  - (i) non-compliance with subsection (2) is required for effective representation of communities of interest within island communities or isolated communities situated within the district of the territorial authority; or
+  - (ii) compliance with subsection (2) would limit effective representation of communities of interest by dividing a community of interest between wards or subdivisions; or
+  - (iii) compliance with subsection (2) would limit effective representation of communities of interest by uniting within a ward or subdivision 2 or more communities of interest with few commonalities of interest:
 - (b) if the regional council or the Commission considers that effective representation of communities of interest so requires, constituencies may be defined and membership distributed between them in a way that does not comply with subsection (2).
 
-(4) A regional council that decides under subsection (3)(b) not to comply with subsection (2) must refer that decision to the Commission together with the information specified in [section 19Q(a) to (e)](#DLM93495).
+(4) A territorial authority or regional council that decides under subsection (3) not to comply with subsection (2) must refer that decision to the Commission together with the information specified in [section 19Q(a) to (e)](#DLM93495).
 
-(5) A reference under subsection (4) must be treated as if it were an appeal against the decision of the regional council, for the purposes of [sections 19R](#DLM93497) (other than subsection (1)(b)), [19S](#DLM93499), and [19Y](#DLM93912), which apply with any necessary modifications.
+(5) A reference under subsection (4) must be treated as if it were an appeal against the decision of the territorial authority or regional council, for the purposes of [sections 19R](#DLM93497) (other than subsection (1)(b)), [19S](#DLM93499), and [19Y](#DLM93912), which apply with any necessary modifications.
 
 (6) On receiving a reference under subsection (4), the Commission must determine, under [section 19R(1)](#DLM93497), whether—
 
-- (a) to uphold the decision of the regional council; or
+- (a) to uphold the decision of the territorial authority or regional council; or
 - (b) to alter that decision.
 
 1974 No 66 [s 101L(3)](../1974/66-local-government-act-1974.md#DLM417802)
@@ -1071,6 +1196,11 @@ In determining the matters specified in paragraphs (a) to (c) of [section 19I(1)
 
 - Section 19V: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 19V(2): amended, on 7 July 2004, by [section 7](../2004/62-local-electoral-amendment-act-2004.md#DLM303173) of the Local Electoral Amendment Act 2004 (2004 No 62).
+- Section 19V(3)(a): replaced, on 29 June 2013, by [section 13(1)](../2013/40-local-electoral-amendment-act-2013.md#DLM4803528) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 19V(4): amended, on 29 June 2013, by [section 13(2)](../2013/40-local-electoral-amendment-act-2013.md#DLM4803528) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 19V(4): amended, on 29 June 2013, by [section 13(3)](../2013/40-local-electoral-amendment-act-2013.md#DLM4803528) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 19V(5): amended, on 29 June 2013, by [section 13(3)](../2013/40-local-electoral-amendment-act-2013.md#DLM4803528) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 19V(6)(a): amended, on 29 June 2013, by [section 13(3)](../2013/40-local-electoral-amendment-act-2013.md#DLM4803528) of the Local Electoral Amendment Act 2013 (2013 No 40).
 
 </details>
 
@@ -1124,7 +1254,7 @@ In determining the matters specified in paragraphs (a) to (i) of [section 19J(2)
   - (i) the Commission; and
   - (ii) the Surveyor-General; and
   - (iii) the Government Statistician; and
-  - (iv) the Higher Salaries Commission or the Remuneration Authority; and
+  - (iv) the Remuneration Authority; and
   - (v) the Secretary for Local Government; and
 - (b) if that notice was given by a territorial authority, send a copy of that notice to any regional council for a region in which the district of the territorial authority or a part of that district is situated; and
 - (c) if that notice was given by a regional council, send a copy of that notice to every territorial authority whose district or a part of whose district is within the region.
@@ -1151,6 +1281,7 @@ In determining the matters specified in paragraphs (a) to (i) of [section 19J(2)
 <details><summary>Amendment history</summary>
 
 - Section 19Y: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 19Y(2)(a)(iv): amended, on 29 June 2013, by [section 14](../2013/40-local-electoral-amendment-act-2013.md#DLM4803529) of the Local Electoral Amendment Act 2013 (2013 No 40).
 
 </details>
 
@@ -1185,7 +1316,7 @@ In determining the matters specified in paragraphs (a) to (i) of [section 19J(2)
 - (a) any election to fill an extraordinary vacancy in the membership of the body concerned that is held—
   - (i) between those elections; or
   - (ii) after the second of those elections but before the subsequent triennial general election:
-- (b) an election of the members of the body concerned under section 258I or 258M of the Local Government Act 2002 that is held—
+- (b) an election of the members of the body concerned under [section 258I](../2002/84-local-government-act-2002.md#DLM4925979) or [258M](../2002/84-local-government-act-2002.md#DLM4925985) of the Local Government Act 2002 that is held—
   - (i) between those elections; or
   - (ii) after the second of those elections but before the subsequent triennial general election.
 
@@ -1374,7 +1505,7 @@ In determining the matters specified in paragraphs (a) to (i) of [section 19J(2)
 
 - (a) in the case of a territorial authority, for the next 2 triennial general elections of the territorial authority, and any associated election; and
 - (b) in the case of a regional council, for the next 2 triennial general elections of the regional council, and any associated election; and
-- (c) for all subsequent triennial general elections, elections to fill extraordinary vacancies, and elections called under section 258I or 258M of the Local Government Act 2002, until a further resolution under [section 19Z](#DLM93915) takes effect or a further poll held under [section 19ZF](#DLM93934) takes effect, whichever occurs first.
+- (c) for all subsequent triennial general elections, elections to fill extraordinary vacancies, and elections called under [section 258I](../2002/84-local-government-act-2002.md#DLM4925979) or [258M](../2002/84-local-government-act-2002.md#DLM4925985) of the Local Government Act 2002, until a further resolution under [section 19Z](#DLM93915) takes effect or a further poll held under [section 19ZF](#DLM93934) takes effect, whichever occurs first.
 
 (3) Subsection (4) applies to a poll held at some other time.
 
@@ -1382,7 +1513,7 @@ In determining the matters specified in paragraphs (a) to (i) of [section 19J(2)
 
 - (a) in the case of a territorial authority, for the next but one triennial general election and the following triennial general election of the territorial authority, and any associated election; and
 - (b) in the case of a regional council, for the next but one triennial general election and the following triennial general election of the regional council, and any associated election; and
-- (c) for all subsequent triennial general elections, elections to fill extraordinary vacancies, and elections called under section 258I or 258M of the Local Government Act 2002, until a further resolution under [section 19Z](#DLM93915) takes effect or a further poll held under [section 19ZF](#DLM93934) takes effect, whichever occurs first.
+- (c) for all subsequent triennial general elections, elections to fill extraordinary vacancies, and elections called under [section 258I](../2002/84-local-government-act-2002.md#DLM4925979) or [258M](../2002/84-local-government-act-2002.md#DLM4925985) of the Local Government Act 2002, until a further resolution under [section 19Z](#DLM93915) takes effect or a further poll held under [section 19ZF](#DLM93934) takes effect, whichever occurs first.
 
 (5) This section is subject to [clauses 2(5)](#DLM95361) and [4(4)](#DLM95367) of Schedule 1A.
 
@@ -1421,9 +1552,9 @@ the provisions of this Part (other than those of [sections 19B](#DLM93465), [19G
 
 <a id="DLM93941"></a>
 
-#### 19ZI Guidelines in relation to reviews of representation
+#### 19ZI Guidelines in relation to reviews of representation or minor alterations to boundaries
 
-(1) The Commission must issue guidelines identifying factors and considerations for territorial authorities or regional councils to take into account in making determinations under any of the provisions of [sections 19H to 19J](#DLM93477) and [Schedule 1A](#DLM95358).
+(1) The Commission must issue guidelines identifying factors and considerations for territorial authorities or regional councils to take into account in making determinations under any of the provisions of [sections 19H to 19JB](#DLM93477) and [Schedule 1A](#DLM95358).
 
 (2) The Commission may, from time to time, amend or revoke any guidelines issued under subsection (1).
 
@@ -1446,6 +1577,8 @@ the provisions of this Part (other than those of [sections 19B](#DLM93465), [19G
 <details><summary>Amendment history</summary>
 
 - Section 19ZI: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 19ZI heading: amended, on 29 June 2013, by [section 15(1)](../2013/40-local-electoral-amendment-act-2013.md#DLM4803530) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 19ZI(1): amended, on 29 June 2013, by [section 15(2)](../2013/40-local-electoral-amendment-act-2013.md#DLM4803530) of the Local Electoral Amendment Act 2013 (2013 No 40).
 
 </details>
 
@@ -2293,14 +2426,13 @@ In the case of a poll, a notice under [section 52](#DLM94326) must also—
 - (ba) each of the persons who nominated the candidate are persons other than the candidate; and
 - (c) the persons who nominated the candidate are qualified to nominate the candidate; and
 - (d) the nomination complies with subsections (1) and (4); and
-- (e) the electoral officer—
-  - (i) receives the deposit prescribed for the applicable class of elections; and
-  - (ii) receives that deposit before 12 noon on nomination day.
+- (e) the electoral officer receives the deposit prescribed for the applicable class of elections; and
+- (f) the electoral officer receives the following together:
+  - (i) the nomination paper required by subsection (1):
+  - (ii) the consent and certification required by paragraph (a):
+  - (iii) the deposit required by paragraph (e).
 
-(3) The consent and certification required by subsection (2)(a)—
-
-- (a) need not be given at the time when the nomination paper is lodged but, if given separately from the nomination paper, must be given before the close of nominations; and
-- (b) may be given in a manner other than in writing that is approved by the electoral officer, if the person concerned is outside New Zealand.
+(3) The consent and certification required by subsection (2)(a) may be given in a manner other than in writing that is approved by the electoral officer, if the person nominated is outside New Zealand.
 
 (4) A nomination under subsection (1) must state—
 
@@ -2313,7 +2445,9 @@ In the case of a poll, a notice under [section 52](#DLM94326) must also—
 <details><summary>Amendment history</summary>
 
 - Section 55(2)(ba): inserted, on 25 December 2002, by [section 19(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM181485) of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 55(2)(e): substituted, on 25 December 2002, by [section 19(2)](../2002/85-local-electoral-amendment-act-2002.md#DLM181485) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 55(2)(e): replaced, on 29 June 2013, by [section 16(1)](../2013/40-local-electoral-amendment-act-2013.md#DLM4803531) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 55(2)(f): inserted, on 29 June 2013, by [section 16(1)](../2013/40-local-electoral-amendment-act-2013.md#DLM4803531) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 55(3): replaced, on 29 June 2013, by [section 16(2)](../2013/40-local-electoral-amendment-act-2013.md#DLM4803531) of the Local Electoral Amendment Act 2013 (2013 No 40).
 
 </details>
 
@@ -2427,11 +2561,12 @@ No person may, at the same time, be a candidate for election for more than 1 war
 (2) The deposit must be returned to the person who paid it or, as the case may require, to his or her personal representatives if—
 
 - (a) subsection (1) does not apply to the candidate or the candidate—
-  - (i) withdraws or retires; or
+  - (i) withdraws his or her nomination before the close of nominations; or
+  - (ia) has his or her nomination cancelled because of incapacitation (certified by a medical practitioner) after the close of nominations but before the close of voting; or
   - (ii) is elected without an election; or
   - (iii) dies before the close of voting; or
   - (iv) becomes incapable under this or any other Act of holding the office for which he or she was a candidate before the close of voting; and
-- (b) the candidate (other than a candidate who dies before the close of voting) complies with [section 109](#DLM94759) (which requires candidates to file a return of election expenses).
+- (b) the candidate (other than a candidate who dies before the close of voting) complies with [section 112A](#DLM5324009) (which requires candidates to file a return of electoral donations and expenses).
 
 (3) Subsection (2)(a) overrides subsection (1).
 
@@ -2440,6 +2575,9 @@ No person may, at the same time, be a candidate for election for more than 1 war
 <details><summary>Amendment history</summary>
 
 - Section 59(2): substituted, on 25 December 2002, by [section 23](../2002/85-local-electoral-amendment-act-2002.md#DLM181492) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 59(2)(a)(i): replaced, on 29 June 2013, by [section 17(1)](../2013/40-local-electoral-amendment-act-2013.md#DLM4803532) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 59(2)(a)(ia): inserted, on 29 June 2013, by [section 17(1)](../2013/40-local-electoral-amendment-act-2013.md#DLM4803532) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 59(2)(b): replaced, on 29 June 2013, by [section 17(2)](../2013/40-local-electoral-amendment-act-2013.md#DLM4803532) of the Local Electoral Amendment Act 2013 (2013 No 40).
 - Section 59(3): added, on 25 December 2002, by [section 23](../2002/85-local-electoral-amendment-act-2002.md#DLM181492) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
@@ -2471,10 +2609,14 @@ No person may, at the same time, be a candidate for election for more than 1 war
 - (a) if—
   - (i) in English or Māori or both, must not exceed 150 words in each of the languages used in the statement:
   - (ii) in a language other than English or Māori, must not exceed 150 words, or the equivalent, if the language uses symbols rather than words (including any translation of those words into another language provided by the candidate); and
-- (b) must be provided to the electoral officer before 12 noon on nomination day; and
+- (b) must be provided to the electoral officer, together with the nomination paper and other things referred to in [section 55(2)(f)](#DLM94331); and
 - (c) must be confined to information concerning the candidate (including any group or organisation with which the candidate claims under [section 55(4)](#DLM94331) to be affiliated, or his or her status as an independent candidate, and the candidate's contact details), and the candidate's policies and intentions if elected to office; and
+- (ca) must state whether or not the candidate's principal place of residence, being the address in respect of which the candidate is registered as a parliamentary elector, is in the local government area for which the candidate seeks election (for example, either “My principal place of residence is in the Lambton Ward” or “My principal place of residence is not in the Lambton Ward”); and
+- (cb) if the candidate is seeking election to any other positions in elections to which this Act applies (under [section 7](#DLM93438)), must specify each position and state that the candidate is seeking to be elected to the positions; and
 - (d) must comply with any prescribed requirements; and
 - (e) may include a recent photograph of the candidate alone.
+
+(2A) The information required by subsection (2)(ca) and (cb) does not count for the purposes of the word limit under subsection (2)(a).
 
 (3) If a candidate profile statement is submitted in Māori and English, the information contained in each language must be substantially consistent with the information contained in the other language.
 
@@ -2498,8 +2640,11 @@ No person may, at the same time, be a candidate for election for more than 1 war
 
 <details><summary>Amendment history</summary>
 
-- Section 61(2)(b): substituted, on 25 December 2002, by [section 24(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM181493) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 61(2)(b): replaced, on 29 June 2013, by [section 18(1)](../2013/40-local-electoral-amendment-act-2013.md#DLM4803533) of the Local Electoral Amendment Act 2013 (2013 No 40).
 - Section 61(2)(c): amended, on 25 December 2002, by [section 24(2)](../2002/85-local-electoral-amendment-act-2002.md#DLM181493) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 61(2)(ca): inserted, on 29 June 2013, by [section 18(2)](../2013/40-local-electoral-amendment-act-2013.md#DLM4803533) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 61(2)(cb): inserted, on 29 June 2013, by [section 18(2)](../2013/40-local-electoral-amendment-act-2013.md#DLM4803533) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 61(2A): inserted, on 29 June 2013, by [section 18(3)](../2013/40-local-electoral-amendment-act-2013.md#DLM4803533) of the Local Electoral Amendment Act 2013 (2013 No 40).
 - Section 61(4)(b): amended, on 25 December 2002, by [section 24(3)](../2002/85-local-electoral-amendment-act-2002.md#DLM181493) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 61(5): amended, on 25 December 2002, by [section 24(4)](../2002/85-local-electoral-amendment-act-2002.md#DLM181493) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
@@ -2548,7 +2693,7 @@ If, at the close of nominations for an election, the number of candidates is les
 - (b) state the day and time at which the voting period begins and ends; and
 - (c) state the electoral system to be used for the election or poll; and
 - (d) state the voting method or voting methods to be used for the election or poll; and
-- (da) state whether a resolution has been made under [section 79](#DLM94389) that voting documents are to be processed during the voting period; and
+- (da) *\[Repealed\]*
 - (e) contain any other information that is required or allowed to be included in the notice by regulations made under this Act.
 
 (3) In the case of an election, a notice under subsection (1) must also state the number of vacancies to be filled and the names and affiliations, if any, of the candidates.
@@ -2559,7 +2704,7 @@ If, at the close of nominations for an election, the number of candidates is les
 
 <details><summary>Amendment history</summary>
 
-- Section 65(2)(da): inserted, on 25 December 2002, by [section 25](../2002/85-local-electoral-amendment-act-2002.md#DLM181494) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 65(2)(da): repealed, on 29 June 2013, by [section 19](../2013/40-local-electoral-amendment-act-2013.md#DLM4803534) of the Local Electoral Amendment Act 2013 (2013 No 40).
 
 </details>
 
@@ -2613,18 +2758,70 @@ Any 10 or more electors who are in favour of or opposed to any one proposal at a
 
 </details>
 
-### Retirement of candidates, etc
+### Death, incapacity, or invalid or cancelled nominations of candidates
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 29 June 2013, by [section 20](../2013/40-local-electoral-amendment-act-2013.md#DLM4803535) of the Local Electoral Amendment Act 2013 (2013 No 40).
+
+</details>
 
 <a id="DLM94375"></a>
 
-#### 69 Candidate may retire after close of nominations
+#### 69 Application for cancellation of nomination if candidate incapacitated after close of nominations
 
-A candidate may retire by delivering to the electoral officer a notice in writing indicating that he or she wishes to retire,—
+(1) An application may be made for the cancellation of the nomination of a candidate if the candidate becomes incapacitated after the close of nominations but before the close of voting.
 
-- (a) if an election is required to be held, at any time after the close of nominations and before polling day; or
-- (b) if an election is not required to be held, at any time before a declaration has been made under [section 63](#DLM94362).
+(2) The application must be made to the electoral officer by—
 
-1976 No 144 s 21(1)
+- (a) the 2 electors who nominated the candidate; or
+- (b) if 1 or both electors are unavailable or unable to act for any reason, a person with authority to act on the candidate's behalf.
+
+(3) The application must be made on a form provided by the electoral officer, and must be witnessed by a Justice of the Peace or a solicitor.
+
+(4) The application must be accompanied by a certificate signed by a medical practitioner that certifies—
+
+- (a) as to the candidate's condition; and
+- (b) that, in the practitioner's opinion, the candidate is incapacitated.
+
+(5) The application must be submitted to the electoral officer—
+
+- (a) as soon as practicable after the candidate becomes incapacitated; and
+- (b) before the close of voting.
+
+(6) The application may be submitted by hand, post, fax, or electronic transmission.
+
+(7) In this section,—
+
+**incapacitated** means that a candidate, because he or she is suffering from a serious illness or has sustained a serious injury, would be unlikely to be capable of performing the functions and duties of office if elected to the office
+
+**medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine.
+
+<details><summary>Amendment history</summary>
+
+- Section 69: replaced, on 29 June 2013, by [section 21](../2013/40-local-electoral-amendment-act-2013.md#DLM4803537) of the Local Electoral Amendment Act 2013 (2013 No 40).
+
+</details>
+
+<a id="DLM5313996"></a>
+
+#### 69A How application for cancellation of nomination dealt with
+
+(1) On receiving an application under [section 69](#DLM94375), the electoral officer must promptly determine whether the candidate became incapacitated (as defined by section 69(7)) after the close of nominations but before the close of voting.
+
+(2) For the purposes of making the determination, the electoral officer may make any inquiries, and seek any assistance (including expert medical assistance), that the electoral officer considers necessary.
+
+(3) If, before the close of voting, the electoral officer determines that the candidate became incapacitated as described in subsection (1), the electoral officer must cancel the candidate's nomination.
+
+(4) If the electoral officer has not made a determination before the close of voting, the application is to be treated as having been declined.
+
+(5) As soon as practicable after making a determination, the electoral officer must inform the applicant of the determination.
+
+<details><summary>Amendment history</summary>
+
+- Section 69A: inserted, on 29 June 2013, by [section 21](../2013/40-local-electoral-amendment-act-2013.md#DLM4803537) of the Local Electoral Amendment Act 2013 (2013 No 40).
+
+</details>
 
 <a id="DLM94376"></a>
 
@@ -2651,33 +2848,40 @@ A candidate may retire by delivering to the electoral officer a notice in writin
 
 <a id="DLM94377"></a>
 
-#### 71 Retirement, death, incapacity, or invalid nomination of candidate
+#### 71 Death, incapacity, or invalid or cancelled nomination of candidate
 
 (1) This section and [section 72](#DLM94380) apply if—
 
-- (a) the electoral officer receives notice under [section 69](#DLM94375) of the retirement of a candidate in any election; or
+- (a) the electoral officer has cancelled under [section 69A](#DLM5313996) a candidate's nomination in any election; or
 - (b) the electoral officer becomes aware, after the close of nominations but before the close of voting, that a candidate in any election other than a mayoral election—
   - (i) has died; or
   - (ii) has become incapable under any Act of holding the office for which the candidate was nominated; or
   - (iii) was not validly nominated; or
   - (iv) was not qualified to be nominated as a candidate.
 
-(2) If it is practicable to do so before polling day, the electoral officer must give public notice of the retirement, death, incapacity, or the invalid nomination of the candidate.
+(2) If it is practicable to do so before polling day, the electoral officer must give public notice of the death, incapacity, or invalid or cancelled nomination of the candidate.
 
-(3) The electoral officer must take such steps as are practicable to ensure that electors do not vote for a candidate in ignorance of the retirement, death, incapacity, or invalid nomination of that candidate.
+(3) The electoral officer must take such steps as are practicable to ensure that electors do not vote for a candidate in ignorance of the death, incapacity, or invalid or cancelled nomination of that candidate.
 
-(4) Any failure by the electoral officer to ensure that an elector or electors do not vote for a candidate in ignorance of the retirement, death, incapacity, or invalid nomination of the candidate does not invalidate an election.
+(4) Any failure by the electoral officer to ensure that an elector or electors do not vote for a candidate in ignorance of the death, incapacity, or invalid or cancelled nomination of the candidate does not invalidate an election.
 
-(5) If the electoral system used at the election is First Past the Post, any vote cast for a retired, deceased, or incapacitated candidate, or for a candidate whose nomination is invalid, or for a candidate who is no longer available for election under [section 84](#DLM94700), is void.
+(5) If the electoral system used at the election is First Past the Post, any vote cast for a deceased or incapacitated candidate, or for a candidate whose nomination is invalid or cancelled, or for a candidate who is no longer available for election under [section 84](#DLM94700), is void.
 
-(6) If the electoral system used at the election is Single Transferable Voting, any preference recorded on a voting document for a retired, deceased, or incapacitated candidate, or for a candidate whose nomination is invalid, or for a candidate who is no longer available for election under [section 84](#DLM94700), must not be recorded at the count as a preference for that person, but must instead be treated in accordance with regulations made under this Act.
+(6) If the electoral system used at the election is Single Transferable Voting, any preference recorded on a voting document for a deceased or incapacitated candidate, or for a candidate whose nomination is invalid or cancelled, or for a candidate who is no longer available for election under [section 84](#DLM94700), must not be recorded at the count as a preference for that person, but must instead be treated in accordance with regulations made under this Act.
 
 1976 No 144 s 23(1), (2)
 
 <details><summary>Amendment history</summary>
 
+- Section 71 heading: replaced, on 29 June 2013, by [section 22(1)](../2013/40-local-electoral-amendment-act-2013.md#DLM4803544) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 71(1)(a): replaced, on 29 June 2013, by [section 22(2)](../2013/40-local-electoral-amendment-act-2013.md#DLM4803544) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 71(2): amended, on 29 June 2013, by [section 22(3)](../2013/40-local-electoral-amendment-act-2013.md#DLM4803544) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 71(3): amended, on 29 June 2013, by [section 22(4)](../2013/40-local-electoral-amendment-act-2013.md#DLM4803544) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 71(4): amended, on 29 June 2013, by [section 22(4)](../2013/40-local-electoral-amendment-act-2013.md#DLM4803544) of the Local Electoral Amendment Act 2013 (2013 No 40).
 - Section 71(5): substituted, on 25 December 2002, by [section 27](../2002/85-local-electoral-amendment-act-2002.md#DLM181496) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 71(5): amended, on 29 June 2013, by [section 22(5)](../2013/40-local-electoral-amendment-act-2013.md#DLM4803544) of the Local Electoral Amendment Act 2013 (2013 No 40).
 - Section 71(6): added, on 25 December 2002, by [section 27](../2002/85-local-electoral-amendment-act-2002.md#DLM181496) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 71(6): amended, on 29 June 2013, by [section 22(5)](../2013/40-local-electoral-amendment-act-2013.md#DLM4803544) of the Local Electoral Amendment Act 2013 (2013 No 40).
 
 </details>
 
@@ -2685,11 +2889,17 @@ A candidate may retire by delivering to the electoral officer a notice in writin
 
 #### 72 If election becomes unnecessary
 
-(1) If the retirement, death, incapacity, or invalid nomination of a candidate means that the election is unnecessary, the electoral officer must, as soon as practicable after the close of nominations, give public notice declaring all remaining candidates to be elected in the prescribed manner.
+(1) If the death, incapacity, or invalid or cancelled nomination of a candidate means that the election is unnecessary, the electoral officer must, as soon as practicable after the close of nominations, give public notice declaring all remaining candidates to be elected in the prescribed manner.
 
 (2) If subsection (1) applies, the votes in the election must not be counted, but all other provisions of this Act and regulations made under this Act relating to the secrecy of the vote and security of election records apply in respect of that election.
 
 1976 No 144 s 23(3)
+
+<details><summary>Amendment history</summary>
+
+- Section 72(1): amended, on 29 June 2013, by [section 23](../2013/40-local-electoral-amendment-act-2013.md#DLM4803545) of the Local Electoral Amendment Act 2013 (2013 No 40).
+
+</details>
 
 ### Adjourned elections or polls
 
@@ -2710,6 +2920,43 @@ A candidate may retire by delivering to the electoral officer a notice in writin
 (3) The electoral officer must give public notice of every adjournment under this section as soon as practicable, and may give any other notice that the electoral officer considers desirable.
 
 1976 No 144 s 48
+
+<a id="DLM5315315"></a>
+
+#### 73A Adjournment of electoral processes
+
+(1) The Governor-General may, by Order in Council made in accordance with this section, specify a later date for 1 or more of the following in respect of a triennial general election of members of 1 or more local authorities and community boards:
+
+- (a) the date by which, or dates during which, a certain qualification entitles an elector to be included on the electoral roll:
+- (b) the nomination day:
+- (c) the polling day:
+- (d) the date by which anything else may or must be done under this Act or regulations made under this Act.
+
+(2) The Order in Council must be made in the year in which the triennial general election is to be held.
+
+(3) A date specified by the Order in Council must be no more than 6 weeks after the date that would otherwise have applied.
+
+(4) A date may be specified by the Order in Council only if the order commences on or before the date that would otherwise have applied.
+
+(5) The Order in Council must be made on the recommendation of the Minister.
+
+(6) Before recommending the making of the Order in Council, the Minister—
+
+- (a) must be satisfied, on reasonable grounds, that the order is necessary to ensure that the adverse effects of an emergency (whether local or national) or of anything referred to in [section 73(1)(a) to (d)](#DLM94382) do not deny electors a reasonable opportunity to cast a valid vote, nominate a candidate, or accept nomination as a candidate in relation to the election; and
+- (b) must have consulted every local authority and electoral officer that will be affected.
+
+(7) Upon the commencement of an Order in Council made under this section,—
+
+- (a) a date specified in the order has effect in relation to the triennial general election of members of the 1 or more local authorities and community boards to which the order applies; and
+- (b) this Act and any regulations made under this Act apply to the election with any necessary modifications.
+
+(8) The electoral officer must, as soon as practicable, give public notice of every change of date made by the Order in Council, and may give any other notice that the electoral officer considers desirable.
+
+<details><summary>Amendment history</summary>
+
+- Section 73A: inserted, on 29 June 2013, by [section 24](../2013/40-local-electoral-amendment-act-2013.md#DLM4803546) of the Local Electoral Amendment Act 2013 (2013 No 40).
+
+</details>
 
 ### Voting, processing, and counting of votes
 
@@ -2750,12 +2997,20 @@ The electoral officer must take all reasonable steps to ensure that—
 - (c) the position or positions to be filled at the election; and
 - (d) the name under which each candidate is seeking election, and the name of any organisation or group with which the candidate claims to be affiliated or, if applicable, the status of the candidate as an independent candidate; and
 - (e) information that is necessary to distinguish any candidates that have the same or very similar names; and
-- (f) an illustration of how and where the voter indicates his or her choice or preferences, as the case may be.
+- (f) an illustration of how and where the voter indicates his or her choice or preferences, as the case may be; and
+- (g) a warning describing the offences that a person may commit under [sections 122(1)(a)](#DLM94786), [123(1)(c)](#DLM94787), and [124(b)](#DLM94788).
 
 (3) Voting documents for an election may contain any other information that the electoral officer considers appropriate to ensure that—
 
 - (a) all electors who are qualified to vote have a reasonable and equal opportunity to vote (including, without limitation, information in a language other than English); and
 - (b) the secrecy of the vote is maintained.
+
+<details><summary>Amendment history</summary>
+
+- Section 75(2)(f): amended, on 29 June 2013, by [section 25(1)](../2013/40-local-electoral-amendment-act-2013.md#DLM4803548) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 75(2)(g): inserted, on 29 June 2013, by [section 25(2)](../2013/40-local-electoral-amendment-act-2013.md#DLM4803548) of the Local Electoral Amendment Act 2013 (2013 No 40).
+
+</details>
 
 <a id="DLM94386"></a>
 
@@ -2775,12 +3030,20 @@ The electoral officer must take all reasonable steps to ensure that—
 - (a) information that is necessary to identify the elector on the electoral roll and the voting document issued to that elector; and
 - (b) the name of the local government area to which the poll relates; and
 - (c) a full statement of the proposal of the poll and whether or not the poll is a binding poll or a non-binding poll; and
-- (d) an illustration of how and where the voter indicates his or her choice or preferences, as the case may be.
+- (d) an illustration of how and where the voter indicates his or her choice or preferences, as the case may be; and
+- (e) a warning describing the offences that a person may commit under [sections 122(1)(a)](#DLM94786), [123(1)(c)](#DLM94787), and [124(b)](#DLM94788).
 
 (3) Voting documents for a poll may contain any other information that the electoral officer considers appropriate to ensure that—
 
 - (a) all electors who are qualified to vote have a reasonable and equal opportunity to vote (including, without limitation, information in a language other than English); and
 - (b) the secrecy of the vote is maintained.
+
+<details><summary>Amendment history</summary>
+
+- Section 76(2)(d): amended, on 29 June 2013, by [section 26(1)](../2013/40-local-electoral-amendment-act-2013.md#DLM4803549) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 76(2)(e): inserted, on 29 June 2013, by [section 26(2)](../2013/40-local-electoral-amendment-act-2013.md#DLM4803549) of the Local Electoral Amendment Act 2013 (2013 No 40).
+
+</details>
 
 <a id="DLM94387"></a>
 
@@ -2800,36 +3063,31 @@ A voting document may not be used at an election or poll unless it is consistent
 
 #### 79 Early processing of votes
 
-(1) A local authority may determine, by resolution, that the voting documents in respect of a triennial general election, or a poll or election conducted in conjunction with a triennial general election, are to be processed during the voting period.
-
-(2) A local authority may determine, by resolution, that the voting documents in respect of any election or poll (other than a triennial general election or a poll conducted in conjunction with a triennial general election) are to be processed during the voting period.
-
-(3) Subsection (2) does not limit subsection (1).
-
-(4) For the purposes of this section, **local authority** means—
-
-- (a) a territorial authority; and
-- (b) a local authority that undertakes the processing of votes for the election to which a resolution under subsection (1) or subsection (2) relates.
-
 <details><summary>Amendment history</summary>
 
-- Section 79: substituted, on 25 December 2002, by [section 28](../2002/85-local-electoral-amendment-act-2002.md#DLM181497) of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 79(1): amended, on 7 July 2004, by [section 11(1)](../2004/62-local-electoral-amendment-act-2004.md#DLM303177) of the Local Electoral Amendment Act 2004 (2004 No 62).
-- Section 79(4): added, on 7 July 2004, by [section 11(2)](../2004/62-local-electoral-amendment-act-2004.md#DLM303177) of the Local Electoral Amendment Act 2004 (2004 No 62).
+- Section 79: repealed, on 29 June 2013, by [section 27](../2013/40-local-electoral-amendment-act-2013.md#DLM4803550) of the Local Electoral Amendment Act 2013 (2013 No 40).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM94394"></a>
 
 #### 80 Processing before close of voting
 
-(1) If a local authority has made a determination under [section 79](#DLM94389), the electoral officer must ensure that voting documents received before the close of voting are processed in the prescribed manner.
+(1) The electoral officer may, at his or her discretion, process during the voting period and in the prescribed manner any voting documents received before the close of voting for any election or poll.
 
 (2) Subsection (1) does not require the electoral officer to ensure the taking of any particular step (whether prescribed or otherwise) in relation to the processing of a voting document during the voting period if the electoral officer decides, on reasonable grounds, that it is not efficient to take that step in relation to that voting document in that period.
 
 (3) Any step that, in relation to a voting document, is started but not completed at the close of voting must be completed after the close of voting in the prescribed manner.
 
 (4) If the processing of a voting document is not completed at the close of voting, the processing of the voting document must be completed after the close of voting.
+
+<details><summary>Amendment history</summary>
+
+- Section 80(1): replaced, on 29 June 2013, by [section 28](../2013/40-local-electoral-amendment-act-2013.md#DLM4803551) of the Local Electoral Amendment Act 2013 (2013 No 40).
+
+</details>
 
 <a id="DLM94395"></a>
 
@@ -3347,13 +3605,279 @@ The District Court Judge must determine whether,—
 
 <a id="DLM94742"></a>
 
-## Part 5 Electoral expenses
+## Part 5 Electoral donations and expenses
+
+<details><summary>Amendment history</summary>
+
+- Part 5 heading: replaced, on 29 June 2013, by [section 29](../2013/40-local-electoral-amendment-act-2013.md#DLM4803552) of the Local Electoral Amendment Act 2013 (2013 No 40).
+
+</details>
+
+<a id="DLM5315332"></a>
+
+### Subpart 1 Electoral donations
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1: inserted, on 29 June 2013, by [section 30](../2013/40-local-electoral-amendment-act-2013.md#DLM4803554) of the Local Electoral Amendment Act 2013 (2013 No 40).
+
+</details>
+
+<a id="DLM5315333"></a>
+
+#### 103A Interpretation
+
+In this subpart and [subpart 3](#DLM5324008), unless the context otherwise requires,—
+
+**anonymous**, in relation to an electoral donation, means a donation that is made in such a way that the candidate who receives the donation—
+
+- (a) does not know the identity of the donor; and
+- (b) could not, in the circumstances, reasonably be expected to know the identity of the donor
+
+**contribution** means any thing (being money or the equivalent of money or goods or services or a combination of those things) that makes up a donation or is included in a donation or has been used to wholly or partly fund a donation, and that—
+
+- (a) was given—
+  - (i) to the donor; or
+  - (ii) to a person who was required or expected to pass on all or any of its amount or value to the donor, whether directly or indirectly (for example, through 1 or more intermediaries, trustees, or nominees); and
+- (b) would have been a donation if it had been given directly to the candidate; and
+- (c) was given in the knowledge or expectation (whether by reference to a trust, an agreement, or an understanding) that it would be wholly or partly applied to make up, or to be included in, or to fund, a donation
+
+**contributor** means a person who makes a contribution and who immediately before making the contribution—
+
+- (a) beneficially holds any money, or the equivalent of money, or any goods that make up the contribution or are included in the contribution; or
+- (b) provides any services that make up the contribution or are included in the contribution or pays for those services out of money that the person beneficially holds
+
+**donation funded from contributions** means a donation that is made up of, includes, or is wholly or partly funded from 1 or more contributions
+
+**donor** means a person who makes an electoral donation
+
+**electoral donation** or **donation** means a donation (whether of money or of the equivalent of money or of goods or services or of a combination of those things) that is made to a candidate, or to any person on the candidate's behalf, for use in the candidate's campaign for election and—
+
+- (a) includes,—
+  - (i) where goods or services are provided to a candidate, or to any person on the candidate's behalf, under a contract or an arrangement at a value that is less than their reasonable market value, the latter being a value that exceeds $300, the amount of the difference between the former value and the reasonable market value of those goods or services; and
+  - (ii) where goods or services are provided by a candidate under a contract or an arrangement at a value that is more than their reasonable market value, the amount of the difference between that value and the reasonable market value of those goods or services; and
+- (b) excludes—
+  - (i) the labour of any person that is provided to a candidate free of charge by that person; and
+  - (ii) goods or services provided free of charge to a candidate, or to any person on the candidate's behalf, that have a reasonable market value of $300 or less
+
+**receive**, in relation to a donation, means to get a donation that has been given or sent by—
+
+- (a) the donor directly; or
+- (b) the donor indirectly, via a transmitter
+
+**transmitter** means a person to whom a donor gives or sends a donation for transmittal to a candidate.
+
+1993 No 87 [s 207](../1993/87-electoral-act-1993.md#DLM1867485)
+
+<details><summary>Amendment history</summary>
+
+- Section 103A: inserted, on 29 June 2013, by [section 30](../2013/40-local-electoral-amendment-act-2013.md#DLM4803554) of the Local Electoral Amendment Act 2013 (2013 No 40).
+
+</details>
+
+<a id="DLM5315351"></a>
+
+#### 103B Donations and contributions include GST
+
+All references to the amount or value of a donation or contribution are inclusive of any goods and services tax incurred by the donor or contributor in respect of the goods or services donated or contributed.
+
+1993 No 87 [s 207A](../1993/87-electoral-act-1993.md#DLM1868305)
+
+<details><summary>Amendment history</summary>
+
+- Section 103B: inserted, on 29 June 2013, by [section 30](../2013/40-local-electoral-amendment-act-2013.md#DLM4803554) of the Local Electoral Amendment Act 2013 (2013 No 40).
+
+</details>
+
+<a id="DLM5315352"></a>
+
+#### 103C Donations to be transmitted to candidate
+
+Every person, other than a candidate, to whom an electoral donation is given or sent must, within 10 working days after receiving the donation, transmit the donation to the candidate.
+
+1993 No 87 [s 207B(1)](../1993/87-electoral-act-1993.md#DLM1868306)
+
+<details><summary>Amendment history</summary>
+
+- Section 103C: inserted, on 29 June 2013, by [section 30](../2013/40-local-electoral-amendment-act-2013.md#DLM4803554) of the Local Electoral Amendment Act 2013 (2013 No 40).
+
+</details>
+
+<a id="DLM5315353"></a>
+
+#### 103D Contributors to be identified
+
+(1) This section applies to a donation (other than an anonymous donation) that is made up of, includes, or is wholly or partly funded from 1 or more contributions.
+
+(2) If this section applies to a donation, the donor must, at the time of making the donation, disclose—
+
+- (a) the fact that the donation is funded from contributions; and
+- (b) the following information about any contribution that, either on its own or when aggregated with other contributions made by the same contributor to the donation, exceeds $1,500 in sum or value:
+  - (i) the name of the contributor; and
+  - (ii) the address of the contributor; and
+  - (iii) the amount of the contribution or, in the case of aggregated contributions, the total amount of the aggregated contributions; and
+- (c) the total of all of the amounts disclosed under paragraph (b)(iii) in relation to the donation; and
+- (d) the total of all of the other contributions made in relation to the donation.
+
+(3) A candidate must give back to the donor the entire amount of the donation, or its entire value, if the candidate knows, or has reasonable grounds to believe, that the donor has failed to comply with subsection (2) in any respect.
+
+(4) For the purpose of [section 112A](#DLM5324009), any amount given back by a candidate under subsection (3) is taken not to have been received by the candidate.
+
+1993 No 87 [s 207C](../1993/87-electoral-act-1993.md#DLM1868307)
+
+<details><summary>Amendment history</summary>
+
+- Section 103D: inserted, on 29 June 2013, by [section 30](../2013/40-local-electoral-amendment-act-2013.md#DLM4803554) of the Local Electoral Amendment Act 2013 (2013 No 40).
+
+</details>
+
+<a id="DLM5315354"></a>
+
+#### 103E Offence relating to contravention of section 103D
+
+A donor who fails to comply with [section 103D](#DLM5315353) with the intention of concealing the identity of any or all of the contributors commits an offence and is liable on conviction to a fine not exceeding $5,000.
+
+1993 No 87 [s 207D](../1993/87-electoral-act-1993.md#DLM1868308)
+
+<details><summary>Amendment history</summary>
+
+- Section 103E: inserted, on 29 June 2013, by [section 30](../2013/40-local-electoral-amendment-act-2013.md#DLM4803554) of the Local Electoral Amendment Act 2013 (2013 No 40).
+
+</details>
+
+<a id="DLM5315355"></a>
+
+#### 103F Identity of donor to be disclosed by transmitter, if known
+
+(1) When a transmitter transmits a donation to a candidate on behalf of the donor, the transmitter must disclose to the candidate—
+
+- (a) the fact that the donation is transmitted on behalf of the donor; and
+- (b) the name and address of the donor; and
+- (c) whether [section 103D](#DLM5315353) applies to the donation and, if so, all information disclosed by the donor under subsection (2) of that section.
+
+(2) Where a transmitter does not disclose, or is unable to disclose, the information required by subsection (1), then the donation must be treated as an anonymous donation.
+
+1993 No 87 [s 207E](../1993/87-electoral-act-1993.md#DLM1868309)
+
+<details><summary>Amendment history</summary>
+
+- Section 103F: inserted, on 29 June 2013, by [section 30](../2013/40-local-electoral-amendment-act-2013.md#DLM4803554) of the Local Electoral Amendment Act 2013 (2013 No 40).
+
+</details>
+
+<a id="DLM5315356"></a>
+
+#### 103G Offence relating to contravention of section 103F
+
+A transmitter who fails to comply with [section 103F(1)](#DLM5315355) with the intention of concealing the identity of the donor or any or all of the contributors commits an offence and is liable on conviction to a fine not exceeding $5,000.
+
+1993 No 87 [s 207F](../1993/87-electoral-act-1993.md#DLM1868310)
+
+<details><summary>Amendment history</summary>
+
+- Section 103G: inserted, on 29 June 2013, by [section 30](../2013/40-local-electoral-amendment-act-2013.md#DLM4803554) of the Local Electoral Amendment Act 2013 (2013 No 40).
+
+</details>
+
+<a id="DLM5315357"></a>
+
+#### 103H Disclosure of identity of donor
+
+If any person involved in the administration of the affairs of a candidate in relation to his or her election campaign knows the identity of the donor of an anonymous donation exceeding $1,500, the person must disclose the identity of the donor to the candidate.
+
+1993 No 87 [s 207G(1)](../1993/87-electoral-act-1993.md#DLM1868311)
+
+<details><summary>Amendment history</summary>
+
+- Section 103H: inserted, on 29 June 2013, by [section 30](../2013/40-local-electoral-amendment-act-2013.md#DLM4803554) of the Local Electoral Amendment Act 2013 (2013 No 40).
+
+</details>
+
+<a id="DLM5315358"></a>
+
+#### 103I Offence relating to contravention of section 103H
+
+A person who fails to comply with [section 103H](#DLM5315357) with the intention of concealing the identity of the donor commits an offence and is liable on conviction to a fine not exceeding $5,000.
+
+1993 No 87 [s 207H](../1993/87-electoral-act-1993.md#DLM1868312)
+
+<details><summary>Amendment history</summary>
+
+- Section 103I: inserted, on 29 June 2013, by [section 30](../2013/40-local-electoral-amendment-act-2013.md#DLM4803554) of the Local Electoral Amendment Act 2013 (2013 No 40).
+
+</details>
+
+<a id="DLM5315359"></a>
+
+#### 103J Anonymous donation may not exceed $1,500
+
+(1) If an anonymous donation exceeding $1,500 is received by a candidate in relation to an election campaign, the candidate must, within 20 working days of receiving the donation, pay to the electoral officer responsible for the conduct of the election to which that campaign relates the amount of the donation, or its value, less $1,500.
+
+(2) If an anonymous donation exceeding $1,500 is received by a candidate who is seeking election to more than 1 office, the candidate must—
+
+- (a) designate 1 election campaign for election to 1 office for which the donation will be used; and
+- (b) within 20 working days of receiving the donation, pay to the electoral officer responsible for the conduct of the election to which that campaign relates the amount of the donation, or its value, less $1,500.
+
+(3) An electoral officer who receives an amount under subsection (1) or (2) must, within 20 working days of receiving that amount,—
+
+- (a) issue a receipt to the candidate; and
+- (b) pay the amount into the general fund of the local authority that appointed the electoral officer.
+
+1993 No 87 [s 207I(1)](../1993/87-electoral-act-1993.md#DLM1868313)
+
+<details><summary>Amendment history</summary>
+
+- Section 103J: inserted, on 29 June 2013, by [section 30](../2013/40-local-electoral-amendment-act-2013.md#DLM4803554) of the Local Electoral Amendment Act 2013 (2013 No 40).
+
+</details>
+
+<a id="DLM5315360"></a>
+
+#### 103K Offence relating to contravention of section 103J
+
+(1) A person who enters into an agreement, arrangement, or understanding with any other person that has the effect of circumventing section 103J(1) or (2) commits an offence and is liable on conviction to a fine not exceeding $5,000.
+
+(2) A candidate who contravenes [section 103J(1) or (2)](#DLM5315359) commits an offence and is liable on conviction to a fine not exceeding $5,000.
+
+1993 No 87 [s 207J](../1993/87-electoral-act-1993.md#DLM1868314)
+
+<details><summary>Amendment history</summary>
+
+- Section 103K: inserted, on 29 June 2013, by [section 30](../2013/40-local-electoral-amendment-act-2013.md#DLM4803554) of the Local Electoral Amendment Act 2013 (2013 No 40).
+
+</details>
+
+<a id="DLM5315361"></a>
+
+#### 103L Records of electoral donations
+
+(1) A candidate must keep proper records of all donations received by him or her.
+
+(2) A candidate who fails, without reasonable excuse, to comply with subsection (1) commits an offence and is liable on conviction to a fine not exceeding $5,000.
+
+1993 No 87 [s 207M](../1993/87-electoral-act-1993.md#DLM1868318)
+
+<details><summary>Amendment history</summary>
+
+- Section 103L: inserted, on 29 June 2013, by [section 30](../2013/40-local-electoral-amendment-act-2013.md#DLM4803554) of the Local Electoral Amendment Act 2013 (2013 No 40).
+
+</details>
+
+<a id="DLM5324017"></a>
+
+### Subpart 2 Electoral expenses
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2 heading: inserted, on 29 June 2013, by [section 30](../2013/40-local-electoral-amendment-act-2013.md#DLM4803554) of the Local Electoral Amendment Act 2013 (2013 No 40).
+
+</details>
 
 <a id="DLM94743"></a>
 
 #### 104 Interpretation
 
-In this Part,—
+In this subpart and subpart 3,—
 
 **applicable period before the close of polling day** means the period beginning 3 months before the close of polling day and ending with the close of polling day
 
@@ -3371,12 +3895,6 @@ In this Part,—
 - (d) that relates exclusively to the campaign for the election of the candidate; and
 - (e) that takes place within the applicable period before the close of polling day
 
-**electoral donation**, in relation to a candidate at an election,—
-
-- (a) means a donation (whether of money or the equivalent of money or of goods or services or of a combination of those things) of a sum or value of more than $1,000 (such amount being inclusive of any goods and services tax and of a series of donations made by or on behalf of any one person that aggregate more than $1,000) made to the candidate, or to any person on the candidate's behalf, for use by or on behalf of the candidate in the campaign for his or her election; and
-- (b) includes, if goods or services are provided to the candidate, or to any person on the candidate's behalf, under a contract at 90% or less of their reasonable market value, the amount of the difference between the contractual price of the goods or services and the reasonable market value of those goods or services; but
-- (c) does not include the labour of any person that is provided to the candidate free of charge by that person
-
 **electoral expenses**, in relation to a candidate at an election,—
 
 - (a) means expenses that are incurred by or on behalf of the candidate in respect of any electoral activity; and
@@ -3385,7 +3903,8 @@ In this Part,—
 - (d) includes the cost of any printing or postage in respect of any electoral activity, whether or not the expenses in respect of the printing or postage are incurred by or on behalf of the candidate; but
 - (e) does not include the expenses of operating a vehicle on which election advertising appears if that vehicle is used in good faith by the candidate as the candidate's personal means of transport; and
 - (f) does not include expenses incurred by the candidate in preparing a candidate profile statement; and
-- (g) does not include the labour of any person that is provided to the candidate free of charge by that person
+- (g) does not include the labour of any person that is provided to the candidate free of charge by that person; and
+- (h) does not include the cost of any framework (other than a commercial framework) that supports a hoarding on which an advertisement is displayed
 
 **population** means the population, as at the day that is 3 months before the close of polling day, of a local government area as specified in a certificate issued in respect of that area by the Government Statistician.
 
@@ -3393,6 +3912,10 @@ In this Part,—
 
 <details><summary>Amendment history</summary>
 
+- Section 104: amended, on 29 June 2013, by [section 31(1)](../2013/40-local-electoral-amendment-act-2013.md#DLM4803578) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 104 **electoral donation**: repealed, on 29 June 2013, by [section 31(2)](../2013/40-local-electoral-amendment-act-2013.md#DLM4803578) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 104 **electoral expenses** paragraph (g): amended, on 29 June 2013, by [section 31(3)](../2013/40-local-electoral-amendment-act-2013.md#DLM4803578) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 104 **electoral expenses** paragraph (h): inserted, on 29 June 2013, by [section 31(4)](../2013/40-local-electoral-amendment-act-2013.md#DLM4803578) of the Local Electoral Amendment Act 2013 (2013 No 40).
 - Section 104 **population**: amended, on 25 December 2002, by [section 34](../2002/85-local-electoral-amendment-act-2002.md#DLM181911) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
@@ -3405,7 +3928,15 @@ In this Part,—
 
 (2) All electoral expenses incurred by or on behalf of a candidate must be paid within 60 days after the day on which the successful candidates are declared to be elected.
 
+(3) A person who makes a payment in breach of this section commits an offence and is liable on conviction to a fine not exceeding $5,000.
+
 1993 No 87 [s 206](../1993/87-electoral-act-1993.md#DLM310096)
+
+<details><summary>Amendment history</summary>
+
+- Section 105(3): inserted, on 29 June 2013, by [section 32](../2013/40-local-electoral-amendment-act-2013.md#DLM4803580) of the Local Electoral Amendment Act 2013 (2013 No 40).
+
+</details>
 
 <a id="DLM94756"></a>
 
@@ -3445,38 +3976,25 @@ Every payment made in respect of any electoral expenses must, except when it is 
 
 #### 109 Return of electoral expenses
 
-(1) Within 55 days after the day on which the successful candidates at any election are declared to be elected, every candidate at the election must transmit to the electoral officer a return setting out—
+<details><summary>Amendment history</summary>
 
-- (a) the candidate's electoral expenses; and
-- (b) the name and address of each person who made an electoral donation to the candidate and the amount of each electoral donation; and
-- (c) if an electoral donation of money or of the equivalent of money is made to the candidate anonymously and the amount of that donation exceeds $1,000,—
-  - (i) the amount of that donation; and
-  - (ii) the fact that it has been received anonymously.
+- Section 109: repealed, on 29 June 2013, by [section 33](../2013/40-local-electoral-amendment-act-2013.md#DLM4803581) of the Local Electoral Amendment Act 2013 (2013 No 40).
 
-(2) Every return under subsection (1) must be in the form prescribed in [Schedule 2](#DLM95376) or to similar effect.
+</details>
 
-(3) If the candidate is outside New Zealand on the day on which the successful candidates are declared to be elected, the return must be transmitted by the candidate to the electoral officer within 21 days after the date of the candidate's return to New Zealand.
-
-(4) It is the duty of every electoral officer to ensure that this section is complied with.
-
-1993 No 87 [s 210(1)–(3)](../1993/87-electoral-act-1993.md#DLM310304)
+*\[Repealed\]*
 
 <a id="DLM94760"></a>
 
 #### 110 Return to be open for public inspection
 
-The electoral officer must keep every return under [section 109](#DLM94759) in the electoral officer's office, or at some other convenient place to be appointed by the chief executive of the local authority, for a period of 7 years after the date of the election to which it relates, and—
-
-- (a) during that period the return must be open to inspection by any person; and
-- (b) at the expiry of that period the electoral officer must ensure that the return is destroyed.
-
-1993 No 87 [s 211](../1993/87-electoral-act-1993.md#DLM310313)
-
 <details><summary>Amendment history</summary>
 
-- Section 110: amended, on 25 December 2002, by [section 35](../2002/85-local-electoral-amendment-act-2002.md#DLM181912) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 110: repealed, on 29 June 2013, by [section 33](../2013/40-local-electoral-amendment-act-2013.md#DLM4803581) of the Local Electoral Amendment Act 2013 (2013 No 40).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM94762"></a>
 
@@ -3532,6 +4050,173 @@ The electoral officer must keep every return under [section 109](#DLM94759) in t
 
 </details>
 
+<a id="DLM5324005"></a>
+
+#### 112AA Offence to pay electoral expenses in excess of relevant prescribed maximum
+
+(1) This section applies to any candidate or other person who directly or indirectly pays or knowingly aids or abets any person in paying for or on account of any electoral expenses any sum in excess of the relevant maximum amount prescribed by [section 111](#DLM94762).
+
+(2) The candidate or person commits an offence and is liable on conviction—
+
+- (a) to a term of imprisonment not exceeding 2 years, or a fine not exceeding $10,000, if he or she knew the payment was in excess of the relevant prescribed maximum amount; or
+- (b) to a fine not exceeding $5,000 in any other case, unless he or she proves that he or she took all reasonable steps to ensure that the electoral expenses did not exceed the relevant prescribed maximum amount.
+
+<details><summary>Amendment history</summary>
+
+- Section 112AA: inserted, on 29 June 2013, by [section 34](../2013/40-local-electoral-amendment-act-2013.md#DLM5066609) of the Local Electoral Amendment Act 2013 (2013 No 40).
+
+</details>
+
+<a id="DLM5324008"></a>
+
+### Subpart 3 Return of electoral donations and expenses
+
+<details><summary>Amendment history</summary>
+
+- Subpart 3: inserted, on 29 June 2013, by [section 35](../2013/40-local-electoral-amendment-act-2013.md#DLM4803582) of the Local Electoral Amendment Act 2013 (2013 No 40).
+
+</details>
+
+<a id="DLM5324009"></a>
+
+#### 112A Return of electoral donations and expenses
+
+(1) Within 55 days after the day on which the successful candidates at any election are declared to be elected, every candidate at the election must file a return of electoral donations and expenses.
+
+(2) However, in any case where a candidate is outside New Zealand on the day on which the successful candidates are declared to be elected (**election result day**), the return must be filed within 76 days after election result day.
+
+(3) The return of electoral donations and expenses must set out—
+
+- (a) the details specified in subsection (4) in respect of every electoral donation (other than a donation of the kind referred to in paragraph (c)) received by the candidate that, either on its own or when aggregated with all other donations made by or on behalf of the same donor for use in the same campaign, exceeds $1,500 in sum or value; and
+- (b) whether any donation is funded from contributions, and if so, and to the extent known or ascertainable from the information supplied under [section 103D](#DLM5315353), the details specified in subsection (5) in respect of every contribution that, either on its own or when aggregated with other contributions by the same contributor to the donation, exceeds $1,500 in sum or value; and
+- (c) the details specified in subsection (6) in respect of every anonymous electoral donation received by the candidate that exceeds $1,500; and
+- (d) details of the candidate's electoral expenses.
+
+(4) The details referred to in subsection (3)(a) are—
+
+- (a) the name of the donor; and
+- (b) the address of the donor; and
+- (c) the amount of the donation or, in the case of aggregated donations, the total amount of the donations; and
+- (d) the date the donation was received or, in the case of aggregated donations, the date that each donation was received.
+
+(5) The details referred to in subsection (3)(b) are—
+
+- (a) the name of the contributor; and
+- (b) the address of the contributor; and
+- (c) the amount of the contribution or, in the case of aggregated contributions, the total amount of the aggregated contributions.
+
+(6) The details referred to in subsection (3)(c) are—
+
+- (a) the date the donation was received; and
+- (b) the amount of the donation; and
+- (c) the amount paid to the electoral officer under [section 103J(1) or (2)](#DLM5315359) and the date that payment was made.
+
+(7) Every return filed under this section must be in the form prescribed in [Schedule 2](#DLM95376).
+
+(8) It is the duty of every electoral officer to ensure that this section is complied with.
+
+(9) In this section, **file** in relation to a return, means to send the return to the electoral officer responsible for the conduct of the election.
+
+1993 No 87 [s 209](../1993/87-electoral-act-1993.md#DLM1868338)
+
+<details><summary>Amendment history</summary>
+
+- Section 112A: inserted, on 29 June 2013, by [section 35](../2013/40-local-electoral-amendment-act-2013.md#DLM4803582) of the Local Electoral Amendment Act 2013 (2013 No 40).
+
+</details>
+
+<a id="DLM5324012"></a>
+
+#### 112B Nil return
+
+If a candidate considers that there is no relevant information to disclose under [section 112A](#DLM5324009), the candidate must file a nil return under that section.
+
+1993 No 87 [s 209A](../1993/87-electoral-act-1993.md#DLM1868339)
+
+<details><summary>Amendment history</summary>
+
+- Section 112B: inserted, on 29 June 2013, by [section 35](../2013/40-local-electoral-amendment-act-2013.md#DLM4803582) of the Local Electoral Amendment Act 2013 (2013 No 40).
+
+</details>
+
+<a id="DLM5324013"></a>
+
+#### 112C Failure to file return of electoral donations and expenses
+
+A candidate who fails, without reasonable excuse, to comply with [section 112A](#DLM5324009) commits an offence and is liable on conviction to—
+
+- (a) a fine not exceeding $1,000; and
+- (b) if he or she has been elected to office, a further fine not exceeding $400 for every day that he or she continues to hold office until the return is filed.
+
+<details><summary>Amendment history</summary>
+
+- Section 112C: inserted, on 29 June 2013, by [section 35](../2013/40-local-electoral-amendment-act-2013.md#DLM4803582) of the Local Electoral Amendment Act 2013 (2013 No 40).
+
+</details>
+
+<a id="DLM5324014"></a>
+
+#### 112D Filing a false return of electoral donations and expenses
+
+A candidate who files a return under [section 112A](#DLM5324009) that is false in any material particular commits an offence and is liable on conviction—
+
+- (a) to a term of imprisonment not exceeding 2 years, or a fine not exceeding $10,000, if he or she filed the return knowing it to be false in any material particular; or
+- (b) to a fine not exceeding $5,000 in any other case, unless the candidate proves that—
+  - (i) he or she had no intention to misstate or conceal the facts; and
+  - (ii) he or she took all reasonable steps in the circumstances to ensure the information in the return was accurate.
+
+<details><summary>Amendment history</summary>
+
+- Section 112D: inserted, on 29 June 2013, by [section 35](../2013/40-local-electoral-amendment-act-2013.md#DLM4803582) of the Local Electoral Amendment Act 2013 (2013 No 40).
+
+</details>
+
+<a id="DLM5324015"></a>
+
+#### 112E Obligation to retain records necessary to verify return
+
+(1) A candidate must take all reasonable steps to retain all records, documents, and accounts that are necessary to enable a return under [section 112A](#DLM5324009) to be verified.
+
+(2) The records, documents, and accounts must be retained until the expiry of the period within which a prosecution may be commenced under this Act in relation to the return or to any matter to which the return relates.
+
+(3) A candidate who fails, without reasonable excuse, to comply with subsection (1) commits an offence and is liable on conviction to a fine not exceeding $5,000.
+
+1993 No 87 [s 209C](../1993/87-electoral-act-1993.md#DLM1868341)
+
+<details><summary>Amendment history</summary>
+
+- Section 112E: inserted, on 29 June 2013, by [section 35](../2013/40-local-electoral-amendment-act-2013.md#DLM4803582) of the Local Electoral Amendment Act 2013 (2013 No 40).
+
+</details>
+
+<a id="DLM5324016"></a>
+
+#### 112F Return of electoral donations and expenses to be open for public inspection
+
+(1) The electoral officer must keep every return filed under [section 112A](#DLM5324009) in the electoral officer's office, or at some other convenient place to be appointed by the chief executive of the local authority, for a period of 7 years after the date of the election to which it relates (the **public inspection period**).
+
+(2) During the public inspection period the electoral officer must—
+
+- (a) publish, electronically or in any other manner the electoral officer considers appropriate, every return filed under [section 112A](#DLM5324009); and
+- (b) make available for public inspection a copy of every return filed under [section 112A](#DLM5324009); and
+- (c) provide to any person upon request a copy of 1 or more returns filed under [section 112A](#DLM5324009), subject to the payment of any charges that may be made under the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241).
+
+<details><summary>Amendment history</summary>
+
+- Section 112F: inserted, on 29 June 2013, by [section 35](../2013/40-local-electoral-amendment-act-2013.md#DLM4803582) of the Local Electoral Amendment Act 2013 (2013 No 40).
+
+</details>
+
+<a id="DLM5324018"></a>
+
+## Part 5A Electoral advertising
+
+<details><summary>Amendment history</summary>
+
+- Part 5A heading: inserted, on 29 June 2013, by [section 36](../2013/40-local-electoral-amendment-act-2013.md#DLM4803590) of the Local Electoral Amendment Act 2013 (2013 No 40).
+
+</details>
+
 <a id="DLM94765"></a>
 
 #### 113 Advertisements for candidates
@@ -3554,7 +4239,15 @@ The electoral officer must keep every return under [section 109](#DLM94759) in t
 
 (5) This section does not restrict the publication of any news or comments relating to an election in a newspaper or other periodical, or on the Internet, or in any other medium of electronic communication accessible by the public, or in a radio or television broadcast made by a broadcaster within the meaning of [section 2](../1989/25-broadcasting-act-1989.md#DLM155371) of the Broadcasting Act 1989.
 
+(6) A person who wilfully contravenes subsection (1) commits an offence and is liable on conviction to a fine not exceeding $1,000.
+
 1993 No 87 [s 221](../1993/87-electoral-act-1993.md#DLM310407)
+
+<details><summary>Amendment history</summary>
+
+- Section 113(6): inserted, on 29 June 2013, by [section 37](../2013/40-local-electoral-amendment-act-2013.md#DLM5066613) of the Local Electoral Amendment Act 2013 (2013 No 40).
+
+</details>
 
 <a id="DLM94766"></a>
 
@@ -3574,11 +4267,18 @@ The electoral officer must keep every return under [section 109](#DLM94759) in t
 
 #### 115 When members come into office
 
-(1) A candidate at a triennial general election who is declared to be elected before polling day comes into office on polling day.
+(1) Candidates at a triennial general election who are declared to be elected come into office on the day after the day on which the official result of the election is declared by public notice under [section 86](#DLM94704).
 
-(2) In any other case, a candidate at any election comes into office on the day after the day on which the candidate is declared to be elected.
+(2) *\[Repealed\]*
 
 (3) A person appointed to fill an extraordinary vacancy comes into office at the time of his or her appointment.
+
+<details><summary>Amendment history</summary>
+
+- Section 115(1): replaced, on 29 June 2013, by [section 38](../2013/40-local-electoral-amendment-act-2013.md#DLM4803592) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 115(2): repealed, on 29 June 2013, by [section 38](../2013/40-local-electoral-amendment-act-2013.md#DLM4803592) of the Local Electoral Amendment Act 2013 (2013 No 40).
+
+</details>
 
 <a id="DLM94770"></a>
 
@@ -3903,56 +4603,71 @@ Every electoral officer, deputy electoral officer, or other electoral official c
 
 ### Electoral expenses
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 29 June 2013, by [section 39](../2013/40-local-electoral-amendment-act-2013.md#DLM4803593) of the Local Electoral Amendment Act 2013 (2013 No 40).
+
+</details>
+
 <a id="DLM94797"></a>
 
 #### 132 Payments in breach of section 105
 
-(1) Every person commits an offence who makes a payment in contravention of [section 105](#DLM94755).
+<details><summary>Amendment history</summary>
 
-(2) Every person who commits an offence against subsection (1) is liable on summary conviction to a fine not exceeding $5,000.
+- Section 132: repealed, on 29 June 2013, by [section 39](../2013/40-local-electoral-amendment-act-2013.md#DLM4803593) of the Local Electoral Amendment Act 2013 (2013 No 40).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM94798"></a>
 
 #### 133 Failure to transmit return
 
-(1) Every candidate commits an offence who fails to transmit a return of electoral expenses in the prescribed form to the electoral officer within the prescribed period.
+<details><summary>Amendment history</summary>
 
-(2) Every person who commits an offence against subsection (1) is liable on summary conviction to a fine not exceeding $1,000 and, if he or she has been elected, to a further fine not exceeding $400 for every day on which he or she continues to act until the return is transmitted.
+- Section 133: repealed, on 29 June 2013, by [section 40](../2013/40-local-electoral-amendment-act-2013.md#DLM4803594) of the Local Electoral Amendment Act 2013 (2013 No 40).
 
-1993 No 87 [s 210(4)](../1993/87-electoral-act-1993.md#DLM310304)
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM94799"></a>
 
 #### 134 False return
 
-(1) Every candidate commits an offence who transmits a return of electoral expenses knowing that it is false in any material particular, and is liable on conviction on indictment to imprisonment for a term not exceeding 2 years or to a fine not exceeding $10,000.
+<details><summary>Amendment history</summary>
 
-(2) Every candidate commits an offence and is liable on summary conviction to a fine not exceeding $5,000 who transmits a return of electoral expenses that is false in any material particular unless the candidate proves—
+- Section 134: repealed, on 29 June 2013, by [section 40](../2013/40-local-electoral-amendment-act-2013.md#DLM4803594) of the Local Electoral Amendment Act 2013 (2013 No 40).
 
-- (a) that he or she had no intention to mis-state or conceal the facts; and
-- (b) that he or she took all reasonable steps to ensure that the information was accurate.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM95300"></a>
 
 #### 135 Unauthorised advertisements
 
-(1) Every person commits an offence who wilfully contravenes [section 113(1)](#DLM94765).
-
-(2) Every person who commits an offence against subsection (1) is liable on summary conviction to a fine not exceeding $1,000.
-
 <details><summary>Amendment history</summary>
 
-- Section 135: substituted, on 25 December 2002, by [section 42(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM181920) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 135: repealed, on 29 June 2013, by [section 40](../2013/40-local-electoral-amendment-act-2013.md#DLM4803594) of the Local Electoral Amendment Act 2013 (2013 No 40).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM95303"></a>
 
 #### 136 Excessive expenditure
 
-(1) Every candidate or other person commits an offence who directly or indirectly pays or knowingly aids or abets any person in paying for or on account of any electoral expenses any sum in excess of the prescribed maximum amount, knowing that the payment is in excess of the prescribed maximum amount, and is liable on conviction on indictment to imprisonment for a term not exceeding 2 years or to a fine not exceeding $10,000.
+<details><summary>Amendment history</summary>
 
-(2) Every candidate or other person commits an offence who directly or indirectly pays or knowingly aids or abets any person in paying for or on account of any electoral expenses any sum in excess of the prescribed maximum amount and is liable on summary conviction to a fine not exceeding $5,000, unless the candidate or other person proves that he or she took all reasonable steps to ensure that the electoral expenses did not exceed the prescribed maximum amount.
+- Section 136: repealed, on 29 June 2013, by [section 40](../2013/40-local-electoral-amendment-act-2013.md#DLM4803594) of the Local Electoral Amendment Act 2013 (2013 No 40).
+
+</details>
+
+*\[Repealed\]*
 
 ### General provisions
 
@@ -3968,20 +4683,42 @@ In any proceedings for an offence in relation to any voting documents or other o
 
 #### 138 Duty to take action in respect of offences
 
-(1) If the electoral officer at any election or poll—
+(1) Subsection (2) applies if an electoral officer—
 
-- (a) receives a written complaint that an offence under this Part has been committed; or
-- (b) believes for any other reason that an offence under this Part may have been committed,—
+- (a) receives a written complaint that an offence has been committed under—
+  - (i) [Part 5](#DLM94742); or
+  - (ii) this Part; or
+- (b) believes for any other reason that an offence has been committed under either of the Parts specified in paragraph (a).
 
-the electoral officer must report that matter to the Police together with the results of any enquiries made by the electoral officer that he or she considers appropriate.
+(2) If this subsection applies, the electoral officer must—
 
-(2) Subsection (1) does not prevent any person from reporting an alleged offence to the Police.
+- (a) report the complaint or belief to the Police; and
+- (b) provide the Police with the details of any inquiries that he or she considers may be relevant.
 
-(3) Despite subsection (1), an electoral officer is not required to report the failure by a candidate at an election to file the return required by [section 109(1)](#DLM94759) within the period prescribed in section 109, if the candidate files that return promptly after being required by the electoral officer to file the return.
+(3) Subsection (2) does not prevent any person from reporting an alleged offence to the Police.
+
+(4) Despite subsection (2), an electoral officer is not required to report the failure by a candidate to file a return under [section 112A](#DLM5324009) if the candidate files the return promptly after being required to do so by the electoral officer.
 
 <details><summary>Amendment history</summary>
 
-- Section 138(3): added, on 25 December 2002, by [section 43](../2002/85-local-electoral-amendment-act-2002.md#DLM181922) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 138: replaced, on 29 June 2013, by [section 41](../2013/40-local-electoral-amendment-act-2013.md#DLM4803595) of the Local Electoral Amendment Act 2013 (2013 No 40).
+
+</details>
+
+<a id="DLM5330036"></a>
+
+#### 138AA Time limit for prosecutions
+
+(1) A prosecution under [section 112C](#DLM5324013) must be commenced within 6 months of the date on which the return was required to be filed.
+
+(2) A prosecution under [section 103K](#DLM5315360) or [112D](#DLM5324014) must be commenced—
+
+- (a) within 6 months of the date on which the prosecutor is satisfied that there is sufficient evidence to warrant the commencement of the proceedings; but
+- (b) not later than 3 years after the offence was committed.
+
+<details><summary>Amendment history</summary>
+
+- Section 138AA: inserted, on 29 June 2013, by [section 41](../2013/40-local-electoral-amendment-act-2013.md#DLM4803595) of the Local Electoral Amendment Act 2013 (2013 No 40).
 
 </details>
 
@@ -4310,7 +5047,7 @@ For the purposes of the triennial general election and any poll to be held on 13
 
 ## Schedule 1 New Zealand method of counting single transferable votes
 
-s 5
+[s 5](#DLM93310)
 
 <details><summary>Amendment history</summary>
 
@@ -4341,7 +5078,7 @@ s 5
 - (a) the proposed number of members of the territorial authority (other than the mayor); and
 - (b) whether—
   - (i) all of the proposed members of the territorial authority (other than the mayor) are to be separately elected by the electors of 1 or more Māori wards and the electors of 1 or more general wards; or
-  - (ii) some of the proposed members of the territorial authority (other than the mayor) are to be elected by the electors of the district as a whole and some to be elected separately by the electors of 1 or more Māori wards and 1 or more general wards, and, if so, what number of members are to be elected by electors of the district as a whole, and what number are to be elected separately.
+  - (ii) some of the proposed members of the territorial authority (other than the mayor) are to be elected by the electors of the district as a whole and some to be elected separately by the electors of 1 or more Māori wards and 1 or more general wards, and, if so, what number of members are to be elected by electors of the district as a whole, and what number are to be elected separately; and
 - (c) the proposed number of members of the territorial authority to be elected by the electors of 1 or more Māori wards; and
 - (d) the proposed number of members of the territorial authority to be elected by electors of 1 or more general wards; and
 - (e) the proposed name and the proposed boundaries of each ward; and
@@ -4351,6 +5088,12 @@ s 5
 (3) This clause does not limit [section 19B(1)](#DLM93465).
 
 2001 No 1 (L) [s 5](../../local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md#DLM85390)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A clause 1(2)(b)(ii): amended, on 29 June 2013, by [section 42](../2013/40-local-electoral-amendment-act-2013.md#DLM4803597) of the Local Electoral Amendment Act 2013 (2013 No 40).
+
+</details>
 
 <a id="DLM95361"></a>
 
@@ -4490,25 +5233,62 @@ In determining the number of wards and the boundaries of Māori wards, and the n
 
 <a id="DLM95376"></a>
 
-## Schedule 2 Return of electoral expenses and electoral donations
+## Schedule 2 Return of electoral donations and expenses
 
-[s 109](#DLM94759)
+[s 112A](#DLM5324009)
 
-Under [section 109](#DLM94759) of the Local Electoral Act 2001
+<details><summary>Amendment history</summary>
 
-I, AB, a candidate at the election held on the \_\_\_\_  day of \_\_\_\_  20 \_\_\_\_ , make the following return of all electoral expenses incurred by me or on my behalf at the election and of all electoral donations made to me or to any person on my behalf.
+- Schedule 2: replaced, on 29 June 2013, by [section 43](../2013/40-local-electoral-amendment-act-2013.md#DLM4803598) of the Local Electoral Amendment Act 2013 (2013 No 40).
 
-###### **Electoral expenses**
+</details>
 
-\[*Here set out separately the name and description of every person or body of persons to whom or which any sum was paid, and the reason for which it was paid. Sums paid for radio broadcasting, television broadcasting, newspaper advertising, posters, pamphlets, etc, must be set out separately and under separate headings.*\]
+[Section 112A](#DLM5324009), Local Electoral Act 2001
 
-###### **Electoral donations**
+I, \[*name*\], was a candidate for the following elections held on \[*date*\]:
 
-\[*Here set out the name and description of every person or body of persons from whom or which any donation (whether of money or of the equivalent of money or of goods or services or of a combination of those things) of a sum or value of more than $1,000 (such amount being inclusive of any goods and services tax and of a series of donations made by or on behalf of any one person that aggregate more than $1,000 (inclusive of any goods and services tax)) was received by the candidate or by any other person on the candidate's behalf for use by or on behalf of the candidate in the campaign for his or her election. The amount of each donation received is to be set out separately. If a donation of a sum of more than $1,000 was received from an anonymous person, the amount of the donation must be stated and the fact that the person who made the donation is anonymous must also be stated.*\]
+\[*List all elections at which the candidate stood for election on the above date.*\]
 
-Dated at \_\_\_\_  this \_\_\_\_  day of \_\_\_\_  20 \_\_\_\_ .
+###### Part A **Return of electoral donations**
 
-AB
+I make the following return of all electoral donations received by me that exceed $1,500:
+
+\[*Set out the following details in respect of every electoral donation received (other than an anonymous electoral donation) that, either on its own or when aggregated with all other donations made by or on behalf of the same donor for use in the same campaign, exceeds $1,500 in sum or value:*
+
+- *the name of the donor:*
+- *the address of the donor:*
+- *the amount of the donation or, in the case of aggregated donations, the total amount of the donations:*
+- *the date the donation was received or, in the case of aggregated donations, the date that each donation was received.*
+
+*Set out the following details in respect of every anonymous electoral donation received that exceeds $1,500:*
+
+- *the date the donation was received:*
+- *the amount of the donation:*
+- *the specific election campaign to which the donation was designated:*
+- *the amount paid to the electoral officer and the date the payment was made.*
+
+*In the case of any electoral donation funded from contributions, set out the following details in respect of each contribution that, either on its own or when aggregated with other contributions made by the same contributor to the donation, exceeds $1,500 in sum or value:*
+
+- *the name of the contributor:*
+- *the address of the contributor:*
+- *the total amount of the contributor's contributions made in relation to the donation.*\]
+
+###### Part B **Return of electoral expenses**
+
+I make the following return of all electoral expenses incurred by me:
+
+\[*Set out the following details in respect of every electoral expense incurred by or on behalf of the candidate at the election in respect of any electoral activity:*
+
+- *the name and description of every person or body of persons to whom any sum was paid:*
+- *the reason that sum was paid.*
+
+*Sums paid for radio broadcasting, television broadcasting, newspaper advertising, posters, pamphlets, etc, must be set out separately and under separate headings.*\]
+
+Signed:
+
+Date:
+
+Place:
 
 <a id="DLM95378"></a>
 
@@ -4686,21 +5466,15 @@ AB
 
 see section 2
 
-<a id="DLM2615909"></a>
-
 #### 1 Title
 
 (1) This Act is the [Local Electoral Amendment Act 2002](../2002/85-local-electoral-amendment-act-2002.md#DLM179983).
 
 (2) In this Act, the Local Electoral Act 2001 is called “the principal Act”.
 
-<a id="DLM2615912"></a>
-
 #### 2 Commencement
 
 This Act comes into force on the day after the date on which this Act receives the Royal assent.
-
-<a id="DLM2615921"></a>
 
 #### 50 Declaration of Single Transferable Voting to be electoral system
 
@@ -4716,8 +5490,6 @@ This Act comes into force on the day after the date on which this Act receives t
 - (a) Meek's method of counting votes; or
 - (b) on and after the commencement of this section, the New Zealand method of counting single transferable votes.
 
-<a id="DLM2615924"></a>
-
 #### 54 Transitional provision relating to polls on electoral systems
 
 (1) Any valid demand under section 29(1) of the principal Act (as it read before the commencement of this section) in respect of which no poll has been held before the commencement of this section must be treated, on and after the commencement of this section, as if it had been made under section 29(1) of the principal Act (as amended by section 11 of this Act).
@@ -4728,17 +5500,59 @@ This Act comes into force on the day after the date on which this Act receives t
 
 (4) On and after the commencement of this section, any poll held under section 33 of the principal Act (as it read before the commencement of this section) takes effect as if it had been held under section 33 of the principal Act (as amended by section 15 of this Act).
 
-<a id="DLM2615925"></a>
-
 #### 55 Certain determinations to remain in effect
 
 A determination that, immediately before the commencement of this section, was in effect under section 101K or section 101M of the Local Government Act 1974 continues in effect on and after the commencement of this section until a determination made under Part 1A of the principal Act replacing that determination comes into effect.
+
+**Local Electoral Amendment Act 2013**
+
+2013-06-28
+
+see section 2
+
+#### 1 Title
+
+This Act is the [Local Electoral Amendment Act 2013](../2013/40-local-electoral-amendment-act-2013.md#DLM4803501).
+
+#### 2 Commencement
+
+This Act comes into force on the day after the date on which it receives the Royal assent.
+
+## Part 1 Amendments to principal Act
+
+#### 3 Principal Act
+
+This Part amends the Local Electoral Act 2001 (the **principal Act**).
+
+#### 44 Transitional provision for representation review processes
+
+(1) This section applies if a resolution under section 19H, 19I, 19J, or 19N of the principal Act, or a determination under section 19R of the principal Act, would affect the 2013 triennial general election of members of a territorial authority, regional council, or community board.
+
+(2) The principal Act applies in relation to the resolution or determination as if section 19V had not been amended by this Part.
+
+#### 45 Transitional provision for donations received before commencement of Act
+
+For the purposes of the next triennial general election held after the commencement of this Act,—
+
+- (a) the following provisions of the principal Act do not apply to anonymous donations received before the commencement of this Act:
+  - (i) paragraph (b) of the definition of **anonymous** in section 103A; and
+  - (ii) sections 103C to 103K; and
+  - (iii) section 112A(6)(a) and (c); and
+- (b) the following sections of the principal Act do not apply to donations received by a candidate before the commencement of this Act:
+  - (i) section 103B, to the extent it relates to contributions; and
+  - (ii) section 103D; and
+  - (iii) section 103F(1)(c); and
+  - (iv) section 103G, to the extent it relates to contributors; and
+  - (v) section 103L; and
+  - (vi) section 112A(3)(b), (4)(d), and (5); and
+  - (vii) section 112E; and
+- (c) the definition of **candidate** in section 5(1) of the principal Act does not include any person who has, before the commencement of this Act, declared his or her intention of becoming a candidate.
 
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Local Electoral Act 2001. The reprint incorporates all the amendments to the Act as at 5 December 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Electoral Act 2001. The reprint incorporates all the amendments to the Act as at 29 June 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -4750,7 +5564,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -4778,6 +5592,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Local Electoral Amendment Act 2013](../2013/40-local-electoral-amendment-act-2013.md#DLM4803501) (2013 No 40)
 
 Local Government Act 2002 Amendment Act 2012 (2012 No 93): [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305)
 
