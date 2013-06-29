@@ -10,9 +10,9 @@ gazetted: "2000-08-24"
 
 # Land Transport (Approved Laboratory and Analyst in Charge) Notice 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/163-land-transport-approved-laboratory-and-analyst-in-charge-notice-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/163-land-transport-approved-laboratory-and-analyst-in-charge-notice-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/163-land-transport-approved-laboratory-and-analyst-in-charge-notice-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/163/en/2000-08-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/163-land-transport-approved-laboratory-and-analyst-in-charge-notice-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/163-land-transport-approved-laboratory-and-analyst-in-charge-notice-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/163-land-transport-approved-laboratory-and-analyst-in-charge-notice-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/163/en/2013-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 August 2000
+**Version as at:** 29 June 2013
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -58,7 +58,13 @@ The laboratory of the Institute of Environmental Science and Research Limited si
 
 #### 6 Analyst in charge
 
-Peter Douglas Wilson, MSc, is designated as the analyst in charge of the approved laboratory referred to in [clause 4](#DLM6935).
+Stephen John Cordiner, PhD, is designated as the analyst in charge of the approved laboratory referred to in [clause 4](#DLM6935).
+
+<details><summary>Amendment history</summary>
+
+- Clause 6: amended, on 29 June 2013, by [clause 4](../2013/234-land-transport-approved-laboratory-and-analyst-in-charge-amendment-notice-2013.md#DLM5213613) of the Land Transport (Approved Laboratory and Analyst in Charge) Amendment Notice 2013 (SR 2013/234).
+
+</details>
 
 <a id="DLM6938"></a>
 
@@ -97,22 +103,6 @@ Dated at Wellington this 16th day of August 2000.
 
 Pete Hodgson,<br>Minister of Research, Science and Technology.
 
-<a id="DLM6942"></a>
-
-## Explanatory Note
-
-*This note is not part of the notice, but is intended to indicate its general effect.*
-
-This notice, which comes into force on 20 October 2000,—
-
-- approves for the purposes of analysing blood specimens taken for the purposes of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612), and supplying blood specimen collecting kits, the laboratory of the Institute of Environmental Science and Research Limited at Kenepuru Drive, Porirua; and
-- designates an analyst in charge of that laboratory; and
-- withdraws the approvals for those purposes of the laboratory of the Institute of Environmental Science and Research Limited at Gracefield Road, Lower Hutt.
-
-The activities of the Lower Hutt laboratory are being relocated to the Porirua laboratory.
-
-The Porirua laboratory and its analyst in charge are already approved and designated under an earlier notice; and this notice also revokes the earlier notice and its amendments.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 24 August 2000.
@@ -121,9 +111,9 @@ Date of notification in *Gazette*: 24 August 2000.
 
 ### 1 General
 
-This is a reprint of the Land Transport (Approved Laboratory and Analyst in Charge) Notice 2000. The reprint incorporates all the amendments to the notice as at 25 August 2000, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport (Approved Laboratory and Analyst in Charge) Notice 2000. The reprint incorporates all the amendments to the notice as at 29 June 2013, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -133,7 +123,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -161,3 +151,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Land Transport (Approved Laboratory and Analyst in Charge) Amendment Notice 2013](../2013/234-land-transport-approved-laboratory-and-analyst-in-charge-amendment-notice-2013.md#DLM5213606) (SR 2013/234)
