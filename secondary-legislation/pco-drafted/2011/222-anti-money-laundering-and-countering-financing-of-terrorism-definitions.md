@@ -10,7 +10,9 @@ gazetted: "2011-06-30"
 
 # Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/222/en/2011-06-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/222/en/2013-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 30 June 2013
 
 Anand Satyanand, Governor-General
 
@@ -19,6 +21,12 @@ Anand Satyanand, Governor-General
 At Wellington this 27th day of June 2011
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These regulations are administered by the Ministry of Justice.
 
 Pursuant to [sections 5](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727), [153](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141061), and [154](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141062) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009, His Excellency the Governor-General makes the following regulations, acting—
 
@@ -72,7 +80,33 @@ In these regulations, unless the context otherwise requires,—
 
 #### 5 Prescribed threshold
 
-For the purposes of paragraph (b) of the definition of beneficial owner in [section 5](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Act, the prescribed threshold is 25%.
+For the purposes of paragraph (b) of the definition of beneficial owner in [section 5](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Act, the prescribed threshold is more than 25%.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5: amended, on 30 June 2013, by [regulation 4](../2013/230-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM5211322) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2013 (SR 2013/230).
+
+</details>
+
+### Applicable threshold value for wire transfer
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 June 2013, by [regulation 5](../2013/230-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM5211324) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2013 (SR 2013/230).
+
+</details>
+
+<a id="DLM5313086"></a>
+
+#### 5A Applicable threshold value for wire transfer is $1, 000
+
+For the purposes of [section 27(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140866) of the Act, the applicable threshold value of a wire transfer is $1,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5A: inserted, on 30 June 2013, by [regulation 5](../2013/230-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM5211324) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2013 (SR 2013/230).
+
+</details>
 
 ### Definition of designated business group
 
@@ -153,7 +187,7 @@ For the purposes of paragraph (e) of the definition of designated business group
 
 (1) For the purposes of paragraph (a) of the definition of occasional transaction in [section 5](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Act, the applicable threshold value is $9,999.99.
 
-(2) To avoid doubt, subclause (1) does not apply to a transaction or class of transactions declared by regulations to be an occasional transaction for the purposes of the [Act](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700).
+(2) To avoid doubt, subclause (1) does not apply to a transaction or class of transactions declared by regulations to be an occasional transaction for the purposes of the Act.
 
 <a id="DLM3845805"></a>
 
@@ -164,7 +198,7 @@ For the purposes of paragraph (e) of the definition of designated business group
 - (a) occurs outside of a business relationship in a casino; and
 - (b) is for an amount of $6,000 or more (whether the transaction is carried out in a single operation or several operations that appear to be linked).
 
-(2) Every cash transaction to which this regulation applies is declared to be an occasional transaction for the purposes of the [Act](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700).
+(2) Every cash transaction to which this regulation applies is declared to be an occasional transaction for the purposes of the Act.
 
 <a id="DLM3845859"></a>
 
@@ -176,7 +210,7 @@ For the purposes of paragraph (e) of the definition of designated business group
 - (b) involves travellers cheques; and
 - (c) is for an amount of $5,000 or more (whether the transaction is carried out in a single operation or several operations that appear to be linked).
 
-(2) Every transaction to which this regulation applies is declared to be an occasional transaction for the purposes of the [Act](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700).
+(2) Every transaction to which this regulation applies is declared to be an occasional transaction for the purposes of the Act.
 
 <a id="DLM3845861"></a>
 
@@ -188,7 +222,24 @@ For the purposes of paragraph (e) of the definition of designated business group
 - (b) involves a money order or postal order; and
 - (c) is for an amount of $1,000 or more (whether the transaction is carried out in a single operation or several operations that appear to be linked).
 
-(2) Every cash transaction to which this regulation applies is declared to be an occasional transaction for the purposes of the [Act](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700).
+(2) Every cash transaction to which this regulation applies is declared to be an occasional transaction for the purposes of the Act.
+
+<a id="DLM5314600"></a>
+
+#### 13A Inclusion: wire transfers of more than $1,000
+
+(1) This regulation applies to every transaction that—
+
+- (a) occurs outside of a business relationship; and
+- (b) involves the receipt of a wire transfer by a beneficiary institution for an amount of more than $1,000 (whether the transaction is carried out in a single operation or several operations that appear to be linked).
+
+(2) Every transaction to which this regulation applies is declared to be an occasional transaction for the purposes of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13A: inserted, on 30 June 2013, by [regulation 6](../2013/230-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM5211326) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2013 (SR 2013/230).
+
+</details>
 
 <a id="DLM3845863"></a>
 
@@ -200,16 +251,21 @@ For the purposes of paragraph (e) of the definition of designated business group
 - (b) involves currency exchange; and
 - (c) is for an amount of $1,000 or more (whether the transaction is carried out in a single operation or several operations that appear to be linked).
 
-(2) Every transaction to which this regulation applies is declared to be an occasional transaction for the purposes of the [Act](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700).
+(2) Every transaction to which this regulation applies is declared to be an occasional transaction for the purposes of the Act.
 
 <a id="DLM3845865"></a>
 
 #### 15 Inclusion: transactions involving certain stored value instruments
 
-(1) This regulation applies to every transaction that occurs outside of a business relationship and that involves the issuing or provision of a stored value instrument that,—
+(1) This regulation applies to every transaction that occurs outside of a business relationship and that involves the issuing or provision of a stored value instrument that—
 
-- (a) if it is redeemable for cash, has a maximum potential value at any one time of $1,000 or more:
-- (b) if it is not redeemable for cash, has a maximum potential value at any one time of $5,000 or more.
+- (a) has a maximum possible value at any one time of,—
+  - (i) if the stored value instrument is redeemable for cash, $1,000 or more:
+  - (ii) if the stored value instrument is not redeemable for cash, $5,000 or more; or
+- (b) is capable of being reloaded with $10,000 or more in any consecutive 12-month period; or
+- (c) is capable of being reloaded directly through transfer from an account held at a financial institution that is—
+  - (i) unregulated for AML/CFT purposes; or
+  - (ii) located in a country with insufficient money laundering and countering financing of terrorism systems and measures.
 
 (2) This regulation does not apply to a stored value instrument that—
 
@@ -219,15 +275,28 @@ For the purposes of paragraph (e) of the definition of designated business group
   - (iii) to redeem unused credit provided by the casino; and
 - (b) has a maximum potential value at any one time of less than $6,000.
 
-(3) Every transaction to which this regulation applies is declared to be an occasional transaction for the purposes of the [Act](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700).
+(3) Every transaction to which this regulation applies is declared to be an occasional transaction for the purposes of the Act.
 
-(4) For the purposes of this regulation, **stored value instrument**—
+(4) For the purposes of this regulation,—
 
-- (a) means a portable device that is capable of storing monetary value in a form that is not physical currency, regardless of whether the device is reloadable or able to be redeemed for cash; and
+**debit card** means an instrument that can be used to withdraw cash or make payments by debiting an account held at a financial institution
+
+**gift facility** has the same meaning as in [regulation 9(2)](../2010/423-financial-service-providers-exemptions-regulations-2010.md#DLM3362954) of the Financial Service Providers (Exemptions) Regulations 2010
+
+**stored value instrument**—
+
+- (a) means a portable device, including a gift facility, that is capable of storing monetary value in a form that is not physical currency, regardless of whether the device is reloadable or able to be redeemed for cash; and
 - (b) includes—
-  - (i) a portable device whose value, or associated value, is transferable to a third party or able to be remitted; and
+  - (i) a portable device whose value, or associated value, is transferable to a third party or is able to be remitted; and
   - (ii) any account or other arrangement associated with the value stored on the device; but
-- (c) does not include a credit card or debit card or other device in respect of which a person is required to conduct customer due diligence in accordance with the [Act](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700).
+- (c) does not include a credit card or a debit card.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15(1): replaced, on 30 June 2013, by [regulation 7(1)](../2013/230-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM5211328) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2013 (SR 2013/230).
+- Regulation 15(4): replaced, on 30 June 2013, by [regulation 7(2)](../2013/230-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM5211328) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2013 (SR 2013/230).
+
+</details>
 
 ### Definition of reporting entity
 
@@ -240,11 +309,11 @@ For the purposes of paragraph (e) of the definition of designated business group
 - (a) an individual who is required to be an authorised financial adviser; or
 - (b) an entity that provides financial adviser services in respect of a category 1 product, including to wholesale clients.
 
-(2) Subject to [regulation 20](#DLM3845824), a person to whom this regulation applies is declared to be a reporting entity for the purposes of the [Act](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700).
+(2) Subject to [regulation 20](#DLM3845824), a person to whom this regulation applies is declared to be a reporting entity for the purposes of the Act.
 
-(3) An individual (**person A**) to whom this regulation applies is deemed to have complied with the [Act](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700) and any regulations if—
+(3) An individual (**person A**) to whom this regulation applies is deemed to have complied with the Act and any regulations if—
 
-- (a) the obligations that apply to person A under the [Act](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700) and any regulations are discharged by another reporting entity (**person B**); and
+- (a) the obligations that apply to person A under the Act and any regulations are discharged by another reporting entity (**person B**); and
 - (b) person A is a partner, director, employee, agent, or other person acting in the course of, and for the purposes of, person B’s business.
 
 (4) For the purposes of this regulation,—
@@ -257,27 +326,47 @@ For the purposes of paragraph (e) of the definition of designated business group
 
 #### 17 Inclusion: trust and company service providers
 
-(1) Subject to [regulation 20](#DLM3845824), a person to whom this regulation applies is declared to be a reporting entity for the purposes of the [Act](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700).
+(1) Subject to [regulation 20](#DLM3845824), a person to whom this regulation applies is declared to be a reporting entity for the purposes of the Act.
 
 (2) This regulation applies to a person who carries out, as the only or principal part of their business, 1 or more of the following activities:
 
 - (a) acting as a formation agent of legal persons or arrangements:
 - (b) arranging for a person to act as a nominee director or nominee shareholder or trustee in relation to legal persons or arrangements:
-- (c) providing a registered office, business address, or accommodation, or a correspondence, or an administrative address for a company, a partnership, or any other legal person or arrangement.
+- (c) providing a registered office, a business address, a correspondence address, or an administrative address for a company, a partnership, or any other legal person or arrangement.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17(2)(c): replaced, on 30 June 2013, by [regulation 8](../2013/230-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM5211330) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2013 (SR 2013/230).
+
+</details>
 
 <a id="DLM3845873"></a>
 
 #### 18 Exclusion: reporting entities whose every relevant service is exempt from Act
 
-(1) This regulation applies to a person who, but for this regulation, would be a reporting entity (whether because the person is a financial institution or otherwise) but who only performs relevant services that are exempt from all provisions of the [Act](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700).
+(1) This regulation applies to a person who, but for this regulation, would be a reporting entity (whether because the person is a financial institution or otherwise) but who only performs relevant services that are exempt from all provisions of the Act.
 
-(2) A person to whom this regulation applies is declared not to be a reporting entity for the purposes of the [Act](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700).
+(2) A person to whom this regulation applies is declared not to be a reporting entity for the purposes of the Act.
+
+<a id="DLM5314612"></a>
+
+#### 18A Exclusion: non-finance businesses that transfer money to facilitate purchase of goods or services
+
+(1) A person is not a reporting entity, for the purposes of the Act, by reason only that, in the ordinary course of a non-finance business, the person transfers money on behalf of a customer to facilitate the purchase of goods or services by the customer.
+
+(2) In this regulation, **non-finance business** means a person whose only or principal business is the provision of goods or services that are not relevant services.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18A: inserted, on 30 June 2013, by [regulation 9](../2013/230-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM5211332) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2013 (SR 2013/230).
+
+</details>
 
 <a id="DLM3845875"></a>
 
 #### 19 Exclusion: accommodation provider that provides registered guest with safety deposit box
 
-(1) If the condition in subclause (2) is satisfied, it is declared that a person is not a reporting entity, for the purposes of the [Act](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700), by reason only that, in the ordinary course of the person’s business as a provider of accommodation, the person provides his or her registered guests with a safety deposit box or safety deposit boxes.
+(1) If the condition in subclause (2) is satisfied, it is declared that a person is not a reporting entity, for the purposes of the Act, by reason only that, in the ordinary course of the person’s business as a provider of accommodation, the person provides his or her registered guests with a safety deposit box or safety deposit boxes.
 
 (2) The condition is that the safety deposit box is—
 
@@ -290,20 +379,49 @@ For the purposes of paragraph (e) of the definition of designated business group
 
 #### 20 Exclusion: lawyers, etc
 
-It is declared that a person is not a reporting entity, for the purposes of the [Act](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700), by reason only that the person carries out a relevant service in the ordinary course of the person’s business as one of the following:
+(1) It is declared that a person is not a reporting entity, for the purposes of the Act, by reason only that the person carries out a relevant service in the ordinary course of the person’s business as one of the following:
 
-- (a) a lawyer:
-- (b) an incorporated law firm:
-- (c) a conveyancing practitioner:
-- (d) an incorporated conveyancing firm:
-- (e) an accountant:
-- (f) a real estate agent.
+- (a) a lawyer, an incorporated law firm, a conveyancing practitioner, an incorporated conveyancing firm, an accountant, or a real estate agent:
+- (b) an executor, an administrator, or a trustee in respect of services provided in the administration of an estate or, in the case of a trustee, in respect of services provided to beneficiaries of a family trust.
+
+(2) If subclause (1) applies to a person (**A**), it applies equally to any director, employee, agent, or other person while acting in the course of, and for the purposes of, A's business to the same extent as it applies to A.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20: replaced, on 30 June 2013, by [regulation 10](../2013/230-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM5211334) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2013 (SR 2013/230).
+
+</details>
 
 <a id="DLM3845878"></a>
 
 #### 21 Exclusion: pawnbrokers
 
-It is declared that a person is not a reporting entity, for the purposes of the [Act](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700), by reason only that the person carries out a relevant service in the ordinary course of the person's business as a pawnbroker within the meaning of [section 4](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305119) of the Secondhand Dealers and Pawnbrokers Act 2004.
+It is declared that a person is not a reporting entity, for the purposes of the Act, by reason only that the person carries out a relevant service in the ordinary course of the person's business as a pawnbroker within the meaning of [section 4](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305119) of the Secondhand Dealers and Pawnbrokers Act 2004.
+
+<a id="DLM5314615"></a>
+
+#### 21A Exclusion: licensed or registered auctioneers and providers of Internet auctions
+
+(1) It is declared that an auctioneer who is licensed or registered under an enactment is not a reporting entity, for the purposes of the Act, by reason only that the auctioneer carries out a relevant service in the ordinary course of the auctioneer's business of conducting auctions.
+
+(2) It is declared that a person is not a reporting entity, for the purposes of the Act, by reason only that the person provides relevant services in the ordinary course of the person's business as a provider of Internet auctions.
+
+(3) In this regulation,—
+
+**auction** means a process in which property of any kind (including goods, services, and interests in land) is offered for sale by an auctioneer on behalf of a vendor, and—
+
+- (a) bids for the property are placed with the auctioneer in real time, whether in person, by telephone, via the Internet, or by any other means; and
+- (b) the property is sold when the auctioneer so indicates
+
+**Internet auction** means a process, not being an auction as defined by this subclause, that is operated online to enable members of the public to conclude contracts for the sale and purchase of goods or the provision and acquisition of non-financial services
+
+**non-financial service** means a service that is not, or does not include, a relevant service.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 21A: inserted, on 30 June 2013, by [regulation 11](../2013/230-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM5211336) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2013 (SR 2013/230).
+
+</details>
 
 <a id="DLM3845880"></a>
 
@@ -315,7 +433,7 @@ It is declared that a person is not a reporting entity, for the purposes of the 
 - (b) in receivership and no debt securities are being offered or issued to the public by, or on behalf of, the financial institution; or
 - (c) subject to a moratorium that prevents the financial institution from offering or issuing debt securities to the public.
 
-(2) A financial institution to which this regulation applies is declared not to be a reporting entity for the purposes of the [Act](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700).
+(2) A financial institution to which this regulation applies is declared not to be a reporting entity for the purposes of the Act.
 
 <a id="DLM3845882"></a>
 
@@ -327,42 +445,57 @@ Every government department named in [Schedule 1](https://github.com/joshmcarthu
 
 #### 24 Exclusion: Reserve Bank of New Zealand
 
-The Reserve Bank of New Zealand is declared not to be a reporting entity for the purposes of the [Act](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700).
+The Reserve Bank of New Zealand is declared not to be a reporting entity for the purposes of the Act.
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
-
-<a id="DLM3846136"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 28 July 2011, and (in the case of *[regulations 11 to 24](#DLM3845805)*) expire on the close of 27 July 2016, deal with matters relating to certain terms defined in the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700) (the **Act**). In particular, these regulations—
-
-- state that the prescribed threshold (for the purposes of paragraph (b) of the definition of beneficial owner in [section 5](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Act) is 25% (*[regulation 5](#DLM3845846)*):
-- set out the prescribed election process for the purposes of paragraph (b) of the definition of designated business group in [section 5](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Act (*[regulation 6](#DLM3845848)*):
-- set out which entities are prescribed members for the purposes of paragraph (d)(v) of the definition of designated business group in [section 5](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Act. *[Regulation 7](#DLM3845850)* deals with certain money transfer service providers, etc, and *[regulation 8](#DLM3845852)* deals with certain companies:
-- set out a condition of membership (for the purposes of paragraph (e) of the definition of designated business group in [section 5](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Act) of a designated business group (*[regulation 9](#DLM3845854)*):
-- state that the applicable threshold value (for the purposes of paragraph (a) of the definition of occasional transaction in [section 5](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Act) is $9,999.99 (*[regulation 10](#DLM3845856)*):
-- set out that the following transactions are declared to be occasional transactions for the purposes of the [Act](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700):
-  - a cash transaction in a casino that is for $6,000 or more (*[regulation 11](#DLM3845805)*):
-  - travellers cheques for $5,000 or more (*[regulation 12](#DLM3845859)*):
-  - money orders or postal orders for $1,000 or more (*[regulation 13](#DLM3845861)*):
-  - currency exchange transactions for $1,000 or more (*[regulation 14](#DLM3845863)*):
-  - transactions involving certain stored value instruments (*[regulation 15](#DLM3845865)*):
-- set out that the following persons are declared to be reporting entities for the purposes of the [Act](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700):
-  - certain financial advisers (*[regulation 16](#DLM3845867)*):
-  - certain trust and company service providers (*[regulation 17](#DLM3845869)*):
-- set out that the following persons are declared not to be reporting entities for the purposes of the [Act](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700):
-  - reporting entities that only perform relevant services (which is defined in *[regulation 4](#DLM3845871)*) that are exempt from the [Act](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700) (*[regulation 18](#DLM3845873)*):
-  - accommodation providers that provide registered guests with safety deposit boxes (*[regulation 19](#DLM3845875)*):
-  - persons who carry out relevant services in the course of the persons' business as lawyers, accountants, real estate agents, or pawnbrokers (*[regulations 20](#DLM3845824) and [21](#DLM3845878)*):
-  - financial institutions that are in liquidation, etc (*[regulation 22](#DLM3845880)*):
-  - government departments (*[regulation 23](#DLM3845882)*):
-  - the Reserve Bank of New Zealand (*[regulation 24](#DLM3845884)*).
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 30 June 2011.
 
-These regulations are administered by the Ministry of Justice.
+**Notes**
+
+### 1 General
+
+This is a reprint of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Regulations 2011. The reprint incorporates all the amendments to the regulations as at 30 June 2013, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2013](../2013/230-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM5211350) (SR 2013/230)
