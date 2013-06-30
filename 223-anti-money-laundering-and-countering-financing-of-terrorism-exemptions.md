@@ -10,7 +10,9 @@ gazetted: "2011-06-30"
 
 # Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/223/en/2011-06-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/223/en/2013-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 30 June 2013
 
 Anand Satyanand, Governor-General
 
@@ -19,6 +21,12 @@ Anand Satyanand, Governor-General
 At Wellington this 27th day of June 2011
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These regulations are administered by the Ministry of Justice.
 
 Pursuant to [sections 153](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141061) and [154](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141062) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and [section 56(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) of the Financial Transactions Reporting Act 1996, His Excellency the Governor-General makes the following regulations acting—
 
@@ -62,15 +70,27 @@ In these regulations, unless the context otherwise requires,—
 **relevant service** means,—
 
 - (a) in relation to a financial institution, services provided by the financial institution in the course of carrying out a financial activity; and
-- (b) in relation to a reporting entity that is not a financial institution, services provided by the reporting entity in the course of carrying out an activity (including, to avoid doubt, a financial activity) that attracts any obligations under the [Act](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700) or any regulations made under the Act.
+- (b) in relation to a reporting entity that is not a financial institution, services provided by the reporting entity in the course of carrying out an activity (including, to avoid doubt, a financial activity) that attracts any obligations under the Act or any regulations made under the Act.
 
 ### Classes of transactions
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 30 June 2013, by [regulation 4](../2013/231-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM5211129) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2013 (SR 2013/231).
+
+</details>
 
 <a id="DLM3844014"></a>
 
 #### 5 Wire transfers of $1,000 or less exempt from sections 27 and 28 of Act
 
-A transaction involving a wire transfer of $1,000 or less is exempt from [sections 27](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140866) and [28](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140868) of the Act.
+<details><summary>Amendment history</summary>
+
+- Regulation 5: revoked, on 30 June 2013, by [regulation 4](../2013/231-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM5211129) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2013 (SR 2013/231).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM3844016"></a>
 
@@ -80,19 +100,25 @@ An occasional transaction is exempt from [sections 16](../../../act/public/2009/
 
 <a id="DLM3844018"></a>
 
-#### 7 Certain transactions at cashier of casino exempt from section 49(2) of Act
+#### 7 Certain transactions in casinos exempt from section 49 of Act
 
-(1) This regulation applies to each of the following transactions:
+(1) This regulation applies to 1 or more of the following transactions that take place at the cashier of a casino or at a gaming table in a casino:
 
-- (a) the purchase of chips at the cashier of a casino below $6,000:
-- (b) the redemption of chips at the cashier of a casino below $6,000:
-- (c) the exchange of coins and purchase of tokens at the cashier of a casino below $6,000:
-- (d) the exchange of coins and redemption of tokens at the cashier of a casino below $6,000:
-- (e) the exchange of notes for notes at the cashier of a casino below $6,000.
+- (a) the purchase of chips or tokens below $6,000:
+- (b) the redemption of chips or tokens below $6,000:
+- (c) the exchange of coins below $6,000 into different denominations of the same currency:
+- (d) the exchange of notes below $6,000 into different denominations of the same currency.
 
 (2) A transaction to which this regulation applies is exempt from [section 49(2)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140904) of the Act.
 
 (3) To avoid doubt, the exemption in subclause (2) does not affect a reporting entity’s duty to carry out customer due diligence in accordance with [subpart 1](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140840) of Part 2 of the Act or keep records in accordance with [section 50](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140905) or [51](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140906) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7 heading: amended, on 30 June 2013, by [regulation 5(1)](../2013/231-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM5211132) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2013 (SR 2013/231).
+- Regulation 7(1): replaced, on 30 June 2013, by regulation 5(2) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2013 (SR 2013/231).
+
+</details>
 
 <a id="DLM3844020"></a>
 
@@ -116,10 +142,10 @@ An occasional transaction is exempt from [sections 16](../../../act/public/2009/
 - (a) does not exceed $1,000; and
 - (b) is undertaken by a provider of hotel accommodation or any other accommodation.
 
-(2) A transaction to which this regulation applies is exempt from the provisions of the [Act](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700) except—
+(2) A transaction to which this regulation applies is exempt from the provisions of the Act except—
 
 - (a) [subpart 2](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140891) of Part 2; and
-- (b) where the transaction is relevant to a suspicious transaction report, [section 49(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140904) and (2)(a) to (f); and
+- (b) where the transaction is relevant to a suspicious transaction report, [section 49(1) and (2)(a) to (f)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140904); and
 - (c) [sections 92 to 100](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140973).
 
 ### Classes of services
@@ -130,7 +156,7 @@ An occasional transaction is exempt from [sections 16](../../../act/public/2009/
 
 (1) This regulation applies to a relevant service provided in respect of a remittance card facility in respect of which all of the following apply:
 
-- (a) the identity of the principal facility holder of the remittance card facility is verified in accordance with the [Act](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700):
+- (a) the identity of the principal facility holder of the remittance card facility is verified in accordance with the Act:
 - (b) the remittance card facility is one on which transactions may not be made by means of a cheque:
 - (c) the remittance card facility cannot operate with a debit balance:
 - (d) a financial institution may only have 2 cards on issue at any one time in respect of a remittance card facility, one of which is held by the principal facility holder and the other is held by 1 other person (the **second cardholder**):
@@ -147,7 +173,7 @@ An occasional transaction is exempt from [sections 16](../../../act/public/2009/
 - (k) payments into the remittance card facility can only be made in New Zealand:
 - (l) the financial institution offering the remittance card facility conducts, in respect of the remittance card facility, ongoing customer due diligence and monitoring of transactions in accordance with [subpart 1](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140840) of Part 2 of the Act.
 
-(2) A relevant service to which this regulation applies is exempt from the provisions of the [Act](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700) except—
+(2) A relevant service to which this regulation applies is exempt from the provisions of the Act except—
 
 - (a) [subpart 2](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140891) of Part 2 ; and
 - (b) where the transaction is relevant to a suspicious transaction report, [section 49(1) and (2)(a) to (f)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140904); and
@@ -168,7 +194,7 @@ An occasional transaction is exempt from [sections 16](../../../act/public/2009/
 
 (1) This regulation applies to a relevant service provided in respect of an insurance policy that is closed to new premiums (excluding premiums that have been contractually agreed) and is part of a class or type of insurance policy that is closed to new customers.
 
-(2) A relevant service to which this regulation applies is exempt from all of the provisions of the [Act](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700).
+(2) A relevant service to which this regulation applies is exempt from all of the provisions of the Act.
 
 (3) For the purposes of this regulation, **premiums that have been contractually agreed**—
 
@@ -182,7 +208,7 @@ An occasional transaction is exempt from [sections 16](../../../act/public/2009/
 
 (1) This regulation applies to a relevant service provided in respect of a pure risk-based insurance policy.
 
-(2) A relevant service to which this regulation applies is exempt from all of the provisions of the [Act](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700).
+(2) A relevant service to which this regulation applies is exempt from all of the provisions of the Act.
 
 (3) For the purposes of this regulation, **pure risk-based insurance policy** means a contract of insurance—
 
@@ -191,16 +217,16 @@ An occasional transaction is exempt from [sections 16](../../../act/public/2009/
 
 <a id="DLM3841107"></a>
 
-#### 13 Relevant services provided by non-finance business in respect of provision of consumer credit
+#### 13 Relevant services provided by non-finance business in respect of certain types of credit
 
-(1) This regulation applies to a relevant service provided in respect of the provision of consumer credit to a consumer by a person in the ordinary course of a non-finance business and either—
+(1) This regulation applies to a relevant service provided in respect of the provision of credit in the ordinary course of a non-finance business by one person (**person A**) to another person (**person B**) if—
 
-- (a) the provision of credit to the consumer—
+- (a) the provision of credit to person B—
   - (i) is not provided under a credit contract; or
-  - (ii) is provided under a credit contract that is incidental to the supply of goods or services, or both, by the person to the consumer; or
-- (b) the credit contract to which the provision of credit relates is assigned by the person in the ordinary course of the non-finance business within 1 working day of providing the credit to the consumer under the credit contract.
+  - (ii) is provided under a credit contract that is incidental to the supply of goods or services, or both, by person A to person B; or
+- (b) the credit contract to which the provision of credit relates is assigned by person A in the ordinary course of the non-finance business within 1 working day of providing the credit to person B under the credit contract.
 
-(2) A relevant service to which this regulation applies is exempt from all of the provisions of the [Act](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700).
+(2) A relevant service to which this regulation applies is exempt from all of the provisions of the Act.
 
 (3) For the purposes of this regulation,—
 
@@ -208,20 +234,27 @@ An occasional transaction is exempt from [sections 16](../../../act/public/2009/
 
 **non-finance business** means a person whose only or principal business is the provision of goods or services that are not relevant services.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 13 heading: amended, on 30 June 2013, by [regulation 6(1)](../2013/231-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM5211135) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2013 (SR 2013/231).
+- Regulation 13(1): replaced, on 30 June 2013, by [regulation 6(2)](../2013/231-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM5211135) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2013 (SR 2013/231).
+
+</details>
+
 <a id="DLM3844319"></a>
 
 #### 14 Relevant services provided in respect of certain loyalty schemes
 
 (1) This regulation applies to a relevant service provided in respect of a loyalty scheme.
 
-(2) A relevant service to which this regulation applies is exempt from all of the provisions of the [Act](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700).
+(2) A relevant service to which this regulation applies is exempt from all of the provisions of the Act.
 
 (3) For the purposes of this regulation,—
 
 **loyalty scheme** means a facility by which a person may make non-cash payments and to which all of the following apply:
 
-- (a) the facility is issued under a scheme whose only or principal purpose is to promote the purchase of goods from, or the use of, 1 or more non-finance businesses; and
-- (b) a member of the scheme is allocated credits under the facility (however described and whether or not a monetary value is expressly attributed to those credits) as a result of the purchase of goods from, or the use of services of, the non-finance business or businesses (the **stored value**); and
+- (a) the facility is issued under a scheme whose only or principal purpose is to promote the acquisition of goods or services from 1 or more non-finance businesses; and
+- (b) a member of the scheme is allocated credits under the facility (however described and whether or not a monetary value is expressly attributed to those credits) as a result of the acquisition of goods or services from the non-finance business or businesses (the **stored value**); and
 - (c) the stored value—
   - (i) can be used to make a non-cash payment for goods or services, or to obtain some other benefit, only from 1 or more non-finance businesses; but
   - (ii) cannot be withdrawn in cash
@@ -232,28 +265,54 @@ An occasional transaction is exempt from [sections 16](../../../act/public/2009/
 
 **provide** includes to offer to provide.
 
+(4) In this regulation, **acquisition**,—
+
+- (a) in relation to goods, means acquiring goods by way of gift, sale, exchange, lease, hire, or hire purchase; and
+- (b) in relation to services, includes accepting a service.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14(3) **loyalty scheme** paragraph (a): amended, on 30 June 2013, by [regulation 7(1)](../2013/231-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM5211138) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2013 (SR 2013/231).
+- Regulation 14(3) **loyalty scheme** paragraph (b): amended, on 30 June 2013, by [regulation 7(2)](../2013/231-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM5211138) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2013 (SR 2013/231).
+- Regulation 14(4): inserted, on 30 June 2013, by [regulation 7(3)](../2013/231-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM5211138) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2013 (SR 2013/231).
+
+</details>
+
 <a id="DLM3844321"></a>
 
 #### 15 Relevant services provided in respect of certain stored value instruments
 
-(1) This regulation applies to a relevant service provided in respect of a stored value instrument (including a gift facility) whose maximum possible value at any one time is less than,—
+(1) This regulation applies to a relevant service provided in respect of a stored value instrument that—
 
-- (a) if the stored value instrument is redeemable for cash, $1,000:
-- (b) if the stored value instrument is not redeemable for cash, $5,000.
+- (a) has a maximum possible value at any one time of less than,—
+  - (i) if the stored value instrument is redeemable for cash, $1,000:
+  - (ii) if the stored value instrument is not redeemable for cash, $5,000; and
+- (b) is not capable of being reloaded with $10,000 or more in any consecutive 12-month period; and
+- (c) is not capable of being reloaded directly through transfer from an account held at a financial institution that is—
+  - (i) unregulated for AML/CFT purposes; or
+  - (ii) located in a country with insufficient money laundering and countering financing of terrorism systems and measures.
 
-(2) A relevant service to which this regulation applies is exempt from all of the provisions of the [Act](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700).
+(2) A relevant service to which this regulation applies is exempt from all of the provisions of the Act.
 
 (3) For the purposes of this regulation,—
+
+**debit card** means an instrument that can be used to withdraw cash or make payments by debiting an account held at a financial institution
 
 **gift facility** has the same meaning as in [regulation 9(2)](../2010/423-financial-service-providers-exemptions-regulations-2010.md#DLM3362954) of the Financial Service Providers (Exemptions) Regulations 2010
 
 **stored value instrument**—
 
-- (a) means a portable device that is capable of storing monetary value in a form that is not physical currency, regardless of whether the device is reloadable or able to be redeemed for cash; and
+- (a) means a portable device, including a gift facility, that is capable of storing monetary value in a form that is not physical currency, regardless of whether the device is reloadable or able to be redeemed for cash; and
 - (b) includes—
   - (i) a portable device whose value, or associated value, is transferable to a third party or able to be remitted; and
   - (ii) any account or other arrangement associated with the value stored on the device; but
-- (c) does not include a credit card or debit card or other device in respect of which a person is required to conduct customer due diligence in accordance with the [Act](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700).
+- (c) does not include a credit card or a debit card.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15: replaced, on 30 June 2013, by [regulation 8](../2013/231-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM5211141) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2013 (SR 2013/231).
+
+</details>
 
 <a id="DLM3844323"></a>
 
@@ -261,7 +320,7 @@ An occasional transaction is exempt from [sections 16](../../../act/public/2009/
 
 (1) This regulation applies to a relevant service that is provided by a reporting entity to a person, where the reporting entity and the recipient of the service are related within the meaning of [section 5B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988.
 
-(2) A relevant service to which this regulation applies is exempt from all of the provisions of the [Act](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700).
+(2) A relevant service to which this regulation applies is exempt from all of the provisions of the Act.
 
 <a id="DLM3844325"></a>
 
@@ -272,7 +331,7 @@ An occasional transaction is exempt from [sections 16](../../../act/public/2009/
 - (a) provided by an insurance company; and
 - (b) associated with an insurance policy that is issued by that insurance company.
 
-(2) A relevant service to which this regulation applies is exempt from all of the provisions of the [Act](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700).
+(2) A relevant service to which this regulation applies is exempt from all of the provisions of the Act.
 
 (3) For the purposes of this regulation and [regulation 18](#DLM3841116), **premium funding agreement** means an agreement under which—
 
@@ -290,7 +349,13 @@ An occasional transaction is exempt from [sections 16](../../../act/public/2009/
 
 (1) This regulation applies to a relevant service provided under a premium funding agreement that is not provided by an insurance company.
 
-(2) A relevant service to which this regulation applies is exempt from [sections 15 to 17](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140853), [19 to 21](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140858), and [23 to 25](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140863) of the Act.
+(2) A relevant service to which this regulation applies is exempt from [sections 14 to 26](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140852) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18(2): amended, on 30 June 2013, by [regulation 9](../2013/231-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM5211144) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2013 (SR 2013/231).
+
+</details>
 
 <a id="DLM3844328"></a>
 
@@ -330,6 +395,45 @@ An occasional transaction is exempt from [sections 16](../../../act/public/2009/
 
 (4) For the purposes of this regulation, **superannuation scheme** means a registered superannuation scheme within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989.
 
+<a id="DLM5314219"></a>
+
+#### 20A Relevant services provided in respect of certain employer superannuation schemes
+
+(1) A relevant service provided in respect of promoting or operating a limited employer superannuation scheme or a specified restricted scheme is exempt from all of the provisions of the Act.
+
+(2) In this regulation,—
+
+**associated person** has the same meaning as in [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988
+
+**complying superannuation fund** and **Crown contribution** have the same meanings as in [section 4(1)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM378380) of the KiwiSaver Act 2006
+
+**employer superannuation scheme** means a registered superannuation scheme (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989) that—
+
+- (a) is promoted by 1 employer and admission to the membership of which is conditional on either or both of the following:
+  - (i) being an employee of that employer or an employee of an associated person of that employer:
+  - (ii) being a relative, spouse, civil union partner, de facto partner, or dependant of a person who is an employee of that employer or an employee of an associated person of that employer; or
+- (b) is closed to new members and that was promoted only by—
+  - (i) 1 employer; or
+  - (ii) 1 employer and 1 or more associated persons of that employer
+
+**limited employer superannuation scheme** means an employer superannuation scheme under which—
+
+- (a) the nature of the contributions to the scheme and the quantum of those contributions, or the manner of calculating that quantum, are provided for in the trust deed that governs the scheme:
+- (b) the only kinds of contributions that may be made to the scheme are—
+  - (i) contributions made by members and employers:
+  - (ii) transfers from other superannuation schemes:
+  - (iii) in the case of a complying superannuation scheme, Crown contributions:
+- (c) the contributions payable by each member who is an employee and the contributions payable by the employer for that member are both determined by a percentage of that member's salary or wages, except where the scheme operates on the principle of unallocated funding:
+- (d) the employer deducts the contributions payable by members who are employees from their salaries or wages and, when the employer's own contributions become payable, pays those members' contributions with the employer's contributions into the scheme's bank account or to the scheme's administrator
+
+**specified restricted scheme** means a KiwiSaver scheme that is specified in [section 61](../../../act/public/2011/8-kiwisaver-amendment-act-2011.md#DLM3638471) of the KiwiSaver Amendment Act 2011.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20A: inserted, on 30 June 2013, by [regulation 10](../2013/231-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM5211147) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2013 (SR 2013/231).
+
+</details>
+
 <a id="DLM3844332"></a>
 
 #### 21 Securities registry services
@@ -360,21 +464,36 @@ An occasional transaction is exempt from [sections 16](../../../act/public/2009/
 
 #### 23 Relevant services provided in respect of overseas pension bank accounts
 
-A relevant service provided in respect of an overseas pension bank account within the meaning of the [Social Security (Alternative Arrangement for Overseas Pensions) Regulations 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/317-social-security-alternative-arrangement-for-overseas-pensions-regulations-1996.md) is exempt from [sections 15 to 17](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140853), [19 to 21](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140858), and [23 to 25](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140863) of the Act.
+A relevant service provided in respect of a special bank account within the meaning of the [Social Security (Alternative Arrangement for Overseas Pensions) Regulations 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/317-social-security-alternative-arrangement-for-overseas-pensions-regulations-1996.md) is exempt from [sections 14 to 26](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140852) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23: replaced, on 30 June 2013, by [regulation 11](../2013/231-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM5211154) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2013 (SR 2013/231).
+
+</details>
 
 <a id="DLM3844338"></a>
 
-#### 24 Relevant services provided in respect of trust accounts
+#### 24 Relevant services provided in respect of trust accounts or client funds accounts
 
-(1) This regulation applies to the provision by a reporting entity (**A**) of an account that is used as a trust account in respect of which all of the following apply:
+(1) This regulation applies to the provision by a reporting entity (**A**) of an account that is used as a trust account or client funds account in respect of which all of the following apply:
 
 - (a) the account is held by a customer (**B**) who is another reporting entity or a person subject to the [Financial Transactions Reporting Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md):
 - (b) A has taken reasonable steps to satisfy itself that the account is being operated for legitimate and professional purposes and not to obscure the beneficial ownership of the account:
-- (c) A has a written agreement with B that B will, on request, produce to A the information relating to the names and dates of birth of the clients whose funds are held in the trust account (the **clients**) and the means of verifying that information.
+- (c) A has a written agreement with B that B will, on request, produce to A the information relating to the names and dates of birth of the clients whose funds are held in the trust account or client funds account (the **clients**) and the means of verifying that information.
 
 (2) A is, in relation to those clients, exempt from [sections 11(1)(b)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333611) and [16(1)(b)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140854) of the Act.
 
-(3) For the purposes of this regulation, **trust account** means an account or other arrangement for the purpose of holding funds that belong to more than 1 client of a reporting entity or person subject to the [Financial Transactions Reporting Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md).
+(3) For the purposes of this regulation, **trust account or client funds account** means an account or other arrangement for the purpose of holding funds that belong to more than 1 client of a reporting entity or person subject to the [Financial Transactions Reporting Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24 heading: amended, on 30 June 2013, by [regulation 12(1)](../2013/231-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM5211151) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2013 (SR 2013/231).
+- Regulation 24(1): amended, on 30 June 2013, by [regulation 12(2)](../2013/231-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM5211151) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2013 (SR 2013/231).
+- Regulation 24(1)(c): amended, on 30 June 2013, by [regulation 12(3)](../2013/231-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM5211151) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2013 (SR 2013/231).
+- Regulation 24(3): amended, on 30 June 2013, by [regulation 12(4)](../2013/231-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM5211151) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2013 (SR 2013/231).
+
+</details>
 
 ### Revocations
 
@@ -393,36 +512,53 @@ The following regulations are revoked:
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM3844390"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations come into force on 30 June 2013 and expire on the close of 29 June 2018. These regulations apply to entities that are otherwise required to comply with the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700) (the **Act**) and wholly or partly exempt services provided in relation to—
-
-- a wire transfer of $1,000 or less; the exemption is from the identity and verification requirements of the [Act](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700) (*[regulation 5](#DLM3844014)*):
-- an occasional transaction, that is, a transaction of $10,000 or more that occurs outside a business relationship; the exemption is from the obligation of verifying address information (*[regulation 6](#DLM3844016)*):
-- specified transactions below $6,000 that take place in casinos; the exemption is from certain record-keeping requirements (*[regulation 7](#DLM3844018)*):
-- certain low-value transactions; the exemption is from the requirement to record the parties to the transaction (*[regulation 8](#DLM3844020)*):
-- exchange of currency in hotels of $1,000 or less; the exemption is from the provisions of the [Act](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700), except for the duty of recording the nature and the amount of the transaction and, where applicable, the duty of making a suspicious transactions report (*[regulation 9](#DLM3844302)*):
-- remittance card facilities that meet specified conditions; such cards facilitate remittances from people in New Zealand to people in other countries, particularly Pacific Island countries; the exemption is from the provisions of the [Act](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700) (*[regulation 10](#DLM3844304)*):
-- pure risk-based insurance policies and also all closed insurance policies, that is, types of policies no longer available for new customers or the payment of new premiums; the exemption is from the provisions of the [Act](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700) (*[regulations 11](#DLM3844314) and [12](#DLM3844316)*):
-- certain consumer credit provided by non-finance businesses, such a retailers; the exemption is from the provisions of the [Act](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700) (*[regulation 13](#DLM3841107)*):
-- certain loyalty schemes, such as Fly Buys; the exemption is from the provisions of the [Act](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700) (*[regulation 14](#DLM3844319)*):
-- certain instruments used for non-cash payments (other than credit cards or debit cards), such as gift vouchers or electronic cards issued by stores; the exemption is from the provisions of the [Act](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700) (*[regulation 15](#DLM3844321)*):
-- services provided between related entities; the exemption is from the provisions of the [Act](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700) (*[regulation 16](#DLM3844323)*):
-- premium funding agreements, that is, finance associated with insurance policies; the exemption is from the provisions of the Act in the case of the issuing insurance company, and from the customer due diligence requirements in the case of non-insurers (*[regulations 17](#DLM3844325) and [18](#DLM3841116)*):
-- the establishment of low-value life insurance policies and memberships, facilitated by employers, in superannuation schemes. Low-value life insurance policies are policies that carry premiums of not more than $1,500 per annum or, in the case of a single policy, no more than $3,000, or that form part of a consumer credit contract; the exemption is from carrying out verification of identity at the time the business relationship is established; however, such verification must be carried out before the customer receives the first payment (*[regulations 19](#DLM3844328) and [20](#DLM3844330)*):
-- securities registry services; the exemption is from the provisions of the Act except for certain record-keeping obligations and, where applicable, the duty of making a suspicious transaction report (*[regulation 21](#DLM3844332)*):
-- debt collection services; the exemption is from the provisions of the Act except for certain record-keeping requirements and, where applicable, the duty of making a suspicious transaction report (*[regulation 22](#DLM3844334)*):
-- certain overseas pension accounts; the exemption is from the due diligence requirements (*[regulation 23](#DLM3844336)*):
-- certain trust accounts; the exemption is from the customer due diligence requirements in relation to the persons whose moneys are held in the trust accounts (*[regulation 24](#DLM3844338)*).
-
-The regulations also consequentially revoke two sets of regulations made under the [Financial Transactions Reporting Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) (*regulation 25*).
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 30 June 2011.
 
-These regulations are administered by the Ministry of Justice.
+**Notes**
+
+### 1 General
+
+This is a reprint of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Regulations 2011. The reprint incorporates all the amendments to the regulations as at 30 June 2013, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2013](../2013/231-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM5211162) (SR 2013/231)
