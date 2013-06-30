@@ -10,9 +10,9 @@ gazetted: "1997-12-18"
 
 # Financial Transactions Reporting (Interpretation) Regulations (No 2) 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/366-financial-transactions-reporting-interpretation-regulations-no-2-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1997/366-financial-transactions-reporting-interpretation-regulations-no-2-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1997/366-financial-transactions-reporting-interpretation-regulations-no-2-1997.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1997/366/en/1997-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/366-financial-transactions-reporting-interpretation-regulations-no-2-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1997/366-financial-transactions-reporting-interpretation-regulations-no-2-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1997/366-financial-transactions-reporting-interpretation-regulations-no-2-1997.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1997/366/en/2013-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 December 1997
+**Version as at:** 30 June 2013
 
 Michael Hardie Boys, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 These regulations are administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Financial Transactions Reporting (Interpretation) Regulations (No 2) 1997: revoked, on 30 June 2013, by [regulation 25(a)](../2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM3844388) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Regulations 2011 (SR 2011/223).
+
+</details>
 
 Pursuant to [section 56(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) of the Financial Transactions Reporting Act 1996, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, and on the recommendation of the Minister of Justice, makes the following regulations.
 
@@ -75,7 +81,7 @@ Date of notification in *Gazette*: 18 December 1997.
 
 ### 1 General
 
-This is a reprint of the Financial Transactions Reporting (Interpretation) Regulations (No 2) 1997. The reprint incorporates all the amendments to the regulations as at 19 December 1997, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Financial Transactions Reporting (Interpretation) Regulations (No 2) 1997. The reprint incorporates all the amendments to the regulations as at 30 June 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -115,3 +121,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Regulations 2011 (SR 2011/223): [regulation 25(a)](../2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM3844388)
