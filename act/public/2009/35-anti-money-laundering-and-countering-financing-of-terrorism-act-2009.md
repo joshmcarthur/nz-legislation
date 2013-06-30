@@ -9,9 +9,9 @@ assent: "2009-10-16"
 
 # Anti-Money Laundering and Countering Financing of Terrorism Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/35/en/2012-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/35/en/2013-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 December 2012
+**Version as at:** 30 June 2013
 
 **Assent:** 16 October 2009
 
@@ -48,6 +48,8 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
 <details><summary>Amendment history</summary>
 
 - Section 2: subpart 5 of Part 2 brought into force, on 30 June 2011, by [clause 2(1)](../../../secondary-legislation/pco-drafted/2011/221-anti-money-laundering-and-countering-financing-of-terrorism-act-commencement.md#DLM3831005) of the Anti-Money Laundering and Countering Financing of Terrorism Act Commencement Order 2011 (SR 2011/221).
+- Section 2: the rest of this Act (except section 162) not in force immediately after the commencement of subpart 5 of Part 2 brought into force, on 30 June 2013, by [clause 2(2)](../../../secondary-legislation/pco-drafted/2011/221-anti-money-laundering-and-countering-financing-of-terrorism-act-commencement.md#DLM3831005) of the Anti-Money Laundering and Countering Financing of Terrorism Act Commencement Order 2011 (SR 2011/221).
+- Section 2: section 162 brought into force, on 30 June 2013 (immediately after the rest of this Act commenced by clause 2(2) of the order), by [clause 2(3)](../../../secondary-legislation/pco-drafted/2011/221-anti-money-laundering-and-countering-financing-of-terrorism-act-commencement.md#DLM3831005) of the Anti-Money Laundering and Countering Financing of Terrorism Act Commencement Order 2011 (SR 2011/221).
 
 </details>
 
@@ -2109,19 +2111,25 @@ In this subpart, unless the context otherwise requires,—
 
 (1) An enforcement officer may apply for a search warrant in respect of a place.
 
-(2) The application must be made in writing, on oath, by an enforcement officer.
+(2) The application must be made by an enforcement officer in the manner provided in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of the Search and Surveillance Act 2012.
 
-(3) A District Court Judge, Justice of the Peace, Community Magistrate, or Registrar may issue a search warrant in respect of a place if satisfied that there are reasonable grounds for believing that there is evidential material at that place.
+(3) An issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) may issue a search warrant in respect of a place if satisfied that there are reasonable grounds for believing that there is evidential material at that place.
 
-(4) Every search warrant must be in the form prescribed by regulations and be directed to—
+(4) The provisions of [subparts 1](../2012/24-search-and-surveillance-act-2012.md#DLM2136771), [3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781), and [9](../2012/24-search-and-surveillance-act-2012.md#DLM2136888) of Part 4 of the Search and Surveillance Act 2012 apply.
 
-- (a) an enforcement officer by name; or
-- (b) a constable by name; or
-- (c) every constable.
+(5) *\[Repealed\]*
 
-(5) Despite a warrant being directed to another person under subsection (4), it may be executed by any constable.
+(6) *\[Repealed\]*
 
-(6) The Judge, Justice of the Peace, Community Magistrate, or Registrar issuing the warrant may impose reasonable conditions on its execution.
+<details><summary>Amendment history</summary>
+
+- Section 117(2): replaced, on 30 June 2013, by [section 201(3)](../2012/24-search-and-surveillance-act-2012.md#DLM4355905) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 117(3): amended, on 30 June 2013, by [section 201(4)](../2012/24-search-and-surveillance-act-2012.md#DLM4355905) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 117(4): replaced, on 30 June 2013, by [section 201(5)](../2012/24-search-and-surveillance-act-2012.md#DLM4355905) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 117(5): repealed, on 30 June 2013, by [section 201(5)](../2012/24-search-and-surveillance-act-2012.md#DLM4355905) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 117(6): repealed, on 30 June 2013, by [section 201(5)](../2012/24-search-and-surveillance-act-2012.md#DLM4355905) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
 
 <a id="DLM2141019"></a>
 
@@ -2129,17 +2137,15 @@ In this subpart, unless the context otherwise requires,—
 
 (1) A search warrant issued under [section 117](#DLM2141018) authorises the enforcement officer or constable who is executing it, and any person called on by that officer or constable to assist, to do any of the following:
 
-- (a) enter and search the place at any reasonable time, on 1 occasion within 14 days after the date of the warrant being issued:
-- (b) use reasonable force to—
-  - (i) make entry (for example, by breaking open a door); and
-  - (ii) open any thing at the place that it is reasonable in the circumstances to open:
-- (c) search for and seize any evidential material at the place:
+- (a) *\[Repealed\]*
+- (b) *\[Repealed\]*
+- (c) search for any evidential material at the place:
 - (d) inspect and copy any document; and for that purpose also do any of the following:
   - (i) require any person at the place to produce a particular document:
   - (ii) require any person at the place who has control or knowledge of a document to reproduce, or assist in reproducing, the document in usable form:
   - (iii) operate any equipment at the place:
   - (iv) remove a document temporarily to another place in order to copy it:
-- (e) take into or onto the place whatever equipment and materials the enforcement officer or constable requires for the search:
+- (e) *\[Repealed\]*
 - (f) require the occupier of the place to answer any questions put by the enforcement officer or constable.
 
 (2) An enforcement officer or constable may require the occupier of the place to do the following:
@@ -2147,7 +2153,17 @@ In this subpart, unless the context otherwise requires,—
 - (a) hold any thing at the place in an unaltered state for a specified period of up to 5 working days:
 - (b) provide a copy of particular documents within a specified period (which must be a period that is reasonable in the circumstances).
 
-(3) Nothing in this section limits or affects the privilege against self-incrimination.
+(3) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) and [sections 118](../2012/24-search-and-surveillance-act-2012.md#DLM2136813), [119](../2012/24-search-and-surveillance-act-2012.md#DLM2136815), and [130](../2012/24-search-and-surveillance-act-2012.md#DLM4355803)) apply.
+
+<details><summary>Amendment history</summary>
+
+- Section 118(1)(a): repealed, on 30 June 2013, by [section 201(6)](../2012/24-search-and-surveillance-act-2012.md#DLM4355905) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 118(1)(b): repealed, on 30 June 2013, by [section 201(6)](../2012/24-search-and-surveillance-act-2012.md#DLM4355905) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 118(1)(c): amended, on 30 June 2013, by [section 201(7)](../2012/24-search-and-surveillance-act-2012.md#DLM4355905) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 118(1)(e): repealed, on 30 June 2013, by [section 201(6)](../2012/24-search-and-surveillance-act-2012.md#DLM4355905) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 118(3): replaced, on 30 June 2013, by [section 201(8)](../2012/24-search-and-surveillance-act-2012.md#DLM4355905) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
 
 ### Conduct of entry, search, and seizure
 
@@ -2155,42 +2171,47 @@ In this subpart, unless the context otherwise requires,—
 
 #### 119 Assistance with searches
 
-(1) An enforcement officer or constable may ask any person to assist the enforcement officer or constable with a search under this subpart.
+<details><summary>Amendment history</summary>
 
-(2) A person who assists an enforcement officer or constable must be under the supervision of an enforcement officer or constable.
+- Section 119: repealed, on 30 June 2013, by [section 201(9)](../2012/24-search-and-surveillance-act-2012.md#DLM4355905) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM2141022"></a>
 
 #### 120 Enforcement officers to show identity card on request
 
-(1) An enforcement officer must produce his or her identity card (as issued under [section 141(2)](#DLM2141045)) for inspection—
+<details><summary>Amendment history</summary>
 
-- (a) on entering a place under this subpart; and
-- (b) at any later time, on request, during a search under this subpart.
+- Section 120: repealed, on 30 June 2013, by [section 201(9)](../2012/24-search-and-surveillance-act-2012.md#DLM4355905) of the Search and Surveillance Act 2012 (2012 No 24).
 
-(2) An enforcement officer who fails to comply with subsection (1) ceases to be authorised to enter the place or to exercise any power under this Act or any regulations with respect to the search.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM2141023"></a>
 
 #### 121 Announcement before entry
 
-(1) This section applies whenever an enforcement officer or constable enters a place under this subpart, unless the entry is made by consent.
+<details><summary>Amendment history</summary>
 
-(2) Before entering the place, the enforcement officer or constable must—
+- Section 121: repealed, on 30 June 2013, by [section 201(9)](../2012/24-search-and-surveillance-act-2012.md#DLM4355905) of the Search and Surveillance Act 2012 (2012 No 24).
 
-- (a) announce that he or she is authorised to enter the place; and
-- (b) give any person at the place an opportunity to consent to the entry.
+</details>
 
-(3) However, subsection (2) does not apply if the enforcement officer or constable believes on reasonable grounds that—
-
-- (a) announcing entry would frustrate the purpose of the entry; or
-- (b) immediate entry to the place is required to ensure the safety of any person.
+*\[Repealed\]*
 
 <a id="DLM2141024"></a>
 
 #### 122 Details of warrant to be given to occupier
 
-If a place is being searched under a warrant, the enforcement officer or constable must give a copy of the warrant to the occupier or, if no person is present at the time, must leave a copy of the warrant in a prominent situation, marked for the attention of the occupier.
+<details><summary>Amendment history</summary>
+
+- Section 122: repealed, on 30 June 2013, by [section 201(9)](../2012/24-search-and-surveillance-act-2012.md#DLM4355905) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
 
 <a id="DLM2141025"></a>
 
@@ -2214,76 +2235,69 @@ If a place is being searched under a warrant, the enforcement officer or constab
 
 #### 125 Copies of documents seized to be provided
 
-(1) When a document that is capable of being copied is seized from a place, it must (if practicable) be copied before the original is removed, and the copy must be left at the place.
+<details><summary>Amendment history</summary>
 
-(2) If it is not practicable to copy the document before removing it, it must be copied as soon as practicable after it is removed, and (if practicable) the copy must be promptly delivered to the occupier of the place.
+- Section 125: repealed, on 30 June 2013, by [section 201(9)](../2012/24-search-and-surveillance-act-2012.md#DLM4355905) of the Search and Surveillance Act 2012 (2012 No 24).
 
-(3) Subsection (1) does not apply—
+</details>
 
-- (a) to documents obtained as a result of operating electronic equipment found at the place if the equipment is not seized and the documents remain stored on it; or
-- (b) if an order under subsection (4) has been made.
-
-(4) A District Court Judge, Community Magistrate, or Justice of the Peace may make an order waiving the application of subsections (1) and (2) if satisfied that the volume of material to be copied is such that copying it will involve substantial cost and that the cost is not justified.
-
-(5) An order under subsection (4) may be subject to whatever conditions the person making the order thinks are necessary to protect the interests of the person from whom the documents have been seized.
+*\[Repealed\]*
 
 <a id="DLM2141028"></a>
 
 #### 126 Receipts for things seized
 
-(1) A person who seizes any thing during a search under this subpart must provide the occupier with a receipt for the thing seized.
+<details><summary>Amendment history</summary>
 
-(2) A single receipt may be given for more than 1 thing.
+- Section 126: repealed, on 30 June 2013, by [section 201(9)](../2012/24-search-and-surveillance-act-2012.md#DLM4355905) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM2141029"></a>
 
 #### 127 Application of sections 198A and 198B of Summary Proceedings Act 1957
 
-(1) [Section 198A](../1957/87-summary-proceedings-act-1957.md#DLM314014) of the Summary Proceedings Act 1957, so far as applicable and with all necessary modifications, applies in respect of the seizure of any documents under any search warrant as if the search warrant had been issued under [section 198](../1957/87-summary-proceedings-act-1957.md#DLM314010) of that Act.
+<details><summary>Amendment history</summary>
 
-(2) [Section 198B](../1957/87-summary-proceedings-act-1957.md#DLM314016) of the Summary Proceedings Act 1957, so far as applicable and with all necessary modifications, applies in respect of accessing any documents under any search warrant as if the search warrant had been issued under [section 198](../1957/87-summary-proceedings-act-1957.md#DLM314010) of that Act.
+- Section 127: repealed, on 30 June 2013, by [section 201(9)](../2012/24-search-and-surveillance-act-2012.md#DLM4355905) of the Search and Surveillance Act 2012 (2012 No 24).
 
-1996 No 9 [s 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md)
+</details>
+
+*\[Repealed\]*
 
 ### Return and retention of things seized
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 30 June 2013, pursuant to [section 201(9)](../2012/24-search-and-surveillance-act-2012.md#DLM4355905) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
 
 <a id="DLM2141031"></a>
 
 #### 128 Return and retention of things seized
 
-(1) An enforcement officer or constable must (subject to any order of a court) immediately return any thing seized under this subpart to the person from whom it was seized if the reason for the thing's seizure no longer exists or it is decided that the thing is not to be used in evidence.
+<details><summary>Amendment history</summary>
 
-(2) If a thing has not been returned under subsection (1) within 90 days of its seizure, the enforcement officer or constable must return the thing unless—
+- Section 128: repealed, on 30 June 2013, by [section 201(9)](../2012/24-search-and-surveillance-act-2012.md#DLM4355905) of the Search and Surveillance Act 2012 (2012 No 24).
 
-- (a) proceedings in respect of which the thing may afford evidence were instituted within 90 days of its seizure, and those proceedings (including any appeal) have not been completed, or the time within which an appeal may be lodged in those proceedings has not expired; or
-- (b) there is an order in force under [section 129](#DLM2141032) in respect of the thing; or
-- (c) the enforcement officer or constable is otherwise authorised to retain, destroy, or dispose of the thing other than by returning it to the person from whom it was seized; or
-- (d) the person to whom it is to be returned cannot be found or does not wish to take back the thing.
+</details>
 
-(3) A thing may be returned conditionally or under such terms and conditions as the relevant AML/CFT supervisor or the Commissioner (as the case may require) thinks fit.
-
-(4) A thing may not be returned if it is, or is liable to be, forfeited to the Crown.
+*\[Repealed\]*
 
 <a id="DLM2141032"></a>
 
 #### 129 Order to retain things seized
 
-(1) If an enforcement officer or constable wishes to retain any thing seized under this subpart for more than 90 days, he or she may apply to a District Court for an order under this section.
+<details><summary>Amendment history</summary>
 
-(2) A District Court Judge, Community Magistrate, or Justice of the Peace may make an order under this section if he or she is satisfied that retention of the thing is necessary—
+- Section 129: repealed, on 30 June 2013, by [section 201(9)](../2012/24-search-and-surveillance-act-2012.md#DLM4355905) of the Search and Surveillance Act 2012 (2012 No 24).
 
-- (a) for the purpose of investigating an alleged offence or a civil liability act under this Part; or
-- (b) as evidence of an alleged offence or a civil liability act under this Part; or
-- (c) to secure evidence of an alleged offence or a civil liability act under this Part.
+</details>
 
-(3) An order made under this section may be made for any period of up to 4 years.
-
-(4) If made for a shorter period, the order may be renewed at any interval, but the total period of the order, with any renewals, may not exceed 4 years.
-
-(5) Before making an application, the enforcement officer or constable must—
-
-- (a) take reasonable steps to discover who has an interest in the thing; and
-- (b) if practicable, notify each person who the enforcement officer or constable believes has such an interest in the proposed application and any application for a renewal.
+*\[Repealed\]*
 
 <a id="DLM2141033"></a>
 
@@ -2862,11 +2876,11 @@ Transitional and savings provisions relating to the coming into force of this Ac
 
 The [Financial Transactions Reporting Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) is amended by repealing paragraphs (a) to (f), (h), (i), and (k) of the definition of **financial institution** in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md).
 
-OIC
+OIC (SR 2011/221) 2013-06-30
 
 [Financial Transactions Reporting Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md)
 
-OIC, but may not be brought into force before all of Part 2 (ss 9–71) are brought into force — see s 2(5)
+Brought into force immediately after rest of Act commenced by cl 2(2).
 
 <a id="DLM2353140"></a>
 
@@ -3093,88 +3107,11 @@ Section 47A(1)(a): insert after subparagraph (i):
 
 #### Financial Transactions Reporting (Interpretation) Regulations 1997 (SR 1997/48)
 
-**Search and Surveillance Act 2012**
-
-2012-04-05
-
-see section 2
-
-<a id="DLM4839805"></a>
-
-#### 1 Title
-
-This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
-
-<a id="DLM4839806"></a>
-
-#### 2 Commencement
-
-(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
-
-(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
-
-(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
-
-(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
-
-<details><summary>Amendment history</summary>
-
-- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
-
-</details>
-
-<a id="DLM4839809"></a>
-
-## Part 1 General provisions
-
-<a id="DLM4839810"></a>
-
-#### 5 Purpose
-
-The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
-
-- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
-- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
-- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
-
-<a id="DLM4839811"></a>
-
-## Part 5 Amendments, repeals, and miscellaneous provisions
-
-<a id="DLM4839812"></a>
-
-### Subpart 4 Regulation-making powers, transitional provisions, and review provision
-
-### Transitional provisions
-
-<a id="DLM4839814"></a>
-
-#### 351 Transitional provision relating to provisions brought into force under section 2
-
-(1) Despite any amendment in Part 5 of this Act,—
-
-- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
-
-(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
-
-(3) In this section,—
-
-**authorising Act** means an Act amended by Part 5
-
-**continuing warrant** means a warrant or other authority issued under an authorising Act—
-
-- (a) before the relevant commencement; or
-- (b) on or after that date on an application made before that date
-
-**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
-
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009. The reprint incorporates all the amendments to the Act as at 12 December 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009. The reprint incorporates all the amendments to the Act as at 30 June 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3217,7 +3154,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 [Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2012](../2012/98-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2012.md#DLM4109800) (2012 No 98)
 
-Search and Surveillance Act 2012 (2012 No 24): [section 201(2)](../2012/24-search-and-surveillance-act-2012.md#DLM4355905)
+Search and Surveillance Act 2012 (2012 No 24): [section 201](../2012/24-search-and-surveillance-act-2012.md#DLM4355905)
 
 [Anti-Money Laundering and Countering Financing of Terrorism Act Commencement Order 2011](../../../secondary-legislation/pco-drafted/2011/221-anti-money-laundering-and-countering-financing-of-terrorism-act-commencement.md#DLM3831000) (SR 2011/221)
 
