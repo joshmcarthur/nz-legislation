@@ -10,9 +10,9 @@ gazetted: "2011-05-19"
 
 # State Sector (Application of Certain Provisions to Transfer of Functions from Ministry of Fisheries to Ministry of Agriculture and Forestry) Order 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/136-state-sector-application-of-certain-provisions-to-transfer-of-functions-from.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/136-state-sector-application-of-certain-provisions-to-transfer-of-functions-from.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/136-state-sector-application-of-certain-provisions-to-transfer-of-functions-from.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/136/en/2012-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/136-state-sector-application-of-certain-provisions-to-transfer-of-functions-from.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/136-state-sector-application-of-certain-provisions-to-transfer-of-functions-from.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/136-state-sector-application-of-certain-provisions-to-transfer-of-functions-from.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/136/en/2013-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 April 2012
+**Version as at:** 30 June 2013
 
 Anand Satyanand, Governor-General
 
@@ -64,12 +64,12 @@ This order comes into force on 1 July 2011.
 
 #### 5 Application of consequential changes to references provisions
 
-[Sections 30H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and [30I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 apply to things coming into force, entered into, or created during the transitional period of 24 months, beginning on 1 July 2011 and ending on 30 June 2013, after the transfer of functions specified in [clause 4](#DLM3698407).
+[Sections 30H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and [30I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 apply to things coming into force, entered into, or created during the transitional period of 60 months, beginning on 1 July 2011 and ending on 30 June 2016, after the transfer of functions specified in [clause 4](#DLM3698407).
 
 <details><summary>Amendment history</summary>
 
-- Clause 5: amended, on 30 April 2012, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/55-state-sector-application-of-certain-provisions-to-transfer-of-functions-from.md) of the State Sector (Application of Certain Provisions to Transfer of Functions from Ministry of Fisheries to Ministry of Agriculture and Forestry) Amendment Order 2012 (SR 2012/55).
-- Clause 5: amended, on 30 April 2012, by [clause 4(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/55-state-sector-application-of-certain-provisions-to-transfer-of-functions-from.md) of the State Sector (Application of Certain Provisions to Transfer of Functions from Ministry of Fisheries to Ministry of Agriculture and Forestry) Amendment Order 2012 (SR 2012/55).
+- Clause 5: amended, on 30 June 2013, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/254-state-sector-application-of-certain-provisions-to-transfer-of-functions-from.md) of the State Sector (Application of Certain Provisions to Transfer of Functions from Ministry of Fisheries to Ministry of Agriculture and Forestry) Amendment Order 2013 (SR 2013/254).
+- Clause 5: amended, on 30 June 2013, by [clause 4(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/254-state-sector-application-of-certain-provisions-to-transfer-of-functions-from.md) of the State Sector (Application of Certain Provisions to Transfer of Functions from Ministry of Fisheries to Ministry of Agriculture and Forestry) Amendment Order 2013 (SR 2013/254).
 
 </details>
 
@@ -83,7 +83,7 @@ Date of notification in *Gazette*: 19 May 2011.
 
 ### 1 General
 
-This is a reprint of the State Sector (Application of Certain Provisions to Transfer of Functions from Ministry of Fisheries to Ministry of Agriculture and Forestry) Order 2011. The reprint incorporates all the amendments to the order as at 30 April 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the State Sector (Application of Certain Provisions to Transfer of Functions from Ministry of Fisheries to Ministry of Agriculture and Forestry) Order 2011. The reprint incorporates all the amendments to the order as at 30 June 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -95,7 +95,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -124,4 +124,4 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-State Sector (Application of Certain Provisions to Transfer of Functions from Ministry of Fisheries to Ministry of Agriculture and Forestry) Amendment Order 2012 (SR 2012/55): [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/55-state-sector-application-of-certain-provisions-to-transfer-of-functions-from.md)
+[State Sector (Application of Certain Provisions to Transfer of Functions from Ministry of Fisheries to Ministry of Agriculture and Forestry) Amendment Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/254-state-sector-application-of-certain-provisions-to-transfer-of-functions-from.md) (SR 2013/254)
