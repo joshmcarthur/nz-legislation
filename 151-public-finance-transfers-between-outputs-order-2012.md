@@ -10,9 +10,9 @@ gazetted: "2012-06-28"
 
 # Public Finance (Transfers Between Outputs) Order 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/151-public-finance-transfers-between-outputs-order-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/151-public-finance-transfers-between-outputs-order-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/151-public-finance-transfers-between-outputs-order-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/151/en/2013-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/151-public-finance-transfers-between-outputs-order-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/151-public-finance-transfers-between-outputs-order-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/151-public-finance-transfers-between-outputs-order-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/151/en/2013-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 March 2013
+**Version as at:** 30 June 2013
 
 Jerry Mateparae, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This order is administered by the Treasury.
+
+<details><summary>Amendment history</summary>
+
+- Public Finance (Transfers Between Outputs) Order 2012: revoked, on 30 June 2013, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/261-public-finance-transfers-between-outputs-order-2013.md) of the Public Finance (Transfers Between Outputs) Order 2013 (SR 2013/261).
+
+</details>
 
 Pursuant to [section 26A](../../../act/public/1989/44-public-finance-act-1989.md#DLM161651) of the Public Finance Act 1989, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
 
@@ -192,7 +198,7 @@ Date of notification in *Gazette*: 28 June 2012.
 
 ### 1 General
 
-This is a reprint of the Public Finance (Transfers Between Outputs) Order 2012. The reprint incorporates all the amendments to the Order as at 26 March 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Public Finance (Transfers Between Outputs) Order 2012. The reprint incorporates all the amendments to the order as at 30 June 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -232,5 +238,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Public Finance (Transfers Between Outputs) Order 2013 (SR 2013/261): [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/261-public-finance-transfers-between-outputs-order-2013.md)
 
 Appropriation (2011/12 Financial Review) Act 2013 (2013 No 7): [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/7-appropriation-2011-12-financial-review-act-2013.md)
