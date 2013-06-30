@@ -10,9 +10,9 @@ gazetted: "1999-10-14"
 
 # Health and Safety in Employment (Petroleum Exploration and Extraction) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/349-health-and-safety-in-employment-petroleum-exploration-and-extraction.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/349-health-and-safety-in-employment-petroleum-exploration-and-extraction.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/349-health-and-safety-in-employment-petroleum-exploration-and-extraction.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/349/en/2006-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/349-health-and-safety-in-employment-petroleum-exploration-and-extraction.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/349-health-and-safety-in-employment-petroleum-exploration-and-extraction.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/349-health-and-safety-in-employment-petroleum-exploration-and-extraction.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/349/en/2013-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 September 2006
+**Version as at:** 30 June 2013
 
 Michael Hardie Boys, Governor-General
 
@@ -26,7 +26,13 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Department of Labour.
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Health and Safety in Employment (Petroleum Exploration and Extraction) Regulations 1999: revoked, on 30 June 2013, by [regulation 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md) of the Health and Safety in Employment (Petroleum Exploration and Extraction) Regulations 2013 (SR 2013/208).
+
+</details>
 
 Pursuant to [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
 
@@ -938,9 +944,9 @@ Date of notification in *Gazette*: 14 October 1999.
 
 ### 1 General
 
-This is a reprint of the Health and Safety in Employment (Petroleum Exploration and Extraction) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 26 September 2006, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Health and Safety in Employment (Petroleum Exploration and Extraction) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 30 June 2013, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -978,5 +984,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Health and Safety in Employment (Petroleum Exploration and Extraction) Regulations 2013 (SR 2013/208): [regulation 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md)
 
 Testing Laboratory Registration Amendment Act 2006 (2006 No 45): [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/45-testing-laboratory-registration-amendment-act-2006.md)
