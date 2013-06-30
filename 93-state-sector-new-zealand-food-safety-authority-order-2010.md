@@ -10,9 +10,9 @@ gazetted: "2010-04-29"
 
 # State Sector (New Zealand Food Safety Authority) Order 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/93-state-sector-new-zealand-food-safety-authority-order-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/93-state-sector-new-zealand-food-safety-authority-order-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/93-state-sector-new-zealand-food-safety-authority-order-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/93/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/93-state-sector-new-zealand-food-safety-authority-order-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/93-state-sector-new-zealand-food-safety-authority-order-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/93-state-sector-new-zealand-food-safety-authority-order-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/93/en/2013-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 30 June 2013
 
 Anand Satyanand, Governor-General
 
@@ -28,7 +28,7 @@ A general outline of these changes is set out in the notes at the end of this re
 
 This order is administered by the State Services Commission.
 
-Pursuant to [sections 30A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) , [30C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), and [30K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
+Pursuant to [sections 30A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), [30C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), and [30K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
 
 **Order**
 
@@ -48,7 +48,7 @@ This order comes into force on 1 July 2010.
 
 #### 3 New Zealand Food Safety Authority omitted from Schedule 1 of State Sector Act 1988
 
-[Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)of the State Sector Act 1988 is amended by omitting the item relating to the New Zealand Food Safety Authority.
+[Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 is amended by omitting the item relating to the New Zealand Food Safety Authority.
 
 2010-07-01
 
@@ -64,11 +64,12 @@ This order comes into force on 1 July 2010.
 
 #### 5 Application of consequential changes to references provisions
 
-[Sections 30H and 30I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 apply to things coming into force, entered into, or created during the transitional period of 36 months, beginning on 1 July 2010 and ending on 30 June 2013, after the transfer of functions specified in [clause 4](#DLM2894843).
+[Sections 30H and 30I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 apply to things coming into force, entered into, or created during the transitional period of 72 months, beginning on 1 July 2010 and ending on 30 June 2016, after the transfer of functions specified in [clause 4](#DLM2894843).
 
 <details><summary>Amendment history</summary>
 
-- Clause 5: amended, on 1 July 2011, by [clause 4](../2011/95-state-sector-new-zealand-food-safety-authority-amendment-order-2011.md#DLM3619627) of the State Sector (New Zealand Food Safety Authority) Amendment Order 2011 (SR 2011/95).
+- Clause 5: amended, on 30 June 2013, by [clause 4(a)](../2013/256-state-sector-new-zealand-food-safety-authority-amendment-order-2013.md#DLM5265716) of the State Sector (New Zealand Food Safety Authority) Amendment Order 2013 (SR 2013/256).
+- Clause 5: amended, on 30 June 2013, by [clause 4(b)](../2013/256-state-sector-new-zealand-food-safety-authority-amendment-order-2013.md#DLM5265716) of the State Sector (New Zealand Food Safety Authority) Amendment Order 2013 (SR 2013/256).
 
 </details>
 
@@ -92,7 +93,7 @@ Date of notification in *Gazette*: 29 April 2010.
 
 ### 1 General
 
-This is a reprint of the State Sector (New Zealand Food Safety Authority) Order 2010. The reprint incorporates all the amendments to the order as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the State Sector (New Zealand Food Safety Authority) Order 2010. The reprint incorporates all the amendments to the order as at 30 June 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -104,7 +105,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -133,4 +134,4 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-[State Sector (New Zealand Food Safety Authority) Amendment Order 2011](#DLM2894849) (SR 2011/95)
+[State Sector (New Zealand Food Safety Authority) Amendment Order 2013](../2013/256-state-sector-new-zealand-food-safety-authority-amendment-order-2013.md#DLM5265708) (SR 2013/256)
