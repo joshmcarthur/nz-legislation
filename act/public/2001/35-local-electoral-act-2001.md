@@ -9,9 +9,9 @@ assent: "2001-05-29"
 
 # Local Electoral Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/35-local-electoral-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/35-local-electoral-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/35-local-electoral-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/35/en/2013-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/35-local-electoral-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/35-local-electoral-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/35-local-electoral-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/35/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 June 2013
+**Version as at:** 1 July 2013
 
 **Assent:** 29 May 2001
 
@@ -4404,7 +4404,7 @@ If, under [section 117(3)(b)](#DLM94773), a local authority or community board r
 
 #### 121 Illegal nomination, etc
 
-Every person commits an offence, and is liable on summary conviction to a fine not exceeding $2,000, who—
+Every person commits an offence, and is liable on conviction to a fine not exceeding $2,000, who—
 
 - (a) consents to being nominated as a candidate for an elective office knowing that he or she is incapable under any Act of holding that office; or
 - (b) signs a nomination paper purporting to nominate as a candidate a person who is, to the knowledge of the person signing, incapable under any Act of holding that office; or
@@ -4412,11 +4412,17 @@ Every person commits an offence, and is liable on summary conviction to a fine n
 
 1976 No 144 s 53
 
+<details><summary>Amendment history</summary>
+
+- Section 121: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM94786"></a>
 
 #### 122 Interfering with or influencing voters
 
-(1) Every person commits an offence, and is liable on summary conviction to a fine not exceeding $5,000, who—
+(1) Every person commits an offence, and is liable on conviction to a fine not exceeding $5,000, who—
 
 - (a) interferes in any way with any person who is about to vote with the intention of influencing or advising that person as to how he or she should vote:
 - (b) prints, publishes, distributes, or delivers to any person (using any medium or means of communication) a document, paper, notice, or message, being or purporting to be in imitation of any voting document to be used at the election or poll that,—
@@ -4437,6 +4443,12 @@ Every person commits an offence, and is liable on summary conviction to a fine n
 
 1976 No 144 s 54
 
+<details><summary>Amendment history</summary>
+
+- Section 122(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM94787"></a>
 
 #### 123 Offences in respect of official documents
@@ -4450,23 +4462,35 @@ Every person commits an offence, and is liable on summary conviction to a fine n
 - (e) obtains or has possession of any voting document, other than one issued to that person under this Act or any regulations made under this Act for the purpose of recording his or her vote, without authority:
 - (f) intentionally destroys, opens, or otherwise interferes with any ballot box or box or parcel of voting documents without authority.
 
-(2) Every person who commits an offence against subsection (1) is liable on conviction on indictment,—
+(2) Every person who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of an electoral officer or other electoral official, to imprisonment for a term not exceeding 2 years:
 - (b) in the case of any other person, to imprisonment for a term not exceeding 6 months.
 
 1976 No 144 s 56(1)–(3)
 
+<details><summary>Amendment history</summary>
+
+- Section 123(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM94788"></a>
 
 #### 124 Voting offences
 
-Every person commits an offence, and is liable on conviction on indictment to imprisonment for a term not exceeding 2 years, who—
+Every person commits an offence, and is liable on conviction to imprisonment for a term not exceeding 2 years, who—
 
 - (a) votes or applies to vote more than once at the same election or poll; or
 - (b) without authority, removes, deletes, or otherwise interferes with any voting document, or other record of a vote that has been cast.
 
 1976 No 144 s 56(4)
+
+<details><summary>Amendment history</summary>
+
+- Section 124: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM94789"></a>
 
@@ -4487,9 +4511,15 @@ Every person commits an offence, and is liable on conviction on indictment to im
 - (a) before or during the voting period at the election or poll, he or she, directly or indirectly, on his or her own or by another person, receives, or agrees or contracts for, any money, gift, loan, or valuable consideration, office, place, or employment for himself or herself or for any other person for voting or agreeing to refrain from voting:
 - (b) after the voting period at the election or poll, he or she directly or indirectly, on his or her own or by another person, receives any money or valuable consideration on account of any person having voted or refrained from voting or having induced any other person to vote or refrain from voting.
 
-(3) Every person who commits bribery is liable on conviction on indictment to imprisonment for a term not exceeding 2 years.
+(3) Every person who commits the offence of bribery is liable on conviction to imprisonment for a term not exceeding 2 years.
 
 1976 No 144 s 57
+
+<details><summary>Amendment history</summary>
+
+- Section 125(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM94790"></a>
 
@@ -4510,9 +4540,15 @@ Every person commits an offence, and is liable on conviction on indictment to im
 
 (4) Despite subsections (1) to (3), the provision of light refreshments after any meeting relating to an election or poll does not constitute the offence of treating.
 
-(5) Every person who commits the offence of treating is liable on conviction or indictment to imprisonment for a term not exceeding 2 years.
+(5) Every person who commits the offence of treating is liable on conviction to imprisonment for a term not exceeding 2 years.
 
 1976 No 144 s 58
+
+<details><summary>Amendment history</summary>
+
+- Section 126(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM94791"></a>
 
@@ -4527,9 +4563,15 @@ Every person commits an offence, and is liable on conviction on indictment to im
   - (i) impedes or prevents the free exercise of the vote of any elector:
   - (ii) compels, induces, or prevails upon any elector either to vote or to refrain from voting.
 
-(2) Every person who commits the offence of undue influence is liable on conviction on indictment to imprisonment for a term not exceeding 2 years.
+(2) Every person who commits the offence of undue influence is liable on conviction to imprisonment for a term not exceeding 2 years.
 
 1976 No 144 s 59; 1997 No 13 [s 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 127(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM94792"></a>
 
@@ -4541,9 +4583,15 @@ Every person commits an offence, and is liable on conviction on indictment to im
 - (b) having voted, votes again at the same election or poll:
 - (c) having returned a voting document, applies for or returns another voting document with the intention of returning an additional valid voting document or invalidating a vote already cast at the same election or poll (whether or not any voting document he or she returns is valid).
 
-(2) Every person who commits the offence of personation is liable on conviction on indictment to imprisonment for a term not exceeding 2 years.
+(2) Every person who commits the offence of personation is liable on conviction to imprisonment for a term not exceeding 2 years.
 
 1976 No 144 s 60; 1997 No 13 [s 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 128(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM94793"></a>
 
@@ -4571,9 +4619,15 @@ Every person commits an offence, and is liable on conviction on indictment to im
 
 (5) Every person commits an offence who contravenes or fails to comply with this section.
 
-(6) Every person who commits an offence against subsection (5) is liable on summary conviction to imprisonment for a term not exceeding 6 months.
+(6) Every person who commits an offence against subsection (5) is liable on conviction to imprisonment for a term not exceeding 6 months.
 
 1976 No 144 s 62
+
+<details><summary>Amendment history</summary>
+
+- Section 129(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM94794"></a>
 
@@ -4586,20 +4640,32 @@ Every person commits an offence, and is liable on conviction on indictment to im
 
 (2) Subsection (1)(b) does not prevent an electoral officer from disclosing the total number of voting documents so far returned at an election or poll at any time during the voting period.
 
-(3) A person who commits an offence against subsection (1) is liable on summary conviction to a fine—
+(3) A person who commits an offence against subsection (1) is liable on conviction to a fine—
 
 - (a) not exceeding $5,000 for an electoral officer or deputy electoral officer:
 - (b) not exceeding $2,000 for any other person.
 
 1976 No 144 s 63
 
+<details><summary>Amendment history</summary>
+
+- Section 130(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM94795"></a>
 
 #### 131 Penalty for electoral officer, deputy electoral officer, and other electoral officials
 
-Every electoral officer, deputy electoral officer, or other electoral official commits an offence, and is liable on summary conviction to a fine not exceeding $2,000, who is guilty of any intentional or reckless act of commission or omission contrary to the provisions of this Act or regulations made under this Act in respect of any election or poll, and for which no other penalty is imposed by this Act or regulations made under this Act.
+Every electoral officer, deputy electoral officer, or other electoral official commits an offence, and is liable on conviction to a fine not exceeding $2,000, who is guilty of any intentional or reckless act of commission or omission contrary to the provisions of this Act or regulations made under this Act in respect of any election or poll, and for which no other penalty is imposed by this Act or regulations made under this Act.
 
 1976 No 144 s 64
+
+<details><summary>Amendment history</summary>
+
+- Section 131: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Electoral expenses
 
@@ -5552,7 +5618,7 @@ For the purposes of the next triennial general election held after the commencem
 
 ### 1 General
 
-This is a reprint of the Local Electoral Act 2001. The reprint incorporates all the amendments to the Act as at 29 June 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Electoral Act 2001. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5596,6 +5662,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 [Local Electoral Amendment Act 2013](../2013/40-local-electoral-amendment-act-2013.md#DLM4803501) (2013 No 40)
 
 Local Government Act 2002 Amendment Act 2012 (2012 No 93): [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Electoral (Administration) Amendment Act 2011 (2011 No 57): [section 58](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367693)
 
