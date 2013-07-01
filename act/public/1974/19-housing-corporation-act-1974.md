@@ -9,9 +9,9 @@ assent: "1974-06-29"
 
 # Housing Corporation Act 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/19-housing-corporation-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/19-housing-corporation-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/19/en/2010-08-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/19-housing-corporation-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/19-housing-corporation-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/19/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 August 2010
+**Version as at:** 1 July 2013
 
 **Assent:** 29 June 1974
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Department of Building and Housing.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 Title
 
@@ -1093,7 +1093,7 @@ So far as concerns any lender or holder,—
 
 (2A) Subsections (1) and (2) do not prevent HNZ from continuing to use the name Housing New Zealand.
 
-(3) Any person who contravenes subsection (2) commits an offence and shall be liable on summary conviction to a fine not exceeding $100 and to a further fine not exceeding $10 for each day on which the offence has continued.
+(3) Any person who contravenes subsection (2) commits an offence and shall be liable on conviction to a fine not exceeding $100 and to a further fine not exceeding $10 for each day on which the offence has continued.
 
 1965 No 47 [s 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md)
 
@@ -1102,6 +1102,7 @@ So far as concerns any lender or holder,—
 - Section 43(1): replaced, on 1 July 2001, by [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 - Section 43(2): replaced, on 1 July 2001, by [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 - Section 43(2A): inserted, on 1 July 2001, by [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 43(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2587,7 +2588,7 @@ see section 1
 
 ### 1 General
 
-This is a reprint of the Housing Corporation Act 1974. The reprint incorporates all the amendments to the Act as at 6 August 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Housing Corporation Act 1974. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2627,6 +2628,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101): [section 6](../2010/101-affordable-housing-enabling-territorial-authorities-act-repeal-act-2010.md#DLM2925110)
 
