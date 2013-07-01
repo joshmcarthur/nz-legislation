@@ -9,9 +9,9 @@ assent: "1999-05-20"
 
 # Maritime Crimes Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/56-maritime-crimes-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/56-maritime-crimes-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/56-maritime-crimes-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/56/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/56-maritime-crimes-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/56-maritime-crimes-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/56-maritime-crimes-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/56/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2010
+**Version as at:** 1 July 2013
 
 **Assent:** 20 May 1999
 
@@ -151,12 +151,20 @@ This Act does not apply in relation to—
 
 #### 7 Penalties for crimes against sections 4 and 5
 
-(1) A person who commits a crime against [section 4(1)](#DLM28233) or section 4(2)(b) or section 4(3) or [section 5(1)](#DLM28234) or section 5(2)(b) or section 5(3) is liable on conviction on indictment to imprisonment for a term not exceeding 14 years.
+(1) A person who commits a crime against [section 4(1)](#DLM28233) or section 4(2)(b) or section 4(3) or [section 5(1)](#DLM28234) or section 5(2)(b) or section 5(3) is liable on conviction to imprisonment for a term not exceeding 14 years.
 
 (2) A person who commits a crime against [section 4(2)(a)](#DLM28233) or [section 5(2)(a)](#DLM28234),—
 
-- (a) in circumstances where the conduct concerned is the same as conduct described as murder, must on conviction on indictment be sentenced to imprisonment for life; and
-- (b) in circumstances where the conduct concerned is the same as conduct described as manslaughter, is liable on conviction on indictment to imprisonment for life.
+- (a) in circumstances where the conduct concerned is the same as conduct described as murder, must on conviction be sentenced to imprisonment for life; and
+- (b) in circumstances where the conduct concerned is the same as conduct described as manslaughter, is liable on conviction to imprisonment for life.
+
+<details><summary>Amendment history</summary>
+
+- Section 7(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 7(2)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 7(2)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Jurisdiction and application provisions
 
@@ -230,7 +238,13 @@ This Act does not apply in relation to—
 
 (5) A master commits an offence who fails, without reasonable excuse, to comply with subsection (2) or subsection (3).
 
-(6) A master who commits an offence against subsection (5) is liable on summary conviction to a fine not exceeding $500.
+(6) A master who commits an offence against subsection (5) is liable on conviction to a fine not exceeding $500.
+
+<details><summary>Amendment history</summary>
+
+- Section 11(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM28243"></a>
 
@@ -343,7 +357,7 @@ This Act does not limit the [Immigration Act 2009](../2009/51-immigration-act-20
 
 ### 1 General
 
-This is a reprint of the Maritime Crimes Act 1999. The reprint incorporates all the amendments to the Act as at 29 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Maritime Crimes Act 1999. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -383,6 +397,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
