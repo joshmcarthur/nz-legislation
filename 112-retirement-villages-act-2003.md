@@ -9,9 +9,9 @@ assent: "2003-10-30"
 
 # Retirement Villages Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/112-retirement-villages-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/112-retirement-villages-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/112-retirement-villages-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/112/en/2011-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/112-retirement-villages-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/112-retirement-villages-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/112-retirement-villages-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/112/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2011
+**Version as at:** 1 July 2013
 
 **Assent:** 30 October 2003
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Department of Building and Housing.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 <a id="DLM220368"></a>
 
@@ -1393,30 +1393,41 @@ In accordance with [sections 76 to 83](#DLM220937), a Disputes Tribunal establis
 
 #### 79 Contraventions of certain provisions an offence
 
-(1) Every person commits an offence who, without reasonable excuse, contravenes any of [sections 12](#DLM220840), [18(3)](#DLM220848), [22(1)](#DLM220854), [25(1)](#DLM220860), [32](#DLM220872), [33(1)](#DLM220873), [35](#DLM220877), [38(1)](#DLM220884), [39](#DLM220885), or [97(3)](#DLM220968), or includes any material that is false or misleading in an application for an exemption under [section 41](#DLM220887) or [section 93](#DLM220960), and is liable on summary conviction,—
+(1) Every person commits an offence who, without reasonable excuse, contravenes any of [sections 12](#DLM220840), [18(3)](#DLM220848), [22(1)](#DLM220854), [25(1)](#DLM220860), [32](#DLM220872), [33(1)](#DLM220873), [35](#DLM220877), [38(1)](#DLM220884), [39](#DLM220885), or [97(3)](#DLM220968), or includes any material that is false or misleading in an application for an exemption under [section 41](#DLM220887) or [section 93](#DLM220960), and is liable on conviction,—
 
 - (a) in the case of a person other than a body corporate, to a fine not exceeding $30,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $100,000.
 
-(2) Every person commits an offence who, without reasonable excuse, contravenes any of [sections 17](#DLM220846), [19(3)](#DLM220850), [26(1)](#DLM220862), [27(1)](#DLM220864), [28(1)](#DLM220865), [29](#DLM220866), [30(1)](#DLM220867), [34(2)](#DLM220875), [59(2)](#DLM220917), [92(2)](#DLM220959), or [98(5)](#DLM220969) and is liable on summary conviction,—
+(2) Every person commits an offence who, without reasonable excuse, contravenes any of [sections 17](#DLM220846), [19(3)](#DLM220850), [26(1)](#DLM220862), [27(1)](#DLM220864), [28(1)](#DLM220865), [29](#DLM220866), [30(1)](#DLM220867), [34(2)](#DLM220875), [59(2)](#DLM220917), [92(2)](#DLM220959), or [98(5)](#DLM220969) and is liable on conviction,—
 
 - (a) in the case of a person other than a body corporate, to a fine not exceeding $15,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $50,000.
 
-(3) Every person commits an offence who, without reasonable excuse, contravenes any of [sections 13](#DLM220841), [16](#DLM220845), [26](#DLM220862), [70(2)](#DLM220930), [92(2)](#DLM220959), [95(2)](#DLM220964), [96(4)](#DLM220966), or [98(2) and (3)](#DLM220969) and is liable on summary conviction,—
+(3) Every person commits an offence who, without reasonable excuse, contravenes any of [sections 13](#DLM220841), [16](#DLM220845), [26](#DLM220862), [70(2)](#DLM220930), [92(2)](#DLM220959), [95(2)](#DLM220964), [96(4)](#DLM220966), or [98(2) and (3)](#DLM220969) and is liable on conviction,—
 
 - (a) in the case of a person other than a body corporate, to a fine not exceeding $5,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $10,000.
 
-(4) Every auditor of a retirement village commits an offence who fails to comply with any reasonable request made under [section 47](#DLM220894) by the statutory supervisor, the Registrar, or the Retirement Commissioner and is liable on summary conviction to a fine not exceeding $10,000.
+(4) Every auditor of a retirement village commits an offence who fails to comply with any reasonable request made under [section 47](#DLM220894) by the statutory supervisor, the Registrar, or the Retirement Commissioner and is liable on conviction to a fine not exceeding $10,000.
 
-(5) Every operator of a retirement village commits an offence who fails to comply with any reasonable request made under [section 46](#DLM220892) and is liable on summary conviction to a fine not exceeding $10,000.
+(5) Every operator of a retirement village commits an offence who fails to comply with any reasonable request made under [section 46](#DLM220892) and is liable on conviction to a fine not exceeding $10,000.
 
-(6) Every person commits an offence who, without reasonable excuse, contravenes any other provision of this Act and is liable on summary conviction to a fine not exceeding $5,000.
+(6) Every person commits an offence who, without reasonable excuse, contravenes any other provision of this Act and is liable on conviction to a fine not exceeding $5,000.
 
 (7) Proceedings under this section may be commenced at any time within 3 years after the matter giving rise to the contravention arose.
 
 1986 No 5 [s 40](../1986/5-commerce-act-1986.md#DLM88402)
+
+<details><summary>Amendment history</summary>
+
+- Section 79(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 79(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 79(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 79(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 79(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 79(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM220941"></a>
 
@@ -2512,7 +2523,7 @@ The matters that must be addressed in the code of practice are requirements in r
 
 ### 1 General
 
-This is a reprint of the Retirement Villages Act 2003. The reprint incorporates all the amendments to the Act as at 1 October 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Retirement Villages Act 2003. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2552,6 +2563,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10): [sections 64–66](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM3307543)
 
