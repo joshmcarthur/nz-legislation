@@ -9,9 +9,9 @@ assent: "2011-08-29"
 
 # Freedom Camping Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/61-freedom-camping-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/61-freedom-camping-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/61-freedom-camping-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/61/en/2012-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/61-freedom-camping-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/61-freedom-camping-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/61-freedom-camping-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/61/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 August 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 29 August 2011
 
@@ -492,16 +492,23 @@ In prosecuting an offence under [section 20(1)](#DLM3742875), the prosecution do
 
 #### 25 How proceedings commenced
 
-(1) Proceedings for an offence other than an infringement offence may be commenced by an enforcement officer laying an information under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
+(1) Proceedings for an offence other than an infringement offence may be commenced by an enforcement officer filing a charging document under [section 14](81-criminal-procedure-act-2011.md#DLM3360057) of the Criminal Procedure Act 2011.
 
 (2) Proceedings for an infringement offence may be commenced by—
 
 - (a) an enforcement officer issuing an infringement notice under [section 27](#DLM3742886); or
-- (b) an enforcement officer laying an information under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
+- (b) an enforcement officer filing a charging document under [section 14](81-criminal-procedure-act-2011.md#DLM3360057) of the Criminal Procedure Act 2011.
 
 (3) Proceedings commenced in the way described in subsection (2)(a) that continue (other than by the infringement fee for the offence being paid) must be continued under [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, and that section applies accordingly with any necessary modifications.
 
 (4) Proceedings commenced in the way described in subsection (2)(b) do not require leave of a District Court Judge or Registrar under [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957.
+
+<details><summary>Amendment history</summary>
+
+- Section 25(1): amended, on 1 July 2013, by [section 413](81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 25(2)(b): amended, on 1 July 2013, by [section 413](81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM3742885"></a>
 
@@ -1201,7 +1208,7 @@ Name:
 
 ### 1 General
 
-This is a reprint of the Freedom Camping Act 2011. The reprint incorporates all the amendments to the Act as at 31 August 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Freedom Camping Act 2011. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1241,5 +1248,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](81-criminal-procedure-act-2011.md#DLM3360714)
 
 Freedom Camping Act 2011 (2011 No 61): [sections 8](#DLM3742859), [9](#DLM3742860)
