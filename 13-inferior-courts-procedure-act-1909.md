@@ -9,9 +9,15 @@ assent: "1909-12-24"
 
 # Inferior Courts Procedure Act 1909
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1909/13-inferior-courts-procedure-act-1909.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1909/13-inferior-courts-procedure-act-1909.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1909/13-inferior-courts-procedure-act-1909.md) · [Official version](https://www.legislation.govt.nz/act/public/1909/13/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1909/13-inferior-courts-procedure-act-1909.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1909/13-inferior-courts-procedure-act-1909.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1909/13-inferior-courts-procedure-act-1909.md) · [Official version](https://www.legislation.govt.nz/act/public/1909/13/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2013
 
 **Assent:** 24 December 1909
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Justice
 
@@ -21,7 +27,7 @@ An Act to make further provision for the validity of the judicial proceedings of
 
 #### 1 Short Title and commencement
 
-This Act may be cited as the Inferior Courts Procedure Act 1909, and shall come into operation on the 1st day of January 1910.
+This Act may be cited as the Inferior Courts Procedure Act 1909, and shall come into operation on 1 January 1910.
 
 <a id="DLM176590"></a>
 
@@ -29,17 +35,14 @@ This Act may be cited as the Inferior Courts Procedure Act 1909, and shall come 
 
 In this Act the term **inferior Court** means—
 
-- (a) A District Court:
-- (b) A Disputes Tribunal constituted under the [Disputes Tribunals Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281):
-- (c) A District Court Judge, Justice of the Peace, Community Magistrate, Coroner, or Referee of a Disputes Tribunal in respect of the exercise of any judicial authority conferred upon him or her by any Act.
+- (a) a District Court:
+- (b) a Disputes Tribunal constituted under the [Disputes Tribunals Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281):
+- (c) a District Court Judge, Justice of the Peace, Community Magistrate, Coroner, or Referee of a Disputes Tribunal in respect of the exercise of any judicial authority conferred upon him or her by any Act.
 
 <details><summary>Amendment history</summary>
 
-- This section was substituted, as from 1 November 1976, by section 45 Small Claims Tribunals Act 1976.
-- Paragraph (a) was substituted, as from 1 April 1980, by section 2 Inferior Courts Procedure Amendment Act 1979 (1979 No 129).
-- Paragraph (c) was amended, as from 1 April 1980, by section 2 Inferior Courts Procedure Amendment Act 1979 (1979 No 129) by substituting the words “District Court Judge” for the word “Magistrate”.
-- This section was further substituted, as from 1 March 1989, by section [82(2)](../1988/110-disputes-tribunals-act-1988.md#DLM134169) Disputes Tribunals Act 1988 (1988 No 110).
-- Subsection (2)(c) was amended, as from 30 June 1998, by section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) District Courts Amendment Act 1998 (1998 No 76), by inserting the words “Community Magistrate,”.
+- Section 2: substituted, on 1 March 1989, by [section 82(2)](../1988/110-disputes-tribunals-act-1988.md#DLM134169) of the Disputes Tribunals Act 1988 (1988 No 110).
+- Section 2(2)(c): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
 
 </details>
 
@@ -89,13 +92,19 @@ If on any appeal, whether by way of case stated or otherwise, or on any applicat
 
 #### 9 Amendment of convictions or orders for 2 offences or matters
 
-If on any appeal, whether by way of case stated or otherwise, or on any application for a writ of certiorari or *habeas corpus*, or on the return of any such writ, or on any application for a writ of prohibition, or on any application to quash or discharge any conviction, order, judgment, or warrant made, given, or issued by an inferior Court, an objection is made that any such conviction, order, judgment, or warrant wrongly comprises more than one offence or matter, whether alternatively or cumulatively, the Court in which that appeal or application is heard or by which that writ has been issued may, on such terms as to costs and otherwise as it thinks fit, amend the conviction, order, judgment, or warrant in that respect by striking out such part thereof as the Court thinks fit, and may adjudicate thereon as if that part had not been inserted therein.
+If on any appeal, whether by way of case stated or otherwise, or on any application for a writ of certiorari or *habeas corpus*, or on the return of any such writ, or on any application for a writ of prohibition, or on any application to quash or discharge any conviction, order, judgment, or warrant made, given, or issued by an inferior Court, an objection is made that any such conviction, order, judgment, or warrant wrongly comprises more than 1 offence or matter, whether alternatively or cumulatively, the Court in which that appeal or application is heard or by which that writ has been issued may, on such terms as to costs and otherwise as it thinks fit, amend the conviction, order, judgment, or warrant in that respect by striking out such part thereof as the Court thinks fit, and may adjudicate thereon as if that part had not been inserted therein.
 
 <a id="DLM176904"></a>
 
 #### 10 Amendment of conviction by substituting one offence for another
 
-If on any appeal, whether by way of case stated or otherwise, from a conviction made by an inferior Court for any offence it appears to the Court in which the appeal is heard that the evidence in the inferior Court was insufficient to support a conviction for that offence, but was sufficient to support a conviction for some offence of a similar character within the jurisdiction of the inferior Court, and that the appellant has not been misled or prejudiced in his defence by the course of trial in the inferior Court, the Court in which the appeal is heard may, on such terms as to costs or otherwise as it thinks fit, amend the conviction by substituting the last-mentioned offence for the offence mentioned in the conviction, and shall thereupon adjudicate upon the appeal in the same manner as if the conviction had originally been made in its amended form on an information duly charging the appellant with the offence so substituted.
+If on any appeal, whether by way of case stated or otherwise, from a conviction made by an inferior Court for any offence it appears to the Court in which the appeal is heard that the evidence in the inferior Court was insufficient to support a conviction for that offence, but was sufficient to support a conviction for some offence of a similar character within the jurisdiction of the inferior Court, and that the appellant has not been misled or prejudiced in his defence by the course of trial in the inferior Court, the Court in which the appeal is heard may, on such terms as to costs or otherwise as it thinks fit, amend the conviction by substituting the last-mentioned offence for the offence mentioned in the conviction, and shall thereupon adjudicate upon the appeal in the same manner as if the conviction had originally been made in its amended form on a charging document duly charging the appellant with the offence so substituted.
+
+<details><summary>Amendment history</summary>
+
+- Section 10: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM176905"></a>
 
@@ -107,9 +116,9 @@ In any of the cases mentioned in any of the 4 last preceding sections, the Court
 
 #### 12 Power of Justices and District Court Judges to amend convictions or orders
 
-(1) If any omission or mistake is made in any conviction or order drawn up by any Justice of the Peace or District Court Judge, and sufficient grounds were in proof before him to have authorised the drawing up of that conviction or order free from that omission or mistake, the Justice or District Court Judge may at any time thereafter, before the conviction or order has been quashed by the High Court or by any other Court having jurisdiction in that behalf, draw up an amended conviction or order in lieu of that in which the omission or mistake exists, and lodge the amended conviction or order with the Registrar of the High Court, to be filed by him in accordance with the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
+(1) If any omission or mistake is made in any conviction or order drawn up by any Justice of the Peace or District Court Judge, and sufficient grounds were in proof before him to have authorised the drawing up of that conviction or order free from that omission or mistake, the Justice or District Court Judge may at any time thereafter, before the conviction or order has been quashed by the High Court or by any other Court having jurisdiction in that behalf, draw up an amended conviction or order in lieu of that in which the omission or mistake exists, and lodge the amended conviction or order with the Registrar of the High Court, to be filed by him in accordance with the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902).
 
-(1A) If any omission or mistake is made in any conviction or order drawn up by any Community Magistrate, and sufficient grounds were in proof before that Community Magistrate to have authorised the drawing up of that conviction or order free from that omission or mistake, that Community Magistrate may at any time thereafter, before the conviction or order has been quashed by a District Court presided over by a District Court Judge or by any other Court having jurisdiction in that behalf, draw up an amended conviction or order in lieu of that in which the omission or mistake exists, and lodge the amended conviction or order with the Registrar of the District Court, to be filed by that Registrar in accordance with the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
+(1A) If any omission or mistake is made in any conviction or order drawn up by any Community Magistrate, and sufficient grounds were in proof before that Community Magistrate to have authorised the drawing up of that conviction or order free from that omission or mistake, that Community Magistrate may at any time thereafter, before the conviction or order has been quashed by a District Court presided over by a District Court Judge or by any other Court having jurisdiction in that behalf, draw up an amended conviction or order in lieu of that in which the omission or mistake exists, and lodge the amended conviction or order with the Registrar of the District Court, to be filed by that Registrar in accordance with the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902).
 
 (2) The powers hereby conferred upon a Justice of the Peace or Community Magistrate or District Court Judge may be exercised notwithstanding the fact that the defective conviction or order has been theretofore already lodged and filed in the High Court, or removed into the High Court or any other Court of competent jurisdiction in that behalf by certiorari or otherwise, and notwithstanding the fact that proceedings by way of certiorari or otherwise have been theretofore already commenced in respect of that conviction or order.
 
@@ -119,9 +128,16 @@ In any of the cases mentioned in any of the 4 last preceding sections, the Court
 
 <details><summary>Amendment history</summary>
 
-- The references in this section to “High Court” and “District Court Judge” replace earlier references to “Supreme Court” and “Magistrate”, pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124) and section [18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125), respectively.
-- Subsection (1A) was inserted, as from 30 June 1998, by section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) District Courts Amendment Act 1998 (1998 No 76).
-- Subsections (2) and (3) were amended, as from 30 June 1998, by section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) District Courts Amendment Act 1998 (1998 No 76), by inserting the words “or Community Magistrate”.
+- Section 12 heading: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 12(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 12(1): amended, on 1 April 1980, by [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 12(1): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 12(1A): inserted, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 12(1A): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 12(2): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 12(2): amended, on 1 April 1980, by [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 12(3): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 12(3): amended, on 1 April 1980, by [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 
 </details>
 
@@ -131,7 +147,7 @@ In any of the cases mentioned in any of the 4 last preceding sections, the Court
 
 <details><summary>Amendment history</summary>
 
-- Section 13 was repealed, as from 1 April 1958, by section [214(1)](../1957/87-summary-proceedings-act-1957.md#DLM314306) Summary Proceedings Act 1957.
+- Section 13: repealed, on 1 April 1958, by [section 214(1)](../1957/87-summary-proceedings-act-1957.md#DLM314306) of the Summary Proceedings Act 1957 (1957 No 87).
 
 </details>
 
@@ -147,14 +163,13 @@ Nothing in this Act shall be so construed as to restrict or exclude the operatio
 
 #### 15 Repeals
 
-(1) The Acts mentioned in the Schedule hereto are hereby repealed to the extent indicated in that Schedule.
+(1) The Acts mentioned in the [Schedule](#DLM176916) are hereby repealed to the extent indicated in that Schedule.
 
 (2) The repeal of sections 318 to 322 of the Justices of the Peace Act 1908 shall not be so construed as to take away or affect the powers of the High Court to issue a writ of prohibition in respect of any proceedings of Justices of the Peace or District Court Judges without or in excess of their jurisdiction in the same manner in which that Court might have heretofore issued such a writ independently of the sections so repealed.
 
 <details><summary>Amendment history</summary>
 
-- The Justices of the Peace Act 1908 referred to in subsection (2) was repealed by section 390 Justices of the Peace Act 1927, and that Act was repealed by section [214(1)](../1957/87-summary-proceedings-act-1957.md#DLM314306) Summary Proceedings Act 1957.
-- The reference in subsection (2) to “the High Court” replaces an earlier references to “the Supreme Court”, pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- Section 15(2): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
@@ -162,8 +177,38 @@ Nothing in this Act shall be so construed as to restrict or exclude the operatio
 
 ## Schedule Enactments repealed
 
-Section [15(1)](#DLM176913)
+[s 15(1)](#DLM176913)
 
-- 1908, No 89—The [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md): Section [76](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md).
-- 1908, No 91—The Justices of the Peace Act 1908: Section 324, and sections 318 to 322.
-- 1908, No 120—The Mining Act 1908: Section 354.
+<a id="DLM4504201"></a>
+
+#### Judicature Act 1908 (1908 No 89)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md).*
+
+<a id="DLM4504202"></a>
+
+#### Justices of the Peace Act 1908 (1908 No 91)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM4504203"></a>
+
+#### Mining Act 1908 (1908 No 120)
+
+*Amendment(s) incorporated in the Act(s).*
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Inferior Courts Procedure Act 1909. The eprint incorporates all the amendments to the Act as at 1 July 2013. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
