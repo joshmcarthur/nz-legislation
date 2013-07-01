@@ -9,9 +9,9 @@ assent: "1993-05-17"
 
 # Historic Places Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/38-historic-places-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/38-historic-places-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/38/en/2012-03-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/38-historic-places-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/38-historic-places-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/38/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 March 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 17 May 1993
 
@@ -1609,9 +1609,15 @@ The Trust shall cause printed copies of all bylaws to be kept at an office of th
 
 #### 65 Penalty for breach of bylaws
 
-Every person commits an offence and is liable on summary conviction to a fine not exceeding $500 who acts in contravention of or fails to comply with any bylaw under this Act.
+Every person commits an offence and is liable on conviction to a fine not exceeding $500 who acts in contravention of or fails to comply with any bylaw under this Act.
 
 1980 No 16 s 24
+
+<details><summary>Amendment history</summary>
+
+- Section 65: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Employees
 
@@ -2043,10 +2049,16 @@ The members of the Council are entitled to be paid, out of money appropriated by
 
 without the authority of the Trust or any person or body authorised by the Trust in that behalf.
 
-(2) Every person who commits an offence against subsection (1) is liable on summary conviction,—
+(2) Every person who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of destruction, to a fine not exceeding $100,000:
 - (b) in the case of damage or modification, to a fine not exceeding $40,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 97(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM301616"></a>
 
@@ -2059,10 +2071,16 @@ without the authority of the Trust or any person or body authorised by the Trust
 
 otherwise than in accordance with the provisions of that heritage covenant.
 
-(2) Every person who commits an offence against subsection (1) is liable on summary conviction,—
+(2) Every person who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of destruction, to a fine not exceeding $100,000:
 - (b) in the case of damage or modification, to a fine not exceeding $40,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 98(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM301617"></a>
 
@@ -2075,22 +2093,34 @@ otherwise than in accordance with the provisions of that heritage covenant.
 
 without the authority of the Trust or any person or body authorised by the Trust in that behalf.
 
-(2) Every person who commits an offence against subsection (1) is liable on summary conviction,—
+(2) Every person who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of destruction, to a fine not exceeding $100,000:
 - (b) in the case of damage or modification, to a fine not exceeding $40,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 99(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM301618"></a>
 
 #### 100 Offence of breaching conditions of authority
 
-Every person commits an offence and is liable on summary conviction to a fine not exceeding $40,000 who contravenes or fails to comply with any condition imposed under [section 14(1)](#DLM300610) or [section 15](#DLM300613).
+Every person commits an offence and is liable on conviction to a fine not exceeding $40,000 who contravenes or fails to comply with any condition imposed under [section 14(1)](#DLM300610) or [section 15](#DLM300613).
+
+<details><summary>Amendment history</summary>
+
+- Section 100: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM301619"></a>
 
 #### 101 Offence of refusing access, etc
 
-Every person commits an offence and is liable on summary conviction to a fine not exceeding $2,500 who—
+Every person commits an offence and is liable on conviction to a fine not exceeding $2,500 who—
 
 - (a) refuses to let a person authorised by or under [section 21](#DLM300633) to have access to an archaeological site or historic place for a purpose referred to in that section; or
 - (b) obstructs any person—
@@ -2098,13 +2128,26 @@ Every person commits an offence and is liable on summary conviction to a fine no
   - (ii) in the carrying out of any investigation pursuant to a condition imposed under [section 15(1)](#DLM300613); or
   - (iii) in the exercise of any power referred to in [section 21(3)](#DLM300633).
 
+<details><summary>Amendment history</summary>
+
+- Section 101: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM301620"></a>
 
 #### 102 Offence of carrying out archaeological investigation in breach of conditions or without written permission
 
-(1) Every person who carries out an archaeological investigation that is subject to any conditions imposed by the Trust under [section 18(1)](#DLM300616) commits an offence and is liable on summary conviction to a fine not exceeding $40,000 who contravenes, or fails to comply with, any of those conditions.
+(1) Every person who carries out an archaeological investigation that is subject to any conditions imposed by the Trust under [section 18(1)](#DLM300616) commits an offence and is liable on conviction to a fine not exceeding $40,000 who contravenes, or fails to comply with, any of those conditions.
 
-(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $40,000 who carries out an archaeological investigation without the written permission of the Trust under [section 18(1)](#DLM300616).
+(2) Every person commits an offence and is liable on conviction to a fine not exceeding $40,000 who carries out an archaeological investigation without the written permission of the Trust under [section 18(1)](#DLM300616).
+
+<details><summary>Amendment history</summary>
+
+- Section 102(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 102(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM301621"></a>
 
@@ -2117,16 +2160,22 @@ Every person commits an offence and is liable on summary conviction to a fine no
 
 without (in the case of an historic place) the authority of the Trust or any person or body authorised by the Trust for the purpose or (in the case of a wahi tapu) the authority of the Maori Heritage Council or any person or body authorised by the Council for the purpose.
 
-(2) Every person who commits an offence against subsection (1) is liable on summary conviction,—
+(2) Every person who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of demolition or destruction, to a fine not exceeding $100,000:
 - (b) in the case of alteration, extension, damage, or modification, to a fine not exceeding $40,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 103(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM301622"></a>
 
 #### 104 Other offences
 
-Every person commits an offence and is liable on summary conviction to a fine not exceeding $2,500 who, without the authority of the Trust or any person or body authorised by the Trust in that behalf,—
+Every person commits an offence and is liable on conviction to a fine not exceeding $2,500 who, without the authority of the Trust or any person or body authorised by the Trust in that behalf,—
 
 - (a) intentionally enters upon any land or historic place vested in or under the control of the Trust otherwise than in accordance with any bylaw made by the Trust in respect of such land; or
 - (b) intentionally takes any animal or vehicle upon any land vested in or under the control of the Trust otherwise than in accordance with any bylaw made by the Trust in respect of such land; or
@@ -2141,6 +2190,7 @@ Every person commits an offence and is liable on summary conviction to a fine no
 
 <details><summary>Amendment history</summary>
 
+- Section 104: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 104(d): amended, on 27 March 2008, by [section 5](../2008/12-historic-places-amendment-act-2008.md#DLM1209009) of the Historic Places Amendment Act 2008 (2008 No 12).
 
 </details>
@@ -2219,7 +2269,7 @@ is convicted of an offence against [section 338(1)(a)](../1991/69-resource-manag
 
 (2) If the offender, after being so required, fails to give his or her name or address, or gives a false name or address, or wilfully continues the offence, he or she commits a further offence against this Act.
 
-(3) Every person who commits an offence against this section is liable on summary conviction to a fine not exceeding $2,000.
+(3) Every person who commits an offence against this section is liable on conviction to a fine not exceeding $2,000.
 
 (4) The Trust may apply to the court for a writ of injunction to restrain any person from breach of any duty or obligation imposed upon him or her by this Act, if he or she has threatened or already commenced to commit the breach or the Trust has reasonable cause to believe that such a breach is likely to occur.
 
@@ -2228,16 +2278,21 @@ is convicted of an offence against [section 338(1)(a)](../1991/69-resource-manag
 <details><summary>Amendment history</summary>
 
 - Section 107(1): amended, on 1 October 2000, by [section 12](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67196) of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
+- Section 107(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
 <a id="DLM301628"></a>
 
-#### 108 Time within which information may be laid
+#### 108 Time for filing charging document
 
-Notwithstanding anything in the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), any information in respect of any offence against this Act may be laid at any time within 12 months from the time the offence was committed.
+Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this Act ends on the date that is 12 months after the date on which the offence was committed.
 
-1980 No 16 s 56
+<details><summary>Amendment history</summary>
+
+- Section 108: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM301629"></a>
 
@@ -2478,7 +2533,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 ### 1 General
 
-This is a reprint of the Historic Places Act 1993. The reprint incorporates all the amendments to the Act as at 13 March 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Historic Places Act 1993. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2520,6 +2575,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Building Amendment Act 2012 (2012 No 23): [section 93(5)](../2012/23-building-amendment-act-2012.md#DLM3387924)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3): [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476)
 
