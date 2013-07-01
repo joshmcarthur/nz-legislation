@@ -9,13 +9,13 @@ assent: "1981-01-21"
 
 # Family Courts Act 1980
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/161-family-courts-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/161-family-courts-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/161-family-courts-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/161/en/2011-07-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/161-family-courts-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/161-family-courts-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/161-family-courts-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/161/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 July 2011
+**Version as at:** 1 July 2013
 
 **Assent:** 21 January 1981
 
-**Commencement:** see section 1(2), (3)
+**Commencement:** see section 1
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -49,7 +49,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 2: substituted, on 13 September 2002, by [section 3](../2000/65-family-courts-amendment-act-2000.md#DLM76819) of the Family Courts Amendment Act 2000 (2000 No 65).
+- Section 2: replaced, on 13 September 2002, by [section 3](../2000/65-family-courts-amendment-act-2000.md#DLM76819) of the Family Courts Amendment Act 2000 (2000 No 65).
 
 </details>
 
@@ -104,7 +104,7 @@ Every District Court shall have a division, to be known as the Family Court.
 
 <details><summary>Amendment history</summary>
 
-- Section 6: substituted, on 20 May 2004, by [section 3](../2004/44-family-courts-amendment-act-2004.md#DLM294316) of the Family Courts Amendment Act 2004 (2004 No 44).
+- Section 6: replaced, on 20 May 2004, by [section 3](../2004/44-family-courts-amendment-act-2004.md#DLM294316) of the Family Courts Amendment Act 2004 (2004 No 44).
 
 </details>
 
@@ -153,7 +153,7 @@ Every District Court shall have a division, to be known as the Family Court.
 
 <details><summary>Amendment history</summary>
 
-- Section 9(6): added, on 2 September 1996, by section 3(2) of the District Courts Amendment Act 1996 (1996 No 119).
+- Section 9(6): inserted, on 2 September 1996, by section 3(2) of the District Courts Amendment Act 1996 (1996 No 119).
 
 </details>
 
@@ -169,8 +169,8 @@ Every District Court shall have a division, to be known as the Family Court.
 
 <details><summary>Amendment history</summary>
 
-- Section 10(2): substituted, on 18 May 2009, by [section 6](../2008/78-family-courts-amendment-act-2008.md#DLM1302211) of the Family Courts Amendment Act 2008 (2008 No 78).
-- Section 10(3): added, on 18 May 2009, by [section 6](../2008/78-family-courts-amendment-act-2008.md#DLM1302211) of the Family Courts Amendment Act 2008 (2008 No 78).
+- Section 10(2): replaced, on 18 May 2009, by [section 6](../2008/78-family-courts-amendment-act-2008.md#DLM1302211) of the Family Courts Amendment Act 2008 (2008 No 78).
+- Section 10(3): inserted, on 18 May 2009, by [section 6](../2008/78-family-courts-amendment-act-2008.md#DLM1302211) of the Family Courts Amendment Act 2008 (2008 No 78).
 
 </details>
 
@@ -203,8 +203,8 @@ Every District Court shall have a division, to be known as the Family Court.
 <details><summary>Amendment history</summary>
 
 - Section 11(1)(c): amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
-- Section 11(1)(e): substituted, on 1 February 2002, by [section 64(2)](../2001/5-property-relationships-amendment-act-2001.md#DLM87570) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
-- Section 11(1)(g): substituted, on 1 July 1992, by [section 247](../1991/142-child-support-act-1991.md#DLM257709) of the Child Support Act 1991 (1991 No 142).
+- Section 11(1)(e): replaced, on 1 February 2002, by [section 64(2)](../2001/5-property-relationships-amendment-act-2001.md#DLM87570) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 11(1)(g): replaced, on 1 July 1992, by [section 247](../1991/142-child-support-act-1991.md#DLM257709) of the Child Support Act 1991 (1991 No 142).
 - Section 11(1)(ga): inserted, on 1 November 1989, by [section 449](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM155091) of the Children, Young Persons, and Their Families Act 1989 (1989 No 24).
 - Section 11(1)(gb): inserted, on 1 July 1992, by section 2(1) of the Family Courts Amendment Act 1991 (1991 No 66).
 - Section 11(1)(gc): inserted, on 1 July 1992, by section 2(1) of the Family Courts Amendment Act 1991 (1991 No 66).
@@ -283,7 +283,7 @@ Every District Court shall have a division, to be known as the Family Court.
 
 (5) The court may grant leave under subsection (3) with or without conditions.
 
-(6) Every person who contravenes this section commits an offence against this Act and is liable on summary conviction,—
+(6) Every person who contravenes this section commits an offence against this Act and is liable on conviction,—
 
 - (a) in the case of an individual, either to imprisonment for a term not exceeding 3 months, or to a fine not exceeding $2,000:
 - (b) in the case of a body corporate, to a fine not exceeding $10,000.
@@ -295,6 +295,7 @@ Every District Court shall have a division, to be known as the Family Court.
 <details><summary>Amendment history</summary>
 
 - Section 11B: inserted, on 18 May 2009, by [section 7](../2008/78-family-courts-amendment-act-2008.md#DLM1302212) of the Family Courts Amendment Act 2008 (2008 No 78).
+- Section 11B(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -347,7 +348,7 @@ While any Family Courts Rules are in force, all proceedings in a Family Court (a
 
 <details><summary>Amendment history</summary>
 
-- Section 12: substituted, on 13 September 2002, by [section 4](../2000/65-family-courts-amendment-act-2000.md#DLM76827) of the Family Courts Amendment Act 2000 (2000 No 65).
+- Section 12: replaced, on 13 September 2002, by [section 4](../2000/65-family-courts-amendment-act-2000.md#DLM76827) of the Family Courts Amendment Act 2000 (2000 No 65).
 
 </details>
 
@@ -385,13 +386,13 @@ Notwithstanding anything in [section 11](#DLM42279), a District Court may—
 
 (3) Nothing in [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 shall apply in respect of Family Court Judges or the business of Family Courts.
 
-(4) Nothing in [sections 73 to 78A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 applies to Family Courts, Family Court Judges, or the business of Family Courts, except to the extent that some enactment other than that Act provides.
+(4) Nothing in [sections 73 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 applies to Family Courts, Family Court Judges, or the business of Family Courts, except to the extent that some enactment other than that Act provides.
 
 <details><summary>Amendment history</summary>
 
 - Section 16(3): amended, on 2 September 1996, by section 3(3) of the District Courts Amendment Act 1996 (1996 No 119).
-- Section 16(4): added, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
-- Section 16(4): amended, on 23 July 2011, by [section 4](../2011/38-family-courts-amendment-act-2011.md#DLM3556607) of the Family Courts Amendment Act 2011 (2011 No 38).
+- Section 16(4): inserted, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
+- Section 16(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -549,12 +550,6 @@ Notwithstanding anything in [section 11](#DLM42279), a District Court may—
 
 *Amendment(s) incorporated in the [Act(s)](../1975/53-domestic-actions-act-1975.md#DLM434467).*
 
-<a id="DLM2943803"></a>
-
-#### Interpretation Act 1999 (1999 No 85)
-
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1924/11-acts-interpretation-act-1924.md).*
-
 <a id="DLM2943805"></a>
 
 #### Marriage Act 1955 (1955 No 92) (RS Vol 9, p 365)
@@ -563,7 +558,7 @@ Notwithstanding anything in [section 11](#DLM42279), a District Court may—
 
 <a id="DLM2943808"></a>
 
-#### Matrimonial Property Act 1976 (1976 No 166) (RS Vol 26, p 491)
+#### Matrimonial Property Act 1976 (1976 No 166)
 
 *Amendment(s) incorporated in the [Act(s)](../1976/166-matrimonial-property-act-1976.md#DLM440944).*
 
@@ -577,7 +572,7 @@ Notwithstanding anything in [section 11](#DLM42279), a District Court may—
 
 ### 1 General
 
-This is a reprint of the Family Courts Act 1980. The reprint incorporates all the amendments to the Act as at 23 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Family Courts Act 1980. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -616,9 +611,9 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • running heads (the information that appears at the top of each page)
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
-### 5 List of amendments incorporated in this eprint (most recent first)
+### 5 List of amendments incorporated in this reprint (most recent first)
 
-[Family Courts Amendment Act 2011](../2011/38-family-courts-amendment-act-2011.md#DLM3556602) (2011 No 38)
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Family Courts Amendment Act 2008](../2008/78-family-courts-amendment-act-2008.md#DLM1302200) (2008 No 78)
 
@@ -638,13 +633,15 @@ State Sector Amendment Act 2003 (2003 No 41): [section 14](https://github.com/jo
 
 District Courts Amendment Act 2002 (2002 No 63): [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md)
 
-Property (Relationships) Amendment Act 2001 (2001 No 5): [section 64(1), (2), (7)(b)](../2001/5-property-relationships-amendment-act-2001.md#DLM87570)
+Property (Relationships) Amendment Act 2001 (2001 No 5): [section 64(2)](../2001/5-property-relationships-amendment-act-2001.md#DLM87570)
 
 [Family Courts Amendment Act 2000](../2000/65-family-courts-amendment-act-2000.md#DLM76812) (2000 No 65)
 
 District Courts Amendment Act 1996 (1996 No 119): section 3(2), (3)
 
 Child Support Act 1991 (1991 No 142): [section 247](../1991/142-child-support-act-1991.md#DLM257709)
+
+Family Courts Amendment Act 1991 (1991 No 66): section 2(1)
 
 Children, Young Persons, and Their Families Act 1989 (1989 No 24): [section 449](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM155091)
 
