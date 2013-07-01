@@ -9,9 +9,9 @@ assent: "1948-11-12"
 
 # Tuberculosis Act 1948
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1948/36-tuberculosis-act-1948.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1948/36-tuberculosis-act-1948.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1948/36-tuberculosis-act-1948.md) · [Official version](https://www.legislation.govt.nz/act/public/1948/36/en/2009-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1948/36-tuberculosis-act-1948.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1948/36-tuberculosis-act-1948.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1948/36-tuberculosis-act-1948.md) · [Official version](https://www.legislation.govt.nz/act/public/1948/36/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 January 2009
+**Version as at:** 1 July 2013
 
 **Assent:** 12 November 1948
 
@@ -547,13 +547,13 @@ Every person who commits an offence against this Act for which no penalty is pro
 
 #### 27 Offences punishable summarily
 
-All proceedings in respect of offences against this Act or against any regulations made under or pursuant to this Act shall be taken in a summary way under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
-
 <details><summary>Amendment history</summary>
 
-- Section 27: amended, on 1 April 1958, pursuant to [section 214(1)](../1957/87-summary-proceedings-act-1957.md#DLM314306) of the Summary Proceedings Act 1957 (1957 No 87).
+- Section 27: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM248861"></a>
 
@@ -618,7 +618,7 @@ All moneys payable and expenses incurred by the Minister or any government depar
 
 ### 1 General
 
-This is a reprint of the Tuberculosis Act 1948. The reprint incorporates all the amendments to the Act as at 24 January 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Tuberculosis Act 1948. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -659,6 +659,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
+
 Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
 
 Relationships (Statutory References) Act 2005 (2005 No 3): [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795)
@@ -688,8 +690,6 @@ Tuberculosis Amendment Act 1973 (1973 No 97)
 State Services Act 1962 (1962 No 132): section 3(10)
 
 Tuberculosis Amendment Act 1958 (1958 No 98)
-
-Summary Proceedings Act 1957 (1957 No 87): [section 214(1)](../1957/87-summary-proceedings-act-1957.md#DLM314306)
 
 Tuberculosis Amendment Act 1957 (1957 No 75)
 
