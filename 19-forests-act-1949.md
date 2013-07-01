@@ -9,9 +9,9 @@ assent: "1949-10-11"
 
 # Forests Act 1949
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1949/19-forests-act-1949.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1949/19-forests-act-1949.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1949/19-forests-act-1949.md) · [Official version](https://www.legislation.govt.nz/act/public/1949/19/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1949/19-forests-act-1949.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1949/19-forests-act-1949.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1949/19-forests-act-1949.md) · [Official version](https://www.legislation.govt.nz/act/public/1949/19/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 11 October 1949
 
@@ -995,7 +995,7 @@ Nothing done by any forestry officer, by an employee of the Ministry, or by any 
 
 #### 54 False entries or returns
 
-Every person who makes or causes to be made, in any book, return, declaration, or statement required by this Act or by the regulations thereunder to be kept or made, any entry or writing which he knows to be false in any material particular commits an offence and shall be liable on summary conviction to a fine not exceeding $500:
+Every person who makes or causes to be made, in any book, return, declaration, or statement required by this Act or by the regulations thereunder to be kept or made, any entry or writing which he knows to be false in any material particular commits an offence and shall be liable on conviction to a fine not exceeding $500:
 
 provided that if it be proved that the payment of royalties or other moneys payable to the Crown has been evaded, and that the false entry or writing has been made or used for any purpose in connection with the evasion, the court may add to the fine imposed on the conviction a further penalty not exceeding 3 times the amount of the moneys, the payment whereof shall be proved to have been so evaded.
 
@@ -1003,6 +1003,7 @@ provided that if it be proved that the payment of royalties or other moneys paya
 
 <details><summary>Amendment history</summary>
 
+- Section 54: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 54: amended, on 19 November 1976, by section 12 of the Forests Amendment Act 1976 (1976 No 45).
 
 </details>
@@ -1096,7 +1097,7 @@ Every person commits an offence against this Act who—
 
 #### 61 General penalty for offences
 
-Every person who commits an offence against this Act shall be liable on summary conviction,—
+Every person who commits an offence against this Act shall be liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $2,000 and, if the offence is a continuing one, to a further fine not exceeding $200 for every day during which the offence continues:
 - (b) in the case of a body corporate, to a fine not exceeding $12,000, and, if the offence is a continuing one, to a fine not exceeding $1,200 for every day during which the offence continues.
@@ -1104,6 +1105,7 @@ Every person who commits an offence against this Act shall be liable on summary 
 <details><summary>Amendment history</summary>
 
 - Section 61: replaced, on 1 July 1987, by section 10(1) of the Forests Amendment Act 1987 (1987 No 118).
+- Section 61: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1943,9 +1945,9 @@ Every person commits an offence who—
 
 #### 67U Penalties
 
-(1) Every person who commits an offence against any of paragraphs (a) to (f) of [section 67T](#DLM256684) is liable on summary conviction to a fine not exceeding $200,000, and, if the offence is a continuing one, to a further fine not exceeding $10,000 for every day or part of a day during which the offence continues.
+(1) Every person who commits an offence against any of paragraphs (a) to (f) of [section 67T](#DLM256684) is liable on conviction to a fine not exceeding $200,000, and, if the offence is a continuing one, to a further fine not exceeding $10,000 for every day or part of a day during which the offence continues.
 
-(2) Every person who commits an offence against any of paragraphs (g) to (i) of [section 67T](#DLM256684) is liable on summary conviction to a fine not exceeding $10,000, and, if the offence is a continuing one, to a further fine not exceeding $1,000 for every day or part of a day during which the offence continues.
+(2) Every person who commits an offence against any of paragraphs (g) to (i) of [section 67T](#DLM256684) is liable on conviction to a fine not exceeding $10,000, and, if the offence is a continuing one, to a further fine not exceeding $1,000 for every day or part of a day during which the offence continues.
 
 (3) Where any body corporate is convicted of an offence against this Act, every director and every person concerned in the management of the body corporate shall be guilty of a like offence if it is proved—
 
@@ -1955,6 +1957,8 @@ Every person commits an offence who—
 <details><summary>Amendment history</summary>
 
 - Section 67U: inserted, on 1 July 1993, by [section 3](../1993/7-forests-amendment-act-1993.md#DLM293067) of the Forests Amendment Act 1993 (1993 No 7).
+- Section 67U(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 67U(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2728,7 +2732,7 @@ Nothing in this Part derogates from any provision of the [Resource Management Ac
 - (ba) providing for the registration of sawmills and other related factories or industrial plants; authorising the Secretary to require sawmill operators to furnish information for the purposes of this Act; and prescribing the mode of registration and the fees to be paid in respect of registration:
 - (bb) prescribing such matters as are necessary or expedient for regulating the registration of sustainable forest management plans under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md):
 - (bc) providing for the establishment and functions of advisory committees, consisting of persons to be appointed by the Minister, to advise the Minister on phytosanitary matters arising in relation to forestry:
-- (c) prescribing offences for the breach of any regulations under this Act, or of the conditions of any licence, lease, permit, or other authority under this Act, and prescribing, on summary conviction,—
+- (c) prescribing offences for the breach of any regulations under this Act, or of the conditions of any licence, lease, permit, or other authority under this Act, and prescribing, on conviction,—
   - (i) in the case of an individual, a term of imprisonment not exceeding 1 month, or a fine not exceeding $2,000, and, if the offence is a continuing one, a further fine not exceeding $200 for every day during which the offence continues, or to both such imprisonment and fine:
   - (ii) in the case of a body corporate, a fine not exceeding $12,000, and, if the offence is a continuing one, a further fine not exceeding $1,200 for every day during which the offence continues:
 - (d) prescribing the matters in respect of which fees are payable under this Act, the amounts of those fees or the method by which they are to be assessed, and the persons liable for payment of the fees:
@@ -2750,6 +2754,7 @@ Nothing in this Part derogates from any provision of the [Resource Management Ac
 - Section 72(1)(ba): inserted, on 1 July 1993, by [section 5(1)](../1993/7-forests-amendment-act-1993.md#DLM293069) of the Forests Amendment Act 1993 (1993 No 7).
 - Section 72(1)(bb): inserted, on 1 July 1993, by [section 5(1)](../1993/7-forests-amendment-act-1993.md#DLM293069) of the Forests Amendment Act 1993 (1993 No 7).
 - Section 72(1)(bc): inserted, on 1 July 1993, by [section 5(1)](../1993/7-forests-amendment-act-1993.md#DLM293069) of the Forests Amendment Act 1993 (1993 No 7).
+- Section 72(1)(c): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 72(1)(d): replaced, on 1 July 1993, by [section 5(2)](../1993/7-forests-amendment-act-1993.md#DLM293069) of the Forests Amendment Act 1993 (1993 No 7).
 - Section 72(1A): repealed, on 1 April 1987, by [section 32(1)](../1986/124-state-owned-enterprises-act-1986.md#DLM98437) of the State-Owned Enterprises Act 1986 (1986 No 124).
 - Section 72(2): repealed, on 19 December 1989, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of the Regulations (Disallowance) Act 1989 (1989 No 143).
@@ -3060,7 +3065,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 ### 1 General
 
-This is a reprint of the Forests Act 1949. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Forests Act 1949. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3102,6 +3107,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 317](../2012/24-search-and-surveillance-act-2012.md#DLM2137107)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57): [section 88(1)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617)
 
