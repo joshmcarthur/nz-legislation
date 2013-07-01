@@ -10,9 +10,9 @@ gazetted: "1993-09-23"
 
 # Historic Places Trust Elections Regulations 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/302-historic-places-trust-elections-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/302-historic-places-trust-elections-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/302-historic-places-trust-elections-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/302/en/2007-01-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/302-historic-places-trust-elections-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/302-historic-places-trust-elections-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/302-historic-places-trust-elections-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/302/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 January 2007
+**Version as at:** 1 July 2013
 
 Catherine A Tizard, Governor-General
 
@@ -445,9 +445,16 @@ Forthwith after declaring the results of an election, the returning officer shal
 
 #### 22 Offences
 
-(1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $5,000 who contravenes or fails to comply with [regulation 9(4)](#DLM181281).
+(1) Every person commits an offence and is liable on conviction to a fine not exceeding $5,000 who contravenes or fails to comply with [regulation 9(4)](#DLM181281).
 
-(2) Every returning officer or scrutineer or person assisting any such person commits an offence, and is liable on summary conviction to a fine not exceeding $5,000, who is guilty of any wilful or negligent act of commission or omission contrary to the provisions of these regulations in respect of any election.
+(2) Every returning officer or scrutineer or person assisting any such person commits an offence, and is liable on conviction to a fine not exceeding $5,000, who is guilty of any wilful or negligent act of commission or omission contrary to the provisions of these regulations in respect of any election.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22(1): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Regulation 22(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM181612"></a>
 
@@ -595,7 +602,7 @@ Date of notification in *Gazette*: 23 September 1993.
 
 ### 1 General
 
-This is a reprint of the Historic Places Trust Elections Regulations 1993. The reprint incorporates all the amendments to the regulations as at 31 January 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Historic Places Trust Elections Regulations 1993. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -635,6 +642,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Historic Places Trust Elections Amendment Regulations 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/371-historic-places-trust-elections-amendment-regulations-2006.md) (SR 2006/371)
 
