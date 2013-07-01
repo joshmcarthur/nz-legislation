@@ -9,9 +9,9 @@ assent: "2011-04-11"
 
 # Legal Services Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/4-legal-services-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/4-legal-services-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/4-legal-services-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/4/en/2012-02-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/4-legal-services-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/4-legal-services-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/4-legal-services-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/4/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 February 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 11 April 2011
 
@@ -1342,9 +1342,13 @@ If the Commissioner or an applicant considers that the Tribunal's determination 
 
 #### 60 Appeals to Court of Appeal and Supreme Court
 
-[Sections 144 to 144B](../1957/87-summary-proceedings-act-1957.md#DLM313122) of the Summary Proceedings Act 1957 (which provide for appeals to the Court of Appeal and Supreme Court) apply to determinations of the High Court on an appeal under [section 59](#DLM3142887) of this Act as if they were determinations under [section 107](../1957/87-summary-proceedings-act-1957.md#DLM312658) of that Act.
+[Subpart 8](81-criminal-procedure-act-2011.md#DLM3360482) of Part 6 of the Criminal Procedure Act 2011 applies as far as applicable with the necessary modifications to a decision of the High Court on an appeal under [section 59](#DLM3142887) as if the decision had been made under [section 300](81-criminal-procedure-act-2011.md#DLM3360489) of that Act.
 
-2000 No 42 [s 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md)
+<details><summary>Amendment history</summary>
+
+- Section 60: replaced, on 1 July 2013, by [section 413](81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM3142889"></a>
 
@@ -2081,7 +2085,7 @@ Except as otherwise authorised by the Secretary, providers must pay all disburse
 
 #### 111 Misrepresentation, etc
 
-(1) Every aided person or applicant for legal aid commits an offence and is liable on summary conviction to a fine not exceeding $2,000 who—
+(1) Every aided person or applicant for legal aid commits an offence and is liable on conviction to a fine not exceeding $2,000 who—
 
 - (a) fails without reasonable excuse to comply with any provision of this Act, or the regulations requiring the person to furnish information or answer questions or produce any document or thing; or
 - (b) knowingly provides false or misleading information, or knowingly answers any question in a false or misleading way; or
@@ -2089,25 +2093,44 @@ Except as otherwise authorised by the Secretary, providers must pay all disburse
 
 (2) If a person is convicted of an offence under subsection (1), the Commissioner may recover from that person, as a debt due to the Commissioner, any amount paid under a grant of legal aid.
 
-(3) Despite [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, an information for an offence under this section may be laid at any time within 2 years from the time when the matter of the information arose.
+(3) Despite anything to the contrary in [section 25](81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence under this section ends on the date that is 2 years after the date on which the offence was committed.
 
 2000 No 42 [s 110](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 111(1): amended, on 1 July 2013, by [section 413](81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 111(3): replaced, on 1 July 2013, by [section 413](81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM3142958"></a>
 
 #### 112 Offence in relation to applications for approval
 
-Every provider commits an offence, and is liable on summary conviction to a fine not exceeding $5,000, who makes a false or misleading representation in relation to any application for, or that relates to an approval to provide, legal aid services or specified legal services.
+Every provider commits an offence, and is liable on conviction to a fine not exceeding $5,000, who makes a false or misleading representation in relation to any application for, or that relates to an approval to provide, legal aid services or specified legal services.
 
 2000 No 42 [s 111](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 112: amended, on 1 July 2013, by [section 413](81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM3142959"></a>
 
 #### 113 Offences in relation to examination and audit
 
-Every provider or former provider commits an offence and is liable on summary conviction to a fine not exceeding $5,000 who, having received a notice under [section 92(3)](#DLM3142930), fails to comply with section 92(1) to such a degree that the auditors conducting the examination or audit to which the notice relates are unable to satisfactorily conclude the examination or audit.
+Every provider or former provider commits an offence and is liable on conviction to a fine not exceeding $5,000 who, having received a notice under [section 92(3)](#DLM3142930), fails to comply with section 92(1) to such a degree that the auditors conducting the examination or audit to which the notice relates are unable to satisfactorily conclude the examination or audit.
 
 2000 No 42 [s 112](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 113: amended, on 1 July 2013, by [section 413](81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Regulations
 
@@ -3092,7 +3115,7 @@ Item relating to the Legal Services Agency in [Part 2](../1975/9-ombudsmen-act-1
 
 ### 1 General
 
-This is a reprint of the Legal Services Act 2011. The reprint incorporates all the amendments to the Act as at 13 February 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Legal Services Act 2011. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3132,6 +3155,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](81-criminal-procedure-act-2011.md#DLM3360714)
 
 Summary Proceedings Amendment Act 2011 (2011 No 32): [section 26](32-summary-proceedings-amendment-act-2011.md#DLM3556289)
 
