@@ -9,9 +9,9 @@ assent: "1982-12-01"
 
 # Friendly Societies and Credit Unions Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2012-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 August 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 1 December 1982
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Economic Development.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 An Act to consolidate and amend the law relating to friendly and certain other societies, to make better provision for the formation and administration of credit unions, and to provide for matters related thereto
 
@@ -243,11 +243,11 @@ There shall from time to time be appointed under the [State Sector Act 1988](htt
 
 (3) *\[Repealed\]*
 
-(4) If any registered society, branch (whether registered or not), or credit union refuses or fails to produce for inspection to the Registrar, or to any person authorised by the Registrar for the purposes of subsection (1), any accounting record or document that the Registrar or authorised person has under that subsection required it to produce, the registered society, branch, or credit union commits an offence and shall be liable on summary conviction to a fine not exceeding $1,000.
+(4) If any registered society, branch (whether registered or not), or credit union refuses or fails to produce for inspection to the Registrar, or to any person authorised by the Registrar for the purposes of subsection (1), any accounting record or document that the Registrar or authorised person has under that subsection required it to produce, the registered society, branch, or credit union commits an offence and shall be liable on conviction to a fine not exceeding $1,000.
 
-(5) If any officer or trustee of a registered society, branch (whether registered or not), or credit union, or any other person refuses or fails to produce for inspection to the Registrar, or to any person authorised by the Registrar for the purposes of subsection (1), any accounting record or document within the power or control of that officer or trustee or other person that the Registrar or authorised person has under that subsection required him to produce, that officer or trustee or other person commits an offence and shall be liable on summary conviction to a fine not exceeding $1,000.
+(5) If any officer or trustee of a registered society, branch (whether registered or not), or credit union, or any other person refuses or fails to produce for inspection to the Registrar, or to any person authorised by the Registrar for the purposes of subsection (1), any accounting record or document within the power or control of that officer or trustee or other person that the Registrar or authorised person has under that subsection required him to produce, that officer or trustee or other person commits an offence and shall be liable on conviction to a fine not exceeding $1,000.
 
-(6) Any person who wilfully obstructs or hinders the Registrar, or any person authorised by the Registrar for the purposes of subsection (1), while the Registrar or authorised person is making an inspection or a record or taking possession of or removing any accounting record or document pursuant to that subsection commits an offence and shall be liable on summary conviction to a fine not exceeding $1,000.
+(6) Any person who wilfully obstructs or hinders the Registrar, or any person authorised by the Registrar for the purposes of subsection (1), while the Registrar or authorised person is making an inspection or a record or taking possession of or removing any accounting record or document pursuant to that subsection commits an offence and shall be liable on conviction to a fine not exceeding $1,000.
 
 Friendly Societies Act 1974 s 89 (UK)
 
@@ -256,6 +256,9 @@ Friendly Societies Act 1974 s 89 (UK)
 - Section 8(1): amended, on 1 April 1987, by [section 25(1)](../1987/8-official-information-amendment-act-1987.md#DLM101353) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 8(2): repealed, on 1 April 1987, by [section 25(1)](../1987/8-official-information-amendment-act-1987.md#DLM101353) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 8(3): repealed, on 1 April 1987, by [section 25(1)](../1987/8-official-information-amendment-act-1987.md#DLM101353) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 8(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 8(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 8(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1208,10 +1211,10 @@ Friendly Societies Act 1974 s 31 (UK)
 <details><summary>Amendment history</summary>
 
 - Section 62(1): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 62(2)(a): amended, on 30 September 2010, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/278-friendly-societies-and-credit-unions-threshold-for-obligation-to-appoint.md) of the Friendly Societies and Credit Unions (Threshold for Obligation to Appoint Auditors) Order 2010 (SR 2010/278).
-- Section 62(2)(b): amended, on 30 September 2010, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/278-friendly-societies-and-credit-unions-threshold-for-obligation-to-appoint.md) of the Friendly Societies and Credit Unions (Threshold for Obligation to Appoint Auditors) Order 2010 (SR 2010/278).
-- Section 62(3)(b): amended, on 30 September 2010, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/278-friendly-societies-and-credit-unions-threshold-for-obligation-to-appoint.md) of the Friendly Societies and Credit Unions (Threshold for Obligation to Appoint Auditors) Order 2010 (SR 2010/278).
-- Section 62(5): amended, on 30 September 2010, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/278-friendly-societies-and-credit-unions-threshold-for-obligation-to-appoint.md) of the Friendly Societies and Credit Unions (Threshold for Obligation to Appoint Auditors) Order 2010 (SR 2010/278).
+- Section 62(2)(a): amended, on 30 September 2010, by [clause 3(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/278-friendly-societies-and-credit-unions-threshold-for-obligation-to-appoint.md) of the Friendly Societies and Credit Unions (Threshold for Obligation to Appoint Auditors) Order 2010 (SR 2010/278).
+- Section 62(2)(b): amended, on 30 September 2010, by [clause 3(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/278-friendly-societies-and-credit-unions-threshold-for-obligation-to-appoint.md) of the Friendly Societies and Credit Unions (Threshold for Obligation to Appoint Auditors) Order 2010 (SR 2010/278).
+- Section 62(3)(b): amended, on 30 September 2010, by [clause 3(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/278-friendly-societies-and-credit-unions-threshold-for-obligation-to-appoint.md) of the Friendly Societies and Credit Unions (Threshold for Obligation to Appoint Auditors) Order 2010 (SR 2010/278).
+- Section 62(5): amended, on 30 September 2010, by [clause 3(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/278-friendly-societies-and-credit-unions-threshold-for-obligation-to-appoint.md) of the Friendly Societies and Credit Unions (Threshold for Obligation to Appoint Auditors) Order 2010 (SR 2010/278).
 
 </details>
 
@@ -1449,7 +1452,7 @@ Friendly Societies Act 1974 s 39 (UK)
 <details><summary>Amendment history</summary>
 
 - Section 70(3)(b): substituted, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
-- Section 70(3)(b): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 70(3)(b)(i): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
 - Section 70(3)(c): substituted, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
 - Section 70(5): substituted, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
 - Section 70(5)(a): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
@@ -2982,9 +2985,15 @@ Every credit union shall keep available for inspection (without charge) by a mem
 
 (4) Notwithstanding any amount prescribed for the purpose of subsection (2)(b), a policy of insurance will still comply with this section if that prescribed amount is reduced by the amount the credit union has obtained as security in respect of the fidelity of its officers pursuant to [section 114(2)](#DLM60818) or section 114(4).
 
-(5) Every credit union which, at any time, fails to maintain in force a policy of insurance complying with the requirements of this section, and every member of the committee of management of such a credit union, commits an offence and shall be liable on summary conviction to a fine not exceeding $1,000.
+(5) Every credit union which, at any time, fails to maintain in force a policy of insurance complying with the requirements of this section, and every member of the committee of management of such a credit union, commits an offence and shall be liable on conviction to a fine not exceeding $1,000.
 
 Credit Unions Act 1979 s 15 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 133(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM60865"></a>
 
@@ -3329,9 +3338,9 @@ Any costs or expenses ordered or directed by the Registrar to be paid by any per
 
 #### 150 Certain persons prohibited from managing societies or credit unions
 
-(1) Any person who, being an undischarged bankrupt or bound by a composition in favour of his creditors, acts as a committee member or trustee of, or directly or indirectly takes part in or is concerned in the management of, a registered society or branch or credit union or in any business or activity undertaken by such society, branch, or credit union except with the leave of the High Court shall be guilty of an offence against this Act and shall be liable, on summary conviction, to a fine not exceeding $1,000 or to imprisonment for a term not exceeding 6 months or to both.
+(1) Any person who, being an undischarged bankrupt or bound by a composition in favour of his creditors, acts as a committee member or trustee of, or directly or indirectly takes part in or is concerned in the management of, a registered society or branch or credit union or in any business or activity undertaken by such society, branch, or credit union except with the leave of the High Court shall be guilty of an offence against this Act and shall be liable, on conviction, to a fine not exceeding $1,000 or to imprisonment for a term not exceeding 6 months or to both.
 
-(2) Any person who has been convicted of an offence involving fraud or dishonesty and is liable on conviction with imprisonment for a term of 3 months or more and who, within a period of 5 years after his conviction, or if he is sentenced to imprisonment, after his release from prison, without the leave of the High Court is a committee member or trustee or promoter of, or is, whether directly or indirectly, concerned or takes part in the management of, a registered society or branch or credit union or in any business or activity undertaken by such society, branch, or credit union, he shall be guilty of an offence against this Act and shall be liable on summary conviction to a fine not exceeding $1,000 or to imprisonment for a term not exceeding 6 months or to both.
+(2) Any person who has been convicted of an offence involving fraud or dishonesty and is liable on conviction with imprisonment for a term of 3 months or more and who, within a period of 5 years after his conviction, or if he is sentenced to imprisonment, after his release from prison, without the leave of the High Court is a committee member or trustee or promoter of, or is, whether directly or indirectly, concerned or takes part in the management of, a registered society or branch or credit union or in any business or activity undertaken by such society, branch, or credit union, he shall be guilty of an offence against this Act and shall be liable on conviction to a fine not exceeding $1,000 or to imprisonment for a term not exceeding 6 months or to both.
 
 (3) A person intending to apply for the leave of the court under this section shall give to the Registrar not less than 10 days' notice of his intention so to apply.
 
@@ -3340,6 +3349,13 @@ Any costs or expenses ordered or directed by the Registrar to be paid by any per
 (5) Nothing in this section shall apply in respect of any person who, as at the commencement of this Act, acts as a committee member or trustee of, or directly or indirectly takes part in or is concerned in the management of a registered society or branch or credit union or in any business or activity undertaken by such society, branch, or credit union, and who, but for this subsection, would be guilty of an offence against this Act.
 
 Friendly Societies Act 1912 s 93A (NSW)
+
+<details><summary>Amendment history</summary>
+
+- Section 150(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 150(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM60898"></a>
 
@@ -3401,17 +3417,30 @@ The Governor-General may, from time to time by Order in Council, make regulation
 
 (3) Every default under this Act constituting an offence shall constitute a new offence in every week during which the default continues.
 
-(4) Every person who commits an offence against this Act for which no other penalty is prescribed in this Act shall be liable on summary conviction to a fine not exceeding $750 and, in the case of a continuing offence, to a further fine not exceeding $50 for every week or part of a week during which the offence continues.
+(4) Every person who commits an offence against this Act for which no other penalty is prescribed in this Act shall be liable on conviction to a fine not exceeding $750 and, in the case of a continuing offence, to a further fine not exceeding $50 for every week or part of a week during which the offence continues.
 
-(5) Notwithstanding [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, an information in respect of any offence against this Act may be laid at any time within 12 months after the date when an offence was actually brought to the knowledge of the Registrar; but no information shall be laid after the expiration of 3 years after the time when the matter of the information arose.
+(5) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this Act ends on the date that is 12 months after the date on which the offence was actually brought to the knowledge of the Registrar; but no charging document may be filed after the expiration of 3 years after the date on which the offence was committed.
+
+<details><summary>Amendment history</summary>
+
+- Section 153(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 153(5): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM61301"></a>
 
 #### 154 Recovery of fines, etc, imposed on society, branch, or credit union
 
-When a fine has been imposed upon a registered society or branch, or credit union in any proceedings under this Act for an offence punishable on summary conviction, or where in any such proceedings any such society, branch, or credit union has been ordered to pay any costs, the payment of such fine or costs may be enforced and recovered in the same manner as if the society, branch, or credit union were a body corporate and as if all property vested in the trustees of the society, branch, or credit union were vested in the society, branch, or credit union itself for the estate or interest of the trustees therein.
+When a fine has been imposed upon a registered society or branch, or credit union in any proceedings under this Act for an offence punishable on conviction, or where in any such proceedings any such society, branch, or credit union has been ordered to pay any costs, the payment of such fine or costs may be enforced and recovered in the same manner as if the society, branch, or credit union were a body corporate and as if all property vested in the trustees of the society, branch, or credit union were vested in the society, branch, or credit union itself for the estate or interest of the trustees therein.
 
 1909 No 12 s 88
+
+<details><summary>Amendment history</summary>
+
+- Section 154: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM61302"></a>
 
@@ -3836,7 +3865,7 @@ Every application, investigation, proceeding, action, or other matter concerning
 
 ### 1 General
 
-This is a reprint of the Friendly Societies and Credit Unions Act 1982. The reprint incorporates all the amendments to the Act as at 31 August 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Friendly Societies and Credit Unions Act 1982. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3879,6 +3908,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 [Friendly Societies and Credit Unions Amendment Act 2012](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444306) (2012 No 64)
 
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
+
 Auditor Regulation Act 2011 (2011 No 21): [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525)
 
 Financial Markets Authority Act 2011 (2011 No 5): [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793)
@@ -3886,8 +3917,6 @@ Financial Markets Authority Act 2011 (2011 No 5): [section 82](../2011/5-financi
 Insurance (Prudential Supervision) Act 2010 (2010 No 111): [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612)
 
 [Friendly Societies and Credit Unions (Threshold for Obligation to Appoint Auditors) Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/278-friendly-societies-and-credit-unions-threshold-for-obligation-to-appoint.md) (SR 2010/278)
-
-New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113)
 
 [Friendly Societies and Credit Unions (Maximum Gross Sum) Order 2008](../../../secondary-legislation/pco-drafted/2008/353-friendly-societies-and-credit-unions-maximum-gross-sum-order-2008.md#DLM1611400) (SR 2008/353)
 
@@ -3913,11 +3942,9 @@ Financial Reporting Amendment Act 1997 (1997 No 17): [section 6(1)](../1997/17-f
 
 Arbitration Act 1996 (1996 No 99): [section 17](../1996/99-arbitration-act-1996.md#DLM405707)
 
-Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39): [section 23](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391427)
-
 Co-operative Companies Act 1996 (1996 No 24): [section 51](../1996/24-co-operative-companies-act-1996.md#DLM377310)
 
-Banking Act Repeal Act 1995 (1995 No 32): [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/32-banking-act-repeal-act-1995.md)
+Banking Act Repeal Act 1995 (1995 No 32): [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/32-banking-act-repeal-act-1995.md)
 
 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16): [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md)
 
