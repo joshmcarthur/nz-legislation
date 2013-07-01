@@ -9,9 +9,9 @@ assent: "2002-05-31"
 
 # Chartered Professional Engineers of New Zealand Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/17/en/2006-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/17/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 October 2006
+**Version as at:** 1 July 2013
 
 **Assent:** 31 May 2002
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Department of Building and Housing .
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 <a id="DLM144384"></a>
 
@@ -125,7 +125,13 @@ A person is a **chartered professional engineer** if he or she—
 
 (2) Despite subsection (1), a person may use that title (or words, initials, or abbreviations of that title) in representing qualifications or titles awarded by overseas agencies in accordance with the rules.
 
-(3) A person who contravenes subsection (1) commits an offence, and is liable on summary conviction to a fine not exceeding $5,000.
+(3) A person who contravenes subsection (1) commits an offence, and is liable on conviction to a fine not exceeding $5,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 7(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Registration of chartered professional engineers
 
@@ -452,9 +458,15 @@ Except as otherwise provided in this Act, a decision authority may regulate its 
 
 #### 31 Witnesses' fees, allowances, and expenses
 
-(1) A witness appearing before a decision authority under a summons is entitled to be paid witnesses' fees, allowances, and expenses in accordance with the scales prescribed for the time being by regulations under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
+(1) A witness appearing before a decision authority under a summons is entitled to be paid witnesses' fees, allowances, and expenses in accordance with the scales prescribed for the time being by regulations under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902).
 
 (2) The person requiring attendance of the witness must pay or tender to the witness the fees, allowances, and expenses at the time the summons is served or at some other reasonable time before the hearing.
+
+<details><summary>Amendment history</summary>
+
+- Section 31(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM144861"></a>
 
@@ -468,9 +480,15 @@ Except as otherwise provided in this Act, a decision authority may regulate its 
 - (d) does not answer any question that is lawfully asked by a decision authority; or
 - (e) does not provide any documents, things, or information that the summons requires the person to provide.
 
-(2) A person who commits an offence against this section is liable on summary conviction to a fine not exceeding $2,000.
+(2) A person who commits an offence against this section is liable on conviction to a fine not exceeding $2,000.
 
 (3) A person must not be convicted of an offence under this section if witnesses' fees, allowances, and expenses to which the person is entitled under [section 31](#DLM144860) have not been paid or tendered to him or her.
+
+<details><summary>Amendment history</summary>
+
+- Section 32(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM144862"></a>
 
@@ -539,11 +557,18 @@ Subject to the order of the Council or District Court (as the case may be), ever
 
 #### 38 Appeal to High Court on questions of law
 
-(1) If, in respect of any appeal to a District Court, a party to the appeal considers that the decision of the District Court Judge is wrong in law, the party may appeal to the High Court by way of case stated for the opinion of that court on the question of law only.
+(1) If, in respect of any appeal to a District Court, a party to the appeal considers that the decision of the District Court Judge is wrong in law, the party may appeal to the High Court on the question of law only.
 
 (2) Subject to subsection (3), every appeal under this section must be heard and determined by the High Court in accordance with rules of court.
 
-(3) The provisions of [Part 4](../1957/87-summary-proceedings-act-1957.md#DLM312656) of the Summary Proceedings Act 1957 (including the other provisions of that Act that are applied in that Part), so far as they relate to appeals by way of case stated on questions of law only, apply, so far as they are applicable and with all necessary modifications, to every appeal under this section.
+(3) [Subpart 8](../2011/81-criminal-procedure-act-2011.md#DLM3360482) of Part 6 of the Criminal Procedure Act 2011 applies as far as applicable with the necessary modifications to every appeal under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 38(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 38(3): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM144869"></a>
 
@@ -1012,7 +1037,13 @@ On the end of the transitional period, the enactments specified in [Schedule 2](
 - (a) the title “registered engineer”; or
 - (b) any written words, titles, initials, or abbreviations of words, titles, or initials that are intended to cause, or that may reasonably cause, any other person to believe that he or she is registered under the Engineers Registration Act 1924.
 
-(2) A person who contravenes subsection (1) commits an offence, and is liable on summary conviction to a fine not exceeding $5,000.
+(2) A person who contravenes subsection (1) commits an offence, and is liable on conviction to a fine not exceeding $5,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 77(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM145128"></a>
 
@@ -1653,7 +1684,7 @@ The Council must not form, or acquire shares in, any body corporate except as ap
 
 ### 1 General
 
-This is a reprint of the Chartered Professional Engineers of New Zealand Act 2002. The reprint incorporates all the amendments to the Act as at 25 October 2006, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Chartered Professional Engineers of New Zealand Act 2002. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -1693,6 +1724,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Securities Amendment Act 2006 (2006 No 46): [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md)
 
