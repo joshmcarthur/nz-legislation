@@ -9,9 +9,9 @@ assent: "1989-09-28"
 
 # Government Roading Powers Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/75-transit-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/75/en/2013-06-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/75-transit-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/75/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 June 2013
+**Version as at:** 1 July 2013
 
 **Former title:** Transit New Zealand Act 1989
 
@@ -1369,7 +1369,7 @@ For the purpose of erecting or removing any swing gate or cattle stop across any
 
 (5) On hearing the appeal the court may confirm, cancel, or vary the notice as it thinks fit.
 
-(6) Any person who fails to comply with the requirements of a notice given under this section commits an offence and is liable on summary conviction to a fine not exceeding $500.
+(6) Any person who fails to comply with the requirements of a notice given under this section commits an offence and is liable on conviction to a fine not exceeding $500.
 
 1981 No 35 [s 128](../1981/35-public-works-act-1981.md#DLM47356)
 
@@ -1378,6 +1378,7 @@ For the purpose of erecting or removing any swing gate or cattle stop across any
 - Section 50(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 50(2): substituted, on 1 October 1991, by [section 121](../1991/70-crown-minerals-act-1991.md#DLM247364) of the Crown Minerals Act 1991 (1991 No 70).
 - Section 50(4): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 50(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1403,11 +1404,11 @@ For the purpose of erecting or removing any swing gate or cattle stop across any
 - (l) causes or negligently allows any foundation, retaining structure, wall, or fence erected on any land, or any earth batter or slope, or any building, erection, material or thing, to give way or fall so as to damage or obstruct a road; or
 - (m) does or causes or permits to be done any act whatever by which any damage or obstruction is caused to a road,—
 
-and is liable on summary conviction to a fine not exceeding $1,000 and to a further fine not exceeding $50 for each day or part of a day during which the offence is continued.
+and is liable on conviction to a fine not exceeding $1,000 and to a further fine not exceeding $50 for each day or part of a day during which the offence is continued.
 
 (3) Every person who commits an offence against this section may, in addition to any penalty for the offence, be ordered by the court to pay the cost incurred by the Agency or the Minister in removing any such encroachment, obstruction, hazard, disfigurement, or matter, or in repairing any such damage.
 
-(4) A fine shall not be imposed, and an order for payment of costs incurred shall not be made, under this section unless the information or complaint is laid—
+(4) A fine shall not be imposed, and an order for payment of costs incurred shall not be made, under this section unless the charging document is filed—
 
 - (a) by authority of the Agency or of the Minister or of the Commissioner; or
 - (b) by an officer of the Agency or an employee of the Ministry or a traffic officer or a constable.
@@ -1418,10 +1419,12 @@ and is liable on summary conviction to a fine not exceeding $1,000 and to a furt
 
 <details><summary>Amendment history</summary>
 
+- Section 51(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 51(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 51(2): amended, on 29 July 1995, by [section 6(1)](../1995/42-transit-new-zealand-amendment-act-1995.md#DLM368088) of the Transit New Zealand Amendment Act 1995 (1995 No 42).
 - Section 51(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 51(4): substituted, on 29 July 1995, by [section 6(2)](../1995/42-transit-new-zealand-amendment-act-1995.md#DLM368088) of the Transit New Zealand Amendment Act 1995 (1995 No 42).
+- Section 51(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 51(4)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 51(4)(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 51(5): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -1582,13 +1585,20 @@ and, in relation to a road, means the authority having control of the road
 - (b) the date of the court's order, if an application to set aside the notice has been made and it has not been set aside; or
 - (c) the date on which any application to the court has been withdrawn by the applicant—
 
-whichever is the later, and shall be liable on summary conviction to a fine not exceeding $500; and the responsible authority, by its employees or agents, may enter on the land in respect of which the requirement was made, carry out the required work, and recover the cost from the owner.
+whichever is the later, and shall be liable on conviction to a fine not exceeding $500; and the responsible authority, by its employees or agents, may enter on the land in respect of which the requirement was made, carry out the required work, and recover the cost from the owner.
 
 (8) All costs and expenses incurred by a responsible authority in carrying out any work under subsection (7) may be recovered from the person who failed to comply with the requirement as a debt due to the responsible authority.
 
-(9) The power of entry conferred by subsection (7) may be exercised in addition to or instead of the laying of an information for an offence under that subsection.
+(9) The power of entry conferred by subsection (7) may be exercised in addition to or instead of the filing of a charging document for an offence under that subsection.
 
 1981 No 35 [s 133](../1981/35-public-works-act-1981.md#DLM47366)
+
+<details><summary>Amendment history</summary>
+
+- Section 55(7): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 55(9): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM175409"></a>
 
@@ -2348,9 +2358,15 @@ The engineer in charge of the construction or maintenance of any motorway shall 
 - (c) fails to comply with any condition specified in any authorisation granted under [section 84](#DLM175459); or
 - (d) uses or makes any unauthorised crossing place on to a motorway,—
 
-and is liable on summary conviction to a fine not exceeding $500.
+and is liable on conviction to a fine not exceeding $500.
 
 (2) The owner or person in charge of any animal or thing which is on a motorway in breach of [section 82(2)](#DLM175457) shall not be guilty of an offence under subsection (1) if the owner or person proves that the presence of the animal or thing on the motorway in breach of that subsection was not due to any negligence on his or her part.
+
+<details><summary>Amendment history</summary>
+
+- Section 87(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Limited access roads
 
@@ -2593,9 +2609,15 @@ Every person commits an offence who—
 - (b) fails to comply with any condition specified in any authorisation granted under [section 91](#DLM175469) or [section 92](#DLM175471); or
 - (c) uses or makes any unauthorised crossing place on to a limited access road,—
 
-and is liable on summary conviction to a fine not exceeding $500.
+and is liable on conviction to a fine not exceeding $500.
 
 1981 No 35 [s 162](../1981/35-public-works-act-1981.md#DLM47740)
+
+<details><summary>Amendment history</summary>
+
+- Section 97: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM175478"></a>
 
@@ -3228,7 +3250,7 @@ The Transport (Refunds of Excise Duty) Order 1989 (SR 1989/140) (as made pursuan
 
 ### 1 General
 
-This is a reprint of the Government Roading Powers Act 1989. The reprint incorporates all the amendments to the Act as at 13 June 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Government Roading Powers Act 1989. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3270,6 +3292,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Land Transport Management Amendment Act 2013 (2013 No 35): [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
