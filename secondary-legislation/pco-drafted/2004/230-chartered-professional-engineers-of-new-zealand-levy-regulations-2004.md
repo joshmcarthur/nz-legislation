@@ -10,9 +10,9 @@ gazetted: "2004-08-05"
 
 # Chartered Professional Engineers of New Zealand Levy Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/230-chartered-professional-engineers-of-new-zealand-levy-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/230-chartered-professional-engineers-of-new-zealand-levy-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/230-chartered-professional-engineers-of-new-zealand-levy-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/230/en/2006-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/230-chartered-professional-engineers-of-new-zealand-levy-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/230-chartered-professional-engineers-of-new-zealand-levy-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/230-chartered-professional-engineers-of-new-zealand-levy-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/230/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2006
+**Version as at:** 1 July 2013
 
 Silvia Cartwright, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry of Economic Development.
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [section 65](../../../act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM145107) of the Chartered Professional Engineers of New Zealand Act 2002, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Commerce given after consultation with the Chartered Professional Engineers Council, makes the following regulations.
 
@@ -54,11 +54,11 @@ These regulations apply to the financial year ending on 30 June 2005 and subsequ
 
 #### 4 Levy
 
-The Registration Authority must pay to the Council, in each financial year of the Council, a levy of $30,000 under [section 64](../../../act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM145106) of the Chartered Professional Engineers of New Zealand Act 2002.
+The Registration Authority must pay to the Council, in each financial year of the Council, a levy of $70,000 under [section 64](../../../act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM145106) of the Chartered Professional Engineers of New Zealand Act 2002.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 4: amended, on 1 July 2006, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/125-chartered-professional-engineers-of-new-zealand-levy-amendment-regulations-2006.md) of the Chartered Professional Engineers of New Zealand Levy Amendment Regulations 2006 (SR 2006/125).
+- Regulation 4: amended, on 1 July 2013, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/50-chartered-professional-engineers-of-new-zealand-levy-amendment-regulations-2013.md) of the Chartered Professional Engineers of New Zealand Levy Amendment Regulations 2013 (SR 2013/50).
 
 </details>
 
@@ -80,9 +80,9 @@ Date of notification in *Gazette*: 5 August 2004.
 
 ### 1 General
 
-This is a reprint of the Chartered Professional Engineers of New Zealand Levy Regulations 2004. The reprint incorporates all the amendments to the regulations as at 1 July 2006, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Chartered Professional Engineers of New Zealand Levy Regulations 2004. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -92,7 +92,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -121,4 +121,4 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-[Chartered Professional Engineers of New Zealand Levy Amendment Regulations 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/125-chartered-professional-engineers-of-new-zealand-levy-amendment-regulations-2006.md) (SR 2006/125)
+[Chartered Professional Engineers of New Zealand Levy Amendment Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/50-chartered-professional-engineers-of-new-zealand-levy-amendment-regulations-2013.md) (SR 2013/50)
