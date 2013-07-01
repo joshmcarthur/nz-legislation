@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Crown Organisations (Criminal Liability) Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/37-crown-organisations-criminal-liability-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/37-crown-organisations-criminal-liability-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/37-crown-organisations-criminal-liability-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/37/en/2013-06-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/37-crown-organisations-criminal-liability-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/37-crown-organisations-criminal-liability-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/37-crown-organisations-criminal-liability-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/37/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 June 2013
+**Version as at:** 1 July 2013
 
 **Assent:** 17 October 2002
 
@@ -102,7 +102,7 @@ This Act binds the Crown.
 
 #### 6 Prosecutions against Crown organisations
 
-(1) A Crown organisation may be prosecuted (by the bringing of proceedings in the manner provided for in the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742)) for any of the following offences:
+(1) A Crown organisation may be prosecuted (by the bringing of proceedings in the manner provided for in the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902)) for any of the following offences:
 
 - (a) an offence against the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035):
 - (b) an offence under [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) or [section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992:
@@ -113,6 +113,7 @@ This Act binds the Crown.
 
 <details><summary>Amendment history</summary>
 
+- Section 6(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 6(1)(a): substituted, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
 - Section 6(1)(c): added, on 1 October 2009, by [section 163(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218817) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 6(1)(d): inserted, on 28 June 2013, by [section 172(2)](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956361) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
@@ -149,11 +150,12 @@ A Crown organisation that is not a body corporate has a separate legal personali
 
 (4) Despite subsection (3), a court may not sentence a Crown organisation to pay a fine in respect of an offence referred to in [section 6](#DLM156462).
 
-(5) This section is subject to [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992, [sections 77A](../1957/87-summary-proceedings-act-1957.md#DLM311851) and [115A](../1957/87-summary-proceedings-act-1957.md#DLM312678) of the Summary Proceedings Act 1957, and [section 4(9)](../1991/69-resource-management-act-1991.md#DLM231900) of the Resource Management Act 1991.
+(5) This section is subject to [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992, [sections 176](../2011/81-criminal-procedure-act-2011.md#DLM3360306) and [246](../2011/81-criminal-procedure-act-2011.md#DLM3360421) of the Criminal Procedure Act 2011, and [section 4(9)](../1991/69-resource-management-act-1991.md#DLM231900) of the Resource Management Act 1991.
 
 <details><summary>Amendment history</summary>
 
 - Section 8(5): substituted, on 1 October 2009, by [section 163(5)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218817) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 8(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -352,7 +354,7 @@ No person is immune from prosecution for an offence referred to in [section 6](#
 
 ### 1 General
 
-This is a reprint of the Crown Organisations (Criminal Liability) Act 2002. The reprint incorporates all the amendments to the Act as at 28 June 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Crown Organisations (Criminal Liability) Act 2002. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -394,6 +396,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72): [section 172](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956361)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31): [section 163](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218817)
 
