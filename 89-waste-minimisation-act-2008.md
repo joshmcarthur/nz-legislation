@@ -9,9 +9,9 @@ assent: "2008-09-25"
 
 # Waste Minimisation Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/89-waste-minimisation-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/89-waste-minimisation-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/89-waste-minimisation-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/89/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/89-waste-minimisation-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/89-waste-minimisation-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/89-waste-minimisation-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/89/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 25 September 2008
 
@@ -1147,7 +1147,7 @@ The Governor-General may, by Order in Council, make regulations for the followin
 
 #### 65 Offences
 
-(1) The following persons commit an offence and are liable on summary conviction to a fine not exceeding $100,000:
+(1) The following persons commit an offence and are liable on conviction to a fine not exceeding $100,000:
 
 - (a) a producer who contravenes regulations made under [section 22(1)(a)](#DLM1154586):
 - (b) any person (other than a producer) who knowingly contravenes regulations made under section 22(1)(a):
@@ -1158,9 +1158,9 @@ The Governor-General may, by Order in Council, make regulations for the followin
   - (i) supplies false or misleading information; or
   - (ii) makes any material omission.
 
-(2) A territorial authority that fails to comply with [section 55(3)](#DLM1235828) commits an offence and is liable on summary conviction to a fine not exceeding $20,000.
+(2) A territorial authority that fails to comply with [section 55(3)](#DLM1235828) commits an offence and is liable on conviction to a fine not exceeding $20,000.
 
-(3) The following persons commit an offence and are liable on summary conviction to a fine not exceeding $5,000:
+(3) The following persons commit an offence and are liable on conviction to a fine not exceeding $5,000:
 
 - (a) a person who intentionally prevents an enforcement officer or auditor from carrying out his or her statutory functions or duties; or
 - (b) a person who—
@@ -1174,6 +1174,9 @@ The Governor-General may, by Order in Council, make regulations for the followin
 
 <details><summary>Amendment history</summary>
 
+- Section 65(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 65(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 65(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 65(3)(b)(i): amended, on 1 October 2012, by [section 306(1)](../2012/24-search-and-surveillance-act-2012.md#DLM4356909) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 65(3)(b)(ii): amended, on 1 October 2012, by [section 306(1)](../2012/24-search-and-surveillance-act-2012.md#DLM4356909) of the Search and Surveillance Act 2012 (2012 No 24).
 
@@ -1183,7 +1186,13 @@ The Governor-General may, by Order in Council, make regulations for the followin
 
 #### 66 Offences against bylaws
 
-Every person commits an offence who breaches a bylaw made under [section 56](#DLM1154633) and is liable on summary conviction to a fine not exceeding $20,000.
+Every person commits an offence who breaches a bylaw made under [section 56](#DLM1154633) and is liable on conviction to a fine not exceeding $20,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 66: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1154647"></a>
 
@@ -1252,15 +1261,28 @@ In any prosecution for an offence specified in [section 65(1)(a)](#DLM1154645), 
 - (a) that the act or omission that constituted the offence took place with that person’s authority, permission, or consent; or
 - (b) that he or she knew or could reasonably have been expected to know that the offence was to be or was being committed and failed to take all reasonable steps to prevent or stop it.
 
-### Time for laying informations
+### Time for filing charge
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1154654"></a>
 
-#### 71 Time for laying informations
+#### 71 Time for filing charge
 
-(1) An information in respect of an offence against this Act may be laid at any time within 12 months after the time when the matter giving rise to the information first became known, or should have become known, to the person laying the information.
+Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011,—
 
-(2) An information in respect of an offence against a bylaw made under [section 56](#DLM1154633) may be laid at any time by the territorial authority concerned within 6 months after the time when the matter giving rise to the information first became known, or should have become known, to the territorial authority.
+- (a) the limitation period in respect of an offence against this Act ends on the date that is 12 months after the date on which the matter giving rise to the charge first became known, or should have become known, to the person who commences the proceedings; and
+- (b) the limitation period in respect of an offence against a bylaw made under [section 56](#DLM1154633) ends on the date that is 6 months after the date on which the matter giving rise to the charge first became known, or should have become known, to the territorial authority that commences the proceedings.
+
+<details><summary>Amendment history</summary>
+
+- Section 71: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Injunctions
 
@@ -1286,8 +1308,14 @@ In any prosecution for an offence specified in [section 65(1)(a)](#DLM1154645), 
 
 A person who is alleged to have committed an infringement offence may either—
 
-- (a) be proceeded against under the Summary Proceedings Act 1957; or
+- (a) be proceeded against by filing a charging document under [section 14](../2011/81-criminal-procedure-act-2011.md#DLM3360057) of the Criminal Procedure Act 2011; or
 - (b) be served with an infringement notice under [section 74](#DLM1154659).
+
+<details><summary>Amendment history</summary>
+
+- Section 73(a): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1154659"></a>
 
@@ -1303,7 +1331,7 @@ A person who is alleged to have committed an infringement offence may either—
 - (a) by an enforcement officer (not necessarily the person who issued the notice) personally delivering it (or a copy of it) to the person alleged to have committed the infringement offence; or
 - (b) by post addressed to the person’s last known place of residence or business.
 
-(3) For the purposes of the Summary Proceedings Act 1957, an infringement notice sent to a person under subsection (2)(b) must be treated as having been served on the person when it was posted.
+(3) An infringement notice sent to a person under subsection (2)(b) must be treated as having been served on the person when it was posted.
 
 (4) An infringement notice must be in the prescribed form and must contain the following particulars:
 
@@ -1320,6 +1348,12 @@ A person who is alleged to have committed an infringement offence may either—
 
 - (a) proceedings in respect of the offence to which the notice relates may be commenced in accordance with [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957; and
 - (b) the provisions of that section apply with all necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 74(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1154660"></a>
 
@@ -1789,88 +1823,11 @@ The Board may regulate its own proceedings, subject to the provisions of this Pa
 
 (2) For the purposes of this Act, the process must be treated as complying with [section 93](#DLM1154688).
 
-**Search and Surveillance Act 2012**
-
-2012-04-05
-
-see section 2
-
-<a id="DLM4848659"></a>
-
-#### 1 Title
-
-This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
-
-<a id="DLM4848660"></a>
-
-#### 2 Commencement
-
-(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
-
-(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
-
-(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
-
-(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
-
-<details><summary>Amendment history</summary>
-
-- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
-
-</details>
-
-<a id="DLM4848663"></a>
-
-## Part 1 General provisions
-
-<a id="DLM4848664"></a>
-
-#### 5 Purpose
-
-The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
-
-- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
-- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
-- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
-
-<a id="DLM4848665"></a>
-
-## Part 5 Amendments, repeals, and miscellaneous provisions
-
-<a id="DLM4848666"></a>
-
-### Subpart 4 Regulation-making powers, transitional provisions, and review provision
-
-### Transitional provisions
-
-<a id="DLM4848668"></a>
-
-#### 351 Transitional provision relating to provisions brought into force under section 2
-
-(1) Despite any amendment in Part 5 of this Act,—
-
-- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
-
-(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
-
-(3) In this section,—
-
-**authorising Act** means an Act amended by Part 5
-
-**continuing warrant** means a warrant or other authority issued under an authorising Act—
-
-- (a) before the relevant commencement; or
-- (b) on or after that date on an application made before that date
-
-**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
-
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Waste Minimisation Act 2008. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Waste Minimisation Act 2008. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1912,5 +1869,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Search and Surveillance Act 2012 (2012 No 24): [sections 306](../2012/24-search-and-surveillance-act-2012.md#DLM4356909), [307](../2012/24-search-and-surveillance-act-2012.md#DLM4356910)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](72-policing-act-2008.md#DLM1102349)
