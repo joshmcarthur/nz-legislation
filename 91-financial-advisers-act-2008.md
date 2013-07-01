@@ -9,9 +9,9 @@ assent: "2008-09-27"
 
 # Financial Advisers Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/91-financial-advisers-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/91-financial-advisers-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/91/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/91-financial-advisers-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/91-financial-advisers-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/91/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 1 July 2013
 
 **Assent:** 27 September 2008
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Economic Development.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 <a id="DLM1584206"></a>
 
@@ -94,7 +94,7 @@ Sections 116 & 161A still to be brought into force by OIC.. Repealed without com
 
 This Act is divided into 6 Parts, which are—
 
-- (a) [Part 1](#DLM1584505)(Preliminary provisions):
+- (a) Part 1 (Preliminary provisions):
 - (b) [Part 2](#DLM1584640) (Financial advisers and their disclosure and conduct obligations):
 - (c) [Part 3](#DLM1584689) (Authorised financial advisers and qualifying financial entities):
 - (ca) [Part 3A](#DLM3083737) (Brokers' disclosure and conduct obligations):
@@ -218,7 +218,7 @@ In this Act, unless the context otherwise requires,—
 
 **Crown organisation** has the same meaning as in [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006
 
-**director**  means a director as defined in [section 126](../1993/105-companies-act-1993.md#DLM320630) of the Companies Act 1993
+**director** means a director as defined in [section 126](../1993/105-companies-act-1993.md#DLM320630) of the Companies Act 1993
 
 **disclosure obligation** means,—
 
@@ -3731,11 +3731,17 @@ The functions of the disciplinary committee are to—
 
 #### 111 Witnesses' fees, allowances, and expenses
 
-(1) A witness appearing before the disciplinary committee under a summons is entitled to be paid witnesses' fees, allowances, and expenses in accordance with the scales prescribed by regulations under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
+(1) A witness appearing before the disciplinary committee under a summons is entitled to be paid witnesses' fees, allowances, and expenses in accordance with the scales prescribed by regulations under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902).
 
 (2) The person requiring attendance of the witness must pay or tender to the witness the fees, allowances, and expenses at the time the summons is served or at some other reasonable time before the hearing.
 
 2005 No 38 [s 34](../2005/38-registered-architects-act-2005.md#DLM344033)
+
+<details><summary>Amendment history</summary>
+
+- Section 111(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1584767"></a>
 
@@ -3790,12 +3796,12 @@ The FMA must fund the disciplinary committee.
 
 #### 114 Offence of providing financial adviser service without being permitted to do so
 
-(1) A person who provides a financial adviser service set out in [section 18](#DLM1584654) when not permitted to do so under that section and [section 17](#DLM1584653) commits an offence and is liable on summary conviction,—
+(1) A person who provides a financial adviser service set out in [section 18](#DLM1584654) when not permitted to do so under that section and [section 17](#DLM1584653) commits an offence and is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $10,000:
 - (b) in the case of an entity, to a fine not exceeding $50,000.
 
-(2) A person who provides a financial adviser service set out in [section 19](#DLM1629607) or [20](#DLM1584655) when not permitted to do so under those sections and [section 17](#DLM1584653) commits an offence and is liable on summary conviction,—
+(2) A person who provides a financial adviser service set out in [section 19](#DLM1629607) or [20](#DLM1584655) when not permitted to do so under those sections and [section 17](#DLM1584653) commits an offence and is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000:
 - (b) in the case of an entity, to a fine not exceeding $10,000.
@@ -3805,6 +3811,8 @@ The FMA must fund the disciplinary committee.
 <details><summary>Amendment history</summary>
 
 - Section 114: substituted, on 1 July 2010, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 114(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 114(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3812,7 +3820,7 @@ The FMA must fund the disciplinary committee.
 
 #### 115 Offence of holding out as authorised financial adviser, financial planner, investment planner, or QFE
 
-A person who knowingly or recklessly contravenes [section 20A](#DLM3082766), [20B](#DLM3082767), or [20C](#DLM3082768) commits an offence and is liable on summary conviction,—
+A person who knowingly or recklessly contravenes [section 20A](#DLM3082766), [20B](#DLM3082767), or [20C](#DLM3082768) commits an offence and is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $10,000:
 - (b) in the case of an entity, to a fine not exceeding $50,000.
@@ -3820,6 +3828,7 @@ A person who knowingly or recklessly contravenes [section 20A](#DLM3082766), [20
 <details><summary>Amendment history</summary>
 
 - Section 115: substituted, on 1 July 2010, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 115: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3847,13 +3856,14 @@ A person who knowingly or recklessly contravenes [section 20A](#DLM3082766), [20
 
 #### 117 Failure to make disclosure under or in accordance with disclosure obligation
 
-A person who knowingly or recklessly contravenes a disclosure obligation commits an offence and is liable on summary conviction to a fine,—
+A person who knowingly or recklessly contravenes a disclosure obligation commits an offence and is liable on conviction to a fine,—
 
 - (a) in the case of an individual, not exceeding $100,000:
 - (b) in the case of an entity, not exceeding $300,000.
 
 <details><summary>Amendment history</summary>
 
+- Section 117: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 117(b): amended, on 1 July 2010, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
 </details>
@@ -3870,7 +3880,7 @@ A person who knowingly or recklessly contravenes a disclosure obligation commits
 
 #### 118 Offence of misleading or deceptive conduct by financial adviser or broker
 
-A person who knowingly or recklessly contravenes [section 34(1)](#DLM1584673) or [section 77L](#DLM3083753) commits an offence and is liable on summary conviction to a fine,—
+A person who knowingly or recklessly contravenes [section 34(1)](#DLM1584673) or [section 77L](#DLM3083753) commits an offence and is liable on conviction to a fine,—
 
 - (a) in the case of an individual, not exceeding $100,000:
 - (b) in the case of an entity, not exceeding $300,000.
@@ -3878,6 +3888,7 @@ A person who knowingly or recklessly contravenes [section 34(1)](#DLM1584673) or
 <details><summary>Amendment history</summary>
 
 - Section 118: substituted, on 1 July 2010, by [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 118: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3885,7 +3896,7 @@ A person who knowingly or recklessly contravenes [section 34(1)](#DLM1584673) or
 
 #### 119 Offence of misleading, deceptive, or confusing advertisement by financial adviser or broker
 
-A person who knowingly or recklessly contravenes [section 35(1)](#DLM1584674) or [section 77M](#DLM3083754) commits an offence and is liable on summary conviction to a fine,—
+A person who knowingly or recklessly contravenes [section 35(1)](#DLM1584674) or [section 77M](#DLM3083754) commits an offence and is liable on conviction to a fine,—
 
 - (a) in the case of an individual, not exceeding $100,000:
 - (b) in the case of an entity, not exceeding $300,000.
@@ -3893,6 +3904,7 @@ A person who knowingly or recklessly contravenes [section 35(1)](#DLM1584674) or
 <details><summary>Amendment history</summary>
 
 - Section 119: substituted, on 1 July 2010, by [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 119: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3900,7 +3912,7 @@ A person who knowingly or recklessly contravenes [section 35(1)](#DLM1584674) or
 
 #### 120 Offence of contravening restrictions on use of term sharebroker
 
-A person who knowingly or recklessly contravenes [section 77N](#DLM3083755) commits an offence and is liable on summary conviction to a fine,—
+A person who knowingly or recklessly contravenes [section 77N](#DLM3083755) commits an offence and is liable on conviction to a fine,—
 
 - (a) in the case of an individual, not exceeding $10,000:
 - (b) in the case of an entity, not exceeding $50,000.
@@ -3908,6 +3920,7 @@ A person who knowingly or recklessly contravenes [section 77N](#DLM3083755) comm
 <details><summary>Amendment history</summary>
 
 - Section 120: substituted, on 1 July 2010, by [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 120: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3917,11 +3930,12 @@ A person who knowingly or recklessly contravenes [section 77N](#DLM3083755) comm
 
 #### 121 Offence of recommending offer of securities when subscription illegal
 
-A person who contravenes [section 38(1)](#DLM1584677) commits an offence and is liable on summary conviction to a fine not exceeding $100,000.
+A person who contravenes [section 38(1)](#DLM1584677) commits an offence and is liable on conviction to a fine not exceeding $100,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 121 heading: amended, on 1 July 2010, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 121: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3977,17 +3991,24 @@ A person who contravenes [section 38(1)](#DLM1584677) commits an offence and is 
 
 #### 126 Offence of failing to comply with terms and conditions of authorisation
 
-A person who contravenes [section 45(1)](#DLM1584684) commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
+A person who contravenes [section 45(1)](#DLM1584684) commits an offence and is liable on conviction to a fine not exceeding $5,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 126: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1584785"></a>
 
 #### 127 Offence of failing to comply with FMA's direction
 
-A person who fails to comply with a direction of the FMA given under [section 61(3)](#DLM1584703) commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
+A person who fails to comply with a direction of the FMA given under [section 61(3)](#DLM1584703) commits an offence and is liable on conviction to a fine not exceeding $5,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 127 heading: amended, on 1 May 2011, by [section 84(5)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 127: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 127: amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
@@ -3996,7 +4017,13 @@ A person who fails to comply with a direction of the FMA given under [section 61
 
 #### 128 Offence of contravening condition of disciplinary committee’s order
 
-A person who contravenes a condition of an order made by the disciplinary committee under [section 101(3)(e)](#DLM1584755) commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
+A person who contravenes a condition of an order made by the disciplinary committee under [section 101(3)(e)](#DLM1584755) commits an offence and is liable on conviction to a fine not exceeding $5,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 128: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Offences: QFEs and QFE groups only
 
@@ -4010,16 +4037,18 @@ A person who contravenes a condition of an order made by the disciplinary commit
 
 #### 129 Offence of failing to comply with terms and conditions of QFE status
 
-(1) If a QFE contravenes [section 46(1)](#DLM1584686), each of the following persons commits an offence and is liable on summary conviction to a fine not exceeding $25,000:
+(1) If a QFE contravenes [section 46(1)](#DLM1584686), each of the following persons commits an offence and is liable on conviction to a fine not exceeding $25,000:
 
 - (a) the QFE:
 - (b) every partner entity of the QFE.
 
-(2) If a partner entity of a QFE contravenes [section 46(1)](#DLM1584686), every partner entity of the QFE commits an offence and is liable on summary conviction to a fine not exceeding $25,000.
+(2) If a partner entity of a QFE contravenes [section 46(1)](#DLM1584686), every partner entity of the QFE commits an offence and is liable on conviction to a fine not exceeding $25,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 129: substituted, on 1 July 2010, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 129(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 129(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -4027,12 +4056,12 @@ A person who contravenes a condition of an order made by the disciplinary commit
 
 #### 130 Offence of misleading or deceptive conduct in relation to financial adviser service by employee, agent, or nominated representative
 
-(1) If a QFE knowingly or recklessly contravenes [section 47(1)](#DLM1584687), each of the following persons commits an offence and is liable on summary conviction to a fine not exceeding $300,000:
+(1) If a QFE knowingly or recklessly contravenes [section 47(1)](#DLM1584687), each of the following persons commits an offence and is liable on conviction to a fine not exceeding $300,000:
 
 - (a) the QFE:
 - (b) every partner entity of the QFE.
 
-(2) If an associated entity of a QFE knowingly or recklessly contravenes [section 47(1)](#DLM1584687), each of the following persons commits an offence and is liable on summary conviction to a fine not exceeding $300,000:
+(2) If an associated entity of a QFE knowingly or recklessly contravenes [section 47(1)](#DLM1584687), each of the following persons commits an offence and is liable on conviction to a fine not exceeding $300,000:
 
 - (a) the associated entity of the QFE:
 - (b) the QFE:
@@ -4041,6 +4070,8 @@ A person who contravenes a condition of an order made by the disciplinary commit
 <details><summary>Amendment history</summary>
 
 - Section 130: substituted, on 1 July 2010, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 130(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 130(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -4048,12 +4079,12 @@ A person who contravenes a condition of an order made by the disciplinary commit
 
 #### 131 Offence of misleading, etc, advertisement of financial adviser service by employee, agent, or nominated representative
 
-(1) If a QFE knowingly or recklessly contravenes [section 48(1)](#DLM1584688), each of the following persons commits an offence and is liable on summary conviction to a fine not exceeding $300,000:
+(1) If a QFE knowingly or recklessly contravenes [section 48(1)](#DLM1584688), each of the following persons commits an offence and is liable on conviction to a fine not exceeding $300,000:
 
 - (a) the QFE:
 - (b) every partner entity of the QFE.
 
-(2) If an associated entity of a QFE knowingly or recklessly contravenes [section 48(1)](#DLM1584688), each of the following persons commits an offence and is liable on summary conviction to a fine not exceeding $300,000:
+(2) If an associated entity of a QFE knowingly or recklessly contravenes [section 48(1)](#DLM1584688), each of the following persons commits an offence and is liable on conviction to a fine not exceeding $300,000:
 
 - (a) the associated entity of the QFE:
 - (b) the QFE:
@@ -4062,6 +4093,8 @@ A person who contravenes a condition of an order made by the disciplinary commit
 <details><summary>Amendment history</summary>
 
 - Section 131: substituted, on 1 July 2010, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 131(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 131(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -4069,7 +4102,7 @@ A person who contravenes a condition of an order made by the disciplinary commit
 
 #### 132 Offence of failing to comply with FMA's direction
 
-If a QFE fails to comply with a direction of the FMA given under [section 75F(3)](#DLM3083708), each of the following persons commits an offence and is liable on summary conviction to a fine not exceeding $25,000:
+If a QFE fails to comply with a direction of the FMA given under [section 75F(3)](#DLM3083708), each of the following persons commits an offence and is liable on conviction to a fine not exceeding $25,000:
 
 - (a) the QFE:
 - (b) every partner entity of the QFE.
@@ -4078,6 +4111,7 @@ If a QFE fails to comply with a direction of the FMA given under [section 75F(3)
 
 - Section 132: substituted, on 1 July 2010, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 132 heading: amended, on 1 May 2011, by [section 84(5)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 132: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 132: amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
@@ -4086,7 +4120,7 @@ If a QFE fails to comply with a direction of the FMA given under [section 75F(3)
 
 #### 133 Offence of failing to comply with obligations in relation to authorised financial advisers
 
-If a QFE or a partner entity contravenes [section 76(1)(e)](#DLM1584722), each of the following persons commits an offence and is liable on summary conviction to a fine not exceeding $50,000:
+If a QFE or a partner entity contravenes [section 76(1)(e)](#DLM1584722), each of the following persons commits an offence and is liable on conviction to a fine not exceeding $50,000:
 
 - (a) the QFE:
 - (b) every partner entity of the QFE.
@@ -4094,6 +4128,7 @@ If a QFE or a partner entity contravenes [section 76(1)(e)](#DLM1584722), each o
 <details><summary>Amendment history</summary>
 
 - Section 133: substituted, on 1 July 2010, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 133: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -4101,7 +4136,7 @@ If a QFE or a partner entity contravenes [section 76(1)(e)](#DLM1584722), each o
 
 #### 134 Offence of failing to provide annual report
 
-If a QFE contravenes [section 77(1)](#DLM1584723), each of the following persons commits an offence and is liable on summary conviction to a fine not exceeding $25,000:
+If a QFE contravenes [section 77(1)](#DLM1584723), each of the following persons commits an offence and is liable on conviction to a fine not exceeding $25,000:
 
 - (a) the QFE:
 - (b) every partner entity of the QFE.
@@ -4109,6 +4144,7 @@ If a QFE contravenes [section 77(1)](#DLM1584723), each of the following persons
 <details><summary>Amendment history</summary>
 
 - Section 134: substituted, on 1 July 2010, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 134: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -4139,7 +4175,7 @@ An entity, being the QFE of a QFE group or a partner entity, has a defence to an
 
 #### 134B Offence of receiving client money if offer for subscription illegal
 
-A person who contravenes [section 77O](#DLM3083756) commits an offence and is liable on summary conviction to a fine,—
+A person who contravenes [section 77O](#DLM3083756) commits an offence and is liable on conviction to a fine,—
 
 - (a) in the case of an individual, not exceeding $100,000:
 - (b) in the case of an entity, not exceeding $300,000.
@@ -4147,6 +4183,7 @@ A person who contravenes [section 77O](#DLM3083756) commits an offence and is li
 <details><summary>Amendment history</summary>
 
 - Section 134B: inserted, on 1 July 2010, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 134B: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -4154,7 +4191,7 @@ A person who contravenes [section 77O](#DLM3083756) commits an offence and is li
 
 #### 134C Offence of contravening requirement to pay client money into separate trust account
 
-A person who contravenes [section 77P](#DLM3083758) commits an offence and is liable on summary conviction to a fine,—
+A person who contravenes [section 77P](#DLM3083758) commits an offence and is liable on conviction to a fine,—
 
 - (a) in the case of an individual, not exceeding $5,000:
 - (b) in the case of an entity, not exceeding $25,000.
@@ -4162,6 +4199,7 @@ A person who contravenes [section 77P](#DLM3083758) commits an offence and is li
 <details><summary>Amendment history</summary>
 
 - Section 134C: inserted, on 1 July 2010, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 134C: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -4169,7 +4207,7 @@ A person who contravenes [section 77P](#DLM3083758) commits an offence and is li
 
 #### 134D Offence of failing to account for client money and client property
 
-A person who contravenes [section 77Q](#DLM3083759) commits an offence and is liable on summary conviction to a fine,—
+A person who contravenes [section 77Q](#DLM3083759) commits an offence and is liable on conviction to a fine,—
 
 - (a) in the case of an individual, not exceeding $5,000:
 - (b) in the case of an entity, not exceeding $25,000.
@@ -4177,6 +4215,7 @@ A person who contravenes [section 77Q](#DLM3083759) commits an offence and is li
 <details><summary>Amendment history</summary>
 
 - Section 134D: inserted, on 1 July 2010, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 134D: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -4184,7 +4223,7 @@ A person who contravenes [section 77Q](#DLM3083759) commits an offence and is li
 
 #### 134E Offence in relation to records of client money and client property
 
-A person who contravenes any of [section 77R(1)](#DLM3083760) to (3) commits an offence and is liable on summary conviction to a fine,—
+A person who contravenes any of [section 77R(1)](#DLM3083760) to (3) commits an offence and is liable on conviction to a fine,—
 
 - (a) in the case of an individual, not exceeding $5,000:
 - (b) in the case of an entity, not exceeding $25,000.
@@ -4192,6 +4231,7 @@ A person who contravenes any of [section 77R(1)](#DLM3083760) to (3) commits an 
 <details><summary>Amendment history</summary>
 
 - Section 134E: inserted, on 1 July 2010, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 134E: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -4199,7 +4239,7 @@ A person who contravenes any of [section 77R(1)](#DLM3083760) to (3) commits an 
 
 #### 134F Offence of breaching restrictions on use of client money and client property
 
-A person who contravenes [section 77S](#DLM3083761) commits an offence and is liable on summary conviction to a fine,—
+A person who contravenes [section 77S](#DLM3083761) commits an offence and is liable on conviction to a fine,—
 
 - (a) in the case of an individual, not exceeding $5,000:
 - (b) in the case of an entity, not exceeding $25,000.
@@ -4207,6 +4247,7 @@ A person who contravenes [section 77S](#DLM3083761) commits an offence and is li
 <details><summary>Amendment history</summary>
 
 - Section 134F: inserted, on 1 July 2010, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 134F: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -4214,7 +4255,7 @@ A person who contravenes [section 77S](#DLM3083761) commits an offence and is li
 
 #### 134G Offence of failing to comply with FMA's direction
 
-A person who fails to comply with a direction of the FMA given under [section 77V](#DLM3083766) commits an offence and is liable on summary conviction to a fine,—
+A person who fails to comply with a direction of the FMA given under [section 77V](#DLM3083766) commits an offence and is liable on conviction to a fine,—
 
 - (a) in the case of an individual, not exceeding $5,000:
 - (b) in the case of an entity, not exceeding $25,000.
@@ -4223,6 +4264,7 @@ A person who fails to comply with a direction of the FMA given under [section 77
 
 - Section 134G: inserted, on 1 July 2010, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 134G heading: amended, on 1 May 2011, by [section 84(5)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 134G: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 134G: amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
@@ -4239,11 +4281,12 @@ A person who fails to comply with a direction of the FMA given under [section 77
 
 #### 135 Offence of failing to comply with FMA's direction in respect of breach of disclosure or conduct obligation
 
-A person who fails to comply with a direction of the FMA given under [section 49(3)](#DLM1629610) commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
+A person who fails to comply with a direction of the FMA given under [section 49(3)](#DLM1629610) commits an offence and is liable on conviction to a fine not exceeding $5,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 135 heading: amended, on 1 May 2011, by [section 84(5)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 135: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 135: amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
@@ -4266,7 +4309,7 @@ A person who fails to comply with a direction of the FMA given under [section 49
 - (b) produced to the FMA or made use of any document knowing it to contain a declaration or representation referred to in paragraph (a); or
 - (c) produced to the FMA or made use of any document knowing that it was not genuine.
 
-(2) A person who commits an offence under this section is liable on summary conviction to a fine,—
+(2) A person who commits an offence under this section is liable on conviction to a fine,—
 
 - (a) in the case of an individual, not exceeding $100,000:
 - (b) in the case of an entity, not exceeding $300,000.
@@ -4275,6 +4318,7 @@ A person who fails to comply with a direction of the FMA given under [section 49
 
 - Section 136(1)(b): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 136(1)(c): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 136(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -4290,7 +4334,7 @@ A person who fails to comply with a direction of the FMA given under [section 49
 - (d) does not answer any question that is lawfully asked by the disciplinary committee; or
 - (e) does not provide any documents, things, or information that the summons requires the person to provide.
 
-(2) A person who commits an offence under this section is liable on summary conviction to a fine not exceeding $5,000.
+(2) A person who commits an offence under this section is liable on conviction to a fine not exceeding $5,000.
 
 (3) A person must not be convicted of an offence under this section if witnesses' fees, allowances, and expenses to which the person is entitled under [section 111](#DLM1584766) have not been paid or tendered to him or her.
 
@@ -4299,6 +4343,7 @@ A person who fails to comply with a direction of the FMA given under [section 49
 <details><summary>Amendment history</summary>
 
 - Section 137 heading: amended, on 1 May 2011, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/9-financial-advisers-amendment-act-2011.md) of the Financial Advisers Amendment Act 2011 (2011 No 9).
+- Section 137(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -4420,16 +4465,20 @@ A banning order may prohibit or restrict the person against whom it is made from
 
 #### 137E Offence of contravening banning order
 
-A person who acts in contravention of a banning order commits an offence and is liable on conviction on indictment,—
+(1) A person who acts in contravention of a banning order commits an offence and is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 3 years or to a fine not exceeding $100,000, or to both:
 - (b) in the case of a body corporate, to a fine not exceeding $300,000.
+
+(2) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, a charging document may be filed at any time in respect of an offence under this section.
 
 1988 No 234 [ss 43E(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), [43M](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 137E: inserted, on 1 July 2010, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 137E(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 137E(2): inserted, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -4543,16 +4592,20 @@ A person who acts in contravention of a banning order commits an offence and is 
 
 #### 137J Offence of breaching orders
 
-A person commits an offence who contravenes an order by the court under [sections 137G](#DLM3084411) or [137H](#DLM3084412) that is applicable to the person and is liable on conviction on indictment,—
+(1) A person commits an offence who contravenes an order by the court under [sections 137G](#DLM3084411) or [137H](#DLM3084412) that is applicable to the person and is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 3 years or to a fine not exceeding $100,000, or to both:
 - (b) in the case of a body corporate, to a fine not exceeding $300,000.
+
+(2) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, a charging document may be filed at any time in respect of an offence under this section.
 
 1988 No 234 [s 43T](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 137J: inserted, on 1 July 2010, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 137J(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 137J(2): inserted, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -4772,7 +4825,7 @@ A temporary banning order may prohibit or restrict a person from doing all or an
 
 #### 137S Offence of failing to comply with FMA's orders
 
-(1) A person who contravenes a temporary banning order commits an offence and is liable on summary conviction to a fine not exceeding $30,000.
+(1) A person who contravenes a temporary banning order commits an offence and is liable on conviction to a fine not exceeding $30,000.
 
 (2) No person may be convicted of an offence against subsection (1) if—
 
@@ -4786,6 +4839,7 @@ A temporary banning order may prohibit or restrict a person from doing all or an
 
 - Section 137S: inserted, on 1 July 2010, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 137S heading: amended, on 1 May 2011, by [section 84(5)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 137S(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -4922,7 +4976,7 @@ On an appeal under this Part, the District Court may order any party to the appe
 
 (2) The appeal must be heard and determined in accordance with the appropriate rules of court.
 
-(3) [Part 4](../1957/87-summary-proceedings-act-1957.md#DLM312656) of the Summary Proceedings Act 1957 (together with the other provisions of that Act that are applied in that Part) applies to the appeal—
+(3) [Part 6](../2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Criminal Procedure Act 2011 applies to the appeal—
 
 - (a) so far as it is applicable and with all necessary modifications; but
 - (b) only so far as it relates to appeals on questions of law.
@@ -4930,6 +4984,12 @@ On an appeal under this Part, the District Court may order any party to the appe
 (4) Subsection (3) overrides subsection (2).
 
 2005 No 38 [s 46](../2005/38-registered-architects-act-2005.md#DLM344046)
+
+<details><summary>Amendment history</summary>
+
+- Section 146(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Securities Commission: General powers
 
@@ -5278,8 +5338,8 @@ A standard condition, or a variation or revocation of a standard condition, that
 - (o) prescribing information that must be contained in a QFE's annual report:
 - (p) prescribing the procedure of the code committee:
 - (q) prescribing the procedure of the disciplinary committee:
-- (r) providing that, subject to any conditions stated in the regulations, transitional or savings provisions prescribed by the regulations that relate to the implementation of this Act or the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) (in addition to any other transitional provisions in those Acts) apply during the whole or any part of the transitional implementation period ending on 30 June 2013:
-- (s) providing that, subject to any conditions stated in the regulations, specified provisions of this Act or the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) (including definitions), or provisions of other Acts amended by this Act or the Financial Service Providers (Registration and Dispute Resolution) Act 2008, do not apply, or apply with modifications or additions, or both, during the whole or any part of the transitional implementation period ending on 30 June 2013:
+- (r) *\[Repealed\]*
+- (s) *\[Repealed\]*
 - (t) providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
 (2) In subsection (1), **prescribing the form** includes specifying additional content, means of communication, or any other requirement of form without necessarily specifying the use of a particular form.
@@ -5301,7 +5361,7 @@ A standard condition, or a variation or revocation of a standard condition, that
 
 (7) Paragraphs (r) and (s) of subsection (1) expire, and are repealed, on the close of 30 June 2013.
 
-2013-06-30
+2013-07-01
 
 [Section 154(1)(r)](#DLM1584820) and (s)
 
@@ -5310,6 +5370,8 @@ A standard condition, or a variation or revocation of a standard condition, that
 <details><summary>Amendment history</summary>
 
 - Section 154: substituted, on 1 July 2010, by [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 154(1)(r): repealed, on 1 July 2013, by section 154(7).
+- Section 154(1)(s): repealed, on 1 July 2013, by section 154(7).
 - Section 154(4): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
@@ -5384,13 +5446,20 @@ The breach of a term or condition of an exemption provided by regulations made u
 
 <a id="DLM1584828"></a>
 
-#### 160 Time for laying information for summary offences
+#### 160 Time for filing charging document
 
-(1) Any information for an offence against this Act punishable on summary conviction may be laid at any time within 3 years after the date of the offence.
+(1) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011,—
 
-(2) Subsection (1) applies despite [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of, or anything else to the contrary in, the Summary Proceedings Act 1957.
+- (a) a charging document may be filed at any time in respect of an offence against [section 137E](#DLM3084400) or [137J](#DLM3084414) of this Act; and
+- (b) the limitation period in respect of an offence against [section 114](#DLM1584770), [115](#DLM1584771), [116](#DLM1584772), [120](#DLM1629615), [126](#DLM1584784), [127](#DLM1584785), [128](#DLM1584786), [134C](#DLM3083870), [134D](#DLM3083871), [134E](#DLM3083872), [134F](#DLM3083873), [134G](#DLM3083874), [135](#DLM1629616), or [137](#DLM1584796) of this Act ends on the date that is 3 years after the date on which the offence was committed.
 
-1988 No 234 [s 43U](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
+(2) Nothing in subsection (1) affects the application of [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011 in relation to any offence not mentioned in that subsection.
+
+<details><summary>Amendment history</summary>
+
+- Section 160: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1584829"></a>
 
@@ -5467,7 +5536,7 @@ OIC SR 2010/232 2010-08-16
 
 (1) This section amends the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md).
 
-(2) [Section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) is amended by repealing the following definitions: **advertisement**, **advice advertisement**, **broker advertisement**, **investment advice** and **advice**, **investment adviser** and **adviser**, **investment advisers' disclosure obligations** and **investment advisers’ obligations**, **investment broker** and **broker**, **investment brokers’ disclosure obligations** and **investment brokers’ obligations**, **investment brokers' service**,  **investment money** and **money**, and **investment property** and **property**.
+(2) [Section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) is amended by repealing the following definitions: **advertisement**, **advice advertisement**, **broker advertisement**, **investment advice** and **advice**, **investment adviser** and **adviser**, **investment advisers' disclosure obligations** and **investment advisers’ obligations**, **investment broker** and **broker**, **investment brokers’ disclosure obligations** and **investment brokers’ obligations**, **investment brokers' service**, **investment money** and **money**, and **investment property** and **property**.
 
 (3) Paragraph (e) of the definition of **security** in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) is repealed.
 
@@ -5549,13 +5618,9 @@ OIC SR 2010/232 2011-07-01
 
 see section 2
 
-<a id="DLM3731396"></a>
-
 #### 1 Title
 
 This Act is the [Financial Advisers Amendment Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/9-financial-advisers-amendment-act-2011.md).
-
-<a id="DLM3731397"></a>
 
 #### 2 Commencement
 
@@ -5567,8 +5632,6 @@ This Act amends the Financial Advisers Act 2008.
 
 ### Transitional provisions
 
-<a id="DLM3731391"></a>
-
 #### 13 Transitional provisions for general transfer of functions of Commissioner for Financial Advisers to FMA
 
 On and from the date on which this Act comes into force, (except as specified in section 14),—
@@ -5577,8 +5640,6 @@ On and from the date on which this Act comes into force, (except as specified in
 - (b) anything done or omitted to be done or that is to be done by, or in relation to, the Commissioner for Financial Advisers must be treated as having been done or omitted or to be done by, or in relation to, the FMA; and
 - (c) the FMA may complete any matter or thing that would, but for this Act, have been completed by the Commissioner for Financial Advisers; and
 - (d) any reference in an enactment (other than this Act), proceedings, or other thing (whether express or implied) to the Commissioner for Financial Advisers must be read as a reference to the FMA (unless the context otherwise requires).
-
-<a id="DLM3731392"></a>
 
 #### 14 Functions of Commissioner for Financial Advisers as chair of disciplinary committee continue to reside with chair
 
@@ -5590,7 +5651,7 @@ On and from the date on which this Act comes into force, (except as specified in
 
 ### 1 General
 
-This is a reprint of the Financial Advisers Act 2008. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Financial Advisers Act 2008. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5631,6 +5692,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+Criminal Procedure Act 2011: (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
+
 [Financial Advisers Amendment Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/9-financial-advisers-amendment-act-2011.md) (2011 No 9)
 
 Financial Markets Authority Act 2011 (2011 No 5): [sections 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793), [84(3), (5)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794)
@@ -5646,3 +5709,5 @@ New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): 
 [Financial Advisers Amendment Act 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/24-financial-advisers-amendment-act-2009.md) (2009 No 24)
 
 [Financial Advisers Act Commencement Order 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/412-financial-advisers-act-commencement-order-2008.md) (SR 2008/412)
+
+Financial Advisers Act 2008 (2008 No 91): [section 154(7)](#DLM1584820)
