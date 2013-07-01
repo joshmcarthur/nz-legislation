@@ -9,9 +9,9 @@ assent: "1989-09-25"
 
 # Maori Affairs Restructuring Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/68-maori-affairs-restructuring-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/68-maori-affairs-restructuring-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/68-maori-affairs-restructuring-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/68/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/68-maori-affairs-restructuring-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/68-maori-affairs-restructuring-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/68-maori-affairs-restructuring-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/68/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2009
+**Version as at:** 1 July 2013
 
 **Assent:** 25 September 1989
 
@@ -795,7 +795,7 @@ Notwithstanding anything in the foregoing provisions of this Part or in any leas
 
 (4) If the money available is insufficient to pay the lessee the full amount of the compensation to which the lessee is entitled, the deficiency shall be paid as an advance out of public money appropriated by Parliament or money otherwise available for the purposes of this Part, and the land in respect of which any such advance is made shall be charged with the payment of the amount so advanced, together with interest at a rate to be fixed by the Minister of Finance. Where the land so charged is comprised in 2 or more separate titles, the court, on the application of the chief executive, shall apportion the charge between the lands comprised in the several titles or may exclude from the charge the area or areas comprised in any of those titles.
 
-(5) In respect of any charge imposed under this section, the chief executive may execute a memorial of charge against the land affected, and any such memorial of charge may be registered against the title to the land by the District Land Registrar or the Registrar of Deeds, as the case may be, of the land registration district in which the land is situated; and when so registered the memorial of charge shall have the same force and effect as if it were a valid mortgage to Her Majesty of all the land described in it to secure the repayment of the principal money and the payment of interest; and the power of sale and all other powers implied by the [Property Law Act 2007](../2007/91-property-law-act-2007.md#DLM968961) in mortgages over land, shall be implied in the memorial.
+(5) In respect of any charge imposed under this section, the chief executive may execute a memorial of charge against the land affected, and any such memorial of charge may be registered against the title to the land by the District Land Registrar or the Registrar of Deeds, as the case may be, of the land registration district in which the land is situated; and when so registered the memorial of charge shall have the same force and effect as if it were a valid mortgage to Her Majesty of all the land described in it to secure the repayment of the principal money and the payment of interest; and the power of sale and all other powers implied by the [Property Law Act 2007](../2007/91-property-law-act-2007.md#DLM968961) in mortgages over land shall be implied in the memorial.
 
 (6) The principal money secured under any such memorial of charge shall be due upon a date to be specified in it in that behalf. Interest at the rate fixed in accordance with subsection (4) shall be payable on the dates to be specified in the memorial.
 
@@ -1366,7 +1366,7 @@ Where in the opinion of the chief executive it would be advisable to use any lan
 (1) Where in the opinion of the chief executive it would be advisable to use any land that is subject to this Part for the purposes of afforestation, the chief executive may—
 
 - (a) undertake and carry out on the land such operations as the chief executive thinks necessary for the establishment, culture, and maintenance of forests and the harvesting, use, transport, sale or other disposal of forest produce from the land; or
-- (b) appoint the Minister of Forestry or the Crown Forestry Management Limited as agent for the chief executive for the purposes of forest management in accordance with the provisions of [section 64](../1949/19-forests-act-1949.md#DLM256475) of the Forests Act 1949:
+- (b) appoint the Minister of Forestry or Crown Forestry Management Limited as agent for the chief executive for the purposes of forest management in accordance with the provisions of [section 64](../1949/19-forests-act-1949.md#DLM256475) of the Forests Act 1949:
 - (c) enter into any contract or agreement with, or grant a lease or licence to, any person or body corporate for the purpose of carrying out any forestry operations on the land.
 
 (2) Any lease or licence granted by the chief executive pursuant to paragraph (c) of subsection (1) shall be on such terms and conditions as the chief executive thinks fit, and none of the provisions of this Part as to the terms and conditions of leases shall apply to any such lease or licence granted by the chief executive.
@@ -1561,7 +1561,7 @@ Nothing in this Part shall prevent the chief executive from receiving, from the 
 
 #### 84 Interference and obstruction prohibited
 
-(1) Every person commits an offence and is liable upon summary conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $500 who—
+(1) Every person commits an offence and is liable upon conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $500 who—
 
 - (a) trespasses on any land that is subject to this Part (whether such land has been leased or not), and neglects or refuses to leave the land after having been warned that he or she is a trespasser and directed to leave the land by any person authorised in that behalf by the chief executive; or
 - (b) wilfully obstructs or interferes with any officer, servant, or workman employed or engaged by the chief executive, in the course of his or her duties, or obstructs or interferes with any nominated occupier or lessee, in the exercise of his or her rights as such occupier or lessee or otherwise obstructs or interferes with any work done or being done for the purposes of this Part.
@@ -1574,6 +1574,7 @@ Nothing in this Part shall prevent the chief executive from receiving, from the 
 
 <details><summary>Amendment history</summary>
 
+- Section 84(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 84(1)(a): amended, on 1 January 1992, pursuant to [section 9(2)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
 - Section 84(1)(b): amended, on 1 January 1992, pursuant to [section 9(2)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
 - Section 84(4): amended, on 1 January 1992, pursuant to [section 9(2)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
@@ -1893,7 +1894,7 @@ This Act may be cited as the [Maori Affairs Restructuring Amendment Act 1996](..
 
 ### 1 General
 
-This is a reprint of the Maori Affairs Restructuring Act 1989. The reprint incorporates all the amendments to the Act as at 1 July 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Maori Affairs Restructuring Act 1989. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1933,6 +1934,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Māori Trustee Amendment Act 2009 (2009 No 12): [section 30](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888)
 
