@@ -10,9 +10,9 @@ gazetted: "1992-10-29"
 
 # Mental Health (Forms) Regulations 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/305-mental-health-forms-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/305-mental-health-forms-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/305-mental-health-forms-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/305/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/305-mental-health-forms-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/305-mental-health-forms-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/305-mental-health-forms-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/305/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 July 2013
 
 Catherine A Tizard, Governor-General
 
@@ -62,9 +62,16 @@ A certificate of clinical review issued under [section 76(3)](../../../act/publi
 
 #### 4 Clinical reviews of certain special patients
 
-(1) A certificate of clinical review issued under [section 77(3)](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263482) of the Act, and recording the findings of a review of the condition of a special patient found to be under disability and detained pursuant to an order made under [section 115(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985, shall be in [form 2](#DLM167648).
+(1) A certificate of clinical review issued under [section 77(3)](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263482) of the Act, and recording the findings of a review of the condition of a special patient found to be under disability and detained pursuant to an order made under [section 24(2)(a)](../../../act/public/2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223889) of the Criminal Procedure (Mentally Impaired Persons) Act 2003, shall be in [form 2](#DLM167648).
 
-(2) A certificate of clinical review issued under [section 77(4)](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263482) of the Act, and recording the findings of a review of the condition of a special patient acquitted on account of insanity and detained pursuant to an order made under [section 115(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985, shall be in [form 3](#DLM167656).
+(2) A certificate of clinical review issued under [section 77(4)](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263482) of the Act, and recording the findings of a review of the condition of a special patient acquitted on account of insanity and detained pursuant to an order made under [section 24(2)(a)](../../../act/public/2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223889) of the Criminal Procedure (Mentally Impaired Persons) Act 2003, shall be in [form 3](#DLM167656).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(1): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Regulation 4(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM167630"></a>
 
@@ -84,9 +91,16 @@ A certificate of Tribunal review issued under [section 79(7)](../../../act/publi
 
 #### 7 Tribunal reviews of certain special patients
 
-(1) A certificate of Tribunal review issued under [section 80(4)](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263801) of the Act, and recording the findings of a review of the condition of a special patient found to be under disability and detained pursuant to an order made under [section 115(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985, shall be in [form 6](#DLM167677).
+(1) A certificate of Tribunal review issued under [section 80(4)](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263801) of the Act, and recording the findings of a review of the condition of a special patient found to be under disability and detained pursuant to an order made under [section 24(2)(a)](../../../act/public/2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223889) of the Criminal Procedure (Mentally Impaired Persons) Act 2003, shall be in [form 6](#DLM167677).
 
-(2) A certificate of Tribunal review issued under [section 80(5)](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263801) of the Act, and recording the findings of a review of the condition of a special patient acquitted on account of insanity and detained pursuant to an order made under [section 115(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985, shall be in [form 7](#DLM167680).
+(2) A certificate of Tribunal review issued under [section 80(5)](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263801) of the Act, and recording the findings of a review of the condition of a special patient acquitted on account of insanity and detained pursuant to an order made under [section 24(2)(a)](../../../act/public/2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223889) of the Criminal Procedure (Mentally Impaired Persons) Act 2003, shall be in [form 7](#DLM167680).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(1): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Regulation 7(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM167634"></a>
 
@@ -261,7 +275,7 @@ Patient's date of birth:
 
 Address:
 
-who was found to be under disability and who is detained pursuant to an order made under [section 115(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985 and dated \[*date of court order*\].
+who was found to be under disability and who is detained pursuant to an order made under [section 24(2)(a)](../../../act/public/2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223889) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 and dated \[*date of court order*\].
 
 I have examined the patient and have consulted with other health professionals involved in the treatment and care of the patient and have taken their views into account when assessing the results of my review of the patient's condition.
 
@@ -304,7 +318,7 @@ I will enclose with each copy of this certificate a statement of—
 
 ###### Copy for Attorney-General
 
-I will, in addition, send a copy of this certificate to the Attorney-General for the purposes of [section 116](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985, if my opinion is either—
+I will, in addition, send a copy of this certificate to the Attorney-General for the purposes of [section 31](../../../act/public/2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223898) of the Criminal Procedure (Mentally Impaired Persons) Act 2003, if my opinion is either—
 
 - (a) that the patient is no longer under disability; or
 - (b) that the patient is still under disability but it is no longer necessary that the patient should be subject to the order of detention as a special patient.
@@ -327,7 +341,7 @@ Date:
 
 ###### Legal consequences
 
-A copy of this certificate will be sent to the Attorney-General for the purposes of [section 116](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985, if, on a clinical review under [section 77(3)](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263482) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 of the condition of a patient who was ordered to be detained following a finding of disability, the responsible clinician is of the opinion that—
+A copy of this certificate will be sent to the Attorney-General for the purposes of [section 31](../../../act/public/2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223898) of the Criminal Procedure (Mentally Impaired Persons) Act 2003, if, on a clinical review under [section 77(3)](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263482) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 of the condition of a patient who was ordered to be detained following a finding of disability, the responsible clinician is of the opinion that—
 
 - (a) **the patient is no longer under disability; or**
 - (b) **the patient is still under disability but it is no longer necessary that the patient should be subject to the order of detention as a special patient.**
@@ -385,6 +399,7 @@ For further information about the Review Tribunal, see [sections 80](../../../ac
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form 2: substituted, on 1 April 2000, by [regulation 4](../2000/17-mental-health-forms-amendment-regulations-2000.md#DLM3139) of the Mental Health (Forms) Amendment Regulations 2000 (SR 2000/17).
+- Schedule 1 form 2: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -406,7 +421,7 @@ Patient's date of birth:
 
 Address:
 
-who was acquitted on account of insanity and who is detained pursuant to an order made under [section 115(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985 and dated \[*date of court order*\].
+who was acquitted on account of insanity and who is detained pursuant to an order made under [section 24(2)(a)](../../../act/public/2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223889) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 and dated \[*date of court order*\].
 
 I have examined the patient and have consulted with other health professionals involved in the treatment and care of the patient and have taken their views into account when assessing the results of my review of the patient's condition.
 
@@ -447,7 +462,7 @@ I will enclose with each copy of this certificate a statement of—
 
 ###### Copy for Minister of Health
 
-If my opinion is that the patient's condition does not require the detention of the patient as a special patient, I will, in addition, send a copy of this certificate to the Minister of Health for the purposes of [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985.
+If my opinion is that the patient's condition does not require the detention of the patient as a special patient, I will, in addition, send a copy of this certificate to the Minister of Health for the purposes of [section 33](../../../act/public/2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224501) of the Criminal Procedure (Mentally Impaired Persons) Act 2003.
 
 ###### Reasons and reports
 
@@ -467,7 +482,7 @@ Date:
 
 ###### Legal consequences
 
-If, on a clinical review under [section 77(4)](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263482) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 of the condition of a patient who was ordered to be detained following acquittal on account of insanity, the responsible clinician is of the opinion that **the patient's condition no longer requires, either in the patient's own interest or for the safety of the public, that he or she should be subject to the order of detention as a special patient**, that clinician will also send a copy of this certificate to the Minister of Health for the purposes of [section 117](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263482) of the Criminal Justice Act 1985.
+If, on a clinical review under [section 77(4)](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263482) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 of the condition of a patient who was ordered to be detained following acquittal on account of insanity, the responsible clinician is of the opinion that **the patient's condition no longer requires, either in the patient's own interest or for the safety of the public, that he or she should be subject to the order of detention as a special patient**, that clinician will also send a copy of this certificate to the Minister of Health for the purposes of [section 33](../../../act/public/2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224501) of the Criminal Procedure (Mentally Impaired Persons) Act 2003.
 
 The Minister of Health may—
 
@@ -521,6 +536,7 @@ For further information about the Review Tribunal, see [sections 80](../../../ac
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form 3: substituted, on 1 April 2000, by [regulation 4](../2000/17-mental-health-forms-amendment-regulations-2000.md#DLM3139) of the Mental Health (Forms) Amendment Regulations 2000 (SR 2000/17).
+- Schedule 1 form 3: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -790,7 +806,7 @@ For further information about the review of a patient's condition on an appeal, 
 
 <a id="DLM167677"></a>
 
-### 6 Certificate of Tribunal Review of condition of special patient found to be under disability and detained pursuant to order made under section 115(1)(a), Criminal Justice Act 1985
+### 6 Certificate of Tribunal Review of condition of special patient found to be under disability and detained pursuant to order made under section 24(2)(a) of the Criminal Procedure (Mentally Impaired Persons) Act 2003
 
 [r 7(1)](#DLM167633)
 
@@ -806,7 +822,7 @@ Patient's date of birth:
 
 of: \[*address*\]
 
-who was found to be under disability and who is detained pursuant to an order made under [section 115(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985 dated \[*date of court order*\].
+who was found to be under disability and who is detained pursuant to an order made under [section 24(2)(a)](../../../act/public/2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223889) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 dated \[*date of court order*\].
 
 The review of the patient's condition was conducted by the Review Tribunal:
 
@@ -862,15 +878,22 @@ Where the Review Tribunal is of the opinion—
 - (a) that the patient is no longer under disability; or
 - (b) that the patient is still under disability but it is no longer necessary that the patient should be subject to the order of detention as a special patient,—
 
-the convener of the Review Tribunal will send a copy of this certificate to the Attorney-General for the purposes of [section 116](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985.
+the convener of the Review Tribunal will send a copy of this certificate to the Attorney-General for the purposes of [section 31](../../../act/public/2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223898) of the Criminal Procedure (Mentally Impaired Persons) Act 2003.
 
 Signature of Convener of Review Tribunal:
 
 Date:
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 6 heading: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Schedule 1 form 6: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM167680"></a>
 
-### 7 Certificate of Tribunal Review of condition of special patient acquitted on account of insanity and detained pursuant to order made under section 115(1)(b), Criminal Justice Act 1985
+### 7 Certificate of Tribunal Review of condition of special patient acquitted on account of insanity and detained pursuant to order made under section 24(2)(a) of the Criminal Procedure (Mentally Impaired Persons) Act 2003
 
 [r 7(2)](#DLM167633)
 
@@ -886,7 +909,7 @@ Patient's date of birth:
 
 of: \[*address*\]
 
-who was acquitted on account of insanity and who is detained pursuant to an order made under [section 115(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985 dated \[*date of court order*\].
+who was acquitted on account of insanity and who is detained pursuant to an order made under [section 24(2)(a)](../../../act/public/2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223889) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 dated \[*date of court order*\].
 
 The Review Tribunal has also considered whether or not the patient's condition still requires, either in the patient's own interest or for the safety of the public, that the patient should be subject to the order of detention as a special patient.
 
@@ -935,11 +958,18 @@ The convener of the Review Tribunal will send a copy of this certificate to each
 
 ###### Copy for Minister of Health
 
-Where the Review Tribunal is of the opinion that the patient's condition no longer requires, either in the patient's own interest or for the safety of the public, that he or she should be subject to the order of detention as a special patient, the convener of the Review Tribunal will send a copy of this certificate to the Minister of Health for the purposes of [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985.
+Where the Review Tribunal is of the opinion that the patient's condition no longer requires, either in the patient's own interest or for the safety of the public, that he or she should be subject to the order of detention as a special patient, the convener of the Review Tribunal will send a copy of this certificate to the Minister of Health for the purposes of [section 33](../../../act/public/2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224501) of the Criminal Procedure (Mentally Impaired Persons) Act 2003.
 
 Signature of Convener of Review Tribunal:
 
 Date:
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 7 heading: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Schedule 1 form 7: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM167683"></a>
 
@@ -1184,7 +1214,7 @@ Date of notification in *Gazette*: 29 October 1992.
 
 ### 1 General
 
-This is a reprint of the Mental Health (Forms) Regulations 1992. The reprint incorporates all the amendments to the regulations as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Mental Health (Forms) Regulations 1992. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1224,6 +1254,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349)
 
