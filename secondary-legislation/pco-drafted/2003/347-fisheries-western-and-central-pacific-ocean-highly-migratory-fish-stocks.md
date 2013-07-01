@@ -10,9 +10,9 @@ gazetted: "2003-12-04"
 
 # Fisheries (Western and Central Pacific Ocean Highly Migratory Fish Stocks) Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/347-fisheries-western-and-central-pacific-ocean-highly-migratory-fish-stocks.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/347-fisheries-western-and-central-pacific-ocean-highly-migratory-fish-stocks.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/347-fisheries-western-and-central-pacific-ocean-highly-migratory-fish-stocks.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/347/en/2004-04-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/347-fisheries-western-and-central-pacific-ocean-highly-migratory-fish-stocks.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/347-fisheries-western-and-central-pacific-ocean-highly-migratory-fish-stocks.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/347-fisheries-western-and-central-pacific-ocean-highly-migratory-fish-stocks.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/347/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 April 2004
+**Version as at:** 1 July 2013
 
 Silvia Cartwright, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry of Fisheries.
+These regulations are administered by the Ministry for Primary Industries.
 
 Pursuant to [section 297(1)(o)](../../../act/public/1996/88-fisheries-act-1996.md#DLM399599) of the Fisheries Act 1996, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -57,7 +57,7 @@ These regulations apply—
 
 <details><summary>Amendment history</summary>
 
-- Regulation 3(a): amended, on 22 April 2004, by [clause 3](../2004/73-fisheries-western-and-central-pacific-ocean-highly-migratory-fish-stocks.md#DLM250265) of the Fisheries (Western and Central Pacific Ocean Highly Migratory Fish Stocks) Amendment Regulations 2004 (2004/73).
+- Regulation 3(a): amended, on 22 April 2004, by [regulation 3](../2004/73-fisheries-western-and-central-pacific-ocean-highly-migratory-fish-stocks.md#DLM250265) of the Fisheries (Western and Central Pacific Ocean Highly Migratory Fish Stocks) Amendment Regulations 2004 (SR 2004/73).
 
 </details>
 
@@ -160,7 +160,13 @@ The purpose of these regulations is to ensure, through effective management, the
 
 (1) The master or operator of a registered vessel commits an offence if the master or operator contravenes [regulation 7(1)(a) or regulation 7(2)](#DLM227241) or [regulation 8](#DLM227242).
 
-(2) An operator who commits an offence against this regulation is liable on summary conviction to a fine not exceeding $100,000.
+(2) An operator who commits an offence against this regulation is liable on conviction to a fine not exceeding $100,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
@@ -172,9 +178,9 @@ Date of notification in *Gazette*: 4 December 2003.
 
 ### 1 General
 
-This is a reprint of the Fisheries (Western and Central Pacific Ocean Highly Migratory Fish Stocks) Regulations 2003. The reprint incorporates all the amendments to the regulations as at 22 April 2004, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (Western and Central Pacific Ocean Highly Migratory Fish Stocks) Regulations 2003. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -212,5 +218,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Fisheries (Western and Central Pacific Ocean Highly Migratory Fish Stocks) Amendment Regulations 2004](../2004/73-fisheries-western-and-central-pacific-ocean-highly-migratory-fish-stocks.md#DLM250258) (SR 2004/73)
