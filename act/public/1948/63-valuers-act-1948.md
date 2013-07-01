@@ -2,16 +2,16 @@
 title: "Valuers Act 1948"
 work: "act/public/1948/63"
 number: "1948 No 63"
-assent: "1948-11-26"
+assent: "1948-11-25"
 ---
 
 <a id="DLM249941"></a>
 
 # Valuers Act 1948
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1948/63-valuers-act-1948.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1948/63-valuers-act-1948.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1948/63-valuers-act-1948.md) · [Official version](https://www.legislation.govt.nz/act/public/1948/63/en/2005-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1948/63-valuers-act-1948.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1948/63-valuers-act-1948.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1948/63-valuers-act-1948.md) · [Official version](https://www.legislation.govt.nz/act/public/1948/63/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 December 2005
+**Version as at:** 1 July 2013
 
 **Assent:** 26 November 1948
 
@@ -214,7 +214,7 @@ The general functions of the Institute are—
 
 (1) Notwithstanding anything in [section 11](#DLM249990), where any registered valuer satisfies the Board that he has a conscientious objection to becoming a member of the Institute, the Board may exempt him from membership of the Institute, subject to such conditions as the Board may impose; and, while any such exemption continues and all conditions governing the exemption are complied with, the person who is granted the exemption shall not be a member of the Institute.
 
-(2) Every registered valuer who is for time being so exempted from membership of the Institute shall from time to time pay to the Board the fees or other payments, annual or otherwise, that he would be required to pay to the Institute if he were a member of the Institute.
+(2) Every registered valuer who is for the time being so exempted from membership of the Institute shall from time to time pay to the Board the fees or other payments, annual or otherwise, that he would be required to pay to the Institute if he were a member of the Institute.
 
 (3) If any fee or other payment payable to the Board by a registered valuer under this section is not paid within 3 months after it is due, the Board may direct the Registrar to remove the name of the valuer from the register, and the Registrar shall remove that name accordingly. If any person whose name is removed from the register under this subsection satisfies the Registrar that all such fees and other payments have been paid, the Registrar shall, on payment of the prescribed fee, restore the name of that person to the register.
 
@@ -471,11 +471,11 @@ Every person who wilfully makes or causes to be made any false entry in or falsi
 
 <a id="DLM250528"></a>
 
-#### 31 Removal of name from register if registered valuer guilty of indictable offence or grave misconduct
+#### 31 Removal of name from register if registered valuer guilty of offence or grave misconduct
 
 (1) The Board may cause the name of any registered valuer to be removed from the register if it is satisfied, after inquiry as hereinafter provided, but not otherwise,—
 
-- (a) that he has been guilty of such improper conduct as renders him in the opinion of the Board unfit to be registered under this Act, or has been convicted (either before or after his registration) of an indictable offence punishable by imprisonment for a term of 2 years or upwards:
+- (a) that he has been guilty of such improper conduct as renders him in the opinion of the Board unfit to be registered under this Act, or has been convicted (either before or after his registration) of an offence punishable by imprisonment for a term of 2 years or upwards:
 - (b) that he has been convicted (either before or after his registration) of an offence which tends to dishonour him in the public estimation:
 - (c) that he has been guilty of such improper, unethical, or incompetent conduct in the performance of his duties as a valuer as in the opinion of the Board renders him unfit to be registered under this Act.
 
@@ -485,6 +485,8 @@ Every person who wilfully makes or causes to be made any false entry in or falsi
 
 <details><summary>Amendment history</summary>
 
+- Section 31 heading: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 31(1)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 31(1) proviso: repealed, on 13 January 1981, by section 2 of the Valuers Amendment Act 1980 (1980 No 150).
 
 </details>
@@ -666,7 +668,7 @@ provided that if at any time during the currency of any such certificate the hol
 
 (2) Until the prescribed fee has been paid the Registrar may decline to do any act, or to permit any act to be done, or to receive any document in respect of which that fee is payable.
 
-(3) All fees, monetary penalties, and other moneys received on behalf of the Board under this Act shall be forthwith paid into such person carrying on in New Zealand the business of banking as the Board may determine to the credit of an account to be called the Valuers Registration Board Account, and may be applied by the Board as follows:
+(3) All fees, monetary penalties, and other moneys received on behalf of the Board under this Act shall be forthwith paid to such person carrying on in New Zealand the business of banking as the Board may determine to the credit of an account to be called the Valuers Registration Board Account, and may be applied by the Board as follows:
 
 - (a) in payment of the expenses incurred by the Board in respect of this Act, including the cost of the audit of its accounts:
 - (b) in payment of any fees or allowances payable in accordance with this Act to members of the Board:
@@ -778,10 +780,11 @@ As soon as practicable after the entry in the register of any person's name, or 
 
 #### 43 Offences
 
-Every person who commits an offence against this Act shall, where no other penalty for that offence is provided elsewhere in this Act, be liable on summary conviction to a fine not exceeding $500, and, where the offence is a continuing one, to a further fine not exceeding $50 for every day during which the offence continues.
+Every person who commits an offence against this Act shall, where no other penalty for that offence is provided elsewhere in this Act, be liable on conviction to a fine not exceeding $500, and, where the offence is a continuing one, to a further fine not exceeding $50 for every day during which the offence continues.
 
 <details><summary>Amendment history</summary>
 
+- Section 43: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 43: amended, on 23 December 1977, by section 3(a) of the Valuers Amendment Act 1977 (1977 No 181).
 - Section 43: amended, on 23 December 1977, by section 3(b) of the Valuers Amendment Act 1977 (1977 No 181).
 
@@ -821,7 +824,7 @@ Every person who commits an offence against this Act shall, where no other penal
 
 ### 1 General
 
-This is a reprint of the Valuers Act 1948. The reprint incorporates all the amendments to the Act as at 15 December 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Valuers Act 1948. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -861,6 +864,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Valuers Amendment Act 2005 (2005 No 117)
 
