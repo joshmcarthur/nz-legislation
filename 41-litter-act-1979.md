@@ -9,9 +9,9 @@ assent: "1979-11-02"
 
 # Litter Act 1979
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/41-litter-act-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1979/41-litter-act-1979.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1979/41-litter-act-1979.md) · [Official version](https://www.legislation.govt.nz/act/public/1979/41/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/41-litter-act-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1979/41-litter-act-1979.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1979/41-litter-act-1979.md) · [Official version](https://www.legislation.govt.nz/act/public/1979/41/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2010
+**Version as at:** 1 July 2013
 
 **Assent:** 2 November 1979
 
@@ -283,7 +283,7 @@ such litter as may be specified in the notice within 14 days or such further tim
 - (a) fails to comply with that notice (not being a notice that has been suspended under subsection (9)) within the time specified in the notice or within the time as extended under subsection (2):
 - (b) fails to comply with any notice varied or confirmed by a territorial authority or a District Court Judge under this section within the time specified by the territorial authority or the District Court Judge.
 
-(11) Every person who commits an offence against subsection (10) is liable,—
+(11) Every person who commits an offence against subsection (10) is liable on conviction,—
 
 - (a) in the case of a natural person, to a fine not exceeding $500 for each day on which the failure continues; or
 - (b) in the case of a corporation, to a fine not exceeding $2,000 for each day on which the failure continues.
@@ -298,6 +298,7 @@ such litter as may be specified in the notice within 14 days or such further tim
 - Section 10(10)(b): amended, on 28 June 2006, by [section 5(1)](../2006/24-litter-amendment-act-2006.md#DLM373586) of the Litter Amendment Act 2006 (2006 No 24).
 - Section 10(10)(b): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 10(11): substituted, on 19 March 1990, by [section 5(3)](../1990/9-litter-amendment-act-1990.md#DLM203547) of the Litter Amendment Act 1990 (1990 No 9).
+- Section 10(11): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 10(11)(a): amended, on 28 June 2006, by [section 5(2)(a)](../2006/24-litter-amendment-act-2006.md#DLM373586) of the Litter Amendment Act 2006 (2006 No 24).
 - Section 10(11)(a): amended, on 28 June 2006, by [section 5(2)(b)](../2006/24-litter-amendment-act-2006.md#DLM373586) of the Litter Amendment Act 2006 (2006 No 24).
 - Section 10(11)(b): amended, on 28 June 2006, by [section 5(2)(c)](../2006/24-litter-amendment-act-2006.md#DLM373586) of the Litter Amendment Act 2006 (2006 No 24).
@@ -346,7 +347,7 @@ Every public authority, whether alone or acting jointly for the purposes of this
 
 (5) Where any person is alleged to have committed an infringement offence, that person may either—
 
-- (a) be proceeded against summarily for the offence; or
+- (a) be proceeded against by filing a charging document under [section 14](../2011/81-criminal-procedure-act-2011.md#DLM3360057) of the Criminal Procedure Act 2011; or
 - (b) be served with an infringement notice as provided in [section 14](#DLM33463).
 
 (6) No infringement notice shall be issued by a Warden nor by any person deemed to be an Officer under [section 6(1)(c), (d), (f), (h), or (j)](#DLM33430).
@@ -357,6 +358,7 @@ Every public authority, whether alone or acting jointly for the purposes of this
 - Section 13(2A): inserted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 13(3): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 13(4): amended, on 28 June 2006, by [section 6](../2006/24-litter-amendment-act-2006.md#DLM373587) of the Litter Amendment Act 2006 (2006 No 24).
+- Section 13(5)(a): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -371,7 +373,7 @@ Every public authority, whether alone or acting jointly for the purposes of this
 - (a) by delivering it personally to the person who appears to have committed the infringement offence; or
 - (b) by sending it by post addressed to him at his last known place of residence or business.
 
-(3) For the purposes of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), an infringement notice sent to a person by post pursuant to subsection (2)(b) shall be deemed to have been served on the person when it was so posted.
+(3) An infringement notice sent to a person by post pursuant to subsection (2)(b) shall be deemed to have been served on the person when it was so posted.
 
 (4) Every infringement notice shall be in such form as the Governor-General may from time to time by [Order in Council](../../../secondary-legislation/pco-drafted/2006/249-litter-infringement-notices-order-2006.md#DLM405458) prescribe, and shall contain the following particulars:
 
@@ -398,6 +400,7 @@ Every public authority, whether alone or acting jointly for the purposes of this
 
 - Section 14(2)(b): amended, on 1 November 1987, by [section 17](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122239) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
 - Section 14(3): substituted, on 1 November 1987, by [section 17](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122239) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Section 14(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 14(4): substituted: on 1 November 1987, by [section 17](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122239) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
 - Section 14(5): repealed, on 1 November 1987, by [section 17](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122239) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
 - Section 14(6): repealed, on 1 November 1987, by [section 17](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122239) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
@@ -424,14 +427,14 @@ A territorial authority may retain the infringement fee received by it for an in
 
 #### 15 Deposit of litter in public place or on private land
 
-(1) Every person commits an offence and is liable, in the case of an individual, to a fine not exceeding $5,000 or, in the case of a body corporate, to a fine not exceeding $20,000, who deposits any litter or, having deposited any litter, leaves it—
+(1) Every person commits an offence and is liable on conviction, in the case of an individual, to a fine not exceeding $5,000 or, in the case of a body corporate, to a fine not exceeding $20,000, who deposits any litter or, having deposited any litter, leaves it—
 
 - (a) in or on a public place; or
 - (b) in or on private land without the consent of its occupier.
 
 (1A) Subsection (1) is subject to subsection (2).
 
-(2) Where any person commits an offence against subsection (1), and the litter deposited is of such a nature as is likely to endanger any person or to cause physical injury or disease or infection to any person coming into contact with it (being in particular any bottle whether broken or not, glass, article containing glass, sharp or jagged material, or any substance of a toxic or poisonous nature) that person is liable—
+(2) Where any person commits an offence against subsection (1), and the litter deposited is of such a nature as is likely to endanger any person or to cause physical injury or disease or infection to any person coming into contact with it (being in particular any bottle whether broken or not, glass, article containing glass, sharp or jagged material, or any substance of a toxic or poisonous nature) that person is liable on conviction—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 1 month, or to a fine not exceeding $7,500, or to both; or
 - (b) in the case of a body corporate, to a fine not exceeding $30,000.
@@ -441,7 +444,9 @@ A territorial authority may retain the infringement fee received by it for an in
 <details><summary>Amendment history</summary>
 
 - Section 15(1): substituted, on 28 June 2006, by [section 8(1)](../2006/24-litter-amendment-act-2006.md#DLM373590) of the Litter Amendment Act 2006 (2006 No 24).
+- Section 15(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 15(1A): inserted, on 28 June 2006, by [section 8(1)](../2006/24-litter-amendment-act-2006.md#DLM373590) of the Litter Amendment Act 2006 (2006 No 24).
+- Section 15(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 15(2)(a): amended, on 28 June 2006, by [section 8(2)(a)](../2006/24-litter-amendment-act-2006.md#DLM373590) of the Litter Amendment Act 2006 (2006 No 24).
 - Section 15(2)(b): amended, on 28 June 2006, by [section 8(2)(b)](../2006/24-litter-amendment-act-2006.md#DLM373590) of the Litter Amendment Act 2006 (2006 No 24).
 
@@ -451,12 +456,13 @@ A territorial authority may retain the infringement fee received by it for an in
 
 #### 16 Wilful breaking of bottles or glass
 
-Every person commits an offence, and is liable to imprisonment for a term not exceeding 1 month or to a fine not exceeding $7,500, or to both, who wilfully breaks any bottle, or any glass, or any article made of glass, in or on any public place without lawful authority or without the express consent of the public authority having the control or management of the public place, or in or on any private land without lawful authority or without the express consent of the occupier of the private land.
+Every person commits an offence, and is liable on conviction to imprisonment for a term not exceeding 1 month or to a fine not exceeding $7,500, or to both, who wilfully breaks any bottle, or any glass, or any article made of glass, in or on any public place without lawful authority or without the express consent of the public authority having the control or management of the public place, or in or on any private land without lawful authority or without the express consent of the occupier of the private land.
 
 1968 No 134 s 11
 
 <details><summary>Amendment history</summary>
 
+- Section 16: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 16: amended, on 28 June 2006, by [section 9](../2006/24-litter-amendment-act-2006.md#DLM373591) of the Litter Amendment Act 2006 (2006 No 24).
 
 </details>
@@ -465,7 +471,7 @@ Every person commits an offence, and is liable to imprisonment for a term not ex
 
 #### 17 Offences in respect of Officers
 
-(1) Every person commits an offence, and is liable to a fine not exceeding $1,500, who—
+(1) Every person commits an offence, and is liable on conviction to a fine not exceeding $1,500, who—
 
 - (a) wilfully obstructs a Litter Control Officer while acting in the execution of any of the powers or duties conferred on him by this Act:
 - (b) fails within a reasonable time to comply with the requirement of a Litter Control Officer exercising the power conferred on him by [section 6](#DLM33430) or [section 7](#DLM33435):
@@ -481,6 +487,7 @@ Every person commits an offence, and is liable to imprisonment for a term not ex
 
 <details><summary>Amendment history</summary>
 
+- Section 17(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 17(1): amended, on 28 June 2006, by [section 10(1)](../2006/24-litter-amendment-act-2006.md#DLM373592) of the Litter Amendment Act 2006 (2006 No 24).
 - Section 17(1)(b): amended, on 28 June 2006, by [section 10(2)](../2006/24-litter-amendment-act-2006.md#DLM373592) of the Litter Amendment Act 2006 (2006 No 24).
 
@@ -498,9 +505,13 @@ If a body corporate commits an offence against [section 15](#DLM33470), every di
 
 #### 19 Offences punishable on summary conviction
 
-Subject to [section 13(5)](#DLM33457), every offence against this Act shall be punishable on summary conviction.
+<details><summary>Amendment history</summary>
 
-1968 No 134 s 14
+- Section 19: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM33483"></a>
 
@@ -601,7 +612,7 @@ Where a court convicts a person of an offence against [section 15](#DLM33470) or
 
 ### 1 General
 
-This is a reprint of the Litter Act 1979. The reprint incorporates all the amendments to the Act as at 1 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Litter Act 1979. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -641,6 +652,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
 
