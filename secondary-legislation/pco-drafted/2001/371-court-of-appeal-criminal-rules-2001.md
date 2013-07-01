@@ -10,9 +10,9 @@ gazetted: "2001-12-04"
 
 # Court of Appeal (Criminal) Rules 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/371-court-of-appeal-criminal-rules-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/371-court-of-appeal-criminal-rules-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/371-court-of-appeal-criminal-rules-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/371/en/2010-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/371-court-of-appeal-criminal-rules-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/371-court-of-appeal-criminal-rules-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/371-court-of-appeal-criminal-rules-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/371/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2010
+**Version as at:** 1 July 2013
 
 Silvia Cartwright, Governor-General
 
@@ -54,56 +54,50 @@ These rules come into force on 10 December 2001.
 
 (1) In these rules, unless the context otherwise requires,—
 
-**Act** means the [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md#DLM327381)
+**Act** means the [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902)
 
-**appeal on the papers** means an appeal to be disposed of under [section 392A(1)](../../../act/public/1961/43-crimes-act-1961.md#DLM332116) of the Act by way of a hearing on the papers
+**appeal on the papers** means an appeal to be disposed of under [section 329(1)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360527) of the Act by way of a hearing on the papers
 
-**appellant** includes an applicant for leave or special leave to appeal
+**appellant** includes an applicant for leave to appeal
 
-**application for leave to appeal** includes an application for special leave to appeal
-
-**bail appeal** means an appeal under [section 66](../../../act/public/2000/38-bail-act-2000.md#DLM69622) or [section 68](../../../act/public/2000/38-bail-act-2000.md#DLM69625) of the Bail Act 2000 that relates to a decision on bail made by a High Court Judge
+**bail appeal** means an appeal under [section 47](../../../act/public/2000/38-bail-act-2000.md#DLM68983) or [52](../../../act/public/2000/38-bail-act-2000.md#DLM68993) of the Bail Act 2000 that relates to a decision on bail made by a High Court Judge
 
 **chief executive** means the chief executive of the Department of Corrections
 
 **court** means the Court of Appeal
 
-**exhibit**—
-
-- (a) includes all books, papers, video and audio tapes, documents, and all other property, matters, and things connected with the proceedings against any appellant that—
-  - (i) were received in the trial court when the appellant was committed for trial or for sentence; or
-  - (ii) have been produced or used in evidence in the proceedings; and
-- (b) includes any written statement given to the Judge by the appellant; but
-- (c) does not include original depositions not used at trial or an indictment or plea filed in the trial court
+**electronic address** includes an email or a fax address
 
 **extended supervision order appeal** means an appeal under [section 107R](../../../act/public/2002/10-parole-act-2002.md#DLM139657) of the Parole Act 2002 against a decision or order made by a sentencing court under [section 107I](../../../act/public/2002/10-parole-act-2002.md#DLM139630), [section 107M](../../../act/public/2002/10-parole-act-2002.md#DLM139644), or [section 107N](../../../act/public/2002/10-parole-act-2002.md#DLM139646) of that Act
 
 **general appeal**—
 
 - (a) means—
-  - (i) an appeal under [section 383(1)](../../../act/public/1961/43-crimes-act-1961.md#DLM331956) of the Act against conviction or sentence or both; or
-  - (ii) an appeal under [section 384](../../../act/public/1961/43-crimes-act-1961.md#DLM331967) of the Act against a finding of criminal contempt or a sentence for criminal contempt or both; but
+  - (i) an appeal under [section 229](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360397) of the Act against conviction; or
+  - (ii) an appeal under [section 244](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360419) of the Act against sentence; or
+  - (iii) an appeal under both [sections 229](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360397) and [244](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360419) of the Act; or
+  - (iv) an appeal under [section 260](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360438) of the Act against a finding of criminal contempt, or a sentence for criminal contempt, or both; but
 - (b) does not include an extended supervision order appeal
 
 **oral appeal** means—
 
-- (a) an appeal to be disposed of under [section 392A(1)](../../../act/public/1961/43-crimes-act-1961.md#DLM332116) of the Act by way of a hearing involving oral submissions; or
-- (b) a bail appeal; or
-- (c) a summary proceedings appeal; or
-- (d) an application for special leave to appeal under [section 144(3)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313122) of the Summary Proceedings Act 1957
+- (a) an appeal to be disposed of under [section 329(1)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360527) of the Act by way of a hearing involving oral submissions; or
+- (b) a bail appeal
+- (c) *\[Revoked\]*
+- (d) *\[Revoked\]*
 
 **prosecutor** means,—
 
 - (a) in the case of an extended supervision order appeal, the chief executive; or
 - (b) in the case of any other appeal or an application for leave to appeal, the Solicitor-General or a prosecutor
 
-**prosecutor appeal** means an appeal by a prosecutor, whether made under [Part 13](../../../act/public/1961/43-crimes-act-1961.md#DLM331790) of the Act or any other Act (except the [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md#DLM137631))
+**prosecutor appeal** means an appeal by a prosecutor, whether made under [Part 6](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Act or any other Act (except the [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md#DLM137631))
 
-**Registrar** means the Registrar of the Court of Appeal
+**Registrar** means the Registrar of the Court of Appeal, and includes any Deputy Registrar of that court
 
 **Registry** means the registry of the court
 
-**summary proceedings appeal** means an appeal under [section 144](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313122) of the Summary Proceedings Act 1957; and includes an appeal under [section 69(1)(p)](../../../act/public/1999/55-extradition-act-1999.md#DLM26748) of the Extradition Act 1999
+**respondent** includes an intended respondent
 
 **trial court** means a District Court or the High Court, as the case may require
 
@@ -122,13 +116,28 @@ SR 1997/168 r 2
 
 <details><summary>Amendment history</summary>
 
+- Rule 3(1) **Act**: replaced, on 1 July 2013, by [rule 4(1)](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186483) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+- Rule 3(1) **appeal on the papers**: amended, on 1 July 2013, by [rule 4(2)](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186483) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+- Rule 3(1) **appellant**: replaced, on 1 July 2013, by [rule 4(3)](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186483) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+- Rule 3(1) **application for leave to appeal**: revoked, on 1 July 2013, by [rule 4(4)](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186483) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+- Rule 3(1) **bail appeal**: amended, on 1 July 2013, by [rule 4(5)](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186483) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
 - Rule 3(1) **chief executive**: inserted, on 1 May 2005, by [rule 3(1)](../2005/70-court-of-appeal-criminal-amendment-rules-2005.md#DLM320370) of the Court of Appeal (Criminal) Amendment Rules 2005 (SR 2005/70).
+- Rule 3(1) **electronic address**: inserted, on 1 July 2013, by [rule 4(6)](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186483) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+- Rule 3(1) **exhibit**: revoked, on 1 July 2013, by [rule 4(7)](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186483) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
 - Rule 3(1) **extended supervision order appeal**: inserted, on 1 May 2005, by [rule 3(2)](../2005/70-court-of-appeal-criminal-amendment-rules-2005.md#DLM320370) of the Court of Appeal (Criminal) Amendment Rules 2005 (SR 2005/70).
 - Rule 3(1) **general appeal**: substituted, on 1 May 2005, by [rule 3(3)](../2005/70-court-of-appeal-criminal-amendment-rules-2005.md#DLM320370) of the Court of Appeal (Criminal) Amendment Rules 2005 (SR 2005/70).
+- Rule 3(1) **general appeal** paragraph (a): replaced, on 1 July 2013, by [rule 4(8)](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186483) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+- Rule 3(1) **oral appeal** paragraph (a): amended, on 1 July 2013, by [rule 4(9)(a)](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186483) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+- Rule 3(1) **oral appeal** paragraph (b): amended, on 1 July 2013, by [rule 4(9)(b)](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186483) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+- Rule 3(1) **oral appeal** paragraph (c): revoked, on 1 July 2013, by [rule 4(9)(c)](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186483) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+- Rule 3(1) **oral appeal** paragraph (d): revoked, on 1 July 2013, by [rule 4(9)(c)](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186483) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
 - Rule 3(1) **prosecutor**: substituted, on 1 May 2005, by [rule 3(4)](../2005/70-court-of-appeal-criminal-amendment-rules-2005.md#DLM320370) of the Court of Appeal (Criminal) Amendment Rules 2005 (SR 2005/70).
 - Rule 3(1) **prosecutor appeal**: substituted, on 17 April 2008, by [rule 4](../2008/73-court-of-appeal-criminal-amendment-rules-2008.md#DLM1212407) of the Court of Appeal (Criminal) Amendment Rules 2008 (SR 2008/73).
+- Rule 3(1) **prosecutor appeal**: amended, on 1 July 2013, by [rule 4(10)](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186483) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+- Rule 3(1) **Registrar**: replaced, on 1 July 2013, by [rule 4(11)](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186483) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
 - Rule 3(1) **Registry**: inserted, on 7 August 2006, by [rule 4](../2006/182-court-of-appeal-criminal-amendment-rules-2006.md#DLM396601) of the Court of Appeal (Criminal) Amendment Rules 2006 (SR 2006/182).
-- Rule 3(1) **summary proceedings appeal**: amended, on 1 May 2005, by [rule 3(5)](../2005/70-court-of-appeal-criminal-amendment-rules-2005.md#DLM320370) of the Court of Appeal (Criminal) Amendment Rules 2005 (SR 2005/70).
+- Rule 3(1) **respondent**: inserted, on 1 July 2013, by [rule 4(12)](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186483) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+- Rule 3(1) **summary proceedings appeal**: revoked, on 1 July 2013, by [rule 4(13)](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186483) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
 - Rule 3(1) **victim**: added, on 1 May 2005, by [rule 3(6)](../2005/70-court-of-appeal-criminal-amendment-rules-2005.md#DLM320370) of the Court of Appeal (Criminal) Amendment Rules 2005 (SR 2005/70).
 - Rule 3(1) **working day**: added, on 1 May 2005, by [rule 3(6)](../2005/70-court-of-appeal-criminal-amendment-rules-2005.md#DLM320370) of the Court of Appeal (Criminal) Amendment Rules 2005 (SR 2005/70).
 - Rule 3(2): added, on 1 May 2005, by [rule 3(7)](../2005/70-court-of-appeal-criminal-amendment-rules-2005.md#DLM320370) of the Court of Appeal (Criminal) Amendment Rules 2005 (SR 2005/70).
@@ -141,11 +150,11 @@ SR 1997/168 r 2
 
 (1) These rules apply to—
 
-- (a) applications for leave to appeal under [Part 13](../../../act/public/1961/43-crimes-act-1961.md#DLM331790) of the Act; and
+- (a) applications for leave to appeal to which [Part 6](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Act applies; and
 - (b) prosecutor appeals; and
 - (c) general appeals; and
 - (d) bail appeals; and
-- (e) summary proceedings appeals and applications for special leave to appeal under [section 144(3)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313122) of the Summary Proceedings Act 1957; and
+- (e) *\[Revoked\]*
 - (f) extended supervision order appeals.
 
 (2) These rules also apply to steps that are incidental to appeals referred to in subclause (1) (including applications made to the court for leave to appeal in relation to those appeals).
@@ -154,7 +163,8 @@ SR 1997/168 r 2
 
 <details><summary>Amendment history</summary>
 
-- Rule 4(1)(e): amended, on 1 May 2005, by [rule 4(1)](../2005/70-court-of-appeal-criminal-amendment-rules-2005.md#DLM320385) of the Court of Appeal (Criminal) Amendment Rules 2005 (SR 2005/70).
+- Rule 4(1)(a): amended, on 1 July 2013, by [rule 5(1)](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186605) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+- Rule 4(1)(e): revoked, on 1 July 2013, by [rule 5(2)](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186605) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
 - Rule 4(1)(f): added, on 1 May 2005, by [rule 4(1)](../2005/70-court-of-appeal-criminal-amendment-rules-2005.md#DLM320385) of the Court of Appeal (Criminal) Amendment Rules 2005 (SR 2005/70).
 - Rule 4(3): amended, on 1 May 2005, by [rule 4(2)](../2005/70-court-of-appeal-criminal-amendment-rules-2005.md#DLM320385) of the Court of Appeal (Criminal) Amendment Rules 2005 (SR 2005/70).
 
@@ -201,17 +211,16 @@ Any submissions filed under these rules must—
 
 #### 5B Forms of application for leave to appeal
 
-(1) An application for leave to appeal (other than by a prosecutor) under [Part 13](../../../act/public/1961/43-crimes-act-1961.md#DLM331790) of the Act must be made by notice of application for leave to appeal in [form 1](#DLM96261).
+(1) An application for leave to appeal (other than by a prosecutor) to which [Part 6](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Act applies must be made by notice of application for leave to appeal in—
 
-(2) An application for special leave to appeal (other than by a prosecutor) under [section 144(3)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313122) of the Summary Proceedings Act 1957 must be made by notice of application for special leave to appeal in [form 1A](#DLM1275799).
+- (a) [form 2](#DLM96262), if the application for leave to appeal is for a second appeal against conviction, sentence, or contempt of court; or
+- (b) [form 1](#DLM96261), in any other case.
 
-(3) An application by a prosecutor for leave to appeal (other than an application for special leave to appeal under [section 144(3)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313122) of the Summary Proceedings Act 1957) must be made by notice of application for leave to appeal in [form 1B](#DLM1276300).
-
-(4) An application by a prosecutor for special leave to appeal under [section 144(3)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313122) of the Summary Proceedings Act 1957 must be made by notice of application for special leave to appeal in [form 1C](#DLM1276301).
+(2) An application for leave to appeal by a prosecutor must be made by notice of application for leave to appeal in [form 3](#DLM5456730).
 
 <details><summary>Amendment history</summary>
 
-- Rule 5B: inserted, on 17 April 2008, by [rule 6](../2008/73-court-of-appeal-criminal-amendment-rules-2008.md#DLM1212413) of the Court of Appeal (Criminal) Amendment Rules 2008 (SR 2008/73).
+- Rule 5B: replaced, on 1 July 2013, by [rule 6](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186606) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
 
 </details>
 
@@ -219,17 +228,18 @@ Any submissions filed under these rules must—
 
 #### 5C Reply memorandum
 
-(1) An intended respondent (the **respondent**) who is served with a notice of application for leave to appeal must, within 5 working days of service of that notice, file and serve on the applicant a reply memorandum.
+(1) A respondent who is served with a notice of application for leave to appeal must, within 5 working days of service of that notice, file and serve on the applicant a reply memorandum.
 
 (2) The respondent's reply memorandum must state—
 
-- (a) whether the respondent consents to or opposes the application and why; and
-- (b) by reference to the specific questions and answers in the application, which answers the respondent does not accept and why; and
-- (c) whether, if the respondent opposes the application, the respondent considers the application should be heard separately from, or simultaneously with, the proposed appeal and the reasons for that view.
+- (a) whether the respondent consents to, opposes, or does not oppose the application, and (if applicable) the reasons for opposing it; and
+- (b) whether, if the respondent opposes the application, the respondent considers the application should be heard separately from, or simultaneously with, the proposed appeal, and the reasons for that view.
 
 <details><summary>Amendment history</summary>
 
 - Rule 5C: inserted, on 17 April 2008, by [rule 6](../2008/73-court-of-appeal-criminal-amendment-rules-2008.md#DLM1212413) of the Court of Appeal (Criminal) Amendment Rules 2008 (SR 2008/73).
+- Rule 5C(1): amended, on 1 July 2013, by [rule 7(1)](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186608) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+- Rule 5C(2): replaced, on 1 July 2013, by [rule 7(2)](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186608) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
 
 </details>
 
@@ -335,13 +345,11 @@ When an application for leave to appeal is to be determined by the court simulta
 
 #### 5I Reasons for decision to grant or refuse leave
 
-(1) If the court decides to grant leave to appeal, it need not give its reasons for the decision.
-
-(2) If the court decides to refuse to give leave to appeal, it must state its reasons for refusing to give leave to appeal, but those reasons may be stated briefly and in general terms.
+If the court is required to give reasons under [section 340](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360544) of the Act for its determination of an application for leave to appeal, those reasons may be stated briefly and in general terms.
 
 <details><summary>Amendment history</summary>
 
-- Rule 5I: inserted, on 17 April 2008, by [rule 6](../2008/73-court-of-appeal-criminal-amendment-rules-2008.md#DLM1212413) of the Court of Appeal (Criminal) Amendment Rules 2008 (SR 2008/73).
+- Rule 5I: replaced, on 1 July 2013, by [rule 8](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186609) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
 
 </details>
 
@@ -353,20 +361,20 @@ When an application for leave to appeal is to be determined by the court simulta
 
 (1) *\[Revoked\]*
 
-(2) A prosecutor appeal must be made by notice of appeal in [form 2](#DLM96262).
+(2) A prosecutor appeal must be made by notice of appeal in [form 4](#DLM96264).
 
-(3) A general appeal must be made by notice of appeal in [form 3](#DLM96263).
+(3) A general appeal must be made by notice of appeal in [form 5](#DLM96265).
 
-(4) A bail appeal (other than by a prosecutor) must be made by notice of appeal in [form 4](#DLM96264).
+(4) A bail appeal (other than by a prosecutor) must be made by notice of appeal in [form 6](#DLM96266).
 
-(5) A summary proceedings appeal (other than by a prosecutor), if leave to appeal has been granted in the High Court, must be made by notice of appeal in [form 5](#DLM96265).
+(5) *\[Revoked\]*
 
 (6) *\[Revoked\]*
 
 (7) An extended supervision order appeal must,—
 
-- (a) if made by the chief executive, be made in [form 2](#DLM96262) (which applies with all necessary modifications); or
-- (b) if made by the offender to whom the extended supervision order relates, be made in [form 8](#DLM96268).
+- (a) if made by the chief executive, be made in [form 4](#DLM96264) (which applies with all necessary modifications); or
+- (b) if made by the offender to whom the extended supervision order relates, be made in [form 7](#DLM96267).
 
 SR 1997/168 r 4
 
@@ -374,9 +382,15 @@ SR 1997/168 r 4
 
 - Rule 6 heading: amended, on 17 April 2008, by [rule 7(1)](../2008/73-court-of-appeal-criminal-amendment-rules-2008.md#DLM1212424) of the Court of Appeal (Criminal) Amendment Rules 2008 (SR 2008/73).
 - Rule 6(1): revoked, on 17 April 2008, by [rule 7(2)](../2008/73-court-of-appeal-criminal-amendment-rules-2008.md#DLM1212424) of the Court of Appeal (Criminal) Amendment Rules 2008 (SR 2008/73).
+- Rule 6(2): amended, on 1 July 2013, by [rule 9(1)](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186611) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
 - Rule 6(2): amended, on 17 April 2008, by [rule 7(3)](../2008/73-court-of-appeal-criminal-amendment-rules-2008.md#DLM1212424) of the Court of Appeal (Criminal) Amendment Rules 2008 (SR 2008/73).
+- Rule 6(3): amended, on 1 July 2013, by [rule 9(2)](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186611) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+- Rule 6(4): amended, on 1 July 2013, by [rule 9(3)](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186611) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+- Rule 6(5): revoked, on 1 July 2013, by [rule 9(4)](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186611) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
 - Rule 6(6): revoked, on 17 April 2008, by [rule 7(4)](../2008/73-court-of-appeal-criminal-amendment-rules-2008.md#DLM1212424) of the Court of Appeal (Criminal) Amendment Rules 2008 (SR 2008/73).
 - Rule 6(7): added, on 1 May 2005, by [rule 5](../2005/70-court-of-appeal-criminal-amendment-rules-2005.md#DLM320386) of the Court of Appeal (Criminal) Amendment Rules 2005 (SR 2005/70).
+- Rule 6(7)(a): amended, on 1 July 2013, by [rule 9(5)](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186611) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+- Rule 6(7)(b): amended, on 1 July 2013, by [rule 9(6)](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186611) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
 
 </details>
 
@@ -384,7 +398,7 @@ SR 1997/168 r 4
 
 #### 7 Other applications may be included in notice of appeal or of application for leave to appeal
 
-A notice of appeal or notice of application for leave to appeal given in any of [forms 1 to 5](#DLM96261) or [8](#DLM96268) may include either or both of the following:
+A notice of appeal or notice of application for leave to appeal may include either or both of the following:
 
 - (a) an application for leave to call a witness:
 - (b) an application for leave to be present.
@@ -393,8 +407,7 @@ SR 1997/168 r 6
 
 <details><summary>Amendment history</summary>
 
-- Rule 7: amended, on 17 April 2008, by [rule 8](../2008/73-court-of-appeal-criminal-amendment-rules-2008.md#DLM1212425) of the Court of Appeal (Criminal) Amendment Rules 2008 (SR 2008/73).
-- Rule 7: amended, on 1 May 2005, by [rule 6](../2005/70-court-of-appeal-criminal-amendment-rules-2005.md#DLM320387) of the Court of Appeal (Criminal) Amendment Rules 2005 (SR 2005/70).
+- Rule 7: amended, on 1 July 2013, by [rule 10](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186612) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
 
 </details>
 
@@ -409,7 +422,7 @@ SR 1997/168 r 6
 
 (2) An appellant who is unable to write must affix his or her mark on the notice in the presence of a witness who must also sign the notice.
 
-(3) A notice required to be signed by an appellant who contends that the appellant was not responsible for his or her actions on the ground that he or she was insane at the relevant time may be signed by the appellant's solicitor or counsel or by any other person authorised to act on the appellant's behalf.
+(3) A notice required to be signed by an appellant who contends that the appellant was not responsible for his or her actions on the ground that he or she was insane at the relevant time may be signed by the appellant's lawyer or by any other person authorised to act on the appellant's behalf.
 
 (4) A notice or other document required to be signed by an appellant that is a body corporate may be signed on its behalf by a duly authorised agent of the body corporate.
 
@@ -422,6 +435,7 @@ SR 1997/168 r 7
 
 <details><summary>Amendment history</summary>
 
+- Rule 8(3): amended, on 1 July 2013, by [rule 11](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186613) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
 - Rule 8(5): substituted, on 1 May 2005, by [rule 7](../2005/70-court-of-appeal-criminal-amendment-rules-2005.md#DLM320388) of the Court of Appeal (Criminal) Amendment Rules 2005 (SR 2005/70).
 
 </details>
@@ -467,21 +481,21 @@ SR 1997/168 r 16
 
 #### 12 Form must be treated as application for extension of time if notice given out of time
 
-A notice in any of [forms 1 to 6](#DLM96261) or [8](#DLM96268) that is given out of time must be treated as if it contains an application for extension of time.
+A notice (other than for a bail appeal) that is given out of time must be treated as if it contains an application for extension of time.
 
 SR 1997/168 r 17
 
 <details><summary>Amendment history</summary>
 
-- Rule 12: amended, on 1 May 2005, by [rule 8](../2005/70-court-of-appeal-criminal-amendment-rules-2005.md#DLM320389) of the Court of Appeal (Criminal) Amendment Rules 2005 (SR 2005/70).
+- Rule 12: amended, on 1 July 2013, by [rule 12](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186614) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
 
 </details>
 
 <a id="DLM95788"></a>
 
-#### 12A Complaint against trial counsel
+#### 12A Complaint against trial lawyer
 
-(1) If a ground of appeal is that there was a miscarriage of justice because of the conduct of the appellant's counsel at the trial or sentencing (**trial counsel**), particulars of the conduct concerned must be given in—
+(1) If a ground of appeal is that there was a miscarriage of justice because of the conduct of the appellant's lawyer at the trial or sentencing (**trial lawyer**), particulars of the conduct concerned must be given in—
 
 - (a) the notice of appeal; or
 - (b) a memorandum to be filed and served by the appellant within 30 working days after filing the notice of appeal.
@@ -498,11 +512,14 @@ SR 1997/168 r 17
 - (b) advise the deponent of the hearing date of the appeal as soon as it is known; and
 - (c) ensure that the deponent is present at the hearing for cross-examination.
 
-(6) If the appellant wishes to waive privilege under [section 65](../../../act/public/2006/69-evidence-act-2006.md#DLM393677) of the Evidence Act 2006 in respect of communications between the appellant and trial counsel, the appellant must, within 30 working days after filing the notice of appeal, provide to the prosecutor a written waiver of privilege in respect of all communications of that kind.
+(6) If the appellant wishes to waive privilege under [section 65](../../../act/public/2006/69-evidence-act-2006.md#DLM393677) of the Evidence Act 2006 in respect of communications between the appellant and trial lawyer, the appellant must, within 30 working days after filing the notice of appeal, provide to the prosecutor a written waiver of privilege in respect of all communications of that kind.
 
 <details><summary>Amendment history</summary>
 
 - Rule 12A: substituted, on 1 September 2010, by [rule 4](../2010/214-court-of-appeal-criminal-amendment-rules-2010.md#DLM3125915) of the Court of Appeal (Criminal) Amendment Rules 2010 (SR 2010/214).
+- Rule 12A heading: amended, on 1 July 2013, by [rule 13(1)](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186615) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+- Rule 12A(1): amended, on 1 July 2013, by [rule 13(2)](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186615) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+- Rule 12A(6): amended, on 1 July 2013, by [rule 13(3)](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186615) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
 
 </details>
 
@@ -572,13 +589,35 @@ If a ground of appeal is that the sentence imposed on the appellant was not appr
 
 </details>
 
+<a id="DLM5451559"></a>
+
+#### 12D References to notice of appeal include references to notice of application for leave to appeal
+
+The references to a notice of appeal in [rules 12A](#DLM95788), [12B](#DLM95790), and [12C](#DLM95792) include references to a notice of application for leave to appeal if leave is sought for a second appeal under 1 or more of the following sections of the Act:
+
+- (a) [section 237(1)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360410):
+- (b) [section 253(1)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360429):
+- (c) [section 253(2)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360429).
+
+<details><summary>Amendment history</summary>
+
+- Rule 12D: inserted, on 1 July 2013, by rule 14 of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+
+</details>
+
 ### Preparation for hearing
 
 <a id="DLM95794"></a>
 
 #### 13 Documents required for general appeals
 
-(1) On receiving a notice of appeal for a general appeal, the Registrar must obtain for the use of the court the documents required by [section 392(1A)](../../../act/public/1961/43-crimes-act-1961.md#DLM332104) of the Act (which include the trial transcript, the trial Judge's summing up to the jury (if the Registrar considers it relevant to the grounds of appeal), and the other documents, exhibits, and things connected with the proceeding that the Registrar considers relevant to the grounds of appeal and appropriate for inclusion in the preliminary case on appeal).
+(1) On receiving a notice of appeal for a general appeal, the Registrar must obtain for the use of the court the documents required by [section 323(2)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360518) of the Act, namely, all documents, exhibits, and other things that appear necessary for the proper determination of the appeal.
+
+(1A) The documents obtained under subclause (1) form the preliminary case on appeal for the use of the court and must be given to—
+
+- (a) the court or Judge determining the mode of hearing; and
+- (b) the parties to the appeal; and
+- (c) the Legal Services Commissioner, on request by the Commissioner.
 
 (2) If a notice of appeal states in accordance with [rule 12C](#DLM95792) that a ground of appeal is disparity of sentence, the Registrar must obtain, for the use of the court, documents relevant to the sentence imposed on the appellant's co-offender, including—
 
@@ -596,17 +635,20 @@ If a ground of appeal is that the sentence imposed on the appellant was not appr
 
 (5) The preliminary case on appeal, together with any supplementary case on appeal, constitutes the final case on appeal for a general appeal.
 
-(6) Counsel for the parties must ensure that all material relevant to the appeal has been included in the final case on appeal.
+(6) The parties' lawyers must ensure that all material relevant to the appeal has been included in the final case on appeal.
 
 SR 1997/168 r 8
 
 <details><summary>Amendment history</summary>
 
+- Rule 13(1): replaced, on 1 July 2013, by [rule 15(1)](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186618) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+- Rule 13(1A): inserted, on 1 July 2013, by [rule 15(1)](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186618) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
 - Rule 13(2): substituted, on 1 May 2005, by [rule 10](../2005/70-court-of-appeal-criminal-amendment-rules-2005.md#DLM320394) of the Court of Appeal (Criminal) Amendment Rules 2005 (SR 2005/70).
 - Rule 13(3): added, on 1 May 2005, by [rule 10](../2005/70-court-of-appeal-criminal-amendment-rules-2005.md#DLM320394) of the Court of Appeal (Criminal) Amendment Rules 2005 (SR 2005/70).
 - Rule 13(4): added, on 1 May 2005, by [rule 10](../2005/70-court-of-appeal-criminal-amendment-rules-2005.md#DLM320394) of the Court of Appeal (Criminal) Amendment Rules 2005 (SR 2005/70).
 - Rule 13(5): added, on 1 May 2005, by [rule 10](../2005/70-court-of-appeal-criminal-amendment-rules-2005.md#DLM320394) of the Court of Appeal (Criminal) Amendment Rules 2005 (SR 2005/70).
 - Rule 13(6): added, on 1 May 2005, by [rule 10](../2005/70-court-of-appeal-criminal-amendment-rules-2005.md#DLM320394) of the Court of Appeal (Criminal) Amendment Rules 2005 (SR 2005/70).
+- Rule 13(6): amended, on 1 July 2013, by [rule 15(2)](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186618) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
 
 </details>
 
@@ -614,11 +656,11 @@ SR 1997/168 r 8
 
 #### 14 Documents required for other appeals
 
-On receiving notice of appeal or notice of application for leave to appeal in any of [forms 1 to 1C](#DLM96261), [2](#DLM96262), [4](#DLM96264), [5](#DLM96265), or [8](#DLM96268), the Registrar must obtain for the use of the court the material relevant to the decision or ruling under appeal.
+On receiving a notice of appeal (other than for a general appeal) or notice of application for leave to appeal, the Registrar must obtain for the use of the court the material relevant to the decision or ruling under appeal.
 
 <details><summary>Amendment history</summary>
 
-- Rule 14: amended, on 17 April 2008, by [rule 13](../2008/73-court-of-appeal-criminal-amendment-rules-2008.md#DLM1212435) of the Court of Appeal (Criminal) Amendment Rules 2008 (SR 2008/73).
+- Rule 14: replaced, on 1 July 2013, by [rule 16](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186619) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
 
 </details>
 
@@ -626,9 +668,15 @@ On receiving notice of appeal or notice of application for leave to appeal in an
 
 #### 15 Documents required for extension of time
 
-On receiving an application for extension of time under [rule 11](#DLM95784) or a form having that effect under [rule 12](#DLM95785), the Registrar must comply with [rule 13](#DLM95794) (in the case of a general appeal) or [rule 14](#DLM95797) (in the case of any other appeal), and the relevant rule applies with the necessary modifications.
+On receiving an application for extension of time under [rule 11](#DLM95784) or a form having that effect under [rule 12](#DLM95785), the Registrar must comply with [rule 13](#DLM95794) (in the case of a general appeal) or [rule 14](#DLM95797) (in the case of any other appeal or application for leave to appeal), and the relevant rule applies with the necessary modifications.
 
 SR 1997/168 r 18
+
+<details><summary>Amendment history</summary>
+
+- Rule 15: amended, on 1 July 2013, by [rule 17](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186621) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+
+</details>
 
 <a id="DLM96200"></a>
 
@@ -636,15 +684,21 @@ SR 1997/168 r 18
 
 (1) A Judge of the trial court may direct that a document, exhibit, or other thing be delivered out of the trial court to any person the Judge considers entitled to delivery, and the Judge may make delivery subject to any conditions he or she thinks fit.
 
-(2) However, subclause (1) does not apply to property that could be made subject to an order under [section 404](../../../act/public/1961/43-crimes-act-1961.md#DLM332179) of the Act (which relates to orders for the restitution of property).
+(2) However, subclause (1) does not apply to property that could be made subject to an order under [section 377](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360594) of the Act (which relates to orders for the restitution of property).
 
 SR 1997/168 r 9
+
+<details><summary>Amendment history</summary>
+
+- Rule 16(2): amended, on 1 July 2013, by [rule 18](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186622) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+
+</details>
 
 <a id="DLM96201"></a>
 
 #### 17 Court of Appeal may request trial court to provide report
 
-(1) In any proceeding under [Part 13](../../../act/public/1961/43-crimes-act-1961.md#DLM331790) of the Act, the Registrar must, if the Court of Appeal or a Judge of the Court of Appeal so directs, request the Judge of the trial court to provide the Court of Appeal with a report in writing setting out his or her opinion about the case generally or about any particular point arising in the proceeding.
+(1) In any proceeding to which [Part 6](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Act applies, the Registrar must, if the Court of Appeal or a Judge of the Court of Appeal so directs, request the Judge of the trial court to provide the Court of Appeal with a report in writing setting out his or her opinion about the case generally or about any particular point arising in the proceeding.
 
 (2) The Registrar must disclose the report—
 
@@ -655,26 +709,45 @@ SR 1997/168 r 9
 
 SR 1997/168 r 12
 
+<details><summary>Amendment history</summary>
+
+- Rule 17(1): amended, on 1 July 2013, by [rule 19](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186623) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+
+</details>
+
 <a id="DLM96202"></a>
 
 #### 18 Examination of witnesses otherwise than before court
 
-(1) If the court orders the examination of witnesses to be conducted otherwise than before the court, the examination must, subject to any special directions the court may give, be conducted so far as is practicable in the same manner as the examination of witnesses by an examiner under [rule 372](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules.
+(1) If the court orders the examination of witnesses to be conducted otherwise than before the court, the examination must, subject to any special directions the court may give, be conducted so far as is practicable in the same manner as the examination of witnesses by an examiner under [rule 9.20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules.
 
-(2) The parties or their counsel are entitled to be present at, and take part in, the examination of any witness.
+(2) The parties or their lawyers are entitled to be present at, and take part in, the examination of any witness.
 
 SR 1997/168 r 25
+
+<details><summary>Amendment history</summary>
+
+- Rule 18(1): amended, on 1 July 2013, by [rule 20(1)](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186624) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+- Rule 18(2): amended, on 1 July 2013, by [rule 20(2)](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186624) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+
+</details>
 
 <a id="DLM96203"></a>
 
 #### 19 Registrar may issue witness subpoenas
 
-The Registrar may issue a writ of subpoena in the name of the court if the court makes an order under [section 389(b)](../../../act/public/1961/43-crimes-act-1961.md#DLM331995) of the Act to secure the attendance of a person as a witness either before—
+The Registrar may issue a writ of subpoena in the name of the court if the court makes an order under [section 335(2)(a) or (b)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360536) of the Act to secure the attendance of a person as a witness either before—
 
 - (a) the court; or
 - (b) any officer of the court or any District Court Judge or any other person appointed by the court for the purpose.
 
 SR 1997/168 r 26
+
+<details><summary>Amendment history</summary>
+
+- Rule 19: amended, on 1 July 2013, by [rule 21](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186625) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+
+</details>
 
 <a id="DLM96204"></a>
 
@@ -692,10 +765,16 @@ SR 1997/168 r 26
 
 (4) An authorities bundle must contain—
 
-- (a) only cases to which counsel intends to refer the court and to rely on for more than a general principle; and
+- (a) only cases to which a party's lawyer intends to refer the court and to rely on for more than a general principle; and
 - (b) as its first page, a list of the authorities, including their citations.
 
 Practice Note — Criminal Appeals \[1997\] 3 NZLR 513
+
+<details><summary>Amendment history</summary>
+
+- Rule 20(4)(a): amended, on 1 July 2013, by [rule 22](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186626) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+
+</details>
 
 ### Mode of hearing
 
@@ -703,7 +782,13 @@ Practice Note — Criminal Appeals \[1997\] 3 NZLR 513
 
 #### 21 Application of mode of hearing provisions and appeals on papers provisions
 
-[Rules 22 to 25](#DLM96208) (mode of hearing) and [rules 29 to 32](#DLM96220) (appeals on the papers) apply to all appeals except bail appeals, summary proceedings appeals, and applications for special leave to appeal under [section 144(3)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313122) of the Summary Proceedings Act 1957.
+[Rules 22 to 25](#DLM96208) (mode of hearing) and [rules 29 to 32](#DLM96220) (appeals on the papers) apply to all appeals except bail appeals.
+
+<details><summary>Amendment history</summary>
+
+- Rule 21: amended, on 1 July 2013, by [rule 23](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186627) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+
+</details>
 
 <a id="DLM96208"></a>
 
@@ -719,23 +804,41 @@ A party's initial submissions on the mode of hearing must be set out in the noti
 
 <a id="DLM96209"></a>
 
-#### 23 Procedure within court to initially determine mode of hearing
+#### 23 Procedure to determine mode of hearing
 
-(1) The initial decision on the mode of hearing must be made by the court or a Judge in accordance with [section 392A](../../../act/public/1961/43-crimes-act-1961.md#DLM332116) of the Act (which enables the court or Judge to have regard to the criteria set out in section 392A(2) of the Act).
+(1) The initial decision on the mode of hearing of an appeal must be made by the court or Judge in accordance with [section 329](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360527) of the Act (which enables the court or Judge to have regard to the criteria set out in section 329(2) of the Act).
 
-(2) The court may, at any time, either on its own initiative or on the application of any party, change the mode of hearing a particular appeal or application to an oral hearing in accordance with [section 392A(4)](../../../act/public/1961/43-crimes-act-1961.md#DLM332116) of the Act.
+(2) The court may, at any time, either on its own initiative or on the application of any party, change the mode of hearing of a particular appeal to an oral hearing in accordance with [section 329](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360527) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Rule 23: replaced, on 1 July 2013, by [rule 24](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186628) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+
+</details>
 
 <a id="DLM96210"></a>
 
 #### 24 Decision on mode of hearing
 
-The Registrar must notify the parties in writing of the decision about the mode of hearing and the reasons (as required by [section 392A(6)](../../../act/public/1961/43-crimes-act-1961.md#DLM332116)).
+The Registrar must notify the parties of a decision to deal with an appeal just on the basis of written material and the reasons for the decision (as required by [section 329(5)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360527) of the Act).
+
+<details><summary>Amendment history</summary>
+
+- Rule 24: replaced, on 1 July 2013, by [rule 25](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186630) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+
+</details>
 
 <a id="DLM96211"></a>
 
 #### 25 Further mode of hearing submissions
 
-If a party to an appeal wishes the court to reconsider a decision under [section 392A](../../../act/public/1961/43-crimes-act-1961.md#DLM332116) of the Act on the mode of hearing, the party may include further submissions on this matter in written submissions on the merits under [rule 29](#DLM96220).
+If a party to an appeal wishes the court to reconsider a decision under [section 329](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360527) of the Act on the mode of hearing, the party may include further submissions on this matter in written submissions on the merits under [rule 29](#DLM96220).
+
+<details><summary>Amendment history</summary>
+
+- Rule 25: amended, on 1 July 2013, by [rule 26](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186632) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+
+</details>
 
 ### Oral appeals
 
@@ -749,11 +852,17 @@ If a party to an appeal wishes the court to reconsider a decision under [section
 
 (3) Notice of the time and place fixed for the hearing must be given by the Registrar to—
 
-- (a) the prosecutor; and
-- (b) the accused person or convicted person; and
-- (c) if the appellant is in custody and the court has granted the appellant leave to be present at the hearing, the chief executive of the Department of Corrections.
+- (a) the appellant; and
+- (b) the respondent; and
+- (c) if the appellant or the respondent is in custody and the court has granted the appellant or the respondent leave to be present at the hearing, the chief executive.
 
 SR 1997/168 rr 10, 13
+
+<details><summary>Amendment history</summary>
+
+- Rule 26(3): replaced, on 1 July 2013, by [rule 27](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186633) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+
+</details>
 
 <a id="DLM96214"></a>
 
@@ -803,7 +912,13 @@ SR 1997/168 rr 10, 13
 
 #### 28 Right of reply at oral hearing
 
-A party who wishes to exercise the right of reply under [section 392(6)(d)](../../../act/public/1961/43-crimes-act-1961.md#DLM332104) of the Act in an appeal that is to be heard as an oral appeal must exercise that right orally at the hearing.
+A party who wishes to exercise the right of reply in an appeal that is to be heard as an oral appeal must exercise that right orally at the hearing.
+
+<details><summary>Amendment history</summary>
+
+- Rule 28: amended, on 1 July 2013, by [rule 28](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186634) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+
+</details>
 
 ### Appeals on papers
 
@@ -818,7 +933,7 @@ A party who wishes to exercise the right of reply under [section 392(6)(d)](../.
 (3) For the purposes of this rule,—
 
 - (a) the time allowed for making submissions begins to run on the date on which the appellant or respondent receives the relevant notice or material:
-- (b) if sent by mail or fax, the notice or material must be treated as having been received 3 days after the date on which it is sent to that party's last known postal address or fax address.
+- (b) if sent by mail or electronically, the notice or material must be treated as having been received 3 days after the date on which it is sent to that party's last known postal address or electronic address.
 
 (4) The Registrar must appoint a period of no less than 20 working days within which submissions may be made—
 
@@ -851,6 +966,8 @@ A party who wishes to exercise the right of reply under [section 392(6)(d)](../.
 
 <details><summary>Amendment history</summary>
 
+- Rule 29(3)(b): amended, on 1 July 2013, by [rule 29(a)](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186635) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+- Rule 29(3)(b): amended, on 1 July 2013, by [rule 29(b)](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186635) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
 - Rule 29(4): substituted, on 1 May 2005, by [rule 13(1)](../2005/70-court-of-appeal-criminal-amendment-rules-2005.md#DLM320397) of the Court of Appeal (Criminal) Amendment Rules 2005 (SR 2005/70).
 - Rule 29(6): substituted, on 1 May 2005, by [rule 13(2)](../2005/70-court-of-appeal-criminal-amendment-rules-2005.md#DLM320397) of the Court of Appeal (Criminal) Amendment Rules 2005 (SR 2005/70).
 - Rule 29(6A): inserted, on 1 May 2005, by [rule 13(2)](../2005/70-court-of-appeal-criminal-amendment-rules-2005.md#DLM320397) of the Court of Appeal (Criminal) Amendment Rules 2005 (SR 2005/70).
@@ -869,13 +986,19 @@ The court must not begin hearing an appeal on the papers until all the periods p
 
 #### 31 Panel for hearing on papers
 
-A hearing on the papers under [section 392A(1)](../../../act/public/1961/43-crimes-act-1961.md#DLM332116) of the Act must be conducted by 3 Judges and may take the form of each Judge separately considering the relevant materials (including any written submissions) before the Judges arrive at their decision.
+A hearing of an appeal on the papers under [section 331](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360530) of the Act must be conducted by 3 Judges and may take the form of each Judge separately considering the relevant materials (including any written submissions) before the Judges arrive at their decision.
+
+<details><summary>Amendment history</summary>
+
+- Rule 31: amended, on 1 July 2013, by [rule 30](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186636) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+
+</details>
 
 <a id="DLM96229"></a>
 
 #### 32 Change of mode of hearing
 
-(1) If the court, having considered any further submissions on the mode of hearing under [rules 25](#DLM96211) and [29(4)](#DLM96220), decides to change the mode of hearing, it must give its decision in accordance with [section 392A(6)](../../../act/public/1961/43-crimes-act-1961.md#DLM332116) of the Act.
+(1) If the court, having considered any further submissions on the mode of hearing under [rules 25](#DLM96211) and [29(4)](#DLM96220), decides to change the mode of hearing, it must give its decision in accordance with [section 329(5)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360527) of the Act.
 
 (2) If the court orders a hearing involving oral submissions,—
 
@@ -885,6 +1008,41 @@ A hearing on the papers under [section 392A(1)](../../../act/public/1961/43-crim
 (3) The submissions already filed constitute the written submissions for the hearing unless the court otherwise directs.
 
 (4) If the court, having considered any further submissions on the mode of hearing under [rules 25](#DLM96211) and [29(4)](#DLM96220), decides not to change the mode of hearing, it may give its decision on that matter at the same time as it gives its decision on the merits of the appeal or application.
+
+<details><summary>Amendment history</summary>
+
+- Rule 32(1): amended, on 1 July 2013, by [rule 31](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186637) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+
+</details>
+
+### Solicitor-General's references
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2013, by [rule 32](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186638) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+
+</details>
+
+<a id="DLM5456705"></a>
+
+#### 32A Solicitor-General's references
+
+(1) An application by the Solicitor-General for leave to refer a question of law to the Court of Appeal under [subpart 11](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360502) of Part 6 of the Act must be made by notice of application for leave in [form 8](#DLM96268).
+
+(2) An application for leave under subclause (1) must be accompanied by an explanatory memorandum.
+
+(3) The court may determine an application for leave under subclause (1) just on the basis of written material or by way of a hearing involving oral submissions.
+
+(4) If leave is granted,—
+
+- (a) the court must appoint counsel to assist the court as required by [section 314(4)(a)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865788) of the Act; and
+- (b) the court may direct that a notice be given to the defendant in the proceeding to which the reference relates advising that a determination of the reference does not affect anything done in any proceeding to which the reference relates by another court before the date of that determination.
+
+<details><summary>Amendment history</summary>
+
+- Rule 32A: inserted, on 1 July 2013, by [rule 32](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186638) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+
+</details>
 
 ### Decisions
 
@@ -920,10 +1078,10 @@ A hearing on the papers under [section 392A(1)](../../../act/public/1961/43-crim
 
 (6) The Registrar must, if requested to do so by a party,—
 
-- (a) send to the party immediately after the delivery time or, in the case of a judgment delivered orally, as soon as practicable after the judgment is transcribed, a copy of the judgment by email or facsimile or post; or
+- (a) send to the party immediately after the delivery time or, in the case of a judgment delivered orally, as soon as practicable after the judgment is transcribed, a copy of the judgment by post or electronically; or
 - (b) make a copy of the judgment available for collecting from the Registry immediately after the delivery time or, in the case of a judgment delivered orally, as soon as practicable after the judgment is transcribed.
 
-(7) The Registrar must immediately after the delivery time, or in the case of a judgment delivered orally as soon as practicable after the judgment is transcribed, post a copy of the judgment to—
+(7) The Registrar must immediately after the delivery time, or in the case of a judgment delivered orally as soon as practicable after the judgment is transcribed, post or send electronically a copy of the judgment to—
 
 - (a) any party who has given an address for service but who has not made a request under subclause (6); and
 - (b) if appropriate, the Registrar of the trial court; and
@@ -938,6 +1096,8 @@ A hearing on the papers under [section 392A(1)](../../../act/public/1961/43-crim
 <details><summary>Amendment history</summary>
 
 - Rule 33: substituted, on 7 August 2006, by [rule 6](../2006/182-court-of-appeal-criminal-amendment-rules-2006.md#DLM396605) of the Court of Appeal (Criminal) Amendment Rules 2006 (SR 2006/182).
+- Rule 33(6)(a): amended, on 1 July 2013, by [rule 33(1)](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186641) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+- Rule 33(7): amended, on 1 July 2013, by [rule 33(2)](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186641) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
 
 </details>
 
@@ -983,17 +1143,19 @@ Every judgment, minute, or direction must identify on the face of it the Judge o
 (2) The notice must be signed by—
 
 - (a) the appellant personally; or
-- (b) the appellant's solicitor or counsel.
+- (b) the appellant's lawyer.
 
 (3) If the notice is signed by the appellant personally, the appellant's signature must be witnessed and the witness must add the witness's address and description after the witness's signature.
 
-(4) A notice under this rule may be in [form 7](#DLM96267).
+(4) A notice abandoning an appeal may be in [form 9](#DLM5456736).
 
 SR 1997/168 r 29
 
 <details><summary>Amendment history</summary>
 
 - Rule 35(1): amended, on 7 August 2006, by [rule 9](../2006/182-court-of-appeal-criminal-amendment-rules-2006.md#DLM396612) of the Court of Appeal (Criminal) Amendment Rules 2006 (SR 2006/182).
+- Rule 35(2)(b): amended, on 1 July 2013, by [rule 34(1)](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186642) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+- Rule 35(4): replaced, on 1 July 2013, by [rule 34(2)](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186642) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
 
 </details>
 
@@ -1003,12 +1165,18 @@ SR 1997/168 r 29
 
 (1) This rule applies if, on the trial of a person entitled or given leave to appeal under the Act, an order for restitution of property has been made in the High Court.
 
-(2) Before any order is made by the Court of Appeal under [section 387(2)](../../../act/public/1961/43-crimes-act-1961.md#DLM331988) of the Act, the following persons are entitled to be heard before the Court of Appeal:
+(2) Before any order is made by the Court of Appeal under [section 352(4)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360557) of the Act, the following persons are entitled to be heard before the Court of Appeal:
 
 - (a) the person in whose favour or against whom the order of restitution has been made:
 - (b) with the leave of the Court of Appeal, any other person.
 
 SR 1997/168 r 30
+
+<details><summary>Amendment history</summary>
+
+- Rule 36(2): amended, on 1 July 2013, by [rule 35](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186643) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+
+</details>
 
 <a id="DLM96244"></a>
 
@@ -1033,17 +1201,27 @@ The chief executive must, in relation to an extended supervision order appeal,�
 
 (1) A person who lawfully receives a fine paid by a person sentenced on conviction to payment of a fine must retain the fine until the Registrar of the trial court is notified of the Court of Appeal's decision on any related appeal.
 
-(2) An appellant who is in custody in default of payment of a fine must be treated for the purposes of [Part 13](../../../act/public/1961/43-crimes-act-1961.md#DLM331790) of the Act and these rules as a person sentenced to imprisonment.
+(2) An appellant who is in custody in default of payment of a fine must be treated for the purposes of [Part 6](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Act and these rules as a person sentenced to imprisonment.
 
 SR 1997/168 r 32
+
+<details><summary>Amendment history</summary>
+
+- Rule 37(2): amended, on 1 July 2013, by [rule 36](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186644) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+
+</details>
 
 <a id="DLM96247"></a>
 
 #### 38 Successful appellant entitled to return of amount paid towards fine
 
-An appellant who has paid a fine in accordance with a sentence and is successful on appeal is entitled, subject to the order of the court, to the return of the amount paid or part of the amount paid, as the case may be.
+<details><summary>Amendment history</summary>
 
-SR 1997/168 r 33
+- Rule 38: revoked, on 1 July 2013, by [rule 37](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186645) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM96248"></a>
 
@@ -1073,9 +1251,15 @@ SR 1997/168 r 11
 
 #### 41 Mode of giving notice to court
 
-Notices may be given to the court by serving them by hand or by sending them to the Registrar, at his or her office, by mail, fax, or any other written or printed means.
+Notices may be given to the court by serving them by hand or by sending them to the Registrar, at his or her office, by mail or electronically.
 
 SR 1997/168 r 35
+
+<details><summary>Amendment history</summary>
+
+- Rule 41: amended, on 1 July 2013, by [rule 38](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186646) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+
+</details>
 
 <a id="DLM96251"></a>
 
@@ -1084,17 +1268,29 @@ SR 1997/168 r 35
 A notice may be given to a party—
 
 - (a) at his or her postal address by mail or by any other written or printed means; or
-- (b) by faxing it to a fax number supplied by the party.
+- (b) by sending it to an electronic address supplied by the party.
 
 SR 1997/168 r 36
+
+<details><summary>Amendment history</summary>
+
+- Rule 42(b): amended, on 1 July 2013, by [rule 39](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186647) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+
+</details>
 
 <a id="DLM96252"></a>
 
 #### 43 Court order may enforce rules
 
-The performance of any duty imposed on any person under [Part 13](../../../act/public/1961/43-crimes-act-1961.md#DLM331790) of the Act or these rules may be enforced by order of the court.
+The performance of any duty imposed on any person under [Part 6](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Act or these rules may be enforced by order of the court.
 
 SR 1997/168 r 37
+
+<details><summary>Amendment history</summary>
+
+- Rule 43: amended, on 1 July 2013, by [rule 40](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186648) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+
+</details>
 
 <a id="DLM96253"></a>
 
@@ -1113,9 +1309,15 @@ SR 1997/168 r 38
 
 #### 45 Cases not provided for in rules
 
-In any matter not expressly provided for by these rules, the court may give any direction that it thinks best calculated to carry out the purposes of [Part 13](../../../act/public/1961/43-crimes-act-1961.md#DLM331790) of the Act or the other relevant Act.
+In any matter not expressly provided for by these rules, the court may give any direction that it thinks best calculated to carry out the purposes of [Part 6](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Act or the other relevant Act.
 
 SR 1997/168 r 39
+
+<details><summary>Amendment history</summary>
+
+- Rule 45: amended, on 1 July 2013, by [rule 41](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186649) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+
+</details>
 
 <a id="DLM96255"></a>
 
@@ -1126,7 +1328,7 @@ SR 1997/168 r 39
 (2) The court or a Judge may exercise a power conferred by subclause (1)—
 
 - (a) whether on application by a party or on the court's or Judge's own initiative; and
-- (b) whether for reasons or urgency or for any other reason; and
+- (b) whether for reasons of urgency or for any other reason; and
 - (c) in the case of an extension of the time referred to in that subclause, whether before or after that time has expired.
 
 <details><summary>Amendment history</summary>
@@ -1135,6 +1337,7 @@ SR 1997/168 r 39
 - Rule 45A(1): substituted, on 17 April 2008, by [rule 15(1)](../2008/73-court-of-appeal-criminal-amendment-rules-2008.md#DLM1212437) of the Court of Appeal (Criminal) Amendment Rules 2008 (SR 2008/73).
 - Rule 45A(2): amended, on 17 April 2008, by [rule 15(2)](../2008/73-court-of-appeal-criminal-amendment-rules-2008.md#DLM1212437) of the Court of Appeal (Criminal) Amendment Rules 2008 (SR 2008/73).
 - Rule 45A(2)(a): amended, on 17 April 2008, by [rule 15(3)](../2008/73-court-of-appeal-criminal-amendment-rules-2008.md#DLM1212437) of the Court of Appeal (Criminal) Amendment Rules 2008 (SR 2008/73).
+- Rule 45A(2)(b): amended, on 1 July 2013, by [rule 42](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186650) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
 
 </details>
 
@@ -1172,317 +1375,328 @@ SR 1997/168 r 39
 
 ## Schedule Forms
 
-<a id="DLM96261"></a>
+[r 5](#DLM95772)
+
+<details><summary>Amendment history</summary>
+
+- Schedule: replaced, on 1 July 2013, by [rule 43](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186471) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+
+</details>
+
+<a id="DLM5456728"></a>
 
 ### 1 Notice of application for leave to appeal
 
-[r 5B(1)](#DLM1275740)
+[r 5B(1)(b)](#DLM1275740)
 
-[Part 13](../../../act/public/1961/43-crimes-act-1961.md#DLM331790), Crimes Act 1961
+[Part 6](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360366), Criminal Procedure Act 2011
 
 In the Court of Appeal of New Zealand
 
-CA
-
-R v
-
-###### To the Registrar of the Court of Appeal
-
-I, \[*full name*\], the person named in the proceeding described above, give you notice that I apply for the leave of the Court of Appeal to appeal to that court against \[*give particulars of the decision against which you wish to appeal, including the date on which and the place at which it was made*\] on the grounds set out below, and I give answers as follows to the following questions:
-
-|  |  |  |
-| --- | --- | --- |
-| 1 | (a) | Is any lawyer now acting for you? |
-|  | (b) | If so, give his or her name and address and fax number: |
-|  | (c) | Have you applied, or do you intend to apply, to the Legal Services Agency for a grant of legal aid? |
-| 2 | If you are currently in a prison, which one? |  |
-| 3 | If you do not currently have a lawyer, what is your current postal address and fax number (if any)? |  |
-| 4 | (a) | If you are in custody and are granted an oral hearing, do you wish to apply for leave to be present? |
-|  | (b) | If so, what are your reasons for seeking leave to be present? \[*If you wish to have bail, you must apply separately in writing setting out the reasons and grounds for your application.*\] |
-| 5 | You have 10 days from the date of the decision against which you wish to appeal in which to file your application. The court may extend this time. If your application is out of time, what are your reasons for saying that the court should nevertheless extend the time and consider your application? |  |
-| 6 | (a) | If leave to appeal is granted, what would the grounds of your appeal be? |
-|  | (b) | On what statutory provisions or cases would you rely? |
-| 7 | Why should the court give you leave to appeal? |  |
-| 8 | (a) | If your proposed appeal relates to the admissibility of evidence proposed to be called at the trial, outline (on a separate sheet, if necessary) the disputed evidence in question and its relevance to the trial. |
-|  | (b) | If your proposed appeal challenges the exercise of a judicial discretion, explain (on a separate sheet, if necessary) why the challenge meets the criteria for reversing the exercise of a discretion. |
-|  | (c) | If your proposed appeal challenges a factual finding in the decision against which you wish to appeal, outline (on a separate sheet if necessary) the evidence on which you rely for your challenge. |
-| 9 | When is the trial likely to be? |  |
-| 10 | Attach the decision against which you wish to appeal (if available). |  |
-| 11 | Include in this application anything that is relevant to the decision about whether your appeal should be considered at an oral hearing or be dealt with on the papers, such as— |  |
-|  | (a) | whether you have been assisted by counsel in preparing your application for leave: |
-|  | (b) | (if relevant) whether you have been provided with copies of the relevant trial documentation: |
-|  | (c) | the gravity of the offence: |
-|  | (d) | the nature and complexity of the issues raised by your application: |
-|  | (e) | whether any evidence should be called: |
-|  | (f) | any relevant cultural or personal factors. |
-
-Dated this \[*date*\] day of \[*month*\] \[*year*\].
-
-Signature of applicant:
-
-<details><summary>Amendment history</summary>
-
-- Schedule form 1: substituted, on 17 April 2008, by [rule 16(1)](../2008/73-court-of-appeal-criminal-amendment-rules-2008.md#DLM1212438) of the Court of Appeal (Criminal) Amendment Rules 2008 (SR 2008/73).
-
-</details>
-
-<a id="DLM1275799"></a>
-
-### 1A Notice of application for special leave to appeal (summary proceedings appeal)
-
-[r 5B(2)](#DLM1275740)
-
-[Section 144(3)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313122), Summary Proceedings Act 1957
+\[*Name*\] v \[R *or* Police *or* prosecutor\]
 
 Name of applicant:
 
-Determination of the High Court against which you are appealing:
+Decision being appealed:
 
-\[*Describe the determination.*\]
+Date of decision:
 
-Date of determination of the High Court:
+Court in which the decision was made (include place):
 
-Date of refusal of the High Court to grant leave to appeal:
+This application is for leave for a first/second\* appeal.
 
-Questions proposed for Court of Appeal:
-
-\[*Set out the questions you wish the Court of Appeal to determine.*\]
+|  |
+| --- |
+| \*Select one. A second appeal is an appeal from the determination of an appeal by the High Court. |
 
 ###### To the Registrar of the Court of Appeal
 
-I, the above named applicant, give you notice that I apply for special leave to appeal to the Court of Appeal against the determination of the High Court described above on the grounds set out below, and I give answers as follows to the following questions:
+I, \[*name*\], the applicant, give you notice that I apply for leave to appeal to the Court of Appeal against the decision described above on the grounds set out below, and I give answers as follows to the following questions:
 
-|  |  |  |
-| --- | --- | --- |
-| 1 | (a) | Is any lawyer now acting for you? |
-|  | (b) | If so, give his or her name and address and fax number: |
-|  | (c) | Have you applied, or do you intend to apply, to the Legal Services Agency for a grant of legal aid? |
-| 2 | If you are currently in a prison, which one? |  |
-| 3 | If you do not currently have a lawyer, what is your current postal address and fax number (if any)? |  |
-| 4 | (a) | If you are in custody and are granted an oral hearing, do you wish to apply for leave to be present? |
-|  | (b) | If so, what are your reasons for seeking leave to be present? \[*If you wish to have bail, you must apply separately in writing setting out the reasons and grounds for your application.*\] |
-| 5 | You have 21 days from the date of the refusal of the High Court to grant leave to appeal in which to file your application. The Court of Appeal may extend this time. If your application is out of time, what are your reasons for saying that the court should nevertheless extend the time and consider your application? |  |
-| 6 | The Court of Appeal may grant special leave if, in the opinion of that court, the question or questions of law involved in the appeal are ones that, by reason of their general or public importance or for any other reason, ought to be submitted to the Court of Appeal for decision. What are your grounds for seeking special leave? |  |
-| 7 | What should the answer to the question or questions of law be? \[*In addition, briefly set out the grounds for that answer or those answers.*\] |  |
-| 8 | What else do you wish the Court of Appeal to do in addition to answering the question or questions of law? |  |
+|  |  |
+| --- | --- |
+| 1 | - (a) Is any lawyer now acting for you?<br>- (b) If so, give his or her name and address and electronic address, if any (such as an email address, or a fax address, or both):<br>- (c) Have you applied, or do you intend to apply, to the Legal Services Agency for a grant of legal aid? |
+| 2 | If you are currently in a prison, which one? |
+| 3 | If you do not currently have a lawyer, what is your current postal address and electronic address, if any (such as an email address, or a fax address, or both)? |
+| 4 | - (a) If you are in custody and are granted an oral hearing, do you wish to apply for leave to be present?<br>- (b) If so, what are your reasons for seeking leave to be present? (If you wish to have bail, you must apply separately in writing setting out the reasons and grounds for your application.) |
+| 5 | If you have not yet had your trial, when is the trial likely to be? |
+| 6 | Attach the decision against which you wish to appeal (if available). |
+| 7 | You have 20 working days from the date of the decision that you wish to appeal in which to file your notice of application for leave to appeal. The court may extend this time. If your application is out of time, what are your reasons for saying that the court should nevertheless extend the time and consider your application? |
+| 8 | - (a) If your application for leave is for a first appeal, why should the court give you leave to appeal?<br>- (b) If your application for leave is for a second appeal, the court may grant leave only if satisfied that the appeal involves a matter of general or public importance or that a miscarriage of justice may have occurred, or may occur unless the appeal is heard. Why should the court give you leave to appeal? |
+| 9 | - (a) If leave to appeal is granted, what would the grounds of your appeal be?<br>- (b) On what statutory provisions or cases would you rely? |
+| 10 | - (a) If your proposed appeal relates to the admissibility of evidence proposed to be called at the trial, outline (on a separate sheet, if necessary) the disputed evidence in question and its relevance to the trial.<br>- (b) If your proposed appeal challenges the exercise of a judicial discretion, explain (on a separate sheet, if necessary) why the challenge meets the criteria for reversing the exercise of a discretion.<br>- (c) If your proposed appeal challenges a factual finding in the decision against which you wish to appeal, outline (on a separate sheet, if necessary) the evidence on which you rely for your challenge. |
+| 11 | - (a) If your proposed appeal is on a question of law, what question or questions of law would you like the Court of Appeal to determine?<br>- (b) What should the answer to the question or questions of law be? \[*In addition, briefly set out the grounds for that answer or answers.*\]<br>- (c) What else would you like the Court of Appeal to do in addition to answering the question or questions of law? |
+| 12 | Include in this application anything that is relevant to the decision about whether your application should be considered at an oral hearing or be dealt with on the papers, such as—<br>- (a) whether you have been assisted by a lawyer in preparing your application for leave:<br>- (b) (if relevant) whether you have been provided with copies of the relevant trial documentation:<br>- (c) the gravity of the offence:<br>- (d) the nature and complexity of the issues raised by your application:<br>- (e) whether any evidence should be called:<br>- (f) any relevant cultural or personal factors. |
 
-Dated this \[*date*\] day of \[*month*\] \[*year*\].
+Dated this \[*date*\] day of \[*month*\] \[*year*\]
 
 Signature of applicant:
 
+###### Note
+
+If you are granted leave to appeal, your appeal (and application if being considered at the same time) will be considered at an oral hearing (that is, a hearing at which oral submissions may be made) unless the court or a Judge determines that the appeal can be fairly dealt with on the papers and either has no realistic prospect of success or clearly should be allowed. In that case, the appeal will be dealt with at a hearing on the papers. This is a hearing at which the court makes its decision solely on the basis of the written material before it.
+
 <details><summary>Amendment history</summary>
 
-- Schedule form 1A: inserted, on 17 April 2008, by [rule 16(1)](../2008/73-court-of-appeal-criminal-amendment-rules-2008.md#DLM1212438) of the Court of Appeal (Criminal) Amendment Rules 2008 (SR 2008/73).
+- Schedule form 1: replaced, on 1 July 2013, by [rule 43](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186471) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
 
 </details>
 
-<a id="DLM1276300"></a>
+<a id="DLM5456729"></a>
 
-### 1B Notice of application for leave to appeal by Solicitor-General/prosecutor
+### 2 Notice of application for leave to appeal by person convicted
 
-[r 5B(3)](#DLM1275740)
+[r 5B(1)(a)](#DLM1275740)
+
+[Part 6](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360366), Criminal Procedure Act 2011
 
 In the Court of Appeal of New Zealand
 
-CA
-
-R (*or* Police *or* prosecutor)
-
-Applicant
-
-v
-
-\[*Name and full address*\]
-
-Respondent
-
-Take notice that under \[*identify section and Act*\] I, the Solicitor-General/prosecutor, apply for leave (*or* special leave) to appeal against \[*identify decision or ruling to be appealed*\] on the grounds set out below, and I give answers as follows to the following questions:
-
-|  |  |  |
-| --- | --- | --- |
-| 1 | (a) | If leave to appeal is granted, what would the grounds of your appeal be? |
-|  | (b) | On what statutory provisions or cases would you rely? |
-| 2 | Why should the court give you leave to appeal? |  |
-| 3 | (a) | If your proposed appeal relates to the admissibility of evidence proposed to be called at the trial, outline (on a separate sheet, if necessary) the disputed evidence in question and its relevance to the trial. |
-|  | (b) | If your proposed appeal challenges the exercise of a judicial discretion, explain (on a separate sheet if necessary) why the challenge meets the criteria for reversing the exercise of a discretion. |
-|  | (c) | If your proposed appeal challenges a factual finding in the decision against which you wish to appeal, outline (on a separate sheet if necessary) the evidence on which you rely for your challenge. |
-| 4 | When is the trial likely to be? |  |
-| 5 | Attach the decision against which you wish to appeal (if available). |  |
-| 6 | If this application is out of time, what are your reasons for saying that the court should nevertheless extend the time and consider your application? |  |
-
-Dated this \[*date*\] day of \[*month*\] \[*year*\].
-
-Solicitor-General/prosecutor
-
-The address for service is \[*insert address*\].
-
-<details><summary>Amendment history</summary>
-
-- Schedule form 1B: inserted, on 17 April 2008, by [rule 16(1)](../2008/73-court-of-appeal-criminal-amendment-rules-2008.md#DLM1212438) of the Court of Appeal (Criminal) Amendment Rules 2008 (SR 2008/73).
-
-</details>
-
-<a id="DLM1276301"></a>
-
-### 1C Notice of application for special leave to appeal by a prosecutor
-
-[r 5B(4)](#DLM1275740)
-
-[Section 144(3)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313122), Summary Proceedings Act 1957
+\[*Name*\] v \[R *or* Police *or* prosecutor\]
 
 Name of applicant:
-
-Name and full address of respondent:
-
-Determination of the High Court against which you are appealing:
-
-\[*Describe the determination.*\]
-
-Date of determination of the High Court:
-
-Date of refusal of the High Court to grant leave to appeal:
-
-Questions proposed for Court of Appeal:
-
-\[*Set out the questions you wish the Court of Appeal to determine.*\]
-
-###### To the Registrar of the Court of Appeal
-
-I, the above-named applicant, give you notice that I apply for special leave to appeal to the Court of Appeal against the determination of the High Court described above on the grounds set out below, and I give answers as follows to the following questions:
-
-- (1) You have 21 days from the date of the refusal of the High Court to grant leave to appeal in which to file your application. The Court of Appeal may extend this time. If your application is out of time, what are your reasons for saying that the court should nevertheless extend the time and consider your application?
-- (2) The Court of Appeal may grant special leave if, in the opinion of that court, the question or questions of law involved in the appeal are ones that, by reason of their general or public importance or for any other reason, ought to be submitted to the Court of Appeal for decision. What are your grounds for seeking special leave?
-- (3) What should the answer to the question or questions of law be? \[*In addition, briefly set out the grounds for that answer or those answers.*\]
-- (4) What else do you wish the Court of Appeal to do in addition to answering the question or questions of law?
-
-Dated this \[*date*\] day of \[*month*\] \[*year*\].
-
-Solicitor-General/prosecutor
-
-The address for service is \[*insert address*\].
-
-<details><summary>Amendment history</summary>
-
-- Schedule form 1C: inserted, on 17 April 2008, by [rule 16(1)](../2008/73-court-of-appeal-criminal-amendment-rules-2008.md#DLM1212438) of the Court of Appeal (Criminal) Amendment Rules 2008 (SR 2008/73).
-
-</details>
-
-<a id="DLM96262"></a>
-
-### 2 Appeal by Solicitor-General/prosecutor
-
-[r 6(2)](#DLM95775)
-
-In the Court of Appeal of New Zealand
-
-CA
-
-R (*or* Police *or* prosecutor)
-
-Appellant
-
-v
-
-\[*Name and full address*\]
-
-Respondent
-
-Take notice that under \[*identify section and Act*\] the Solicitor-General/prosecutor appeals against \[*identify decision or ruling to be appealed*\].
-
-Upon the grounds that \[*identify grounds of appeal*\].
-
-\[*If the appeal is out of time, state that here and give the reasons for saying that the court should extend the time and consider the appeal.*\]
-
-Dated this \[*date*\] day of \[*month*\] \[*year*\].
-
-Solicitor-General/prosecutor
-
-The address for service is \[*insert address*\].
-
-<details><summary>Amendment history</summary>
-
-- Schedule form 2: substituted, on 17 April 2008, by [rule 16(1)](../2008/73-court-of-appeal-criminal-amendment-rules-2008.md#DLM1212438) of the Court of Appeal (Criminal) Amendment Rules 2008 (SR 2008/73).
-
-</details>
-
-<a id="DLM96263"></a>
-
-### 3 Notice of appeal by person convicted
-
-[r 6(3)](#DLM95775)
-
-[Sections 383(1)](../../../act/public/1961/43-crimes-act-1961.md#DLM331956) and [384](../../../act/public/1961/43-crimes-act-1961.md#DLM331967), Crimes Act 1961
-
-Name of appellant:
 
 Offence(s) of which convicted:
 
-Court in which conviction entered: District Court at  \_\_\_\_  *or* High Court at  \_\_\_\_
+Court in which conviction entered: District Court at \[*place*\]
 
 Date of conviction:
 
 Date when sentence passed:
 
-Court in which sentence passed: District Court at  \_\_\_\_  *or* High Court at  \_\_\_\_
+Court in which sentence passed: District Court at \[*place*\]
 
 Sentence:
 
-|  |  |  |  |
-| --- | --- | --- | --- |
-| **To the Registrar of the Court of Appeal** |  |  |  |
-| I, the above-named appellant, give you notice that I wish to appeal to the Court of Appeal against |  |  |  |
-| \[*my conviction*\] \_\_\_\_  \[*my sentence*\] \_\_\_\_  \[*my conviction and sentence*\] \_\_\_\_  \[*the finding of criminal contempt*\] \_\_\_\_  \[*the finding of criminal contempt and sentence*\] |  |  |  |
-| on the grounds set out below, and I give answers as follows to the following questions: |  |  |  |
-| 1 | (a) | Is any lawyer now acting for you? |  |
-|  | (b) | If so, give his or her name and address and fax number: |  |
-|  | (c) | Have you applied, or do you intend to apply, to the Legal Services Agency for a grant of legal aid? |  |
-| 2 |  | If you are currently in a prison, which one? |  |
-| 3 |  | If you do not currently have a lawyer, what is your current postal address and fax number (if any)? |  |
-| 4 | (a) | If you are in custody and are granted an oral hearing, do you wish to apply for leave to be present? |  |
-|  | (b) | If so, what are your reasons for seeking leave to be present? \[*If you wish to have bail, you must apply separately in writing setting out the reasons and grounds for your application*.\] |  |
-| 5 | (a) | Do you wish to apply for leave to call any witnesses on your appeal? |  |
-|  | (b) | If so, then state— |  |
-|  |  | (i) | the name and address of the witness(es): |
-|  |  | (ii) | whether the witness(es) gave evidence at the trial: |
-|  |  | (iii) | if not, the reason why the witness(es) did not give evidence: |
-|  |  | (iv) | on what matters you wish the witness(es) to give evidence: |
-|  |  | (v) | briefly, what evidence you think the witness(es) can give: |
-| 6 | You have 28 days from the date on which you were sentenced in which to file your notice of appeal with the Court of Appeal. The court may extend this time. If your appeal is out of time, what are your reasons for saying that the court should nevertheless extend the time and consider your appeal? |  |  |
-| 7 | What are the grounds of your appeal? |  |  |
-| 8 | Include in this notice of appeal anything that is relevant to the decision about whether your appeal should be considered at an oral hearing or be dealt with on the papers, such as— |  |  |
-|  | (a) | whether you have been assisted by counsel in preparing your appeal: |  |
-|  | (b) | whether you have been provided with copies of the relevant trial documentation: |  |
-|  | (c) | the gravity of the offence: |  |
-|  | (d) | the nature and complexity of the issues raised by your appeal: |  |
-|  | (e) | whether any evidence should be called: |  |
-|  | (f) | any relevant cultural or personal factors. |  |
+Court in which determination of first appeal was made: High Court at \[*place*\]
 
-**Dated** this \[*date*\] day of \[*month*\] \[*year*\].
+Date of determination of first appeal:
 
-\_\_\_\_ <br>Signature of appellant
+The first appeal was an appeal against—
 
-###### Note:
+\[*Specify whichever applies*—
 
-Your appeal will be considered at an oral hearing (ie, a hearing at which oral submissions may be made) *unless* the court or a Judge determines that the appeal can be fairly dealt with on the papers and either has no realistic prospect of success or clearly should be allowed. In that case, the appeal will be dealt with at a hearing on the papers. This is a hearing at which the court makes its decision solely on the basis of the written material before it.
+- *my conviction*
+- *my sentence*
+- *my conviction and sentence*
+- *the finding of criminal contempt*
+- *the finding of criminal contempt and sentence*.\]
+
+###### To the Registrar of the Court of Appeal
+
+I, \[*name*\], the applicant, give you notice that I apply for leave to appeal to the Court of Appeal against the determination of the High Court described above on the grounds set out below, and I give answers as follows to the following questions:
+
+|  |  |
+| --- | --- |
+| 1 | - (a) Is any lawyer now acting for you?<br>- (b) If so, give his or her name and address and electronic address, if any (such as an email address, or a fax address, or both):<br>- (c) Have you applied, or do you intend to apply, to the Legal Services Agency for a grant of legal aid? |
+| 2 | If you are currently in a prison, which one? |
+| 3 | If you do not currently have a lawyer, what is your current postal address and electronic address, if any (such as an email address, or a fax address, or both)? |
+| 4 | - (a) If you are in custody and are granted an oral hearing, do you wish to apply for leave to be present?<br>- (b) If so, what are your reasons for seeking leave to be present? (If you wish to have bail, you must apply separately in writing setting out the reasons and grounds for your application.) |
+| 5 | You have 20 working days from the date of the determination of the High Court that you wish to appeal in which to file your notice of application for leave to appeal with the Court of Appeal. The court may extend this time. If your application is out of time, what are your reasons for saying that the court should nevertheless extend the time and consider your application? |
+| 6 | - (a) The court may grant leave only if satisfied that the appeal involves a matter of general or public importance or that a miscarriage of justice may have occurred, or may occur unless the appeal is heard. Why should the court give you leave to appeal?<br>- (b) On what statutory provisions or cases would you rely? |
+| 7 | - (a) Do you wish to apply for leave to call any witnesses on your proposed appeal?<br>- (b) If so, then state—<br>- (i) the name and address of the witness(es):<br>- (ii) whether the witness(es) gave evidence at trial:<br>- (iii) if not, the reason why the witness(es) did not give evidence:<br>- (iv) on what matters you wish the witness(es) to give evidence:<br>- (v) briefly, what evidence you think the witness(es) can give. |
+| 8 | Include in this application anything that is relevant to the decision about whether your application should be considered at an oral hearing or be dealt with on the papers, such as—<br>- (a) whether you have been assisted by a lawyer in preparing your application for leave:<br>- (b) (if relevant) whether you have been provided with copies of the relevant trial documentation:<br>- (c) the gravity of the offence:<br>- (d) the nature and complexity of the issues raised by your application:<br>- (e) whether any evidence should be called:<br>- (f) any relevant cultural or personal factors. |
+
+Dated this \[*date*\] day of \[*month*\] \[*year*\]
+
+Signature of applicant:
+
+###### Note
+
+If you are granted leave to appeal, your appeal (and application, if being considered at the same time) will be considered at an oral hearing (that is, a hearing at which oral submissions may be made) unless the court or a Judge determines that the appeal can be fairly dealt with on the papers and either has no realistic prospect of success or clearly should be allowed. In that case, the appeal will be dealt with at a hearing on the papers. This is a hearing at which the court makes its decision solely on the basis of the written material before it.
 
 <details><summary>Amendment history</summary>
 
-- Schedule form 3: amended, on 1 June 2005, pursuant to [section 235(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM297177) of the Corrections Act 2004 (2004 No 50).
+- Schedule form 2: replaced, on 1 July 2013, by [rule 43](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186471) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
 
 </details>
 
-<a id="DLM96264"></a>
+<a id="DLM5456730"></a>
 
-### 4 Notice of appeal relating to bail
+### 3 Notice of application for leave to appeal by Solicitor-General or prosecutor
 
-[r 6(4)](#DLM95775)
+[r 5B(2)](#DLM1275740)
 
-[Sections 66](../../../act/public/2000/38-bail-act-2000.md#DLM69622) and [68](../../../act/public/2000/38-bail-act-2000.md#DLM69625), Bail Act 2000
+[Part 6](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360366), Criminal Procedure Act 2011
+
+In the Court of Appeal of New Zealand
+
+\[R *or* Police *or* prosecutor\] v \[*Name*\]
+
+Name and full address of respondent:
+
+Decision being appealed:
+
+Date of decision:
+
+Court in which the decision was made (include place):
+
+This application is for leave for a first/second\* appeal.
 
 |  |
 | --- |
-| *In the Court of Appeal of New Zealand* |
-| *R v* |
+| \*Select one. |
+
+###### To the Registrar of the Court of Appeal
+
+Take notice that, under \[*section number and Act*\], I, the Solicitor-General/prosecutor\*, apply for leave to appeal against the decision described above on the grounds set out below, and I give answers as follows to the following questions:
+
+|  |
+| --- |
+| \*Select one. |
+
+|  |  |
+| --- | --- |
+| 1 | - (a) If leave to appeal is granted, what would the grounds of your appeal be?<br>- (b) On what statutory provisions or cases would you rely? |
+| 2 | Why should the court give you leave to appeal? |
+| 3 | If the trial has not yet been held, when is the trial likely to be? |
+| 4 | Attach the decision against which you wish to appeal (if available). |
+| 5 | If this application is out of time, what are your reasons for saying that the court should nevertheless extend the time and consider your application? |
+| 6 | - (a) If your application for leave is for a first appeal, why should the court give you leave to appeal?<br>- (b) If your application for leave is for a second appeal (that is, it is an appeal from a determination of a first appeal by the High Court), the court may grant leave only if satisfied that the appeal involves a matter of general or public importance or that a miscarriage of justice may have occurred, or may occur unless the appeal is heard. Why should the court give you leave to appeal? |
+| 7 | - (a) If leave to appeal is granted, what would the grounds of your appeal be?<br>- (b) On what statutory provisions or cases would you rely? |
+| 8 | - (a) If your proposed appeal relates to the admissibility of evidence proposed to be called at the trial, outline (on a separate sheet, if necessary) the disputed evidence in question and its relevance to the trial.<br>- (b) If your proposed appeal challenges the exercise of a judicial discretion, explain (on a separate sheet, if necessary) why the challenge meets the criteria for reversing the exercise of a discretion.<br>- (c) If your proposed appeal challenges a factual finding in the decision against which you wish to appeal, outline (on a separate sheet, if necessary) the evidence on which you rely for your challenge. |
+| 9 | - (a) If your proposed appeal is on a question of law, what question or questions of law would you like the Court of Appeal to determine?<br>- (b) What should the answer to the question or questions of law be? \[*In addition, briefly set out the grounds for that answer or answers*.\]<br>- (c) What else would you like the Court of Appeal to do in addition to answering the question or questions of law? |
+
+Dated this \[*date*\] day of \[*month*\] \[*year*\]
+
+Signature of Solicitor-General/prosecutor\*:
+
+The address for service is: \[*address*\]
+
+|  |
+| --- |
+| \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 3: replaced, on 1 July 2013, by [rule 43](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186471) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+
+</details>
+
+<a id="DLM5456731"></a>
+
+### 4 Notice of appeal by Solicitor-General or prosecutor
+
+[r 6(2)](#DLM95775)
+
+[Part 6](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360366), Criminal Procedure Act 2011
+
+In the Court of Appeal of New Zealand
+
+\[R *or* Police *or* prosecutor\] v \[*Name*\]
+
+Name and full address of respondent:
+
+Decision being appealed:
+
+Date of decision:
+
+Court in which the decision was made (include place):
+
+###### To the Registrar of the Court of Appeal
+
+Take notice that, under \[*section number and Act*\], I, the Solicitor-General/prosecutor\*, appeal against the decision described above on the grounds set out below, and I give answers as follows to the following questions:
+
+- (1) What are the grounds of your appeal?
+- (2) Attach the decision against which you wish to appeal (if available).
+- (3) If this appeal is out of time, what are your reasons for saying that the court should nevertheless extend the time and consider your appeal?
+
+|  |
+| --- |
+| \*Select one. |
+
+Dated this \[*date*\] day of \[*month*\] \[*year*\]
+
+Signature of Solicitor-General/prosecutor\*:
+
+The address for service is: \[*address*\]
+
+|  |
+| --- |
+| \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 4: replaced, on 1 July 2013, by [rule 43](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186471) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+
+</details>
+
+<a id="DLM5456732"></a>
+
+### 5 Notice of appeal by person convicted
+
+[r 6(3)](#DLM95775)
+
+[Part 6](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360366), Criminal Procedure Act 2011
+
+In the Court of Appeal of New Zealand
+
+\[*Name*\] v \[R *or* Police *or* prosecutor\]
+
+Name of appellant:
+
+Offence(s) of which convicted:
+
+Court in which conviction entered: District Court at \[*place*\] *or* High Court at \[*place*\]
+
+Date of conviction:
+
+Date when sentence passed:
+
+Court in which sentence passed: District Court at \[*place*\] *or* High Court at \[*place*\]
+
+Sentence:
+
+###### To the Registrar of the Court of Appeal
+
+I, \[*name*\], the appellant, give you notice that I wish to appeal to the Court of Appeal against—
+
+\[*Specify whichever applies*—
+
+- *my conviction*
+- *my sentence*
+- *my conviction and sentence*
+- *the finding of criminal contempt*
+- *the finding of criminal contempt and sentence.*\]
+
+on the grounds set out below, and I give answers as follows to the following questions:
+
+|  |  |  |
+| --- | --- | --- |
+| 1 | - (a) Is any lawyer now acting for you?<br>- (b) If so, give his or her name and address and electronic address, if any (such as an email address, or a fax address, or both):<br>- (c) Have you applied, or do you intend to apply, to the Legal Services Agency for a grant of legal aid? |  |
+| 2 | If you are currently in a prison, which one? |  |
+| 3 | If you do not currently have a lawyer, what is your current postal address and electronic address, if any (such as an email address, or a fax address, or both)? |  |
+| 4 | - (a) If you are in custody and are granted an oral hearing, do you wish to apply for leave to be present?<br>- (b) If so, what are your reasons for seeking leave to be present? (If you wish to have bail, you must apply separately in writing setting out the reasons and grounds for your application.) |  |
+|  | 5 | You have 20 working days from the date on which you were sentenced in which to file your notice of appeal with the Court of Appeal. The court may extend this time. If your appeal is out of time, what are your reasons for saying that the court should nevertheless extend the time and consider your appeal? |
+|  | 6 | What are the grounds of your appeal? |
+| 7 | - (a) Do you wish to apply for leave to call any witnesses on your appeal?<br>- (b) If so, then state—<br>- (i) the name and address of the witness(es):<br>- (ii) whether the witness(es) gave evidence at the trial:<br>- (iii) if not, the reason why the witness(es) did not give evidence:<br>- (iv) on what matters you wish the witness(es) to give evidence:<br>- (v) briefly, what evidence you think the witness(es) can give. |  |
+| 8 | Include in this notice of appeal anything that is relevant to the decision about whether your appeal should be considered at an oral hearing or be dealt with on the papers, such as—<br>- (a) whether you have been assisted by a lawyer in preparing your appeal:<br>- (b) (if relevant) whether you have been provided with copies of the relevant trial documentation:<br>- (c) the gravity of the offence:<br>- (d) the nature and complexity of the issues raised by your appeal:<br>- (e) whether any evidence should be called:<br>- (f) any relevant cultural or personal factors. |  |
+
+Dated this \[*date*\] day of \[*month*\] \[*year*\]
+
+Signature of appellant:
+
+###### Note
+
+Your appeal will be considered at an oral hearing (that is, a hearing at which oral submissions may be made) unless the court or a Judge determines that the appeal can be fairly dealt with on the papers and either has no realistic prospect of success or clearly should be allowed. In that case, the appeal will be dealt with at a hearing on the papers. This is a hearing at which the court makes its decision solely on the basis of the written material before it.
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 5: replaced, on 1 July 2013, by [rule 43](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186471) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+
+</details>
+
+<a id="DLM5456733"></a>
+
+### 6 Notice of appeal relating to bail
+
+[r 6(4)](#DLM95775)
+
+[Section 47](../../../act/public/2000/38-bail-act-2000.md#DLM68983) or [52](../../../act/public/2000/38-bail-act-2000.md#DLM68993), Bail Act 2000
+
+In the Court of Appeal of New Zealand
+
+\[*Name*\] v \[R *or* Police *or* prosecutor\]
 
 Name of appellant:
 
@@ -1490,133 +1704,47 @@ Decision being appealed:
 
 \[*Describe the decision against which you are appealing. You may appeal against a decision of a High Court Judge to*—
 
-- *refuse bail ([section 66](../../../act/public/2000/38-bail-act-2000.md#DLM69622)); or*
-- *impose or substitute or revoke or vary any condition of bail ([section 66](../../../act/public/2000/38-bail-act-2000.md#DLM69622)); or*
-- *refuse to impose any condition of bail or any particular condition of bail ([section 66](../../../act/public/2000/38-bail-act-2000.md#DLM69622)); or*
-- *refuse to vary or revoke any condition of bail ([section 66](../../../act/public/2000/38-bail-act-2000.md#DLM69622)); or*
-- *direct that the non-performance of a bail condition be entered into the Crown Book or other Register referred to in [section 63(3)](../../../act/public/2000/38-bail-act-2000.md#DLM69610) of the Bail Act 2000 ([section 68](../../../act/public/2000/38-bail-act-2000.md#DLM69625))*.\]
+- *refuse bail ([section 47](../../../act/public/2000/38-bail-act-2000.md#DLM68983)); or*
+- *impose or substitute or revoke or vary any condition of bail ([section 47](../../../act/public/2000/38-bail-act-2000.md#DLM68983)); or*
+- *refuse to impose any condition of bail or any particular condition of bail ([section 47](../../../act/public/2000/38-bail-act-2000.md#DLM68983)); or*
+- *refuse to vary or revoke any condition of bail ([section 47](../../../act/public/2000/38-bail-act-2000.md#DLM68983)); or*
+- *direct that the non-performance of a bail condition be entered into the court record referred to in [section 39(3)](../../../act/public/2000/38-bail-act-2000.md#DLM68964) of the Bail Act 2000 ([section 52](../../../act/public/2000/38-bail-act-2000.md#DLM68993))*.\]
 
 Date of decision:
 
 ###### To the Registrar of the Court of Appeal
 
-|  |  |  |
-| --- | --- | --- |
-| I, the above-named appellant, give you notice under [section 66](../../../act/public/2000/38-bail-act-2000.md#DLM69622) (*or* [section 68](../../../act/public/2000/38-bail-act-2000.md#DLM69625)) of the Bail Act 2000 that I wish to appeal to the Court of Appeal against the bail decision described above on the grounds set out below, and I give answers as follows to the following questions: |  |  |
-| 1 | (a) | Is any lawyer now acting for you? |
-|  | (b) | If so, give his or her name and address and fax number: |
-| 2 |  | If you are currently in a prison, which one? |
-| 3 |  | If you do not currently have a lawyer, what is your current postal address and fax number (if any)? |
-| 4 | (a) | If you are in custody, do you wish the Court of Appeal to grant you leave to be present at the hearing of your appeal? |
-|  | (b) | If so, what are your reasons for seeking leave to be present? |
-| 5 |  | If your appeal or application is out of time, what are your reasons for saying that the court should nevertheless consider your appeal? |
-| 6 |  | What are the grounds of your appeal? |
+I, \[*name*\], the appellant, give you notice that I wish to appeal to the Court of Appeal against the bail decision described above on the grounds set out below, and I give answers as follows to the following questions:
 
-**Dated** this \[*date*\] day of \[*month*\] \[*year*\].
+|  |  |
+| --- | --- |
+| 1 | - (a) Is any lawyer now acting for you?<br>- (b) If so, give his or her name and address, and electronic address, if any (such as an email address, or a fax address, or both): |
+| 2 | If you are currently in a prison, which one? |
+| 3 | If you do not currently have a lawyer, what is your current postal address and electronic address, if any (such as an email address, or a fax address, or both)? |
+| 4 | - (a) If you are in custody, do you wish the Court of Appeal to grant you leave to be present at the hearing of your appeal?<br>- (b) If so, what are your reasons for seeking leave to be present? |
+| 5 | What are the grounds of your appeal? |
 
-\_\_\_\_ <br>Signature of appellant
+Dated this \[*date*\] day of \[*month*\] \[*year*\]
+
+Signature of appellant:
 
 <details><summary>Amendment history</summary>
 
-- Schedule form 4: amended, on 1 June 2005, pursuant to [section 235(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM297177) of the Corrections Act 2004 (2004 No 50).
+- Schedule form 6: replaced, on 1 July 2013, by [rule 43](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186471) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
 
 </details>
 
-<a id="DLM96265"></a>
+<a id="DLM5456734"></a>
 
-### 5 Notice of appeal (summary proceedings appeal)
+### 7 Notice of appeal by offender relating to extended supervision order
 
-[r 6(5)](#DLM95775)
-
-[Section 144(1)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313122), Summary Proceedings Act 1957
-
-Name of appellant:
-
-Determination of the High Court being appealed:
-
-Date of determination of the High Court:
-
-Date on which the High Court granted leave to appeal:
-
-Question or questions of law in respect of which leave has been granted:
-
-###### To the Registrar of the Court of Appeal
-
-I, the above-named appellant, give you notice that I wish to appeal to the Court of Appeal against the determination of the High Court described above on the grounds set out below, and I give answers as follows to the following questions:
-
-|  |  |  |
-| --- | --- | --- |
-| 1 | (a) | Is any lawyer now acting for you? |
-|  | (b) | If so, give his or her name and address and fax number: |
-|  | (c) | Have you applied, or do you intend to apply, to the Legal Services Agency for a grant of legal aid? |
-| 2 |  | If you are currently in a prison, which one? |
-| 3 |  | If you do not currently have a lawyer, what is your current postal address and fax number (if any)? |
-| 4 | (a) | If you are in custody, do you wish to apply for leave to be present? |
-|  | (b) | If so, what are your reasons for seeking leave to be present? \[*If you wish to have bail, you must apply separately in writing setting out the reasons and grounds for your application*.\] |
-| 5 |  | What should the answer to the question or questions of law be? \[*In addition, briefly set out the grounds for that answer or those answers*.\] |
-| 6 |  | What else do you wish the Court of Appeal to do in addition to answering the question or questions of law? |
-| **Dated** this \[*date*\] day of \[*month*\] \[*year*\]. |  |  |
-|  |  |  |
-
-\_\_\_\_ <br>Signature of appellant
-
-<details><summary>Amendment history</summary>
-
-- Schedule form 5: amended, on 1 June 2005, pursuant to [section 235(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM297177) of the Corrections Act 2004 (2004 No 50).
-
-</details>
-
-<a id="DLM96266"></a>
-
-### 6 Notice of application for special leave to appeal (summary proceedings appeal)
-
-[r 6(6)](#DLM95775)
-
-<details><summary>Amendment history</summary>
-
-- Schedule form 6: revoked, on 17 April 2008, by [rule 16(2)](../2008/73-court-of-appeal-criminal-amendment-rules-2008.md#DLM1212438) of the Court of Appeal (Criminal) Amendment Rules 2008 (SR 2008/73).
-
-</details>
-
-<a id="DLM96267"></a>
-
-### 7 Notice of abandonment of appeal
-
-[r 35](#DLM96241)
-
-|  |
-| --- |
-| *In the Court of Appeal of New Zealand* |
-| *R v* |
-
-###### To the Registrar of the Court of Appeal
-
-I, \[*full name*\], having sent to the Court of Appeal a notice of appeal *or* application for leave to appeal against \[*set out the determination of the High Court against which you are appealing*\], now give you notice that—
-
-- (1) I do not intend further to prosecute my appeal or application; and
-- (2) as from the date of this notice, I abandon all further proceedings concerning that appeal or application.
-
-**Dated** this \[*date*\] day of \[*month*\] \[*year*\].
-
-\_\_\_\_ <br>Signature
-
-\*Witness to signature of \[*full name*\]—
-
-Signature of witness:  \_\_\_\_
-
-Address:  \_\_\_\_
-
-Description:  \_\_\_\_
-
-\[\* Signature of the appellant or applicant must be witnessed only if the appellant or applicant signs the notice in person.\]
-
-<a id="DLM96268"></a>
-
-### 8 Notice of appeal by offender relating to extended supervision order
-
-[r 6(7)](#DLM95775)
+[r 6(7)(b)](#DLM95775)
 
 [Section 107R](../../../act/public/2002/10-parole-act-2002.md#DLM139657), Parole Act 2002
+
+In the Court of Appeal of New Zealand
+
+\[*Name*\] v \[R *or* Police *or* prosecutor\]
 
 Name of appellant:
 
@@ -1626,52 +1754,124 @@ Decision being appealed:
 
 - *making an extended supervision order ([section 107I](../../../act/public/2002/10-parole-act-2002.md#DLM139630) of the Parole Act 2002); or*
 - *declining to cancel an extended supervision order ([section 107M](../../../act/public/2002/10-parole-act-2002.md#DLM139644) of the Parole Act 2002); or*
-- *ordering for a specified period that you not be permitted to apply for the cancellation of the extended supervision order to which you are subject (section 10M(6) of the Parole Act 2002); or*
+- *ordering for a specified period that you not be permitted to apply for the cancellation of the extended supervision order to which you are subject ([section 107M(6)](../../../act/public/2002/10-parole-act-2002.md#DLM139644) of the Parole Act 2002); or*
 - *extending a short extended supervision order ([section 107N](../../../act/public/2002/10-parole-act-2002.md#DLM139646) of the Parole Act 2002).*\]
 
 Date of decision:
 
 ###### To the Registrar of the Court of Appeal
 
-|  |  |  |  |
-| --- | --- | --- | --- |
-| I, the above-named appellant, give you notice under [section 107R](../../../act/public/2002/10-parole-act-2002.md#DLM139657) of the Parole Act 2002 that I wish to appeal to the Court of Appeal against the decision described above on the grounds set out below, and I give answers as follows to the following questions: |  |  |  |
-| 1 | (a) | Is any lawyer now acting for you? |  |
-|  | (b) | If so, give his or her name and address and fax number: |  |
-|  | (c) | Have you applied, or do you intend to apply, to the Legal Services Agency for a grant of legal aid? |  |
-| 2 |  | If you are currently in a prison, which one? |  |
-| 3 |  | If you do not currently have a lawyer, what is your current postal address and fax number (if any)? |  |
-| 4 | (a) | If you are in custody and are granted an oral hearing, do you wish to apply for leave to be present? |  |
-|  | (b) | If so, what are your reasons for seeking leave to be present? |  |
-| 5 | (a) | Do you wish to apply for leave to call any witnesses on your appeal? |  |
-|  | (b) | If so, then state— |  |
-|  |  | (i) | the name and address of the witness(es): |
-|  |  | (ii) | whether the witness(es) gave evidence at the trial: |
-|  |  | (iii) | if not, the reason why the witness(es) did not give evidence: |
-|  |  | (iv) | on what matters you wish the witness(es) to give evidence: |
-|  |  | (v) | briefly, what evidence you think the witness(es) can give. |
-| 6 |  | You have 28 days from the date of the decision in which to file your notice of appeal with the Court of Appeal. The court may extend this time. If your appeal is out of time, what are your reasons for saying that the court should nevertheless extend the time and consider your appeal? |  |
-| 7 |  | What are the grounds of your appeal? |  |
-| 8 |  | Include in this notice of appeal anything that is relevant to the decision about whether your appeal should be considered at an oral hearing or be dealt with on the papers, such as— |  |
-|  |  | (a) | whether you have been assisted by counsel in preparing your appeal: |
-|  |  | (b) | whether you have been provided with copies of the relevant hearing documentation: |
-|  |  | (c) | the gravity of the offence: |
-|  |  | (d) | the nature and complexity of the issues raised by your appeal: |
-|  |  | (e) | whether any evidence should be called: |
-|  |  | (f) | any relevant cultural or personal factors. |
+I, \[*name*\], the appellant, give you notice that I wish to appeal to the Court of Appeal against the decision described above on the grounds set out below, and I give answers as follows to the following questions:
 
-**Dated** this \[*date*\] day of \[*month*\] \[*year*\].
+|  |  |
+| --- | --- |
+| 1 | - (a) Is any lawyer now acting for you?<br>- (b) If so, give his or her name and address and electronic address, if any (such as an email address, or a fax address, or both):<br>- (c) Have you applied, or do you intend to apply, to the Legal Services Agency for a grant of legal aid? |
+| 2 | If you are currently in a prison, which one? |
+| 3 | If you do not currently have a lawyer, what is your current postal address and electronic address if any (such as an email address, or a fax address, or both)? |
+| 4 | - (a) If you are in custody and are granted an oral hearing, do you wish to apply for leave to be present?<br>- (b) If so, what are your reasons for seeking leave to be present? |
+| 5 | - (a) Do you wish to apply for leave to call any witnesses on your appeal?<br>- (b) If so, then state—<br>- (i) the name and address of the witness(es):<br>- (ii) whether the witness(es) gave evidence at the trial:<br>- (iii) if not, the reason why the witness(es) did not give evidence:<br>- (iv) on what matters you wish the witness(es) to give evidence:<br>- (v) briefly, what evidence you think the witness(es) can give. |
+| 6 | You have 20 working days from the date of the decision that you wish to appeal in which to file your notice of appeal with the Court of Appeal. The court may extend this time. If your appeal is out of time, what are your reasons for saying that the court should nevertheless extend the time and consider your appeal? |
+| 7 | What are the grounds of your appeal? |
+| 8 | Include in this notice of appeal anything that is relevant to the decision about whether your appeal should be considered at an oral hearing or be dealt with on the papers, such as—<br>- (a) whether you have been assisted by a lawyer in preparing your appeal:<br>- (b) (if relevant) whether you have been provided with copies of the relevant trial documentation:<br>- (c) the gravity of the offence:<br>- (d) the nature and complexity of the issues raised by your appeal:<br>- (e) whether any evidence should be called:<br>- (f) any relevant cultural or personal factors. |
 
-\_\_\_\_ <br>Signature of appellant
+Dated this \[*date*\] day of \[*month*\] \[*year*\]
 
-**Note:**
+Signature of appellant:
 
-Your appeal will be considered at an oral hearing (ie, a hearing at which oral submissions may be made) *unless* the court or a Judge determines that the appeal can be fairly dealt with on the papers and either has no realistic prospect of success or clearly should be allowed. In that case, the appeal will be dealt with at a hearing on the papers. This is a hearing at which the court makes its decision solely on the basis of the written material before it.
+###### Note
+
+Your appeal will be considered at an oral hearing (that is, a hearing at which oral submissions may be made) unless the court or a Judge determines that the appeal can be fairly dealt with on the papers and either has no realistic prospect of success or clearly should be allowed. In that case, the appeal will be dealt with at a hearing on the papers. This is a hearing at which the court makes its decision solely on the basis of the written material before it.
 
 <details><summary>Amendment history</summary>
 
-- Schedule form 8: added, on 1 May 2005, by [rule 17](../2005/70-court-of-appeal-criminal-amendment-rules-2005.md#DLM320904) of the Court of Appeal (Criminal) Amendment Rules 2005 (SR 2005/70).
-- Schedule form 8: amended, on 1 June 2005, pursuant to [section 235(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM297177) of the Corrections Act 2004 (2004 No 50).
+- Schedule form 7: replaced, on 1 July 2013, by [rule 43](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186471) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+
+</details>
+
+<a id="DLM5456735"></a>
+
+### 8 Notice of application for leave to refer question of law by Solicitor-General
+
+[r 32A](#DLM5456705)
+
+[Subpart 11](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360502), Part 6, Criminal Procedure Act 2011
+
+In the Court of Appeal of New Zealand
+
+*Solicitor-General reference*
+
+Proceeding in which the question of law arose:
+
+Court in which the question of law arose (include place):
+
+If the question arose in or in relation to the trial of a person, the date on which the criminal proceeding ended:
+
+If the question arose in or in relation to a defendant's first appeal, the date of the determination of that appeal by the High Court:
+
+Question or questions proposed for the Court of Appeal: \[*Set out the questions you wish the Court of Appeal to determine.*\]
+
+###### To the Registrar of the Court of Appeal
+
+Take notice that, under \[*section number and Act*\], I, the Solicitor-General, apply for leave to refer a question of law to the Court of Appeal on the grounds set out below, and I give answers as follows to the following questions:
+
+- (1) What should the answer to the question or questions of law be? \[*In addition, briefly set out the grounds for that answer or those answers.*\]
+- (2) What else do you wish the Court of Appeal to do in addition to answering the question or questions of law?
+- (3) An application for leave to refer a question of law must be made within 60 working days of the date on which the criminal proceeding ended or of the date of the determination by the High Court (whichever is applicable). If this application is out of time, what are your reasons for saying that the court should nevertheless extend the time and consider your application?
+
+Dated this \[*date*\] day of \[*month*\] \[*year*\]
+
+Signature of Solicitor-General:
+
+The address for service is: \[*address*\]
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 8: replaced, on 1 July 2013, by [rule 43](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186471) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
+
+</details>
+
+<a id="DLM5456736"></a>
+
+### 9 Notice of abandonment of appeal
+
+[r 35](#DLM96241)
+
+[Section 337](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360539), Criminal Procedure Act 2011
+
+In the Court of Appeal of New Zealand
+
+\[*Name*\] v \[R *or* Police *or* prosecutor\]
+
+###### To the Registrar of the Court of Appeal
+
+I, \[*name*\], having sent to the Court of Appeal a notice of appeal/application for leave to appeal\* against \[*set out the determination which you are appealing or seeking leave to appeal and the court that made that determination*\], now give you notice that—
+
+- (a) I do not intend further to prosecute my appeal or application; and
+- (b) As from the date of this notice, I abandon all further proceedings concerning that appeal or application.
+
+|  |
+| --- |
+| \*Select one. |
+
+Dated this \[*date*\] day of \[*month*\] \[*year*\]
+
+Signature:
+
+\*Witness to signature of \[*name*\]
+
+Signature of witness:
+
+Address:
+
+Description:
+
+|  |
+| --- |
+| \*Signature of the appellant or applicant must be witnessed only if the appellant or applicant signs the notice in person. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 9: inserted, on 1 July 2013, by [rule 43](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186471) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
 
 </details>
 
@@ -1689,7 +1889,7 @@ At Wellington this 17th day of March 2008.
 
 Present:<br>The Right Hon Helen Clark presiding in Council
 
-Pursuant to [section 51C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908, [section 409](../../../act/public/1961/43-crimes-act-1961.md#DLM332190) of the Crimes Act 1961, and [section 73](../../../act/public/2000/38-bail-act-2000.md#DLM69642) of the Bail Act 2000, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and, as far as the rules regulate the practice and procedure of the Court of Appeal in the exercise of jurisdiction conferred by the Judicature Act 1908 and the Crimes Act 1961, with the concurrence of the Right Honourable the Chief Justice and at least 2 of the other members of the Rules Committee (of whom at least 1 was a Judge of the High Court), makes the following rules.
+Pursuant to section 51C of the Judicature Act 1908, section 409 of the Crimes Act 1961, and section 73 of the Bail Act 2000, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and, as far as the rules regulate the practice and procedure of the Court of Appeal in the exercise of jurisdiction conferred by the Judicature Act 1908 and the Crimes Act 1961, with the concurrence of the Right Honourable the Chief Justice and at least 2 of the other members of the Rules Committee (of whom at least 1 was a Judge of the High Court), makes the following rules.
 
 **Rules**
 
@@ -1713,9 +1913,9 @@ Date of notification in *Gazette*: 20 March 2008.
 
 ### 1 General
 
-This is a reprint of the Court of Appeal (Criminal) Rules 2001. The reprint incorporates all the amendments to the rules as at 1 September 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Court of Appeal (Criminal) Rules 2001. The reprint incorporates all the amendments to the rules as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -1725,7 +1925,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1754,6 +1954,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+[Court of Appeal (Criminal) Amendment Rules 2013](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186476) (SR 2013/175)
+
 [Court of Appeal (Criminal) Amendment Rules 2010](../2010/214-court-of-appeal-criminal-amendment-rules-2010.md#DLM3125908) (SR 2010/214)
 
 [Court of Appeal (Criminal) Amendment Rules 2008](../2008/73-court-of-appeal-criminal-amendment-rules-2008.md#DLM1212400) (SR 2008/73)
@@ -1761,5 +1963,3 @@ In outline, the editorial changes made in reprints under the authority of [secti
 [Court of Appeal (Criminal) Amendment Rules 2006](../2006/182-court-of-appeal-criminal-amendment-rules-2006.md#DLM395692) (SR 2006/182)
 
 [Court of Appeal (Criminal) Amendment Rules 2005](../2005/70-court-of-appeal-criminal-amendment-rules-2005.md#DLM320363) (SR 2005/70)
-
-Corrections Act 2004 (2004 No 50): [section 235(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM297177)
