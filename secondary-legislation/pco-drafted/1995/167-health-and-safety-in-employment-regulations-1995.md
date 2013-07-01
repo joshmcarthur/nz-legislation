@@ -10,9 +10,9 @@ gazetted: "1995-08-24"
 
 # Health and Safety in Employment Regulations 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/167/en/2009-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/167/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2009
+**Version as at:** 1 July 2013
 
 Catherine A Tizard, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Department of Labour.
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992, Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, on the recommendation of the Minister of Labour, hereby makes the following regulations.
 
@@ -1442,11 +1442,12 @@ it will give adequate protection from the harm against which it is intended to p
 
 (1) The provisions to which this regulation applies are [regulations 4(1)](#DLM202725), [5(1)](#DLM202726), [6](#DLM202727), [8](#DLM202729), [9](#DLM202730), [11(1)](#DLM202736), 11(3), [13(1)](#DLM202741), [14(2)](#DLM202742), [15(2)](#DLM202744), [16 to 18](#DLM202746), [20](#DLM202750), [21(2)](#DLM202753), [22(2)](#DLM202756), [24(1)](#DLM202762), 24(3), [25](#DLM202763), [26(2)](#DLM202765), [48(1)](#DLM203100), [49](#DLM203101), [52(1)](#DLM203110), [53(1)](#DLM203111), [54(1)](#DLM203114), [55](#DLM203115), [56](#DLM203116), [57(2)](#DLM203117), [58](#DLM203119), [59(1)](#DLM203121), [60(2)](#DLM203122), [63(2)](#DLM203132), [64](#DLM203133), and [66 to 69](#DLM203137).
 
-(2) The provisions referred to in subclause (1) are hereby declared to be provisions to which [section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Act (which provides that every person who fails to comply with a provision to which that section is declared to apply commits an offence, and is liable on summary conviction to a fine) applies.
+(2) The provisions referred to in subclause (1) are hereby declared to be provisions to which [section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Act (which provides that every person who fails to comply with a provision to which that section is declared to apply commits an offence, and is liable on conviction to a fine) applies.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 70(1): amended, on 16 October 2003, by [regulation 8](../2003/257-health-and-safety-in-employment-amendment-regulations-2003.md#DLM212577) of the Health and Safety in Employment Amendment Regulations 2003 (SR 2003/257).
+- Regulation 70(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1514,7 +1515,7 @@ Date of notification in *Gazette*: 24 August 1995.
 
 ### 1 General
 
-This is a reprint of the Health and Safety in Employment Regulations 1995. The reprint incorporates all the amendments to the regulations as at 1 April 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Health and Safety in Employment Regulations 1995. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1554,6 +1555,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Health and Safety in Employment Amendment Regulations 2008](../2008/376-health-and-safety-in-employment-amendment-regulations-2008.md#DLM1658400) (SR 2008/376)
 
