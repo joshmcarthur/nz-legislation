@@ -10,9 +10,9 @@ gazetted: "1998-05-14"
 
 # Education (Early Childhood Centres) Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/85-education-early-childhood-centres-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/85-education-early-childhood-centres-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/85-education-early-childhood-centres-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/85/en/2008-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/85-education-early-childhood-centres-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/85-education-early-childhood-centres-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/85-education-early-childhood-centres-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/85/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2008
+**Version as at:** 1 July 2013
 
 Thomas Eichelbaum, Administrator of the Government
 
@@ -875,7 +875,13 @@ Every person who—
 - (c) without reasonable excuse obstructs, hinders, resists, or deceives any person exercising a power of entry under [section 318](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act; or
 - (d) without reasonable excuse acts in contravention of, or fails or refuses to comply with, any provision of these regulations—
 
-commits an offence against these regulations and is liable on summary conviction to a fine not exceeding $500 and, if the offence is a continuing one, to a further fine not exceeding $40 for every day or part of a day on which the offence has continued.
+commits an offence against these regulations and is liable on conviction to a fine not exceeding $500 and, if the offence is a continuing one, to a further fine not exceeding $40 for every day or part of a day on which the offence has continued.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 41: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM248104"></a>
 
@@ -1040,7 +1046,7 @@ Date of notification in *Gazette*: 14 May 1998.
 
 ### 1 General
 
-This is a reprint of the Education (Early Childhood Centres) Regulations 1998. The reprint incorporates all the amendments to the regulations as at 1 December 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Education (Early Childhood Centres) Regulations 1998. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1080,6 +1086,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Education (Early Childhood Centres) Amendment Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/365-education-early-childhood-centres-amendment-regulations-2007.md) (SR 2007/365)
 
