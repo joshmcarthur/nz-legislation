@@ -9,9 +9,9 @@ assent: "1992-10-27"
 
 # Mines Rescue Trust Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/97-mines-rescue-trust-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/97-mines-rescue-trust-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/97-mines-rescue-trust-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/97/en/1992-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/97-mines-rescue-trust-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/97-mines-rescue-trust-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/97-mines-rescue-trust-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/97/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 1992
+**Version as at:** 1 July 2013
 
 **Assent:** 27 October 1992
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Department of Labour.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 An Act to provide for—
 
@@ -217,7 +217,7 @@ and, subject to subsections (2) and (3), the person authorised may enter, inspec
 - (d) knowingly omit from the answer to any question asked under [section 8](#DLM280609) any material matter; or
 - (e) subject to subsection (4) of section 8, fail without reasonable cause to comply with a requirement under that section.
 
-(2) Every person who fails to comply with any provision of subsection (1) commits an offence, and is liable on summary conviction to a fine not exceeding $2,000.
+(2) Every person who fails to comply with any provision of subsection (1) commits an offence, and is liable on conviction to a fine not exceeding $2,000.
 
 (3) Where—
 
@@ -231,6 +231,12 @@ and, subject to subsections (2) and (3), the person authorised may enter, inspec
   the other person shall be deemed to have failed to have complied with the provision too.
 
 (4) Subsection (3) shall have effect notwithstanding that the employee or agent concerned may not have been charged with or convicted of any offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 9(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM280611"></a>
 
@@ -250,7 +256,7 @@ Subject to [section 11(1)](#DLM280612), every amount that immediately before the
 
 ### 1 General
 
-This is a reprint of the Mines Rescue Trust Act 1992. The reprint incorporates all the amendments to the Act as at 28 October 1992, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Mines Rescue Trust Act 1992. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -290,3 +296,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
