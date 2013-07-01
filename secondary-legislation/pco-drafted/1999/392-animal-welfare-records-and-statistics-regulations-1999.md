@@ -10,9 +10,9 @@ gazetted: "1999-11-11"
 
 # Animal Welfare (Records and Statistics) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/392-animal-welfare-records-and-statistics-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/392-animal-welfare-records-and-statistics-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/392-animal-welfare-records-and-statistics-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/392/en/2009-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/392-animal-welfare-records-and-statistics-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/392-animal-welfare-records-and-statistics-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/392-animal-welfare-records-and-statistics-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/392/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 September 2009
+**Version as at:** 1 July 2013
 
 Michael Hardie Boys, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry of Agriculture and Forestry.
+These regulations are administered by the Ministry for Primary Industries.
 
 Pursuant to [section 183](../../../act/public/1999/142-animal-welfare-act-1999.md#DLM51943) of the Animal Welfare Act 1999, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -181,10 +181,16 @@ be sent to the Director-General or the Inspector, as the case may be, at such ad
 - (e) without reasonable excuse, fails to comply with a notice given to that person under [regulation 6(1)](#DLM1075):
 - (f) forwards, in response to a notice given to that person under [regulation 6(1)](#DLM1075), a copy, or details, that to that person’s knowledge is or are false or misleading in any material particular.
 
-(2) Every person who commits an offence against these regulations is liable on summary conviction to a fine not exceeding—
+(2) Every person who commits an offence against these regulations is liable on conviction to a fine not exceeding—
 
 - (a) in the case of an individual, $5,000; or
 - (b) in the case of a body corporate, $25,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1077"></a>
 
@@ -220,9 +226,9 @@ Date of notification in *Gazette*: 11 November 1999.
 
 ### 1 General
 
-This is a reprint of the Animal Welfare (Records and Statistics) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 10 September 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Animal Welfare (Records and Statistics) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -260,6 +266,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Animal Welfare (Records and Statistics) Amendment Regulations 2009](../2009/214-animal-welfare-records-and-statistics-amendment-regulations-2009.md#DLM2253110) (SR 2009/214)
 
