@@ -9,9 +9,9 @@ assent: "1998-06-23"
 
 # Rating Valuations Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/69-rating-valuations-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/69-rating-valuations-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/69-rating-valuations-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/69/en/2013-05-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/69-rating-valuations-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/69-rating-valuations-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/69-rating-valuations-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/69/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 May 2013
+**Version as at:** 1 July 2013
 
 **Assent:** 23 June 1998
 
@@ -1031,12 +1031,18 @@ where—
 - (a) in any way obstructs or hinders any other person in the exercise of his or her functions under this section; or
 - (b) refuses or fails to answer any question or to supply any requested information in his or her possession.
 
-(8) A person who commits an offence under subsection (7) is liable on summary conviction to—
+(8) A person who commits an offence under subsection (7) is liable on conviction to—
 
 - (a) a fine not exceeding $5,000, in the case of an individual:
 - (b) a fine not exceeding $10,000, in the case of a body corporate.
 
 1951 No 19 s 7
+
+<details><summary>Amendment history</summary>
+
+- Section 45(8): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM427703"></a>
 
@@ -1610,7 +1616,7 @@ This Act is the Local Government (Rating) Act 2002.
 
 ### 1 General
 
-This is a reprint of the Rating Valuations Act 1998. The reprint incorporates all the amendments to the Act as at 24 May 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Rating Valuations Act 1998. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1652,6 +1658,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Crown Minerals Amendment Act 2013 (2013 No 14): [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
 
