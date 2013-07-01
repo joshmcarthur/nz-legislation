@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Anti-Personnel Mines Prohibition Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/111-anti-personnel-mines-prohibition-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/111-anti-personnel-mines-prohibition-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/111-anti-personnel-mines-prohibition-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/111/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/111-anti-personnel-mines-prohibition-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/111-anti-personnel-mines-prohibition-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/111-anti-personnel-mines-prohibition-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/111/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 8 December 1998
 
@@ -148,7 +148,7 @@ This Act binds the Crown.
 
 (2) Every person who engages in conduct prohibited by subsection (1) commits an offence.
 
-(3) Every person who commits an offence against subsection (2) is liable on conviction on indictment to imprisonment for a term not exceeding 7 years or a fine not exceeding $500,000.
+(3) Every person who commits an offence against subsection (2) is liable on conviction to imprisonment for a term not exceeding 7 years or a fine not exceeding $500,000.
 
 (4) Nothing in this section limits—
 
@@ -157,6 +157,12 @@ This Act binds the Crown.
 - (c) the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221).
 
 Anti-Personnel Mines Convention Implementation Act 1997 ch 33 s 6(1) (Canada)
+
+<details><summary>Amendment history</summary>
+
+- Section 7(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM17845"></a>
 
@@ -244,9 +250,15 @@ Anti-Personnel Mines Convention Implementation Act 1997 ch 33 s 10 (Canada)
 
 (3) Every person who, without reasonable excuse, refuses or fails to comply with subsection (1) commits an offence.
 
-(4) Every person who commits an offence against subsection (3) is liable on summary conviction to imprisonment for a term not exceeding 1 year or a fine not exceeding $100,000.
+(4) Every person who commits an offence against subsection (3) is liable on conviction to imprisonment for a term not exceeding 1 year or a fine not exceeding $100,000.
 
 1996 No 37 [s 13](../1996/37-chemical-weapons-prohibition-act-1996.md#DLM386891)
+
+<details><summary>Amendment history</summary>
+
+- Section 13(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM17853"></a>
 
@@ -276,7 +288,13 @@ Anti-Personnel Mines Convention Implementation Act 1997 ch 33 s 10 (Canada)
 
 (1) Every person commits an offence who, without reasonable excuse, fails to comply with a notice under [section 14](#DLM17853) to the extent that the person is capable of complying with it.
 
-(2) Every person who commits an offence against subsection (1) is liable on summary conviction to imprisonment for a term not exceeding 1 year or a fine not exceeding $100,000.
+(2) Every person who commits an offence against subsection (1) is liable on conviction to imprisonment for a term not exceeding 1 year or a fine not exceeding $100,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 15(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM17855"></a>
 
@@ -284,9 +302,15 @@ Anti-Personnel Mines Convention Implementation Act 1997 ch 33 s 10 (Canada)
 
 (1) Every person commits an offence who, in any document prepared under this Part, makes a statement or omits any matter knowing that, or being reckless as to whether, the statement or omission makes the document false or misleading in a material particular.
 
-(2) Every person who commits an offence against subsection (1) is liable on summary conviction to imprisonment for a term not exceeding 1 year or a fine not exceeding $100,000.
+(2) Every person who commits an offence against subsection (1) is liable on conviction to imprisonment for a term not exceeding 1 year or a fine not exceeding $100,000.
 
 1996 No 37 [s 15](../1996/37-chemical-weapons-prohibition-act-1996.md#DLM386893)
+
+<details><summary>Amendment history</summary>
+
+- Section 16(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM17856"></a>
 
@@ -340,9 +364,15 @@ A member of a fact-finding mission has the right, and every person must permit a
 
 (3) Every person commits an offence who wilfully fails to comply with a direction given by the Minister under this section.
 
-(4) Every person who commits an offence against subsection (3) is liable on summary conviction to a fine not exceeding $100,000.
+(4) Every person who commits an offence against subsection (3) is liable on conviction to a fine not exceeding $100,000.
 
 1996 No 37 [s 20](../1996/37-chemical-weapons-prohibition-act-1996.md#DLM388301)
+
+<details><summary>Amendment history</summary>
+
+- Section 20(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### New Zealand assistance with fact-finding missions
 
@@ -417,9 +447,15 @@ The Minister may issue a certificate identifying any member of a fact-finding mi
 
 (2) Nothing in subsection (1) applies to a refusal to give consent to entry by a member of a fact-finding mission who is not acting pursuant to a search warrant (whether issued under [section 22](#DLM17867) or otherwise).
 
-(3) Every person who commits an offence against subsection (1) is liable on summary conviction to imprisonment for a term not exceeding 6 months or a fine not exceeding $20,000.
+(3) Every person who commits an offence against subsection (1) is liable on conviction to imprisonment for a term not exceeding 6 months or a fine not exceeding $20,000.
 
 1996 No 37 [s 26](../1996/37-chemical-weapons-prohibition-act-1996.md#DLM388310)
+
+<details><summary>Amendment history</summary>
+
+- Section 24(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM17871"></a>
 
@@ -446,7 +482,7 @@ The Minister may issue a certificate identifying any member of a fact-finding mi
 (1) The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
 - (a) providing for any matter that is necessary or desirable for the purpose of implementing the Convention:
-- (b) prescribing offences in respect of the contravention of or non-compliance with any provision of any regulations made under this section, and prescribing fines, not exceeding $5,000, that may, on summary conviction, be imposed in respect of any such offence:
+- (b) prescribing offences in respect of the contravention of or non-compliance with any provision of any regulations made under this section, and prescribing fines, not exceeding $5,000, that may, on conviction, be imposed in respect of any such offence:
 - (c) providing for such other matters as are contemplated by or necessary for giving full effect to this Act and for its due administration.
 
 (2) The Governor-General may from time to time, by Order in Council,—
@@ -457,6 +493,12 @@ The Minister may issue a certificate identifying any member of a fact-finding mi
 (3) Any order made under subsection (2) is a regulation for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
 
 1996 No 37 [s 29](../1996/37-chemical-weapons-prohibition-act-1996.md#DLM388314)
+
+<details><summary>Amendment history</summary>
+
+- Section 26(1)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Application to Tokelau
 
@@ -791,88 +833,11 @@ The Secretary-General of the United Nations is hereby designated as the Deposita
 
 The original of this Convention, of which the Arabic, Chinese, English, French, Russian and Spanish texts are equally authentic, shall be deposited with the Secretary-General of the United Nations.
 
-**Search and Surveillance Act 2012**
-
-2012-04-05
-
-see section 2
-
-<a id="DLM4849914"></a>
-
-#### 1 Title
-
-This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
-
-<a id="DLM4849915"></a>
-
-#### 2 Commencement
-
-(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
-
-(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
-
-(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
-
-(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
-
-<details><summary>Amendment history</summary>
-
-- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
-
-</details>
-
-<a id="DLM4849918"></a>
-
-## Part 1 General provisions
-
-<a id="DLM4849919"></a>
-
-#### 5 Purpose
-
-The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
-
-- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
-- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
-- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
-
-<a id="DLM4849920"></a>
-
-## Part 5 Amendments, repeals, and miscellaneous provisions
-
-<a id="DLM4849921"></a>
-
-### Subpart 4 Regulation-making powers, transitional provisions, and review provision
-
-### Transitional provisions
-
-<a id="DLM4849923"></a>
-
-#### 351 Transitional provision relating to provisions brought into force under section 2
-
-(1) Despite any amendment in Part 5 of this Act,—
-
-- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
-
-(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
-
-(3) In this section,—
-
-**authorising Act** means an Act amended by Part 5
-
-**continuing warrant** means a warrant or other authority issued under an authorising Act—
-
-- (a) before the relevant commencement; or
-- (b) on or after that date on an application made before that date
-
-**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
-
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Anti-Personnel Mines Prohibition Act 1998. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Anti-Personnel Mines Prohibition Act 1998. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -912,6 +877,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 311](../2012/24-search-and-surveillance-act-2012.md#DLM2137095)
 
