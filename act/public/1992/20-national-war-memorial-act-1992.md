@@ -9,9 +9,9 @@ assent: "1992-04-08"
 
 # National War Memorial Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/20-national-war-memorial-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/20-national-war-memorial-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/20-national-war-memorial-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/20/en/2000-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/20-national-war-memorial-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/20-national-war-memorial-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/20-national-war-memorial-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/20/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2000
+**Version as at:** 1 July 2013
 
 **Assent:** 8 April 1992
 
@@ -222,11 +222,12 @@ Subject to this Act, and to any directions given by the Minister, the National W
 - (a) carry on business, or conduct any activities in relation to any name listed in paragraph (a) or paragraph (b) of subsection (1); or
 - (b) carry on business, or conduct any activities in relation to any name knowing that that name so resembles any name listed in paragraph (a) or paragraph (b) of subsection (1) as to be likely to mislead any person.
 
-(3) Every person who contravenes subsection (2) commits an offence, and is liable on summary conviction to a fine not exceeding $1,000, and, in the case of a continuing offence, to a further fine not exceeding $100 for every day or part of a day during which the offence continues.
+(3) Every person who contravenes subsection (2) commits an offence, and is liable on conviction to a fine not exceeding $1,000, and, in the case of a continuing offence, to a further fine not exceeding $100 for every day or part of a day during which the offence continues.
 
 <details><summary>Amendment history</summary>
 
 - Section 15(2): amended, on 1 October 2000, by [section 12](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67196) of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
+- Section 15(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -259,7 +260,7 @@ Every reference to the Board of Trustees of the National Art Gallery and the Dom
 
 ### 1 General
 
-This is a reprint of the National War Memorial Act 1992. The reprint incorporates all the amendments to the Act as at 1 October 2000, as specified in the list of amendments at the end of these notes.
+This is a reprint of the National War Memorial Act 1992. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -299,5 +300,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Archives, Culture, and Heritage Reform Act 2000 (2000 No 32): [section 12](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67196)
