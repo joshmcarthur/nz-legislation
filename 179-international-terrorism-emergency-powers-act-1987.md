@@ -9,9 +9,9 @@ assent: "1987-07-20"
 
 # International Terrorism (Emergency Powers) Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/179-international-terrorism-emergency-powers-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/179-international-terrorism-emergency-powers-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/179-international-terrorism-emergency-powers-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/179/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/179-international-terrorism-emergency-powers-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/179-international-terrorism-emergency-powers-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/179-international-terrorism-emergency-powers-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/179/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 July 2013
 
 **Assent:** 20 July 1987
 
@@ -430,12 +430,12 @@ no particulars of that communication which relate to that offence shall be recei
   - (i) the identity of any person involved in dealing with an emergency in respect of which authority to exercise emergency powers has been given under this Act, or any other information or material (including a photograph) which would be likely to identify any person as a person involved in dealing with any such emergency; or
   - (ii) any information or material (including a photograph) of any equipment or technique lawfully used to deal with any such emergency.
 
-(2) Every person who commits an offence against subsection (1) is liable on summary conviction,—
+(2) Every person who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $2,000:
 - (b) in the case of a body corporate, to a fine not exceeding $20,000.
 
-(3) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who acts in contravention of [section 18](#DLM124863).
+(3) Every person commits an offence and is liable on conviction to a fine not exceeding $1,000 who acts in contravention of [section 18](#DLM124863).
 
 (4) It is a defence to a charge under subsection (1)(a) if the court is satisfied that—
 
@@ -445,6 +445,8 @@ no particulars of that communication which relate to that offence shall be recei
 <details><summary>Amendment history</summary>
 
 - Section 21(1)(a)(i): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 21(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 21(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 21(4)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 21(4)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
@@ -474,7 +476,7 @@ no particulars of that communication which relate to that offence shall be recei
 
 ### 1 General
 
-This is a reprint of the International Terrorism (Emergency Powers) Act 1987. The reprint incorporates all the amendments to the Act as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the International Terrorism (Emergency Powers) Act 1987. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -514,6 +516,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Policing Act 2008 (2008 No 72): [sections 116(a)(ii), (b)](../2008/72-policing-act-2008.md#DLM1102349), [130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
