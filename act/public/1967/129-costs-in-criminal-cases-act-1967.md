@@ -9,9 +9,9 @@ assent: "1967-11-24"
 
 # Costs in Criminal Cases Act 1967
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/129-costs-in-criminal-cases-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/129-costs-in-criminal-cases-act-1967.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1967/129-costs-in-criminal-cases-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/129/en/2009-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/129-costs-in-criminal-cases-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/129-costs-in-criminal-cases-act-1967.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1967/129-costs-in-criminal-cases-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/129/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2009
+**Version as at:** 1 July 2013
 
 **Assent:** 24 November 1967
 
@@ -67,7 +67,7 @@ This Act shall bind the Crown.
 
 (2) Where on the arrest of that person any money was taken from him the court may in its discretion order the whole or any part of the money to be applied to any such payment.
 
-(3) Where the court convicts any person and the informant or prosecutor has not prepaid any fees of court, the court may order the person convicted to pay the fees of court.
+(3) Where the court convicts any person and the prosecutor has not prepaid any fees of court, the court may order the person convicted to pay the fees of court.
 
 (4) Any costs allowed under this section shall be specified in the conviction and may be recovered in the same manner as a fine.
 
@@ -77,6 +77,7 @@ This Act shall bind the Crown.
 
 <details><summary>Amendment history</summary>
 
+- Section 4(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 4(5): inserted, on 18 October 2002, by [section 20](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156489) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
 - Section 4(5): amended, on 1 October 2009, by [section 162(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218816) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 4(5): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
@@ -87,7 +88,7 @@ This Act shall bind the Crown.
 
 #### 5 Costs of successful defendant
 
-(1) Where any defendant is acquitted of an offence or where the information charging him with an offence is dismissed or withdrawn, whether upon the merits or otherwise, or where he is discharged under [section 184F](../1957/87-summary-proceedings-act-1957.md#DLM2185855) of the Summary Proceedings Act 1957 the court may, subject to any regulations made under this Act, order that he be paid such sum as it thinks just and reasonable towards the costs of his defence.
+(1) Where any defendant is acquitted of an offence or where the charge is dismissed or withdrawn, whether upon the merits or otherwise, the court may, subject to any regulations made under this Act, order that he be paid such sum as it thinks just and reasonable towards the costs of his defence.
 
 (2) Without limiting or affecting the court's discretion under subsection (1), it is hereby declared that the court, in deciding whether to grant costs and the amount of any costs granted, shall have regard to all relevant circumstances and in particular (where appropriate) to—
 
@@ -95,13 +96,13 @@ This Act shall bind the Crown.
 - (b) whether at the commencement of the proceedings the prosecution had sufficient evidence to support the conviction of the defendant in the absence of contrary evidence:
 - (c) whether the prosecution took proper steps to investigate any matter coming into its hands which suggested that the defendant might not be guilty:
 - (d) whether generally the investigation into the offence was conducted in a reasonable and proper manner:
-- (e) whether the evidence as a whole would support a finding of guilt but the information was dismissed on a technical point:
-- (f) whether the information was dismissed because the defendant established (either by the evidence of witnesses called by him or by the cross-examination of witnesses for the prosecution or otherwise) that he was not guilty:
+- (e) whether the evidence as a whole would support a finding of guilt but the charge was dismissed on a technical point:
+- (f) whether the charge was dismissed because the defendant established (either by the evidence of witnesses called by him or by the cross-examination of witnesses for the prosecution or otherwise) that he was not guilty:
 - (g) whether the behaviour of the defendant in relation to the acts or omissions on which the charge was based and to the investigation and proceedings was such that a sum should be paid towards the costs of his defence.
 
 (3) There shall be no presumption for or against the granting of costs in any case.
 
-(4) No defendant shall be granted costs under this section by reason only of the fact that he has been acquitted or discharged or that any information charging him with an offence has been dismissed or withdrawn.
+(4) No defendant shall be granted costs under this section by reason only of the fact that he has been acquitted or that any charge has been dismissed or withdrawn.
 
 (5) No defendant shall be refused costs under this section by reason only of the fact that the proceedings were properly brought and continued.
 
@@ -109,7 +110,11 @@ This Act shall bind the Crown.
 
 <details><summary>Amendment history</summary>
 
+- Section 5(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 5(1): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 5(2)(e): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 5(2)(f): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 5(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -126,7 +131,7 @@ Where any defendant is convicted but the court is of the opinion that the prosec
 (1) Subject to subsection (2), where any order is made under [section 5](#DLM385051) or [section 6](#DLM385053) the amount ordered to be paid to the defendant shall—
 
 - (a) if the prosecution was conducted by or on behalf of the Crown, be paid by the chief executive of the Ministry of Justice out of money appropriated by Parliament for the purpose and may be recovered as a debt due by the Crown:
-- (b) if the prosecution was not conducted by or on behalf of the Crown, be paid by the informant and may be recovered from him as a debt, and any such order made by a District Court shall be enforceable as if it were an order made under [Part 2](../1957/87-summary-proceedings-act-1957.md#DLM311185) of the Summary Proceedings Act 1957.
+- (b) if the prosecution was not conducted by or on behalf of the Crown, be paid by the person who commenced the proceedings and may be recovered from him as a debt, and any such order made by a District Court shall be enforceable as if it were a fine.
 
 (2) Notwithstanding the provisions of subsection (1) where a court is of the opinion that any person has acted negligently or in bad faith in bringing, continuing, or conducting a prosecution it may, in any order made under [section 5](#DLM385051), direct that the defendant's costs shall be paid by—
 
@@ -141,6 +146,7 @@ and in any such case costs shall not be paid under subsection (1) but shall be p
 
 - Section 7(1)(a): amended, on 1 October 2003, pursuant to [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 - Section 7(1)(a): amended, on 1 July 1995, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 7(1)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 7(1)(b): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 7(3): inserted, on 18 October 2002, by [section 21](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156490) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
 - Section 7(3): amended, on 1 October 2009, by [section 162(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218816) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -152,13 +158,13 @@ and in any such case costs shall not be paid under subsection (1) but shall be p
 
 #### 8 Costs on appeals
 
-(1) Where any appeal is made pursuant to any provision of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) or the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) the court which determines the appeal may, subject to any regulations made under this Act, make such order as to costs as it thinks fit.
+(1) Where any appeal is made pursuant to any provision of [Part 6](../2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Criminal Procedure Act 2011 the court which determines the appeal may, subject to any regulations made under this Act, make such order as to costs as it thinks fit.
 
 (2) No defendant or convicted defendant shall be granted costs under this section by reason only of the fact that his appeal has been successful.
 
 (3) No defendant or convicted defendant shall be refused costs under this section by reason only of the fact that the appeal was reasonably brought and continued by another party to the proceedings.
 
-(4) No District Court Judge or Justice or Community Magistrate who states a case in accordance with [Part 4](../1957/87-summary-proceedings-act-1957.md#DLM312656) of the Summary Proceedings Act 1957 and no Judge who states a case shall be liable to costs by reason of the appeal against the determination.
+(4) No Judge, Justice, or Community Magistrate is liable to costs just because an appeal is filed against a determination by that judicial officer.
 
 (5) If the court which determines an appeal is of opinion that the appeal includes any frivolous or vexatious matter, it may, if it thinks fit, irrespective of the result of the appeal, order that the whole or any part of the costs of any party to the proceedings in disputing the frivolous or vexatious matter shall be paid by the party who raised the frivolous or vexatious matter.
 
@@ -168,8 +174,8 @@ and in any such case costs shall not be paid under subsection (1) but shall be p
 
 <details><summary>Amendment history</summary>
 
-- Section 8(4): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
-- Section 8(4): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 8(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 8(4): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -177,11 +183,17 @@ and in any such case costs shall not be paid under subsection (1) but shall be p
 
 #### 9 Party giving notice of appeal and not prosecuting may be ordered to pay costs
 
-(1) In any case where notice of appeal is given under any provision of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) or the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) but the appeal is dismissed for non-prosecution or a certificate is given under [section 107](../1957/87-summary-proceedings-act-1957.md#DLM312658) of the Summary Proceedings Act 1957 that the appeal has not been prosecuted, the court to which the appeal is made may, subject to any regulations made under this Act, allow the respondent such costs as it thinks fit.
+(1) If a notice of appeal is given under [Part 6](../2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Criminal Procedure Act 2011 but the appeal is abandoned under that Part, the court appealed to may, subject to any regulations made under this Act, allow the respondent any costs that it thinks fit.
 
 (2) No costs incurred after notice has been given by the appellant abandoning the appeal shall be allowed.
 
 1957 No 87 [s 141](../1957/87-summary-proceedings-act-1957.md#DLM313115)
+
+<details><summary>Amendment history</summary>
+
+- Section 9(1): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM385062"></a>
 
@@ -189,7 +201,7 @@ and in any such case costs shall not be paid under subsection (1) but shall be p
 
 (1) Where on the determination of any appeal either party is ordered to pay costs,—
 
-- (a) the order as to costs shall, in the case of an appeal under [Part 4](../1957/87-summary-proceedings-act-1957.md#DLM312656) of the Summary Proceedings Act 1957, be included in the certificate of the decision transmitted in accordance with [section 134](../1957/87-summary-proceedings-act-1957.md#DLM312962) of that Act, and, except where the party ordered to pay costs is the Crown, or a person acting for or on behalf of the Crown, be enforceable as if it were a fine imposed by the District Court:
+- (a) the order as to costs shall, in the case of an appeal under [Part 6](../2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Criminal Procedure Act 2011, be included in the notice of the decision sent in accordance with [section 342](../2011/81-criminal-procedure-act-2011.md#DLM3360546) of that Act, and, except where the party ordered to pay costs is the Crown, or a person acting for or on behalf of the Crown, be enforceable as if it were a fine imposed by the District Court:
 - (b) the amount of the costs shall be recoverable from the Crown where the party ordered to pay costs is the Crown or a person acting for or on behalf of the Crown.
 
 (2) Despite subsection (1), if, on the determination of any appeal to which a Crown organisation convicted of an offence against the Building Act 1991, the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md), or the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) is a party, the Crown organisation is ordered to pay costs, the order as to costs is enforceable as if it were a fine imposed on the Crown organisation by the District Court.
@@ -198,6 +210,7 @@ and in any such case costs shall not be paid under subsection (1) but shall be p
 
 <details><summary>Amendment history</summary>
 
+- Section 10(1)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 10(1)(a): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 10(2): inserted, on 18 October 2002, by [section 22](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156491) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
 - Section 10(2): amended, on 1 October 2009, by [section 162(4)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218816) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -209,11 +222,12 @@ and in any such case costs shall not be paid under subsection (1) but shall be p
 
 #### 11 Order for costs made by the High Court or Court of Appeal
 
-Any order made by the High  Court or the Court of Appeal, other than on an appeal under [Part 4](../1957/87-summary-proceedings-act-1957.md#DLM312656) of the Summary Proceedings Act 1957, for the payment of costs by any person, other than the Crown, shall upon being filed in the High  Court have the effect of a judgment.
+Any order made by the High  Court or the Court of Appeal, other than on an appeal under [Part 6](../2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Criminal Procedure Act 2011, for the payment of costs by any person, other than the Crown, shall upon being filed in the High  Court have the effect of a judgment.
 
 <details><summary>Amendment history</summary>
 
 - Section 11 heading: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 11: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 11: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
@@ -290,7 +304,7 @@ This Act shall apply to proceedings commenced on or after the date of the commen
 
 ### 1 General
 
-This is a reprint of the Costs in Criminal Cases Act 1967. The reprint incorporates all the amendments to the Act as at 1 October 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Costs in Criminal Cases Act 1967. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -330,6 +344,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31): [section 162](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218816)
 
