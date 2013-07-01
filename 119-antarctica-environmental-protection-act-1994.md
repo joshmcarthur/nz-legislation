@@ -9,9 +9,9 @@ assent: "1994-12-06"
 
 # Antarctica (Environmental Protection) Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/119-antarctica-environmental-protection-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/119-antarctica-environmental-protection-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/119-antarctica-environmental-protection-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/119/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/119-antarctica-environmental-protection-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/119-antarctica-environmental-protection-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/119-antarctica-environmental-protection-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/119/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 6 December 1994
 
@@ -206,9 +206,15 @@ This Act shall bind the Crown.
   - (i) makes a statement that is false or misleading in a material particular knowing it to be false or misleading; or
   - (ii) omits any matter knowing that the omission makes the document false or misleading in a material particular.
 
-(3) Every person who commits an offence against subsection (2) is liable on summary conviction to imprisonment for a term not exceeding 1 year or to a fine not exceeding $100,000.
+(3) Every person who commits an offence against subsection (2) is liable on conviction to imprisonment for a term not exceeding 1 year or to a fine not exceeding $100,000.
 
 1981 No 53 [s 13](../1981/53-antarctic-marine-living-resources-act-1981.md#DLM52899)
+
+<details><summary>Amendment history</summary>
+
+- Section 10(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM343242"></a>
 
@@ -252,9 +258,15 @@ In this Part, **mineral resource activities**—
 
 #### 15 Penalties
 
-Every person who commits an offence against this Part is liable on conviction on indictment to imprisonment for a term not exceeding 2 years or a fine not exceeding $200,000, and, if the offence is a continuing one, to a further fine not exceeding $10,000 for every day or part of a day during which the offence continues.
+Every person who commits an offence against this Part is liable on conviction to imprisonment for a term not exceeding 2 years or a fine not exceeding $200,000, and, if the offence is a continuing one, to a further fine not exceeding $10,000 for every day or part of a day during which the offence continues.
 
 1991 No 70 [s 101(1)](../1991/70-crown-minerals-act-1991.md#DLM246797)
+
+<details><summary>Amendment history</summary>
+
+- Section 15: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM343249"></a>
 
@@ -389,7 +401,13 @@ The Minister may, if he or she considers it desirable to do so for the purpose o
 - (a) who is responsible for organising any expedition to Antarctica which is organised in New Zealand or which proceeds from New Zealand as its final point of departure for Antarctica; or
 - (b) who is a New Zealand citizen or a person ordinarily resident in New Zealand.
 
-(3) Every person who commits an offence against subsection (1) is liable on summary conviction to imprisonment for a term not exceeding 1 year or to a fine not exceeding $100,000.
+(3) Every person who commits an offence against subsection (1) is liable on conviction to imprisonment for a term not exceeding 1 year or to a fine not exceeding $100,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 24(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM343259"></a>
 
@@ -521,7 +539,7 @@ A permit to bring into Antarctica any animal, plant, or micro-organism not nativ
 
 #### 33 Offences
 
-(1) Every person who commits an offence against this Part is liable on summary conviction to imprisonment for a term not exceeding 6 months, or a fine not exceeding $100,000.
+(1) Every person who commits an offence against this Part is liable on conviction to imprisonment for a term not exceeding 6 months, or a fine not exceeding $100,000.
 
 (2) Notwithstanding any other provisions of this Part, any act or omission by any person which occurred—
 
@@ -531,6 +549,12 @@ A permit to bring into Antarctica any animal, plant, or micro-organism not nativ
 - (d) in accordance with a permit issued by a Party to the Convention on the Conservation of Antarctic Marine Living Resources in accordance with that Convention,—
 
 shall not be an offence against this Part.
+
+<details><summary>Amendment history</summary>
+
+- Section 33(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM343286"></a>
 
@@ -562,9 +586,15 @@ Articles 2 to 7 of Annex III to the Protocol shall be part of the law of New Zea
 
 #### 37 Offences
 
-(1) Every person commits an offence, and is liable on summary conviction to imprisonment for a term not exceeding 6 months or a fine not exceeding $100,000, who acts in contravention of [section 36](#DLM343289).
+(1) Every person commits an offence, and is liable on conviction to imprisonment for a term not exceeding 6 months or a fine not exceeding $100,000, who acts in contravention of [section 36](#DLM343289).
 
 (2) Notwithstanding anything in subsection (1), no person shall be sentenced to imprisonment for any contravention of [section 36](#DLM343289) unless that person acted with intent to cause the contravention or was reckless or negligent as to whether a contravention would result.
+
+<details><summary>Amendment history</summary>
+
+- Section 37(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM343291"></a>
 
@@ -587,7 +617,13 @@ shall not be an offence under [section 10](#DLM343241) or [section 24](#DLM34325
 
 (2) Every person who commits any act or omission to which this section applies shall supply the Minister, within 60 days, with a full explanation of the act or omission and the reasons for it.
 
-(3) Every person commits an offence, and is liable on summary conviction to a fine not exceeding $2,000, who fails to comply with subsection (2).
+(3) Every person commits an offence, and is liable on conviction to a fine not exceeding $2,000, who fails to comply with subsection (2).
+
+<details><summary>Amendment history</summary>
+
+- Section 38(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Inspectors
 
@@ -727,7 +763,7 @@ the special inspector may arrest that person.
 
 (3) Every special inspector who arrests any person without warrant shall, as soon as reasonably practicable,—
 
-- (a) arrange for an information to be laid in respect of the offence; and
+- (a) arrange for a charging document to be filed in respect of the offence; and
 - (b) deliver the arrested person into the custody of a constable; and
 - (c) send a written report to the Minister stating the reasons for the arrest without warrant.
 
@@ -738,14 +774,16 @@ the special inspector may arrest that person.
 - (a) specifies at the time of granting bail; or
 - (b) where it is not reasonably practicable to so specify at that time, specifies as soon as possible thereafter.
 
-(6) [Sections 32(3)](../2000/38-bail-act-2000.md#DLM68950), 32(4), [33(1)](../2000/38-bail-act-2000.md#DLM68953), 33(2), [36](../2000/38-bail-act-2000.md#DLM68958), [37(1)](../2000/38-bail-act-2000.md#DLM68959), 37(3), and 37(4) of the Bail Act 2000 apply to every grant of bail under this section as if every reference to a constable, a Registrar, or a District Court were a reference to a special inspector, and with any other necessary modifications.
+(6) [Sections 31(1)](../2000/38-bail-act-2000.md#DLM68947), [31(4)](../2000/38-bail-act-2000.md#DLM68947), [32(1)](../2000/38-bail-act-2000.md#DLM68950), [32(2)](../2000/38-bail-act-2000.md#DLM68950), [37](../2000/38-bail-act-2000.md#DLM68959), and [38](../2000/38-bail-act-2000.md#DLM68962) of the Bail Act 2000 apply to every grant of bail under this section as if every reference to a constable, a Registrar, or a District Court were a reference to a special inspector, and with any other necessary modifications.
 
 1989 No 18 [s 36A](../1989/18-trade-in-endangered-species-act-1989.md#DLM146586); 1991 No 18 [s 14](../1991/18-driftnet-prohibition-act-1991.md#DLM228982); 1991 No 100 s 5
 
 <details><summary>Amendment history</summary>
 
+- Section 45(3)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 45(3)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 45(6): substituted, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
+- Section 45(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 45(6): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -756,17 +794,17 @@ the special inspector may arrest that person.
 
 (1) Any thing seized under this Act shall be held in the custody of the Crown until—
 
-- (a) a decision is made not to lay any information in respect of the alleged offence for which the thing was seized; or
-- (b) where such an information is laid, the completion of the proceedings in respect of the alleged offence for which the thing was seized, or such other time as the court may determine,—
+- (a) a decision is made not to file a charging document in respect of the alleged offence for which the thing was seized; or
+- (b) where such a charging document is filed, the completion of the proceedings in respect of the alleged offence for which the thing was seized, or such other time as the court may determine,—
 
 and shall then be returned to the person entitled to possession of the thing.
 
-(2) The special inspector shall decide whether or not to arrange for an information to be laid in respect of an alleged offence for which any thing is seized pursuant to this Act as soon as reasonably practicable after the thing is seized.
+(2) The special inspector shall decide whether or not to arrange for a charging document to be filed in respect of an alleged offence for which any thing is seized pursuant to this Act as soon as reasonably practicable after the thing is seized.
 
 (3) The person from whom the thing was seized, or the owner or person entitled to possession of the thing seized, may—
 
-- (a) apply to the Minister (if no decision has been made whether or not to lay an information); or
-- (b) apply to the court (if an information has been laid)—
+- (a) apply to the Minister (if no decision has been made whether or not to file a charging document); or
+- (b) apply to the court (if a charging document has been filed)—
 
 for the release of the thing to any such person.
 
@@ -774,13 +812,29 @@ for the release of the thing to any such person.
 
 1991 No 18 [ss 16](../1991/18-driftnet-prohibition-act-1991.md#DLM228984), [17(1)](../1991/18-driftnet-prohibition-act-1991.md#DLM228985), [20](../1991/18-driftnet-prohibition-act-1991.md#DLM228988)
 
+<details><summary>Amendment history</summary>
+
+- Section 46(1)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 46(1)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 46(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 46(3)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 46(3)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM343609"></a>
 
 #### 47 Offence to obstruct inspectors
 
-Every person commits an offence, and is liable on summary conviction to a fine not exceeding $1,500, who wilfully obstructs, hinders, resists, or deceives any inspector who is carrying out his or her functions under this Act.
+Every person commits an offence, and is liable on conviction to a fine not exceeding $1,500, who wilfully obstructs, hinders, resists, or deceives any inspector who is carrying out his or her functions under this Act.
 
 1991 No 69 [ss 338(3)(a)](../1991/69-resource-management-act-1991.md#DLM239038), [339(3)](../1991/69-resource-management-act-1991.md#DLM239042)
+
+<details><summary>Amendment history</summary>
+
+- Section 47: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM343610"></a>
 
@@ -924,11 +978,17 @@ as may be specified shall apply in or extend to Antarctic waters in such manner 
 - (a) if made on or before 30 June in any year, expire on the close of 31 December of that year except so far as they are expressly confirmed by Act of Parliament passed during that year; and
 - (b) if made on or after 1 July in any year, expire on the close of 31 December in the following year except so far as they are expressly confirmed by Act of Parliament passed before the end of that following year.
 
-(4) Any regulations made under this section may prescribe offences for contravention of, or non-compliance with, their provisions and penalties, on the summary conviction of any offender, not exceeding in any case a fine of $5,000.
+(4) Any regulations made under this section may prescribe offences for contravention of, or non-compliance with, their provisions and penalties, on the conviction of any offender, not exceeding in any case a fine of $5,000.
 
 (5) No Order in Council shall be made under subsection (1)(g) except on the advice of the Minister given after consultation by that Minister with the Minister for the Environment and the Minister of Conservation and such other Ministers and persons as the Minister considers appropriate.
 
 1990 No 98 [s 42C(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md); 1992 No 75 [s 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md); 1993 No 95 [s 151](../1993/95-biosecurity-act-1993.md#DLM316707)
+
+<details><summary>Amendment history</summary>
+
+- Section 55(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM343623"></a>
 
@@ -2045,88 +2105,11 @@ For the purposes set out in this Annex, any area, including any marine area, may
 - (1.) This Annex may be amended or modified by a measure adopted in accordance with Article IX(1) of the Antarctic Treaty. Unless the measure specifies otherwise, the amendment or modification shall be deemed to have been approved, and shall become effective, one year after the close of the Antarctic Treaty Consultative Meeting at which it was adopted, unless one or more of the Antarctic Treaty Consultative Parties notifies the Depositary, within that time period, that it wishes an extension of that period or that it is unable to approve the measure.
 - (2.) Any amendment or modification of this Annex which becomes effective in accordance with paragraph 1 above shall thereafter become effective as to any other Party when notice of approval by it has been received by the Depositary.
 
-**Search and Surveillance Act 2012**
-
-2012-04-05
-
-see section 2
-
-<a id="DLM4838900"></a>
-
-#### 1 Title
-
-This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
-
-<a id="DLM4838901"></a>
-
-#### 2 Commencement
-
-(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
-
-(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
-
-(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
-
-(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
-
-<details><summary>Amendment history</summary>
-
-- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
-
-</details>
-
-<a id="DLM4838904"></a>
-
-## Part 1 General provisions
-
-<a id="DLM4838905"></a>
-
-#### 5 Purpose
-
-The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
-
-- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
-- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
-- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
-
-<a id="DLM4838906"></a>
-
-## Part 5 Amendments, repeals, and miscellaneous provisions
-
-<a id="DLM4838907"></a>
-
-### Subpart 4 Regulation-making powers, transitional provisions, and review provision
-
-### Transitional provisions
-
-<a id="DLM4838909"></a>
-
-#### 351 Transitional provision relating to provisions brought into force under section 2
-
-(1) Despite any amendment in Part 5 of this Act,—
-
-- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
-
-(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
-
-(3) In this section,—
-
-**authorising Act** means an Act amended by Part 5
-
-**continuing warrant** means a warrant or other authority issued under an authorising Act—
-
-- (a) before the relevant commencement; or
-- (b) on or after that date on an application made before that date
-
-**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
-
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Antarctica (Environmental Protection) Act 1994. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Antarctica (Environmental Protection) Act 1994. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2138,7 +2121,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -2170,6 +2153,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 Search and Surveillance Act 2012 (2012 No 24): [section 200](../2012/24-search-and-surveillance-act-2012.md#DLM2136925)
 
 [Antarctica (Environmental Protection) Amendment Act 2012](../2012/3-antarctica-environmental-protection-amendment-act-2012.md#DLM3558730) (2012 No 3)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
 
