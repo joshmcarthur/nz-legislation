@@ -9,9 +9,9 @@ assent: "1974-08-31"
 
 # Farm Ownership Savings Act 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/45-farm-ownership-savings-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/45-farm-ownership-savings-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/45-farm-ownership-savings-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/45/en/2005-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/45-farm-ownership-savings-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/45-farm-ownership-savings-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/45-farm-ownership-savings-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/45/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2005
+**Version as at:** 1 July 2013
 
 **Assent:** 31 August 1974
 
@@ -51,7 +51,7 @@ This Act may be cited as the Farm Ownership Savings Act 1974.
 
 **depositor** means any individual or, in the case of a joint Account, any 2 individuals for whose benefit a Farm Ownership Account has been opened and maintained
 
-**farm**, in relation to any depositor, means any agricultural, pastoral, or horticultural land or any acquacultural land or aquacultural area suitable, in the opinion of the Corporation, as an agricultural, pastoral, horticultural, or acquacultural holding for the depositor
+**farm**, in relation to any depositor, means any agricultural, pastoral, or horticultural land or any aquacultural land or aquacultural area suitable, in the opinion of the Corporation, as an agricultural, pastoral, horticultural, or aquacultural holding for the depositor
 
 **Farm Ownership Account** means an Ordinary Farm Ownership Account and a Special Farm Ownership Account
 
@@ -744,10 +744,16 @@ provided that nothing in this section shall authorise the Minister to require an
 
   - (ii) supplies any information knowing it to be false in any material particular.
 
-(2) Any person who commits an offence under subsection (1) is liable on summary conviction—
+(2) Any person who commits an offence under subsection (1) is liable on conviction—
 
 - (a) to imprisonment for a term not exceeding 6 months or to a fine not exceeding $1,000; and
 - (b) to repay in full to the Corporation any purchase grant wrongfully obtained.
+
+<details><summary>Amendment history</summary>
+
+- Section 16(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM414252"></a>
 
@@ -759,7 +765,13 @@ provided that nothing in this section shall authorise the Minister to require an
 
 - (a) prescribing the mode of making application for purchase grants:
 - (b) prescribing the procedure for payment of purchase grants:
-- (c) prescribing offences in respect of the contravention of or non-compliance with any regulations made under this Act or any term or condition given pursuant to any such regulations, and prescribing penalties on summary conviction not exceeding $200 in respect of any such offences.
+- (c) prescribing offences in respect of the contravention of or non-compliance with any regulations made under this Act or any term or condition given pursuant to any such regulations, and prescribing penalties on conviction not exceeding $200 in respect of any such offences.
+
+<details><summary>Amendment history</summary>
+
+- Section 17(2)(c): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM414253"></a>
 
@@ -851,7 +863,7 @@ If a depositor with a Farm Ownership Account makes any deposit into that Account
 
 ### 1 General
 
-This is a reprint of the Farm Ownership Savings Act 1974. The reprint incorporates all the amendments to the Act as at 1 April 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Farm Ownership Savings Act 1974. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -891,6 +903,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Income Tax Act 2004 (2004 No 35): section YA 2
 
