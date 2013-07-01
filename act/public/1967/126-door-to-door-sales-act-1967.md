@@ -9,9 +9,9 @@ assent: "1967-11-23"
 
 # Door to Door Sales Act 1967
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/126-door-to-door-sales-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/126-door-to-door-sales-act-1967.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1967/126-door-to-door-sales-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/126/en/2005-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/126-door-to-door-sales-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/126-door-to-door-sales-act-1967.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1967/126-door-to-door-sales-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/126/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2005
+**Version as at:** 1 July 2013
 
 **Assent:** 23 November 1967
 
@@ -346,9 +346,9 @@ In any proceedings it shall be a question of fact whether any representation, st
 
 #### 14 Offences
 
-(1) Any vendor who knowingly fails, after a notice of cancellation has been given pursuant to [section 7](#DLM384199), to repay any money paid by a purchaser, or to redeliver any goods supplied in part exchange shall be guilty of an offence against this Act and (without prejudice to the rights of the purchaser to recover such money or goods by action in a court of competent jurisdiction) shall be liable on summary conviction to a fine not exceeding $200.
+(1) Any vendor who knowingly fails, after a notice of cancellation has been given pursuant to [section 7](#DLM384199), to repay any money paid by a purchaser, or to redeliver any goods supplied in part exchange shall be guilty of an offence against this Act and (without prejudice to the rights of the purchaser to recover such money or goods by action in a court of competent jurisdiction) shall be liable on conviction to a fine not exceeding $200.
 
-(2) A purchaser who knowingly fails in terms of [section 10](#DLM385003) to redeliver at his own premises any goods delivered to him pursuant to an agreement, shall be guilty of an offence against this Act and (without prejudice to the rights of the vendor to recover the goods by action in a court of competent jurisdiction) shall be liable on summary conviction to a fine not exceeding $200.
+(2) A purchaser who knowingly fails in terms of [section 10](#DLM385003) to redeliver at his own premises any goods delivered to him pursuant to an agreement, shall be guilty of an offence against this Act and (without prejudice to the rights of the vendor to recover the goods by action in a court of competent jurisdiction) shall be liable on conviction to a fine not exceeding $200.
 
 (2A) Every person commits an offence against this Act who, being the vendor under any agreement that the purchaser may cancel under this Act, stipulates for or demands or accepts, before the end of the period within which the agreement may be so cancelled, the whole or any part of the consideration to be provided by or on behalf of the purchaser under the agreement if—
 
@@ -361,15 +361,23 @@ In any proceedings it shall be a question of fact whether any representation, st
 
 <details><summary>Amendment history</summary>
 
+- Section 14(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 14(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 14(2A): inserted, on 1 April 1974, by section 6 of the Door to Door Sales Amendment Act 1973 (1973 No 42).
 
 </details>
 
 <a id="DLM385013"></a>
 
-#### 15 Time for laying information
+#### 15 Time for filing charging document
 
-Notwithstanding anything in [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, any information in respect of any offence against this Act may be laid at any time within 2 years after the time when the matter of the information arose.
+Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this Act ends on the date that is 2 years after the date on which the offence was committed.
+
+<details><summary>Amendment history</summary>
+
+- Section 15: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM385014"></a>
 
@@ -479,7 +487,7 @@ Address:
 
 ### 1 General
 
-This is a reprint of the Door to Door Sales Act 1967. The reprint incorporates all the amendments to the Act as at 1 April 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Door to Door Sales Act 1967. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -519,6 +527,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Credit Contracts and Consumer Finance Act 2003 (2003 No 52): [section 139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532)
 
