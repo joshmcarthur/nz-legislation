@@ -10,9 +10,9 @@ gazetted: "1988-06-30"
 
 # Securities Act (Contributory Mortgage) Regulations 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1988/143-securities-act-contributory-mortgage-regulations-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1988/143-securities-act-contributory-mortgage-regulations-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1988/143-securities-act-contributory-mortgage-regulations-1988.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1988/143/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1988/143-securities-act-contributory-mortgage-regulations-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1988/143-securities-act-contributory-mortgage-regulations-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1988/143-securities-act-contributory-mortgage-regulations-1988.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1988/143/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2011
+**Version as at:** 1 July 2013
 
 Paul Reeves, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry of Economic Development.
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [section 70(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, and in accordance with a recommendation of the Securities Commission, hereby makes the following regulations.
 
@@ -677,7 +677,13 @@ For the purposes of [section 57A(2)(c)](https://github.com/joshmcarthur/nz-legis
 
 #### 41 Offences
 
-A broker or a director of a broker who contravenes, or fails to comply with, any provision of these regulations commits an offence, and is liable on summary conviction to a fine not exceeding $5,000.
+A broker or a director of a broker who contravenes, or fails to comply with, any provision of these regulations commits an offence, and is liable on conviction to a fine not exceeding $5,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 41: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM125069"></a>
 
@@ -1356,7 +1362,7 @@ Date of notification in *Gazette*: 30 June 1988.
 
 ### 1 General
 
-This is a reprint of the Securities Act (Contributory Mortgage) Regulations 1988. The reprint incorporates all the amendments to the regulations as at 1 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Act (Contributory Mortgage) Regulations 1988. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1396,6 +1402,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Financial Markets Authority Act 2011 (2011 No 5): [sections 82](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231793), [84(2)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231794)
 
