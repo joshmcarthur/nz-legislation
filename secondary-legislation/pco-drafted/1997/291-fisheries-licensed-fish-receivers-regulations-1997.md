@@ -10,9 +10,9 @@ gazetted: "1997-11-06"
 
 # Fisheries (Licensed Fish Receivers) Regulations 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/291-fisheries-licensed-fish-receivers-regulations-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1997/291-fisheries-licensed-fish-receivers-regulations-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1997/291-fisheries-licensed-fish-receivers-regulations-1997.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1997/291/en/2001-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/291-fisheries-licensed-fish-receivers-regulations-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1997/291-fisheries-licensed-fish-receivers-regulations-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1997/291-fisheries-licensed-fish-receivers-regulations-1997.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1997/291/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2001
+**Version as at:** 1 July 2013
 
 Michael Hardie Boys, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry of Fisheries.
+These regulations are administered by the Ministry for Primary Industries.
 
 Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983 and [section 297](../../../act/public/1996/88-fisheries-act-1996.md#DLM399599) of the Fisheries Act 1996, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
 
@@ -447,11 +447,12 @@ Every fish receiver’s licence continues to have effect until the licence is re
 
 (1) Every person commits an offence who contravenes, or fails to comply with, [regulation 3](#DLM241470).
 
-(2) Every person who commits an offence against subclause (1) is liable on summary conviction to a fine not exceeding $100,000.
+(2) Every person who commits an offence against subclause (1) is liable on conviction to a fine not exceeding $100,000.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 23: substituted, on 1 October 2001, by [regulation 14](../2001/256-fisheries-licensed-fish-receivers-amendment-regulations-2001.md#DLM79677) of the Fisheries (Licensed Fish Receivers) Amendment Regulations 2001 (SR 2001/256).
+- Regulation 23(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -488,7 +489,7 @@ Date of notification in *Gazette*: 6 November 1997.
 
 ### 1 General
 
-This is a reprint of the Fisheries (Licensed Fish Receivers) Regulations 1997. The reprint incorporates all the amendments to the regulations as at 1 October 2001, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (Licensed Fish Receivers) Regulations 1997. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -528,5 +529,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Fisheries (Licensed Fish Receivers) Amendment Regulations 2001](../2001/256-fisheries-licensed-fish-receivers-amendment-regulations-2001.md#DLM79655) (SR 2001/256)
