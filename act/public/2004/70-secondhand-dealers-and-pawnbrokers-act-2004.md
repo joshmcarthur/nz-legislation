@@ -9,9 +9,9 @@ assent: "2004-07-06"
 
 # Secondhand Dealers and Pawnbrokers Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/70/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/70/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 July 2013
 
 **Assent:** 6 July 2004
 
@@ -169,9 +169,15 @@ This Act binds the Crown.
 
 (5) Acquiring secondhand articles as trade-ins when selling new goods does not of itself indicate that a person is engaged in business as a secondhand dealer.
 
-(6) A person who carries on business as a secondhand dealer without holding a licence commits an offence and is liable on summary conviction to a fine not exceeding $20,000.
+(6) A person who carries on business as a secondhand dealer without holding a licence commits an offence and is liable on conviction to a fine not exceeding $20,000.
 
 1963 No 10 s 3
+
+<details><summary>Amendment history</summary>
+
+- Section 6(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM305170"></a>
 
@@ -181,9 +187,15 @@ This Act binds the Crown.
 
 (2) If 2 or more people act as pawnbrokers in partnership, each partner must hold a licence.
 
-(3) A person who acts as a pawnbroker without holding a licence commits an offence and is liable on summary conviction to a fine not exceeding $20,000.
+(3) A person who acts as a pawnbroker without holding a licence commits an offence and is liable on conviction to a fine not exceeding $20,000.
 
 1908 No 141 s 3
+
+<details><summary>Amendment history</summary>
+
+- Section 7(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Licences: how to get licensed
 
@@ -333,9 +345,15 @@ If the Licensing Authority declines an application, he or she must immediately n
 
 (4) A cancellation must be in writing, with reasons, and state the date on which the cancellation takes effect.
 
-(5) A licence holder commits an offence, and is liable on summary conviction to a fine not exceeding $2,000, if he or she fails without reasonable excuse to return a cancelled licence, and every certified copy of it, to the Licensing Authority immediately upon cancellation of the licence.
+(5) A licence holder commits an offence, and is liable on conviction to a fine not exceeding $2,000, if he or she fails without reasonable excuse to return a cancelled licence, and every certified copy of it, to the Licensing Authority immediately upon cancellation of the licence.
 
 1908 No 141 s 14; 1963 No 10 ss 17, 18
+
+<details><summary>Amendment history</summary>
+
+- Section 16(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM305181"></a>
 
@@ -347,9 +365,15 @@ If the Licensing Authority declines an application, he or she must immediately n
 
 (3) If an amended licence is issued, the licence holder must immediately return the old licence and any old certified copies of the licence to the Licensing Authority.
 
-(4) A licensed secondhand dealer and pawnbroker commits an offence, and is liable on summary conviction to a fine not exceeding $2,000, if he or she fails without reasonable excuse to comply with subsection (1) or subsection (3).
+(4) A licensed secondhand dealer and pawnbroker commits an offence, and is liable on conviction to a fine not exceeding $2,000, if he or she fails without reasonable excuse to comply with subsection (1) or subsection (3).
 
 1908 No 141 s 8; 1963 No 10 s 7
+
+<details><summary>Amendment history</summary>
+
+- Section 17(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM305182"></a>
 
@@ -391,7 +415,7 @@ If the Licensing Authority declines an application, he or she must immediately n
 
 #### 20 Offences relating to failure to hold certificate
 
-(1) A person who does not hold a certificate, or who is not regarded (under [section 14](#DLM305178)) as holding a certificate, commits an offence, and is liable on summary conviction to a fine not exceeding $10,000, if he or she, knowing that he or she does not hold, or is not regarded as holding, a certificate,—
+(1) A person who does not hold a certificate, or who is not regarded (under [section 14](#DLM305178)) as holding a certificate, commits an offence, and is liable on conviction to a fine not exceeding $10,000, if he or she, knowing that he or she does not hold, or is not regarded as holding, a certificate,—
 
 - (a) enters into a transaction on behalf of a licensed secondhand dealer, whether or not the person is in fact authorised by the secondhand dealer to do so; or
 - (b) issues a pledge ticket on behalf of a licensed pawnbroker, whether or not the person is in fact authorised by the pawnbroker to do so; or
@@ -399,11 +423,18 @@ If the Licensing Authority declines an application, he or she must immediately n
 
 (2) It is a defence to a charge under subsection (1)(a) or (b) if the person charged proves that he or she was not, at the relevant time, required to hold a certificate, by virtue of [section 19(2)](#DLM305184).
 
-(3) A licence holder commits an offence, and is liable on summary conviction to a fine not exceeding $10,000, if, other than in the circumstances described in [section 19(2)](#DLM305184),—
+(3) A licence holder commits an offence, and is liable on conviction to a fine not exceeding $10,000, if, other than in the circumstances described in [section 19(2)](#DLM305184),—
 
 - (a) he or she authorises a person to engage in transactions or issue pledge tickets on his or her behalf; and
 - (b) the person does not have a certificate; and
 - (c) the licence holder knows, or should know, that the person does not have a certificate.
+
+<details><summary>Amendment history</summary>
+
+- Section 20(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 20(3: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Certificates: how to get them
 
@@ -600,9 +631,15 @@ A person is disqualified from holding a certificate if he or she—
 
 (3) If the Licensing Authority suspends a certificate, the suspension must be for a fixed period of not more than 3 months, and at the end of that period the Licensing Authority must either lift the suspension or cancel the certificate.
 
-(4) A certificate holder commits an offence, and is liable on summary conviction to a fine not exceeding $2,000, if he or she fails without reasonable excuse to return a cancelled certificate to the Licensing Authority immediately upon cancellation of the certificate.
+(4) A certificate holder commits an offence, and is liable on conviction to a fine not exceeding $2,000, if he or she fails without reasonable excuse to return a cancelled certificate to the Licensing Authority immediately upon cancellation of the certificate.
 
 1908 No 141 s 14; 1963 No 10 ss 17, 18
+
+<details><summary>Amendment history</summary>
+
+- Section 31(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Obligations of certificate holders
 
@@ -612,13 +649,14 @@ A person is disqualified from holding a certificate if he or she—
 
 (1) At any time when a certificate holder is engaged in secondhand dealing or pawnbroking, he or she must, on request by a constable, show his or her certificate to that constable.
 
-(2) A certificate holder commits an offence, and is liable on summary conviction to a fine not exceeding $2,000, if he or she fails without reasonable excuse to comply with a request under subsection (1).
+(2) A certificate holder commits an offence, and is liable on conviction to a fine not exceeding $2,000, if he or she fails without reasonable excuse to comply with a request under subsection (1).
 
 (3) [Section 83](#DLM305668) applies to a charge under subsection (2).
 
 <details><summary>Amendment history</summary>
 
 - Section 32(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 32(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -632,9 +670,15 @@ A person is disqualified from holding a certificate if he or she—
 
 (3) If an amended certificate is issued, the certificate holder must immediately return the old certificate to the Licensing Authority.
 
-(4) A certificate holder commits an offence, and is liable on summary conviction to a fine not exceeding $2,000, if he or she fails without reasonable excuse to comply with subsection (1) or subsection (3).
+(4) A certificate holder commits an offence, and is liable on conviction to a fine not exceeding $2,000, if he or she fails without reasonable excuse to comply with subsection (1) or subsection (3).
 
 1908 No 141 s 8; 1963 No 10 s 7
+
+<details><summary>Amendment history</summary>
+
+- Section 33(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Appeals
 
@@ -678,7 +722,7 @@ A person is disqualified from holding a certificate if he or she—
 
 (2) Every licence holder must ensure that a certified copy of his or her licence is prominently displayed so as to be readily visible to the public at every place of business used by the licence holder for secondhand dealing or pawnbroking purposes.
 
-(3) A licence holder commits an offence, and is liable on summary conviction to a fine not exceeding $2,000, if he or she fails without reasonable excuse to comply with subsection (1) or subsection (2).
+(3) A licence holder commits an offence, and is liable on conviction to a fine not exceeding $2,000, if he or she fails without reasonable excuse to comply with subsection (1) or subsection (2).
 
 (4) [Section 83](#DLM305668) applies to a charge under subsection (3).
 
@@ -687,6 +731,7 @@ A person is disqualified from holding a certificate if he or she—
 <details><summary>Amendment history</summary>
 
 - Section 36(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 36(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -710,11 +755,17 @@ A person is disqualified from holding a certificate if he or she—
 
 (4) An employer must keep the records on the employee record that relate to each employee for at least 12 months from the date on which the relevant employee ceases employment with the employer.
 
-(5) A licence holder commits an offence, and is liable on summary conviction to a fine not exceeding $10,000, if he or she fails, without reasonable excuse, to—
+(5) A licence holder commits an offence, and is liable on conviction to a fine not exceeding $10,000, if he or she fails, without reasonable excuse, to—
 
 - (a) keep an employee record; or
 - (b) record in it the information required by this section; or
 - (c) keep it at the place and for the period required by this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 37(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM305609"></a>
 
@@ -730,7 +781,7 @@ A person is disqualified from holding a certificate if he or she—
 - (a) give a receipt for the document; and
 - (b) return it within 2 hours.
 
-(3) A licence holder commits an offence, and is liable on summary conviction to a fine not exceeding $10,000, if he or she fails without reasonable excuse to comply with subsection (1).
+(3) A licence holder commits an offence, and is liable on conviction to a fine not exceeding $10,000, if he or she fails without reasonable excuse to comply with subsection (1).
 
 (4) [Section 83](#DLM305668) applies to a charge under subsection (3).
 
@@ -742,6 +793,7 @@ A person is disqualified from holding a certificate if he or she—
 - Section 38(1)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 38(1)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 38(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 38(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -761,7 +813,7 @@ A person is disqualified from holding a certificate if he or she—
 - (a) immediately notify a constable if any of the specified goods are offered to the licence holder for sale or pawn; and
 - (b) check whether he or she already has possession of any of the specified goods and, if so, must comply with subsection (1)(a) and (b).
 
-(3) A licence holder commits an offence, and is liable on summary conviction to a fine not exceeding $10,000, if he or she fails, with respect to goods that the licence holder knows, suspects, or ought reasonably to know or suspect are stolen goods, to comply with subsection (1)(a) or (b) or subsection (2)(a) or (b).
+(3) A licence holder commits an offence, and is liable on conviction to a fine not exceeding $10,000, if he or she fails, with respect to goods that the licence holder knows, suspects, or ought reasonably to know or suspect are stolen goods, to comply with subsection (1)(a) or (b) or subsection (2)(a) or (b).
 
 (4) A licence holder may dispose of goods that he or she has reported to the Police under this section after holding them for at least 14 days unless, before the expiry of the 14 days, the Police issue a hold notice under [section 40](#DLM305612) with respect to the goods.
 
@@ -775,6 +827,7 @@ A person is disqualified from holding a certificate if he or she—
 - Section 39(1)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 39(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 39(2)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 39(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -786,7 +839,7 @@ A person is disqualified from holding a certificate if he or she—
 
 (2) If a licence holder is issued with a hold notice, he or she must not dispose of the goods identified in the notice for 28 days from the date of the notice except with the authority of a constable.
 
-(3) A licence holder commits an offence, and is liable on summary conviction to a fine not exceeding $10,000, if he or she disposes of goods that are identified in a hold notice within 28 days of the issue of the notice without the authority of a constable.
+(3) A licence holder commits an offence, and is liable on conviction to a fine not exceeding $10,000, if he or she disposes of goods that are identified in a hold notice within 28 days of the issue of the notice without the authority of a constable.
 
 (4) Subsection (2) does not override [section 60](#DLM305638).
 
@@ -794,6 +847,7 @@ A person is disqualified from holding a certificate if he or she—
 
 - Section 40(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 40(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 40(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 40(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -804,13 +858,14 @@ A person is disqualified from holding a certificate if he or she—
 
 (1) A licence holder must, when required to do so by a constable, show, or make available to, that constable all or any of the goods held by the licence holder for the purpose of secondhand dealing or pawnbroking.
 
-(2) A licence holder commits an offence, and is liable on summary conviction to a fine not exceeding $10,000, if he or she fails without reasonable excuse, on request by a constable, to show or make available to the constable any goods as required by subsection (1).
+(2) A licence holder commits an offence, and is liable on conviction to a fine not exceeding $10,000, if he or she fails without reasonable excuse, on request by a constable, to show or make available to the constable any goods as required by subsection (1).
 
 (3) [Section 83](#DLM305668) applies to a charge under subsection (2).
 
 <details><summary>Amendment history</summary>
 
 - Section 41(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 41(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 41(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -854,7 +909,7 @@ A person is disqualified from holding a certificate if he or she—
 
 (4) The information required to be shown in the dealers record must be added to the record as soon as practicable after the information is available.
 
-(5) A licensed secondhand dealer commits an offence, and is liable on summary conviction to a fine not exceeding $10,000, if he or she—
+(5) A licensed secondhand dealer commits an offence, and is liable on conviction to a fine not exceeding $10,000, if he or she—
 
 - (a) fails without reasonable excuse to—
   - (i) keep a dealers record; or
@@ -863,6 +918,12 @@ A person is disqualified from holding a certificate if he or she—
 - (b) makes a false entry in his or her dealers record.
 
 1963 No 10 ss 12, 12A
+
+<details><summary>Amendment history</summary>
+
+- Section 42(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM305617"></a>
 
@@ -898,13 +959,14 @@ A person is disqualified from holding a certificate if he or she—
 
 (3) Every dealers record must be kept available for inspection (at any reasonable hour) on request by a constable.
 
-(4) A licensed secondhand dealer commits an offence, and is liable on summary conviction to a fine not exceeding $10,000, if he or she fails without reasonable excuse to store his or her dealers record as required by this section.
+(4) A licensed secondhand dealer commits an offence, and is liable on conviction to a fine not exceeding $10,000, if he or she fails without reasonable excuse to store his or her dealers record as required by this section.
 
 1963 No 10 ss 12, 12A
 
 <details><summary>Amendment history</summary>
 
 - Section 44(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 44(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -922,7 +984,7 @@ A person is disqualified from holding a certificate if he or she—
 - (a) give a receipt for the document; and
 - (b) return the document to the dealer within 2 hours.
 
-(3) A licensed secondhand dealer commits an offence, and is liable on summary conviction to a fine not exceeding $10,000, if he or she fails without reasonable excuse to comply with subsection (1).
+(3) A licensed secondhand dealer commits an offence, and is liable on conviction to a fine not exceeding $10,000, if he or she fails without reasonable excuse to comply with subsection (1).
 
 (4) [Section 83](#DLM305668) applies to a charge under subsection (3).
 
@@ -932,6 +994,7 @@ A person is disqualified from holding a certificate if he or she—
 - Section 45(1)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 45(1)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 45(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 45(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -998,12 +1061,19 @@ No licensed secondhand dealer may enter into a buyback contract as a buyer while
 
 #### 50 Offences relating to secondhand dealing
 
-(1) A licensed secondhand dealer commits an offence, and is liable on summary conviction to a fine not exceeding $10,000, if he or she enters into a buyback contract as a buyer while apparently acting in the course of business as a secondhand dealer.
+(1) A licensed secondhand dealer commits an offence, and is liable on conviction to a fine not exceeding $10,000, if he or she enters into a buyback contract as a buyer while apparently acting in the course of business as a secondhand dealer.
 
-(2) A licensed secondhand dealer commits an offence, and is liable on summary conviction to a fine not exceeding $10,000, if he or she fails, without reasonable excuse,—
+(2) A licensed secondhand dealer commits an offence, and is liable on conviction to a fine not exceeding $10,000, if he or she fails, without reasonable excuse,—
 
 - (a) to comply with [section 47(1) and (2)](#DLM305622) (which relate to retaining articles), other than in the circumstances set out in section 47(3); or
 - (b) to comply with [section 48](#DLM305623) (which relates to labelling articles).
+
+<details><summary>Amendment history</summary>
+
+- Section 50(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 50(2: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM305626"></a>
 
@@ -1037,7 +1107,7 @@ No licensed secondhand dealer may enter into a buyback contract as a buyer while
 
 (3) The information required to be shown in the pawnbrokers record must be added to the record as soon as practicable after the information is available.
 
-(4) A licensed pawnbroker commits an offence, and is liable on summary conviction to a fine not exceeding $10,000, if he or she—
+(4) A licensed pawnbroker commits an offence, and is liable on conviction to a fine not exceeding $10,000, if he or she—
 
 - (a) fails without reasonable excuse—
   - (i) to keep a pawnbrokers record; or
@@ -1046,6 +1116,12 @@ No licensed secondhand dealer may enter into a buyback contract as a buyer while
 - (b) makes a false entry in his or her pawnbrokers record.
 
 1908 No 141 s 17
+
+<details><summary>Amendment history</summary>
+
+- Section 51(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM305629"></a>
 
@@ -1072,13 +1148,14 @@ No licensed secondhand dealer may enter into a buyback contract as a buyer while
 
 (3) Every pawnbrokers record must be available for inspection on request at any reasonable hour by a constable.
 
-(4) A licensed pawnbroker commits an offence, and is liable on summary conviction to a fine not exceeding $10,000, if he or she fails, without reasonable excuse, to store his or her pawnbrokers record as required by this section.
+(4) A licensed pawnbroker commits an offence, and is liable on conviction to a fine not exceeding $10,000, if he or she fails, without reasonable excuse, to store his or her pawnbrokers record as required by this section.
 
 1908 No 141 s 17
 
 <details><summary>Amendment history</summary>
 
 - Section 53(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 53(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1096,7 +1173,7 @@ No licensed secondhand dealer may enter into a buyback contract as a buyer while
 - (a) give a receipt for the document; and
 - (b) return the document to the pawnbroker within 2 hours.
 
-(3) A licensed pawnbroker commits an offence, and is liable on summary conviction to a fine not exceeding $10,000, if he or she fails without reasonable excuse to comply with subsection (1).
+(3) A licensed pawnbroker commits an offence, and is liable on conviction to a fine not exceeding $10,000, if he or she fails without reasonable excuse to comply with subsection (1).
 
 (4) [Section 83](#DLM305668) applies to a charge under subsection (3).
 
@@ -1108,6 +1185,7 @@ No licensed secondhand dealer may enter into a buyback contract as a buyer while
 - Section 54(1)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 54(1)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 54(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 54(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1280,7 +1358,7 @@ A licensed pawnbroker may not dispose of pawned goods on or before the redemptio
 
 #### 67 Offences relating to pawnbroking
 
-(1) A licensed pawnbroker commits an offence, and is liable on summary conviction to a fine not exceeding $10,000, if he or she, without reasonable excuse,—
+(1) A licensed pawnbroker commits an offence, and is liable on conviction to a fine not exceeding $10,000, if he or she, without reasonable excuse,—
 
 - (a) enters into a buyback contract as a buyer while apparently acting in the course of business as a pawnbroker:
 - (b) enters into a pawnbroking contract at any place other than pawnbroking business premises identified in his or her licence:
@@ -1292,9 +1370,16 @@ A licensed pawnbroker may not dispose of pawned goods on or before the redemptio
 - (h) accepts a pledge from a pledger aged under 18 years:
 - (i) fails to comply with any of the conditions set out in [section 66(1)](#DLM305645) when purchasing goods that are subject to a pawnbroking contract.
 
-(2) A licensed pawnbroker commits an offence, and is liable on summary conviction to a fine not exceeding $2,000, if he or she fails, without reasonable excuse, to comply with any other obligation under any of [sections 55 to 65](#DLM305633).
+(2) A licensed pawnbroker commits an offence, and is liable on conviction to a fine not exceeding $2,000, if he or she fails, without reasonable excuse, to comply with any other obligation under any of [sections 55 to 65](#DLM305633).
 
 1908 No 141 s 24
+
+<details><summary>Amendment history</summary>
+
+- Section 67(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 67(2: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM305647"></a>
 
@@ -1334,7 +1419,7 @@ A licensed pawnbroker may not dispose of pawned goods on or before the redemptio
   - (i) give a receipt for the document; and
   - (ii) return the document within 2 hours.
 
-(6) A promoter commits an offence, and is liable on summary conviction to a fine not exceeding $10,000, if he or she, without reasonable excuse,—
+(6) A promoter commits an offence, and is liable on conviction to a fine not exceeding $10,000, if he or she, without reasonable excuse,—
 
 - (a) fails to comply with the requirements of this section relating to the promoters record; or
 - (b) makes a false entry in his or her promoters record; or
@@ -1347,6 +1432,7 @@ A licensed pawnbroker may not dispose of pawned goods on or before the redemptio
 - Section 68(5): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 68(5)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 68(5)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 68(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 68(6)(c): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -1371,7 +1457,7 @@ A licensed pawnbroker may not dispose of pawned goods on or before the redemptio
   - (i) give a receipt for the document; or
   - (ii) return the document to the Internet auction provider within 2 hours.
 
-(5) An Internet auction provider commits an offence, and is liable on summary conviction to a fine not exceeding $10,000, if he or she, without reasonable excuse,—
+(5) An Internet auction provider commits an offence, and is liable on conviction to a fine not exceeding $10,000, if he or she, without reasonable excuse,—
 
 - (a) fails to comply with the requirements of this section relating to his or her Internet auction providers record; or
 - (b) makes a false entry in his or her Internet auction providers record; or
@@ -1384,6 +1470,7 @@ A licensed pawnbroker may not dispose of pawned goods on or before the redemptio
 - Section 69(4): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 69(4)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 69(4)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 69(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 69(5)(c): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -1770,7 +1857,7 @@ The forms of identification that are authorised identification for the purposes 
 
 ### 1 General
 
-This is a reprint of the Secondhand Dealers and Pawnbrokers Act 2004. The reprint incorporates all the amendments to the Act as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Secondhand Dealers and Pawnbrokers Act 2004. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -1810,6 +1897,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
 
