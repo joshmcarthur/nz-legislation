@@ -9,9 +9,9 @@ assent: "2009-09-22"
 
 # Local Government (Auckland Council) Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/32-local-government-auckland-council-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/32/en/2013-06-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/32-local-government-auckland-council-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/32/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 June 2013
+**Version as at:** 1 July 2013
 
 **Assent:** 22 September 2009
 
@@ -1857,13 +1857,14 @@ If work is urgent and necessary because of any defective equipment or other emer
 
 (1) An Auckland water organisation that fails to comply with any of [sections 65](#DLM3338641), [66](#DLM3338642), and [69](#DLM3338645) commits an offence.
 
-(2) An Auckland water organisation that commits an offence against subsection (1) is liable on summary conviction to a fine not exceeding $10,000.
+(2) An Auckland water organisation that commits an offence against subsection (1) is liable on conviction to a fine not exceeding $10,000.
 
 (3) In addition to any penalty imposed under subsection (2), a court may make any order relating to compensation that it thinks fit.
 
 <details><summary>Amendment history</summary>
 
 - Section 74: added, on 1 November 2010, by [section 31](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016073) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 74(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1871,7 +1872,7 @@ If work is urgent and necessary because of any defective equipment or other emer
 
 #### 75 Offences relating to carrying out work on water supply or wastewater assets of Auckland water organisation without notice
 
-(1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $20,000 who wilfully or negligently carries out work on, or in relation to, a water supply or wastewater asset of an Auckland water organisation that is not a local authority without first—
+(1) Every person commits an offence and is liable on conviction to a fine not exceeding $20,000 who wilfully or negligently carries out work on, or in relation to, a water supply or wastewater asset of an Auckland water organisation that is not a local authority without first—
 
 - (a) notifying the organisation of the intention to carry out the work; and
 - (b) obtaining written authorisation from the organisation (which may include terms or conditions that the organisation thinks fit).
@@ -1893,6 +1894,7 @@ If work is urgent and necessary because of any defective equipment or other emer
 <details><summary>Amendment history</summary>
 
 - Section 75: added, on 1 November 2010, by [section 31](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016073) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 75(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1908,13 +1910,15 @@ If work is urgent and necessary because of any defective equipment or other emer
 - (d) a drainage work; or
 - (e) anything forming part of, or connected with, any water supply or wastewater work or property not referred to in paragraphs (a) to (d).
 
-(2) Every person commits an offence who wilfully destroys, damages, stops, obstructs, or interferes with a work or property and is liable on conviction on indictment to imprisonment for a term not exceeding 3 years or to a fine not exceeding $20,000, or to both.
+(2) Every person commits an offence who wilfully destroys, damages, stops, obstructs, or interferes with a work or property and is liable on conviction to imprisonment for a term not exceeding 3 years or to a fine not exceeding $20,000, or to both.
 
-(3) Every person commits an offence who negligently destroys, damages, stops, obstructs, or interferes with a work or property and is liable on summary conviction to a fine not exceeding $20,000.
+(3) Every person commits an offence who negligently destroys, damages, stops, obstructs, or interferes with a work or property and is liable on conviction to a fine not exceeding $20,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 76: added, on 1 November 2010, by [section 31](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016073) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 76(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 76(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3258,7 +3262,7 @@ A delegation under [clause 28](#DLM3338736) may be revoked at will by—
 
 ### 1 General
 
-This is a reprint of the Local Government (Auckland Council) Act 2009. The reprint incorporates all the amendments to the Act as at 13 June 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Government (Auckland Council) Act 2009. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3304,6 +3308,8 @@ Land Transport Management Amendment Act 2013 (2013 No 35): [section 72](../2013/
 [Local Government (Auckland Council) Amendment Act 2012](../2012/108-local-government-auckland-council-amendment-act-2012.md#DLM4990404) (2012 No 108)
 
 Local Government Act 2002 Amendment Act 2012 (2012 No 93): [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Local Government (Auckland Council) Amendment Act 2011](../2011/78-local-government-auckland-council-amendment-act-2011.md#DLM3989902) (2011 No 78)
 
