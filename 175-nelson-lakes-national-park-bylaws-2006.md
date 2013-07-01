@@ -10,15 +10,15 @@ gazetted: "2006-07-06"
 
 # Nelson Lakes National Park Bylaws 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/175-nelson-lakes-national-park-bylaws-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/175-nelson-lakes-national-park-bylaws-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/175-nelson-lakes-national-park-bylaws-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/175/en/2008-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/175-nelson-lakes-national-park-bylaws-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/175-nelson-lakes-national-park-bylaws-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/175-nelson-lakes-national-park-bylaws-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/175/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 September 2008
+**Version as at:** 1 July 2013
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Nelson Lakes National Park Bylaws 2006 are administered by the Department of Conservation.
+These bylaws are administered by the Department of Conservation.
 
 Pursuant to [section 56](../../../act/public/1980/66-national-parks-act-1980.md#DLM38246) of the National Parks Act 1980, the Minister of Conservation makes the following bylaws.
 
@@ -340,10 +340,16 @@ A person commits an offence against these bylaws if the person contravenes or fa
 
 #### 21 Penalties
 
-A person who commits an offence against these bylaws is liable, on summary conviction,—
+A person who commits an offence against these bylaws is liable, on conviction,—
 
 - (a) in the case of an offence against [bylaw 13(1)](#DLM395258), to a fine not exceeding $5,000:
 - (b) in any other case, to a fine not exceeding $500.
+
+<details><summary>Amendment history</summary>
+
+- Bylaw 21: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM395267"></a>
 
@@ -386,7 +392,7 @@ Date of notification in *Gazette*: 6 July 2006.
 
 ### 1 General
 
-This is a reprint of the Nelson Lakes National Park Bylaws 2006. The reprint incorporates all the amendments to the Nelson Lakes National Park Bylaws 2006 as at 4 September 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Nelson Lakes National Park Bylaws 2006. The reprint incorporates all the amendments to the bylaws as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -426,5 +432,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Nelson Lakes National Park Amendment Bylaws 2006](334-nelson-lakes-national-park-amendment-bylaws-2006.md#DLM414451) (SR 2006/334)
