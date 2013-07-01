@@ -10,9 +10,9 @@ gazetted: "1991-12-12"
 
 # Trade in Endangered Species Regulations 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/274-trade-in-endangered-species-regulations-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1991/274-trade-in-endangered-species-regulations-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1991/274-trade-in-endangered-species-regulations-1991.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1991/274/en/2008-10-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/274-trade-in-endangered-species-regulations-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1991/274-trade-in-endangered-species-regulations-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1991/274-trade-in-endangered-species-regulations-1991.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1991/274/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 October 2008
+**Version as at:** 1 July 2013
 
 Catherine A Tizard, Governor-General
 
@@ -133,11 +133,17 @@ Every person or institution, other than publicly-owned zoological gardens, wishi
 
 #### 7 Offences
 
-Every person commits an offence and is liable on summary conviction to a fine not exceeding $2,000 who—
+Every person commits an offence and is liable on conviction to a fine not exceeding $2,000 who—
 
 - (a) without reasonable excuse, fails to furnish to an Endangered Species Officer the particulars of parrots held in captivity, after being required to do so under [regulation 4](#DLM150370); or
 - (b) knowingly furnishes false particulars to an Endangered Species Officer or recklessly furnishes to such an officer particulars that are false in a material respect, after being required under [regulation 4](#DLM150370) to furnish particulars; or
 - (c) fails to furnish departure details to the Director-General in accordance with [regulation 5](#DLM150371).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
@@ -149,7 +155,7 @@ Date of notification in *Gazette*: 12 December 1991.
 
 ### 1 General
 
-This is a reprint of the Trade in Endangered Species Regulations 1991. The reprint incorporates all the amendments to the regulations as at 16 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Trade in Endangered Species Regulations 1991. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -189,5 +195,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Trade in Endangered Species Amendment Regulations 2008](../2008/317-trade-in-endangered-species-amendment-regulations-2008.md#DLM1608131) (SR 2008/317)
