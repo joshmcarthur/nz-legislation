@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (Auckland and Kermadec Areas Amateur Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/222/en/2012-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/222/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2012
+**Version as at:** 1 July 2013
 
 Paul Reeves, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry of Fisheries.
+These regulations are administered by the Ministry for Primary Industries.
 
 Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -636,21 +636,23 @@ No person shall take or be in possession of any spotted black groper taken from 
 
 #### 11 Offences and penalties
 
-(1) A person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 if the person contravenes, or fails to comply with, any of [regulations 3A(8)](#DLM114477), [3AB(2)](#DLM114486), [3B](#DLM114491), [3C](#DLM114497), [3D](#DLM114608), [4 to 6F](#DLM114610) (other than regulation [5(5)(c)](#DLM114612), [6C(1)(l)(iii)](#DLM114621), [6CA](#DLM1650508)), [7(1)](#DLM114638), [8](#DLM114642), [9](#DLM114644), or [10](#DLM114645).
+(1) A person commits an offence and is liable on conviction to a fine not exceeding $10,000 if the person contravenes, or fails to comply with, any of [regulations 3A(8)](#DLM114477), [3AB(2)](#DLM114486), [3B](#DLM114491), [3C](#DLM114497), [3D](#DLM114608), [4 to 6F](#DLM114610) (other than regulation [5(5)(c)](#DLM114612), [6C(1)(l)(iii)](#DLM114621), [6CA](#DLM1650508)), [7(1)](#DLM114638), [8](#DLM114642), [9](#DLM114644), or [10](#DLM114645).
 
-(2) A person commits a serious non-commercial offence and is liable on summary conviction to a fine not exceeding $20,000 if the person contravenes, or fails to comply with, any of [regulations 3A(9)](#DLM114477), [3AB(3)](#DLM114486), or [5(5)(c)](#DLM114612), or regulation [6C(1)(l)(iii)](#DLM114621) or [6CA](#DLM1650508).
+(2) A person commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000 if the person contravenes, or fails to comply with, any of [regulations 3A(9)](#DLM114477), [3AB(3)](#DLM114486), or [5(5)(c)](#DLM114612), or regulation [6C(1)(l)(iii)](#DLM114621) or [6CA](#DLM1650508).
 
 (3) It is a defence to a charge of possessing more than the specified maximum daily number of any fish in contravention of these regulations if the defendant satisfies the court that the number of fish possessed in excess of the relevant specified daily number were not taken in breach of the regulations.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 11: substituted, on 1 October 2001, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/265-fisheries-auckland-and-kermadec-areas-amateur-fishing-amendment-regulations-2001.md) of the Fisheries (Auckland and Kermadec Areas Amateur Fishing) Amendment Regulations 2001 (SR 2001/265).
+- Regulation 11(1): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Regulation 11(1): amended, on 20 November 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/402-fisheries-auckland-and-kermadec-areas-amateur-fishing-amendment-regulations-no.md) of the Fisheries (Auckland and Kermadec Areas Amateur Fishing) Amendment Regulations (No 3) 2008 (SR 2008/402).
 - Regulation 11(1): amended, on 1 April 2007, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/30-fisheries-auckland-and-kermadec-areas-amateur-fishing-amendment-regulations-2007.md) of the Fisheries (Auckland and Kermadec Areas Amateur Fishing) Amendment Regulations 2007 (SR 2007/30).
 - Regulation 11(1): amended, on 1 April 2007, by [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/30-fisheries-auckland-and-kermadec-areas-amateur-fishing-amendment-regulations-2007.md) of the Fisheries (Auckland and Kermadec Areas Amateur Fishing) Amendment Regulations 2007 (SR 2007/30).
 - Regulation 11(1): amended, on 1 October 2004, by [regulation 7(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/282-fisheries-auckland-and-kermadec-areas-amateur-fishing-amendment-regulations-2004.md) of the Fisheries (Auckland and Kermadec Areas Amateur Fishing) Amendment Regulations 2004 (SR 2004/282).
 - Regulation 11(1): amended, on 1 October 2004, by [regulation 7(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/282-fisheries-auckland-and-kermadec-areas-amateur-fishing-amendment-regulations-2004.md) of the Fisheries (Auckland and Kermadec Areas Amateur Fishing) Amendment Regulations 2004 (SR 2004/282).
 - Regulation 11(1): amended, on 2 October 2003, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/224-fisheries-auckland-and-kermadec-areas-amateur-fishing-amendment-regulations-no.md) of the Fisheries (Auckland and Kermadec Areas Amateur Fishing) Amendment Regulations (No 2) 2003 (SR 2003/224).
+- Regulation 11(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Regulation 11(2): amended, on 1 October 2008, by [regulation 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/266-fisheries-auckland-and-kermadec-areas-amateur-fishing-amendment-regulations-no.md) of the Fisheries (Auckland and Kermadec Areas Amateur Fishing) Amendment Regulations (No 2) 2008 (SR 2008/266).
 - Regulation 11(2): amended, on 1 October 2004, by [regulation 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/282-fisheries-auckland-and-kermadec-areas-amateur-fishing-amendment-regulations-2004.md) of the Fisheries (Auckland and Kermadec Areas Amateur Fishing) Amendment Regulations 2004 (SR 2004/282).
 - Regulation 11(2): amended, on 2 October 2003, by [regulation 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/224-fisheries-auckland-and-kermadec-areas-amateur-fishing-amendment-regulations-no.md) of the Fisheries (Auckland and Kermadec Areas Amateur Fishing) Amendment Regulations (No 2) 2003 (SR 2003/224).
@@ -692,7 +694,7 @@ Date of notification in *Gazette*: 4 September 1986.
 
 ### 1 General
 
-This is a reprint of the Fisheries (Auckland and Kermadec Areas Amateur Fishing) Regulations 1986. The reprint incorporates all the amendments to the regulations as at 1 May 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (Auckland and Kermadec Areas Amateur Fishing) Regulations 1986. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -734,6 +736,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Fisheries (Auckland and Kermadec Areas Amateur Fishing) Amendment Regulations 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/46-fisheries-auckland-and-kermadec-areas-amateur-fishing-amendment-regulations-2012.md) (SR 2012/46)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Fisheries (Auckland and Kermadec Areas Amateur Fishing) Amendment Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/289-fisheries-auckland-and-kermadec-areas-amateur-fishing-amendment-regulations-2011.md) (SR 2011/289)
 
