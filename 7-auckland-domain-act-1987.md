@@ -9,9 +9,9 @@ assent: "1987-12-16"
 
 # Auckland Domain Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1987/7-auckland-domain-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1987/7-auckland-domain-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1987/7-auckland-domain-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/local/1987/7/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1987/7-auckland-domain-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1987/7-auckland-domain-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1987/7-auckland-domain-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/local/1987/7/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2010
+**Version as at:** 1 July 2013
 
 **Assent:** 16 December 1987
 
@@ -174,7 +174,13 @@ Every person who—
 - (a) without the authority of the Council, lights or causes to be lighted on any part of the Domain a fire which damages the Domain or any thing (including plant life) in the Domain; or
 - (b) acts in contravention of or fails to comply with any provision of this Act or of any bylaw in force under this Act—
 
-commits an offence and is liable on summary conviction to a fine not exceeding $500 and, if the offence is a continuing one, to a further fine not exceeding $50 for every day or part of a day during which the offence has continued.
+commits an offence and is liable on conviction to a fine not exceeding $500 and, if the offence is a continuing one, to a further fine not exceeding $50 for every day or part of a day during which the offence has continued.
+
+<details><summary>Amendment history</summary>
+
+- Section 12: amended, on 1 July 2013, by [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM78186"></a>
 
@@ -300,7 +306,7 @@ The enactments specified in [Schedule 2](#DLM78193) are hereby repealed.
 
 ### 1 General
 
-This is a reprint of the Auckland Domain Act 1987. The reprint incorporates all the amendments to the Act as at 1 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Auckland Domain Act 1987. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -340,6 +346,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
 
