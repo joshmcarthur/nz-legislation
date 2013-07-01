@@ -10,9 +10,9 @@ gazetted: "2004-05-27"
 
 # Taupo Fishery Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/135-taupo-fishery-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/135-taupo-fishery-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/135-taupo-fishery-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/135/en/2004-05-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/135-taupo-fishery-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/135-taupo-fishery-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/135-taupo-fishery-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/135/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 May 2008
+**Version as at:** 1 July 2013
 
 Silvia Cartwright, Governor-General
 
@@ -473,10 +473,16 @@ A person must not deposit, and a manager or person in charge of any commercial f
 
 (1) Every person commits an offence who does any act in contravention of, or fails to comply with, these regulations.
 
-(2) Every person who commits an offence against these regulations is liable on summary conviction—
+(2) Every person who commits an offence against these regulations is liable on conviction—
 
 - (a) to a fine not exceeding $5,000 in respect of any offence; and
 - (b) in the case of an offence against [regulation 6](#DLM258431), [18](#DLM258445), [23](#DLM258450), [24](#DLM258452), [25](#DLM258454), [26](#DLM258455), or [39](#DLM258471), to a further fine not exceeding $10 for each fish in respect of which the offence was committed.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 29(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Taupo Fishery Advisory Committee
 
@@ -704,20 +710,6 @@ Waitahanui Angling Improvement Association
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
-<a id="DLM258484"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 July 2004, revoke and replace the Taupo Fishing Regulations 1984.
-
-The regulations contain a range of technical changes that take into account developments in angling techniques, fishing equipment, and fishery monitoring techniques since the 1984 regulations were made.
-
-The regulations do not carry forward Part 5 of the 1984 regulations which regulated the canning of trout.
-
-The changes in the regulations relate only to sports fish. The regulations do not change customary rights to take indigenous fish.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 27 May 2004.
@@ -726,7 +718,7 @@ Date of notification in *Gazette*: 27 May 2004.
 
 ### 1 General
 
-This is a reprint of the Taupo Fishery Regulations 2004. The reprint incorporates all the amendments to the regulations as at 28 May 2004, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Taupo Fishery Regulations 2004. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -766,3 +758,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
