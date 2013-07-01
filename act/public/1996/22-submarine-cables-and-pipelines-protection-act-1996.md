@@ -9,9 +9,9 @@ assent: "1996-05-16"
 
 # Submarine Cables and Pipelines Protection Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/22-submarine-cables-and-pipelines-protection-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/22-submarine-cables-and-pipelines-protection-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/22-submarine-cables-and-pipelines-protection-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/22/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/22-submarine-cables-and-pipelines-protection-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/22-submarine-cables-and-pipelines-protection-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/22-submarine-cables-and-pipelines-protection-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/22/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 July 2013
 
 **Assent:** 16 May 1996
 
@@ -185,9 +185,15 @@ A person who, in the course of laying or repairing a submarine cable or submarin
 
 (1) The owner of a submarine cable or submarine pipeline, as the case may be, shall, immediately after the use of the submarine cable or submarine pipeline has ceased, notify the Minister in writing that the cable or pipeline has ceased to be used.
 
-(2) Every person who fails to comply with this section commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
+(2) Every person who fails to comply with this section commits an offence and is liable on conviction to a fine not exceeding $5,000.
 
 1966 No 5 s 6A; 1977 No 96 s 3
+
+<details><summary>Amendment history</summary>
+
+- Section 9(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM375860"></a>
 
@@ -213,7 +219,7 @@ be removed by the owner of the submarine cable or submarine pipeline, at the own
 
 #### 11 Offence to damage submarine cable or pipeline
 
-(1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $250,000 who—
+(1) Every person commits an offence and is liable on conviction to a fine not exceeding $250,000 who—
 
 - (a) wilfully or negligently either damages, or causes or permits a ship or equipment belonging to a ship to damage, a submarine cable or submarine pipeline; or
 - (b) is the owner or master of a ship that is used in the commission of an offence against paragraph (a).
@@ -225,6 +231,12 @@ be removed by the owner of the submarine cable or submarine pipeline, at the own
 (4) For the purposes of this section, a person who causes an event by an act or omission which he or she knows would probably cause it, being reckless whether that event happens or not, is deemed to have caused it wilfully.
 
 1966 No 5 s 4
+
+<details><summary>Amendment history</summary>
+
+- Section 11(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Prohibition on certain activities in protected areas
 
@@ -287,9 +299,9 @@ be removed by the owner of the submarine cable or submarine pipeline, at the own
 - (a) fishing operations are conducted from a ship in an area declared to be a protected area in respect of that ship under [section 12(1)](#DLM375864); or
 - (b) a ship is anchored in any such area—
 
-the owner and the master of the ship each commits an offence and is each liable on summary conviction to the appropriate penalty under [section 15](#DLM375867).
+the owner and the master of the ship each commits an offence and is each liable on conviction to the appropriate penalty under [section 15](#DLM375867).
 
-(2) Subject to subsection (3), every person who fails to comply with, or acts in contravention of, an Order in Council under [section 12(1)](#DLM375864) commits an offence and is liable on summary conviction to the appropriate penalty under [section 15](#DLM375867).
+(2) Subject to subsection (3), every person who fails to comply with, or acts in contravention of, an Order in Council under [section 12(1)](#DLM375864) commits an offence and is liable on conviction to the appropriate penalty under [section 15](#DLM375867).
 
 (3) A person is not liable for an offence against this section involving a ship to which a notice under [section 12(6)](#DLM375864) applies.
 
@@ -309,6 +321,13 @@ it shall be presumed that, in the absence of evidence to the contrary, fishing o
 
 1966 No 5 s 7A(1); 1977 No 96 s 5
 
+<details><summary>Amendment history</summary>
+
+- Section 13(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 13(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM375866"></a>
 
 #### 14 Defences in respect of certain offences
@@ -323,7 +342,7 @@ it shall be presumed that, in the absence of evidence to the contrary, fishing o
 
 #### 15 Penalties in respect of certain offences
 
-Every person who commits an offence against [section 13](#DLM375865) is liable on summary conviction,—
+Every person who commits an offence against [section 13](#DLM375865) is liable on conviction,—
 
 - (a) to a fine not exceeding $100,000, if—
   - (i) the offence was committed in the course of conducting an activity for the purpose of producing a commercial gain; or
@@ -331,6 +350,12 @@ Every person who commits an offence against [section 13](#DLM375865) is liable o
 - (b) to a fine not exceeding $20,000, if the offence was committed, otherwise than in any of the circumstances specified in paragraph (a).
 
 1966 No 5 s 7A(2); 1977 No 96 s 5
+
+<details><summary>Amendment history</summary>
+
+- Section 15: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Appointment and powers of protection officers, etc
 
@@ -348,9 +373,15 @@ Every person who commits an offence against [section 13](#DLM375865) is liable o
 
 (1) If a protection officer believes on reasonable grounds that a ship or equipment belonging to a ship is being used in a protected area in the commission of an offence against [section 13](#DLM375865), the protection officer may, by any means of communication, order the master of the ship to remove the ship from that area.
 
-(2) Without derogating from any other provision of this Act, a master who, without reasonable cause, fails within a reasonable period of time to comply with an order given under this section, commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+(2) Without derogating from any other provision of this Act, a master who, without reasonable cause, fails within a reasonable period of time to comply with an order given under this section, commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 1966 No 5 s 7B; 1977 No 96 s 5
+
+<details><summary>Amendment history</summary>
+
+- Section 17(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM375871"></a>
 
@@ -383,7 +414,13 @@ Every person who commits an offence against [section 13](#DLM375865) is liable o
 
 the master of the ship must advise the protection officer of the master's name, owner's name, ship's name, place of registry, register number, and such further information as may be relevant to the identity of the master and owner and the identity of the ship that may be requested by the protection officer.
 
-(2) A master who, without reasonable cause, fails within a reasonable period of time to comply with subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
+(2) A master who, without reasonable cause, fails within a reasonable period of time to comply with subsection (1) commits an offence and is liable on conviction to a fine not exceeding $5,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 19(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Powers of enforcement officers, etc
 
@@ -412,9 +449,15 @@ the master of the ship must advise the protection officer of the master's name, 
 - (c) a record, book, graph, or drawing; and
 - (d) a photograph, film, negative, tape, disk, or other device in which 1 or more visual images are embodied or stored so as to be capable (with or without the aid of equipment) of being reproduced.
 
-(5) Every person who fails without reasonable cause to comply with subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
+(5) Every person who fails without reasonable cause to comply with subsection (1) commits an offence and is liable on conviction to a fine not exceeding $5,000.
 
 1991 No 18 [s 13](../1991/18-driftnet-prohibition-act-1991.md#DLM228981)
+
+<details><summary>Amendment history</summary>
+
+- Section 20(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM375876"></a>
 
@@ -422,12 +465,18 @@ the master of the ship must advise the protection officer of the master's name, 
 
 (1) An enforcement officer may seize a ship or other property if the officer believes on reasonable grounds that the ship or other property is being used in the commission of an offence against [section 13](#DLM375865).
 
-(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 who—
+(2) Every person commits an offence and is liable on conviction to a fine not exceeding $10,000 who—
 
 - (a) resists or obstructs an enforcement officer exercising the power of seizure under this section; or
 - (b) fails without reasonable cause to comply with the requirements of an enforcement officer exercising the power of seizure under this section.
 
 1991 No 18 [s 15](../1991/18-driftnet-prohibition-act-1991.md#DLM228983)
+
+<details><summary>Amendment history</summary>
+
+- Section 21(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM375877"></a>
 
@@ -456,14 +505,22 @@ Every enforcement officer exercising a power conferred by [section 20](#DLM37587
 
 (1) Subject to [sections 25](#DLM375881) and [26](#DLM375882), property seized under [section 21](#DLM375876) shall be held in the custody of the Crown and shall not be released until—
 
-- (a) a decision is made not to lay an information in respect of the alleged offence for which the property was seized; or
-- (b) an information against the person charged with the offence for which the property was seized is dismissed,—
+- (a) a decision is made not to file a charging document in respect of the alleged offence for which the property was seized; or
+- (b) a charge against the person charged with the offence for which the property was seized is dismissed,—
 
 and, in that event, it must be released immediately from the custody of the Crown.
 
-(2) The decision whether or not to lay an information in respect of an alleged offence for which property is seized under [section 21](#DLM375876) shall be made as soon as reasonably practicable after the property is seized.
+(2) The decision whether or not to file a charging document in respect of an alleged offence for which property is seized under [section 21](#DLM375876) shall be made as soon as reasonably practicable after the property is seized.
 
 1991 No 18 [s 16](../1991/18-driftnet-prohibition-act-1991.md#DLM228984)
+
+<details><summary>Amendment history</summary>
+
+- Section 24(1)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 24(1)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 24(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM375881"></a>
 
@@ -543,7 +600,7 @@ is, in the absence of proof to the contrary, sufficient evidence that the ship w
 
 #### 29 Offence to tamper or interfere with approved maritime surveillance equipment
 
-Every person commits an offence and is liable on summary conviction to a fine not exceeding $5,000 who—
+Every person commits an offence and is liable on conviction to a fine not exceeding $5,000 who—
 
 - (a) tampers with approved maritime surveillance equipment; or
 - (b) interferes with—
@@ -551,6 +608,12 @@ Every person commits an offence and is liable on summary conviction to a fine no
   - (ii) the operation of approved maritime surveillance equipment.
 
 1962 No 135 [s 42(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md); 1992 No 108 s 8
+
+<details><summary>Amendment history</summary>
+
+- Section 29: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM375887"></a>
 
@@ -705,7 +768,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 ### 1 General
 
-This is a reprint of the Submarine Cables and Pipelines Protection Act 1996. The reprint incorporates all the amendments to the Act as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Submarine Cables and Pipelines Protection Act 1996. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -745,6 +808,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
 
