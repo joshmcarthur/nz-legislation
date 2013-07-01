@@ -9,9 +9,9 @@ assent: "2011-08-29"
 
 # Student Loan Scheme Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2013-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2013
+**Version as at:** 1 July 2013
 
 **Assent:** 29 August 2011
 
@@ -3670,34 +3670,49 @@ where—
 
 <a id="DLM3180351"></a>
 
-#### 164 Proceedings to be taken summarily
+#### 164 Proceedings to be commenced by Commissioner
 
-A proceeding for an offence against [section 163](#DLM3180350) must be taken by way of summary prosecution before a District Court Judge upon the information of the Commissioner.
+A proceeding for an offence against [section 163](#DLM3180350) must be commenced by the filing of a charging document in the name of the Commissioner.
 
-1992 No 141 [s 82](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+<details><summary>Amendment history</summary>
+
+- Section 164: replaced, on 1 July 2013, by [section 413](81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM3180352"></a>
 
-#### 165 Information may charge several offences
+#### 165 Charge may charge several offences
 
-(1) An information may charge the defendant with any number of offences against [section 163](#DLM3180350) if those offences are founded on the same set of facts, or form or are part of a series of offences of the same or similar character.
+(1) A charge may charge the defendant with any number of offences against [section 163](#DLM3180350) if those offences are founded on the same set of facts, or form or are part of a series of offences of the same or similar character.
 
-(2) If an information charges more than 1 offence,—
+(2) If a charging document charges more than 1 offence,—
 
-- (a) particulars of each offence charged must be set out separately in the information; and
+- (a) particulars of each offence charged must be set out separately in the charging document; and
 - (b) all of those charges must be heard together, unless the court, either before or at any time during the hearing, considers it just that any charge should be heard separately and makes an order to that effect.
 
 1992 No 141 [s 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 165 heading: amended, on 1 July 2013, by [section 413](81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 165(1): amended, on 1 July 2013, by [section 413](81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 165(2): amended, on 1 July 2013, by [section 413](81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 165(2)(a): amended, on 1 July 2013, by [section 413](81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM3180353"></a>
 
-#### 166 Information may be laid within 10 years
+#### 166 Time for filing charging document
 
-(1) An information for an offence against [section 163](#DLM3180350) may be laid at any time within 10 years after the end of the tax year in which the offence was committed.
+Despite anything to the contrary in [section 25](81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against [section 163](#DLM3180350) ends on the date that is 10 years after the end of the year in which the offence was committed.
 
-(2) Subsection (1) applies despite anything in the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) or in any other Act.
+<details><summary>Amendment history</summary>
 
-1992 No 141 [s 84](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+- Section 166: replaced, on 1 July 2013, by [section 413](81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM3180354"></a>
 
@@ -5846,7 +5861,7 @@ Paragraph (c)(v) of the definition of **spousal or partner's income** in [regula
 
 ### 1 General
 
-This is a reprint of the Student Loan Scheme Act 2011. The reprint incorporates all the amendments to the Act as at 1 April 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Student Loan Scheme Act 2011. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5894,5 +5909,7 @@ Student Loan Scheme (Repayment Percentage) Regulations 2012 (SR 2012/192): [regu
 [Student Loan Scheme (Budget Measures) Amendment Act 2012](../2012/39-student-loan-scheme-budget-measures-amendment-act-2012.md#DLM4489603) (2012 No 39)
 
 [Student Loan Scheme Amendment Act 2012](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989003) (2012 No 32)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](81-criminal-procedure-act-2011.md#DLM3360714)
 
 Student Loan Scheme Act 2011 (2011 No 62): [section 218(2)](#DLM3180441)
