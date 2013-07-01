@@ -9,9 +9,9 @@ assent: "1914-11-02"
 
 # Riccarton Bush Act 1914
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1914/15-riccarton-bush-act-1914.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1914/15-riccarton-bush-act-1914.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1914/15-riccarton-bush-act-1914.md) · [Official version](https://www.legislation.govt.nz/act/local/1914/15/en/2012-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1914/15-riccarton-bush-act-1914.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1914/15-riccarton-bush-act-1914.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1914/15-riccarton-bush-act-1914.md) · [Official version](https://www.legislation.govt.nz/act/local/1914/15/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 November 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 2 November 1914
 
@@ -382,10 +382,11 @@ If within the said Riccarton Bush any person is found in possession of any or an
 
 #### 19 Penalty
 
-Every person who commits any breach of any by-law under this Act is liable to a penalty not exceeding $1,000, and shall also be liable to pay the amount of any damage done by such person, which penalty and damage may be recovered in a summary way.
+Every person who commits any breach of any by-law under this Act is liable on conviction to a penalty not exceeding $1,000, and shall also be liable to pay the amount of any damage done by such person, which penalty and damage may be recovered in accordance with [Part 3](../../public/1957/87-summary-proceedings-act-1957.md#DLM311863) of the Summary Proceedings Act 1957.
 
 <details><summary>Amendment history</summary>
 
+- Section 19: amended, on 1 July 2013, by [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 19: amended, on 14 November 2012, by [section 9](../2012/4-riccarton-bush-amendment-act-2012.md#DLM4501322) of the Riccarton Bush Amendment Act 2012 (2012 No 4 (L)).
 
 </details>
@@ -621,7 +622,7 @@ All that area in the Canterbury Land District, containing 15 acres 2 roods and 3
 
 ### 1 General
 
-This is an eprint of the Riccarton Bush Act 1914. The eprint incorporates all the amendments to the Act as at 14 November 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Riccarton Bush Act 1914. The eprint incorporates all the amendments to the Act as at 1 July 2013. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -632,3 +633,5 @@ This eprint has not been officialised. For more information about eprints and of
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 [Riccarton Bush Amendment Act 2012](../2012/4-riccarton-bush-amendment-act-2012.md#DLM4501300) (2012 No 4 (L))
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
