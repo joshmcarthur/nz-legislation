@@ -9,9 +9,9 @@ assent: "1997-08-20"
 
 # Trans-Tasman Mutual Recognition Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/60/en/2011-09-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/60/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 September 2011
+**Version as at:** 1 July 2013
 
 **Assent:** 20 August 1997
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Economic Development.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 An Act to provide for the recognition in New Zealand of regulatory standards adopted in Australia regarding goods and occupations
 
@@ -1133,9 +1133,15 @@ The Tribunal must conduct any review with as little formality and technicality, 
 
 (6) The Tribunal may make an order prohibiting the publication of any report or description of a review or of any part of a review.
 
-(7) Every person commits an offence and is liable on summary conviction to a fine not exceeding $3,000 who, without reasonable excuse, acts in contravention of any order made by the Tribunal under subsection (6).
+(7) Every person commits an offence and is liable on conviction to a fine not exceeding $3,000 who, without reasonable excuse, acts in contravention of any order made by the Tribunal under subsection (6).
 
 (8) Any sitting of the Tribunal may be adjourned from time to time and from place to place.
+
+<details><summary>Amendment history</summary>
+
+- Section 61(7): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM411351"></a>
 
@@ -1205,7 +1211,7 @@ The Tribunal must conduct any review with as little formality and technicality, 
 
 #### 66 Witnesses' allowances
 
-(1) Every witness attending before the Tribunal to give evidence under a summons is entitled to be paid witnesses' fees, allowances, and travelling expenses according to the scales for the time being prescribed by regulations made under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), and those regulations apply accordingly.
+(1) Every witness attending before the Tribunal to give evidence under a summons is entitled to be paid witnesses' fees, allowances, and travelling expenses according to the scales for the time being prescribed by regulations made under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902), and those regulations apply accordingly.
 
 (2) On each occasion on which the Tribunal issues a summons under [section 64](#DLM411353), the Tribunal, or the individual exercising the power of the Tribunal under section 64(3), must fix an amount that, on the service of the summons, or at some other reasonable time before the date on which the witness is required to attend, must be paid or tendered to the witness.
 
@@ -1214,6 +1220,12 @@ The Tribunal must conduct any review with as little formality and technicality, 
 (4) If a party to the review has requested the issue of the witness summons, the fees, allowances, and travelling expenses payable to the witness must be paid by that party.
 
 (5) If the Tribunal has of its own motion issued the witness summons, the fees, allowances, and travelling expenses payable to the witness must be paid by the Crown.
+
+<details><summary>Amendment history</summary>
+
+- Section 66(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM411356"></a>
 
@@ -1233,15 +1245,21 @@ The Tribunal must conduct any review with as little formality and technicality, 
 - (b) refuses to be sworn or to give evidence, or, having been sworn, refuses to answer any question that the person is lawfully required by the Tribunal or any member of it to answer concerning the review; or
 - (c) fails to produce any such paper, document, record, or thing.
 
-(2) Every person who commits an offence against subsection (1) is liable on summary conviction to a fine not exceeding $1,500.
+(2) Every person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding $1,500.
 
 (3) No person summoned to attend before the Tribunal may be convicted of an offence against subsection (1) unless there was tendered or paid to that person travelling expenses in accordance with [section 66](#DLM411355).
+
+<details><summary>Amendment history</summary>
+
+- Section 68(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM411358"></a>
 
 #### 69 Contempt of Tribunal
 
-(1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who—
+(1) Every person commits an offence and is liable on conviction to a fine not exceeding $1,000 who—
 
 - (a) assaults, threatens, or intimidates, or intentionally insults, the Tribunal or any member of it or any special adviser to or officer of the Tribunal, during a sitting of the Tribunal, or in going to, or returning from, any sitting; or
 - (b) intentionally interrupts the proceedings of the Tribunal or otherwise misbehaves while the Tribunal is sitting; or
@@ -1251,6 +1269,7 @@ The Tribunal must conduct any review with as little formality and technicality, 
 
 <details><summary>Amendment history</summary>
 
+- Section 69(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 69(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -1748,7 +1767,7 @@ to the extent that it deals with any requirement described in [section 10(2)](#D
 
 ### 1 General
 
-This is a reprint of the Trans-Tasman Mutual Recognition Act 1997. The reprint incorporates all the amendments to the Act as at 16 September 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Trans-Tasman Mutual Recognition Act 1997. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1788,6 +1807,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Trade Marks Amendment Act 2011 (2011 No 71): [section 29](../2011/71-trade-marks-amendment-act-2011.md#DLM2290135)
 
