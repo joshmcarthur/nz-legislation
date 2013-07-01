@@ -9,9 +9,9 @@ assent: "1998-03-18"
 
 # Postal Services Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/2-postal-services-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/2-postal-services-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/2-postal-services-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/2/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/2-postal-services-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/2-postal-services-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/2-postal-services-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/2/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 July 2013
 
 **Assent:** 18 March 1998
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Economic Development.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 An Act to regulate the provision of postal services
 
@@ -144,9 +144,15 @@ This Act binds the Crown.
 - (c) that company name of the postal operator appears in full on the stamp; and
 - (d) the words “New Zealand” or, as the case requires, the abbreviation of those words appears on the stamp in the same typeface and point size as the company name appears.
 
-(3) Every person commits an offence against this Act and is liable to a fine of not more than $10,000 who issues any postage stamp in contravention of subsection (1).
+(3) Every person commits an offence against this Act and is liable on conviction to a fine of not more than $10,000 who issues any postage stamp in contravention of subsection (1).
 
 1987 No 113 s 4
+
+<details><summary>Amendment history</summary>
+
+- Section 4(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Detention and examination of postal articles
 
@@ -254,9 +260,15 @@ an opportunity to be heard.
 
 (3) If the court is satisfied that the postal article that was the subject of the prosecution should be restored to a person other than the person convicted, it may so direct.
 
-(4) Any person aggrieved by an order made under subsection (1) for the forfeiture of any postal article may (whatever the amount involved) appeal from that order in the manner provided by the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), and, until the appeal is determined or abandoned, the order is suspended and must not be carried into effect.
+(4) Any person aggrieved by an order made under subsection (1) for the forfeiture of any postal article may (whatever the amount involved) appeal from that order in the manner provided by [subpart 4](../2011/81-criminal-procedure-act-2011.md#DLM3360417) of Part 6 of the Criminal Procedure Act 2011, and, until the appeal is determined or abandoned, the order is suspended and must not be carried into effect.
 
 1993 No 94 [ss 136](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314181), [137](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314182)
+
+<details><summary>Amendment history</summary>
+
+- Section 8(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM423709"></a>
 
@@ -340,10 +352,16 @@ No action lies against any person for any act done in good faith in pursuance or
 
 #### 13 Offences
 
-Every postal operator commits an offence and is liable to a fine of not more than $10,000 who—
+Every postal operator commits an offence and is liable on conviction to a fine of not more than $10,000 who—
 
 - (a) fails, without reasonable excuse, to properly keep records sufficient to satisfy the requirements of subsections (1) to (3) of [section 12](#DLM423713); or
 - (b) fails, without reasonable excuse, to comply with the requirements of section 12(4) or section 12(5).
+
+<details><summary>Amendment history</summary>
+
+- Section 13: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM423715"></a>
 
@@ -436,9 +454,15 @@ If a postal operator has kept a postal article to which [section 16](#DLM423719)
 
 (2) Every person, other than an officer, employee, or agent of a postal operator acting in the course of that person's duty, commits an offence against this Act who, having examined the contents of a postal article not intended for that person, divulges without reasonable excuse to any person any information obtained by the first-mentioned person from or as to the contents of the postal article.
 
-(3) Every person who commits an offence against this section is liable to imprisonment for not more than 6 months or a fine of not more than $5,000.
+(3) Every person who commits an offence against this section is liable on conviction to imprisonment for not more than 6 months or a fine of not more than $5,000.
 
 1987 No 113 s 11
+
+<details><summary>Amendment history</summary>
+
+- Section 20(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM423725"></a>
 
@@ -462,9 +486,15 @@ Every person commits an offence against this Act who, with the intention of offe
 
 (1) Every person commits an offence against this Act who wilfully and without reasonable excuse opens or causes to be opened any postal article that is not addressed to that person.
 
-(2) Every person who commits an offence against subsection (1) is liable to imprisonment for not more than 6 months or a fine of not more than $5,000.
+(2) Every person who commits an offence against subsection (1) is liable on conviction to imprisonment for not more than 6 months or a fine of not more than $5,000.
 
 1987 No 113 s 14
+
+<details><summary>Amendment history</summary>
+
+- Section 23(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM423728"></a>
 
@@ -475,7 +505,7 @@ Every person commits an offence against this Act who, with the intention of offe
 - (a) any postal article containing any explosive, dangerous, or destructive substance or fluid; or
 - (b) any postal article containing any matter or thing capable, as packed, of causing injury to any person.
 
-(2) Every person who commits an offence against subsection (1) is liable to imprisonment for not more than 1 year or a fine of not more than $10,000.
+(2) Every person who commits an offence against subsection (1) is liable on conviction to imprisonment for not more than 1 year or a fine of not more than $10,000.
 
 (3) Every person commits an offence against this Act who posts, or causes to be posted, any postal article containing any matter or thing capable, as packed, of causing damage to any postal article.
 
@@ -486,6 +516,12 @@ Every person commits an offence against this Act who, with the intention of offe
 - (c) any other matter prescribed for the purposes of this paragraph by regulations made under this Act.
 
 1987 No 113 s 15
+
+<details><summary>Amendment history</summary>
+
+- Section 24(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM423729"></a>
 
@@ -526,10 +562,16 @@ No person may commence or carry on business as a postal operator unless that per
 
 (1) Every person commits an offence who, not being registered as a postal operator under this Act, commences or carries on business as a postal operator.
 
-(2) Every person who commits an offence against this section is liable—
+(2) Every person who commits an offence against this section is liable on conviction—
 
 - (a) to a fine of not more than $10,000; and
 - (b) to a further fine of not more than $1,000 for every day or part of a day during which the offence continues.
+
+<details><summary>Amendment history</summary>
+
+- Section 28(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Registration of postal operators
 
@@ -574,7 +616,13 @@ No person may commence or carry on business as a postal operator unless that per
 - (b) produces to the Secretary, or makes use of, any document knowing it to contain any such declaration or representation; or
 - (c) produces to the Secretary, or makes use of, any document knowing that it is not genuine.
 
-(2) Every person who commits an offence against this section is liable to a fine of not more than $10,000.
+(2) Every person who commits an offence against this section is liable on conviction to a fine of not more than $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 31(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Register of postal operators
 
@@ -613,7 +661,13 @@ No person may commence or carry on business as a postal operator unless that per
 - (a) be in writing; and
 - (b) be accompanied by the prescribed fee (if any).
 
-(4) Every person commits an offence and is liable to a fine of not more than $1,000 who fails, without reasonable excuse, to comply with the requirements of subsection (1) or subsection (2).
+(4) Every person commits an offence and is liable on conviction to a fine of not more than $1,000 who fails, without reasonable excuse, to comply with the requirements of subsection (1) or subsection (2).
+
+<details><summary>Amendment history</summary>
+
+- Section 33(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM423743"></a>
 
@@ -682,7 +736,13 @@ is for all purposes sufficient evidence of the matters specified in the certific
 
 (2) Subsection (1) does not apply if the postal operator's postal identifier is already affixed to, or impressed or printed on, the postal article.
 
-(3) Every postal operator commits an offence and is liable to a fine of not more than $10,000 who fails, without reasonable excuse, to comply with the requirements of subsection (1).
+(3) Every postal operator commits an offence and is liable on conviction to a fine of not more than $10,000 who fails, without reasonable excuse, to comply with the requirements of subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 39(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Erection of public letterboxes
 
@@ -716,11 +776,17 @@ is for all purposes sufficient evidence of the matters specified in the certific
 
 #### 42 Offence
 
-(1) Every postal operator commits an offence and is liable to a fine of not more than $10,000 who fails to comply with [section 40](#DLM423753) or [section 41](#DLM423754).
+(1) Every postal operator commits an offence and is liable on conviction to a fine of not more than $10,000 who fails to comply with [section 40](#DLM423753) or [section 41](#DLM423754).
 
 (2) In addition to any fine imposed pursuant to subsection (1), the court may make any order relating to compensation that it thinks fit.
 
 1987 No 116 [s 15B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md); 1992 No 122 [s 26](../1992/122-electricity-act-1992.md#DLM282476)
+
+<details><summary>Amendment history</summary>
+
+- Section 42(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM423756"></a>
 
@@ -760,7 +826,13 @@ No person is entitled to compensation, and no liability is imposed on the Crown 
 
 (1) A postal operator that intends to cease to carry on business as a postal operator must notify the Secretary of that intention at least 1 month before ceasing to carry on that business.
 
-(2) Every person commits an offence and is liable to a fine of not more than $1,000 who fails, without reasonable excuse, to comply with the requirements of subsection (1).
+(2) Every person commits an offence and is liable on conviction to a fine of not more than $1,000 who fails, without reasonable excuse, to comply with the requirements of subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 46(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM423762"></a>
 
@@ -777,7 +849,13 @@ No person is entitled to compensation, and no liability is imposed on the Crown 
 
 (2) Every person commits an offence who fails, without reasonable excuse, to comply with any of the requirements of subsection (1).
 
-(3) Every person who commits an offence against this section is liable to a fine of not more than $10,000.
+(3) Every person who commits an offence against this section is liable on conviction to a fine of not more than $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 47(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Designated postal operators
 
@@ -907,35 +985,56 @@ The Minister may at any time—
 
 (2) Every person commits an offence against this section who makes a false declaration when supplying any statement, report, agreement, accounts, or other information pursuant to [section 55](#DLM423772).
 
-(3) Every person who commits an offence against subsection (1) is liable to a fine of not more than $200,000 and, if the offence is a continuing one, to a further fine of not more than $10,000 for every day or part of a day during which the offence continues.
+(3) Every person who commits an offence against subsection (1) is liable on conviction to a fine of not more than $200,000 and, if the offence is a continuing one, to a further fine of not more than $10,000 for every day or part of a day during which the offence continues.
 
-(4) Every person who commits an offence against subsection (2) is liable to a fine of not more than $20,000.
+(4) Every person who commits an offence against subsection (2) is liable on conviction to a fine of not more than $20,000.
 
 1992 No 122 [s 172](../1992/122-electricity-act-1992.md#DLM283392)
+
+<details><summary>Amendment history</summary>
+
+- Section 56(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 56(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM423776"></a>
 
 #### 57 Penalty
 
-Every person who commits an offence against this Act, or against any regulations made under this Act, for which no penalty is provided in any other provision of this Act or in any regulations made under this Act is liable to a fine of not more than $5,000.
+Every person who commits an offence against this Act, or against any regulations made under this Act, for which no penalty is provided in any other provision of this Act or in any regulations made under this Act is liable on conviction to a fine of not more than $5,000.
 
 1987 No 113 s 17(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 57: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM423777"></a>
 
 #### 58 Offences punishable on summary conviction
 
-Every offence against this Act or any regulations made under this Act is punishable on summary conviction.
+<details><summary>Amendment history</summary>
+
+- Section 58: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM423778"></a>
 
 #### 59 Time for bringing prosecution extended
 
-(1) An information for an offence against this Act or any regulations made under this Act may be laid at any time within 12 months from the time when the matter of the information arose.
+<details><summary>Amendment history</summary>
 
-(2) This section overrides [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957.
+- Section 59: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
-1987 No 113 s 17(2)
+</details>
+
+*\[Repealed\]*
 
 ### Regulations—General
 
@@ -1136,7 +1235,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 ### 1 General
 
-This is a reprint of the Postal Services Act 1998. The reprint incorporates all the amendments to the Act as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Postal Services Act 1998. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -1176,6 +1275,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
 
