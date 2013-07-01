@@ -10,9 +10,9 @@ gazetted: "1981-09-22"
 
 # Family Proceedings Rules 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1981/261-family-proceedings-rules-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1981/261-family-proceedings-rules-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1981/261-family-proceedings-rules-1981.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1981/261/en/2009-08-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1981/261-family-proceedings-rules-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1981/261-family-proceedings-rules-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1981/261-family-proceedings-rules-1981.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1981/261/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 August 2009
+**Version as at:** 1 July 2013
 
 David Beattie, Governor-General
 
@@ -20,11 +20,11 @@ David Beattie, Governor-General
 
 At the Government House at Wellington this 21st day of September 1981
 
-Present:<br>Her Excellency the Governor-General in Council
+Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These rules are administered by the Ministry of Justice.
 
@@ -92,7 +92,7 @@ SR 1969/262 r 2
 
 **address for service** means the address of a place in New Zealand where any document may be left for the party giving the address, which address shall not be that of a Post Office box, a document exchange, or a rural delivery
 
-**Christmas vacation** has the same meaning as it has in rule 3(1) of the District Courts Rules
+**Christmas vacation** has the same meaning as it has in [rule 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the District Courts Rules
 
 **court**—
 
@@ -119,10 +119,10 @@ SR 1964/181 r 2; SR 1969/262 r 3
 
 - Rule 3(1) **Acts**: amended, on 1 July 2005, by [rule 4](../2005/100-family-proceedings-amendment-rules-2005.md#DLM326084) of the Family Proceedings Amendment Rules 2005 (SR 2005/100).
 - Rule 3(1) **Christmas vacation**: inserted, on 1 July 1995, by rule 2(1) of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
-- Rule 3(1) **court**: substituted, on 21 October 2002, by [rule 4(1)](../2002/262-family-proceedings-amendment-rules-2002.md#DLM153099) of the Family Proceedings Amendment Rules 2002 (SR 2002/262).
-- Rule 3(1) **District Courts Rules**: substituted, on 1 July 1995, by rule 2(2) of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
-- Rule 3(1) **Judge**: substituted, on 21 October 2002, by [rule 4(2)](../2002/262-family-proceedings-amendment-rules-2002.md#DLM153099) of the Family Proceedings Amendment Rules 2002 (SR 2002/262).
-- Rule 3(1) **Registrar's list**: added, on 1 July 1995, by rule 2(3) of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
+- Rule 3(1) **court**: replaced, on 21 October 2002, by [rule 4(1)](../2002/262-family-proceedings-amendment-rules-2002.md#DLM153099) of the Family Proceedings Amendment Rules 2002 (SR 2002/262).
+- Rule 3(1) **District Courts Rules**: replaced, on 1 July 1995, by rule 2(2) of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
+- Rule 3(1) **Judge**: replaced, on 21 October 2002, by [rule 4(2)](../2002/262-family-proceedings-amendment-rules-2002.md#DLM153099) of the Family Proceedings Amendment Rules 2002 (SR 2002/262).
+- Rule 3(1) **Registrar's list**: inserted, on 1 July 1995, by rule 2(3) of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
 
 </details>
 
@@ -153,7 +153,7 @@ SR 1969/262 r 4; SR 1981/259 r 6
 
 the court may give such directions with respect to the procedure and practice to be followed in the case as the court considers necessary to promote the ends of justice.
 
-(6) Every Judge may from time to time give such directions, not inconsistent with any enactment or these rules, as he thinks proper for regulating the business of the court over which he presides.
+(6) Every Judge may from time to time give such directions, not inconsistent with any enactment or these rules, as he or she thinks proper for regulating the business of the court over which he or she presides.
 
 SR 1969/262 r 5; SR 1981/259 r 7; Family Law Regulations r 5(1) (Aust)
 
@@ -195,12 +195,12 @@ SR 1964/181 r 3; SR 1969/262 r 7
 
 (1) Subject to subclause (2), the following persons may search the records of and the documents filed in the District Court in relation to any proceedings under either of the Acts, namely:
 
-- (a) a party to the proceedings, or his solicitor or an agent of his solicitor:
-- (b) any other person who satisfies the Registrar that he has a proper interest in the proceedings.
+- (a) a party to the proceedings, or his or her solicitor or an agent of his or her solicitor:
+- (b) any other person who satisfies the Registrar that he or she has a proper interest in the proceedings.
 
-(2) If the Registrar considers that it would contravene a direction given by a Judge to permit a person referred to in subclause (1)(a) or (b) to inspect any particular document, or that there is some other special reason why the person should not search any particular document, he may decline to permit that person to search that document.
+(2) If the Registrar considers that it would contravene a direction given by a Judge to permit a person referred to in subclause (1)(a) or (b) to inspect any particular document, or that there is some other special reason why the person should not search any particular document, he or she may decline to permit that person to search that document.
 
-(3) If a person referred to in subclause (1)(a) or (b) disputes the exercise by the Registrar of the power conferred on him by subclause (1) or subclause (2), the Registrar shall, on that person's request, submit the request to a Judge, whose decision shall be final.
+(3) If a person referred to in subclause (1)(a) or (b) disputes the exercise by the Registrar of the power conferred on him or her by subclause (1) or subclause (2), the Registrar shall, on that person's request, submit the request to a Judge, whose decision shall be final.
 
 SR 1969/262 r 8
 
@@ -261,8 +261,8 @@ SR 1969/262 r 9; Family Law Regulations r 10(1) (Aust)
 <details><summary>Amendment history</summary>
 
 - Rule 11(2): revoked, on 1 July 1995, by rule 3 of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
-- Rule 11(3): substituted, on 1 July 1995, by rule 3 of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
-- Rule 11(8): added, on 1 July 1996, by rule 2 of the Family Proceedings Rules 1981, Amendment No 2 (SR 1996/151).
+- Rule 11(3): replaced, on 1 July 1995, by rule 3 of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
+- Rule 11(8): inserted, on 1 July 1996, by rule 2 of the Family Proceedings Rules 1981, Amendment No 2 (SR 1996/151).
 
 </details>
 
@@ -301,7 +301,7 @@ SR 1981/259 r 9A
 
 <details><summary>Amendment history</summary>
 
-- Rule 13(4): substituted, on 21 October 2002, by [rule 6](../2002/262-family-proceedings-amendment-rules-2002.md#DLM155205) of the Family Proceedings Amendment Rules 2002 (SR 2002/262).
+- Rule 13(4): replaced, on 21 October 2002, by [rule 6](../2002/262-family-proceedings-amendment-rules-2002.md#DLM155205) of the Family Proceedings Amendment Rules 2002 (SR 2002/262).
 
 </details>
 
@@ -324,7 +324,7 @@ SR 1969/262 r 17(1)
 
 <details><summary>Amendment history</summary>
 
-- Rule 14(3)(d): substituted, on 21 October 2002, by [rule 7](../2002/262-family-proceedings-amendment-rules-2002.md#DLM155206) of the Family Proceedings Amendment Rules 2002 (SR 2002/262).
+- Rule 14(3)(d): replaced, on 21 October 2002, by [rule 7](../2002/262-family-proceedings-amendment-rules-2002.md#DLM155206) of the Family Proceedings Amendment Rules 2002 (SR 2002/262).
 
 </details>
 
@@ -365,15 +365,15 @@ SR 1969/262 r 20
 
 <details><summary>Amendment history</summary>
 
-- Rule 15(1)(b): substituted, on 21 October 2002, by [rule 8(1)](../2002/262-family-proceedings-amendment-rules-2002.md#DLM155207) of the Family Proceedings Amendment Rules 2002 (SR 2002/262).
+- Rule 15(1)(b): replaced, on 21 October 2002, by [rule 8(1)](../2002/262-family-proceedings-amendment-rules-2002.md#DLM155207) of the Family Proceedings Amendment Rules 2002 (SR 2002/262).
 - Rule 15(2): revoked, on 21 October 2002, by [rule 8(2)](../2002/262-family-proceedings-amendment-rules-2002.md#DLM155207) of the Family Proceedings Amendment Rules 2002 (SR 2002/262).
 - Rule 15(3): amended, on 21 October 2002, by [rule 8(3)](../2002/262-family-proceedings-amendment-rules-2002.md#DLM155207) of the Family Proceedings Amendment Rules 2002 (SR 2002/262).
 - Rule 15(3A): revoked, on 21 October 2002, by [rule 8(4)](../2002/262-family-proceedings-amendment-rules-2002.md#DLM155207) of the Family Proceedings Amendment Rules 2002 (SR 2002/262).
 - Rule 15(4): revoked, on 21 October 2002, by [rule 8(4)](../2002/262-family-proceedings-amendment-rules-2002.md#DLM155207) of the Family Proceedings Amendment Rules 2002 (SR 2002/262).
 - Rule 15(5): amended, on 21 October 2002, by [rule 8(5)(a)](../2002/262-family-proceedings-amendment-rules-2002.md#DLM155207) of the Family Proceedings Amendment Rules 2002 (SR 2002/262).
 - Rule 15(5)(ba): revoked, on 21 October 2002, by [rule 8(5)(b)](../2002/262-family-proceedings-amendment-rules-2002.md#DLM155207) of the Family Proceedings Amendment Rules 2002 (SR 2002/262).
-- Rule 15(6): added, on 1 July 2005, by [rule 5](../2005/100-family-proceedings-amendment-rules-2005.md#DLM326085) of the Family Proceedings Amendment Rules 2005 (SR 2005/100).
-- Rule 15(7): added, on 1 July 2005, by [rule 5](../2005/100-family-proceedings-amendment-rules-2005.md#DLM326085) of the Family Proceedings Amendment Rules 2005 (SR 2005/100).
+- Rule 15(6): inserted, on 1 July 2005, by [rule 5](../2005/100-family-proceedings-amendment-rules-2005.md#DLM326085) of the Family Proceedings Amendment Rules 2005 (SR 2005/100).
+- Rule 15(7): inserted, on 1 July 2005, by [rule 5](../2005/100-family-proceedings-amendment-rules-2005.md#DLM326085) of the Family Proceedings Amendment Rules 2005 (SR 2005/100).
 
 </details>
 
@@ -429,15 +429,15 @@ SR 1969/262 r 18
 
 <details><summary>Amendment history</summary>
 
-- Rule 16(1): substituted, on 2 September 1996, by section 11(1) of the Guardianship Amendment Act 1996 (1996 No 127).
-- Rule 16(1)(a)(i): revoked, on 21 October 2002, by section 9(1) of the Family Proceedings Amendment Rules 2002 (SR 2002/262).
-- Rule 16(1)(b): substituted, on 1 July 2005, by [rule 6(1)](../2005/100-family-proceedings-amendment-rules-2005.md#DLM326086) of the Family Proceedings Amendment Rules 2005 (SR 2005/100).
+- Rule 16(1): replaced, on 2 September 1996, by section 11(1) of the Guardianship Amendment Act 1996 (1996 No 127).
+- Rule 16(1)(a)(i): revoked, on 21 October 2002, by [rule 9(1)](../2002/262-family-proceedings-amendment-rules-2002.md#DLM155208) of the Family Proceedings Amendment Rules 2002 (SR 2002/262).
+- Rule 16(1)(b): replaced, on 1 July 2005, by [rule 6(1)](../2005/100-family-proceedings-amendment-rules-2005.md#DLM326086) of the Family Proceedings Amendment Rules 2005 (SR 2005/100).
 - Rule 16(1)(c): revoked, on 1 July 2005, by [rule 6(1)](../2005/100-family-proceedings-amendment-rules-2005.md#DLM326086) of the Family Proceedings Amendment Rules 2005 (SR 2005/100).
 - Rule 16(3): revoked, on 21 October 2002, by [rule 9(2)](../2002/262-family-proceedings-amendment-rules-2002.md#DLM155208) of the Family Proceedings Amendment Rules 2002 (SR 2002/262).
 - Rule 16(4): amended, on 21 October 2002, by [rule 9(3)](../2002/262-family-proceedings-amendment-rules-2002.md#DLM155208) of the Family Proceedings Amendment Rules 2002 (SR 2002/262).
-- Rule 16(5)(a): substituted, on 1 July 1995, by rule 6(3) of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
-- Rule 16(7): added, on 1 July 2005, by [rule 6(2)](../2005/100-family-proceedings-amendment-rules-2005.md#DLM326086) of the Family Proceedings Amendment Rules 2005 (SR 2005/100).
-- Rule 16(8): added, on 1 July 2005, by [rule 6(2)](../2005/100-family-proceedings-amendment-rules-2005.md#DLM326086) of the Family Proceedings Amendment Rules 2005 (SR 2005/100).
+- Rule 16(5)(a): replaced, on 1 July 1995, by rule 6(3) of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
+- Rule 16(7): inserted, on 1 July 2005, by [rule 6(2)](../2005/100-family-proceedings-amendment-rules-2005.md#DLM326086) of the Family Proceedings Amendment Rules 2005 (SR 2005/100).
+- Rule 16(8): inserted, on 1 July 2005, by [rule 6(2)](../2005/100-family-proceedings-amendment-rules-2005.md#DLM326086) of the Family Proceedings Amendment Rules 2005 (SR 2005/100).
 
 </details>
 
@@ -470,7 +470,7 @@ shall be accompanied by a duly completed information sheet in [form FP 7](#DLM76
 <details><summary>Amendment history</summary>
 
 - Rule 18(1)(a): revoked, on 21 October 2002, by [rule 10(a)](../2002/262-family-proceedings-amendment-rules-2002.md#DLM155209) of the Family Proceedings Amendment Rules 2002 (SR 2002/262).
-- Rule 18(1)(b): substituted, on 1 July 1995, by rule 7 of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
+- Rule 18(1)(b): replaced, on 1 July 1995, by rule 7 of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
 - Rule 18(1)(b)(ii): revoked, on 21 October 2002, by [rule 10(a)](../2002/262-family-proceedings-amendment-rules-2002.md#DLM155209) of the Family Proceedings Amendment Rules 2002 (SR 2002/262).
 - Rule 18(1)(b)(iii): amended, on 21 October 2002, by [rule 10(b)(i)](../2002/262-family-proceedings-amendment-rules-2002.md#DLM155209) of the Family Proceedings Amendment Rules 2002 (SR 2002/262).
 - Rule 18(1)(b)(iii): amended, on 21 October 2002, by [rule 10(b)(ii)](../2002/262-family-proceedings-amendment-rules-2002.md#DLM155209) of the Family Proceedings Amendment Rules 2002 (SR 2002/262).
@@ -539,11 +539,11 @@ SR 1969/262 r 14
 
 #### 22 Proceedings commenced in wrong court
 
-(1) The Registrar may refuse to file any proceedings which in his opinion are tendered for filing in the wrong court:
+(1) The Registrar may refuse to file any proceedings which in his or her opinion are tendered for filing in the wrong court:
 
-provided that the applicant may on such refusal apply to a Judge for a direction that he is entitled to file the proceedings in that court.
+provided that the applicant may on such refusal apply to a Judge for a direction that he or she is entitled to file the proceedings in that court.
 
-(2) Where proceedings are commenced in the wrong court, a Judge, on such terms and conditions as he thinks fit, may either—
+(2) Where proceedings are commenced in the wrong court, a Judge, on such terms and conditions as he or she thinks fit, may either—
 
 - (a) transfer the proceedings to the court in which they ought to have been commenced; or
 - (b) order that the proceedings shall continue in the court in which they were commenced.
@@ -594,7 +594,7 @@ SR 1969/262 r 16
 
 (1) When a maintenance order is applied for under the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722), both the applicant and the respondent may file in the court a statutory declaration in [form FP 21](#DLM77220) at any time, and shall, except where the maintenance order is applied for under [Part 8](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41415) of that Act, file such a declaration in the court not later than the date of the hearing of the application if they have not already done so.
 
-(2) Where a party files a declaration in [form FP 21](#DLM77220), that party shall, except where the maintenance order is applied for under [Part 8](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41415) of the Family Proceedings Act 1980, serve a copy of the declaration on the other party or his solicitor.
+(2) Where a party files a declaration in [form FP 21](#DLM77220), that party shall, except where the maintenance order is applied for under [Part 8](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41415) of the Family Proceedings Act 1980, serve a copy of the declaration on the other party or his or her solicitor.
 
 (3) *\[Revoked\]*
 
@@ -622,7 +622,7 @@ SR 1969/262 r 16
 
 <details><summary>Amendment history</summary>
 
-- Rule 27: substituted, on 1 July 1995, by rule 10 of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
+- Rule 27: replaced, on 1 July 1995, by rule 10 of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
 
 </details>
 
@@ -675,7 +675,7 @@ Notwithstanding [rule 27](#DLM76098), unless the court otherwise directs—
 
 <details><summary>Amendment history</summary>
 
-- Rule 27B: substituted, on 3 August 2009, by [rule 4](../2009/190-family-proceedings-amendment-rules-2009.md#DLM2169316) of the Family Proceedings Amendment Rules 2009 (SR 2009/190).
+- Rule 27B: replaced, on 3 August 2009, by [rule 4](../2009/190-family-proceedings-amendment-rules-2009.md#DLM2169316) of the Family Proceedings Amendment Rules 2009 (SR 2009/190).
 
 </details>
 
@@ -775,7 +775,7 @@ Where any application, other than an application under [section 32](../../../act
 
 <details><summary>Amendment history</summary>
 
-- Rule 32: substituted, on 1 July 1995, by rule 11 of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
+- Rule 32: replaced, on 1 July 1995, by rule 11 of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
 - Rule 32(a)(i): revoked, on 21 October 2002, by [rule 17](../2002/262-family-proceedings-amendment-rules-2002.md#DLM155216) of the Family Proceedings Amendment Rules 2002 (SR 2002/262).
 
 </details>
@@ -871,7 +871,7 @@ Where a notice of defence to an application under either of the Acts, other than
 
 #### 34 Transfer of proceedings
 
-If a Judge of any court is satisfied that any proceedings in that court can be more conveniently or fairly dealt with in some other court, he may order them to be transferred to that other court.
+If a Judge of any court is satisfied that any proceedings in that court can be more conveniently or fairly dealt with in some other court, he or she may order them to be transferred to that other court.
 
 SR 1964/181 r 36; SR 1969/262 r 23
 
@@ -879,7 +879,7 @@ SR 1964/181 r 36; SR 1969/262 r 23
 
 #### 35 Transfer of hearing
 
-If a Judge of any court is satisfied that any application filed in that court can be more conveniently or fairly heard in some other court, but that the application should remain an application to the first-mentioned court, he may order that the hearing of the application shall take place in that other court.
+If a Judge of any court is satisfied that any application filed in that court can be more conveniently or fairly heard in some other court, but that the application should remain an application to the first-mentioned court, he or she may order that the hearing of the application shall take place in that other court.
 
 SR 1964/181 r 36; SR 1969/262 r 24
 
@@ -887,7 +887,7 @@ SR 1964/181 r 36; SR 1969/262 r 24
 
 #### 36 Transfer with or without application
 
-(1) Any transfer authorised by [rule 34](#DLM76340) or [rule 35](#DLM76341) may be made by the Judge of his own motion, or on the application of any party on not less than 3 days' notice.
+(1) Any transfer authorised by [rule 34](#DLM76340) or [rule 35](#DLM76341) may be made by the Judge of his or her own motion, or on the application of any party on not less than 3 days' notice.
 
 (2) Where all parties consent, the order may be made by the Registrar.
 
@@ -899,15 +899,15 @@ SR 1969/262 r 25
 
 #### 37 Procedure on transfer
 
-(1) Where a transfer of any proceedings is ordered, the Registrar of the District Court shall send to the Registrar of the other District Court all the documents in his custody relating to the proceedings. The Registrar of the court to which the proceedings are transferred shall enter the proceedings in the records of the court, and the proceedings shall continue as if they were originally filed in that court.
+(1) Where a transfer of any proceedings is ordered, the Registrar of the District Court shall send to the Registrar of the other District Court all the documents in his or her custody relating to the proceedings. The Registrar of the court to which the proceedings are transferred shall enter the proceedings in the records of the court, and the proceedings shall continue as if they were originally filed in that court.
 
 (2) Where a transfer of hearing is ordered,—
 
-- (a) the Registrar of the court in which the application is pending shall send to the Registrar of the other court all the documents in his custody relating to the proceedings and shall note his Family Proceedings Records accordingly; and
-- (b) the Registrar of the court of hearing shall make an appropriate entry in the records of his court, and thereupon, for the purposes of the hearing of the application, the application shall be dealt with as if it had been filed in the court of hearing; and
-- (c) when the hearing is concluded, the Registrar of the court of hearing shall return all the documents relating to the proceedings, including every order that may have been made therein, to the Registrar of the court from which the documents were sent to him, and the last-mentioned Registrar shall record every such order in his Family Proceedings Records and shall take such steps (if any) required by [rule 45](#DLM76362) to serve a copy of every such order on the parties.
+- (a) the Registrar of the court in which the application is pending shall send to the Registrar of the other court all the documents in his or her custody relating to the proceedings and shall note his or her Family Proceedings Records accordingly; and
+- (b) the Registrar of the court of hearing shall make an appropriate entry in the records of his or her court, and thereupon, for the purposes of the hearing of the application, the application shall be dealt with as if it had been filed in the court of hearing; and
+- (c) when the hearing is concluded, the Registrar of the court of hearing shall return all the documents relating to the proceedings, including every order that may have been made therein, to the Registrar of the court from which the documents were sent to him or her, and the last-mentioned Registrar shall record every such order in his or her Family Proceedings Records and shall take such steps (if any) required by [rule 45](#DLM76362) to serve a copy of every such order on the parties.
 
-SR 1969/262, r 26
+SR 1969/262 r 26
 
 <a id="DLM76344"></a>
 
@@ -934,7 +934,7 @@ SR 1969/262, r 26
 - (a) every document by which any proceedings are commenced under either of the Acts:
 - (b) every summons issued under either of the Acts or under these rules.
 
-(2) The Registrar may also in his discretion, and shall on the direction of a Judge, serve or cause to be served any other document required for the purpose of any proceedings under either of the Acts.
+(2) The Registrar may also in his or her discretion, and shall on the direction of a Judge, serve or cause to be served any other document required for the purpose of any proceedings under either of the Acts.
 
 (3) *\[Revoked\]*
 
@@ -950,7 +950,7 @@ SR 1969/262, r 26
 
 #### 40 Address for service
 
-(1) Subject to subclause (2), each party, unless he has sooner given his address for service in accordance with that subclause, shall give an address for service at the foot of the first document filed by him or on the information sheet filed under [rule 18](#DLM76076).
+(1) Subject to subclause (2), each party, unless he or she has sooner given his or her address for service in accordance with that subclause, shall give an address for service at the foot of the first document filed by him or her or on the information sheet filed under [rule 18](#DLM76076).
 
 (2) A party (other than the party commencing proceedings) may give an address for service by stating it in a notice filed in the court and by serving a copy of the notice on each other party to the proceedings.
 
@@ -963,7 +963,7 @@ SR 1969/262, r 26
 - (c) where an address for service given by that party in accordance with this rule is the document exchange box number of a solicitor, by leaving the document at a document exchange for direction to that document exchange box number; or
 - (d) where an address for service given by that party in accordance with this rule is the facsimile number of a solicitor, by transmitting the document to that facsimile number.
 
-(4A) Subclause (4) shall not apply in any case where —
+(4A) Subclause (4) shall not apply in any case where—
 
 - (a) personal service of a document is required or prescribed by either of the Acts or by these rules or by the court; or
 - (b) a document is required by either of the Acts or by these rules or by the court to be served or given by a particular and exclusive mode.
@@ -974,7 +974,7 @@ SR 1964/181 rr 6, 8; SR 1969/262 r 12
 
 <details><summary>Amendment history</summary>
 
-- Rule 40(4): substituted, on 1 July 1995, by rule 12(1) of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
+- Rule 40(4): replaced, on 1 July 1995, by rule 12(1) of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
 - Rule 40(4A): inserted, on 1 July 1995, by rule 12(1) of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
 - Rule 40(5): amended, on 1 July 1995, by rule 12(2) of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
 
@@ -1002,7 +1002,7 @@ SR 1964/181 rr 9, 10; SR 1969/262 r 27
 
 <details><summary>Amendment history</summary>
 
-- Rule 41(1): substituted, on 1 July 1995, by rule 13 of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
+- Rule 41(1): replaced, on 1 July 1995, by rule 13 of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
 
 </details>
 
@@ -1069,7 +1069,7 @@ SR 1969/262 r 29
 
 (1) The Registrar shall, as soon as practicable after the making of any order under either of the Acts, take all reasonable steps to serve a copy of the order upon the parties.
 
-(2) If any party is represented by a solicitor, service of a copy of the order upon his solicitor shall be deemed to be service upon the party so represented.
+(2) If any party is represented by a solicitor, service of a copy of the order upon his or her solicitor shall be deemed to be service upon the party so represented.
 
 (3) If any party is not represented by a solicitor, service may be effected by sending a copy of the order—
 
@@ -1081,12 +1081,14 @@ SR 1969/262 r 29
 
 (5) Notwithstanding anything contained in subclause (4), any Judge or the Registrar may, if he or she thinks fit, require an order to be served by the bailiff or a constable.
 
+SR 1969/262 r 30
+
 <details><summary>Amendment history</summary>
 
 - Rule 45(1): amended, on 21 October 2002, by [rule 22](../2002/262-family-proceedings-amendment-rules-2002.md#DLM155221) of the Family Proceedings Amendment Rules 2002 (SR 2002/262).
-- Rule 45(3): substituted, on 1 July 1995, by rule 15 of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
-- Rule 45(4): added, on 1 July 1995, by rule 15 of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
-- Rule 45(5): added, on 1 July 1995, by rule 15 of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
+- Rule 45(3): replaced, on 1 July 1995, by rule 15 of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
+- Rule 45(4): inserted, on 1 July 1995, by rule 15 of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
+- Rule 45(5): inserted, on 1 July 1995, by rule 15 of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
 
 </details>
 
@@ -1094,7 +1096,7 @@ SR 1969/262 r 29
 
 #### 46 Solicitor accepting service
 
-Subject to [rule 45(2)](#DLM76362), where a solicitor represents that he is authorised to accept service of any document on behalf of any party it shall be sufficient to deliver the document to him, if he signs a memorandum stating that he accepts service on behalf of that party.
+Subject to [rule 45(2)](#DLM76362), where a solicitor represents that he or she is authorised to accept service of any document on behalf of any party it shall be sufficient to deliver the document to him or her, if he or she signs a memorandum stating that he or she accepts service on behalf of that party.
 
 SR 1981/259 r 94
 
@@ -1102,7 +1104,7 @@ SR 1981/259 r 94
 
 #### 47 Service on persons under disability
 
-Subject to [section 156(1)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41824) of the Family Proceedings Act 1980, where a person who is mentally disordered within the meaning of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175) is a respondent, service on the person with whom the respondent resides or in whose care he is, shall, unless the court otherwise orders, be deemed good service on the mentally disordered person.
+Subject to [section 156(1)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41824) of the Family Proceedings Act 1980, where a person who is mentally disordered within the meaning of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175) is a respondent, service on the person with whom the respondent resides or in whose care he or she is, shall, unless the court otherwise orders, be deemed good service on the mentally disordered person.
 
 SR 1964/181 r 18; SR 1981/259 r 96
 
@@ -1120,7 +1122,7 @@ SR 1964/181 r 18; SR 1981/259 r 96
 
 #### 48 Further particulars
 
-(1) If either party requires further particulars, he may, at any time before the hearing give notice to the other party requiring him, within 7 days after service of the notice, to file and serve such further particulars as the party giving the notice specifies, being particulars that suffice to ensure that the court and the party giving the notice are fully and fairly informed of the matters relied on by the party to whom the notice is given.
+(1) If either party requires further particulars, he or she may, at any time before the hearing give notice to the other party requiring him or her, within 7 days after service of the notice, to file and serve such further particulars as the party giving the notice specifies, being particulars that suffice to ensure that the court and the party giving the notice are fully and fairly informed of the matters relied on by the party to whom the notice is given.
 
 (2) Notwithstanding anything in subclause (1), a Judge may at any time order any party to file and serve—
 
@@ -1227,9 +1229,9 @@ SR 1969/262 r 37
 - (f) if the Registrar has power to hear and determine the application, the applicant shall, unless the Judge otherwise orders, make the application to the Registrar in the first instance:
 - (g) where the application is made to the Registrar, the Registrar may, if in doubt as to the proper order to be made, refer the application to the Judge forthwith or at the next convenient opportunity and the Judge may hear the application and make such orders as the Judge thinks fit:
 - (h) the costs of interlocutory applications shall be in the discretion of the court, and if allowed shall be costs in the proceedings unless the Judge or Registrar otherwise orders:
-- (i) where the Registrar has made an order to which this rule applies, any party who is dissatisfied therewith may apply to the Judge on notice to vary or rescind the order, and on hearing the application the Judge may vary or rescind the order and may make such order as he thinks fit:
+- (i) where the Registrar has made an order to which this rule applies, any party who is dissatisfied therewith may apply to the Judge on notice to vary or rescind the order, and on hearing the application the Judge may vary or rescind the order and may make such order as he or she thinks fit:
 - (j) the application need not be heard by the Judge before whom other applications in the same proceedings are pending:
-- (k) if the Registrar is satisfied that by reason of the absence of the Judge any application can be more expeditiously heard and determined in some other court, he may, of his own motion or on the request of either party, order that the application be transferred for hearing to that court, and the provisions of [rule 37(2)](#DLM76343) shall apply to the transfer.
+- (k) if the Registrar is satisfied that by reason of the absence of the Judge any application can be more expeditiously heard and determined in some other court, he or she may, of his or her own motion or on the request of either party, order that the application be transferred for hearing to that court, and the provisions of [rule 37(2)](#DLM76343) shall apply to the transfer.
 
 (2) The jurisdiction of the court to hear any application in the course of proceedings may be exercised by the Registrar, unless there is provision to the contrary in either of the Acts or these rules.
 
@@ -1408,7 +1410,7 @@ All payments due under any order registered or confirmed under the [Family Proce
 
 <details><summary>Amendment history</summary>
 
-- Rule 67: substituted, on 1 July 1995, by rule 20 of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
+- Rule 67: replaced, on 1 July 1995, by rule 20 of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
 
 </details>
 
@@ -1420,12 +1422,12 @@ All payments due under any order registered or confirmed under the [Family Proce
 
 #### 68 Order for production of documents
 
-(1) The court may at any stage of the proceedings order the production by any party thereto of any documents in his possession, custody, or power relating to any question in the proceedings, and the court may deal with the documents when produced in such manner as may be just.
+(1) The court may at any stage of the proceedings order the production by any party thereto of any documents in his or her possession, custody, or power relating to any question in the proceedings, and the court may deal with the documents when produced in such manner as may be just.
 
 (2) If any party fails to comply with an order made under subclause (1), the following provisions shall apply:
 
 - (a) if the party failing to comply with the order is the applicant, the court may order the proceedings to be dismissed or stayed until the order is complied with:
-- (b) if the party failing to comply with the order is a respondent the court may order that he be allowed to defend only on such terms as the court thinks fit.
+- (b) if the party failing to comply with the order is a respondent the court may order that he or she be allowed to defend only on such terms as the court thinks fit.
 
 SR 1969/262 r 59; SR 1981/259 rr 161, 162
 
@@ -1433,7 +1435,7 @@ SR 1969/262 r 59; SR 1981/259 rr 161, 162
 
 #### 69 Powers of Judge or Registrar not suspended by examination of witnesses out of court
 
-The pendency of any examination under rule 378 of the District Courts Rules, as applied to proceedings to which these rules apply, shall not suspend or prevent the exercise by any Judge or Registrar of any power or jurisdiction which he would otherwise possess in respect of the application.
+The pendency of any examination under [rule 378](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the District Courts Rules, as applied to proceedings to which these rules apply, shall not suspend or prevent the exercise by any Judge or Registrar of any power or jurisdiction which he or she would otherwise possess in respect of the application.
 
 SR 1969/262 r 58
 
@@ -1461,7 +1463,7 @@ SR 1969/262 r 54
 
 (1) The court may, for the purpose of doing justice between the parties and any other persons likely to be affected by the proceedings, from time to time adjourn the hearing of any proceedings from court to chambers and from chambers to court.
 
-(2) In any proceedings in which the Judge is required, or desires, to ascertain the wishes of any child, he may order that any party to the proceedings and the barristers or solicitors for any party or for the child be excluded from the hearing for so long as may be necessary for such ascertainment or may otherwise direct when and where he will ascertain the wishes of the child.
+(2) In any proceedings in which the Judge is required, or desires, to ascertain the wishes of any child, he or she may order that any party to the proceedings and the barristers or solicitors for any party or for the child be excluded from the hearing for so long as may be necessary for such ascertainment or may otherwise direct when and where he or she will ascertain the wishes of the child.
 
 SR 1969/262 r 60
 
@@ -1481,11 +1483,11 @@ SR 1969/262 r 60
 
 #### 73 Powers of Registrar
 
-(1) Where the Registrar is authorised under these rules to hear and determine any proceedings or to exercise any other jurisdiction, he shall, within the limits of that authority and subject to any right of review by a Judge under these rules, have all the powers of a Judge; and any order by the Registrar under these rules shall have the same effect, and be enforceable in the same manner, as if it were an order of a Judge.
+(1) Where the Registrar is authorised under these rules to hear and determine any proceedings or to exercise any other jurisdiction, he or she shall, within the limits of that authority and subject to any right of review by a Judge under these rules, have all the powers of a Judge; and any order by the Registrar under these rules shall have the same effect, and be enforceable in the same manner, as if it were an order of a Judge.
 
 (2) Nothing in this rule shall authorise the Registrar to commit any person to a prison or to enforce any order by committal.
 
-(3) Any order made by a Judge may be signed by the Registrar in his own name and description.
+(3) Any order made by a Judge may be signed by the Registrar in his or her own name and description.
 
 SR 1969/262 r 63; SR 1981/259 r 333
 
@@ -1505,12 +1507,12 @@ SR 1969/262 r 63; SR 1981/259 r 333
 (2) The court before whom the respondent is brought may adjourn the hearing to a time and place to be appointed, and may thereupon—
 
 - (a) allow the respondent to go at large; or
-- (b) grant him bail on such conditions, and either in his own recognisance or with such number of sureties as the court in its discretion sees fit, and for such amount, as the court considers proper in all the circumstances; or
+- (b) grant him or her bail on such conditions, and either in his or her own recognisance or with such number of sureties as the court in its discretion sees fit, and for such amount, as the court considers proper in all the circumstances; or
 - (c) if it is of the opinion that the attendance of the respondent at the hearing is necessary in the interests of justice and that the respondent is unlikely to appear at the hearing, or may attempt to leave New Zealand with intent to defeat the course of justice, remand the respondent in custody for any period not exceeding 8 days unless the respondent consents to a longer period of remand.
 
 (3) Any such adjournment, bail, or remand may be extended or renewed from time to time by the court until the proceeding in respect of which the warrant was issued is finally disposed of by the court.
 
-(4) Where a respondent is remanded in custody without bail being granted, or where the respondent is granted bail but the bond is not entered into immediately, the Registrar shall issue a warrant in [form FP 41](#DLM77401). Where bail has been granted, he shall certify on such warrant the terms of the bail.
+(4) Where a respondent is remanded in custody without bail being granted, or where the respondent is granted bail but the bond is not entered into immediately, the Registrar shall issue a warrant in [form FP 41](#DLM77401). Where bail has been granted, he or she shall certify on such warrant the terms of the bail.
 
 (5) A bond to be taken under subclause (2) shall be in [form FP 42](#DLM77407) and may be entered into before any Judge or Registrar. It shall not be necessary for all parties to be present at the same time or at the same place, and more than 1 form of bond may be signed. The Registrar of the court shall give to the parties entering into any such bond notice of its terms.
 
@@ -1521,16 +1523,17 @@ SR 1969/262 r 63; SR 1981/259 r 333
 - (a) any respondent who is allowed to go at large fails to attend at the time and place to which the hearing has been adjourned; or
 - (b) any respondent who is released on bail fails to attend personally at the time and place specified in the bond or fails to comply with any condition fixed in the bond—
 
-any Judge may issue a warrant to arrest the respondent and bring him before a court.
+any Judge may issue a warrant to arrest the respondent and bring him or her before a court.
 
-(8) If a respondent who has been released on bail fails to comply with the bond, the provisions of [sections 57](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311759) and [58](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311768) of the Summary Proceedings Act 1957, as far as they are applicable and with the necessary modifications, shall apply.
+(8) If a respondent who has been released on bail fails to comply with the bond, [section 39](../../../act/public/2000/38-bail-act-2000.md#DLM68964) of the Bail Act 2000, as far as it is applicable and with the necessary modifications, shall apply.
 
-SR 1969/262, r 64
+SR 1969/262 r 64
 
 <details><summary>Amendment history</summary>
 
 - Rule 74(1): amended, on 1 July 1995, by rule 24 of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
 - Rule 74(6): amended, on 1 July 2005, by [rule 8](../2005/100-family-proceedings-amendment-rules-2005.md#DLM326088) of the Family Proceedings Amendment Rules 2005 (SR 2005/100).
+- Rule 74(8): amended, on 1 July 2013, by [rule 4](../2013/182-family-proceedings-amendment-rules-2013.md#DLM5186015) of the Family Proceedings Amendment Rules 2013 (SR 2013/182).
 
 </details>
 
@@ -1584,7 +1587,7 @@ The Registrar shall send to the Commissioner of Inland Revenue a certified or se
 
 #### 77 Witness entitled to expenses
 
-Every witness attending a court upon a witness summons, and every other person giving evidence in the course of the proceedings, shall be entitled as against the party calling him to a sum for his fees, allowances, and travelling expenses in accordance with the [Witnesses and Interpreters Fees Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/124-witnesses-and-interpreters-fees-regulations-1974.md):
+Every witness attending a court upon a witness summons, and every other person giving evidence in the course of the proceedings, shall be entitled as against the party calling him or her to a sum for his or her fees, allowances, and travelling expenses in accordance with the [Witnesses and Interpreters Fees Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/124-witnesses-and-interpreters-fees-regulations-1974.md):
 
 provided that the court may, on application, disallow the whole or any part of that sum.
 
@@ -1624,7 +1627,7 @@ provided that the court may, on application, disallow the whole or any part of t
 
 (2) A Registrar to whom a request is made under subclause (1) may vary the maintenance order accordingly.
 
-(3) Where a Registrar decides to vary a maintenance order under this rule, he shall endorse and sign a memorandum of his decision and of the date of the decision on a copy of the maintenance order, and the maintenance order shall be deemed to be varied accordingly.
+(3) Where a Registrar decides to vary a maintenance order under this rule, he or she shall endorse and sign a memorandum of his or her decision and of the date of the decision on a copy of the maintenance order, and the maintenance order shall be deemed to be varied accordingly.
 
 (4) A party who is affected by a decision of a Registrar under this rule may apply to any Judge to vary or rescind the decision, and on hearing the application the Judge may confirm, vary, or rescind the decision.
 
@@ -1640,7 +1643,7 @@ provided that the court may, on application, disallow the whole or any part of t
 
 <details><summary>Amendment history</summary>
 
-- Part 15: added, on 1 July 1995, by rule 27 of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
+- Part 15: inserted, on 1 July 1995, by rule 27 of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
 
 </details>
 
@@ -1652,7 +1655,7 @@ The provisions of these rules, as supplemented or modified by the provisions of 
 
 <details><summary>Amendment history</summary>
 
-- Rule 81: added, on 1 July 1995, by rule 27 of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
+- Rule 81: inserted, on 1 July 1995, by rule 27 of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
 
 </details>
 
@@ -1672,7 +1675,7 @@ The provisions of these rules, as supplemented or modified by the provisions of 
 
 <details><summary>Amendment history</summary>
 
-- Rule 82: added, on 1 July 1995, by rule 27 of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
+- Rule 82: inserted, on 1 July 1995, by rule 27 of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
 
 </details>
 
@@ -1690,7 +1693,7 @@ The provisions of these rules, as supplemented or modified by the provisions of 
 
 <details><summary>Amendment history</summary>
 
-- Rule 83: added, on 1 July 1995, by rule 27 of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
+- Rule 83: inserted, on 1 July 1995, by rule 27 of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
 
 </details>
 
@@ -1698,11 +1701,11 @@ The provisions of these rules, as supplemented or modified by the provisions of 
 
 #### 84 Procedure on arrest of respondent other than in respect of an offence
 
-In its application to the enforcement, pursuant to [section 259](../../../act/public/1991/142-child-support-act-1991.md#DLM257735) of the Child Support Act 1991, of the liability of any person to pay maintenance under the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) which is due but unpaid at the close of 30 June 1992, [rule 74](#DLM76518) applies subject to [sections 127(3)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41299) and [128(6)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41401) of the Family Proceedings Act 1980 .
+In its application to the enforcement, pursuant to [section 259](../../../act/public/1991/142-child-support-act-1991.md#DLM257735) of the Child Support Act 1991, of the liability of any person to pay maintenance under the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) which is due but unpaid at the close of 30 June 1992, [rule 74](#DLM76518) applies subject to [sections 127(3)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41299) and [128(6)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41401) of the Family Proceedings Act 1980.
 
 <details><summary>Amendment history</summary>
 
-- Rule 84: added, on 1 July 1995, by rule 27 of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
+- Rule 84: inserted, on 1 July 1995, by rule 27 of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
 
 </details>
 
@@ -1710,12 +1713,11 @@ In its application to the enforcement, pursuant to [section 259](../../../act/pu
 
 #### 85 Bond by receiver
 
-Where pursuant to [section 121](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41287) of the Family Proceedings Act 1980  any person other than the Public Trust or the Māori Trustee or a trustee company within the meaning of the [Trustee Companies Act 1967](../../../act/public/1967/35-trustee-companies-act-1967.md#DLM381179) is appointed to be a receiver of any property to which the respondent is entitled, he or she shall, before acting as receiver, give security to the satisfaction of the Registrar for the due administration of his or her receivership.
+Where pursuant to [section 121](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41287) of the Family Proceedings Act 1980 any person other than Public Trust or the Māori Trustee or a trustee company within the meaning of the [Trustee Companies Act 1967](../../../act/public/1967/35-trustee-companies-act-1967.md#DLM381179) is appointed to be a receiver of any property to which the respondent is entitled, he or she shall, before acting as receiver, give security to the satisfaction of the Registrar for the due administration of his or her receivership.
 
 <details><summary>Amendment history</summary>
 
-- Rule 85: added, on 1 July 1995, by rule 27 of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
-- Rule 85: amended, on 1 July 2009, pursuant to [section 30(2)(a)](../../../act/public/2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Rule 85: inserted, on 1 July 1995, by rule 27 of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
 - Rule 85: amended, on 1 March 2002, pursuant to [section 152(1)](../../../act/public/2001/100-public-trust-act-2001.md#DLM124504) of the Public Trust Act 2001 (2001 No 100).
 
 </details>
@@ -2065,7 +2067,7 @@ The office of the District Court is open from \[*time*\] to \[*time*\] on Monday
 
 ###### Information sheet
 
-A duly completed information sheet (form FP 7) may be necessary with this application. See [rule 18](#DLM76076).
+A duly completed information sheet ([form FP 7](#DLM76564)) may be necessary with this application. See [rule 18](#DLM76076).
 
 <details><summary>Amendment history</summary>
 
@@ -2075,7 +2077,7 @@ A duly completed information sheet (form FP 7) may be necessary with this applic
 
 <a id="DLM76589"></a>
 
-### FP 15A Affidavit to accompany application by one party or order dissolving a marriage
+### FP 15A Affidavit to accompany application by one party for order dissolving a marriage
 
 [r 15(3A), (4)](#DLM76051)
 
@@ -2089,7 +2091,7 @@ A duly completed information sheet (form FP 7) may be necessary with this applic
 
 ### FP 15B Affidavit to accompany joint application for order dissolving a marriage
 
-[r 15(3A)](#DLM76051), [(4)](#DLM76029)
+[r 15(3A), (4)](#DLM76051)
 
 <details><summary>Amendment history</summary>
 
@@ -2125,13 +2127,13 @@ An application (see the attached copy) has been filed in this court by \[*full n
 
 If you wish to defend the application, you must, within 21 days after the date on which you receive this notice,—
 
-- file a notice of defence in this office of the court; and
-- serve a copy of the notice of defence on the other party to the proceedings. That copy may be delivered to the address for service given by the applicant.
+- (a) file a notice of defence in this office of the court; and
+- (b) serve a copy of the notice of defence on the other party to the proceedings. That copy may be delivered to the address for service given by the applicant.
 
 You should note that if you do not file and serve a notice of defence within that time you may not be able to defend the application. On the day of the hearing of the application, should you appear, the Judge may—
 
-- allow you to take part in the hearing of the application only on such terms as the Judge thinks fit; or
-- decline to allow you to take part.
+- (a) allow you to take part in the hearing of the application only on such terms as the Judge thinks fit; or
+- (b) decline to allow you to take part.
 
 You should also note that the Judge may make an order against you for costs properly incurred as a consequence of your failure to file and serve a notice of defence within time.
 
@@ -2168,7 +2170,7 @@ Date:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form FP 16: substituted, on 1 July 1995, by rule 30(d) of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
+- Schedule 1 form FP 16: replaced, on 1 July 1995, by rule 30(d) of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
 - Schedule 1 form FP 16 heading: amended, on 1 July 2005, by [rule 11(b)](../2005/100-family-proceedings-amendment-rules-2005.md#DLM326091) of the Family Proceedings Amendment Rules 2005 (SR 2005/100).
 - Schedule 1 form FP 16: amended, on 3 August 2009, by [rule 5(1)](../2009/190-family-proceedings-amendment-rules-2009.md#DLM2169318) of the Family Proceedings Amendment Rules 2009 (SR 2009/190).
 - Schedule 1 form FP 16: amended, on 21 October 2002, by [rule 26(2)(a)](../2002/262-family-proceedings-amendment-rules-2002.md#DLM155225) of the Family Proceedings Amendment Rules 2002 (SR 2002/262).
@@ -2198,15 +2200,15 @@ The court may make an order for \[*specify*\] where \[*set out bases for jurisdi
 
 ###### Notice of defence
 
-If you wish to defend the application or be heard on it you should, either directly or through a lawyer in the place where you are, send authority to a lawyer in New Zealand, by air mail, instructing him to act for you. If you wish to defend the application, you must, within \[*specify*\] days of receiving this notice,—
+If you wish to defend the application or be heard on it you should, either directly or through a lawyer in the place where you are, send authority to a lawyer in New Zealand, by air mail, instructing him or her to act for you. If you wish to defend the application, you must, within \[*specify*\] days of receiving this notice,—
 
-- file a notice of defence in this office of the court; and
-- serve a copy of the notice of defence on the other party to the proceedings. That copy may be delivered to the address for service given by the applicant.
+- (a) file a notice of defence in this office of the court; and
+- (b) serve a copy of the notice of defence on the other party to the proceedings. That copy may be delivered to the address for service given by the applicant.
 
 You should note that if you do not file and serve a notice of defence within that time you may not be able to defend the application. On the day of the hearing of the application, should you appear, the Judge may—
 
-- allow you to take part in the hearing of the application only on such terms as the Judge thinks fit; or
-- decline to allow you to take part.
+- (a) allow you to take part in the hearing of the application only on such terms as the Judge thinks fit; or
+- (b) decline to allow you to take part.
 
 You should also note that the Judge may make an order against you for costs properly incurred as a consequence of your failure to file and serve a notice of defence within time.
 
@@ -2216,8 +2218,8 @@ If you do not file and serve a notice of defence, the case may proceed without f
 
 If you do not wish to defend the application but you do wish to know what is happening, you should—
 
-- file in this office of the court a notice giving the address of a place in New Zealand at which documents can be left for you; and
-- serve a copy of the notice on the other party to the proceedings. That copy may be delivered to the address for service given by the applicant.
+- (a) file in this office of the court a notice giving the address of a place in New Zealand at which documents can be left for you; and
+- (b) serve a copy of the notice on the other party to the proceedings. That copy may be delivered to the address for service given by the applicant.
 
 ###### Copies of orders
 
@@ -2254,7 +2256,7 @@ Date:
 
 ### FP 18 Request (and *ex parte* application) to dispense with reference to counselling
 
-[rr 16(1)(a)(i)](#DLM76064), [(3),](#DLM76003) [23(2)](#DLM76090), [(3)](#DLM76090)
+[rr 16(1)(a)(i), (3)](#DLM76064), [23(2), (3)](#DLM76090)
 
 <details><summary>Amendment history</summary>
 
@@ -2581,7 +2583,7 @@ Any person knowing the whereabouts of the abovenamed \[*specify*\] is asked to b
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form FP 25: substituted, on 1 July 1995, by rule 30(f) of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
+- Schedule 1 form FP 25: replaced, on 1 July 1995, by rule 30(f) of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
 - Schedule 1 form FP 25: amended, on 21 October 2002, by [rule 26(7)](../2002/262-family-proceedings-amendment-rules-2002.md#DLM155225) of the Family Proceedings Amendment Rules 2002 (SR 2002/262).
 
 </details>
@@ -2590,7 +2592,7 @@ Any person knowing the whereabouts of the abovenamed \[*specify*\] is asked to b
 
 ### FP 26 Affidavit of service
 
-[r 44](#DLM76356), [44A](#DLM76359)
+[rr 44](#DLM76356), [44A](#DLM76359)
 
 <details><summary>Amendment history</summary>
 
@@ -2859,9 +2861,9 @@ Proceedings for the confirmation of the provisional order are now to be heard in
 
 In connection with those proceedings, this court has received, in relation to the provisional order, the following documents:
 
-- a certified copy of that order:
-- the depositions of the witnesses:
-- a statement of the grounds on which the order might have been opposed \[*Delete where the provisional order, being an order to which [section 139](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41425) or [section 139A](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41429) of the Family Proceedings Act 1980 applies, affects a New Zealand maintenance order or a New Zealand maintenance agreement*\].
+- (a) a certified copy of that order:
+- (b) the depositions of the witnesses:
+- (c) a statement of the grounds on which the order might have been opposed \[*Delete where the provisional order, being an order to which [section 139](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41425) or [section 139A](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41429) of the Family Proceedings Act 1980 applies, affects a New Zealand maintenance order or a New Zealand maintenance agreement*\].
 
 Copies of these documents may be obtained from this office of this court.
 
@@ -2869,8 +2871,8 @@ Copies of these documents may be obtained from this office of this court.
 
 At the hearing it will be open to you to raise any defence which you might have raised in the original proceedings had you been present but no other defence (except \[*if the provisional order is made in or consequent on an affiliation order*\] the defence—
 
-- that you are not the father of the child; and
-- that the proceedings in which the affiliation order was made were not brought to your notice (either by the service of a summons on you or by any other method permitted by the law of the country in which the affiliation order was made)).
+- (a) that you are not the father of the child; and
+- (b) that the proceedings in which the affiliation order was made were not brought to your notice (either by the service of a summons on you or by any other method permitted by the law of the country in which the affiliation order was made)).
 
 If you do not appear at the hearing, or if on appearing you do not satisfy the court that the order ought not to be confirmed, the court may confirm the order either with or without modifications.
 
@@ -3037,6 +3039,8 @@ Date:
 
 [Section 138](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41421) (or [section 139](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41425) or [section 139A](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41429)), Family Proceedings Act 1980
 
+###### (General heading—Form FP 6)
+
 On \[*date*\] a provisional order was made by the \[*set out description of court*\] Court at \[*place and country*\] under \[*set out the Act or other authority*\].
 
 The provisional order provides \[*set out the relevant terms of the provisional order*\].
@@ -3051,11 +3055,9 @@ This court orders that the order be confirmed without modification (*or* with th
 
 \*The first payment is to be made on \[*date*\].
 
-|  |  |
-| --- | --- |
-| \*Delete— |  |
-| (a) | if the order does not require payments, as in the case of the cancellation or suspension of a maintenance order; or |
-| (b) | if the person ordered to pay maintenance under the order is outside New Zealand. |
+|  |
+| --- |
+| \*Delete—<br>- (a) if the order does not require payments, as in the case of the cancellation or suspension of a maintenance order; or<br>- (b) if the person ordered to pay maintenance under the order is outside New Zealand. |
 
 Registrar:
 
@@ -3065,9 +3067,9 @@ Date:
 
 Copies of this order should be forwarded to—
 
-- the Head Office, Ministry of Justice; and
-- the court making the provisional order; and
-- if the order was made under [section 138](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41421) of the Family Proceedings Act 1980, the Commissioner of Inland Revenue.
+- (a) the Head Office, Ministry of Justice; and
+- (b) the court making the provisional order; and
+- (c) if the order was made under [section 138](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41421) of the Family Proceedings Act 1980, the Commissioner of Inland Revenue.
 
 <details><summary>Amendment history</summary>
 
@@ -3080,7 +3082,7 @@ Copies of this order should be forwarded to—
 
 <a id="DLM77298"></a>
 
-### FP 40A Maintenance order (Child in convention country)
+### FP 40A Maintenance order (child in convention country)
 
 [r 11](#DLM76041)
 
@@ -3090,9 +3092,9 @@ Copies of this order should be forwarded to—
 
 On application made to it the court orders that the respondent pay, in respect of the maintenance of \[*full name*\], a child born on \[*date*\]—
 
-- The sum of $\[*amount*\] per \[*specify*\] towards the future maintenance of the child, until the child reaches the age of \[*specify*\] years (*or as the court otherwise directs*). The first payment is to be made on \[*date*\]:
-- The sum of $\[*amount*\] towards the future maintenance of the child. The sum is payable \[*specify arrangements for payment, and any conditions*\]:
-- The sum of $\[*amount*\] towards the past maintenance of the child. The sum is payable \[*specify arrangements for payment, and any conditions*\].
+- (a) The sum of $\[*amount*\] per \[*specify*\] towards the future maintenance of the child, until the child reaches the age of \[*specify*\] years (*or as the court otherwise directs*). The first payment is to be made on \[*date*\]:
+- (b) The sum of $\[*amount*\] towards the future maintenance of the child. The sum is payable \[*specify arrangements for payment, and any conditions*\]:
+- (c) The sum of $\[*amount*\] towards the past maintenance of the child. The sum is payable \[*specify arrangements for payment, and any conditions*\].
 
 Registrar:
 
@@ -3342,12 +3344,12 @@ Under [section 79](../../../act/public/2004/90-care-of-children-act-2004.md#DLM3
 
 If use of a faxed copy of this warrant is authorised by an authority to prevent delay in execution of the warrant, the authority must, under [section 76](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317664) of the Care of Children Act 2004, write and sign a note on the front of the warrant stating—
 
-- the fact that a faxed copy of the warrant may be used for the purpose of executing the warrant; and
-- the date and time at which the authorisation expires, which must be the close of the third day after the day on which the authorisation is granted.
+- (a) the fact that a faxed copy of the warrant may be used for the purpose of executing the warrant; and
+- (b) the date and time at which the authorisation expires, which must be the close of the third day after the day on which the authorisation is granted.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form FP 52: substituted, on 1 July 2005, by [rule 10(1)](../2005/100-family-proceedings-amendment-rules-2005.md#DLM326090) of the Family Proceedings Amendment Rules 2005 (SR 2005/100).
+- Schedule 1 form FP 52: replaced, on 1 July 2005, by [rule 10(1)](../2005/100-family-proceedings-amendment-rules-2005.md#DLM326090) of the Family Proceedings Amendment Rules 2005 (SR 2005/100).
 
 </details>
 
@@ -3393,12 +3395,12 @@ Under [section 79](../../../act/public/2004/90-care-of-children-act-2004.md#DLM3
 
 If use of a faxed copy of this warrant is authorised by an authority to prevent delay in execution of the warrant, the authority must, under [section 76](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317664) of the Care of Children Act 2004, write and sign a note on the front of the warrant stating—
 
-- the fact that a faxed copy of the warrant may be used for the purpose of executing the warrant; and
-- the date and time at which the authorisation expires, which must be the close of the third day after the day on which the authorisation is granted.
+- (a) the fact that a faxed copy of the warrant may be used for the purpose of executing the warrant; and
+- (b) the date and time at which the authorisation expires, which must be the close of the third day after the day on which the authorisation is granted.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form FP 53: substituted, on 1 July 2005, by [rule 10(2)](../2005/100-family-proceedings-amendment-rules-2005.md#DLM326090) of the Family Proceedings Amendment Rules 2005 (SR 2005/100).
+- Schedule 1 form FP 53: replaced, on 1 July 2005, by [rule 10(2)](../2005/100-family-proceedings-amendment-rules-2005.md#DLM326090) of the Family Proceedings Amendment Rules 2005 (SR 2005/100).
 
 </details>
 
@@ -3428,7 +3430,7 @@ If use of a faxed copy of this warrant is authorised by an authority to prevent 
 
 <a id="DLM77445"></a>
 
-### FP 56 Maintenance order
+### FP 56 Maintenance order (child)
 
 [r 11](#DLM76041)
 
@@ -3514,7 +3516,7 @@ If use of a faxed copy of this warrant is authorised by an authority to prevent 
 
 [r 82(2)](#DLM76537)
 
-[Section 259](../../../act/public/1991/142-child-support-act-1991.md#DLM257735), Child Support Act 1991; [Section 134](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41413), Family Proceedings Act 1980
+[Section 259](../../../act/public/1991/142-child-support-act-1991.md#DLM257735), Child Support Act 1991; [section 134](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41413), Family Proceedings Act 1980
 
 ###### (General heading—Form FP 6)
 
@@ -3545,7 +3547,7 @@ This application is filed by \[*name*\], whose address for service is at \[*addr
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form FP 62: substituted, on 1 July 1995, by rule 30(j) of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
+- Schedule 1 form FP 62: replaced, on 1 July 1995, by rule 30(j) of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
 
 </details>
 
@@ -3555,7 +3557,7 @@ This application is filed by \[*name*\], whose address for service is at \[*addr
 
 [r 11](#DLM76041)
 
-[Section 259](../../../act/public/1991/142-child-support-act-1991.md#DLM257735), Child Support Act 1991; [Section 103](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41249), Family Proceedings Act 1980
+[Section 259](../../../act/public/1991/142-child-support-act-1991.md#DLM257735), Child Support Act 1991; [section 103](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41249), Family Proceedings Act 1980
 
 **To** the Registrar
 
@@ -3569,8 +3571,8 @@ I, \[*full name*\], of \[*address*\], the Maintenance Officer at \[*specify*\] \
 
 I certify—
 
-- that payments under the order (*or* agreement) are in arrear and unpaid for not less than 14 days; and
-- that there is now due and owing under the order (*or* agreement) the sum of \[*specify*\] up to \[*date*\].
+- (a) that payments under the order (*or* agreement) are in arrear and unpaid for not less than 14 days; and
+- (b) that there is now due and owing under the order (*or* agreement) the sum of \[*specify*\] up to \[*date*\].
 
 Signature:
 
@@ -3582,7 +3584,7 @@ Warrant issued: \[*date*\] \[*time*\] \[*initials*\]
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form FP 63: substituted, on 1 July 1995, by rule 30(j) of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
+- Schedule 1 form FP 63: replaced, on 1 July 1995, by rule 30(j) of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
 
 </details>
 
@@ -3592,7 +3594,7 @@ Warrant issued: \[*date*\] \[*time*\] \[*initials*\]
 
 [r 11](#DLM76041)
 
-[Section 259](../../../act/public/1991/142-child-support-act-1991.md#DLM257735), Child Support Act 1991; [Section 103](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41249), Family Proceedings Act 1980
+[Section 259](../../../act/public/1991/142-child-support-act-1991.md#DLM257735), Child Support Act 1991; [section 103](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41249), Family Proceedings Act 1980
 
 ###### (General heading—Form FP 6)
 
@@ -3639,11 +3641,11 @@ This warrant was received by me on \[*date*\], at \[*time*\].
 
 Bailiff (*or* constable):
 
-\[*Form 74 in the District Courts Rules is to be endorsed hereon where necessary.*\]
+\[*[Form 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) in the District Courts Rules is to be endorsed hereon where necessary.*\]
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form FP 64: substituted, on 1 July 1995, by rule 30(j) of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
+- Schedule 1 form FP 64: replaced, on 1 July 1995, by rule 30(j) of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
 
 </details>
 
@@ -3653,7 +3655,7 @@ Bailiff (*or* constable):
 
 [r 11](#DLM76041)
 
-[Section 259](../../../act/public/1991/142-child-support-act-1991.md#DLM257735), Child Support Act 1991; [Section 124(1)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41293), Family Proceedings Act 1980
+[Section 259](../../../act/public/1991/142-child-support-act-1991.md#DLM257735), Child Support Act 1991; [section 124(1)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41293), Family Proceedings Act 1980
 
 ###### (General heading—Form FP 6)
 
@@ -3697,7 +3699,7 @@ If you need help, consult a lawyer or contact a District Court office immediatel
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form FP 65: substituted, on 1 July 1995, by rule 30(j) of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
+- Schedule 1 form FP 65: replaced, on 1 July 1995, by rule 30(j) of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
 
 </details>
 
@@ -3707,7 +3709,7 @@ If you need help, consult a lawyer or contact a District Court office immediatel
 
 [r 11](#DLM76041)
 
-[Section 259](../../../act/public/1991/142-child-support-act-1991.md#DLM257735), Child Support Act 1991; [Section 124(4)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41293), Family Proceedings Act 1980
+[Section 259](../../../act/public/1991/142-child-support-act-1991.md#DLM257735), Child Support Act 1991; [section 124(4)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41293), Family Proceedings Act 1980
 
 ###### (General heading—Form FP 6)
 
@@ -3729,7 +3731,7 @@ Date:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form FP 66: added, on 1 July 1995, by rule 30(j) of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
+- Schedule 1 form FP 66: inserted, on 1 July 1995, by rule 30(j) of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
 
 </details>
 
@@ -3739,7 +3741,7 @@ Date:
 
 [r 11](#DLM76041)
 
-[Section 259](../../../act/public/1991/142-child-support-act-1991.md#DLM257735), Child Support Act 1991; [Section 126(1)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41297), Family Proceedings Act 1980
+[Section 259](../../../act/public/1991/142-child-support-act-1991.md#DLM257735), Child Support Act 1991; [section 126(1)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41297), Family Proceedings Act 1980
 
 ###### (General heading—Form FP 6)
 
@@ -3781,7 +3783,7 @@ If you need help, consult a lawyer or contact a District Court office immediatel
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form FP 67: added, on 1 July 1995, by rule 30(j) of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
+- Schedule 1 form FP 67: inserted, on 1 July 1995, by rule 30(j) of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
 
 </details>
 
@@ -3791,7 +3793,7 @@ If you need help, consult a lawyer or contact a District Court office immediatel
 
 [r 11](#DLM76041)
 
-[Section 259](../../../act/public/1991/142-child-support-act-1991.md#DLM257735), Child Support Act 1991; [Section 126(4)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41297), Family Proceedings Act 1980
+[Section 259](../../../act/public/1991/142-child-support-act-1991.md#DLM257735), Child Support Act 1991; [section 126(4)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41297), Family Proceedings Act 1980
 
 ###### (General heading—Form FP 6)
 
@@ -3803,8 +3805,8 @@ The witness failed to appear.
 
 I am satisfied—
 
-- that the summons was duly served on the witness; and
-- that the witness was not required to travel more than 20 kilometres to attend the examination (*or* That expenses in accordance with the prescribed scale were tendered to the witness).
+- (a) that the summons was duly served on the witness; and
+- (b) that the witness was not required to travel more than 20 kilometres to attend the examination (*or* that expenses in accordance with the prescribed scale were tendered to the witness).
 
 I direct you to arrest the witness, \[*full name*\], and bring him (*or* her) before the court as soon as possible.
 
@@ -3816,7 +3818,7 @@ Date
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form FP 68: added, on 1 July 1995, by rule 30(j) of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
+- Schedule 1 form FP 68: inserted, on 1 July 1995, by rule 30(j) of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
 
 </details>
 
@@ -3826,7 +3828,7 @@ Date
 
 [r 11](#DLM76041)
 
-[Section 259](../../../act/public/1991/142-child-support-act-1991.md#DLM257735), Child Support Act 1991; [Section 130(5)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41405), Family Proceedings Act 1980
+[Section 259](../../../act/public/1991/142-child-support-act-1991.md#DLM257735), Child Support Act 1991; [section 130(5)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41405), Family Proceedings Act 1980
 
 ###### (General heading—Form FP 6)
 
@@ -3850,7 +3852,7 @@ Date:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form FP 69: added, on 1 July 1995, by rule 30(j) of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
+- Schedule 1 form FP 69: inserted, on 1 July 1995, by rule 30(j) of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
 
 </details>
 
@@ -3860,7 +3862,7 @@ Date:
 
 [r 11](#DLM76041)
 
-[Section 259](../../../act/public/1991/142-child-support-act-1991.md#DLM257735), Child Support Act 1991; [Section 134](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41413), Family Proceedings Act 1980
+[Section 259](../../../act/public/1991/142-child-support-act-1991.md#DLM257735), Child Support Act 1991; [section 134](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41413), Family Proceedings Act 1980
 
 ###### (General heading—Form FP 6)
 
@@ -3880,7 +3882,7 @@ I am satisfied that there is reasonable cause to believe the respondent is about
 
 (\*There being no District Court Judge available and the case appearing to be one of urgency) I direct you to arrest the respondent and bring the respondent before a District Court as soon as possible.
 
-\_\_\_\_ <br>Judge <br>(*or* Registrar (not being a constable)):
+\_\_\_\_ <br>Judge <br>(*or* Registrar (not being a constable))
 
 Date:
 
@@ -3890,7 +3892,7 @@ Date:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form FP 70: added, on 1 July 1995, by rule 30(j) of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
+- Schedule 1 form FP 70: inserted, on 1 July 1995, by rule 30(j) of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
 
 </details>
 
@@ -3900,7 +3902,7 @@ Date:
 
 [r 11](#DLM76041)
 
-[Section 259](../../../act/public/1991/142-child-support-act-1991.md#DLM257735), Child Support Act 1991; [Section 105](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41253), Family Proceedings Act 1980
+[Section 259](../../../act/public/1991/142-child-support-act-1991.md#DLM257735), Child Support Act 1991; [section 105](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41253), Family Proceedings Act 1980
 
 ###### (General heading—Form FP 6)
 
@@ -3933,7 +3935,7 @@ Date:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form FP 71: added, on 1 July 1995, by rule 30(j) of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
+- Schedule 1 form FP 71: inserted, on 1 July 1995, by rule 30(j) of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
 - Schedule 1 form FP 71: amended (with effect on 1 October 2001), on 2 August 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 
 </details>
@@ -3944,7 +3946,7 @@ Date:
 
 [r 11](#DLM76041)
 
-[Section 259](../../../act/public/1991/142-child-support-act-1991.md#DLM257735), Child Support Act 1991; [Section 118](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41281), Family Proceedings Act 1980
+[Section 259](../../../act/public/1991/142-child-support-act-1991.md#DLM257735), Child Support Act 1991; [section 118](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41281), Family Proceedings Act 1980
 
 ###### (General heading—Form FP 6)
 
@@ -3960,7 +3962,7 @@ Date:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form FP 72: added, on 1 July 1995, by rule 30(j) of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
+- Schedule 1 form FP 72: inserted, on 1 July 1995, by rule 30(j) of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
 
 </details>
 
@@ -3970,7 +3972,7 @@ Date:
 
 [r 11](#DLM76041)
 
-[Section 259](../../../act/public/1991/142-child-support-act-1991.md#DLM257735), Child Support Act 1991; [Section 121](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41287), Family Proceedings Act 1980
+[Section 259](../../../act/public/1991/142-child-support-act-1991.md#DLM257735), Child Support Act 1991; [section 121](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41287), Family Proceedings Act 1980
 
 ###### (General heading—Form FP 6)
 
@@ -3992,10 +3994,10 @@ The court is satisfied that payments due under the maintenance order (agreement)
 
 The court orders that \[*full name and description of receiver*\] be the receiver of \[*describe terms of order*\].
 
-Subject to the provisions of the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722), all money received by the receiver in the exercise of his or her powers shall, after payment of all expenses incurred by him or her and of such remuneration (if any) as may be allowed by the court (*or, where Public Trust is receiver*, as fixed by regulations under the Public Trust Act 2001) be held by the receiver in trust—
+Subject to the provisions of the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722), all money received by the receiver in the exercise of his or her powers shall, after payment of all expenses incurred by him or her and of such remuneration (if any) as may be allowed by the court (*or, where Public Trust is receiver*, as fixed by regulations under the [Public Trust Act 2001](../../../act/public/2001/100-public-trust-act-2001.md#DLM122998)) be held by the receiver in trust—
 
-- to pay and satisfy all money from time to time accruing due under the maintenance order (agreement):
-- to hold the residue of the money so received until the charging order or this receiving order is discharged, or the court sooner directs, and thereupon to pay it to the person who would be entitled to the money if no such charging or receiving order was in force.
+- (a) to pay and satisfy all money from time to time accruing due under the maintenance order (agreement):
+- (b) to hold the residue of the money so received until the charging order or this receiving order is discharged, or the court sooner directs, and thereupon to pay it to the person who would be entitled to the money if no such charging or receiving order was in force.
 
 Registrar:
 
@@ -4009,8 +4011,7 @@ Date:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form FP 73: added, on 1 July 1995, by rule 30(j) of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
-- Schedule 1 form FP 73: amended, on 1 July 2009, pursuant to [section 30(2)(a)](../../../act/public/2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Schedule 1 form FP 73: inserted, on 1 July 1995, by rule 30(j) of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
 - Schedule 1 form FP 73: amended, on 1 March 2002, pursuant to [section 152(1)](../../../act/public/2001/100-public-trust-act-2001.md#DLM124504) of the Public Trust Act 2001 (2001 No 100).
 - Schedule 1 form FP 73: amended, on 1 March 2002, pursuant to [section 168(1)](../../../act/public/2001/100-public-trust-act-2001.md#DLM124527) of the Public Trust Act 2001 (2001 No 100).
 
@@ -4024,7 +4025,7 @@ Date:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2: substituted, on 1 July 1995, by rule 48 of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
+- Schedule 2: replaced, on 1 July 1995, by rule 48 of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
 
 </details>
 
@@ -4080,54 +4081,25 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in *Gazette*: 22 September 1981.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Family Proceedings Rules 1981. The reprint incorporates all the amendments to the rules as at 3 August 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Family Proceedings Rules 1981 that incorporates all the amendments to that rules as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Family Proceedings Amendment Rules 2013](../2013/182-family-proceedings-amendment-rules-2013.md#DLM5186007) (SR 2013/182)
 
 [Family Proceedings Amendment Rules 2009](../2009/190-family-proceedings-amendment-rules-2009.md#DLM2169309) (SR 2009/190)
-
-Māori Trustee Amendment Act 2009 (2009 No 12): [section 30(2)(a)](../../../act/public/2009/12-maori-trustee-amendment-act-2009.md#DLM1583888)
 
 [Family Proceedings Amendment Rules 2005](../2005/100-family-proceedings-amendment-rules-2005.md#DLM326076) (SR 2005/100)
 
