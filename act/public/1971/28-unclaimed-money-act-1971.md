@@ -9,9 +9,9 @@ assent: "1971-10-16"
 
 # Unclaimed Money Act 1971
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/28-unclaimed-money-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/28-unclaimed-money-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/28-unclaimed-money-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/28/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/28-unclaimed-money-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/28-unclaimed-money-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/28-unclaimed-money-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/28/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2010
+**Version as at:** 1 July 2013
 
 **Assent:** 16 October 1971
 
@@ -49,7 +49,7 @@ In this Act, unless the context otherwise requires,—
 
 **holder**, in relation to any unclaimed money, means a holder within the meaning of [section 5](#DLM398449); and includes any person acting for or on behalf of the holder; and also includes the personal representative of the holder
 
-**officer of the department** means any person employed in the Inland Revenue Department
+**officer of the Department** means any person employed in the Inland Revenue Department
 
 **owner**, in relation to any unclaimed money, means the person entitled to the unclaimed money; and includes any other person claiming under or on behalf of that person
 
@@ -237,11 +237,11 @@ Notwithstanding the provisions of this Act, but without affecting the liability 
 
 #### 10 Examination of accounts
 
-(1) The Commissioner or any officer of the department authorised by him in that behalf may at any time examine any register kept by a holder pursuant to [section 6](#DLM398455) and any accounts of the holder which relate to money which is or may be unclaimed money, and for that purpose may require the production of any book, voucher, or document relating to such money. If any error is found in the register furnished to the Commissioner or any such officer or in any notice sent to any owner, the Commissioner or the officer may require the same to be amended.
+(1) The Commissioner or any officer of the Department authorised by him in that behalf may at any time examine any register kept by a holder pursuant to [section 6](#DLM398455) and any accounts of the holder which relate to money which is or may be unclaimed money, and for that purpose may require the production of any book, voucher, or document relating to such money. If any error is found in the register furnished to the Commissioner or any such officer or in any notice sent to any owner, the Commissioner or the officer may require the same to be amended.
 
-(2) The Commissioner or any officer of the department authorised by him in that behalf shall at all times have full and free access to all books and documents for the purpose of inspecting them for the purposes of this Act, and for this purpose may, without fee, make extracts from or copies of any such books or documents.
+(2) The Commissioner or any officer of the Department authorised by him in that behalf shall at all times have full and free access to all books and documents for the purpose of inspecting them for the purposes of this Act, and for this purpose may, without fee, make extracts from or copies of any such books or documents.
 
-(3) Every person shall, without fee, from time to time as required by the Commissioner or any officer of the department authorised by him in that behalf furnish in writing any information or produce any books or documents which may be in his knowledge, or his possession or control, as the case may be, and which relate to money which is or may be unclaimed money.
+(3) Every person shall, without fee, from time to time as required by the Commissioner or any officer of the Department authorised by him in that behalf furnish in writing any information or produce any books or documents which may be in his knowledge, or his possession or control, as the case may be, and which relate to money which is or may be unclaimed money.
 
 1932 No 11 [s 31(1)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1932/11-finance-act-1932.md)
 
@@ -282,16 +282,17 @@ the Commissioner, on being satisfied that the claimant is the owner of the money
 
 #### 12 Officers to maintain secrecy
 
-(1) The Commissioner and every officer of the department shall maintain and aid in maintaining the secrecy of all matters which come to his knowledge in the course of his duties under this Act, and shall not communicate any such matters to any person, except for the purpose of carrying this Act into effect:
+(1) The Commissioner and every officer of the Department shall maintain and aid in maintaining the secrecy of all matters which come to his knowledge in the course of his duties under this Act, and shall not communicate any such matters to any person, except for the purpose of carrying this Act into effect:
 
 provided that the Commissioner may make available for publication the names of owners of unclaimed money paid to the Commissioner under this Act or any former Act and the amounts received belonging to those owners.
 
-(2) Every person who wilfully acts in contravention of the provisions of this section is liable on summary conviction before a District Court Judge to imprisonment for a term not exceeding 6 months or to a fine not exceeding $200.
+(2) Every person who wilfully acts in contravention of the provisions of this section is liable on conviction before a District Court Judge to imprisonment for a term not exceeding 6 months or to a fine not exceeding $200.
 
 1932 No 11 [s 31(4), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1932/11-finance-act-1932.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 12(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 12(2): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 
 </details>
@@ -300,12 +301,18 @@ provided that the Commissioner may make available for publication the names of o
 
 #### 13 Offences
 
-Every person commits an offence, and is liable on summary conviction to a fine not exceeding $500, who wilfully or negligently—
+Every person commits an offence, and is liable on conviction to a fine not exceeding $500, who wilfully or negligently—
 
 - (a) being a holder, fails to comply with any provision of [section 6](#DLM398455), [section 7](#DLM398457), subsection (1) of [section 8](#DLM398458), or [section 10](#DLM398461), or with any condition on which the Commissioner has granted exemption under [section 9](#DLM398460); or
 - (b) being a director, manager, secretary, or other officer of the holder, authorises or permits that failure to comply.
 
 1932 No 11 [ss 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1932/11-finance-act-1932.md), [31(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1932/11-finance-act-1932.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 13: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM398471"></a>
 
@@ -343,21 +350,29 @@ Every person commits an offence, and is liable on summary conviction to a fine n
 
 <a id="DLM398475"></a>
 
-## Schedule Register of money unclaimed held by \[*name of holder*\] on 1 June \[*year*\]
+## Schedule
 
 [s 6(1)](#DLM398455)
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-| **Name, occupation, and last known address of owner on books** | **Total amount due to owner** | **Description of unclaimed money** | **Date of posting notice to owner** | **Unclaimed money paid to owner** |
-| **Date** | **Amount** |  |  |  |
-|  |  |  |  |  |
+<a id="DLM5686100"></a>
+
+##### Register of money unclaimed held by \[*name of holder*\] on 1 June \[*year*\]
+
+Name, occupation, and last known address of owner on books:
+
+Total amount due to owner:
+
+Description of unclaimed money:
+
+Date of posting notice to owner:
+
+Unclaimed money paid to owner: \[*date* \] \[*amount*\]
 
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Unclaimed Money Act 1971. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Unclaimed Money Act 1971. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -398,13 +413,15 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
+
 New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113)
 
 Real Estate Agents Act 2008 (2008 No 66): [section 173](../2008/66-real-estate-agents-act-2008.md#DLM1152186)
 
 Lawyers and Conveyancers Act 2006 (2006 No 1): [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849)
 
-Motor Vehicle Act 2003 (2003 No 12): [section 145](../2003/12-motor-vehicle-sales-act-2003.md#DLM188945)
+Motor Vehicle Sales Act 2003 (2003 No 12): [section 145](../2003/12-motor-vehicle-sales-act-2003.md#DLM188945)
 
 New Zealand Institute of Chartered Accountants Act 1996 (1996 No 39): [section 23](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391427)
 
