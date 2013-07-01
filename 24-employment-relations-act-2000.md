@@ -9,9 +9,9 @@ assent: "2000-08-19"
 
 # Employment Relations Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2013-05-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 May 2013
+**Version as at:** 1 July 2013
 
 **Assent:** 19 August 2000
 
@@ -6137,11 +6137,17 @@ The Authority is to have a seal, which is to be judicially noticed by all courts
 
 #### 176 Protection of members of Authority, etc
 
-(1) A member of the Authority, in the performance of his or her duties under this Act, has and enjoys the same protection as a Justice of the Peace acting in his or her criminal jurisdiction has and enjoys under [Part 7](../1957/87-summary-proceedings-act-1957.md#DLM313779) of the Summary Proceedings Act 1957.
+(1) A member of the Authority, in the performance of his or her duties under this Act, has and enjoys the same protection as a Justice of the Peace acting in his or her criminal jurisdiction has and enjoys under [sections 4B to 4F](../1957/89-justices-of-the-peace-act-1957.md#DLM5344703) of the Justices of the Peace Act 1957.
 
 (2) For the avoidance of doubt as to the privileges and immunities of members of the Authority and of parties, representatives, and witnesses in the proceedings of the Authority, it is declared that such proceedings are judicial proceedings.
 
 1991 No 22 s 92
+
+<details><summary>Amendment history</summary>
+
+- Section 176(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM60963"></a>
 
@@ -6982,9 +6988,15 @@ In determining an appeal under [section 214](#DLM61425) or [section 218](#DLM614
 
 #### 217 Appeal to Court of Appeal against conviction or order or sentence in respect of contempt of court
 
-Any person who has been convicted of an offence against this Act, and any person against whom an order (other than an order to the effect only that a person be taken into custody until the rising of the court) has been made under [section 140(6)](#DLM60397) or [section 196](#DLM60995) of this Act or [section 11A(7)](../1983/115-minimum-wage-act-1983.md#DLM74455) of the Minimum Wage Act 1983, may appeal to the Court of Appeal against the order as if that person were a defendant who had been convicted on an information and sentenced by the High Court.
+Any person who has been convicted of an offence against this Act, and any person against whom an order (other than an order to the effect only that a person be taken into custody until the rising of the court) has been made under [section 140(6)](#DLM60397) or [section 196](#DLM60995) of this Act or [section 11A(7)](../1983/115-minimum-wage-act-1983.md#DLM74455) of the Minimum Wage Act 1983, may appeal to the Court of Appeal against the order as if that person were a defendant who had been convicted on a charge and sentenced by the High Court.
 
 1991 No 22 s 133
+
+<details><summary>Amendment history</summary>
+
+- Section 217: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM61436"></a>
 
@@ -8566,7 +8578,7 @@ Any document relating to a matter before the Authority may be served out of New 
 
 #### 6 Witnesses' expenses
 
-(1) Every person attending the Authority on a summons, and every other person giving evidence before the Authority, is entitled, subject to subclause (2), to be paid, by the party calling that person, witnesses' fees, allowances, and travelling expenses according to the scales for the time being prescribed by regulations made under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), and those regulations apply accordingly.
+(1) Every person attending the Authority on a summons, and every other person giving evidence before the Authority, is entitled, subject to subclause (2), to be paid, by the party calling that person, witnesses' fees, allowances, and travelling expenses according to the scales for the time being prescribed by regulations made under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902), and those regulations apply accordingly.
 
 (2) The Authority may disallow the whole or any part of any sum payable under subclause (1).
 
@@ -8580,6 +8592,12 @@ Any document relating to a matter before the Authority may be served out of New 
 - (b) the department must provide any amount fixed under subclause (3) as the amount required to be paid or tendered to that person.
 
 1991 No 22 s 96
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 6(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM61782"></a>
 
@@ -8599,9 +8617,15 @@ Any document relating to a matter before the Authority may be served out of New 
 
 (1) The Authority may take evidence on oath and, for that purpose, any member of the Authority, or any other person acting under the express or implied direction of the Authority or a member of the Authority, may administer an oath.
 
-(2) On any indictment for perjury it is sufficient to prove that the oath was administered in accordance with subclause (1).
+(2) On any charge for perjury it is sufficient to prove that the oath was administered in accordance with subclause (1).
 
 1991 No 22 s 96
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 8(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM61784"></a>
 
@@ -8827,7 +8851,7 @@ Any document relating to a matter before the court may be served out of New Zeal
 
 #### 7 Witnesses' expenses
 
-(1) Every person attending the court on a summons, and every other person giving evidence before the court, is entitled, subject to subclause (2), to be paid, by the party calling that person, witnesses' fees, allowances, and travelling expenses according to the scales for the time being prescribed by regulations made under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), and those regulations apply accordingly.
+(1) Every person attending the court on a summons, and every other person giving evidence before the court, is entitled, subject to subclause (2), to be paid, by the party calling that person, witnesses' fees, allowances, and travelling expenses according to the scales for the time being prescribed by regulations made under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902), and those regulations apply accordingly.
 
 (2) The court may disallow the whole or any part of any sum payable under subclause (1).
 
@@ -8836,6 +8860,12 @@ Any document relating to a matter before the court may be served out of New Zeal
 (4) The amount fixed under subclause (3) is to be the estimated amount of the allowances and travelling expenses (but not fees) to which, in the opinion of the court or person, the witness will be entitled, according to the prescribed scales, if the witness attends at the time and place specified in the summons.
 
 1991 No 22 s 126(2)(d)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 7(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM62205"></a>
 
@@ -8855,9 +8885,15 @@ Any document relating to a matter before the court may be served out of New Zeal
 
 (1) The court may take evidence on oath, and for that purpose any Judge, or any other person acting under the express or implied direction of the court or a Judge, may administer an oath.
 
-(2) On any indictment for perjury it is sufficient to prove that the oath was administered in accordance with subclause (1).
+(2) On any charge for perjury it is sufficient to prove that the oath was administered in accordance with subclause (1).
 
 1991 No 22 s 126(2)(g), (h)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 9(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM62207"></a>
 
@@ -9761,7 +9797,7 @@ The purpose of this Act is to require unions to hold a secret ballot vote of the
 
 ### 1 General
 
-This is a reprint of the Employment Relations Act 2000. The reprint incorporates all the amendments to the Act as at 14 May 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Employment Relations Act 2000. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -9805,6 +9841,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45): [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252)
 
 [Employment Relations (Secret Ballot for Strikes) Amendment Act 2012](../2012/37-employment-relations-secret-ballot-for-strikes-amendment-act-2012.md#DLM2768300) (2012 No 37)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Holidays Amendment Act 2010 (2010 No 126): [section 18](../2010/126-holidays-amendment-act-2010.md#DLM3172356)
 
