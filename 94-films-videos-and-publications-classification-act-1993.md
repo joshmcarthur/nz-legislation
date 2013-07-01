@@ -9,9 +9,9 @@ assent: "1993-08-26"
 
 # Films, Videos, and Publications Classification Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/94/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/94/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 26 August 1993
 
@@ -2546,11 +2546,17 @@ An application under [section 109](#DLM313896) or [section 109A](#DLM313899) or 
 
 #### 117 Appeal against order for destruction
 
-(1) Any person aggrieved by an order made under [section 116(1)](#DLM314114)  for the destruction of any publication may (whatever the amount involved) appeal from that order in the manner provided by the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), and until such appeal is determined or abandoned the order shall be suspended and shall not be carried into effect.
+(1) Any person aggrieved by an order made under [section 116(1)](#DLM314114)  for the destruction of any publication may (whatever the amount involved) appeal from that order in the manner provided by the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902), and until such appeal is determined or abandoned the order shall be suspended and shall not be carried into effect.
 
 (2) Nothing in subsection (1) confers on any person any right to appeal to the High Court, other than under [section 58](#DLM313818), against any decision of the Classification Office or the Board in respect of any publication.
 
 1963 No 22 s 25(5); 1987 No 85 s 57(5), (6)
+
+<details><summary>Amendment history</summary>
+
+- Section 117(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM314116"></a>
 
@@ -2621,7 +2627,7 @@ No action shall lie against any person for any act done in good faith in pursuan
 
 (4) Nothing in this section shall apply in relation to the public supply or public exhibition of a film that is exempted by [section 7](#DLM313426) or [section 8](#DLM313427) from the requirements of [section 6](#DLM313425).
 
-(5) Every person who commits an offence against subsection (1) or subsection (2) or subsection (3) is liable to a fine not exceeding,—
+(5) Every person who commits an offence against subsection (1) or subsection (2) or subsection (3) is liable on conviction to a fine not exceeding,—
 
 - (a) in the case of an individual, $3,000:
 - (b) in the case of a body corporate, $10,000.
@@ -2632,6 +2638,7 @@ No action shall lie against any person for any act done in good faith in pursuan
 
 - Section 120(1)(b): amended, on 1 October 2012, by [section 21(1)](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444233) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
 - Section 120(3): amended, on 1 October 2012, by [section 21(2)](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444233) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Section 120(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2641,12 +2648,18 @@ No action shall lie against any person for any act done in good faith in pursuan
 
 (1) Every person commits an offence against this Act who, not being the labelling body, issues or purports to issue any label that is intended or is likely, by reason of its wording or appearance, or in any other manner, to cause any person to believe, contrary to the fact, that the label was issued under this Act.
 
-(2) Every person who commits an offence against this section is liable to a fine not exceeding,—
+(2) Every person who commits an offence against this section is liable on conviction to a fine not exceeding,—
 
 - (a) in the case of an individual, $3,000:
 - (b) in the case of a body corporate, $10,000.
 
 1987 No 85 s 13(4)
+
+<details><summary>Amendment history</summary>
+
+- Section 121(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Offences involving objectionable or restricted publications
 
@@ -2723,7 +2736,7 @@ In [section 122](#DLM314126),—
 - (e) has in that person's possession, for the purposes of supply or distribution to any other person, an objectionable publication; or
 - (f) in expectation of payment or otherwise for gain, or by way of advertisement, displays or exhibits an objectionable publication to any other person.
 
-(2) Every person who commits an offence against subsection (1) is liable,—
+(2) Every person who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $10,000:
 - (b) in the case of a body corporate, to a fine not exceeding $30,000.
@@ -2747,6 +2760,7 @@ not only in a physical form but also by means of the electronic transmission (wh
 - Section 123(1)(e): substituted, on 22 February 2005, by [section 26(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333711) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 123(1)(f): substituted, on 22 February 2005, by [section 26(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333711) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 123(2): substituted, on 22 February 2005, by [section 26(2)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333711) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 123(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 123(4)(a): substituted, on 22 February 2005, by [section 26(3)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333711) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 123(4)(b): substituted, on 22 February 2005, by [section 26(3)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333711) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 123(4)(c): added, on 22 February 2005, by [section 26(3)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333711) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
@@ -2759,7 +2773,7 @@ not only in a physical form but also by means of the electronic transmission (wh
 
 (1) Every person commits an offence against this Act who does any act mentioned in [section 123(1)](#DLM314143), knowing or having reasonable cause to believe that the publication is objectionable.
 
-(2) Every person who commits an offence against subsection (1) is liable,—
+(2) Every person who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 10 years:
 - (b) in the case of a body corporate, to a fine not exceeding $200,000.
@@ -2769,6 +2783,7 @@ not only in a physical form but also by means of the electronic transmission (wh
 <details><summary>Amendment history</summary>
 
 - Section 124(2): substituted, on 22 February 2005, by [section 27](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333712) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 124(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2809,7 +2824,7 @@ not only in a physical form but also by means of the electronic transmission (wh
 - (a) supplies, distributes, exhibits, displays, or otherwise deals with a restricted publication otherwise than in accordance with the classification assigned to that publication under this Act; or
 - (b) delivers to any person any restricted publication with intent that it should be dealt with by that person or any other person in such manner as to constitute an offence against this section.
 
-(2) Every person who commits an offence against subsection (1) is liable to a fine not exceeding,—
+(2) Every person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding,—
 
 - (a) in the case of an individual, $3,000:
 - (b) in the case of a body corporate, $10,000.
@@ -2817,6 +2832,12 @@ not only in a physical form but also by means of the electronic transmission (wh
 (3) It shall be no defence to a charge under subsection (1) that the defendant had no knowledge or no reasonable cause to believe that the publication to which the charge relates was a restricted publication.
 
 1963 No 22 s 21(1)(g), (h)
+
+<details><summary>Amendment history</summary>
+
+- Section 125(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM314154"></a>
 
@@ -2829,12 +2850,18 @@ not only in a physical form but also by means of the electronic transmission (wh
   - (i) that is objectionable if made available to a person of the age of the person to whom it is so supplied, distributed, exhibited, or displayed; and
   - (ii) that the person so supplying, distributing, exhibiting, or displaying it knows is likely to be classified under this Act as objectionable if made available to a person of the age of the other person.
 
-(2) Every person who commits an offence against subsection (1) is liable,—
+(2) Every person who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $10,000:
 - (b) in the case of a body corporate, to a fine not exceeding $25,000.
 
 1963 No 22 s 22(1)(ab), (2); 1972 No 136 s 8(1); 1987 No 85 s 52(1)(b)
+
+<details><summary>Amendment history</summary>
+
+- Section 126(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM314155"></a>
 
@@ -2842,7 +2869,7 @@ not only in a physical form but also by means of the electronic transmission (wh
 
 (1) Every person commits an offence against this Act who exhibits or displays an objectionable publication to any person under the age of 18 years.
 
-(2) Every person who commits an offence against subsection (1) is liable,—
+(2) Every person who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $10,000:
 - (b) in the case of a body corporate, to a fine not exceeding $30,000.
@@ -2851,7 +2878,7 @@ not only in a physical form but also by means of the electronic transmission (wh
 
 (4) Every person commits an offence against this Act who exhibits or displays an objectionable publication to any person under the age of 18 years knowing or having reasonable cause to believe that the publication is objectionable.
 
-(5) Every person who commits an offence against subsection (4) is liable,—
+(5) Every person who commits an offence against subsection (4) is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 10 years:
 - (b) in the case of a body corporate, to a fine not exceeding $200,000.
@@ -2859,7 +2886,9 @@ not only in a physical form but also by means of the electronic transmission (wh
 <details><summary>Amendment history</summary>
 
 - Section 127(2): substituted, on 22 February 2005, by [section 29(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333716) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 127(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 127(5): substituted, on 22 February 2005, by [section 29(2)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333716) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 127(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2881,14 +2910,14 @@ Nothing in [section 123](#DLM314143) or [section 124](#DLM314148) applies to the
 
 (2) It shall be no defence to a charge under subsection (1) that the defendant had no knowledge or no reasonable cause to believe that the publication to which the charge relates was objectionable.
 
-(2A) Every person who commits an offence against subsection (1) is liable,—
+(2A) Every person who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $10,000:
 - (b) in the case of a body corporate, to a fine not exceeding $30,000.
 
 (3) Every person commits an offence against this Act who distributes an objectionable publication to any person in a public place knowing or having reasonable cause to believe that the publication is objectionable.
 
-(4) Every person who commits an offence against subsection (3) is liable,—
+(4) Every person who commits an offence against subsection (3) is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 1 year or to a fine not exceeding $20,000:
 - (b) in the case of a body corporate, to a fine not exceeding $50,000.
@@ -2898,7 +2927,9 @@ Nothing in [section 123](#DLM314143) or [section 124](#DLM314148) applies to the
 <details><summary>Amendment history</summary>
 
 - Section 129(2A): inserted, on 22 February 2005, by [section 30(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333717) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 129(2A): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 129(4): substituted, on 22 February 2005, by [section 30(2)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333717) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 129(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2911,12 +2942,18 @@ Nothing in [section 123](#DLM314143) or [section 124](#DLM314148) applies to the
 - (a) publicly displays any restricted publication or any film poster or advertising poster otherwise than in accordance with any condition or conditions imposed pursuant to [section 27](#DLM313459) in respect of that publication or poster; or
 - (b) publicly displays any restricted publication or any film poster or advertising poster in contravention of any such condition.
 
-(2) Every person who commits an offence against subsection (1) is liable to a fine not exceeding,—
+(2) Every person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding,—
 
 - (a) in the case of an individual, $5,000:
 - (b) in the case of a body corporate, $15,000.
 
 (3) It shall be no defence to a charge under this section that the defendant had no knowledge of the condition or conditions applicable to the publication or poster to which the charge relates.
+
+<details><summary>Amendment history</summary>
+
+- Section 130(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM314163"></a>
 
@@ -2924,7 +2961,7 @@ Nothing in [section 123](#DLM314143) or [section 124](#DLM314148) applies to the
 
 (1) Subject to subsections (4) and (5), every person commits an offence against this Act who, without lawful authority or excuse, has in that person's possession an objectionable publication.
 
-(2) Every person who commits an offence against subsection (1) is liable to a fine not exceeding,—
+(2) Every person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding,—
 
 - (a) in the case of an individual, $2,000:
 - (b) in the case of a body corporate, $5,000.
@@ -2961,6 +2998,7 @@ Nothing in [section 123](#DLM314143) or [section 124](#DLM314148) applies to the
 
 <details><summary>Amendment history</summary>
 
+- Section 131(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 131(4)(h): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 131(4)(j): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
 - Section 131(4)(k): amended, on 1 February 2011, by [section 18](../2010/132-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-amendment-act-2010.md#DLM3430033) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
@@ -2976,7 +3014,7 @@ Nothing in [section 123](#DLM314143) or [section 124](#DLM314148) applies to the
 
 (1) Every person commits an offence who does any act that constitutes an offence against [section 131(1)](#DLM314163), knowing or having reasonable cause to believe that the publication is objectionable.
 
-(2) Every person who commits an offence against subsection (1) is liable,—
+(2) Every person who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 5 years or to a fine not exceeding $50,000:
 - (b) in the case of a body corporate, to a fine not exceeding $100,000.
@@ -2984,6 +3022,7 @@ Nothing in [section 123](#DLM314143) or [section 124](#DLM314148) applies to the
 <details><summary>Amendment history</summary>
 
 - Section 131A: inserted, on 22 February 2005, by [section 31(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333718) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 131A(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3032,7 +3071,7 @@ A person may be convicted of exhibiting an objectionable publication if what is 
 
 #### 133 Contravention of serial publication order or interim restriction order
 
-Every person commits an offence and is liable to a fine not exceeding,—
+Every person commits an offence and is liable on conviction to a fine not exceeding,—
 
 - (a) in the case of a individual, $3,000; or
 - (b) in the case of a body corporate, $10,000,—
@@ -3041,22 +3080,40 @@ who acts in contravention of, or fails to comply with, [section 37(5)](#DLM31347
 
 1963 No 22 s 15A(5); 1972 No 136 s 5; 1986 No 90 s 2(3)
 
+<details><summary>Amendment history</summary>
+
+- Section 133: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM314178"></a>
 
 #### 134 Obstruction of Inspector
 
-Every person commits an offence and is liable to a fine not exceeding $1,000 who—
+Every person commits an offence and is liable on conviction to a fine not exceeding $1,000 who—
 
 - (a) obstructs an Inspector in the performance of that Inspector's duties under this Act; or
 - (b) fails to comply with any requirement of an Inspector under subsection (4) of [section 106](#DLM313893), otherwise than on the ground set out in subsection (5) of that section.
 
 1983 No 130 s 69(8); 1987 No 85 s 68(7)
 
+<details><summary>Amendment history</summary>
+
+- Section 134: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM314179"></a>
 
 #### 135 Failure to surrender warrant
 
-Every person commits an offence and is liable to a fine not exceeding $1,000 who fails to comply with [section 105(4)](#DLM313891).
+Every person commits an offence and is liable on conviction to a fine not exceeding $1,000 who fails to comply with [section 105(4)](#DLM313891).
+
+<details><summary>Amendment history</summary>
+
+- Section 135: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Miscellaneous provisions
 
@@ -3136,37 +3193,39 @@ Notwithstanding anything in any contract, whether entered into before or after t
 
 #### 141A Offences punishable on conviction on indictment
 
-Every offence against any of the following sections of this Act is punishable on conviction on indictment:
-
-- (a) [section 124(1)](#DLM314148) (offences involving knowledge in relation to objectionable publications):
-- (b) [section 127(4)](#DLM314155) (offence of exhibiting or displaying objectionable publication to person under age of 18 years knowing or having reasonable cause to believe that publication is objectionable):
-- (c) [section 131A(1)](#DLM314171) (offences relating to possession of objectionable publications and involving knowledge).
-
 <details><summary>Amendment history</summary>
 
-- Section 141A: inserted, on 22 February 2005, by [section 33(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333722) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 141A: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM314190"></a>
 
 #### 142 Offences punishable on summary conviction
 
-Every offence against this Act or any regulations made under this Act and that is not an offence against a section specified in [section 141A(a) to (c)](#DLM314188) is punishable on summary conviction.
-
 <details><summary>Amendment history</summary>
 
-- Section 142: amended, on 22 February 2005, by [section 33(2)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333722) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 142: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM314192"></a>
 
-#### 143 Extending time for taking prosecutions
+#### 143 Time for filing charging document
 
-Notwithstanding anything in [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, any information in respect of any offence against this Act may be laid at any time within 2 years after the time when the matter of the information arose.
+(1) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this Act ends on the date that is 2 years after the date on which the offence was committed.
 
-1963 No 22 s 28A; 1972 No 136 s 13; 1987 No 85 s 61
+(2) This section does not apply to an offence against [section 124(1)](#DLM314148), [127(4)](#DLM314155), or [131A(1)](#DLM314171).
+
+<details><summary>Amendment history</summary>
+
+- Section 143: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM314193"></a>
 
@@ -3347,7 +3406,7 @@ the submission of that film to the Classification Office shall be deemed to have
 
 (4) The Minister of Justice may from time to time, by notice in the *Gazette*, grant exemptions from compliance with the provisions of subsection (1) or subsection (2) in respect of any printed matter or class of printed matter specified or described in the notice, and may from time to time in like manner amend or revoke any such notice.
 
-(5) Every person commits an offence and is liable to a fine not exceeding $500 who acts in contravention of, or fails to comply with, any provision of this section.
+(5) Every person commits an offence and is liable on conviction to a fine not exceeding $500 who acts in contravention of, or fails to comply with, any provision of this section.
 
 1963 No 22 s 27
 
@@ -3356,6 +3415,7 @@ the submission of that film to the Classification Office shall be deemed to have
 - Section 147(3)(a): amended, on 1 July 1995, pursuant to [section 3(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 147(3)(b): amended, on 1 July 1995, pursuant to [section 3(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 147(3)(b): amended, on 27 April 1995, by [section 4(4)](../1995/13-newspapers-and-printers-act-repeal-act-1995.md#DLM359363) of the Newspapers and Printers Act Repeal Act 1995 (1995 No 13).
+- Section 147(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3412,7 +3472,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - (nb) providing for the assigning of a rating or a classification to a film in any case where, because decisions have been made in respect of that film under both the Films Act 1983 and the Video Recordings Act 1987, it is not otherwise possible to assign 1 equivalent rating or classification to that film:
 - (nc) providing that film posters in respect of which an approval given pursuant to the Films Act 1983 before 1 October 1994 is subsisting at that date are deemed, for the purposes of any regulations made pursuant to paragraph (k), to be approved under any such regulations:
 - (nd) providing, in relation to any film in respect of which a decision has been made under the Video Recordings Act 1987, that unless a label has been issued under this Act in respect of the film, compliance with all or any of the requirements of the Video Recordings Act 1987 with respect to the labelling of a video recording is regarded as compliance with all or any of the requirements of this Act with respect to the public supply of that film:
-- (o) prescribing offences in respect of the contravention of or non-compliance with any provision of any regulations made under this section, and prescribing fines, not exceeding $2,000, that may, on summary conviction, be imposed in respect of any such offences:
+- (o) prescribing offences in respect of the contravention of or non-compliance with any provision of any regulations made under this section, and prescribing fines, not exceeding $2,000, that may, on conviction, be imposed in respect of any such offences:
 - (p) providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for their due administration.
 
 1983 No 130 s 75; 1987 No 85 s 69; 1990 No 58 s 11; 1990 No 59 s 11
@@ -3430,6 +3490,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - Section 149(nb): inserted, on 28 July 1997, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/44-films-videos-and-publications-classification-amendment-act-1997.md) of the Films, Videos, and Publications Classification Amendment Act 1997 (1997 No 44).
 - Section 149(nc): inserted, on 28 July 1997, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/44-films-videos-and-publications-classification-amendment-act-1997.md) of the Films, Videos, and Publications Classification Amendment Act 1997 (1997 No 44).
 - Section 149(nd): inserted, on 24 March 1999, by [section 3(2)](../1999/13-films-videos-and-publications-classification-amendment-act-1999.md#DLM20881) of the Films, Videos, and Publications Classification Amendment Act 1999 (1999 No 13).
+- Section 149(o): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -4296,88 +4357,11 @@ see section 2
 
 (3) The amendments in this section and section 19 apply only in respect of a decision of the Classification Office made on or after the commencement of this section.
 
-**Search and Surveillance Act 2012**
-
-2012-04-05
-
-see section 2
-
-<a id="DLM4835751"></a>
-
-#### 1 Title
-
-This Act is the Search and Surveillance Act 2012.
-
-<a id="DLM4835752"></a>
-
-#### 2 Commencement
-
-(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
-
-(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
-
-(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
-
-(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
-
-<details><summary>Amendment history</summary>
-
-- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
-
-</details>
-
-<a id="DLM4835755"></a>
-
-## Part 1 General provisions
-
-<a id="DLM4835756"></a>
-
-#### 5 Purpose
-
-The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
-
-- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
-- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
-- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
-
-<a id="DLM4835757"></a>
-
-## Part 5 Amendments, repeals, and miscellaneous provisions
-
-<a id="DLM4835758"></a>
-
-### Subpart 4 Regulation-making powers, transitional provisions, and review provision
-
-### Transitional provisions
-
-<a id="DLM4835760"></a>
-
-#### 351 Transitional provision relating to provisions brought into force under section 2
-
-(1) Despite any amendment in Part 5 of this Act,—
-
-- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
-
-(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
-
-(3) In this section,—
-
-**authorising Act** means an Act amended by Part 5
-
-**continuing warrant** means a warrant or other authority issued under an authorising Act—
-
-- (a) before the relevant commencement; or
-- (b) on or after that date on an application made before that date
-
-**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
-
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Films, Videos, and Publications Classification Act 1993. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Films, Videos, and Publications Classification Act 1993. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -4421,6 +4405,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 [Films, Videos, and Publications Classification Amendment Act 2012](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444202) (2012 No 62)
 
 Search and Surveillance Act 2012 (2012 No 24):[sections 242–244](../2012/24-search-and-surveillance-act-2012.md#DLM2136976)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132): [section 18](../2010/132-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-amendment-act-2010.md#DLM3430033)
 
