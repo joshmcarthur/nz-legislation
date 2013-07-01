@@ -9,13 +9,19 @@ assent: "2011-10-17"
 
 # Juries Amendment Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/90-juries-amendment-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/90-juries-amendment-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/90-juries-amendment-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/90/en/2012-03-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/90-juries-amendment-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/90-juries-amendment-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/90-juries-amendment-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/90/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 March 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 17 October 2011
 
 **Commencement:** see section 2
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Justice.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -38,6 +44,7 @@ This Act is the Juries Amendment Act 2011.
 <details><summary>Amendment history</summary>
 
 - Section 2(1): sections 4–6 brought into force, on 5 March 2012, by the [Juries Amendment Act 2011 Commencement Order 2011](../../../secondary-legislation/pco-drafted/2011/414-juries-amendment-act-2011-commencement-order-2011.md#DLM4165426) (SR 2011/414).
+- Section 2(2): section 7 brought into force, on 1 July 2013, by the [Juries Amendment Act 2011 Commencement Order 2013](../../../secondary-legislation/pco-drafted/2013/166-juries-amendment-act-2011-commencement-order-2013.md#DLM5194400) (SR 2013/166).
 
 </details>
 
@@ -87,7 +94,7 @@ The amendments made by [sections 5](#DLM4058508) and [6](#DLM4058509) apply only
 
 #### 7 Further amendments to principal Act
 
-The principal [Act](../1981/23-juries-act-1981.md#DLM44098) is amended as set out in the [Schedule](#DLM4058511).
+The principal Act is amended as set out in the [Schedule](#DLM4058511).
 
 <a id="DLM4058511"></a>
 
@@ -139,12 +146,6 @@ Omit “accused person or any of the accused persons, or by the accused person o
 
 Omit “indictment” and substitute “charge”.
 
-<a id="DLM4058520"></a>
-
-#### [Section 29C(4)(b) and (5)](../1981/23-juries-act-1981.md#DLM2191701)
-
-Omit “section 339 of the Crimes Act 1961” in each place it appears and substitute in each case “section 110 of the Criminal Procedure Act 2011”.
-
 <a id="DLM4058521"></a>
 
 #### [Section 32(4)](../1981/23-juries-act-1981.md#DLM44839)
@@ -168,11 +169,17 @@ Omit “summary”.
 
 Omit “summary”.
 
+<details><summary>Amendment history</summary>
+
+- Schedule: amended, on 1 July 2013, by [section 5](../2013/30-juries-amendment-act-2013.md#DLM5189102) of the Juries Amendment Act 2013 (2013 No 30).
+
+</details>
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Juries Amendment Act 2011. The reprint incorporates all the amendments to the Act as at 5 March 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Juries Amendment Act 2011. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -184,7 +191,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -212,5 +219,9 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Juries Amendment Act 2013 (2013 No 30): [section 5](../2013/30-juries-amendment-act-2013.md#DLM5189102)
+
+[Juries Amendment Act 2011 Commencement Order 2013](../../../secondary-legislation/pco-drafted/2013/166-juries-amendment-act-2011-commencement-order-2013.md#DLM5194400) (SR 2013/166)
 
 [Juries Amendment Act 2011 Commencement Order 2011](../../../secondary-legislation/pco-drafted/2011/414-juries-amendment-act-2011-commencement-order-2011.md#DLM4165426) (SR 2011/414)
