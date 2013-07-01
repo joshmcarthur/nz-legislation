@@ -10,9 +10,9 @@ gazetted: "1999-07-29"
 
 # Extradition Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/238-extradition-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/238-extradition-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/238-extradition-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/238/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/238-extradition-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/238-extradition-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/238-extradition-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/238/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 1 July 2013
 
 Michael Hardie Boys, Governor-General
 
@@ -60,9 +60,15 @@ Pursuant to [section 102](../../../act/public/1999/55-extradition-act-1999.md#DL
 
 (3) Strict compliance with the prescribed forms is not necessary, and substantial compliance, or such compliance as the particular circumstances of the case allow, is sufficient.
 
-(4) If there is no prescribed form, the parties or the court may devise an appropriate form, using as guides the forms prescribed by these regulations and in the [Summary Proceedings Regulations 1958](../1958/38-summary-proceedings-regulations-1958.md#DLM11295).
+(4) If there is no prescribed form, the parties or the court may devise an appropriate form, using as guides the forms prescribed by these regulations.
 
 SR 1993/92 r 3; SR 1996/148 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(4): amended, on 1 July 2013, by [regulation 15](../2013/183-summary-proceedings-amendment-regulations-2013.md#DLM5185637) of the Summary Proceedings Amendment Regulations 2013 (SR 2013/183).
+
+</details>
 
 <a id="DLM289940"></a>
 
@@ -322,7 +328,7 @@ Dated at  \_\_\_\_  this  \_\_\_\_  day of  \_\_\_\_  \*19/\*20  \_\_\_\_
 
 **And to** Manager of \[*name of prison where person detained*\]
 
-On \[*date*\] \[*full name*\] was sentenced to imprisonment for a term of \[*specify duration of sentence*\] for \[*specify offence*\], being an offence against the law of New Zealand, and is currently an prisoner of \[*name of prison*\].
+On \[*date*\] \[*full name*\] was sentenced to imprisonment for a term of \[*specify duration of sentence*\] for \[*specify offence*\], being an offence against the law of New Zealand, and is currently a prisoner of \[*name of prison*\].
 
 ###### Paragraphs to be used in Part 3 cases if no provisional arrest warrant issued
 
@@ -807,7 +813,7 @@ Date of notification in *Gazette*: 29 July 1999.
 
 ### 1 General
 
-This is a reprint of the Extradition Regulations 1999. The reprint incorporates all the amendments to the regulations as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Extradition Regulations 1999. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -847,6 +853,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Summary Proceedings Amendment Regulations 2013 (SR 2013/183): [regulation 15](../2013/183-summary-proceedings-amendment-regulations-2013.md#DLM5185637)
 
 [Extradition Amendment Regulations 2012](../2012/235-extradition-amendment-regulations-2012.md#DLM4686592) (SR 2012/235)
 
