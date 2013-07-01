@@ -9,9 +9,9 @@ assent: "2004-11-21"
 
 # Care of Children Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/90-care-of-children-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/90-care-of-children-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/90-care-of-children-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/90/en/2011-11-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/90-care-of-children-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/90-care-of-children-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/90-care-of-children-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/90/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 November 2011
+**Version as at:** 1 July 2013
 
 **Assent:** 21 November 2004
 
@@ -1610,9 +1610,15 @@ The following sections of the [Family Proceedings Act 1980](../1980/94-family-pr
 - (a) a request under [section 11(1)(b)](../1980/94-family-proceedings-act-1980.md#DLM40094) of the Family Proceedings Act 1980 (as modified and applied by [section 66(b)](#DLM317648) of this Act) that the person attend before a counsellor; or
 - (b) a request under [section 68(4)(b)](#DLM317651) to attend the hearing of an application under section 68.
 
-(2) [Section 20(1) to (3) and (5)](../1957/87-summary-proceedings-act-1957.md#DLM311316) of the Summary Proceedings Act 1957 applies to a summons under this section as if it were a witness summons issued under that section.
+(2) [Section 159](../2011/81-criminal-procedure-act-2011.md#DLM3360276) of the Criminal Procedure Act 2011 applies to a summons under this section as if it were a witness summons issued under that section.
 
 1980 No 94 [s 17](../1980/94-family-proceedings-act-1980.md#DLM40223)
+
+<details><summary>Amendment history</summary>
+
+- Section 69(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM317653"></a>
 
@@ -1865,7 +1871,7 @@ The following sections of the [Family Proceedings Act 1980](../1980/94-family-pr
 
 #### 78 Contravening parenting order
 
-(1) Every person commits an offence and is liable on summary conviction to the penalty stated in subsection (2) who, without reasonable excuse and with intent to prevent a parenting order from being complied with, contravenes, or prevents compliance with, the parenting order.
+(1) Every person commits an offence and is liable on conviction to the penalty stated in subsection (2) who, without reasonable excuse and with intent to prevent a parenting order from being complied with, contravenes, or prevents compliance with, the parenting order.
 
 (2) The penalty is imprisonment for a term not exceeding 3 months, or a fine not exceeding $2,500.
 
@@ -1873,28 +1879,46 @@ The following sections of the [Family Proceedings Act 1980](../1980/94-family-pr
 
 1968 No 63 s 20A
 
+<details><summary>Amendment history</summary>
+
+- Section 78(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM317669"></a>
 
 #### 79 Resisting execution of warrant
 
-Every person commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 3 months, or a fine not exceeding $2,500 who—
+Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months, or a fine not exceeding $2,500 who—
 
 - (a) knowingly resists or obstructs any person executing a warrant under [section 72](#DLM317658) or [section 73](#DLM317660) or [section 77](#DLM317665); or
 - (b) knowingly fails or refuses to afford immediate entrance to (all or a part of) any premises to any person executing a warrant under [section 72](#DLM317658) or [section 73](#DLM317660) or [section 77](#DLM317665).
 
 1968 No 63 s 19B(3)
 
+<details><summary>Amendment history</summary>
+
+- Section 79: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM317670"></a>
 
 #### 80 Taking child from New Zealand
 
-Every person commits an offence and is liable on summary conviction to a fine not exceeding $2,500, or to imprisonment for a term not exceeding 3 months, or to both, who, without the leave of the court, takes or attempts to take any child out of New Zealand—
+Every person commits an offence and is liable on conviction to a fine not exceeding $2,500, or to imprisonment for a term not exceeding 3 months, or to both, who, without the leave of the court, takes or attempts to take any child out of New Zealand—
 
 - (a) knowing that proceedings are pending or are about to be commenced under this Act in respect of the child; or
 - (b) knowing that there is in force an order of a court (including an order registered under [section 81](#DLM317673)) giving any other person the role of providing day-to-day care for, or contact with, the child; or
 - (c) with intent to prevent an order of a court (including an order registered under [section 81](#DLM317673)) about the role of providing day-to-day care for, or about contact with, the child, from being complied with.
 
 1968 No 63 s 20(3)
+
+<details><summary>Amendment history</summary>
+
+- Section 80: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM317671"></a>
 
@@ -2766,7 +2790,7 @@ In all proceedings under this Act (other than criminal proceedings, but includin
 - (a) may be examined and re-examined by the court, or by any counsel assisting the court; and
 - (b) may be cross-examined by, or on behalf of, a party to the proceedings or by a lawyer appointed to act for a child who is the subject of the proceedings.
 
-(5) [Sections 20](../1957/87-summary-proceedings-act-1957.md#DLM311316), [38](../1957/87-summary-proceedings-act-1957.md#DLM311638), and [39](../1957/87-summary-proceedings-act-1957.md#DLM311640) of the Summary Proceedings Act 1957, so far as applicable and with all necessary modifications, apply with respect to every person called as a witness by the court under this section as if the witness had been called by a party to the proceedings.
+(5) [Sections 159](../2011/81-criminal-procedure-act-2011.md#DLM3360276) and [161 to 165](../2011/81-criminal-procedure-act-2011.md#DLM3360278) of the Criminal Procedure Act 2011, so far as applicable and with all necessary modifications, apply with respect to every person called as a witness by the court under this section as if the witness had been called by a party to the proceedings.
 
 (6) The expenses of a witness called by the court under this section, in accordance with the prescribed scale of witnesses’ expenses, are in the first instance payable out of public money appropriated by Parliament for the purpose.
 
@@ -2775,6 +2799,7 @@ In all proceedings under this Act (other than criminal proceedings, but includin
 <details><summary>Amendment history</summary>
 
 - Section 129(2): amended, on 1 July 2005, by [section 3](../2005/5-care-of-children-amendment-act-2005.md#DLM334765) of the Care of Children Amendment Act 2005 (2005 No 5).
+- Section 129(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3856,7 +3881,7 @@ The Ministry of Foreign Affairs of the Kingdom of the Netherlands shall notify t
 
 ### 1 General
 
-This is a reprint of the Care of Children Act 2004. The reprint incorporates all the amendments to the Act as at 16 November 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Care of Children Act 2004. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3868,7 +3893,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -3896,6 +3921,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Care of Children Amendment Act 2011](../2011/59-care-of-children-amendment-act-2011.md#DLM3315002) (2011 No 59)
 
