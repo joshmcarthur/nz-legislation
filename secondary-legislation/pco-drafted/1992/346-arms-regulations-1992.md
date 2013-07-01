@@ -10,9 +10,9 @@ gazetted: "1992-12-10"
 
 # Arms Regulations 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/346/en/2010-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/346/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2010
+**Version as at:** 1 July 2013
 
 Catherine A Tizard, Governor-General
 
@@ -195,7 +195,13 @@ Every application for a permit to import any firearm, pistol, military style sem
 
 (1) Every person who imports into New Zealand a pistol, military style semi-automatic firearm, or restricted weapon (other than a pistol, military style semi-automatic firearm, or restricted weapon that is an antique firearm) that does not bear a serial number, shall stamp, or cause to be stamped, in clear view on the frame of that pistol, military style semi-automatic firearm, or restricted weapon, within 30 days after the day on which it is imported, a number by which that pistol, military style semi-automatic firearm, or restricted weapon may be identified.
 
-(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $400 who contravenes subclause (1).
+(2) Every person commits an offence and is liable on conviction to a fine not exceeding $400 who contravenes subclause (1).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM169115"></a>
 
@@ -214,7 +220,13 @@ Every application for a permit to import any firearm, pistol, military style sem
 - (g) the date of importation; and
 - (h) the date on which and the place at which the permit under [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act was issued.
 
-(3) Every person commits an offence and is liable on summary conviction to a fine not exceeding $400 who contravenes subclause (1).
+(3) Every person commits an offence and is liable on conviction to a fine not exceeding $400 who contravenes subclause (1).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13(3): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Firearms licences
 
@@ -401,7 +413,13 @@ Every application for a permit to procure a pistol, military style semi-automati
 
 (1) Every person who hands over possession of any pistol, military style semi-automatic firearm, or restricted weapon to a person who holds a permit to procure that pistol, military style semi-automatic firearm, or restricted weapon shall, if that pistol, military style semi-automatic firearm, or restricted weapon does not bear a serial number, stamp, or cause to be stamped, in clear view on the frame of that pistol, military style semi-automatic firearm, or restricted weapon, before it is handed over, a number by which that pistol, military style semi-automatic firearm, or restricted weapon may be identified.
 
-(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $400 who contravenes subclause (1).
+(2) Every person commits an offence and is liable on conviction to a fine not exceeding $400 who contravenes subclause (1).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 27(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM169136"></a>
 
@@ -615,7 +633,7 @@ Date of notification in *Gazette*: 10 December 1992.
 
 ### 1 General
 
-This is a reprint of the Arms Regulations 1992. The reprint incorporates all the amendments to the regulations as at 1 January 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Arms Regulations 1992. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -655,6 +673,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Arms Amendment Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/373-arms-amendment-regulations-2009.md) (SR 2009/373)
 
