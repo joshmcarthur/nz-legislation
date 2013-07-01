@@ -10,9 +10,9 @@ gazetted: "2012-06-07"
 
 # National Animal Identification and Tracing (Obligations and Exemptions) Regulations 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/116-national-animal-identification-and-tracing-obligations-and-exemptions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/116-national-animal-identification-and-tracing-obligations-and-exemptions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/116-national-animal-identification-and-tracing-obligations-and-exemptions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/116/en/2013-01-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/116-national-animal-identification-and-tracing-obligations-and-exemptions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/116-national-animal-identification-and-tracing-obligations-and-exemptions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/116-national-animal-identification-and-tracing-obligations-and-exemptions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/116/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 January 2013
+**Version as at:** 1 July 2013
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -69,7 +69,7 @@ These regulations come into force on 1 July 2012.
 - (a) means the road address of a NAIT location; and
 - (b) includes any of the following that apply to the NAIT location:
   - (i) FarmsOnLine property identification number:
-  - (ii) Animal Health Board herd number:
+  - (ii) herd identification number that applies in accordance with the identification system approved by the Director, Preparedness and Partnerships, on 22 June 2012 for the purposes of bovine tuberculosis control, marking the presence or absence in organisms of particular qualities, and meeting the certification requirements of overseas authorities and notified in the *Gazette* on 28 June 2012 at 2074 (or any other identification system that is approved in its place):
   - (iii) Livestock Improvement Corporation Limited participant code:
   - (iv) CRV Ambreed NZ participant code:
   - (v) dairy supply number
@@ -85,6 +85,12 @@ These regulations come into force on 1 July 2012.
 **zoo** has the same meaning as in the Animal Welfare (Zoos) Code of Welfare 2005.
 
 (2) In these regulations, the **Act** means the [National Animal Identification and Tracing Act 2012](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430202) and **section** means a section of the [Act](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430202), except when another Act is expressly mentioned.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1) **location information** paragraph (b)(ii): replaced, on 1 July 2013, by [regulation 4](../2013/204-national-animal-identification-and-tracing-obligations-and-exemptions-amendment.md#DLM5202613) of the National Animal Identification and Tracing (Obligations and Exemptions) Amendment Regulations 2013 (SR 2013/204).
+
+</details>
 
 <a id="DLM4479835"></a>
 
@@ -654,7 +660,7 @@ Date of notification in *Gazette*: 7 June 2012.
 
 ### 1 General
 
-This is a reprint of the National Animal Identification and Tracing (Obligations and Exemptions) Regulations 2012. The reprint incorporates all the amendments to the regulations as at 10 January 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the National Animal Identification and Tracing (Obligations and Exemptions) Regulations 2012. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -694,5 +700,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[National Animal Identification and Tracing (Obligations and Exemptions) Amendment Regulations 2013](../2013/204-national-animal-identification-and-tracing-obligations-and-exemptions-amendment.md#DLM5202605) (SR 2013/204)
 
 [National Animal Identification and Tracing (Obligations and Exemptions) Amendment Regulations 2012](397-national-animal-identification-and-tracing-obligations-and-exemptions-amendment.md#DLM4923800) (SR 2012/397)
