@@ -10,9 +10,9 @@ gazetted: "1993-06-17"
 
 # Health Entitlement Cards Regulations 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/169/en/2013-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/169/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2013
+**Version as at:** 1 July 2013
 
 Catherine A Tizard, Governor-General
 
@@ -608,10 +608,11 @@ fails to comply with any requirement made by the Director-General under subclaus
 
 (2) Every person who does anything prohibited by [regulation 13](#DLM177232) commits an offence against these regulations.
 
-(3) Every person who commits an offence against these regulations shall be liable on summary conviction to a fine not exceeding $1,000.
+(3) Every person who commits an offence against these regulations shall be liable on conviction to a fine not exceeding $1,000.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 15(3): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Regulation 15(3): amended, on 22 December 1994, by regulation 5 of the Health Entitlement Cards Regulations 1993, Amendment No 3 (SR 1994/259).
 
 </details>
@@ -913,7 +914,7 @@ Date of notification in *Gazette*: 17 June 1993.
 
 ### 1 General
 
-This is a reprint of the Health Entitlement Cards Regulations 1993. The reprint incorporates all the amendments to the regulations as at 1 April 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Health Entitlement Cards Regulations 1993. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -957,6 +958,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 [Health Entitlement Cards Amendment Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/17-health-entitlement-cards-amendment-regulations-2013.md) (SR 2013/17)
 
 Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50): [section 28(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Taxation (GST and Remedial Matters) Act 2010 (2010 No 130): [section 188](../../../act/public/2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123611)
 
