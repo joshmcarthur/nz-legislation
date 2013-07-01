@@ -9,9 +9,9 @@ assent: "1931-11-11"
 
 # Maori Purposes Act 1931
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1931/32-native-purposes-act-1931.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1931/32-native-purposes-act-1931.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1931/32-native-purposes-act-1931.md) · [Official version](https://www.legislation.govt.nz/act/public/1931/32/en/2006-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1931/32-native-purposes-act-1931.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1931/32-native-purposes-act-1931.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1931/32-native-purposes-act-1931.md) · [Official version](https://www.legislation.govt.nz/act/public/1931/32/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 September 2006
+**Version as at:** 1 July 2013
 
 **Former title:** Native Purposes Act 1931
 
@@ -1108,7 +1108,7 @@ With regard to the land known as Wainui or Section 313, Parish of Waimana, in th
 
 (6) Any person offending against any such bylaw shall be liable on conviction to a penalty not exceeding 5 pounds.
 
-(7) All such penalties may be recovered in a summary manner, and shall be paid to the said Board and be applied as other moneys are hereinafter directed to be applied.
+(7) All such penalties may be recovered in accordance with [Part 3](../1957/87-summary-proceedings-act-1957.md#DLM311863) of the Summary Proceedings Act 1957, and shall be paid to the said Board and be applied as other moneys are hereinafter directed to be applied.
 
 (8) The Board is hereby empowered to lease any portion of the said reserves for such period not exceeding 21 years and subject to such rents or conditions and in such manner or form as it may think fit.
 
@@ -1125,6 +1125,7 @@ With regard to the land known as Wainui or Section 313, Parish of Waimana, in th
 - Section 66(1): amended, on 27 November 1947, pursuant to [section 2](../1947/59-maori-purposes-act-1947.md#DLM245843) of the Maori Purposes Act 1947 (1947 No 59).
 - Section 66(3)(c): amended, on 27 November 1947, pursuant to [section 3(2)](../1947/59-maori-purposes-act-1947.md#DLM245844) of the Maori Purposes Act 1947 (1947 No 59).
 - Section 66(4): amended, on 27 November 1947, pursuant to [section 3(2)](../1947/59-maori-purposes-act-1947.md#DLM245844) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 66(7): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 66(10): amended, on 27 November 1947, pursuant to [section 3(2)](../1947/59-maori-purposes-act-1947.md#DLM245844) of the Maori Purposes Act 1947 (1947 No 59).
 
 </details>
@@ -2067,7 +2068,7 @@ Words used in this Act authorising the appointment of any person by the Governor
 
 ### 1 General
 
-This is a reprint of the Maori Purposes Act 1931. The reprint incorporates all the amendments to the Act as at 26 September 2006, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Maori Purposes Act 1931. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2079,7 +2080,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -2107,6 +2108,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Te Arawa Lakes Settlement Act 2006 (2006 No 43): [section 96(1)](../2006/43-te-arawa-lakes-settlement-act-2006.md#DLM382164)
 
