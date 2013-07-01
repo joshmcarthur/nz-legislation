@@ -10,9 +10,9 @@ gazetted: "1984-06-07"
 
 # Medicines Regulations 1984
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1984/143/en/2012-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1984/143/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2012
+**Version as at:** 1 July 2013
 
 David Beattie, Governor-General
 
@@ -1890,7 +1890,7 @@ No person shall sell any medical device that is claimed to operate by inducing, 
 - (b) fails to comply with any order made by the Director-General under [regulation 50(1)](#DLM96815); or
 - (c) contravenes or fails to comply with any of the provisions of [regulations 50(2)](#DLM96815), [52(3)](#DLM96822), [53(4)](#DLM96823), [55(1)](#DLM96828), [56(1)](#DLM96830), 56(3), 56(4), [57(1)](#DLM96831), [58](#DLM96832), [62](#DLM96851), and [63](#DLM96853).
 
-(2) Every person who commits an offence against these regulations is liable on summary conviction to a fine not exceeding $500.
+(2) Every person who commits an offence against these regulations is liable on conviction to a fine not exceeding $500.
 
 <details><summary>Amendment history</summary>
 
@@ -1898,6 +1898,7 @@ No person shall sell any medical device that is claimed to operate by inducing, 
 - Regulation 64(1)(a): amended, on 11 October 2001, by [regulation 16](../2001/232-medicines-amendment-regulations-2001.md#DLM69578) of the Medicines Amendment Regulations 2001 (SR 2001/232).
 - Regulation 64(1)(a): amended, on 18 September 1997, by [regulation 2(2)](../1997/165-medicines-amendment-regulations-1997.md#DLM238057) of the Medicines Amendment Regulations 1997 (SR 1997/165).
 - Regulation 64(1)(c): amended, on 1 August 2011, by [regulation 25(2)](../2011/245-medicines-amendment-regulations-2011.md#DLM3831964) of the Medicines Amendment Regulations 2011 (SR 2011/245).
+- Regulation 64(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -5101,7 +5102,7 @@ Date of notification in *Gazette*: 7 June 1984.
 
 ### 1 General
 
-This is a reprint of the Medicines Regulations 1984. The reprint incorporates all the amendments to the regulations as at 29 November 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Medicines Regulations 1984. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5144,6 +5145,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 [Medicines Amendment Regulations 2012](../2012/329-medicines-amendment-regulations-2012.md#DLM4803237) (SR 2012/329)
 
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
+
 [Medicines Amendment Regulations 2011](../2011/245-medicines-amendment-regulations-2011.md#DLM3831900) (SR 2011/245)
 
 District Courts Rules 2009 (SR 2009/257): [rule 17.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
@@ -5154,7 +5157,7 @@ Medicines (Property Law Act 2007) Amendment Regulations 2007 (SR 2007/382)
 
 [Medicines Amendment Regulations 2006](../2006/158-medicines-amendment-regulations-2006.md#DLM387674)(SR 2006/158)
 
-Medicines (Designated Prescriber: Nurse Practitioners) Regulations 2005 (SR 2005/266): regulations [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/266-medicines-designated-prescriber-nurse-practitioners-regulations-2005.md), [12(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/266-medicines-designated-prescriber-nurse-practitioners-regulations-2005.md)
+Medicines (Designated Prescriber: Nurse Practitioners) Regulations 2005 (SR 2005/266): [regulation 12(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/266-medicines-designated-prescriber-nurse-practitioners-regulations-2005.md)
 
 [Medicines Amendment Regulations 2005](../2005/255-medicines-amendment-regulations-2005.md#DLM347879) (SR 2005/255)
 
