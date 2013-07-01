@@ -9,9 +9,9 @@ assent: "1986-12-18"
 
 # Environment Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/127-environment-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/127-environment-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/127-environment-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/127/en/2013-06-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/127-environment-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/127-environment-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/127-environment-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/127/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 June 2013
+**Version as at:** 1 July 2013
 
 **Assent:** 18 December 1986
 
@@ -348,11 +348,12 @@ if compliance with the requirement would be in breach of the obligation of secre
 
 (6) No person shall be liable to prosecution for an offence against any enactment, other than this Act, by reason of compliance with any requirement of the Commissioner under this section.
 
-(7) Where any person is required by the Commissioner to attend before the Commissioner for the purposes of this section, that person shall be entitled to the same fees, allowances, and expenses as if he or she were a witness in a court, and the provision of any regulations in force under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) shall apply accordingly. For the purposes of this subsection the Commissioner shall have the powers of a court under any such regulations to fix or disallow, in whole or in part, or increase the amounts payable thereunder.
+(7) Where any person is required by the Commissioner to attend before the Commissioner for the purposes of this section, that person shall be entitled to the same fees, allowances, and expenses as if he or she were a witness in a court, and the provision of any regulations in force under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) shall apply accordingly. For the purposes of this subsection the Commissioner shall have the powers of a court under any such regulations to fix or disallow, in whole or in part, or increase the amounts payable thereunder.
 
 <details><summary>Amendment history</summary>
 
 - Section 19(3): amended, on 1 April 1988, pursuant to [section 88(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 19(7): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -469,12 +470,18 @@ Without limiting the right of the Commissioner to report at any other time, the 
 
 #### 24 Offences
 
-Every person commits an offence against this Act and is liable on summary conviction to a fine not exceeding $1,000 who—
+Every person commits an offence against this Act and is liable on conviction to a fine not exceeding $1,000 who—
 
 - (a) without lawful justification or excuse, wilfully obstructs, hinders, or resists the Commissioner or any other person in the exercise of his or her powers under this Part:
 - (b) without lawful justification or excuse, refuses or wilfully fails to comply with any lawful requirement of the Commissioner or any other person under this Part:
 - (c) wilfully makes any false statement to or wilfully misleads or attempts to mislead the Commissioner or any other person in the exercise of his or her powers under this Part:
 - (d) represents directly or indirectly that he or she holds any authority under this Part when he or she does not hold that authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 24: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM99761"></a>
 
@@ -751,7 +758,7 @@ Transport Act 1962: [section 70AA](https://github.com/joshmcarthur/nz-legislatio
 
 ### 1 General
 
-This is a reprint of the Environment Act 1986. The reprint incorporates all the amendments to the Act as at 28 June 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Environment Act 1986. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -793,6 +800,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72): [section 173](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956363)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
