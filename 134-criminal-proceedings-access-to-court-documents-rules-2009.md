@@ -10,9 +10,9 @@ gazetted: "2009-05-14"
 
 # Criminal Proceedings (Access to Court Documents) Rules 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/134-criminal-proceedings-access-to-court-documents-rules-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/134-criminal-proceedings-access-to-court-documents-rules-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/134-criminal-proceedings-access-to-court-documents-rules-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/134/en/2009-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/134-criminal-proceedings-access-to-court-documents-rules-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/134-criminal-proceedings-access-to-court-documents-rules-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/134-criminal-proceedings-access-to-court-documents-rules-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/134/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2009
+**Version as at:** 1 July 2013
 
 Anand Satyanand, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 These rules are administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Criminal Proceedings (Access to Court Documents) Rules 2009: revoked, on 1 July 2013, by [rule 9.1](../2012/415-criminal-procedure-rules-2012.md#DLM4914798) of the Criminal Procedure Rules 2012 (SR 2012/415).
+
+</details>
 
 Pursuant to [section 51C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908, [section 409](../../../act/public/1961/43-crimes-act-1961.md#DLM332190) of the Crimes Act 1961, [section 211](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM314097) of the Summary Proceedings Act 1957, and [section 122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Right Honourable the Chief Justice, the Chief District Court Judge, and at least 2 other members of the Rules Committee (of whom at least 1 was a Judge of the High Court and at least 1 was a District Court Judge), makes the following rules.
 
@@ -352,9 +358,9 @@ Date of notification in *Gazette*: 14 May 2009.
 
 ### 1 General
 
-This is a reprint of the Criminal Proceedings (Access to Court Documents) Rules 2009. The reprint incorporates all the amendments to the rules as at 1 December 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Criminal Proceedings (Access to Court Documents) Rules 2009. The reprint incorporates all the amendments to the rules as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -364,7 +370,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -392,5 +398,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Rules 2012 (SR 2012/415): [rule 9.1](../2012/415-criminal-procedure-rules-2012.md#DLM4914798)
 
 [Criminal Proceedings (Access to Court Documents) Amendment Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/310-criminal-proceedings-access-to-court-documents-amendment-rules-2009.md) (SR 2009/310)
