@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # Life Insurance Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/105-life-insurance-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/105-life-insurance-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/105-life-insurance-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/105/en/2012-03-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/105-life-insurance-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/105-life-insurance-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/105-life-insurance-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/105/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 March 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 4 August 1908
 
@@ -19,7 +19,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
-This Act is administered in the Department of Justice
+This Act is administered by the Ministry of Justice.
 
 An Act to consolidate certain enactments of the General Assembly relating to life insurance
 
@@ -29,17 +29,15 @@ An Act to consolidate certain enactments of the General Assembly relating to lif
 
 (1) The Short Title of this Act is the Life Insurance Act 1908.
 
-(2) This Act is a consolidation of the enactments mentioned in Schedule [1](#DLM170721) hereto, and with respect to those enactments the following provisions shall apply:
+(2) This Act is a consolidation of the enactments mentioned in [Schedule 1](#DLM170721), and with respect to those enactments the following provisions shall apply:
 
-- (a) All deposits, offices, appointments, regulations, registers, registrations, records, instruments, and generally all acts of authority which originated under any of the said enactments or any enactment thereby repealed, and are subsisting or in force on the coming into operation of this Act, shall enure for the purposes of this Act as fully and effectually as if they had originated under the corresponding provisions of this Act, and accordingly shall, where necessary, be deemed to have so originated:
-- (b) All matters and proceedings commenced under any such enactment, and pending or in progress on the coming into operation of this Act, may be continued, completed, and enforced under this Act.
+- (a) all deposits, offices, appointments, regulations, registers, registrations, records, instruments, and generally all acts of authority which originated under any of the said enactments or any enactment thereby repealed, and are subsisting or in force on the coming into operation of this Act, shall enure for the purposes of this Act as fully and effectually as if they had originated under the corresponding provisions of this Act, and accordingly shall, where necessary, be deemed to have so originated:
+- (b) all matters and proceedings commenced under any such enactment, and pending or in progress on the coming into operation of this Act, may be continued, completed, and enforced under this Act.
 
 (3) This Act is divided into Parts, as follows:
 
-|  |  |
-| --- | --- |
-| PART [1](#DLM169549)— | Life Insurance Companies. (Sections [2 to 40](#DLM169550).) |
-| PART [2](#DLM170082)— | Life Insurance Policies. (Sections [41 to 80](#DLM170083).) |
+- Part 1—Life Insurance Companies. ([Sections 2 to 40](#DLM169550).)
+- Part 2—Life Insurance Policies. ([Sections 41 to 80](#DLM170083).)
 
 <a id="DLM169549"></a>
 
@@ -887,27 +885,27 @@ An Act to consolidate certain enactments of the General Assembly relating to lif
 
 In this Part of this Act, if not inconsistent with the context,—
 
-**Assignment** means an assignment of a policy made in accordance with the provisions of this Part of this Act otherwise than by way of mortgage as herein defined, and includes a surrender to the company issuing it
+**assignment** means an assignment of a policy made in accordance with the provisions of this Part of this Act otherwise than by way of mortgage as herein defined, and includes a surrender to the company issuing it
 
-**Company** means any person or association, whether incorporated or otherwise, not being established under any Act relating to friendly societies, which issues or is liable under policies as herein defined; and includes companies now or hereafter established out of New Zealand as well as those now or hereafter established in New Zealand, and mutual associations as well as proprietary; and also includes the Tower Corporation under the [Tower Corporation Act 1990](../../private/1990/2-tower-corporation-act-1990.md#DLM114132) (P)
+**company** means any person or association, whether incorporated or otherwise, not being established under any Act relating to friendly societies, which issues or is liable under policies as herein defined; and includes companies now or hereafter established out of New Zealand as well as those now or hereafter established in New Zealand, and mutual associations as well as proprietary; and also includes the Tower Corporation under the [Tower Corporation Act 1990](../../private/1990/2-tower-corporation-act-1990.md#DLM114132) (P)
 
 <details><summary>Amendment history</summary>
 
-- Company: the reference to the Tower Corporation was substituted, as from 26 July 1990, for a reference to the Government Insurance Commissioner by section [31(5)](../../private/1990/2-tower-corporation-act-1990.md#DLM114551) Tower Corporation Act 1990 (1990 No 2(P)).
+- Company: the reference to the Tower Corporation was substituted, as from 26 July 1990, for a reference to the Government Insurance Commissioner by [section 31(5)](../../private/1990/2-tower-corporation-act-1990.md#DLM114551) Tower Corporation Act 1990 (1990 No 2(P)).
 
 </details>
 
-**Mortgage** means an instrument made in accordance with the provisions of this Act, and given as security over a policy for the payment, either certainly or contingently, of a sum of money, with or without interest thereon, or for the performance of any condition or agreement
+**mortgage** means an instrument made in accordance with the provisions of this Act, and given as security over a policy for the payment, either certainly or contingently, of a sum of money, with or without interest thereon, or for the performance of any condition or agreement
 
-**Policy** means any contract, so long as such contract remains in force, heretofore or hereafter lawfully entered into by a company, the terms of which are dependent upon the contingencies of human life
+**policy** means any contract, so long as such contract remains in force, heretofore or hereafter lawfully entered into by a company, the terms of which are dependent upon the contingencies of human life
 
-**Policyholder**, **holder of a policy**, and **holder** mean respectively the person for the time being legally entitled to a policy
+**policyholder**, **holder of a policy**, and **holder** mean respectively the person for the time being legally entitled to a policy
 
 **Secretary** means the principal officer for the time being in New Zealand of a company, or any other officer whom the company appoints to act as secretary within the meaning of this Act; and, in respect of all matters under the [Tower Corporation Act 1990](../../private/1990/2-tower-corporation-act-1990.md#DLM114132) (P), means the Tower Corporation and any officer to whom the Commissioner delegates any of his powers, functions, or duties under this Act.
 
 <details><summary>Amendment history</summary>
 
-- Secretary: the reference to the Tower Corporation was substituted, as from 26 July 1990, for a reference to the Government Insurance Commissioner by section [31(5)](../../private/1990/2-tower-corporation-act-1990.md#DLM114551) Tower Corporation Act 1990 (1990 No 2(P)).
+- Secretary: the reference to the Tower Corporation was substituted, as from 26 July 1990, for a reference to the Government Insurance Commissioner by [section 31(5)](../../private/1990/2-tower-corporation-act-1990.md#DLM114551) Tower Corporation Act 1990 (1990 No 2(P)).
 
 </details>
 
@@ -915,7 +913,7 @@ In this Part of this Act, if not inconsistent with the context,—
 
 <details><summary>Amendment history</summary>
 
-- Company and secretary: references to the Government Life Insurance Act 1953 were substituted, as from 1 January 1954, for references to the Government Life Insurance Act 1908 by section 41(1) Government Life Insurance Act 1953 (1953 No 58). That reference was in turn substituted, as from 1 October 1983, by a reference to the Government Life Insurance Corporation Act 1983 by section 33(1) Government Life Insurance Corporation Act 1983 (1983 No 15). That reference was in turn substituted, as from 1 April 1987, by a reference to the Government Life Insurance Corporation Act 1987 (the name of which was altered to the “Tower Corporation Act 1987”, as from 1 October 1989, by 2(1) Tower Corporation Amendment Act 1989 (1989 No 60)) by section 34(1) Government Life Insurance Corporation Act 1987 (1987 No 70). That reference was in turn substituted, as from 20 August 1990, by section [31(1)](../../private/1990/2-tower-corporation-act-1990.md#DLM114551) Tower Corporation Act 1990 (1990 No 2(P)). *See* clause [2](../../../secondary-legislation/pco-drafted/1990/195-tower-corporation-act-commencement-order-1990.md#DLM139471) [Tower Corporation Act Commencement Order 1990](../../../secondary-legislation/pco-drafted/1990/195-tower-corporation-act-commencement-order-1990.md#DLM139466) (SR 1990/195).
+- Company and secretary: references to the Government Life Insurance Act 1953 were substituted, as from 1 January 1954, for references to the Government Life Insurance Act 1908 by section 41(1) Government Life Insurance Act 1953 (1953 No 58). That reference was in turn substituted, as from 1 October 1983, by a reference to the Government Life Insurance Corporation Act 1983 by section 33(1) Government Life Insurance Corporation Act 1983 (1983 No 15). That reference was in turn substituted, as from 1 April 1987, by a reference to the Government Life Insurance Corporation Act 1987 (the name of which was altered to the “Tower Corporation Act 1987”, as from 1 October 1989, by 2(1) Tower Corporation Amendment Act 1989 (1989 No 60)) by section 34(1) Government Life Insurance Corporation Act 1987 (1987 No 70). That reference was in turn substituted, as from 20 August 1990, by [section 31(1)](../../private/1990/2-tower-corporation-act-1990.md#DLM114551) Tower Corporation Act 1990 (1990 No 2(P)). *See* [clause 2](../../../secondary-legislation/pco-drafted/1990/195-tower-corporation-act-commencement-order-1990.md#DLM139471) Tower Corporation Act Commencement Order 1990 (SR 1990/195).
 
 </details>
 
@@ -925,27 +923,27 @@ In this Part of this Act, if not inconsistent with the context,—
 
 (1) Where—
 
-- (a) Any money becomes payable by a company under a policy as a result of the death, on or after the 1st day of April 1986, of the person on whose life the policy was effected; and
-- (b) That money is not paid, within 90 days after the date of death, to the person entitled to that money,—
+- (a) any money becomes payable by a company under a policy as a result of the death, on or after 1 April 1986, of the person on whose life the policy was effected; and
+- (b) that money is not paid, within 90 days after the date of death, to the person entitled to that money,—
 
 the company shall, in addition to that money and at the same time as that money is paid to that person, pay to that person interest on that money in respect of the period beginning on the 91st day after the date of death and ending with the close of the day on which that money is paid to that person.
 
-(2) Notwithstanding anything in subsection [(1)](#DLM170301) of this section, where—
+(2) Notwithstanding anything in subsection (1), where—
 
-- (a) Any money becomes payable by a company under a policy as a result of the death, on or after the 1st day of April 1986, of the person on whose life the policy was effected; and
-- (b) The whole or part of the money that so becomes payable—
-  - (i) Is related to the value of identifiable assets of a fund named in the policy; and
-  - (ii) Is required by the policy to be calculated as at a date later than the date of death,—
+- (a) any money becomes payable by a company under a policy as a result of the death, on or after 1 April 1986, of the person on whose life the policy was effected; and
+- (b) the whole or part of the money that so becomes payable—
+  - (i) is related to the value of identifiable assets of a fund named in the policy; and
+  - (ii) is required by the policy to be calculated as at a date later than the date of death,—
 
 nothing in that subsection shall require the company to pay interest on the money so related and so required to be calculated (in this section called the **assets related money**) but if, after the claim requirements have been satisfied, the assets related money is not paid, within 14 days after the earliest possible date on which it could have been paid, to the person entitled to the assets related money, the company shall, in addition to the assets related money and at the same time as the assets related money is paid to that person, pay to that person interest on the assets related money in respect of the period beginning on the 15th day after that earliest possible date and ending with the close of the day on which the assets related money is paid to that person.
 
-(3) The interest payable pursuant to subsection [(1)](#DLM170301) or subsection [(2)](#DLM170301) of this section shall be paid at the rate specified in the policy or at the rate from time to time prescribed for the purposes of section [87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), whichever is the greater.
+(3) The interest payable pursuant to subsection (1) or subsection (2) shall be paid at the rate specified in the policy or at the rate from time to time prescribed for the purposes of [section 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908, whichever is the greater.
 
 (4) The provisions of this section shall have effect notwithstanding any provision to the contrary in any agreement or in any contract of insurance.
 
 <details><summary>Amendment history</summary>
 
-- Section 41A was inserted, as from 1 April 1986, by section [3](../1985/117-insurance-law-reform-act-1985.md#DLM75984) Insurance Law Reform Act 1985 (1985 No 117).
+- Section 41A was inserted, as from 1 April 1986, by [section 3](../1985/117-insurance-law-reform-act-1985.md#DLM75984) Insurance Law Reform Act 1985 (1985 No 117).
 
 </details>
 
@@ -963,23 +961,23 @@ No company shall be bound to receive, or be liable in any way to be affected by,
 
 #### 43 Registration of transfer of policy
 
-(1) Every assignment of a policy by way of ordinary transfer shall be by transfer endorsed upon the policy, in the form or to the effect set forth in Schedule [8](#DLM170738) hereto, and signed, or, in the case of a corporation, sealed, by the transferor and transferee; and shall be registered in a book to be provided by the secretary for that purpose, and the date of such registration shall be inserted in the form of transfer, which shall also be signed by the secretary, and thereafter such assignment shall have the effect of vesting the policy absolutely in the assignee, who shall thereupon become the holder of the policy and may thereafter sue in his own name on the policy assigned, and the receipt of such assignee shall be a valid discharge both at law and in equity for all money payable under the policy:
+(1) Every assignment of a policy by way of ordinary transfer shall be by transfer endorsed upon the policy, in the form or to the effect set forth in [Schedule 8](#DLM170738), and signed, or, in the case of a corporation, sealed, by the transferor and transferee; and shall be registered in a book to be provided by the secretary for that purpose, and the date of such registration shall be inserted in the form of transfer, which shall also be signed by the secretary, and thereafter such assignment shall have the effect of vesting the policy absolutely in the assignee, who shall thereupon become the holder of the policy and may thereafter sue in his own name on the policy assigned, and the receipt of such assignee shall be a valid discharge both at law and in equity for all money payable under the policy:
 
-Provided that every transfer or assignment of a policy made before the 1st day of September 1885 (being the date of the coming into operation of the Life Assurance Policies Act 1884 Amendment Act 1885), by separate deed or assignment shall be deemed to be valid.
+provided that every transfer or assignment of a policy made before 1 September 1885 (being the date of the coming into operation of the Life Assurance Policies Act 1884 Amendment Act 1885), by separate deed or assignment shall be deemed to be valid.
 
-(2) Except in the case of assignments by way of ordinary transfer, an assignment shall be registered by leaving the same with the policy at the office of the company, whereupon the secretary shall, if in his opinion the assignment is in due form and properly executed, endorse on the policy a memorandum in the form or to the effect set forth in Schedule [9](#DLM170740) hereto, and shall retain the assignment in the office of the company, and return the policy, with the said endorsement thereon, signed by himself, to the person leaving the same, unless the assignment is by way of surrender to the company liable under the policy, in which case he shall retain the policy.
+(2) Except in the case of assignments by way of ordinary transfer, an assignment shall be registered by leaving the same with the policy at the office of the company, whereupon the secretary shall, if in his opinion the assignment is in due form and properly executed, endorse on the policy a memorandum in the form or to the effect set forth in [Schedule 9](#DLM170740), and shall retain the assignment in the office of the company, and return the policy, with the said endorsement thereon, signed by himself, to the person leaving the same, unless the assignment is by way of surrender to the company liable under the policy, in which case he shall retain the policy.
 
 (3) No assignment shall be of any validity until registered as herein provided, but this requirement shall not apply to assignments to the company issuing the policy.
 
 (4) If any assignment is upon any trust, such trust shall be effected by way of declaration of trust by some separate instrument, and no notice of any such trust shall be inserted in the assignment or endorsed upon the policy.
 
-(5) If the assignment is by way of surrender to the company liable under the policy assigned, it shall be in the form or to the effect set forth in Schedule [10](#DLM170742) hereto.
+(5) If the assignment is by way of surrender to the company liable under the policy assigned, it shall be in the form or to the effect set forth in [Schedule 10](#DLM170742).
 
-(6) An assignment of a policy issued by a company that is established out of New Zealand and does not have a place of business in New Zealand need not be registered, but, subject to the provisions of subsection [(7)](#DLM170306) of this section, shall take effect from the date thereof in the same manner as if it were registered.
+(6) An assignment of a policy issued by a company that is established out of New Zealand and does not have a place of business in New Zealand need not be registered, but, subject to the provisions of subsection (7), shall take effect from the date thereof in the same manner as if it were registered.
 
-(7) No assignment otherwise than by way of ordinary transfer of a policy issued by a company that is established out of New Zealand and does not have a place of business in New Zealand shall be of any validity unless there is endorsed on the policy a memorandum in the form or to the effect set forth in Schedule [21](#DLM170768) hereto, and signed, or, in the case of a corporation, sealed, by the assignor and assignee.
+(7) No assignment otherwise than by way of ordinary transfer of a policy issued by a company that is established out of New Zealand and does not have a place of business in New Zealand shall be of any validity unless there is endorsed on the policy a memorandum in the form or to the effect set forth in [Schedule 21](#DLM170768), and signed, or, in the case of a corporation, sealed, by the assignor and assignee.
 
-1884 No 31 ss 4, 6-9; 1885 No 20 s 3; 1903 No 63 s 3(3)
+1884 No 31 ss 4, 6–9; 1885 No 20 s 3; 1903 No 63 s 3(3)
 
 <details><summary>Amendment history</summary>
 
@@ -991,15 +989,15 @@ Provided that every transfer or assignment of a policy made before the 1st day o
 
 #### 44 Form and registration of mortgages
 
-(1) Every mortgage made shall be in the form or to the effect set forth in Schedule [11](#DLM170744) hereto and executed by the mortgagor.
+(1) Every mortgage made shall be in the form or to the effect set forth in [Schedule 11](#DLM170744) and executed by the mortgagor.
 
-(2) A mortgage, if not to the company liable under the policy, shall be registered by leaving the same, executed as aforesaid, with the policy and a certified copy of the mortgage, at the office of the company, whereupon the secretary shall, if the mortgage is in his opinion in due form and properly executed, endorse on such policy a memorandum, in the form or to the effect set forth in Schedule [12](#DLM170746) hereto; and also shall endorse on the mortgage a memorandum of the same having been registered, in the form or to the effect set forth in Schedule [13](#DLM170748) hereto; and shall retain the certified copy of the mortgage in the office of the company, and shall return the policy and the original mortgage, with the respective endorsements thereon signed by himself, to the person leaving the same.
+(2) A mortgage, if not to the company liable under the policy, shall be registered by leaving the same, executed as aforesaid, with the policy and a certified copy of the mortgage, at the office of the company, whereupon the secretary shall, if the mortgage is in his opinion in due form and properly executed, endorse on such policy a memorandum, in the form or to the effect set forth in [Schedule 12](#DLM170746); and also shall endorse on the mortgage a memorandum of the same having been registered, in the form or to the effect set forth in [Schedule 13](#DLM170748); and shall retain the certified copy of the mortgage in the office of the company, and shall return the policy and the original mortgage, with the respective endorsements thereon signed by himself, to the person leaving the same.
 
 (3) No such mortgage shall be of any validity until registered as herein provided.
 
 (4) A mortgage of a policy to the company issuing the policy and a mortgage of a policy issued by a company that is established out of New Zealand and does not have a place of business in New Zealand need not be registered, but shall take effect from the date thereof in the same manner as if it were registered.
 
-(5) Notwithstanding anything in subsection [(4)](#DLM170308) of this section, no mortgage of a policy issued by a company that is established out of New Zealand and does not have a place of business in New Zealand shall be of any validity unless there is endorsed on the policy a memorandum in the form or to the effect set forth in Schedule [22](#DLM170771) hereto, and signed, or, in the case of a corporation, sealed, by the mortgagor and the mortgagee.
+(5) Notwithstanding anything in subsection (4), no mortgage of a policy issued by a company that is established out of New Zealand and does not have a place of business in New Zealand shall be of any validity unless there is endorsed on the policy a memorandum in the form or to the effect set forth in [Schedule 22](#DLM170771), and signed, or, in the case of a corporation, sealed, by the mortgagor and the mortgagee.
 
 1884 No 31 ss 5, 6, 13; 1903 No 63 s 3(1), (3), (4)
 
@@ -1015,11 +1013,11 @@ Provided that every transfer or assignment of a policy made before the 1st day o
 
 #### 45 Covenants, etc, implied in mortgages
 
-(1) There shall be implied in every mortgage, not being a mortgage to the company liable under the policy mortgaged, the covenants, powers, conditions, and agreements set forth in Schedule [14](#DLM170750) hereto, and such implied provisions shall have the like effect as if the same had respectively been set forth in such mortgage at length.
+(1) There shall be implied in every mortgage, not being a mortgage to the company liable under the policy mortgaged, the covenants, powers, conditions, and agreements set forth in [Schedule 14](#DLM170750), and such implied provisions shall have the like effect as if the same had respectively been set forth in such mortgage at length.
 
-(2) There shall be implied in every mortgage to the company liable under the policy mortgaged the covenants, powers, conditions, and agreements set forth in Schedule [15](#DLM170751) hereto, and such implied provisions shall have the like effect as if the same had respectively been set forth in such mortgage at length.
+(2) There shall be implied in every mortgage to the company liable under the policy mortgaged the covenants, powers, conditions, and agreements set forth in [Schedule 15](#DLM170751), and such implied provisions shall have the like effect as if the same had respectively been set forth in such mortgage at length.
 
-(3) All or any of the covenants, powers, provisos, conditions, and agreements set forth in Schedules [14](#DLM170750) or [15](#DLM170751) may, if so expressed in the mortgage, be negatived, modified, or altered, or others may be added to the same, in any way not inconsistent with the provisions of this Act.
+(3) All or any of the covenants, powers, provisos, conditions, and agreements set forth in [Schedules 14](#DLM170750) or [15](#DLM170751) may, if so expressed in the mortgage, be negatived, modified, or altered, or others may be added to the same, in any way not inconsistent with the provisions of this Act.
 
 1884 No 31 ss 10, 11, 12
 
@@ -1059,13 +1057,13 @@ No company whose secretary is required to register an assignment by a mortgagee,
 
 #### 50 How mortgages discharged
 
-(1) Where the sum secured by a mortgage has been paid off either wholly or in part, or where for any other reason the mortgagee has become bound to discharge the mortgage either wholly or partially he shall endorse on the mortgage held by him a memorandum of discharge in the form or to the effect set forth in Schedule [16](#DLM170754) hereto, and the same, when registered, shall effectually release and discharge the policy from the mortgage to the extent specified in the memorandum of discharge.
+(1) Where the sum secured by a mortgage has been paid off either wholly or in part, or where for any other reason the mortgagee has become bound to discharge the mortgage either wholly or partially he shall endorse on the mortgage held by him a memorandum of discharge in the form or to the effect set forth in [Schedule 16](#DLM170754), and the same, when registered, shall effectually release and discharge the policy from the mortgage to the extent specified in the memorandum of discharge.
 
 (2) If any one or more of such discharges are only partial, further discharges, as often as the case may require, may be executed in the like form and registered in the like manner as specified in the preceding subsection.
 
-(3) A memorandum of discharge or of partial discharge of a mortgage of a policy issued by a company that is established out of New Zealand and does not have a place of business in New Zealand need not be registered, but, subject to the provisions of subsection [(4)](#DLM170317) of this section, shall take effect from the date thereof in the same manner as if it were registered.
+(3) A memorandum of discharge or of partial discharge of a mortgage of a policy issued by a company that is established out of New Zealand and does not have a place of business in New Zealand need not be registered, but, subject to the provisions of subsection (4), shall take effect from the date thereof in the same manner as if it were registered.
 
-(4) No memorandum of discharge or of partial discharge of a mortgage of a policy issued by a company that is established out of New Zealand and does not have a place of business in New Zealand shall be of any validity unless there is endorsed on the policy a memorandum in the form or to the effect set forth in Schedule [23](#DLM170773) hereto, and signed, or, in the case of a corporation, sealed, by the mortgagee.
+(4) No memorandum of discharge or of partial discharge of a mortgage of a policy issued by a company that is established out of New Zealand and does not have a place of business in New Zealand shall be of any validity unless there is endorsed on the policy a memorandum in the form or to the effect set forth in [Schedule 23](#DLM170773), and signed, or, in the case of a corporation, sealed, by the mortgagee.
 
 1884 No 31 ss 17, 18
 
@@ -1079,7 +1077,7 @@ No company whose secretary is required to register an assignment by a mortgagee,
 
 #### 51 How discharges registered
 
-A memorandum of discharge shall be registered by leaving the mortgage, with such memorandum endorsed thereon, together with the policy, at the office of the company, whereupon the secretary shall, if the same is in his opinion in due form and properly executed, endorse on such policy a memorandum in the form or to the effect set forth in Schedule [17](#DLM170756) hereto; and shall also endorse on the mortgage a memorandum of the same having been registered, in the form or to the effect set forth in Schedule [18](#DLM170758) hereto; and shall return the mortgage and policy so endorsed to the person leaving the same, unless the mortgage is to the company, in which case the mortgage and policy shall be retained by the secretary.
+A memorandum of discharge shall be registered by leaving the mortgage, with such memorandum endorsed thereon, together with the policy, at the office of the company, whereupon the secretary shall, if the same is in his opinion in due form and properly executed, endorse on such policy a memorandum in the form or to the effect set forth in [Schedule 17](#DLM170756); and shall also endorse on the mortgage a memorandum of the same having been registered, in the form or to the effect set forth in [Schedule 18](#DLM170758); and shall return the mortgage and policy so endorsed to the person leaving the same, unless the mortgage is to the company, in which case the mortgage and policy shall be retained by the secretary.
 
 1884 No 31 s 19
 
@@ -1087,7 +1085,7 @@ A memorandum of discharge shall be registered by leaving the mortgage, with such
 
 #### 52 How title to policy acquired by bankruptcy, etc, registered
 
-Where the right to a policy is acquired by bankruptcy, or under a will or intestacy, or under a writ of execution issued out of any Court whatsoever, the person so acquiring such right and desiring to have his title to the policy registered shall produce the policy to the secretary, with the evidence necessary to establish such right; and the secretary, if satisfied with the said evidence, or with such further evidence as he may call for, shall endorse on the policy a memorandum in the form or to the effect set forth in Schedule [19](#DLM170760) hereto, signed by himself, and return the policy to the person so acquiring title thereto, and such endorsement shall vest the policy in such person as fully and effectually as if it had been assigned to him under the provisions hereof.
+Where the right to a policy is acquired by bankruptcy, or under a will or intestacy, or under a writ of execution issued out of any Court whatsoever, the person so acquiring such right and desiring to have his title to the policy registered shall produce the policy to the secretary, with the evidence necessary to establish such right; and the secretary, if satisfied with the said evidence, or with such further evidence as he may call for, shall endorse on the policy a memorandum in the form or to the effect set forth in [Schedule 19](#DLM170760), signed by himself, and return the policy to the person so acquiring title thereto, and such endorsement shall vest the policy in such person as fully and effectually as if it had been assigned to him under the provisions hereof.
 
 1884 No 31 s 20
 
@@ -1119,7 +1117,7 @@ Before being required to effect any registration hereunder the secretary may req
 
 <details><summary>Amendment history</summary>
 
-- The words “High Court” were substituted, as from 1 April 1980, for the words “Supreme Court” pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- The words “High Court” were substituted, as from 1 April 1980, for the words “Supreme Court” pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
@@ -1175,7 +1173,7 @@ A company may charge any fee not exceeding 50 cents for effecting any registrati
 
 <details><summary>Amendment history</summary>
 
-- The expression “50 cents” was substituted, as from 10 July 1967, for the expression “two shillings and sixpence” pursuant to section [7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+- The expression “50 cents” was substituted, as from 10 July 1967, for the expression “two shillings and sixpence” pursuant to [section 7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
 
 </details>
 
@@ -1233,7 +1231,6 @@ No policy shall become void by non-payment of premiums so long as the premiums a
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was substituted for the original subsections (1) and (2), as from 29 September 1925, by section [4](../1925/25-life-insurance-amendment-act-1925.md#DLM200604) Life Insurance Amendment Act 1925 (1925 No 25).
 - Sections 65 and 66 were repealed, as from 1 April 1986, by section [4(1)(a)](../1985/117-insurance-law-reform-act-1985.md#DLM75987) Insurance Law Reform Act 1985 (1985 No 117).
 
 </details>
@@ -1244,7 +1241,7 @@ No policy shall become void by non-payment of premiums so long as the premiums a
 
 <details><summary>Amendment history</summary>
 
-- Section 67 and the preceding heading were substituted, and sections 66A to 66D and sections 67A to 67E were inserted, as from 1 April 1986, by section [9](../1985/117-insurance-law-reform-act-1985.md#DLM75993) Insurance Law Reform Act 1985 (1985 No 117). The previous heading read as follows: “Insurances by Parents on Lives of Children”.
+- Section 67 and the preceding heading were substituted, and sections 66A to 66D and sections 67A to 67E were inserted, as from 1 April 1986, by [section 9](../1985/117-insurance-law-reform-act-1985.md#DLM75993) Insurance Law Reform Act 1985 (1985 No 117). The previous heading read as follows: “Insurances by Parents on Lives of Children”.
 
 </details>
 
@@ -1252,11 +1249,11 @@ No policy shall become void by non-payment of premiums so long as the premiums a
 
 #### 66A Insurance by minor who is under the age of 10 years
 
-A minor who is under the age of 10 years may effect a policy on the minor's own life only if the effecting of the policy is in accordance with a contract approved under section [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) of the [Minors' Contracts Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) by a District Court.
+A minor who is under the age of 10 years may effect a policy on the minor's own life only if the effecting of the policy is in accordance with a contract approved under [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) of the Minors' Contracts Act 1969 by a District Court.
 
 <details><summary>Amendment history</summary>
 
-- Sections 66A to 66D were inserted, as from 1 April 1986, by section [9](../1985/117-insurance-law-reform-act-1985.md#DLM75993) Insurance Law Reform Act 1985 (1985 No 117).
+- Sections 66A to 66D were inserted, as from 1 April 1986, by [section 9](../1985/117-insurance-law-reform-act-1985.md#DLM75993) Insurance Law Reform Act 1985 (1985 No 117).
 
 </details>
 
@@ -1266,16 +1263,16 @@ A minor who is under the age of 10 years may effect a policy on the minor's own 
 
 (1) A minor of or over the age of 10 years may do, execute, suffer, and perform all acts, deeds, matters, and things necessary or proper for the purpose of effecting a policy on the minor's own life.
 
-(2) Subsection [(1)](#DLM170346) of this section is,—
+(2) Subsection (1) is,—
 
-- (a) In the case of a minor who has not attained the age of 16 years, subject to section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) of the [Minors' Contracts Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md); and
-- (b) In the case of a minor who has attained the age of 16 years, subject to section [5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) of the [Minors' Contracts Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md).
+- (a) in the case of a minor who has not attained the age of 16 years, subject to [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) of the Minors' Contracts Act 1969; and
+- (b) in the case of a minor who has attained the age of 16 years, subject to [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) of the Minors' Contracts Act 1969.
 
-(3) Subsection [(1)](#DLM170346) of this section is subject to sections [67A](#DLM170357), [67C](#DLM170363), [67D](#DLM170365), and [67E](#DLM170367) of this Act.
+(3) Subsection (1) is subject to [sections 67A](#DLM170357), [67C](#DLM170363), [67D](#DLM170365), and [67E](#DLM170367).
 
 <details><summary>Amendment history</summary>
 
-- Sections 66A to 66D were inserted, as from 1 April 1986, by section [9](../1985/117-insurance-law-reform-act-1985.md#DLM75993) Insurance Law Reform Act 1985 (1985 No 117).
+- Sections 66A to 66D were inserted, as from 1 April 1986, by [section 9](../1985/117-insurance-law-reform-act-1985.md#DLM75993) Insurance Law Reform Act 1985 (1985 No 117).
 
 </details>
 
@@ -1285,31 +1282,31 @@ A minor who is under the age of 10 years may effect a policy on the minor's own 
 
 (1) Where any policy effected on the life of a minor is owned by the minor, the minor,—
 
-- (a) If of or over the age of 16 years, may—
-  - (i) Surrender the policy:
-  - (ii) Give discharges for the money payable under the policy:
+- (a) if of or over the age of 16 years, may—
+  - (i) surrender the policy:
+  - (ii) give discharges for the money payable under the policy:
   - (iii) dispose of the policy by will in accordance with [section 9](../2007/36-wills-act-2007.md#DLM413516) or [10](../2007/36-wills-act-2007.md#DLM413517) of the Wills Act 2007 or [section 2](../1969/40-wills-amendment-act-1969.md#DLM392342) of the Wills Amendment Act 1969 or [section 6](../1955/94-wills-amendment-act-1955.md#DLM293388) of the Wills Amendment Act 1955:
-  - (iv) Dispose of the policy or interest therein or deal with the same in any manner authorised by this Act:
-- (b) If under the age of 16 years, may, with the approval of a District Court, do, in relation to the policy, any of the things mentioned in subparagraphs [(i)](#DLM170348), [(ii)](#DLM170348), and [(iv)](#DLM170348) of paragraph (a) of this subsection.
+  - (iv) dispose of the policy or interest therein or deal with the same in any manner authorised by this Act:
+- (b) if under the age of 16 years, may, with the approval of a District Court, do, in relation to the policy, any of the things mentioned in subparagraphs (i), (ii), and (iv) of paragraph (a).
 
-(2) Subsection [(1)](#DLM170348) of this section shall apply whether or not the policy was effected in the first place by the minor.
+(2) Subsection (1) shall apply whether or not the policy was effected in the first place by the minor.
 
-(3) Subsection [(1)(a)](#DLM170348) of this section shall apply whether the policy has been effected before or after the minor attained the age of 16 years.
+(3) Subsection (1)(a) shall apply whether the policy has been effected before or after the minor attained the age of 16 years.
 
 (4) Where a minor of or over the age of 16 years—
 
-- (a) Exercises the power conferred on the minor by subsection [(1)(a)(i)](#DLM170348) or subsection [(1)(a)(ii)](#DLM170348) of this section; or
-- (b) Enters into a contract in relation to any policy to which subsection [(1)](#DLM170348) of this section applies—
+- (a) exercises the power conferred on the minor by subsection (1)(a)(i) or subsection (1)(a)(ii); or
+- (b) enters into a contract in relation to any policy to which subsection (1) applies—
 
-section [5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) of the [Minors' Contracts Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) shall apply to the surrender or discharge and to every contract so entered into.
+[section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) of the Minors' Contracts Act 1969 shall apply to the surrender or discharge and to every contract so entered into.
 
 (5) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Sections 66A to 66D were inserted, as from 1 April 1986, by section [9](../1985/117-insurance-law-reform-act-1985.md#DLM75993) Insurance Law Reform Act 1985 (1985 No 117).
+- Sections 66A to 66D were inserted, as from 1 April 1986, by [section 9](../1985/117-insurance-law-reform-act-1985.md#DLM75993) Insurance Law Reform Act 1985 (1985 No 117).
 - Section 66C(1)(a)(iii): substituted, on 1 November 2007, by [section 41](../2007/36-wills-act-2007.md#DLM413569) of the Wills Act 2007 (2007 No 36).
-- Subsection (5) was repealed, as from 26 April 2005, by section [4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/16-minors-contracts-amendment-act-2005.md) Minors' Contracts Amendment Act 2005.
+- Subsection (5) was repealed, as from 26 April 2005, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/16-minors-contracts-amendment-act-2005.md) Minors' Contracts Amendment Act 2005.
 
 </details>
 
@@ -1317,18 +1314,18 @@ section [5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pub
 
 #### 66D Presumption in respect of policies issued and dispositions made
 
-(1) So far as concerns the company issuing any policy, and so far as concerns any person claiming under any disposition of a policy made bona fide and for valuable consideration, it shall be conclusively presumed, subject to subsection [(2)](#DLM170351) of this section,—
+(1) So far as concerns the company issuing any policy, and so far as concerns any person claiming under any disposition of a policy made bona fide and for valuable consideration, it shall be conclusively presumed, subject to subsection (2),—
 
-- (a) That the person who effected the policy was, at the time when that person effected the policy, of or over the age of 10 years; and
-- (b) That the person who disposed of the policy was, at the time when that person disposed of the policy, of or over the age of 16 years.
+- (a) that the person who effected the policy was, at the time when that person effected the policy, of or over the age of 10 years; and
+- (b) that the person who disposed of the policy was, at the time when that person disposed of the policy, of or over the age of 16 years.
 
-(2) The presumption set out in subsection [(1)](#DLM170351) of this section shall not apply where the company issuing the policy, or the person claiming under any disposition of the policy made bona fide and for valuable consideration, had, at the time of the issue, actual knowledge that the person purporting to effect the policy was under the age of 10 years or had, at the time of the disposition, actual knowledge that the person purporting to dispose of the policy was under the age of 16 years.
+(2) The presumption set out in subsection (1) shall not apply where the company issuing the policy, or the person claiming under any disposition of the policy made bona fide and for valuable consideration, had, at the time of the issue, actual knowledge that the person purporting to effect the policy was under the age of 10 years or had, at the time of the disposition, actual knowledge that the person purporting to dispose of the policy was under the age of 16 years.
 
-(3) Nothing in this section applies in respect of any policy effected in accordance with a contract approved under section [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) of the [Minors' Contracts Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md).
+(3) Nothing in this section applies in respect of any policy effected in accordance with a contract approved under [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) of the Minors' Contracts Act 1969.
 
 <details><summary>Amendment history</summary>
 
-- Sections 66A to 66D were inserted, as from 1 April 1986, by section [9](../1985/117-insurance-law-reform-act-1985.md#DLM75993) Insurance Law Reform Act 1985 (1985 No 117).
+- Sections 66A to 66D were inserted, as from 1 April 1986, by [section 9](../1985/117-insurance-law-reform-act-1985.md#DLM75993) Insurance Law Reform Act 1985 (1985 No 117).
 
 </details>
 
@@ -1338,19 +1335,19 @@ section [5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pub
 
 (1) A policy on the life of a minor who is under the age of 16 years may be effected by any of the following persons:
 
-- (a) The parents or guardians of the minor, or one of them:
-- (b) A parent or guardian of the minor and the spouse of that parent or guardian, jointly:
-- (c) Any person who has obtained the consent of a District Court to do so.
+- (a) the parents or guardians of the minor, or one of them:
+- (b) a parent or guardian of the minor and the spouse of that parent or guardian, jointly:
+- (c) any person who has obtained the consent of a District Court to do so.
 
-(2) Except as provided in subsection [(1)](#DLM170353) of this section or in section [66A](#DLM170344) or section [66B](#DLM170346) or section [67A](#DLM170357) of this Act or in section [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) of the [Minors' Contracts Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md), no person may effect a policy on the life of a minor who is under the age of 16 years.
+(2) Except as provided in subsection (1) of this section or in [section 66A](#DLM170344) or [section 66B](#DLM170346) or [section 67A](#DLM170357) of this Act or in [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) of the Minors' Contracts Act 1969, no person may effect a policy on the life of a minor who is under the age of 16 years.
 
-(3) Subsection [(1)](#DLM170353) of this section is subject to sections [67B to 67E](#DLM170361) of this Act.
+(3) Subsection (1) is subject to [sections 67B to 67E](#DLM170361).
 
 <details><summary>Amendment history</summary>
 
-- In paragraph (b) the words “or to any person to whom payment may be made under the provisions of subsection (2) of section 43B of the Administration Act 1952” were inserted, as from 1 January 1971, by section [4(5)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/24-administration-amendment-act-1964.md) of the Administration Amendment Act 1964, and the words “or such person” were inserted by section [4(5)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/24-administration-amendment-act-1964.md) of that Act. The reference to section 65 of the Administration Act 1969 was impliedly substituted, as from 3 November 1964, for section 43B of the Administration Act 1952 by the Administration Amendment Act 1964 (1964 No 24).
+- In paragraph (b) the words “or to any person to whom payment may be made under the provisions of subsection (2) of section 43B of the Administration Act 1952” were inserted, as from 1 January 1971, by [section 4(5)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/24-administration-amendment-act-1964.md) of the Administration Amendment Act 1964, and the words “or such person” were inserted by [section 4(5)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/24-administration-amendment-act-1964.md) of that Act. The reference to section 65 of the Administration Act 1969 was impliedly substituted, as from 3 November 1964, for section 43B of the Administration Act 1952 by the Administration Amendment Act 1964 (1964 No 24).
 - Paragraph (c) was amended, as from 23 November 1967, by section 2 Life Insurance Amendment Act 1967 (1967 No 90) by omitting the words “and the sum charged by the Registrar of Births and Deaths for each such certificate shall not exceed one shilling”.
-- Section 67 was substituted, as from 1 April 1986, by section [9](../1985/117-insurance-law-reform-act-1985.md#DLM75993) Insurance Law Reform Act 1985 (1985 No 117).
+- Section 67 was substituted, as from 1 April 1986, by [section 9](../1985/117-insurance-law-reform-act-1985.md#DLM75993) Insurance Law Reform Act 1985 (1985 No 117).
 
 </details>
 
@@ -1360,12 +1357,12 @@ section [5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pub
 
 It shall be lawful for any company to issue, on the life of a minor of any age, a policy that provides for the payment of money—
 
-- (a) On the expiration of a certain period; or
-- (b) On the attainment of a specified age by the minor in respect of whom the policy is issued.
+- (a) on the expiration of a certain period; or
+- (b) on the attainment of a specified age by the minor in respect of whom the policy is issued.
 
 <details><summary>Amendment history</summary>
 
-- Sections 67A to 67E were inserted, as from 1 April 1986, by section [9](../1985/117-insurance-law-reform-act-1985.md#DLM75993) Insurance Law Reform Act 1985 (1985 No 117).
+- Sections 67A to 67E were inserted, as from 1 April 1986, by [section 9](../1985/117-insurance-law-reform-act-1985.md#DLM75993) Insurance Law Reform Act 1985 (1985 No 117).
 
 </details>
 
@@ -1373,7 +1370,7 @@ It shall be lawful for any company to issue, on the life of a minor of any age, 
 
 <details><summary>Amendment history</summary>
 
-- This heading was substituted, as from 1 April 1986, by section [9](../1985/117-insurance-law-reform-act-1985.md#DLM75993) Insurance Law Reform Act 1985 (1985 No 117).
+- This heading was substituted, as from 1 April 1986, by [section 9](../1985/117-insurance-law-reform-act-1985.md#DLM75993) Insurance Law Reform Act 1985 (1985 No 117).
 
 </details>
 
@@ -1383,14 +1380,14 @@ It shall be lawful for any company to issue, on the life of a minor of any age, 
 
 (1) No company shall knowingly pay, on the death of a minor who is under the age of 10 years, any sum that is more than the total of the following amounts:
 
-- (a) The total amount of premiums paid under the policy issued by the company on the life of the minor, together with interest thereon (compounded annually) at the rate prescribed for the purposes of section [87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) at the date of the death of the minor; and
-- (b) The amount that, when added to any other sum permitted by this paragraph to be paid by any other company or by any friendly society, equals $2,000 or such larger sum as may from time to time be specified by Order in Council for the purposes of this paragraph.
+- (a) the total amount of premiums paid under the policy issued by the company on the life of the minor, together with interest thereon (compounded annually) at the rate prescribed for the purposes of [section 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 at the date of the death of the minor; and
+- (b) the amount that, when added to any other sum permitted by this paragraph to be paid by any other company or by any friendly society, equals $2,000 or such larger sum as may from time to time be specified by Order in Council for the purposes of this paragraph.
 
-(2) Nothing in subsection [(1)](#DLM170361) of this section limits section [41A](#DLM170301) of this Act and interests under that section may be paid in addition to the amounts required to be aggregated for the purposes of subsection [(1)](#DLM170361) of this section and irrespective to the limit imposed by that subsection.
+(2) Nothing in subsection (1) limits [section 41A](#DLM170301) and interests under that section may be paid in addition to the amounts required to be aggregated for the purposes of subsection (1) of this section and irrespective to the limit imposed by that subsection.
 
 <details><summary>Amendment history</summary>
 
-- Sections 67A to 67E were inserted, as from 1 April 1986, by section [9](../1985/117-insurance-law-reform-act-1985.md#DLM75993) Insurance Law Reform Act 1985 (1985 No 117).
+- Sections 67A to 67E were inserted, as from 1 April 1986, by [section 9](../1985/117-insurance-law-reform-act-1985.md#DLM75993) Insurance Law Reform Act 1985 (1985 No 117).
 
 </details>
 
@@ -1398,16 +1395,16 @@ It shall be lawful for any company to issue, on the life of a minor of any age, 
 
 #### 67C Limitation on persons to whom payments may be made where deceased minor under the age of 16 years
 
-No company shall pay, on the death of a minor who is under the age of 16 years, any sum under any policy issued on or after the 1st day of April 1986 to any person other than—
+No company shall pay, on the death of a minor who is under the age of 16 years, any sum under any policy issued on or after 1 April 1986 to any person other than—
 
-- (a) A person specified in section [67(1)](#DLM170353) of this Act; or
-- (b) An executor or administrator of a person specified in section [67(1)](#DLM170353) of this Act; or
-- (c) A person to whom payment may be made under section [65(2)](../1969/52-administration-act-1969.md#DLM393030) of the [Administration Act 1969](../1969/52-administration-act-1969.md#DLM392629); or
-- (d) Any person who is entitled to that sum by virtue of an assignment approved under section [66C(1)(b)](#DLM170348) of this Act.
+- (a) a person specified in [section 67(1)](#DLM170353); or
+- (b) an executor or administrator of a person specified in [section 67(1)](#DLM170353); or
+- (c) a person to whom payment may be made under [section 65(2)](../1969/52-administration-act-1969.md#DLM393030) of the Administration Act 1969; or
+- (d) any person who is entitled to that sum by virtue of an assignment approved under [section 66C(1)(b)](#DLM170348).
 
 <details><summary>Amendment history</summary>
 
-- Sections 67A to 67E were inserted, as from 1 April 1986, by section [9](../1985/117-insurance-law-reform-act-1985.md#DLM75993) Insurance Law Reform Act 1985 (1985 No 117).
+- Sections 67A to 67E were inserted, as from 1 April 1986, by [section 9](../1985/117-insurance-law-reform-act-1985.md#DLM75993) Insurance Law Reform Act 1985 (1985 No 117).
 
 </details>
 
@@ -1417,14 +1414,14 @@ No company shall pay, on the death of a minor who is under the age of 16 years, 
 
 (1) No company shall issue a policy on the life of a minor who is under the age of 16 years unless—
 
-- (a) A statement explaining the effect of sections [67B](#DLM170361) and [67C](#DLM170363) of this Act is set out in the proposal for the policy; and
-- (b) The person effecting the policy has signed a separate acknowledgment that that person is aware of the limitations imposed by those sections.
+- (a) a statement explaining the effect of [sections 67B](#DLM170361) and [67C](#DLM170363) is set out in the proposal for the policy; and
+- (b) the person effecting the policy has signed a separate acknowledgment that that person is aware of the limitations imposed by those sections.
 
-(2) The issue of a policy in contravention of subsection [(1)](#DLM170365) of this section shall not make the policy illegal, unenforceable, or of no effect.
+(2) The issue of a policy in contravention of subsection (1) shall not make the policy illegal, unenforceable, or of no effect.
 
 <details><summary>Amendment history</summary>
 
-- Sections 67A to 67E were inserted, as from 1 April 1986, by section [9](../1985/117-insurance-law-reform-act-1985.md#DLM75993) Insurance Law Reform Act 1985 (1985 No 117).
+- Sections 67A to 67E were inserted, as from 1 April 1986, by [section 9](../1985/117-insurance-law-reform-act-1985.md#DLM75993) Insurance Law Reform Act 1985 (1985 No 117).
 
 </details>
 
@@ -1432,16 +1429,17 @@ No company shall pay, on the death of a minor who is under the age of 16 years, 
 
 #### 67E Offences
 
-Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who,—
+Every person commits an offence and is liable on conviction to a fine not exceeding $1,000 who,—
 
-- (a) Being a company, contravenes section [67B](#DLM170361) or section [67C](#DLM170363) or section [67D(1)](#DLM170365) of this Act; or
-- (b) Being a person claiming money on the death of a minor under the age of 16 years,—
-  - (i) Produces to the company from which the money is claimed a false certificate of death or one fraudulently obtained; or
-  - (ii) In any way attempts to defeat the provisions of this Act with respect to payments upon the death of minors.
+- (a) being a company, contravenes [section 67B](#DLM170361) or [section 67C](#DLM170363) or [section 67D(1)](#DLM170365); or
+- (b) being a person claiming money on the death of a minor under the age of 16 years,—
+  - (i) produces to the company from which the money is claimed a false certificate of death or one fraudulently obtained; or
+  - (ii) in any way attempts to defeat the provisions of this Act with respect to payments upon the death of minors.
 
 <details><summary>Amendment history</summary>
 
-- Sections 67A to 67E were inserted, as from 1 April 1986, by section [9](../1985/117-insurance-law-reform-act-1985.md#DLM75993) Insurance Law Reform Act 1985 (1985 No 117).
+- Section 67E: inserted, on 1 April 1986, by [section 9](../1985/117-insurance-law-reform-act-1985.md#DLM75993) of the Insurance Law Reform Act 1985 (1985 No 117).
+- Section 67E: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1472,8 +1470,8 @@ Every person commits an offence and is liable on summary conviction to a fine no
 <details><summary>Amendment history</summary>
 
 - The words “High Court” were substituted, as from 1 April 1980, for the words “Supreme Court” pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
-- The heading to section 69 was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100), by substituting the words “Public Trust” for the words “Public Trustee”. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
-- Section 69 was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100), by substituting the words “Public Trust” for the words “the Public Trustee” wherever they occur. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+- The heading to section 69 was amended, as from 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100), by substituting the words “Public Trust” for the words “Public Trustee”. *See* [clause 2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) Public Trust Act Commencement Order 2002 (SR 2002/11).
+- Section 69 was amended, as from 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100), by substituting the words “Public Trust” for the words “the Public Trustee” wherever they occur. *See* [clause 2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) Public Trust Act Commencement Order 2002 (SR 2002/11).
 
 </details>
 
@@ -1481,14 +1479,14 @@ Every person commits an offence and is liable on summary conviction to a fine no
 
 #### 70 Powers of Public Trust receiving money
 
-If any money is paid to Public Trust under subsection [(1)](#DLM170372) of the last preceding section, it may, unless and until another trustee is appointed, act as trustee of such money as effectually and with all the like powers as if it had been duly appointed trustee of the same either under subsection [(2)](#DLM170372) of the last preceding section or by any person entitled to appoint a trustee.
+If any money is paid to Public Trust under subsection (1) of the last preceding section, it may, unless and until another trustee is appointed, act as trustee of such money as effectually and with all the like powers as if it had been duly appointed trustee of the same either under subsection (2) of the last preceding section or by any person entitled to appoint a trustee.
 
 1884 No 31 s 38
 
 <details><summary>Amendment history</summary>
 
-- The heading to section 70 was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100), by substituting the words “Public Trust” for the words “Public Trustee”. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
-- Section 70 was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100), by substituting the words “Public Trust” for the words “the Public Trustee”. It is further amended by substituting the word “it” for the word “he”. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+- The heading to section 70 was amended, as from 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100), by substituting the words “Public Trust” for the words “Public Trustee”. *See* [clause 2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+- Section 70 was amended, as from 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100), by substituting the words “Public Trust” for the words “the Public Trustee”. It is further amended by substituting the word “it” for the word “he”. *See* [clause 2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) Public Trust Act Commencement Order 2002 (SR 2002/11).
 
 </details>
 
@@ -1496,11 +1494,11 @@ If any money is paid to Public Trust under subsection [(1)](#DLM170372) of the l
 
 #### 71 Trustee may apply money of minors, etc, for their maintenance, etc
 
-Public Trust (whether acting under section [69(1)](#DLM170372) or by special appointment), or any other trustee of money payable under a policy to or for the benefit of a minor or other person incapable of exercising his or her rights, unless directed otherwise by the appointing instrument, may apply all or part of the corpus or the interest of the money, in such mode as Public Trust or the trustee in their discretion think fit, for the maintenance, education, protection, or advancement in life of any minor or of any other person on whose behalf Public Trust or the trustee holds the money.
+Public Trust (whether acting under [section 69(1)](#DLM170372) or by special appointment), or any other trustee of money payable under a policy to or for the benefit of a minor or other person incapable of exercising his or her rights, unless directed otherwise by the appointing instrument, may apply all or part of the corpus or the interest of the money, in such mode as Public Trust or the trustee in their discretion think fit, for the maintenance, education, protection, or advancement in life of any minor or of any other person on whose behalf Public Trust or the trustee holds the money.
 
 <details><summary>Amendment history</summary>
 
-- Section 71 was substituted, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100). *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+- Section 71 was substituted, as from 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100). *See* [clause 2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) Public Trust Act Commencement Order 2002 (SR 2002/11).
 
 </details>
 
@@ -1514,7 +1512,7 @@ The payment made to Public Trust, or to any other trustee under this Act, shall 
 
 <details><summary>Amendment history</summary>
 
-- Section 72 was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100), by substituting the words “Public Trust” for the words “the Public Trustee”. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+- Section 72 was amended, as from 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100), by substituting the words “Public Trust” for the words “the Public Trustee”. *See* [clause 2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) Public Trust Act Commencement Order 2002 (SR 2002/11).
 
 </details>
 
@@ -1522,7 +1520,7 @@ The payment made to Public Trust, or to any other trustee under this Act, shall 
 
 #### 73 How insurance money received by trustee may be invested
 
-(1) The money received by Public Trust, acting under subsection [(2)](#DLM170372) of section 69 hereof, or by any trustee hereunder, unless otherwise directed by the instrument of appointment in the case of one specially appointed, may be invested by such trustee in New Zealand Government securities, or in the securities of any territorial authority or regional council within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872).
+(1) The money received by Public Trust, acting under subsection (2) of [section 69](#DLM170372), or by any trustee hereunder, unless otherwise directed by the instrument of appointment in the case of one specially appointed, may be invested by such trustee in New Zealand Government securities, or in the securities of any territorial authority or regional council within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872).
 
 (2) Such money may also be invested on first mortgage of freehold land in New Zealand, but so that not more than two-thirds of the value of the same, as valued under the [Rating Valuations Act 1998](../1998/69-rating-valuations-act-1998.md#DLM427296) or by a registered valuer specially appointed by such trustee to value the same, shall be so advanced, with full power, however, to such trustee from time to time to alter, vary, and transpose the investments held.
 
@@ -1530,10 +1528,10 @@ The payment made to Public Trust, or to any other trustee under this Act, shall 
 
 <details><summary>Amendment history</summary>
 
-- Section 73 was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100), by substituting the words “Public Trust” for the words “the Public Trustee”. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
-- Subsection (1) was amended, as from 1 April 1980, by section [8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59) by substituting the words “territorial authority, regional council, or united council within the meaning of the Local Government Act 1974” for the words “County, Road Board, or Municipal Corporation, if secured on a special rate on property”.
-- Subsection (1) was amended, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84), by substituting the words “securities of any territorial authority or regional council within the meaning of the Local Government Act 2002” for the words “stock or debentures of any territorial authority, regional council, or united council within the meaning of the Local Government Act 1974”. *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
-- Subsection (2) was amended, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84), by substituting the words “the Rating Valuations Act 1998 or by a registered valuer” for the words “the Rating Valuations Act 1998 or by a valuator”. *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Section 73 was amended, as from 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100), by substituting the words “Public Trust” for the words “the Public Trustee”. *See* [clause 2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) Public Trust Act Commencement Order 2002 (SR 2002/11).
+- Subsection (1) was amended, as from 1 April 1980, by [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59) by substituting the words “territorial authority, regional council, or united council within the meaning of the Local Government Act 1974” for the words “County, Road Board, or Municipal Corporation, if secured on a special rate on property”.
+- Subsection (1) was amended, as from 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84), by substituting the words “securities of any territorial authority or regional council within the meaning of the Local Government Act 2002” for the words “stock or debentures of any territorial authority, regional council, or united council within the meaning of the Local Government Act 1974”. *See* [sections 273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Subsection (2) was amended, as from 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84), by substituting the words “the Rating Valuations Act 1998 or by a registered valuer” for the words “the Rating Valuations Act 1998 or by a valuator”. *See* [sections 273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
 
 </details>
 
@@ -1553,8 +1551,7 @@ All or any part of the annual income arising from the investment of the insuranc
 
 <details><summary>Amendment history</summary>
 
-- Section 75 was substituted, as from 1 January 1970, by section [17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) of the Minors Contracts Act 1969 (1969 No 41).
-- Section 75 was repealed, as from 1 April 1986, by section [11(a)](../1985/117-insurance-law-reform-act-1985.md#DLM76607) Insurance Law Reform Act 1985 (1985 No 117).
+- Section 75 was repealed, as from 1 April 1986, by [section 11(a)](../1985/117-insurance-law-reform-act-1985.md#DLM76607) Insurance Law Reform Act 1985 (1985 No 117).
 
 </details>
 
@@ -1570,7 +1567,7 @@ All or any part of the annual income arising from the investment of the insuranc
 
 (2) A policy of insurance effected by any person on his or her own life, and expressed to be for the benefit of his or her spouse, de facto partner (whether of the same or different sex), or his or her children, or his or her spouse or de facto partner (whether of the same or different sex) and his or her children, or any of them, shall create a trust in favour of the objects therein named; and the money payable under any such policy shall not, so long as any object of the trust remains unperformed, form part of the estate of the insured or be subject to his or her debts:
 
-Provided that if it is proved that the policy was effected and the premiums paid with intent to defraud the creditors of the insured, they shall be entitled to receive, out of the money payable under the policy, a sum equal to the premiums so paid.
+provided that if it is proved that the policy was effected and the premiums paid with intent to defraud the creditors of the insured, they shall be entitled to receive, out of the money payable under the policy, a sum equal to the premiums so paid.
 
 (3) The insured may by the policy, or by any memorandum under his or her hand, appoint a trustee or trustees of the money payable under the policy, and from time to time appoint a new trustee or new trustees thereof; and may make provision for the appointment of a new trustee or new trustees thereof, and for the investment of the money payable under any such policy.
 
@@ -1584,9 +1581,9 @@ Provided that if it is proved that the policy was effected and the premiums paid
 
 <details><summary>Amendment history</summary>
 
-- Section 75A was inserted, as from 1 February 1977, by section [56](../1976/166-matrimonial-property-act-1976.md#DLM441948) Matrimonial Property Act 1976 (1976 No 166).
-- Subsection (1) was repealed, as from 1 April 1986, by section [11(a)](../1985/117-insurance-law-reform-act-1985.md#DLM76607) Insurance Law Reform Act 1985 (1985 No 117).
-- Subsection (2) was amended, as from 1 January 2002, by section [58](../2001/96-human-rights-amendment-act-2001.md#DLM122548) Human Rights Amendment Act 2001 (2001 No 96), by substituting the words “person on his or her own life, and expressed to be for the benefit of his or her spouse, de facto partner (whether of the same or different sex), or his or her children, or his or her spouse or de facto partner (whether of the same or different sex) and his or her children, or any of them” for the words “man on his own life, and expressed to be for the benefit of his wife or of his children, or of his wife and children, or any of them, or by any woman on her own life, and expressed to be for the benefit of her husband or of her children, or of her husband and children, or any of them”.
+- Section 75A was inserted, as from 1 February 1977, by [section 56](../1976/166-matrimonial-property-act-1976.md#DLM441948) Matrimonial Property Act 1976 (1976 No 166).
+- Subsection (1) was repealed, as from 1 April 1986, by [section 11(a)](../1985/117-insurance-law-reform-act-1985.md#DLM76607) Insurance Law Reform Act 1985 (1985 No 117).
+- Subsection (2) was amended, as from 1 January 2002, by [section 58](../2001/96-human-rights-amendment-act-2001.md#DLM122548) Human Rights Amendment Act 2001 (2001 No 96), by substituting the words “person on his or her own life, and expressed to be for the benefit of his or her spouse, de facto partner (whether of the same or different sex), or his or her children, or his or her spouse or de facto partner (whether of the same or different sex) and his or her children, or any of them” for the words “man on his own life, and expressed to be for the benefit of his wife or of his children, or of his wife and children, or any of them, or by any woman on her own life, and expressed to be for the benefit of her husband or of her children, or of her husband and children, or any of them”.
 
 </details>
 
@@ -1596,7 +1593,7 @@ Provided that if it is proved that the policy was effected and the premiums paid
 
 <details><summary>Amendment history</summary>
 
-- Section 76 was repealed, as from 3 November 1964, by section [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/24-administration-amendment-act-1964.md) Administration Amendment Act 1964 (1964 No 24).
+- Section 76 was repealed, as from 3 November 1964, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/24-administration-amendment-act-1964.md) Administration Amendment Act 1964 (1964 No 24).
 
 </details>
 
@@ -1610,21 +1607,21 @@ Provided that if it is proved that the policy was effected and the premiums paid
 
 The following provisions shall have effect as regards all policies issued under section 8 of the New Zealand Government Insurance and Annuities Act 1870, or section 16 of the Government Insurance and Annuities Act 1874, or under section 48 of the Life Assurance Companies Act 1873, or under any enactment passed or to be passed in substitution thereof respectively:
 
-- (a) The amount secured by such policy, where the insurance is effected for the benefit of more than one, may, if not apportioned in the policy, be apportioned by the husband by any deed or instrument in writing under his hand, or by his last will and testament, as he deems proper:
-- (b) Where no apportionment is made in any policy as aforesaid, or by deed, instrument in writing, or will as aforesaid, all parties interested in the said insurance shall be held to share equally in the same:
-- (c) When it is stated in such policy that the insurance is for the benefit of the wife, or wife and any one or more of the children, of the insured, or of his wife or of the children generally, without specifying her or their names, then the word **wife** shall mean the wife living at the time when the policy becomes payable; and **children** shall, unless otherwise defined in the policy, mean the children of the insured, whether or not of the same marriage, living at the time when the policy becomes payable, and shall include a child or children *en ventre sa mere* at such time:
-- (d) Where a wife's name is not stated in any policy, the husband, by a written application signed by him and attested by a witness, may apply to the company to have such name inserted in the policy, and the company may thereupon direct the secretary to insert the wife's name accordingly in the policy in such manner as it thinks best:
-- (e) In a similar manner and by a like procedure the husband, on remarriage, may require the name of his then wife to be substituted for that of any former wife inserted in such policy:
-- (f) Where such a policy is effected for the benefit of more persons than one, and the sum assured has been apportioned by the person whose life is assured, such apportionment shall be valid notwithstanding that all the persons mentioned as beneficiaries in the policy may not be included in such apportionment; and the payment made by the company in terms of such apportionment shall be deemed to release the company from all claims under the policy:
-- (g) Any person having taken out such a policy with right to participate in the profits may, subject to the regulations or bylaws of the company issuing the policy, from time to time either direct the application of such profits in payment or reduction of premiums, or direct the same, when converted into a reversionary bonus, to be added to the insurance money; and the share of each person, when more than one are benefited, shall, in the case of such additions, be proportionately increased. If no direction is given, then the profits shall be converted into a reversionary bonus:
-- (h) The benefit of any such policy shall revert to the insured when the child for whose benefit it was effected, or the surviving child for whose benefit it exists, dies without issue before the insured, or when the wife for whose benefit solely it exists predeceases her husband with or without issue; and the benefit of any share in an apportionment shall likewise revert to the insured when the child to whom it was apportioned dies without issue before the insured, or when the wife to whom it was apportioned predeceases her husband with or without issue:
-- (i) Where the insured and all the persons beneficially interested under such a policy are *sui juris*, they may jointly assign, mortgage, discharge, or otherwise deal with the policy as fully and effectually as the assured could have done if he held it for his own use and benefit only:
-- (j) Where a policy reverts to the insured in whole or for a share or shares, the insured may deal with such policy or share or shares as if the insurance had been effected and been always held for his own benefit:
-- (k) Any person who has taken out such a policy, and who finds himself unable to continue to pay the premiums, may from time to time borrow on the security of the policy, from the company who issued the same, or from any person, such sum as may be necessary to keep the policy in force, such loans to be secured by mortgage on the policy:
+- (a) the amount secured by such policy, where the insurance is effected for the benefit of more than one, may, if not apportioned in the policy, be apportioned by the husband by any deed or instrument in writing under his hand, or by his last will and testament, as he deems proper:
+- (b) where no apportionment is made in any policy as aforesaid, or by deed, instrument in writing, or will as aforesaid, all parties interested in the said insurance shall be held to share equally in the same:
+- (c) when it is stated in such policy that the insurance is for the benefit of the wife, or wife and any one or more of the children, of the insured, or of his wife or of the children generally, without specifying her or their names, then the word **wife** shall mean the wife living at the time when the policy becomes payable; and **children** shall, unless otherwise defined in the policy, mean the children of the insured, whether or not of the same marriage, living at the time when the policy becomes payable, and shall include a child or children *en ventre sa mere* at such time:
+- (d) where a wife's name is not stated in any policy, the husband, by a written application signed by him and attested by a witness, may apply to the company to have such name inserted in the policy, and the company may thereupon direct the secretary to insert the wife's name accordingly in the policy in such manner as it thinks best:
+- (e) in a similar manner and by a like procedure the husband, on remarriage, may require the name of his then wife to be substituted for that of any former wife inserted in such policy:
+- (f) where such a policy is effected for the benefit of more persons than one, and the sum assured has been apportioned by the person whose life is assured, such apportionment shall be valid notwithstanding that all the persons mentioned as beneficiaries in the policy may not be included in such apportionment; and the payment made by the company in terms of such apportionment shall be deemed to release the company from all claims under the policy:
+- (g) any person having taken out such a policy with right to participate in the profits may, subject to the regulations or bylaws of the company issuing the policy, from time to time either direct the application of such profits in payment or reduction of premiums, or direct the same, when converted into a reversionary bonus, to be added to the insurance money; and the share of each person, when more than one are benefited, shall, in the case of such additions, be proportionately increased. If no direction is given, then the profits shall be converted into a reversionary bonus:
+- (h) the benefit of any such policy shall revert to the insured when the child for whose benefit it was effected, or the surviving child for whose benefit it exists, dies without issue before the insured, or when the wife for whose benefit solely it exists predeceases her husband with or without issue; and the benefit of any share in an apportionment shall likewise revert to the insured when the child to whom it was apportioned dies without issue before the insured, or when the wife to whom it was apportioned predeceases her husband with or without issue:
+- (i) where the insured and all the persons beneficially interested under such a policy are *sui juris*, they may jointly assign, mortgage, discharge, or otherwise deal with the policy as fully and effectually as the assured could have done if he held it for his own use and benefit only:
+- (j) where a policy reverts to the insured in whole or for a share or shares, the insured may deal with such policy or share or shares as if the insurance had been effected and been always held for his own benefit:
+- (k) any person who has taken out such a policy, and who finds himself unable to continue to pay the premiums, may from time to time borrow on the security of the policy, from the company who issued the same, or from any person, such sum as may be necessary to keep the policy in force, such loans to be secured by mortgage on the policy:
 
-  Provided that no such mortgage shall operate to secure the payment of the money advanced on the security thereof unless the money so advanced is at the time of advancing the same wholly applied in making the payments necessary to keep the policy in force:
+  provided that no such mortgage shall operate to secure the payment of the money advanced on the security thereof unless the money so advanced is at the time of advancing the same wholly applied in making the payments necessary to keep the policy in force:
 
-- (l) Notwithstanding anything in any law or statute, or in any rule of law or equity to the contrary, the holder of any such policy may from time to time, with the consent of his wife living at the time, borrow on the security of the policy such sums as he thinks fit, and grant a mortgage on the policy as a security for any such loan.
+- (l) notwithstanding anything in any law or statute, or in any rule of law or equity to the contrary, the holder of any such policy may from time to time, with the consent of his wife living at the time, borrow on the security of the policy such sums as he thinks fit, and grant a mortgage on the policy as a security for any such loan.
 
 1884 No 31 s 44
 
@@ -1688,7 +1685,7 @@ Every company which makes default in complying with the requirements of this Par
 
 <details><summary>Amendment history</summary>
 
-- The expression “$100” was substituted, as from 10 July 1967, for the expression “fifty pounds” pursuant to section [7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+- The expression “$100” was substituted, as from 10 July 1967, for the expression “fifty pounds” pursuant to [section 7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
 
 </details>
 
@@ -1696,15 +1693,23 @@ Every company which makes default in complying with the requirements of this Par
 
 ## Schedule 1 Enactments consolidated
 
-Section [1(2)](#DLM169547)
+[s 1(2)](#DLM169547)
 
-1873, No 18—The Life Assurance Companies Act 1873.
+<a id="DLM4547704"></a>
 
-1884, No 31—The Life Assurance Policies Act 1884.
+#### Life Assurance Companies Act 1873 (1873 No 18)
 
-1885, No 20—The Life Assurance Policies Act 1884 Amendment Act 1885.
+<a id="DLM4547705"></a>
 
-1903, No 63—The Life Assurance Policies Act 1884 Amendment Act 1903.
+#### Life Assurance Policies Act 1884 (1884 No 31)
+
+<a id="DLM4547706"></a>
+
+#### Life Assurance Policies Act 1884 Amendment Act 1885 (1885 No 20)
+
+<a id="DLM4547707"></a>
+
+#### Life Assurance Policies Act 1884 Amendment Act 1903 (1903 No 63)
 
 <a id="DLM170722"></a>
 
@@ -1782,7 +1787,7 @@ Section [1(2)](#DLM169547)
 
 ## Schedule 8 Ordinary transfer\*
 
-Section [43(1)](#DLM170306)
+[s 43(1)](#DLM170306)
 
 ![Image](105-life-insurance-act-1908/act_nzl_pub.1908_105_end_sch.eighth_gph.147_v1.jpg)
 
@@ -1790,59 +1795,93 @@ Section [43(1)](#DLM170306)
 
 ## Schedule 9 Memorandum of registration of assignment
 
-Section [43(2)](#DLM170306)
+[s 43(2)](#DLM170306)
 
-![Image](105-life-insurance-act-1908/act_nzl_pub.1908_105_end_sch.ninth_gph.148_v1.jpg)
+ASSIGNMENT of within policy to \_\_\_\_ , of \_\_\_\_ , registered this  \_\_\_\_ day of \_\_\_\_  19 \_\_\_\_  at  \_\_\_\_ o'clock in the  \_\_\_\_ noon.
+
+\_\_\_\_ , Secretary
 
 <a id="DLM170742"></a>
 
 ## Schedule 10 Assignment by way of a surrender to the company liable under the policy
 
-Section [43(5)](#DLM170306)
+[s 43(5)](#DLM170306)
 
-![Image](105-life-insurance-act-1908/act_nzl_pub.1908_105_end_sch.tenth_gph.149_v1.jpg)
+I, A B, being the holder of policy numbered in the books of the \[*here set out name of company*\], insuring $ \_\_\_\_  on the life of \_\_\_\_ , in consideration of the sum of $ \_\_\_\_  paid to me by the said  \_\_\_\_ , the receipt of which sum I do hereby acknowledge, do hereby surrender and yield up the said policy to the said , and do hereby for ever discharge, acquit, and release the said , its successors and assigns, of and from the said policy, and all money payable thereunder, and all actions, suits, claims, and demands on account thereof or in relation thereto.
+
+In witness whereof I have hereunto subscribed my name this  \_\_\_\_ day of \_\_\_\_  19 \_\_\_\_ .
+
+A B,
+
+Assignor.
+
+\_\_\_\_
+
+Signed by the above-named A B in the presence of—
+
+G H,
+
+\[*Occupation and address.*\]
 
 <a id="DLM170744"></a>
 
 ## Schedule 11 Mortgage
 
-Section [44(1)](#DLM170308)
+[s 44(1)](#DLM170308)
 
-![Image](105-life-insurance-act-1908/act_nzl_pub.1908_105_end_sch.eleventh_gph.150_v1.jpg)
+A B, being the holder of policy numbered \_\_\_\_  in the books of the \[*here set out name of company*\], (subject, however, to \[*here state prior mortgages, if any*\]), insuring $ \_\_\_\_  on the life of \_\_\_\_ , in consideration of the sum of $ \_\_\_\_  this day lent and advanced to him by E F, of \[*or, if consideration not an advance of money, here state the consideration for which mortgage given*\], doth hereby, for himself, his executors, administrators, and assigns, all hereinafter, and also in the covenants, powers, and agreements implied herein by the Life Insurance Act 1908, referred to as and included in the term “mortgagor,” covenant with the said E F, his executors, administrators, and assigns, all hereinafter, and also in the said implied covenants, powers, and agreements, referred to as “the mortgagee,” that he will repay the said principal sum of $ \_\_\_\_  on the  \_\_\_\_ day of \_\_\_\_  19 \_\_\_\_ , together with interest thereon or on so much thereof as for the time being remains unpaid, in the meantime and until repaid, at the rate of $ \_\_\_\_  percent per annum, payable by payments on the day of the months of in each year \[*or, if mortgage not given to secure a loan, strike out previous covenants, and here set out covenant to perform the obligation for the securing of which mortgage is given*\]. \[*Here set out special covenants, if any*\]; and, for the better securing to the mortgagee the performance of the covenants herein set forth, the mortgagor hereby mortgages to the mortgagee all his right, title, and interest in the said policy above described.
+
+In witness whereof the mortgagor has hereunto subscribed his name this  \_\_\_\_ day of \_\_\_\_  19 \_\_\_\_ .
+
+A B,
+
+Mortgagor.
+
+\_\_\_\_
+
+Signed by the above-named A B, as mortgagor, in the presence of—
+
+G H,
+
+\[*Occupation and address.*\]
 
 <a id="DLM170746"></a>
 
 ## Schedule 12 Memorandum of registration of mortgage on policy
 
-Section [44(2)](#DLM170308)
+[s 44(2)](#DLM170308)
 
-![Image](105-life-insurance-act-1908/act_nzl_pub.1908_105_end_sch.twelfth_gph.151_v1.jpg)
+MORTGAGE of the within policy to \_\_\_\_ , of \_\_\_\_ , registered this  \_\_\_\_ day of \_\_\_\_  19 \_\_\_\_  at  \_\_\_\_ o'clock in the  \_\_\_\_ noon.
+
+\_\_\_\_ , Secretary
 
 <a id="DLM170748"></a>
 
 ## Schedule 13 Memorandum of registration of mortgage on mortgage
 
-Section [44(2)](#DLM170308)
+[s 44(2)](#DLM170308)
 
-![Image](105-life-insurance-act-1908/act_nzl_pub.1908_105_end_sch.thirteenth_gph.152_v1.jpg)
+THIS mortgage registered this  \_\_\_\_ day of \_\_\_\_  19 \_\_\_\_  at  \_\_\_\_ o'clock in the  \_\_\_\_ noon.
+
+\_\_\_\_ , Secretary
 
 <a id="DLM170750"></a>
 
 ## Schedule 14 Covenants, powers conditions, and agreements to be implied in mortgages not being mortgages to the company liable under the policy mortgaged
 
-Section [45(1)](#DLM170312)
+[s 45(1)](#DLM170312)
 
 ON the part of the mortgagor,—
 
-- (a) That during the continuance of this mortgage the mortgagor will duly and punctually, at the proper times for so doing, make all payments and do all such acts, deeds, matters, and things as are necessary to keep the policy hereby mortgaged in full force, and after making any such payment will produce to the mortgagee the receipt for the same, and will not do, or permit or suffer to be done, any act, deed, matter, or thing whereby or by means whereof the policy hereby mortgaged may lapse or become void, or become liable to lapse or become void in any manner whatsoever:
-- (b) That if from any cause whatever the mortgagor fails or neglects to make all or any part of the payments necessary to keep the said policy in force, it shall be lawful for but not imperative on the mortgagee to make such payments on behalf of the mortgagor, and the same, with interest thereon at $8 percent per annum from the date of payment by the mortgagee until repayment to him shall be repayable by the mortgagor to the mortgagee immediately upon demand, and, until repayment, shall be a charge upon the hereby mortgaged policy, and the same shall not be redeemable until such money is repaid:
-- (c) That, subject as is hereinafter mentioned, the mortgagee shall be entitled to the custody of the policy hereby mortgaged during the continuance of this mortgage:
-- (d) That if the amount assured by the policy hereby mortgaged becomes a claim or becomes payable prior to the day mentioned in this mortgage for the payment of the principal money intended to be hereby secured, then and in such case the said principal money and interest thereon up to date shall be deemed to be due and payable to the mortgagee on the day on which the said amount became payable, in lieu of the day so mentioned in this mortgage for payment; and the mortgagee's receipt and discharge for the payment of the said amount shall be deemed to be, to the extent thereof, a receipt and discharge of the money assured by the policy hereby mortgaged.
+- (a) that during the continuance of this mortgage the mortgagor will duly and punctually, at the proper times for so doing, make all payments and do all such acts, deeds, matters, and things as are necessary to keep the policy hereby mortgaged in full force, and after making any such payment will produce to the mortgagee the receipt for the same, and will not do, or permit or suffer to be done, any act, deed, matter, or thing whereby or by means whereof the policy hereby mortgaged may lapse or become void, or become liable to lapse or become void in any manner whatsoever:
+- (b) that if from any cause whatever the mortgagor fails or neglects to make all or any part of the payments necessary to keep the said policy in force, it shall be lawful for but not imperative on the mortgagee to make such payments on behalf of the mortgagor, and the same, with interest thereon at $8 percent per annum from the date of payment by the mortgagee until repayment to him shall be repayable by the mortgagor to the mortgagee immediately upon demand, and, until repayment, shall be a charge upon the hereby mortgaged policy, and the same shall not be redeemable until such money is repaid:
+- (c) that, subject as is hereinafter mentioned, the mortgagee shall be entitled to the custody of the policy hereby mortgaged during the continuance of this mortgage:
+- (d) that if the amount assured by the policy hereby mortgaged becomes a claim or becomes payable prior to the day mentioned in this mortgage for the payment of the principal money intended to be hereby secured, then and in such case the said principal money and interest thereon up to date shall be deemed to be due and payable to the mortgagee on the day on which the said amount became payable, in lieu of the day so mentioned in this mortgage for payment; and the mortgagee's receipt and discharge for the payment of the said amount shall be deemed to be, to the extent thereof, a receipt and discharge of the money assured by the policy hereby mortgaged.
 
 And, on the part of the mortgagee,—
 
-- (e) That upon repayment of all the principal money and interest secured by this mortgage at the time herein specified for payment of the same, and upon performance and observance of such other obligations or agreements as are by this mortgage provided, he, the mortgagee, will execute a discharge of such mortgage in accordance with the provisions of the Life Insurance Act 1908, and will thereupon deliver this mortgage, with such discharge endorsed thereon, and the policy hereby mortgaged to the mortgagor:
-- (f) That if at any time, or from time to time, during the continuance of this mortgage, the mortgagor desires to assign the policy hereby mortgaged, or to mortgage the same subject to such mortgage, he, the mortgagee, will, on reasonable notice being given to him of the mortgagor's said desire, produce the said policy, as often and for so long as may be reasonably required, at the office of the company, and permit the said assignment or mortgage to be registered on the same.
+- (e) that upon repayment of all the principal money and interest secured by this mortgage at the time herein specified for payment of the same, and upon performance and observance of such other obligations or agreements as are by this mortgage provided, he, the mortgagee, will execute a discharge of such mortgage in accordance with the provisions of the Life Insurance Act 1908, and will thereupon deliver this mortgage, with such discharge endorsed thereon, and the policy hereby mortgaged to the mortgagor:
+- (f) that if at any time, or from time to time, during the continuance of this mortgage, the mortgagor desires to assign the policy hereby mortgaged, or to mortgage the same subject to such mortgage, he, the mortgagee, will, on reasonable notice being given to him of the mortgagor's said desire, produce the said policy, as often and for so long as may be reasonably required, at the office of the company, and permit the said assignment or mortgage to be registered on the same.
 
 And it is declared and agreed, by and between the mortgagor and mortgagee,—
 
@@ -1852,18 +1891,18 @@ That if the mortgagor makes default in payment of the principal or interest mone
 
 ## Schedule 15 Covenants, powers, conditions, and agreements to be implied in mortgages to the company liable under the policy mortgaged
 
-Section [45(2)](#DLM170312)
+[s 45(2)](#DLM170312)
 
 ON the part of the mortgagor,—
 
-- (a) That interest at the rate mentioned in this mortgage, on the principal amount received under this mortgage, shall be payable by the mortgagor to the mortgagee by equal half-yearly payments on the days mentioned in this mortgage for the purpose:
-- (b) That if the money insured by the policy hereby mortgaged becomes payable during the continuance of this mortgage, the mortgagee may deduct all principal money hereby secured, and all interest then due thereon, including interest accrued to the date of the death of the assured or the maturity of the policy, as the case may be, and all other charges on the policy, from the amount assured by the policy when paying over the same; and thereafter no further interest shall be payable to the mortgagee on the said principal money:
-- (c) That if at any time during the continuance of this mortgage the total amount of principal and interest due, including interest accrued but not due, under this mortgage, together with overdue premiums on the policy hereby mortgaged (if any), interest on overdue premiums, and all other charges on the policy, exceeds the then surrender value of such policy, or if the said policy is allowed to lapse, then and in any such case the policy hereby mortgaged shall thereupon become absolutely void.
+- (a) that interest at the rate mentioned in this mortgage, on the principal amount received under this mortgage, shall be payable by the mortgagor to the mortgagee by equal half-yearly payments on the days mentioned in this mortgage for the purpose:
+- (b) that if the money insured by the policy hereby mortgaged becomes payable during the continuance of this mortgage, the mortgagee may deduct all principal money hereby secured, and all interest then due thereon, including interest accrued to the date of the death of the assured or the maturity of the policy, as the case may be, and all other charges on the policy, from the amount assured by the policy when paying over the same; and thereafter no further interest shall be payable to the mortgagee on the said principal money:
+- (c) that if at any time during the continuance of this mortgage the total amount of principal and interest due, including interest accrued but not due, under this mortgage, together with overdue premiums on the policy hereby mortgaged (if any), interest on overdue premiums, and all other charges on the policy, exceeds the then surrender value of such policy, or if the said policy is allowed to lapse, then and in any such case the policy hereby mortgaged shall thereupon become absolutely void.
 
 And, on the part of the mortgagee,—
 
-- (d) That if all the principal and interest money hereby secured is duly paid off and satisfied according to the terms and provisions of this mortgage, then and in such case, if the policy hereby mortgaged is then in full force, and has not lapsed or become void, or become liable to lapse or to be declared void, the mortgagee shall duly execute and procure to be registered, in accordance with the provisions of the Life Insurance Act 1908, a discharge of this mortgage, and then shall return the said policy to the mortgagor:
-- (e) That if and so soon as the policy hereby mortgaged has become void as above provided, such avoidance shall be held to be in full satisfaction and discharge of the principal and interest money due on this mortgage, and shall be deemed to acquit, release, and discharge the mortgagor of and from the same, and from all actions, suits, claims, and demands on account thereof or in relation thereto.
+- (d) that if all the principal and interest money hereby secured is duly paid off and satisfied according to the terms and provisions of this mortgage, then and in such case, if the policy hereby mortgaged is then in full force, and has not lapsed or become void, or become liable to lapse or to be declared void, the mortgagee shall duly execute and procure to be registered, in accordance with the provisions of the Life Insurance Act 1908, a discharge of this mortgage, and then shall return the said policy to the mortgagor:
+- (e) that if and so soon as the policy hereby mortgaged has become void as above provided, such avoidance shall be held to be in full satisfaction and discharge of the principal and interest money due on this mortgage, and shall be deemed to acquit, release, and discharge the mortgagor of and from the same, and from all actions, suits, claims, and demands on account thereof or in relation thereto.
 
 <details><summary>Amendment history</summary>
 
@@ -1878,31 +1917,49 @@ And, on the part of the mortgagee,—
 
 Section [50(1)](#DLM170317)
 
-![Image](105-life-insurance-act-1908/act_nzl_pub.1908_105_end_sch.sixteenth_gph.154_v1.jpg)
+THIS mortgage is hereby discharged \[*if discharge be only partial, add words showing how far discharge is intended to operate*\] this  \_\_\_\_ day of \_\_\_\_  19 \_\_\_\_ .
+
+A B,
+
+Mortgagee.
+
+\_\_\_\_
+
+Signed by the above-named A B, as mortgagee, in the presence of—
+
+C D,
+
+\[*Occupation and address.*\]
 
 <a id="DLM170756"></a>
 
 ## Schedule 17 Memorandum of registration of discharge of mortgage on a policy
 
-Section [51](#DLM170319)
+[s 51](#DLM170319)
 
-![Image](105-life-insurance-act-1908/act_nzl_pub.1908_105_end_sch.seventeenth_gph.155_v1.jpg)
+DISCHARGE of mortgage to \[*if discharge is only partial, add words showing how far discharge operates*\]  \_\_\_\_ , registered this  \_\_\_\_ day of \_\_\_\_  19 \_\_\_\_  at  \_\_\_\_ o'clock in the  \_\_\_\_ noon.
+
+\_\_\_\_ , Secretary
 
 <a id="DLM170758"></a>
 
 ## Schedule 18 Memorandum of registration of discharge of mortgage on mortgage
 
-Section [51](#DLM170319)
+[s 51](#DLM170319)
 
-![Image](105-life-insurance-act-1908/act_nzl_pub.1908_105_end_sch.eighteenth_gph.156_v1.jpg)
+DISCHARGE of mortgage \[*if discharge only partial, add words showing how far discharge operates*\] registered this  \_\_\_\_ day of \_\_\_\_  19 \_\_\_\_  at  \_\_\_\_ o'clock in the  \_\_\_\_ noon.
+
+\_\_\_\_ , Secretary
 
 <a id="DLM170760"></a>
 
 ## Schedule 19 Memorandum of registration on policy of title otherwise than by way of assignment
 
-Section [52](#DLM170320)
+[s 52](#DLM170320)
 
-![Image](105-life-insurance-act-1908/act_nzl_pub.1908_105_end_sch.nineteenth_gph.157_v1.jpg)
+THE within policy has become vested in A B of  \_\_\_\_ , by virtue of \[*here state how title to policy has been acquired*\], this  \_\_\_\_ day of \_\_\_\_  19 \_\_\_\_  at  \_\_\_\_ o'clock in the  \_\_\_\_ noon.
+
+\_\_\_\_ , Secretary
 
 <a id="DLM170762"></a>
 
@@ -1920,7 +1977,7 @@ Section [52](#DLM170320)
 
 ## Schedule 21 Memorandum of assignment of policy otherwise than by way of ordinary transfer to be endorsed on policy
 
-Section [43(7)](#DLM170306)
+[s 43(7)](#DLM170306)
 
 <details><summary>Amendment history</summary>
 
@@ -1934,7 +1991,7 @@ Section [43(7)](#DLM170306)
 
 ## Schedule 22 Memorandum of mortgage of policy to be endorsed on policy
 
-Section [44(5)](#DLM170308)
+[s 44(5)](#DLM170308)
 
 ![Image](105-life-insurance-act-1908/act_nzl_pub.1908_105_end_sch.twenty_second_gph.164_v1.jpg)
 
@@ -1942,7 +1999,7 @@ Section [44(5)](#DLM170308)
 
 ## Schedule 23 Memorandum of discharge of mortgage or policy to be endorsed on policy
 
-Section [50(4)](#DLM170317)
+[s 50(4)](#DLM170317)
 
 <details><summary>Amendment history</summary>
 
@@ -2062,7 +2119,7 @@ Every reference to section 25 of the principal Act that is in a trust deed at th
 
 ### 1 General
 
-This is an eprint of the Life Insurance Act 1908. The eprint incorporates all the amendments to the Act as at 7 March 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Life Insurance Act 1908. The eprint incorporates all the amendments to the Act as at 1 July 2013. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -2071,6 +2128,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Financial Markets Authority Act 2011 (2011 No 5): [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793)
 
