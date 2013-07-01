@@ -9,9 +9,9 @@ assent: "1992-04-08"
 
 # Museum of New Zealand Te Papa Tongarewa Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/19-museum-of-new-zealand-te-papa-tongarewa-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/19-museum-of-new-zealand-te-papa-tongarewa-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/19-museum-of-new-zealand-te-papa-tongarewa-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/19/en/2005-01-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/19-museum-of-new-zealand-te-papa-tongarewa-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/19-museum-of-new-zealand-te-papa-tongarewa-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/19-museum-of-new-zealand-te-papa-tongarewa-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/19/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 January 2005
+**Version as at:** 1 July 2013
 
 **Assent:** 8 April 1992
 
@@ -347,9 +347,15 @@ The provisions set out in [Schedule 1](#DLM260285) shall apply in respect of the
 - (a) trade or carry on business under any name listed in paragraphs (a) to (d) of subsection (1); or
 - (b) trade or carry on business under any other name, knowing that that name so resembles any name listed in paragraphs (a) to (d) of subsection (1), as to be likely to mislead any person.
 
-(3) Every person who contravenes subsection (2) commits an offence, and is liable on summary conviction to a fine not exceeding $1,000, and, in the case of a continuing offence, to a further fine not exceeding $100 for every day or part of a day during which the offence continues.
+(3) Every person who contravenes subsection (2) commits an offence, and is liable on conviction to a fine not exceeding $1,000, and, in the case of a continuing offence, to a further fine not exceeding $100 for every day or part of a day during which the offence continues.
 
 1972 No 11 s 30A; 1981 No 47 [s 27(1)](../1981/47-flags-emblems-and-names-protection-act-1981.md#DLM52254)
+
+<details><summary>Amendment history</summary>
+
+- Section 23(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM260266"></a>
 
@@ -751,7 +757,7 @@ Fifthly, the third and fourth floors of the building known as Commerce House and
 
 ### 1 General
 
-This is a reprint of the Museum of New Zealand Te Papa Tongarewa Act 1992. The reprint incorporates all the amendments to the Act as at 25 January 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Museum of New Zealand Te Papa Tongarewa Act 1992. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -791,6 +797,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Crown Entities Act 2004 (2004 No 115): [section 200](../2004/115-crown-entities-act-2004.md#DLM331111)
 
