@@ -9,9 +9,9 @@ assent: "1999-10-14"
 
 # Animal Welfare Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/142-animal-welfare-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/142-animal-welfare-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/142-animal-welfare-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/142/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/142-animal-welfare-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/142-animal-welfare-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/142-animal-welfare-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/142/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 14 October 1999
 
@@ -397,7 +397,13 @@ being a need which, in each case, is appropriate to the species, environment, an
 - (b) give written notice of the making of that Order in Council to those persons who appear to the Minister to be representative of the classes of persons likely to be affected by the making of that Order in Council; and
 - (c) give such other public notice of the making of that Order in Council as the Minister thinks fit.
 
-(2) Despite subsection (1), the publication in accordance with the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of any Order in Council made under this section is deemed for all purposes to be notice thereof to all persons concerned, and in any prosecution under this Act the liability of the accused is to be determined accordingly.
+(2) Despite subsection (1), the publication in accordance with the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of any Order in Council made under this section is deemed for all purposes to be notice thereof to all persons concerned, and in any prosecution under this Act the liability of the defendant is to be determined accordingly.
+
+<details><summary>Amendment history</summary>
+
+- Section 7(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM50294"></a>
 
@@ -737,7 +743,7 @@ while the condition or health of that animal is such as to render it unfit to be
 
 #### 25 Penalties
 
-A person who commits an offence against [section 12](#DLM50401) or [section 14(1)](#DLM50404) or section 14(2) or [section 21(1)](#DLM50413) or section 21(2) or [section 22(2)](#DLM50415) or [section 23(1)](#DLM50416) or section 23(2) is liable on summary conviction,—
+A person who commits an offence against [section 12](#DLM50401) or [section 14(1)](#DLM50404) or section 14(2) or [section 21(1)](#DLM50413) or section 21(2) or [section 22(2)](#DLM50415) or [section 23(1)](#DLM50416) or section 23(2) is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or to a fine not exceeding $50,000 or to both; or
 - (b) in the case of a body corporate to a fine not exceeding $250,000.
@@ -746,6 +752,7 @@ A person who commits an offence against [section 12](#DLM50401) or [section 14(1
 
 <details><summary>Amendment history</summary>
 
+- Section 25: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 25(a): amended, on 7 July 2010, by [section 4(1)(a)](../2010/93-animal-welfare-amendment-act-2010.md#DLM2747708) of the Animal Welfare Amendment Act 2010 (2010 No 93).
 - Section 25(a): amended, on 7 July 2010, by [section 4(1)(b)](../2010/93-animal-welfare-amendment-act-2010.md#DLM2747708) of the Animal Welfare Amendment Act 2010 (2010 No 93).
 - Section 25(b): amended, on 7 July 2010, by [section 4(2)](../2010/93-animal-welfare-amendment-act-2010.md#DLM2747708) of the Animal Welfare Amendment Act 2010 (2010 No 93).
@@ -795,7 +802,7 @@ The purpose of this Part is to state conduct that is or is not permissible in re
   - (iv) permanent or prolonged loss of a bodily function; and
 - (b) requires treatment by or under the supervision of a veterinarian.
 
-(3) A person who commits an offence against this section is liable on conviction on indictment,—
+(3) A person who commits an offence against this section is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 5 years or to a fine not exceeding $100,000 or to both:
 - (b) in the case of a body corporate, to a fine not exceeding $500,000.
@@ -805,6 +812,7 @@ The purpose of this Part is to state conduct that is or is not permissible in re
 <details><summary>Amendment history</summary>
 
 - Section 28: substituted, on 7 July 2010, by [section 5](../2010/93-animal-welfare-amendment-act-2010.md#DLM2747709) of the Animal Welfare Amendment Act 2010 (2010 No 93).
+- Section 28(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -828,7 +836,7 @@ The purpose of this Part is to state conduct that is or is not permissible in re
   - (iv) permanent or prolonged loss of a bodily function; and
 - (b) requires treatment by or under the supervision of a veterinarian.
 
-(3) A person who commits an offence against this section is liable on conviction on indictment,—
+(3) A person who commits an offence against this section is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 3 years or to a fine not exceeding $75,000 or to both:
 - (b) in the case of a body corporate, to a fine not exceeding $350,000.
@@ -836,6 +844,7 @@ The purpose of this Part is to state conduct that is or is not permissible in re
 <details><summary>Amendment history</summary>
 
 - Section 28A: inserted, on 7 July 2010, by [section 5](../2010/93-animal-welfare-amendment-act-2010.md#DLM2747709) of the Animal Welfare Amendment Act 2010 (2010 No 93).
+- Section 28A(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -990,9 +999,15 @@ A person commits an offence who, without reasonable excuse and for the purpose o
 - (a) inspect that trap, or cause a competent person to inspect that trap, within 12 hours after sunrise on each day the trap remains set, beginning on the day immediately after the day on which the trap is set; and
 - (b) remove, or cause to be removed, any live animal found in that trap or attend properly to the care of any such animal or, without delay, kill any such animal.
 
-(2) A person commits an offence and is liable on summary conviction to a fine not exceeding $1,200 who fails, without reasonable excuse, to comply with any provision of subsection (1).
+(2) A person commits an offence and is liable on conviction to a fine not exceeding $1,200 who fails, without reasonable excuse, to comply with any provision of subsection (1).
 
 1960 No 30 s 6; 1993 No 19 s 3(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 36(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Penalties
 
@@ -1000,7 +1015,7 @@ A person commits an offence who, without reasonable excuse and for the purpose o
 
 #### 37 Penalties
 
-A person who commits an offence against [section 29](#DLM50430) or [section 31(1)](#DLM50434) or [section 34](#DLM50442) or [section 35(1)](#DLM50443) or section 35(2) is liable on summary conviction,—
+A person who commits an offence against [section 29](#DLM50430) or [section 31(1)](#DLM50434) or [section 34](#DLM50442) or [section 35(1)](#DLM50443) or section 35(2) is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or to a fine not exceeding $50,000 or to both; and
 - (b) in the case of a body corporate, to a fine not exceeding $250,000.
@@ -1009,6 +1024,7 @@ A person who commits an offence against [section 29](#DLM50430) or [section 31(1
 
 <details><summary>Amendment history</summary>
 
+- Section 37: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 37(a): amended, on 7 July 2010, by [section 6(1)(a)](../2010/93-animal-welfare-amendment-act-2010.md#DLM2747714) of the Animal Welfare Amendment Act 2010 (2010 No 93).
 - Section 37(a): amended, on 7 July 2010, by [section 6(1)(b)](../2010/93-animal-welfare-amendment-act-2010.md#DLM2747714) of the Animal Welfare Amendment Act 2010 (2010 No 93).
 - Section 37(b): amended, on 7 July 2010, by [section 6(2)](../2010/93-animal-welfare-amendment-act-2010.md#DLM2747714) of the Animal Welfare Amendment Act 2010 (2010 No 93).
@@ -1042,10 +1058,16 @@ The provisions of this Part do not limit the other provisions of this Act.
 - (a) is exempted from the requirements of that subsection by a notice published under [section 48(1)](#DLM50459); or
 - (b) is being effected under the authority of a permit, certificate, or other authorisation issued under the Conservation Act 1987 or any Act listed in [Schedule 1](../1987/65-conservation-act-1987.md#DLM107200) of that Act.
 
-(3) A person who commits an offence against subsection (1) is liable on summary conviction,—
+(3) A person who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 6 months or to a fine not exceeding $25,000 or to both; or
 - (b) in the case of a body corporate, to a fine not exceeding $125,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 40(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM50452"></a>
 
@@ -1259,10 +1281,16 @@ Despite anything in the Conservation Act 1987 or in any Act listed in [Schedule 
 
 (1) A person commits an offence who, without reasonable excuse, refuses or fails to comply with any requirement of an inspector or authorised person under [section 53(1)(c)](#DLM50464).
 
-(2) A person who commits an offence against subsection (1) is liable on summary conviction,—
+(2) A person who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $25,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 54(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM50466"></a>
 
@@ -2288,10 +2316,16 @@ The accredited reviewer must, after conducting a review,—
 
 #### 119 Penalties
 
-A person who commits an offence against [section 82(2)](#DLM51203) or [section 83(2)](#DLM51204) or [section 85(7)](#DLM51206) is liable on summary conviction,—
+A person who commits an offence against [section 82(2)](#DLM51203) or [section 83(2)](#DLM51204) or [section 85(7)](#DLM51206) is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 6 months or to a fine not exceeding $25,000 or to both; and
 - (b) in the case of a body corporate, to a fine not exceeding $125,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 119: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM51248"></a>
 
@@ -2500,7 +2534,7 @@ If the person in charge of the land, premises, or place or the vehicle, aircraft
 
 (2) A person commits an offence who, without reasonable excuse, refuses or fails to comply with any requirement of an inspector under subsection (1)(b).
 
-(3) A person who commits an offence against subsection (2) is liable on summary conviction,—
+(3) A person who commits an offence against subsection (2) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $25,000.
@@ -2511,6 +2545,7 @@ If the person in charge of the land, premises, or place or the vehicle, aircraft
 
 - Section 130(1)(a): amended, on 1 October 2012, by [section 195(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2136917) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 130(1)(b): amended, on 1 October 2012, by [section 195(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2136917) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 130(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2952,10 +2987,16 @@ A District Court may, if it thinks fit, on the application of the applicant or t
 
 (1) A person commits an offence who contravenes an enforcement order.
 
-(2) A person who commits an offence against subsection (1) is liable on summary conviction,—
+(2) A person who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 6 months or to a fine not exceeding $25,000 or to both; or
 - (b) in the case of a body corporate, to a fine not exceeding $125,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 152(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM51294"></a>
 
@@ -3031,7 +3072,7 @@ In addition to all other powers conferred by the [District Courts Act 1947](http
 
 (3) If any person, without reasonable excuse, refuses or fails to comply with a request made under subsection (1) or subsection (2) and persists in the refusal or failure after being warned by the inspector of the provisions of this subsection, any inspector who is a constable may arrest that person without warrant.
 
-(4) Every person commits an offence and is liable on summary conviction to a fine not exceeding $900 who, without reasonable excuse,—
+(4) Every person commits an offence and is liable on conviction to a fine not exceeding $900 who, without reasonable excuse,—
 
 - (a) refuses or fails to comply with a request made under subsection (1) or subsection (2); or
 - (b) gives to an inspector, in response to a request made under subsection (1) or subsection (2), particulars that are false in a material respect.
@@ -3041,6 +3082,7 @@ In addition to all other powers conferred by the [District Courts Act 1947](http
 <details><summary>Amendment history</summary>
 
 - Section 157(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 157(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3069,12 +3111,18 @@ In addition to all other powers conferred by the [District Courts Act 1947](http
 
 (1) A person commits an offence who wilfully obstructs or hinders an inspector or auxiliary officer in the exercise of the inspector's or auxiliary officer's powers or in the performance of the inspector's or auxiliary officer's duties under this Act.
 
-(2) A person who commits an offence against subsection (1) is liable on summary conviction,—
+(2) A person who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $5,000 or to both; or
 - (b) in the case of a body corporate, to a fine not exceeding $25,000.
 
 1960 No 30 s 18; 1978 No 63 s 4; 1993 No 19 s 3(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 159(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM51907"></a>
 
@@ -3085,7 +3133,13 @@ In addition to all other powers conferred by the [District Courts Act 1947](http
 - (a) not being an inspector appointed under this Act, describes himself or herself or otherwise holds himself or herself out as being an inspector appointed under this Act; or
 - (b) not being an auxiliary officer appointed under this Act, describes himself or herself or otherwise holds himself or herself out as being an auxiliary officer appointed under this Act.
 
-(2) A person who commits an offence against subsection (1) is liable on summary conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $5,000 or to both.
+(2) A person who commits an offence against subsection (1) is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $5,000 or to both.
+
+<details><summary>Amendment history</summary>
+
+- Section 160(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM51908"></a>
 
@@ -3099,8 +3153,14 @@ In addition to all other powers conferred by the [District Courts Act 1947](http
 
 If a person is alleged to have committed an infringement offence, that person may either—
 
-- (a) be proceeded against summarily for the offence; or
+- (a) be proceeded against by filing a charging document under [section 14](../2011/81-criminal-procedure-act-2011.md#DLM3360057) of the Criminal Procedure Act 2011; or
 - (b) be served with an infringement notice as provided in [section 162](#DLM51911).
+
+<details><summary>Amendment history</summary>
+
+- Section 161(a): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM51911"></a>
 
@@ -3113,7 +3173,7 @@ If a person is alleged to have committed an infringement offence, that person ma
 - (a) by delivering it personally to the person who appears to have committed the infringement offence; or
 - (b) by sending it by post addressed to the person at the person's last known place of residence or business.
 
-(3) For the purposes of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), an infringement notice sent to a person by post under subsection (2)(b) is to be treated as having been served on the person when it was so posted.
+(3) An infringement notice sent to a person by post under subsection (2)(b) is to be treated as having been served on the person when it was so posted.
 
 (4) An infringement notice must be in the prescribed form and must contain the following particulars:
 
@@ -3130,6 +3190,12 @@ If a person is alleged to have committed an infringement offence, that person ma
 - (h) such other particulars as are prescribed.
 
 (5) If an infringement notice has been issued under this section, proceedings in respect of the offence to which the notice relates may be commenced in accordance with [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, and in that case the provisions of that section apply with the necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 162(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM51912"></a>
 
@@ -3193,16 +3259,15 @@ Where any body corporate is convicted of an offence against this Act, every dire
 
 <a id="DLM51917"></a>
 
-#### 167 Time for laying information
+#### 167 Time for filing charging document for offence against section 54 or 130
 
-Despite [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, an information in respect of an offence against this Act or against any regulations made under this Act may be laid,—
+(1) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against [section 54](#DLM50465) or [130](#DLM51262) of this Act ends on the date that is 2 years after the date on which the offence was committed.
 
-- (a) if the offence was committed before the date on which this section comes into force, at any time within 1 year after the time when the matter of the information arose; or
-- (b) if the offence was committed on or after the date on which this section comes into force, at any time within 2 years after the time when the matter of the information arose.
+(2) Nothing in subsection (1) affects the application of [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011 in relation to any offence not mentioned in that subsection.
 
 <details><summary>Amendment history</summary>
 
-- Section 167: substituted, on 15 December 2005, by [section 3](../2005/90-animal-welfare-amendment-act-2005.md#DLM361103) of the Animal Welfare Amendment Act 2005 (2005 No 90).
+- Section 167: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3210,12 +3275,33 @@ Despite [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of th
 
 #### 168 Inspector may conduct proceedings
 
-Notwithstanding [section 37](../1957/87-summary-proceedings-act-1957.md#DLM311635) of the Summary Proceedings Act 1957, if—
+(1) Subsection (2) applies if proceedings have been commenced by—
 
-- (a) an information has been laid by an inspector; or
-- (b) proceedings have been commenced by the filing of a notice under [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of that Act,—
+- (a) the filing of a charging document in the name of an inspector; or
+- (b) the filing of a notice under [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957.
 
-an inspector (not necessarily the inspector who laid the information or filed the notice, as the case may be) may appear and conduct proceedings on the informant's behalf.
+(2) Despite [section 10](../2011/81-criminal-procedure-act-2011.md#DLM3360053) of the Criminal Procedure Act 2011, an inspector (not necessarily the inspector who commenced the proceedings) may appear and conduct the proceedings against the defendant.
+
+<details><summary>Amendment history</summary>
+
+- Section 168: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
+<a id="DLM5348874"></a>
+
+#### 168A Burden of proof of reasonable excuse
+
+In proceedings for an offence against any of [sections 14](#DLM50404), [21](#DLM50413), [22](#DLM50415), [23](#DLM50416), [34](#DLM50442), [35](#DLM50443), [36](#DLM50445), [54](#DLM50465), and [130](#DLM51262),—
+
+- (a) the prosecutor need not assert absence of reasonable excuse in the charging document; and
+- (b) the burden of proving that the defendant had a reasonable excuse lies on the defendant.
+
+<details><summary>Amendment history</summary>
+
+- Section 168A: inserted, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM51920"></a>
 
@@ -3275,7 +3361,7 @@ an inspector (not necessarily the inspector who laid the information or filed th
 
 (1) A person commits an offence who, in contravention of an order made under [section 169(1)](#DLM51920), becomes the owner of, or exercises authority in respect of, an animal or animals of a particular kind or description to which the order relates.
 
-(2) A person who commits an offence against subsection (1) is liable on summary conviction,—
+(2) A person who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 3 years or to a fine not exceeding $75,000 or to both:
 - (b) in the case of a body corporate, to a fine not exceeding $350,000.
@@ -3285,6 +3371,7 @@ an inspector (not necessarily the inspector who laid the information or filed th
 <details><summary>Amendment history</summary>
 
 - Section 169B: inserted, on 7 July 2010, by [section 7](../2010/93-animal-welfare-amendment-act-2010.md#DLM2747715) of the Animal Welfare Amendment Act 2010 (2010 No 93).
+- Section 169B(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -4292,88 +4379,11 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 Section 169 before amendment by this Act (**old section 169**) continues in force as if it had not been amended in respect of any person who, on the commencement of this Act, is subject to a disqualification order made under old section 169(1) or under section 16(1) of the Animals Protection Act 1960.
 
-**Search and Surveillance Act 2012**
-
-2012-04-05
-
-see section 2
-
-<a id="DLM4840100"></a>
-
-#### 1 Title
-
-This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
-
-<a id="DLM4840101"></a>
-
-#### 2 Commencement
-
-(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
-
-(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
-
-(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
-
-(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
-
-<details><summary>Amendment history</summary>
-
-- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
-
-</details>
-
-<a id="DLM4840104"></a>
-
-## Part 1 General provisions
-
-<a id="DLM4840105"></a>
-
-#### 5 Purpose
-
-The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
-
-- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
-- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
-- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
-
-<a id="DLM4840106"></a>
-
-## Part 5 Amendments, repeals, and miscellaneous provisions
-
-<a id="DLM4840107"></a>
-
-### Subpart 4 Regulation-making powers, transitional provisions, and review provision
-
-### Transitional provisions
-
-<a id="DLM4840109"></a>
-
-#### 351 Transitional provision relating to provisions brought into force under section 2
-
-(1) Despite any amendment in Part 5 of this Act,—
-
-- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
-
-(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
-
-(3) In this section,—
-
-**authorising Act** means an Act amended by Part 5
-
-**continuing warrant** means a warrant or other authority issued under an authorising Act—
-
-- (a) before the relevant commencement; or
-- (b) on or after that date on an application made before that date
-
-**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
-
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Animal Welfare Act 1999. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Animal Welfare Act 1999. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -4415,6 +4425,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Search and Surveillance Act 2012 (2012 No 24): [sections 195–198](../2012/24-search-and-surveillance-act-2012.md#DLM2136917)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Animal Welfare Amendment Act 2010](../2010/93-animal-welfare-amendment-act-2010.md#DLM2747700) (2010 No 93)
 
