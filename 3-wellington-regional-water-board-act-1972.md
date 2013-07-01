@@ -9,9 +9,9 @@ assent: "1972-07-29"
 
 # Wellington Regional Water Board Act 1972
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1972/3-wellington-regional-water-board-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1972/3-wellington-regional-water-board-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1972/3-wellington-regional-water-board-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/local/1972/3/en/2005-03-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1972/3-wellington-regional-water-board-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1972/3-wellington-regional-water-board-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1972/3-wellington-regional-water-board-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/local/1972/3/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 March 2005
+**Version as at:** 1 July 2013
 
 **Assent:** 29 July 1972
 
@@ -197,9 +197,15 @@ On a day not later than 31 January 1973, and on some day after every triennial g
 - (b) is absent without leave from 4 consecutive ordinary meetings of the Board; or
 - (c) ceases to be a member of the constituent authority which appointed him.
 
-(2) Every person who does any act as a member of the Board after his office has become vacant under this section, commits an offence and is liable on summary conviction to a fine not exceeding $100.
+(2) Every person who does any act as a member of the Board after his office has become vacant under this section, commits an offence and is liable on conviction to a fine not exceeding $100.
 
 (3) Any vacancy occurring under this section shall be deemed to be an extraordinary vacancy.
+
+<details><summary>Amendment history</summary>
+
+- Section 11(2): amended, on 1 July 2013, by [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM70067"></a>
 
@@ -224,7 +230,7 @@ In the event of an extraordinary vacancy occurring the appropriate constituent a
 - (a) the decision shall not take effect until the expiration of the time for appealing against the decision and, in the event of an appeal against the decision, until the appeal is determined; and
 - (b) the member concerned shall be deemed to have been granted leave of absence until the expiration of that time, and shall not be capable of acting as a member of the Board during the period of that leave of absence.
 
-(6) If any person does any act as a member of the Board while on leave of absence pursuant to subsection (5), he commits an offence and shall be liable on summary conviction to a fine not exceeding $100.
+(6) If any person does any act as a member of the Board while on leave of absence pursuant to subsection (5), he commits an offence and shall be liable on conviction to a fine not exceeding $100.
 
 <details><summary>Amendment history</summary>
 
@@ -232,6 +238,7 @@ In the event of an extraordinary vacancy occurring the appropriate constituent a
 - Section 13(3): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 13(4): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 13(5): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 13(6): amended, on 1 July 2013, by [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -511,7 +518,7 @@ provided that it shall not be lawful so to place any such pipe, other than an un
 - (c) if within 1 month after the notice is given the occupier or owner serves on the Board a written objection to the proposed work the Board shall appoint a day for hearing the objection, and shall give notice of the same to the objector:
 - (d) the Board shall hold a meeting on the day so appointed, and may, after hearing any person making any objection, if present, determine to abandon the work proposed or to proceed therewith, with or without such alterations as the Board thinks fit.
 
-(2) Any person who is aggrieved by any determination of the Board under paragraph (d) of subsection (1) to proceed with the work proposed (with or without alterations) may appeal to a District  Court against that determination within 14 days after the date thereof. Pending the decision of the court on the appeal, the Board shall not proceed with the work.
+(2) Any person who is aggrieved by any determination of the Board under paragraph (d) of subsection (1) to proceed with the work proposed (with or without alterations) may appeal to a District Court against that determination within 14 days after the date thereof. Pending the decision of the court on the appeal, the Board shall not proceed with the work.
 
 (3) On the hearing of the appeal, the court, whose decision shall be final, may confirm or amend or set aside the determination of the Board.
 
@@ -543,13 +550,19 @@ The Board may contract, for any period not exceeding 21 years at one time, with 
 
 #### 33 Drawing off water from streams supplying waterworks
 
-Every person who, without lawful authority, does any act whether previously authorised in that behalf or not, whereby the waters of any river or stream, being a part of any waterworks under this Part, are drawn off or diminished in quantity, and does not immediately on receiving notice in writing in that behalf from the Board restore the river or stream to the state in which it was in all respects before that act, commits an offence and is liable on summary conviction to a fine not exceeding $200 for every day during which the offence has continued; and the Board may, if it thinks fit, itself restore the river or stream to the said former state, and may recover from that person all the expenses incurred by so doing.
+Every person who, without lawful authority, does any act whether previously authorised in that behalf or not, whereby the waters of any river or stream, being a part of any waterworks under this Part, are drawn off or diminished in quantity, and does not immediately on receiving notice in writing in that behalf from the Board restore the river or stream to the state in which it was in all respects before that act, commits an offence and is liable on conviction to a fine not exceeding $200 for every day during which the offence has continued; and the Board may, if it thinks fit, itself restore the river or stream to the said former state, and may recover from that person all the expenses incurred by so doing.
+
+<details><summary>Amendment history</summary>
+
+- Section 33: amended, on 1 July 2013, by [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM70405"></a>
 
 #### 34 Offences with respect to waterworks
 
-(1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $200 who does any of the following things:
+(1) Every person commits an offence and is liable on conviction to a fine not exceeding $200 who does any of the following things:
 
 - (a) negligently injures or destroys any part of the waterworks; or
 - (b) unlawfully draws off or diverts any water belonging to the waterworks; or
@@ -562,15 +575,27 @@ Every person who, without lawful authority, does any act whether previously auth
 
 (2) Every person who commits an offence against this section may, in addition to any penalty for the offence, be ordered to pay the cost incurred by the Board in repairing the injury done to any part of the waterworks by any such act.
 
+<details><summary>Amendment history</summary>
+
+- Section 34(1): amended, on 1 July 2013, by [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM70406"></a>
 
 #### 35 Pollution of waterworks
 
 (1) Every person commits an offence who throws or pours any pollutant, or suffers or allows any pollutant to fall or flow, into any water or watershed, being a part of or taken or used for supplying water to any waterworks, or who suffers or permits any livestock of which he is the owner or of which he has control to trespass on to any waterworks.
 
-(2) Every person who commits an offence against this section is liable on summary conviction to a fine not exceeding $200, and to a further fine not exceeding $20 for every day during which the offence has continued after he has received notice in writing from the Secretary to discontinue the same.
+(2) Every person who commits an offence against this section is liable on conviction to a fine not exceeding $200, and to a further fine not exceeding $20 for every day during which the offence has continued after he has received notice in writing from the Secretary to discontinue the same.
 
 (3) In this section, **pollutant** means anything which contaminates water so as to change its physical or chemical condition in such a manner as to make it unclean, noxious, or impure, or as to be detrimental to the health, safety, or welfare of persons using the water, or as to render the water undrinkable.
+
+<details><summary>Amendment history</summary>
+
+- Section 35(2): amended, on 1 July 2013, by [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM70408"></a>
 
@@ -802,13 +827,19 @@ Subject to this Part, the provisions of sections 153, 155 to 160, and 162 of the
 
 #### 57 Offences in respect of water collection and forestry areas
 
-Every person commits an offence and is liable on summary conviction to a fine not exceeding $200 who, within any water collection or forestry area vested in or under the control of the Board, except pursuant to a licence or permit granted under this Part or to other lawful authority,—
+Every person commits an offence and is liable on conviction to a fine not exceeding $200 who, within any water collection or forestry area vested in or under the control of the Board, except pursuant to a licence or permit granted under this Part or to other lawful authority,—
 
 - (a) hunts, shoots, kills, destroys, lays poison, or sets traps for the purpose of killing or capturing any animal or bird; or
 - (b) liberates any animal or bird; or
 - (c) occupies or clears or breaks up any land for any purpose; or
 - (d) causes any pollution; or
 - (e) lights any fire.
+
+<details><summary>Amendment history</summary>
+
+- Section 57: amended, on 1 July 2013, by [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM70433"></a>
 
@@ -940,7 +971,7 @@ The provisions of section 25 of the Water and Soil Conservation Act 1967 shall a
 
 #### 64 Breach of bylaws
 
-(1) Every person who acts in contravention of or fails to comply with any provision of any bylaw made under this Part commits an offence and shall be liable on summary conviction—
+(1) Every person who acts in contravention of or fails to comply with any provision of any bylaw made under this Part commits an offence and shall be liable on conviction—
 
 - (a) if the bylaw was made under paragraph (l) or paragraph (n) of subsection (1) of [section 61](#DLM70441), to a fine not exceeding $2,000 and, if the offence is a continuing one, to a further fine not exceeding $100 for every day or part of a day during which the offence has continued:
 - (b) in any other case, to a fine not exceeding $100 and, if the offence is a continuing one, to a further fine not exceeding $10 for every day or part of a day during which the offence has continued.
@@ -951,6 +982,7 @@ The provisions of section 25 of the Water and Soil Conservation Act 1967 shall a
 
 <details><summary>Amendment history</summary>
 
+- Section 64(1): amended, on 1 July 2013, by [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 64(3): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
@@ -1503,7 +1535,13 @@ As soon as practicable after the end of every financial year, the Treasurer shal
 
 (2) The financial records referred to in [section 81](#DLM70480) shall at all reasonable times during office hours be open to inspection by any member of the Board or by any member of any constituent authority or other person appointed by it in that behalf, and any such person may make copies of or take extracts from such financial records.
 
-(3) Every person commits an offence and is liable on summary conviction to a fine not exceeding $20 who, having the custody of the financial records, fails or refuses or neglects to permit any person permitted under the provisions of subsection (2) to inspect or to make copies of or take extracts from such financial records.
+(3) Every person commits an offence and is liable on conviction to a fine not exceeding $20 who, having the custody of the financial records, fails or refuses or neglects to permit any person permitted under the provisions of subsection (2) to inspect or to make copies of or take extracts from such financial records.
+
+<details><summary>Amendment history</summary>
+
+- Section 101(3): amended, on 1 July 2013, by [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM70910"></a>
 
@@ -1620,11 +1658,12 @@ In their application to the Board, the provisions of the Local Authorities (Empl
 
 (3) The publication in the *Gazette* of any bylaw purporting to be made under this section shall be sufficient evidence that it has been duly made and approved under this section, in the absence of proof to the contrary.
 
-(4) Every person who commits a breach of any bylaw made under this section shall be liable on summary conviction to a fine not exceeding $200.
+(4) Every person who commits a breach of any bylaw made under this section shall be liable on conviction to a fine not exceeding $200.
 
 <details><summary>Amendment history</summary>
 
 - Section 110(2): amended, on 1 April 1988, by [section 8](../../public/1988/42-ministry-of-works-and-development-abolition-act-1988.md#DLM131615) of the Ministry of Works and Development Abolition Act 1988 (1988 No 42).
+- Section 110(4): amended, on 1 July 2013, by [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1644,11 +1683,15 @@ The Reserves and Domains Act 1953, and any other enactment relating to public re
 
 <a id="DLM70927"></a>
 
-#### 113 Recovery of fines
+#### 113 Time for filing charging document
 
-All fines imposed by this Act or by any bylaw made by the Board under the authority of this Act or any other Act may be recovered in a summary manner under the [Summary Proceedings Act 1957](../../public/1957/87-summary-proceedings-act-1957.md#DLM310742):
+Despite anything to the contrary in [section 25](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this Act or any bylaw made under it ends on the date that is 12 months after the date on which the offence was committed.
 
-provided that any information in respect of an offence against this Act or under such bylaw may be laid at any time within 12 months after the time when the matter of the information arose.
+<details><summary>Amendment history</summary>
+
+- Section 113: replaced, on 1 July 2013, by [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM70928"></a>
 
@@ -1797,31 +1840,31 @@ All that area in the Wellington Land District bounded by a line commencing at a 
 
 <a id="DLM3099216"></a>
 
-#### Soil Conservation and Rivers Control Act 1941
+###### Soil Conservation and Rivers Control Act 1941
 
 [Sections 2](../../public/1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230370), [11](../../public/1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230674), [30](../../public/1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM231010), [34 to 39](../../public/1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM231078), [108A](../../public/1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM232155), [122(3)](../../public/1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM232405), [125 to 131](../../public/1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM232410), [132(3)](../../public/1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM232440), [133](../../public/1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM232442), [134](../../public/1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM232446), [135(e), (f)](../../public/1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM232447), [136 to 138](../../public/1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM232448), [143](../../public/1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM232462), [144](../../public/1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM232466), [145A](../../public/1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM232473), [146 to 152](../../public/1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM232481), [152A](../../public/1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM232826), [153 to 160](../../public/1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM232832), [165A](../../public/1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM232871), [168](../../public/1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM232877).
 
 <a id="DLM3099217"></a>
 
-#### Soil Conservation and Rivers Control Amendment Act 1946
+###### Soil Conservation and Rivers Control Amendment Act 1946
 
 [Sections 4(4)](../../public/1946/29-soil-conservation-and-rivers-control-amendment-act-1946.md#DLM240829), [7](../../public/1946/29-soil-conservation-and-rivers-control-amendment-act-1946.md#DLM240834).
 
 <a id="DLM3099218"></a>
 
-#### Soil Conservation and Rivers Control Amendment Act 1948
+###### Soil Conservation and Rivers Control Amendment Act 1948
 
 [Sections 11](../../public/1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM248887), [12](../../public/1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM249206).
 
 <a id="DLM3099219"></a>
 
-#### Soil Conservation and Rivers Control Amendment Act 1959
+###### Soil Conservation and Rivers Control Amendment Act 1959
 
 [Part 2](../../public/1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323097).
 
 <a id="DLM3099220"></a>
 
-#### Statutes Amendment Act 1945
+###### Statutes Amendment Act 1945
 
 [Section 80](../../public/1945/40-statutes-amendment-act-1945.md#DLM239197).
 
@@ -1917,7 +1960,7 @@ All that area in the Wellington Land District bounded by a line commencing at a 
 
 ### 1 General
 
-This is a reprint of the Wellington Regional Water Board Act 1972. The reprint incorporates all the amendments to the Act as at 25 March 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Wellington Regional Water Board Act 1972. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1929,7 +1972,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1957,6 +2000,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Wellington Regional Council (Water Board Functions) Act 2005 (2005 No 1 (L)): [section 6](../2005/1-wellington-regional-council-water-board-functions-act-2005.md#DLM88821)
 
