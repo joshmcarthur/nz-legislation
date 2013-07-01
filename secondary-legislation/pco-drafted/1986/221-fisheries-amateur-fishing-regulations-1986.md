@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (Amateur Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/221/en/2011-05-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/221/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 May 2011
+**Version as at:** 1 July 2013
 
 Paul Reeves, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry of Fisheries.
+These regulations are administered by the Ministry for Primary Industries.
 
 Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -1070,9 +1070,9 @@ Nothing in these regulations applies to the use by a person of a landing net to 
 
 #### 29 Offences and penalties
 
-(1) A person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 if the person contravenes, or fails to comply with, any of [regulations 6](#DLM113517), [6A(2)](#DLM113527), [7 to 15](#DLM113530), [15A](#DLM2117201), [15B(2)(a)](#DLM2117202), 15B(3)(a), [16](#DLM113545), [17(1), (2), (3), (4), or (5A)](#DLM113548), [18](#DLM113551), [19(2), (4), or (5)](#DLM113553), [19B(3)](#DLM2414009), [20](#DLM113573), [21](#DLM113575), [22(2)](#DLM113578), [23](#DLM113580), [24](#DLM113581), [25(1), (1B), (2), or (3)](#DLM113582), [25B](#DLM113598), [25BA](#DLM2414016), [25C](#DLM113802), [26](#DLM113805), [26A](#DLM3292407), [26B](#DLM3292408), or [27A(7)](#DLM113813).
+(1) A person commits an offence and is liable on conviction to a fine not exceeding $10,000 if the person contravenes, or fails to comply with, any of [regulations 6](#DLM113517), [6A(2)](#DLM113527), [7 to 15](#DLM113530), [15A](#DLM2117201), [15B(2)(a)](#DLM2117202), 15B(3)(a), [16](#DLM113545), [17(1), (2), (3), (4), or (5A)](#DLM113548), [18](#DLM113551), [19(2), (4), or (5)](#DLM113553), [19B(3)](#DLM2414009), [20](#DLM113573), [21](#DLM113575), [22(2)](#DLM113578), [23](#DLM113580), [24](#DLM113581), [25(1), (1B), (2), or (3)](#DLM113582), [25B](#DLM113598), [25BA](#DLM2414016), [25C](#DLM113802), [26](#DLM113805), [26A](#DLM3292407), [26B](#DLM3292408), or [27A(7)](#DLM113813).
 
-(2) A person commits a serious non-commercial offence and is liable on summary conviction to a fine not exceeding $20,000 if the person contravenes, or fails to comply with, any of regulations [6A(3)](#DLM113527), [15B(2)(b)](#DLM2117202), 15B(3)(b), [17(5B)](#DLM113548), [19(3)](#DLM113553), [19B(4)](#DLM2414009), [22(3)](#DLM113578), [25(1C)](#DLM113582),  or [28](#DLM113815).
+(2) A person commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000 if the person contravenes, or fails to comply with, any of regulations [6A(3)](#DLM113527), [15B(2)(b)](#DLM2117202), 15B(3)(b), [17(5B)](#DLM113548), [19(3)](#DLM113553), [19B(4)](#DLM2414009), [22(3)](#DLM113578), [25(1C)](#DLM113582),  or [28](#DLM113815).
 
 (3) In the case of any person charged with being unlawfully in possession of more than the maximum number of any species of finfish, shellfish, or aquatic life to which the person is entitled, it is a defence if that person satisfies the court that the number of finfish, shellfish, or aquatic life in excess of the maximum was not taken in breach of these regulations.
 
@@ -1083,6 +1083,7 @@ Nothing in these regulations applies to the use by a person of a landing net to 
 <details><summary>Amendment history</summary>
 
 - Regulation 29: substituted, on 1 October 2001, by [regulation 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/254-fisheries-amateur-fishing-amendment-regulations-no-2-2001.md) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2001 (SR 2001/254).
+- Regulation 29(1): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Regulation 29(1): amended, on 1 October 2010, by [regulation 6(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/294-fisheries-amateur-fishing-amendment-regulations-2010.md) of the Fisheries (Amateur Fishing) Amendment Regulations 2010 (SR 2010/294).
 - Regulation 29(1): amended, on 1 October 2010, by [regulation 6(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/294-fisheries-amateur-fishing-amendment-regulations-2010.md) of the Fisheries (Amateur Fishing) Amendment Regulations 2010 (SR 2010/294).
 - Regulation 29(1): amended, on 1 October 2009, by [regulation 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/239-fisheries-amateur-fishing-amendment-regulations-no-2-2009.md) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2009 (SR 2009/239).
@@ -1092,6 +1093,7 @@ Nothing in these regulations applies to the use by a person of a landing net to 
 - Regulation 29(1): amended, on 1 June 2009, by [regulation 9(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/93-fisheries-amateur-fishing-amendment-regulations-2009.md) of the Fisheries (Amateur Fishing) Amendment Regulations 2009 (SR 2009/93).
 - Regulation 29(1): amended, on 1 March 2006, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/341-fisheries-amateur-fishing-amendment-regulations-no-2-2005.md) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2005 (SR 2005/341).
 - Regulation 29(1): amended, on 11 July 2002, by [regulation 3(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/161-fisheries-amateur-fishing-amendment-regulations-2002.md) of the Fisheries (Amateur Fishing) Amendment Regulations 2002 (SR 2002/161).
+- Regulation 29(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Regulation 29(2): amended, on 1 October 2009, by [regulation 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/239-fisheries-amateur-fishing-amendment-regulations-no-2-2009.md) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2009 (SR 2009/239).
 - Regulation 29(2): amended, on 1 June 2009, by [regulation 9(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/93-fisheries-amateur-fishing-amendment-regulations-2009.md) of the Fisheries (Amateur Fishing) Amendment Regulations 2009 (SR 2009/93).
 - Regulation 29(2): amended, on 1 June 2009, by [regulation 9(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/93-fisheries-amateur-fishing-amendment-regulations-2009.md) of the Fisheries (Amateur Fishing) Amendment Regulations 2009 (SR 2009/93).
@@ -1180,7 +1182,7 @@ Signature:
 
 Date signed:
 
-Authorisation valid from \[*date*\], \[*time*\].
+Authorisation valid from \[*date*\], \[*time*\]
 
 |  |
 | --- |
@@ -1203,7 +1205,7 @@ Date of notification in *Gazette*: 4 September 1986.
 
 ### 1 General
 
-This is a reprint of the Fisheries (Amateur Fishing) Regulations 1986. The reprint incorporates all the amendments to the regulations as at 12 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (Amateur Fishing) Regulations 1986. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1243,6 +1245,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Fisheries Regulations Revocation Order 2011 (SR 2011/96): [clause 3](../2011/96-fisheries-regulations-revocation-order-2011.md#DLM3643203)
 
