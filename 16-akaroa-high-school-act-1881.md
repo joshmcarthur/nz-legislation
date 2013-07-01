@@ -9,11 +9,17 @@ assent: "1881-09-19"
 
 # Akaroa High School Act 1881
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1881/16-akaroa-high-school-act-1881.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1881/16-akaroa-high-school-act-1881.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1881/16-akaroa-high-school-act-1881.md) · [Official version](https://www.legislation.govt.nz/act/local/1881/16/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1881/16-akaroa-high-school-act-1881.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1881/16-akaroa-high-school-act-1881.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1881/16-akaroa-high-school-act-1881.md) · [Official version](https://www.legislation.govt.nz/act/local/1881/16/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2013
 
 **Assent:** 19 September 1881
 
-An Act to provide for the Establishment and Management of the Akaroa High School.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+An Act to provide for the establishment and management of the Akaroa High School.
 
 <a id="DLM15389"></a>
 
@@ -21,43 +27,47 @@ An Act to provide for the Establishment and Management of the Akaroa High School
 
 <details><summary>Amendment history</summary>
 
-- The Preamble was repealed, as from 19 November 1907, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
+- The Preamble was repealed, as from 19 November 1907, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
 
 </details>
-
-BE IT THEREFORE ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
 
 <a id="DLM15393"></a>
 
 #### 1 Short Title
 
-The Short Title of this Act is The Akaroa High School Act 1881.
+The Short Title of this Act is the Akaroa High School Act 1881.
 
 <a id="DLM15394"></a>
 
 #### 2 Board of Governors of Akaroa High School made a corporate body
 
-The Board of Governors, to be composed and appointed as hereinafter provided, shall be and is hereby constituted a body corporate by the name of the Akaroa High School Board (hereinafter called **the said Board**), by which name such body corporate shall have a perpetual succession and a common seal, and may hold lands, and may sue and be sued, and may do and suffer all such things as corporate bodies may do and suffer.
+The Board of Governors, to be composed and appointed as hereinafter provided, shall be and is hereby constituted a body corporate by the name of the Akaroa High School Board (hereinafter called the **said Board**), by which name such body corporate shall have a perpetual succession and a common seal, and may hold lands, and may sue and be sued, and may do and suffer all such things as corporate bodies may do and suffer.
 
 <a id="DLM15396"></a>
 
 #### 3 How members of Board appointed
 
-The said Board shall consist of seven persons, of whom one shall be the Mayor for the time being of the Borough of Akaroa by virtue of his office, two shall be elected by the County Council of Akaroa, two shall be elected by the Board of Governors of Canterbury College, and two shall be elected by the Board of Education for North Canterbury; and the first elections, and all subsequent elections, by such bodies, whether annual or to fill a vacancy, shall be held on such days, and conducted in such manner in all respects, as they shall respectively from time to time by resolution direct:
+The said Board shall consist of 7 persons, of whom 1 shall be the Mayor for the time being of the Borough of Akaroa by virtue of his office, 2 shall be elected by the County Council of Akaroa, 2 shall be elected by the Board of Governors of Canterbury College, and 2 shall be elected by the Board of Education for North Canterbury; and the first elections, and all subsequent elections, by such bodies, whether annual or to fill a vacancy, shall be held on such days, and conducted in such manner in all respects, as they shall respectively from time to time by resolution direct:
 
-Provided that the first election by each of such bodies shall take place within three months after the passing of this Act, and all subsequent elections within one month after the vacancy in respect of which such election is necessary has been notified, as hereinafter mentioned, to the body entitled to elect.
+provided that the first election by each of such bodies shall take place within 3 months after the passing of this Act, and all subsequent elections within 1 month after the vacancy in respect of which such election is necessary has been notified, as hereinafter mentioned, to the body entitled to elect.
 
 <a id="DLM15397"></a>
 
 #### 4 Rotation of retiring members
 
-On the thirty-first day of March, one thousand eight hundred and eighty-three, and on the same day and month in every year there-after, one of the members elected by each of such bodies shall retire, and a person shall be elected in his place; the members to retire on the thirty-first day of March, one thousand eight hundred and eighty-three, being previously determined by ballot of the said Board, and, in every subsequent year, the one of each such two members shall retire who has served longest on the Board without re-election; but a retiring member may be re-elected.
+On 31 March 1883, and on the same day and month in every year there-after, one of the members elected by each of such bodies shall retire, and a person shall be elected in his place; the members to retire on 31 March 1883, being previously determined by ballot of the said Board, and, in every subsequent year, the one of each such 2 members shall retire who has served longest on the Board without re-election; but a retiring member may be re-elected.
 
 <a id="DLM15398"></a>
 
 #### 5 Cases in which members cease to be such
 
-If any member of the said Board shall cease to reside within the Provincial District of Canterbury for a period of six months, or shall by writing under his hand resign his office, or become bankrupt, or be convicted of any indictable offence, he shall immediately there-upon cease to be a member of such Board.
+If any member of the said Board shall cease to reside within the Provincial District of Canterbury for a period of 6 months, or shall by writing under his hand resign his office, or become bankrupt, or be convicted of any offence punishable by 2 or more years' imprisonment, he shall immediately there-upon cease to be a member of such Board.
+
+<details><summary>Amendment history</summary>
+
+- Section 5: amended, on 1 July 2013, by [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM15399"></a>
 
@@ -81,11 +91,11 @@ In the event of the refusal or neglect of any body to elect a member of the said
 
 #### 9 Date of first meeting and election of Chairman
 
-The Board shall hold its first meeting on a day and at a place to be appointed by the Governor for the election of one of its members as a Chairman, and the Chairman then elected shall hold office until the said thirty-first day of March, one thousand eight hundred and eighty-three.
+The Board shall hold its first meeting on a day and at a place to be appointed by the Governor for the election of one of its members as a Chairman, and the Chairman then elected shall hold office until the said 31 March 1883e.
 
 The Board shall hold an annual meeting for the like purpose in the month of April in each subsequent year.
 
-At every such meeting the Board, by a majority of the members present, shall elect one of its number to be Chairman, who shall hold office for a term of one year only, but he shall be eligible for re-election.
+At every such meeting the Board, by a majority of the members present, shall elect one of its number to be Chairman, who shall hold office for a term of 1 year only, but he shall be eligible for re-election.
 
 In the event of there being an equality of votes, the election of Chairman shall be decided by lot at such meeting.
 
@@ -139,13 +149,13 @@ All things required by this Act to be done by the said Board shall be done in ac
 
 <a id="DLM15511"></a>
 
-#### 18 Reserves vested in Board to be under The High Schools Reserves Act 1880.
+#### 18 Reserves vested in Board to be under the High Schools Reserves Act 1880.
 
 The reserves to be vested in the Board in pursuance of the provisions hereinafter contained, and all other real and personal estate which may be purchased by the Board or granted as a site or sites for a high school, or devised, bequeathed, or given to the said Board for the benefit of the Akaroa High School without any trusts or powers of a different nature being expressed in the instrument so devising, bequeathing, or giving the same to the said Board, shall be held and dealt with by the said Board under and subject to the provisions of the [Education Lands Act 1949](../../public/1949/24-education-lands-act-1949.md#DLM257454), the Akaroa High School being hereby declared to be a high school under that Act.
 
 <details><summary>Amendment history</summary>
 
-- A reference to the Education Reserves Act 1908 was substituted for a reference to the High Schools Reserves Act 1880 pursuant to section 1(2) Education Reserves Act 1908 (1908 No 53). That Act was in turn repealed, as from 6 October 1928, by section 41 Education Reserves Act 1928 (1928 No 33). That Act was in turn repealed, as from 1 January 1950, by section [21(1)](../../public/1949/24-education-lands-act-1949.md#DLM258285) Education Lands Act 1949 (1949 No 24).
+- A reference to the Education Reserves Act 1908 was substituted for a reference to the High Schools Reserves Act 1880 pursuant to section 1(2) Education Reserves Act 1908 (1908 No 53). That Act was in turn repealed, as from 6 October 1928, by section 41 Education Reserves Act 1928 (1928 No 33). That Act was in turn repealed, as from 1 January 1950, by [section 21(1)](../../public/1949/24-education-lands-act-1949.md#DLM258285) Education Lands Act 1949 (1949 No 24).
 
 </details>
 
@@ -155,7 +165,7 @@ The reserves to be vested in the Board in pursuance of the provisions hereinafte
 
 The rents, profits, and annual income of all real and personal estate which may be vested in the said Board, together with all funds which may from time to time be derived from fees or payments made in respect of scholars or students attending the said high school, shall be applied by them for the maintenance of the said high school at Akaroa, and the payment of all salaries and expenses connected therewith, and for prizes, exhibitions, and scholarships for the students therein:
 
-Provided that the said Board shall have power to set apart, if it shall see fit, out of the said rents, profits, and annual income, such part as it shall consider advisable, either as addition to the capital fund, which shall then be invested in manner as hereinafter mentioned and dealt with as part of such capital fund, or as a reserve fund to meet extraordinary expenses, which shall be invested and dealt with in such manner as the said Board shall direct.
+provided that the said Board shall have power to set apart, if it shall see fit, out of the said rents, profits, and annual income, such part as it shall consider advisable, either as addition to the capital fund, which shall then be invested in manner as hereinafter mentioned and dealt with as part of such capital fund, or as a reserve fund to meet extraordinary expenses, which shall be invested and dealt with in such manner as the said Board shall direct.
 
 <a id="DLM15514"></a>
 
@@ -169,7 +179,7 @@ With respect to any moneys bequeathed or given to the said Board for the said hi
 
 <details><summary>Amendment history</summary>
 
-- Section 21 was repealed, as from 19 November 1907, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
+- Section 21 was repealed, as from 19 November 1907, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
 
 </details>
 
@@ -180,3 +190,19 @@ With respect to any moneys bequeathed or given to the said Board for the said hi
 #### 22 High school to be subject to inspection
 
 The Akaroa High School shall be subject to inspection by an Inspector appointed by the Minister of Education.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Akaroa High School Act 1881. The eprint incorporates all the amendments to the Act as at 1 July 2013. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
