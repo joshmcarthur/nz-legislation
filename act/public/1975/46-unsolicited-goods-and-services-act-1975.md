@@ -9,9 +9,9 @@ assent: "1975-09-19"
 
 # Unsolicited Goods and Services Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/46-unsolicited-goods-and-services-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/46-unsolicited-goods-and-services-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/46-unsolicited-goods-and-services-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/46/en/1987-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/46-unsolicited-goods-and-services-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/46-unsolicited-goods-and-services-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/46-unsolicited-goods-and-services-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/46/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 1987
+**Version as at:** 1 July 2013
 
 **Assent:** 19 September 1975
 
@@ -98,12 +98,18 @@ Unsolicited Goods and Services Act 1971 s 2(1) (UK)
 - (b) places or causes to be placed the name of any person on a list of defaulters or debtors or threatens to do so; or
 - (c) invokes or causes to be invoked any other collection procedures or threatens to do so.
 
-(2) Every person who commits an offence against this section is liable on summary conviction—
+(2) Every person who commits an offence against this section is liable on conviction—
 
 - (a) in the case of an individual, to a fine not exceeding $750; or
 - (b) in the case of a body corporate, to a fine not exceeding $1,500.
 
 Unsolicited Goods and Services Act 1971 s 2(2) (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 5(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM434458"></a>
 
@@ -122,9 +128,15 @@ Unordered Goods and Services Act 1972 s 6 (SA)
 
 (1) No person shall make a request in the name of another person that goods be sent to that other person where, if those goods were sent to that other person, those goods would be unsolicited goods unless the first-mentioned person has the express or implied authority of that other person to make that request.
 
-(2) Every person who acts in contravention of subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $300.
+(2) Every person who acts in contravention of subsection (1) commits an offence and is liable on conviction to a fine not exceeding $300.
 
 Unordered Goods and Services Act 1972 s 11 (SA)
+
+<details><summary>Amendment history</summary>
+
+- Section 7(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM434460"></a>
 
@@ -180,10 +192,16 @@ Unsolicited Goods and Services Act 1971 s 3 (UK)
 
 #### 11 General penalty
 
-Every person who commits an offence against this Act for which no penalty is provided elsewhere than in this section is liable on summary conviction—
+Every person who commits an offence against this Act for which no penalty is provided elsewhere than in this section is liable on conviction—
 
 - (a) in the case of an individual, to a fine not exceeding $500; or
 - (b) in the case of a body corporate, to a fine not exceeding $1,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 11: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM434465"></a>
 
@@ -218,7 +236,7 @@ Unordered Goods and Services Act 1972 s 14 (SA)
 
 ### 1 General
 
-This is a reprint of the Unsolicited Goods and Services Act 1975. The reprint incorporates all the amendments to the Act as at 1 March 1987, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Unsolicited Goods and Services Act 1975. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -258,5 +276,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Fair Trading Act 1986 (1986 No 121): [section 49(2)](../1986/121-fair-trading-act-1986.md#DLM97350)
