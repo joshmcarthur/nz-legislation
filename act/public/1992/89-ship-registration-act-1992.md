@@ -9,9 +9,9 @@ assent: "1992-10-01"
 
 # Ship Registration Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/89-ship-registration-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/89-ship-registration-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/89-ship-registration-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/89/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/89-ship-registration-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/89-ship-registration-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/89-ship-registration-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/89/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2010
+**Version as at:** 1 July 2013
 
 **Assent:** 1 October 1992
 
@@ -314,9 +314,15 @@ the Director may, by written notice to the owner, exempt the ship during the ter
 - (b) sent to any such person by post at the address notified or last notified to the Registrar under subsection (4); or
 - (c) left for any such person at that address.
 
-(7) Every person commits an offence and is liable to a fine not exceeding $2,000 who fails to comply with subsection (2) or subsection (4).
+(7) Every person commits an offence and is liable on conviction to a fine not exceeding $2,000 who fails to comply with subsection (2) or subsection (4).
 
 Merchant Shipping Act 1988 s 5 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 7(7): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM275946"></a>
 
@@ -392,7 +398,7 @@ a ship to which subsection (1) applies shall be dealt with in the same manner in
 
 (2) A Customs officer shall not grant a certificate of clearance in respect of a ship that is about to depart from a New Zealand port to a place outside New Zealand in contravention of subsection (1).
 
-(3) The master or owner of any ship commits an offence who causes or permits or fails to take reasonable steps to prevent a contravention of subsection (1), and is liable,—
+(3) The master or owner of any ship commits an offence who causes or permits or fails to take reasonable steps to prevent a contravention of subsection (1), and is liable on conviction,—
 
 - (a) in the case of a natural person, to a fine not exceeding $5,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $10,000.
@@ -402,6 +408,7 @@ Shipping Registration Act 1981 s 68 (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 11(2): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 11(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -435,9 +442,15 @@ Shipping Registration Act 1981 s 68 (Aust)
 
 (4) For the purpose of determining whether a ship may properly be registered, the Registrar may require the applicant to furnish such supplementary information and evidence relating to the ship and its ownership as the Registrar thinks necessary.
 
-(5) Every person commits an offence and is liable to a fine not exceeding $2,000 who makes any statement in an application for registration of a ship knowing that the statement is false in any material particular.
+(5) Every person commits an offence and is liable on conviction to a fine not exceeding $2,000 who makes any statement in an application for registration of a ship knowing that the statement is false in any material particular.
 
 1952 No 49 s 387; Shipping Registration Act 1981 s 15 (Aust)
+
+<details><summary>Amendment history</summary>
+
+- Section 12(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM275955"></a>
 
@@ -485,7 +498,7 @@ Shipping Registration Act 1981 s 68 (Aust)
 
 (3) Every person who constructs in New Zealand a ship that is required to be registered in Part A of the Register or any part of such a ship shall, within 21 days after the date on which the construction of the ship has been completed, deliver to the person for whom it has been constructed or any agent of that person a certificate specifying the particulars required by subsection (1)(a).
 
-(4) Every person commits an offence and is liable to a fine not exceeding $2,000 who constructs in New Zealand a ship that is required to be registered in Part A of the Register or any part of such a ship, and—
+(4) Every person commits an offence and is liable on conviction to a fine not exceeding $2,000 who constructs in New Zealand a ship that is required to be registered in Part A of the Register or any part of such a ship, and—
 
 - (a) fails to comply with the requirements of subsection (3); or
 - (b) makes any false statement in a certificate required by subsection (3) knowing that the statement is false in any material particular.
@@ -495,6 +508,7 @@ Shipping Registration Act 1981 s 68 (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 14(1)(b): amended, on 9 June 1999, by [section 3](../1999/67-ship-registration-amendment-act-no-2-1999.md#DLM30533) of the Ship Registration Amendment Act 1999 (1999 No 67).
+- Section 14(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -568,13 +582,20 @@ Shipping Registration Act 1981 s 68 (Aust)
 - (a) the Registrar shall cause the change to be entered in the Register and endorsed on the ship's certificate of registry; and
 - (b) the owner of the ship shall alter the ship's markings so that it is marked with its new name or port of registry, as the case may be, as if it were being marked for registration under this Act.
 
-(7) Every person commits an offence and is liable to a fine not exceeding $2,000 who fails to comply with subsection (6)(b).
+(7) Every person commits an offence and is liable on conviction to a fine not exceeding $2,000 who fails to comply with subsection (6)(b).
 
-(8) Every person commits an offence and is liable to a fine not exceeding $2,000 who describes a registered ship by any name other than the name by which the ship is for the time being registered, if the name is likely to mislead or deceive any person who has official business in relation to the ship under the provisions of this Act or any other enactment.
+(8) Every person commits an offence and is liable on conviction to a fine not exceeding $2,000 who describes a registered ship by any name other than the name by which the ship is for the time being registered, if the name is likely to mislead or deceive any person who has official business in relation to the ship under the provisions of this Act or any other enactment.
 
 (9) Nothing in subsection (1) applies in relation to the name under which any ship is deemed by [section 90](#DLM276677) to be registered.
 
 1952 No 49 ss 434, 435, 436; Shipping Registration Act 1981 ss 27(3), 28 (Aust)
+
+<details><summary>Amendment history</summary>
+
+- Section 16(7): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 16(8): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM275964"></a>
 
@@ -641,7 +662,7 @@ Shipping Registration Act 1981 s 68 (Aust)
 
 (9) Every owner or master of a ship commits an offence who, in relation to any marking that is on a registered ship in the manner prescribed, fails to maintain any such marking.
 
-(10) Every person who commits an offence against subsection (8) or subsection (9) is liable,—
+(10) Every person who commits an offence against subsection (8) or subsection (9) is liable on conviction,—
 
 - (a) in the case of a natural person, to a fine not exceeding $2,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $5,000.
@@ -656,6 +677,7 @@ Shipping Registration Act 1981 s 68 (Aust)
 
 - Section 19(6): repealed, on 1 February 1995, by [section 203](../1994/104-maritime-transport-act-1994.md#DLM336920) of the Maritime Transport Act 1994 (1994 No 104).
 - Section 19(7): amended, on 1 February 1995, by [section 203](../1994/104-maritime-transport-act-1994.md#DLM336920) of the Maritime Transport Act 1994 (1994 No 104).
+- Section 19(10): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -819,7 +841,7 @@ Shipping Registration Act 1981 s 68 (Aust)
 - (a) the person entitled to custody of it for the purposes of the lawful navigation of the ship; or
 - (b) the Registrar, a Deputy Registrar, a Customs officer, a proper officer, or any other person entitled by law to require its delivery.
 
-(3) Every person commits an offence and is liable to a fine not exceeding $5,000 who—
+(3) Every person commits an offence and is liable on conviction to a fine not exceeding $5,000 who—
 
 - (a) fails to comply with subsection (2); or
 - (b) with intent to deceive, uses or lends to another person or allows to be used by another person an invalid certificate of registry or an invalid provisional certificate of registry or an invalid certificate of registration or an invalid provisional certificate of registration.
@@ -831,6 +853,7 @@ Shipping Registration Act 1981 s 68 (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 25(2)(b): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 25(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -886,11 +909,17 @@ whichever first occurs.
 
 (2) The owner of a ship in respect of which a provisional certificate of registry or a provisional certificate of registration is granted shall, as soon as practicable, lodge the certificate or cause it to be lodged with the Registrar.
 
-(3) Every owner commits an offence and is liable to a fine not exceeding $2,000 who, without reasonable excuse, fails to comply with subsection (2).
+(3) Every owner commits an offence and is liable on conviction to a fine not exceeding $2,000 who, without reasonable excuse, fails to comply with subsection (2).
 
 (4) During the period of its currency, a provisional certificate of registry has the same effect as a certificate of registry and a provisional certificate of registration has the same effect as a certificate of registration, and, for the purposes of this Act and of the lawful navigation of the ship concerned, the ship is deemed to be registered during that period.
 
 1952 No 49 ss 396(4)–(7), 401(2), (3); Shipping Registration Act 1981 ss 21(3)–(8), 22 (Aust)
+
+<details><summary>Amendment history</summary>
+
+- Section 28(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM275983"></a>
 
@@ -913,9 +942,15 @@ the Registrar may grant a temporary pass in respect of that ship.
 
 (4) The owner of a ship in respect of which a temporary pass is granted shall, as soon as practicable after the pass expires, lodge the pass or cause it to be lodged with the Registrar.
 
-(5) Every owner commits an offence and is liable to a fine not exceeding $2,000 who, without reasonable excuse, fails to comply with subsection (4).
+(5) Every owner commits an offence and is liable on conviction to a fine not exceeding $2,000 who, without reasonable excuse, fails to comply with subsection (4).
 
 1952 No 49 s 402; Shipping Registration Act 1981 s 23 (Aust)
+
+<details><summary>Amendment history</summary>
+
+- Section 29(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Alterations to ships, changes in ownership, etc, to be notified to Registrar
 
@@ -942,7 +977,7 @@ the Registrar shall, subject to subsection (3), either enter the alteration on t
 - (a) the Registrar shall authorise a proper officer to enter the alteration on the ship's certificate of registry or issue a provisional certificate of registry describing the ship as altered; and
 - (b) the proper officer shall send the ship's certificate of registry to the Registrar to enable a new certificate of registry to be issued.
 
-(4) Every owner and every representative person commits an offence and is liable to a fine not exceeding $5,000 who fails to comply with subsection (1).
+(4) Every owner and every representative person commits an offence and is liable on conviction to a fine not exceeding $5,000 who fails to comply with subsection (1).
 
 (5) In this section, **surveyor** means a surveyor of ships recognised by the Director.
 
@@ -950,6 +985,7 @@ the Registrar shall, subject to subsection (3), either enter the alteration on t
 
 <details><summary>Amendment history</summary>
 
+- Section 30(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 30(5): added, on 9 June 1999, by [section 5](../1999/67-ship-registration-amendment-act-no-2-1999.md#DLM30535) of the Ship Registration Amendment Act 1999 (1999 No 67).
 
 </details>
@@ -1010,13 +1046,14 @@ the owner of the ship shall, immediately after obtaining knowledge of the event,
 
 (4) For the purposes of subsection (1), a ship shall be deemed to be constructively lost if there is in respect of that ship a constructive total loss within the meaning of [section 60](../1908/112-marine-insurance-act-1908.md#DLM171270) of the Marine Insurance Act 1908.
 
-(5) Every owner of a registered ship commits an offence and is liable to a fine not exceeding $5,000 who fails to comply with subsection (1).
+(5) Every owner of a registered ship commits an offence and is liable on conviction to a fine not exceeding $5,000 who fails to comply with subsection (1).
 
 1952 No 49 s 399; Shipping Registration Act 1981 s 66 (Aust)
 
 <details><summary>Amendment history</summary>
 
 - Section 32(3A): inserted, on 9 June 1999, by [section 6](../1999/67-ship-registration-amendment-act-no-2-1999.md#DLM30536) of the Ship Registration Amendment Act 1999 (1999 No 67).
+- Section 32(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1074,9 +1111,15 @@ This Part applies only in relation to ships registered in Part A of the Register
 
 (3) The transferee of any bill of sale made under this section shall lodge the bill of sale with the Registrar within 3 months after the date on which the transfer takes effect, and bills of sale lodged under this section shall be registered in the order of their lodgment.
 
-(4) Every transferee commits an offence and is liable to a fine not exceeding $2,000 who fails to lodge a bill of sale in accordance with subsection (3).
+(4) Every transferee commits an offence and is liable on conviction to a fine not exceeding $2,000 who fails to lodge a bill of sale in accordance with subsection (3).
 
 1952 No 49 ss 412, 413; Shipping Registration Act 1981 s 36(1), (2), (5) (Aust)
+
+<details><summary>Amendment history</summary>
+
+- Section 35(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM275997"></a>
 
@@ -1404,12 +1447,18 @@ Shipping Registration Act 1981 s 29 (Aust)
 
 (4) Subsection (3)(c) applies only to ships registered under [section 6(1)](#DLM275942) and ships (other than barges) registered under [section 8(1)](#DLM275946).
 
-(5) The master of any New Zealand ship required or entitled to fly the New Zealand national colours commits an offence and is liable to a fine not exceeding $5,000 if the ship—
+(5) The master of any New Zealand ship required or entitled to fly the New Zealand national colours commits an offence and is liable on conviction to a fine not exceeding $5,000 if the ship—
 
 - (a) fails to comply with any provision of subsection (3); or
 - (b) flies national colours other than those specified in respect of the ship by this section.
 
 1952 No 49 ss 5, 6; Shipping Registration Act 1981 s 30 (Aust)
+
+<details><summary>Amendment history</summary>
+
+- Section 58(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM276624"></a>
 
@@ -1458,11 +1507,17 @@ Shipping Registration Act 1981 s 29 (Aust)
 - (b) deceiving any such person; or
 - (c) causing the ship to appear not to be a New Zealand ship.
 
-(3) Every master or owner who commits an offence against subsection (1) or subsection (2) is liable to imprisonment for a term not exceeding 2 years or to a fine not exceeding $10,000; and the ship in respect of which the offence has been committed is liable to forfeiture under this Act.
+(3) Every master or owner who commits an offence against subsection (1) or subsection (2) is liable to imprisonment for a term not exceeding 2 years or to a fine not exceeding $10,000; and the ship in respect of which the offence has been committed is liable on conviction to forfeiture under this Act.
 
 (4) In any prosecution for an offence against subsection (1) or subsection (2), it is a defence if the defendant proves that the purpose of the conduct specified in the charge was to escape capture by an enemy.
 
 1952 No 49 ss 438, 439; Shipping Registration Act 1981 ss 32, 33 (Aust)
+
+<details><summary>Amendment history</summary>
+
+- Section 60(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM276629"></a>
 
@@ -1661,7 +1716,7 @@ Where a question arises in New Zealand as to the priority of instruments creatin
 
 (2) A Customs officer shall not grant a certificate of clearance in respect of a ship that is detained under this Act.
 
-(3) The master or owner of any ship detained under this Act commits an offence and is liable to a fine not exceeding $5,000 who causes or permits that ship to go to sea or fails to take reasonable steps to prevent that ship going to sea, before it is released from detention by a competent authority.
+(3) The master or owner of any ship detained under this Act commits an offence and is liable on conviction to a fine not exceeding $5,000 who causes or permits that ship to go to sea or fails to take reasonable steps to prevent that ship going to sea, before it is released from detention by a competent authority.
 
 (4) The provisions of the [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659) shall, with any necessary modifications, apply in relation to any ship detained under this section as if it were a ship detained under [section 55](../1994/104-maritime-transport-act-1994.md#DLM335734) of that Act.
 
@@ -1673,6 +1728,7 @@ Where a question arises in New Zealand as to the priority of instruments creatin
 - Section 71(1)(b): amended, on 1 October 2008, pursuant to [section 116(a)(iii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 71(1)(c): substituted, on 1 October 1996, pursuant to [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 71(2): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 71(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 71(4): substituted, on 1 February 1995, by [section 203](../1994/104-maritime-transport-act-1994.md#DLM336920) of the Maritime Transport Act 1994 (1994 No 104).
 
 </details>
@@ -1706,9 +1762,9 @@ Where a question arises in New Zealand as to the priority of instruments creatin
 
 #### 74 False statements
 
-(1) Every person commits an offence and is liable to a fine not exceeding $5,000 who makes or presents to an officer having duties and functions under this Act any oral or written statement, knowing that statement to be false or misleading in any material particular.
+(1) Every person commits an offence and is liable on conviction to a fine not exceeding $5,000 who makes or presents to an officer having duties and functions under this Act any oral or written statement, knowing that statement to be false or misleading in any material particular.
 
-(2) Every person commits an offence and is liable to imprisonment for a term not exceeding 2 years or to a fine not exceeding $10,000 who, by means of a statement or document that the person knows to be, or to contain information that is, false or misleading in any material particular, causes or attempts to cause an officer to do or refrain from doing any act or thing in the performance or exercise of that officer's duties, functions, or powers under this Act.
+(2) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 2 years or to a fine not exceeding $10,000 who, by means of a statement or document that the person knows to be, or to contain information that is, false or misleading in any material particular, causes or attempts to cause an officer to do or refrain from doing any act or thing in the performance or exercise of that officer's duties, functions, or powers under this Act.
 
 (3) For the purposes of the application of this section in relation to a body corporate, but without prejudice to the liability of any person other than the body corporate,—
 
@@ -1717,18 +1773,32 @@ Where a question arises in New Zealand as to the priority of instruments creatin
 
 1952 No 49 s 457(2)(a); Shipping Registration Act 1981 s 73 (Aust)
 
+<details><summary>Amendment history</summary>
+
+- Section 74(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 74(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM276654"></a>
 
 #### 75 Making false documents, etc
 
-(1) Every person commits an offence and is liable to imprisonment for a term not exceeding 2 years or to a fine not exceeding $10,000 who—
+(1) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 2 years or to a fine not exceeding $10,000 who—
 
 - (a) makes any register book, certificate, bill of sale, instrument of mortgage, or other document under this Act, knowing the same to be false or misleading in any material particular; or
 - (b) forges or fraudulently alters any such document, or assists any other person to do so, or procures the forgery or fraudulent alteration of any such document.
 
-(2) Every person commits an offence and is liable to a fine not exceeding $5,000 who prints, sells, or uses any document purporting to be a form prescribed by the Minister, knowing that the document is not in fact a form that is for the time being prescribed by the Minister.
+(2) Every person commits an offence and is liable on conviction to a fine not exceeding $5,000 who prints, sells, or uses any document purporting to be a form prescribed by the Minister, knowing that the document is not in fact a form that is for the time being prescribed by the Minister.
 
 1952 No 49 s 503; 1987 No 184 s 25(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 75(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 75(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM276655"></a>
 
@@ -1742,7 +1812,13 @@ Shipping Registration Act 1981 s 74(5) (Aust)
 
 #### 77 Offences to be punishable on summary conviction
 
-Every offence against this Act shall be punishable on summary conviction.
+<details><summary>Amendment history</summary>
+
+- Section 77: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM276657"></a>
 
@@ -1751,9 +1827,15 @@ Every offence against this Act shall be punishable on summary conviction.
 For the purpose of any proceedings for an offence against this Act, the following provisions shall apply:
 
 - (a) the offence may be treated as having been committed either at the place at which it was actually committed or at any place in which the offender may be:
-- (b) the period of 6 months referred to in [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957 for the laying of an information shall not run while the person charged (or to be charged) is beyond the territorial limits of New Zealand.
+- (b) The applicable limitation period referred to in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011 for the filing of a charging document shall not run while the person charged (or to be charged) is beyond the territorial limits of New Zealand.
 
 1952 No 49 ss 481(1), 483
+
+<details><summary>Amendment history</summary>
+
+- Section 78(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM276658"></a>
 
@@ -1769,9 +1851,15 @@ For the purpose of any proceedings for an offence against this Act, the followin
     - (B) serving the document on the representative person appointed in respect of the ship under [section 7](#DLM275945); or
   - (ii) if none of the persons specified by subparagraph (i) can be located after taking reasonable steps to locate such a person, affixing the document to the mast of the ship.
 
-(2) Every person commits an offence and is liable to a fine not exceeding $5,000, who obstructs the service of any document under this Act; and the owner or master of the ship commits an offence and is liable to imprisonment for a term not exceeding 2 years or to a fine not exceeding $10,000 if the owner or master is a party to the obstruction.
+(2) Every person commits an offence and is liable on conviction to a fine not exceeding $5,000, who obstructs the service of any document under this Act; and the owner or master of the ship commits an offence and is liable to imprisonment for a term not exceeding 2 years or to a fine not exceeding $10,000 if the owner or master is a party to the obstruction.
 
 1952 No 49 s 498
+
+<details><summary>Amendment history</summary>
+
+- Section 79(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM276659"></a>
 
@@ -1898,7 +1986,7 @@ For the purposes of this Act, the Director may from time to time, by notice in t
 
 (5) Subject to any general or special directions given or conditions imposed by the Minister, the Director may exercise any functions or powers so delegated to the Director in the same manner and with the same effect as if they had been conferred on the Director directly by this section and not by delegation.
 
-(6) Where the Director purports to act pursuant to any delegation under this section, the Director, shall, in the absence of proof to the contrary, be presumed to be acting in accordance with the terms of the delegation.
+(6) Where the Director purports to act pursuant to any delegation under this section, the Director shall, in the absence of proof to the contrary, be presumed to be acting in accordance with the terms of the delegation.
 
 (7) No such delegation shall affect or prevent the exercise of any function or power by the Minister, nor shall any such delegation affect the responsibility of the appropriate Minister for the actions of any person acting under the delegation.
 
@@ -1950,9 +2038,9 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 #### 88 Repeals and amendments
 
-(1) The enactments specified in [Part 1](#DLM276685) of the Schedule are hereby repealed.
+(1) The enactments specified in [Part 1](#DLM2700505) of the Schedule are hereby repealed.
 
-(2) The enactments specified in [Part 2](#DLM276686) of the Schedule are hereby amended in the manner indicated in that Part.
+(2) The enactments specified in [Part 2](#DLM2700511) of the Schedule are hereby amended in the manner indicated in that Part.
 
 (3) *Amendment(s) incorporated in the [Act(s)](../1957/87-summary-proceedings-act-1957.md#DLM314314)*.
 
@@ -2164,7 +2252,7 @@ Notwithstanding the repeal of sections 383 and 383A of the Shipping and Seamen A
 
 ### 1 General
 
-This is a reprint of the Ship Registration Act 1992. The reprint incorporates all the amendments to the Act as at 29 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Ship Registration Act 1992. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2204,6 +2292,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
