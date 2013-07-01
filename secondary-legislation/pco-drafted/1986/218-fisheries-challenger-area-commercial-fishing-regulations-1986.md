@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (Challenger Area Commercial Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/218/en/2013-01-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/218/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 January 2013
+**Version as at:** 1 July 2013
 
 Paul Reeves, Governor-General
 
@@ -1221,17 +1221,19 @@ No commercial fisher shall take from the waters of quota management area 7 any p
 
 #### 15 Offences
 
-(1) A person commits an offence and is liable on summary conviction to a fine not exceeding $20,000 if the person acts in contravention of, or fails to comply with, any of [regulations 2BB](#DLM108802), [9A(2)](#DLM108852), [12(1)(a), (b), or (c)](#DLM108860), [12A(1) or (4)](#DLM108865), [12B](#DLM108871), [14](#DLM108886), [14E](#DLM109216), [14F](#DLM109219) or [14I](#DLM109232).
+(1) A person commits an offence and is liable on conviction to a fine not exceeding $20,000 if the person acts in contravention of, or fails to comply with, any of [regulations 2BB](#DLM108802), [9A(2)](#DLM108852), [12(1)(a), (b), or (c)](#DLM108860), [12A(1) or (4)](#DLM108865), [12B](#DLM108871), [14](#DLM108886), [14E](#DLM109216), [14F](#DLM109219) or [14I](#DLM109232).
 
-(2) A person commits an offence and is liable on summary conviction to a fine not exceeding $100,000 if the person acts in contravention of, or fails to comply with, any of [regulations 2A to 2BA](#DLM108689), [2BC](#DLM1651724), [2BD](#DLM1651725), [2C to 3A](#DLM108805), [4](#DLM1654704), [5 to 9](#DLM108828), [9A(1)](#DLM108852), [10](#DLM108855), [12(1)(d)](#DLM108860), [12A(2) or (3)](#DLM108865), [12C](#DLM108875), [14H](#DLM109229), or [14J](#DLM109235).
+(2) A person commits an offence and is liable on conviction to a fine not exceeding $100,000 if the person acts in contravention of, or fails to comply with, any of [regulations 2A to 2BA](#DLM108689), [2BC](#DLM1651724), [2BD](#DLM1651725), [2C to 3A](#DLM108805), [4](#DLM1654704), [5 to 9](#DLM108828), [9A(1)](#DLM108852), [10](#DLM108855), [12(1)(d)](#DLM108860), [12A(2) or (3)](#DLM108865), [12C](#DLM108875), [14H](#DLM109229), or [14J](#DLM109235).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 15: substituted, on 1 October 2001, by [regulation 10](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83225) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 15(1): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Regulation 15(1): amended, on 16 December 2010, by [regulation 5](../2010/403-fisheries-challenger-area-commercial-fishing-amendment-regulations-2010.md#DLM3346608) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2010 (SR 2010/403).
 - Regulation 15(1): amended, on 21 October 2004, by [regulation 5](../2004/334-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2004.md#DLM290862) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2004 (SR 2004/334).
 - Regulation 15(1): amended, on 1 October 2002, by [regulation 8(1)](../2002/276-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2002.md#DLM156377) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/276).
 - Regulation 15(1): amended, on 11 July 2002, by [regulation 4](../2002/159-fisheries-challenger-area-commercial-fishing-amendment-regulations-2002.md#DLM130908) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2002 (SR 2002/159).
+- Regulation 15(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Regulation 15(2): amended, on 20 November 2008, by [regulation 13](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689416) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
 - Regulation 15(2): amended, on 1 October 2008, by [regulation 25(b)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563536) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 15(2): amended, on 1 April 2004, by [regulation 5](../2004/72-fisheries-challenger-area-commercial-fishing-amendment-regulations-2004.md#DLM250255) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2004 (SR 2004/72).
@@ -1268,7 +1270,7 @@ Date of notification in *Gazette*: 4 September 1986.
 
 ### 1 General
 
-This is a reprint of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986. The reprint incorporates all the amendments to the regulations as at 3 January 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1310,6 +1312,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2012](../2012/351-fisheries-challenger-area-commercial-fishing-amendment-regulations-2012.md#DLM4362601) (SR 2012/351)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Fisheries Regulations Revocation Order 2011 (SR 2011/96): [clause 3](../2011/96-fisheries-regulations-revocation-order-2011.md#DLM3643203)
 
