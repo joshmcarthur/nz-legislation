@@ -9,9 +9,9 @@ assent: "1952-10-23"
 
 # Land Transfer Act 1952
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1952/52-land-transfer-act-1952.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1952/52-land-transfer-act-1952.md) · [Official version](https://www.legislation.govt.nz/act/public/1952/52/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1952/52-land-transfer-act-1952.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1952/52-land-transfer-act-1952.md) · [Official version](https://www.legislation.govt.nz/act/public/1952/52/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2011
+**Version as at:** 1 July 2013
 
 **Assent:** 23 October 1952
 
@@ -2519,8 +2519,8 @@ as the case may be, and, in relation to a licence, means the company by which th
 
 (2) Where a company acts in contravention of or fails to comply with subsection (1),—
 
-- (a) the company commits an offence and is liable on summary conviction to a fine not exceeding $5,000:
-- (b) every director of the company commits an offence, and is liable on summary conviction to a fine not exceeding $5,000, unless the director shows that—
+- (a) the company commits an offence and is liable on conviction to a fine not exceeding $5,000:
+- (b) every director of the company commits an offence, and is liable on conviction to a fine not exceeding $5,000, unless the director shows that—
   - (i) the company took all reasonable and proper steps to ensure that the requirements of that subsection would be complied with; or
   - (ii) he or she took all reasonable steps to ensure that the company complied with the requirements of that subsection; or
   - (iii) in the circumstances he or she could not reasonably have been expected to take steps to ensure that the company complied with the requirements of that subsection.
@@ -2528,6 +2528,8 @@ as the case may be, and, in relation to a licence, means the company by which th
 <details><summary>Amendment history</summary>
 
 - Section 121B: inserted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
+- Section 121B(2)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 121B(2)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2621,8 +2623,8 @@ Without limiting the powers conferred on the Registrar by [section 167](#DLM2716
 
 (7) Where a company acts in contravention of or fails to comply with subsection (5) or subsection (6),—
 
-- (a) the company commits an offence and is liable on summary conviction to a fine not exceeding $5,000:
-- (b) every director of the company commits an offence, and is liable on summary conviction to a fine not exceeding $5,000, unless the director shows that—
+- (a) the company commits an offence and is liable on conviction to a fine not exceeding $5,000:
+- (b) every director of the company commits an offence, and is liable on conviction to a fine not exceeding $5,000, unless the director shows that—
   - (i) the director did not know of and could not reasonably have been expected to know of the contravention or failure to comply; or
   - (ii) the director took all reasonable steps to ensure that the applicable requirements would be complied with.
 
@@ -2631,6 +2633,8 @@ Without limiting the powers conferred on the Registrar by [section 167](#DLM2716
 <details><summary>Amendment history</summary>
 
 - Section 121G: inserted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
+- Section 121G(7)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 121G(7)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2717,8 +2721,8 @@ Except with the consent of the mortgagee or, in any case to which [section 121I]
 
 (5) Where a company contravenes or fails to comply with subsection (1) or subsection (2),—
 
-- (a) the company commits an offence and is liable on summary conviction to a fine not exceeding $5,000:
-- (b) every director of the company commits an offence, and is liable on summary conviction to a fine not exceeding $5,000, unless the director shows that—
+- (a) the company commits an offence and is liable on conviction to a fine not exceeding $5,000:
+- (b) every director of the company commits an offence, and is liable on conviction to a fine not exceeding $5,000, unless the director shows that—
   - (i) the company took all reasonable and proper steps to ensure that the requirements of the relevant subsection would be complied with; or
   - (ii) he or she took all reasonable steps to ensure that the company complied with the requirements of the relevant subsection; or
   - (iii) in the circumstances he or she could not reasonably have been expected to take steps to ensure that the company complied with the requirements of the relevant subsection.
@@ -2728,6 +2732,8 @@ Except with the consent of the mortgagee or, in any case to which [section 121I]
 <details><summary>Amendment history</summary>
 
 - Section 121K: inserted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
+- Section 121K(5)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 121K(5)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3558,7 +3564,7 @@ provided that where any instrument has not been certified as correct under the f
 
 (2) A corporation may authorise any person to certify on its behalf.
 
-(3) Every person who falsely or negligently certifies to the correctness of any such application or other instrument commits an offence, and is liable on summary conviction before a District Court Judge to a fine not exceeding $100.
+(3) Every person who falsely or negligently certifies to the correctness of any such application or other instrument commits an offence, and is liable on conviction before a District Court Judge to a fine not exceeding $100.
 
 1915 No 35 s 175
 
@@ -3566,6 +3572,7 @@ provided that where any instrument has not been certified as correct under the f
 
 - Section 164(1): amended, on 1 August 2008, by [section 343](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367840) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 164(1) proviso: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 164(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 164(3): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 
 </details>
@@ -4192,11 +4199,17 @@ Except as hereinafter provided, the Registrar shall deal with all such applicati
 
 (1) The Registrar may at any time require every person having possession or control of any instruments constituting or in any manner affecting the title to the land the subject of an application to surrender the same to the Registrar.
 
-(2) Every person who refuses or neglects to surrender any such instrument within a reasonable time after being duly required to do so commits an offence against this Act, and shall be liable on summary conviction to a fine not exceeding $10 for every day during which the refusal or neglect is continued.
+(2) Every person who refuses or neglects to surrender any such instrument within a reasonable time after being duly required to do so commits an offence against this Act, and shall be liable on conviction to a fine not exceeding $10 for every day during which the refusal or neglect is continued.
 
 (3) The Registrar shall not deliver any certificate of title under the provisions of this Part to the person entitled to that certificate until all instruments constituting or in any manner affecting the previous title of the applicant, and being in the possession or under the control of the applicant, have been surrendered to the Registrar.
 
 1924 No 32 s 7
+
+<details><summary>Amendment history</summary>
+
+- Section 189(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM271917"></a>
 
@@ -4536,12 +4549,13 @@ If, upon requisition in writing made by a Registrar for any purpose mentioned in
 - (a) to produce, surrender, or deposit any instrument, or to allow the same to be inspected; or
 - (b) to give any explanation which he is hereinbefore required to give—
 
-he commits an offence and is liable on summary conviction before a District Court Judge to a fine not exceeding $10 for each day during which his refusal or neglect continues; and the offender shall, in addition thereto, be liable to make compensation to any person who has sustained loss or damage by reason of his refusal or neglect.
+he commits an offence and is liable on conviction before a District Court Judge to a fine not exceeding $10 for each day during which his refusal or neglect continues; and the offender shall, in addition thereto, be liable to make compensation to any person who has sustained loss or damage by reason of his refusal or neglect.
 
 1915 No 35 s 184
 
 <details><summary>Amendment history</summary>
 
+- Section 212: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 212: amended, on 1 June 2002, by [section 65(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11).
 - Section 212: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 
@@ -4745,7 +4759,7 @@ Rules may be made in manner provided by the Judicature Amendment Act 1930 for re
 
 #### 225 Fraudulently procuring certificate of title, etc
 
-(1) Every person commits an offence, and is liable on conviction on indictment to imprisonment for a term not exceeding 3 years or to a fine not exceeding $1,000, who—
+(1) Every person commits an offence, and is liable on conviction to imprisonment for a term not exceeding 3 years or to a fine not exceeding $1,000, who—
 
 - (a) fraudulently procures, assists in fraudulently procuring, or is privy to the fraudulent procurement of any certificate of title or other instrument, or of any entry in the register, or of any erasure or alteration in any entry in the register, or in any instrument or form issued by the Registrar-General or any Registrar; or
 - (ab) fraudulently procures, assists in fraudulently procuring, or is privy to the fraudulent procurement of—
@@ -4761,6 +4775,7 @@ Rules may be made in manner provided by the Judicature Amendment Act 1930 for re
 
 <details><summary>Amendment history</summary>
 
+- Section 225(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 225(1)(ab): inserted, on 1 February 1999, by section 37(1) of the Land Transfer (Automation) Amendment Act 1998 (1998 No 123).
 - Section 225(1)(ab)(i): replaced, on 1 June 2002, by [section 65(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11).
 - Section 225(1)(c): amended, on 1 June 2002, by [section 65(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11).
@@ -4773,7 +4788,7 @@ Rules may be made in manner provided by the Judicature Amendment Act 1930 for re
 
 #### 226 Other offences under Act
 
-Every person commits an offence, and is liable on conviction on indictment to imprisonment for a term not exceeding 4 years, who—
+Every person commits an offence, and is liable on conviction to imprisonment for a term not exceeding 4 years, who—
 
 - (a) forges, or procures to be forged, or assists in forging the seal of any Registrar, or the name, signature, or handwriting of any officer of the Land Registry Office, in cases where that officer is by this Act or the Land Transfer Acts expressly or impliedly authorised to affix his signature; or
 - (b) stamps, or procures to be stamped, or assists in stamping any document with any forged seal of any Registrar or fraudulently stamps or procures to be stamped or assists in stamping any document with the seal of any Registrar; or
@@ -4795,6 +4810,7 @@ Every person commits an offence, and is liable on conviction on indictment to im
 
 <details><summary>Amendment history</summary>
 
+- Section 226: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 226(a): amended, on 1 June 2002, by [section 65(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11).
 - Section 226(b): amended, on 7 October 1966, by [section 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/37-land-transfer-amendment-act-1966.md) of the Land Transfer Amendment Act 1966 (1966 No 37).
 - Section 226(c): amended, on 1 June 2002, by [section 65(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11).
@@ -7418,7 +7434,7 @@ Sections 65 to 69 of the principal Act do not apply in relation to any land or i
 
 ### 1 General
 
-This is a reprint of the Land Transfer Act 1952. The reprint incorporates all the amendments to the Act as at 1 January 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transfer Act 1952. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -7458,6 +7474,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033287)
 
