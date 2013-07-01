@@ -10,9 +10,9 @@ gazetted: "1947-10-17"
 
 # Housing Improvement Regulations 1947
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1947/200-housing-improvement-regulations-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1947/200-housing-improvement-regulations-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1947/200-housing-improvement-regulations-1947.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1947/200/en/2009-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1947/200-housing-improvement-regulations-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1947/200-housing-improvement-regulations-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1947/200-housing-improvement-regulations-1947.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1947/200/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2009
+**Version as at:** 1 July 2013
 
 B C Freyberg, Governor-General
 
@@ -354,7 +354,7 @@ provided also that it shall not be necessary for each dwelling unit which is bei
 
 #### 20
 
-(1) If the occupier or the owner or any agent of the owner of any house or of any dwelling unit in a house causes or permits the house to be overcrowded, he shall be guilty of an offence and shall be liable on summary conviction to a fine not exceeding $40 or, where the offence is a continuing one, not exceeding $10 for every day or part of a day during which the offence continues.
+(1) If the occupier or the owner or any agent of the owner of any house or of any dwelling unit in a house causes or permits the house to be overcrowded, he shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $40 or, where the offence is a continuing one, not exceeding $10 for every day or part of a day during which the offence continues.
 
 (2) Any person who on the date of the commencement of these regulations is the occupier of a house or of a dwelling unit in a house shall not be guilty of an offence against this regulation in respect of the overcrowding of that house so long as all the persons sleeping in the house or dwelling unit are persons who were living there on that date and thereafter continuously live there, or are children born after that date of any of those persons, unless—
 
@@ -367,6 +367,12 @@ provided also that it shall not be necessary for each dwelling unit which is bei
 - (b) if, when letting the house or dwelling unit after the commencement of these regulations, he or his agent had reasonable cause to believe that the house would become overcrowded or failed to make inquiries for the purpose of ensuring that overcrowding would not occur,—
 
 but not otherwise.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20(1): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM3574"></a>
 
@@ -402,7 +408,13 @@ but not otherwise.
 - (a) refuses or fails to supply any such information or particulars as aforesaid; or
 - (b) makes any false or misleading statement or any material omission in any such form as aforesaid, or in any notification or communication (whether in writing or otherwise) to the local authority or any officer thereof for the purposes of this regulation.
 
-(9) Every person who commits an offence against this regulation shall be liable on summary conviction to a fine not exceeding $4.
+(9) Every person who commits an offence against this regulation shall be liable on conviction to a fine not exceeding $4.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 21(9): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM3576"></a>
 
@@ -632,7 +644,7 @@ Date of notification of regulations in *Gazette*: 18 October 1947.
 
 ### 1 General
 
-This is a reprint of the Housing Improvement Regulations 1947. The reprint incorporates all the amendments to the regulations as at 1 November 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Housing Improvement Regulations 1947. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -672,6 +684,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 District Courts Rules 2009 (SR 2009/257): [rule 17.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
