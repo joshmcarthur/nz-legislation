@@ -2,16 +2,16 @@
 title: "Mining Tenures Registration Act 1962"
 work: "act/public/1962/48"
 number: "1962 No 48"
-assent: "1962-12-05"
+assent: "1962-12-04"
 ---
 
 <a id="DLM339688"></a>
 
 # Mining Tenures Registration Act 1962
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/48-mining-tenures-registration-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/48-mining-tenures-registration-act-1962.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1962/48-mining-tenures-registration-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/48/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/48-mining-tenures-registration-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/48-mining-tenures-registration-act-1962.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1962/48-mining-tenures-registration-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/48/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2009
+**Version as at:** 1 July 2013
 
 **Assent:** 5 December 1962
 
@@ -133,7 +133,7 @@ provided that the term of every renewal to which the licensee is entitled under 
 
 (6) Without limiting the powers of the Warden to make any order under subsection (2), the Warden may under that subsection grant a new licence to any person occupying the whole or part of the land comprised in an existing licence, if he is satisfied that—
 
-- (a) the occupier would, if the land were freehold land subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), be entitled if application were made under the [Trustee Act 1957](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) to an order vesting in him the whole or part of the land; or
+- (a) the occupier would, if the land were freehold land subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), be entitled if application were made under the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) to an order vesting in him the whole or part of the land; or
 - (b) the occupier had been in possession of the land comprised in the licence, or part of that land, as the case may be, for a period of not less than 12 years and that his possession had been adverse to the title of the registered licensee; or
 - (c) it is just and equitable on any ground whatsoever that a licence be granted to the occupier of the whole or part of the land.
 
@@ -190,7 +190,13 @@ the Mining Registrar may require any person having in his possession or under hi
 - (a) any person appearing from the register kept in the office of the Mining Registrar to be the owner of, or of any estate or interest in, the licence or claiming to be the owner of the licence or of any estate or interest therein:
 - (b) any person being the solicitor or agent of, and acting on behalf of, any of the aforesaid persons.
 
-(4) If upon a requisition in writing made by the Mining Registrar for any purpose mentioned in the foregoing provisions of this section any person without reasonable cause refuses or neglects to comply with the requisition, he commits an offence, and is liable on summary conviction to a fine not exceeding 5 pounds for every day during which the refusal or neglect has continued.
+(4) If upon a requisition in writing made by the Mining Registrar for any purpose mentioned in the foregoing provisions of this section any person without reasonable cause refuses or neglects to comply with the requisition, he commits an offence, and is liable on conviction to a fine not exceeding $10 for every day during which the refusal or neglect has continued.
+
+<details><summary>Amendment history</summary>
+
+- Section 6(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM340321"></a>
 
@@ -633,7 +639,7 @@ Date:<br>Signature:<br>(Mining Registrar)
 
 | **Number of section** | **Subject matter** |
 | --- | --- |
-| 15 | Director-General of Lands may delegate its powers |
+| 15 | Director-General of Lands may delegate his or her powers |
 | 18 | Appeals to High Court against decisions of Director-General of Lands |
 | 19 | Questions of law may be submitted to Judge |
 | 20 | Procedure on appeals and on questions submitted to High Court |
@@ -686,7 +692,7 @@ Date:<br>Signature:<br>(Mining Registrar)
 
 ### 1 General
 
-This is a reprint of the Mining Tenures Registration Act 1962. The reprint incorporates all the amendments to the Act as at 1 July 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Mining Tenures Registration Act 1962. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -726,6 +732,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Māori Trustee Amendment Act 2009 (2009 No 12): [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888)
 
