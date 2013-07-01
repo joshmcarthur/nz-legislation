@@ -10,9 +10,9 @@ gazetted: "1999-10-21"
 
 # Weights and Measures Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/373-weights-and-measures-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/373-weights-and-measures-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/373-weights-and-measures-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/373/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/373-weights-and-measures-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/373-weights-and-measures-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/373-weights-and-measures-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/373/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 1 July 2013
 
 Michael Hardie Boys, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry of Business, Innovation and Employment.
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [sections 41](../../../act/public/1987/15-weights-and-measures-act-1987.md#DLM102968) and [42](../../../act/public/1987/15-weights-and-measures-act-1987.md#DLM102978) of the Weights and Measures Act 1987, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
 
@@ -229,7 +229,13 @@ A person making an application for approval must pay a fee of $125 per hour (inc
 - (a) any applicable condition imposed under [regulation 5(4) or (5)](#DLM301810); or
 - (b) any applicable limitation or condition imposed or prescribed under regulation 6 of Part 2 of the Weights and Measures Regulations 1926–1951.
 
-(2) A person who commits an offence against subclause (1) is liable on summary conviction to a fine not exceeding $2,000.
+(2) A person who commits an offence against subclause (1) is liable on conviction to a fine not exceeding $2,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM301814"></a>
 
@@ -755,7 +761,13 @@ For the purposes of verifying and inspecting bottles used for the sale of milk o
 
 (6) A person must not remove or cause to be removed, from the premises on which it was manufactured, any bottle to which this regulation applies unless the batch to which that bottle belongs has been tested in accordance with this regulation and been found to comply with the requirements of these regulations.
 
-(7) A person commits an offence and is liable on summary conviction to a fine not exceeding $2,000 if the person contravenes subclause (6).
+(7) A person commits an offence and is liable on conviction to a fine not exceeding $2,000 if the person contravenes subclause (6).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 39(7): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Oil bottles
 
@@ -1507,7 +1519,7 @@ A weighing or measuring instrument of any type not definitely particularised in 
 
 #### 80 Offences
 
-A person commits an offence and is liable on summary conviction to a fine not exceeding $2,000 who sells or offers for sale or exposes for sale—
+A person commits an offence and is liable on conviction to a fine not exceeding $2,000 who sells or offers for sale or exposes for sale—
 
 - (a) any goods marked with their net weight or measure if those goods are not marked in accordance with the requirements set out in [regulation 79](#DLM301927):
 - (b) any package of food that is required to be marked in accordance with [regulation 79A](#DLM301928) or [regulation 79B](#DLM301930) and that is not so marked.
@@ -1515,6 +1527,7 @@ A person commits an offence and is liable on summary conviction to a fine not ex
 <details><summary>Amendment history</summary>
 
 - Regulation 80: substituted, on 20 December 2002, by [regulation 4](../2002/369-weights-and-measures-amendment-regulations-2002.md#DLM170102) of the Weights and Measures Amendment Regulations 2002 (SR 2002/369).
+- Regulation 80: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1562,7 +1575,13 @@ A person who sells or delivers solid fuel to a purchaser where that solid fuel i
 
 (1) A person commits an offence if the person contravenes any of the provisions of [regulations 81 to 83](#DLM301937).
 
-(2) A person who commits an offence against subclause (1) is liable on summary conviction to a fine not exceeding $2,000.
+(2) A person who commits an offence against subclause (1) is liable on conviction to a fine not exceeding $2,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 84(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM301941"></a>
 
@@ -1715,7 +1734,13 @@ For the purposes of these regulations, a package is an inadequate package if it 
 
 (2) A person commits an offence if the person contravenes subclause (1).
 
-(3) A person who commits an offence against subclause (2) is liable on summary conviction to a fine not exceeding $2,000.
+(3) A person who commits an offence against subclause (2) is liable on conviction to a fine not exceeding $2,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 85(3): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Infringement offences
 
@@ -3131,7 +3156,7 @@ Date of notification in *Gazette*: 21 October 1999.
 
 ### 1 General
 
-This is a reprint of the Weights and Measures Regulations 1999. The reprint incorporates all the amendments to the regulations as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Weights and Measures Regulations 1999. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3173,6 +3198,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Weights and Measures Amendment Regulations 2012](../2012/246-weights-and-measures-amendment-regulations-2012.md#DLM4686989) (SR 2012/246)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Weights and Measures Amendment Regulations 2009](../2009/377-weights-and-measures-amendment-regulations-2009.md#DLM2599000) (SR 2009/377)
 
