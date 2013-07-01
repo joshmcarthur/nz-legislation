@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Takeovers Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/107-takeovers-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/107-takeovers-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/107-takeovers-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/107/en/2012-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/107-takeovers-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/107-takeovers-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/107-takeovers-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/107/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 August 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 28 September 1993
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Economic Development.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 Title
 
@@ -1006,11 +1006,12 @@ Without limiting any other statutory protection from liability, no person is lia
 - (c) is not the Panel, the Registrar, or a person authorised by the Panel or Registrar to carry out an inspection under [section 31A](#DLM325890) and who wilfully communicates to any other person information acquired in the course of an inspection under that section; or
 - (d) wilfully contravenes [section 31E](#DLM326108).
 
-(2) Every person who commits an offence against subsection (1) is liable on summary conviction to a fine not exceeding $300,000 and, if the offence is a continuing one, to a further fine not exceeding $10,000 for every day or part of a day during which the offence is continued.
+(2) Every person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding $300,000 and, if the offence is a continuing one, to a further fine not exceeding $10,000 for every day or part of a day during which the offence is continued.
 
 <details><summary>Amendment history</summary>
 
 - Section 31F: substituted, on 1 December 2002, by [section 28](../2002/45-takeovers-amendment-act-2002.md#DLM163013) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 31F(2): amended\], on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2170,7 +2171,7 @@ The proceedings under this subpart are civil proceedings and the usual rules of 
 - (a) furnish information, produce a document, or give evidence to the Panel or a member, officer, or employee of the Panel knowing it to be false or misleading; or
 - (b) attempt to deceive or knowingly mislead the Panel or a member, officer, or employee of the Panel in relation to any matter before it.
 
-(2) A person who has been summoned to appear before the Panel or a member, officer, or employee of the Panel must not, without reasonable excuse,—
+(2) A person who has been summoned to appear before the Panel or a member, officer, or employee of the Panel must not—
 
 - (a) refuse or fail to appear before the Panel to give evidence:
 - (b) refuse to take an oath or affirmation as a witness:
@@ -2181,11 +2182,13 @@ The proceedings under this subpart are civil proceedings and the usual rules of 
 
 (4) A person must not act in contravention of any order made by the Panel under [section 31X](#DLM326176) or [section 32](#DLM326180).
 
-(5) Every person who contravenes this section commits an offence and is liable on summary conviction to a fine not exceeding $300,000 and, if the offence is a continuing one, to a further fine not exceeding $10,000 for every day or part of a day during which the offence is committed.
+(5) Every person who contravenes this section commits an offence and is liable on conviction to a fine not exceeding $300,000 and, if the offence is a continuing one, to a further fine not exceeding $10,000 for every day or part of a day during which the offence is committed.
 
 <details><summary>Amendment history</summary>
 
 - Section 44: substituted, on 25 October 2006, by [section 24](../2006/48-takeovers-amendment-act-2006.md#DLM384586) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 44(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 44(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2200,9 +2203,12 @@ The proceedings under this subpart are civil proceedings and the usual rules of 
 
 (2) A director of a body corporate must not be convicted of an offence under [section 44](#DLM326383) in relation to a contravention by the body corporate if, in the opinion of the court dealing with the case, the contravention took place without the director's knowledge and consent.
 
+(3) In proceedings for an offence against [section 44](#DLM326383), the burden of proving any of the matters described in subsections (1) and (2) lies on the defendant.
+
 <details><summary>Amendment history</summary>
 
 - Section 44A: inserted, on 25 October 2006, by [section 24](../2006/48-takeovers-amendment-act-2006.md#DLM384586) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 44A(3): inserted, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2241,7 +2247,7 @@ The proceedings under this subpart are civil proceedings and the usual rules of 
 
 (1) A person who contravenes [section 44B](#DLM326390) commits an offence if the person has actual knowledge that the statement or information is false in a material aspect or is materially misleading.
 
-(2) A person who commits an offence against subsection (1) is liable on conviction on indictment to,—
+(2) A person who commits an offence against subsection (1) is liable on conviction to,—
 
 - (a) in the case of an individual, imprisonment for a term not exceeding 5 years or a fine not exceeding $300,000, or to both:
 - (b) in the case of a body corporate, a fine not exceeding $1,000,000.
@@ -2249,6 +2255,7 @@ The proceedings under this subpart are civil proceedings and the usual rules of 
 <details><summary>Amendment history</summary>
 
 - Section 44C: inserted, on 29 February 2008, by [section 24](../2006/48-takeovers-amendment-act-2006.md#DLM384586) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 44C(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2329,11 +2336,12 @@ A management banning order may, for a period stated in the order of 10 years or 
 
 #### 44H Offence of contravening management banning order
 
-An individual who acts in contravention of a management banning order under [section 44F](#DLM326702) commits an offence and is liable on conviction on indictment to imprisonment for a term not exceeding 3 years or to a fine not exceeding $100,000, or to both.
+An individual who acts in contravention of a management banning order under [section 44F](#DLM326702) commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 years or to a fine not exceeding $100,000, or to both.
 
 <details><summary>Amendment history</summary>
 
 - Section 44H: inserted, on 25 October 2006, by [section 24](../2006/48-takeovers-amendment-act-2006.md#DLM384586) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 44H: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2357,11 +2365,12 @@ If conduct by a person constitutes grounds for making an order under any 1 or mo
 
 (2) The person must not, for the period of 5 years after the conviction or making of the order (without the leave of the court) be a director or promoter of, or in any way (whether directly or indirectly) be concerned or take part in the management of, an incorporated or unincorporated body (other than an overseas company, or an incorporated or unincorporated body, that does not carry on business in New Zealand).
 
-(3) An individual who acts in contravention of this section commits an offence and is liable, on conviction on indictment to imprisonment for a term not exceeding 3 years or to a fine not exceeding $100,000, or to both.
+(3) An individual who acts in contravention of this section commits an offence and is liable, on conviction to imprisonment for a term not exceeding 3 years or to a fine not exceeding $100,000, or to both.
 
 <details><summary>Amendment history</summary>
 
 - Section 44J: inserted, on 25 October 2006, by [section 24](../2006/48-takeovers-amendment-act-2006.md#DLM384586) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 44J(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2500,7 +2509,7 @@ Corporations Act 2001 s 1323(7), (8) (Aust)
 
 #### 44P Offence
 
-A person commits an offence who contravenes an order by the court under [section 44M](#DLM326726) or [section 44N](#DLM326728) that is applicable to the person and is liable on conviction on indictment,—
+A person commits an offence who contravenes an order by the court under [section 44M](#DLM326726) or [section 44N](#DLM326728) that is applicable to the person and is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment to a term not exceeding 3 years or to a fine not exceeding $100,000, or both:
 - (b) in the case of a body corporate, to a fine not exceeding $300,000.
@@ -2510,6 +2519,7 @@ Corporations Act 2001 s 1323(9), (10) (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 44P: inserted, on 25 October 2006, by [section 24](../2006/48-takeovers-amendment-act-2006.md#DLM384586) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 44P: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2520,6 +2530,18 @@ Corporations Act 2001 s 1323(9), (10) (Aust)
 <details><summary>Amendment history</summary>
 
 - Subpart 5 heading: inserted, on 25 October 2006, by [section 24](../2006/48-takeovers-amendment-act-2006.md#DLM384586) of the Takeovers Amendment Act 2006 (2006 No 48).
+
+</details>
+
+<a id="DLM5409802"></a>
+
+#### 44PA Time limit for commencing proceedings for offence under section 44H, 44J, or 44P
+
+Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, a charging document may be filed at any time in respect of an offence against [section 44H](#DLM326706), [44J](#DLM326710), or [44P](#DLM326732) of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 44PA: inserted, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2988,7 +3010,7 @@ No amendment made by this Act requires a person to comply with the principal Act
 
 ### 1 General
 
-This is a reprint of the Takeovers Act 1993. The reprint incorporates all the amendments to the Act as at 31 August 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Takeovers Act 1993. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3030,6 +3052,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Takeovers Amendment Act 2012](../2012/68-takeovers-amendment-act-2012.md#DLM4444800) (2012 No 68)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10): [section 75](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651320)
 
