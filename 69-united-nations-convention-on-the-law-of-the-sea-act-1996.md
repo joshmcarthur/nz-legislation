@@ -9,9 +9,9 @@ assent: "1996-07-26"
 
 # United Nations Convention on the Law of the Sea Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/69-united-nations-convention-on-the-law-of-the-sea-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/69-united-nations-convention-on-the-law-of-the-sea-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/69-united-nations-convention-on-the-law-of-the-sea-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/69/en/2007-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/69-united-nations-convention-on-the-law-of-the-sea-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/69-united-nations-convention-on-the-law-of-the-sea-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/69-united-nations-convention-on-the-law-of-the-sea-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/69/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2007
+**Version as at:** 1 July 2013
 
 **Assent:** 26 July 1996
 
@@ -175,13 +175,19 @@ shall carry out any activity in the Area except in pursuance of a licence.
 
 (1) Every person who, pursuant to [section 6](#DLM393786), requires a licence to carry out any activity in the Area commits an offence if that person carries out any activity in the Area otherwise than pursuant to a licence and in accordance with the conditions of the licence.
 
-(2) Every person who commits an offence against this section is liable on summary conviction to a fine not exceeding $200,000.
+(2) Every person who commits an offence against this section is liable on conviction to a fine not exceeding $200,000.
 
 (3) On convicting any person of an offence against this section, the court may, in addition to imposing a penalty under subsection (2), order that person to pay an amount not exceeding 3 times the value of any commercial gain resulting from the commission of that offence if the court is satisfied that the offence was committed in the course of producing a commercial gain.
 
 (4) For the purposes of subsection (3), the value of any gain shall be assessed by the court, and any amount ordered to be paid shall be recoverable in the same manner as a fine.
 
 1964 No 28 [s 5(7)](../1964/28-continental-shelf-act-1964.md#DLM351671); 1994 No 104 [s 409](../1994/104-maritime-transport-act-1994.md#DLM338367)
+
+<details><summary>Amendment history</summary>
+
+- Section 8(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM393789"></a>
 
@@ -232,11 +238,19 @@ shall carry out any activity in the Area except in pursuance of a licence.
 
 #### 11 Limitation of proceedings
 
-(1) Subject to subsection (2), no person shall be charged with an offence against [section 8](#DLM393788) unless an information charging that person with that offence is laid within 6 months after the matter arose.
+(1) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this Act ends on the date that is 6 months after the date on which the offence was committed.
 
-(2) Notwithstanding anything in [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, the period of 6 months shall not run while the person charged is beyond the territorial limits of New Zealand.
+(2) The period of 6 months does not run while the person charged is beyond the territorial limits of New Zealand.
+
+(3) Subsection (1) is subject to subsection (2).
 
 1994 No 104 [s 411](../1994/104-maritime-transport-act-1994.md#DLM338369)
+
+<details><summary>Amendment history</summary>
+
+- Section 11: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM393792"></a>
 
@@ -330,7 +344,7 @@ The Governor-General in Council, with the concurrence of the Chief Justice and a
 
 ### 1 General
 
-This is a reprint of the United Nations Convention on the Law of the Sea Act 1996. The reprint incorporates all the amendments to the Act as at 1 August 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the United Nations Convention on the Law of the Sea Act 1996. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -370,5 +384,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Evidence Act 2006 (2006 No 69): [section 216](../2006/69-evidence-act-2006.md#DLM394552)
