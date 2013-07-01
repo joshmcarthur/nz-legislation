@@ -9,9 +9,9 @@ assent: "1936-10-01"
 
 # Mortgagors and Lessees Rehabilitation Act 1936
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1936/33-mortgagors-and-lessees-rehabilitation-act-1936.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1936/33-mortgagors-and-lessees-rehabilitation-act-1936.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1936/33-mortgagors-and-lessees-rehabilitation-act-1936.md) · [Official version](https://www.legislation.govt.nz/act/public/1936/33/en/2007-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1936/33-mortgagors-and-lessees-rehabilitation-act-1936.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1936/33-mortgagors-and-lessees-rehabilitation-act-1936.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1936/33-mortgagors-and-lessees-rehabilitation-act-1936.md) · [Official version](https://www.legislation.govt.nz/act/public/1936/33/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2007
+**Version as at:** 1 July 2013
 
 **Assent:** 1 October 1936
 
@@ -440,11 +440,17 @@ Every list of creditors or debtors and every statement of assets and liabilities
 
 #### 34 Right to inspect filed statements
 
-(1) Any person whose name appears on any list of creditors or debtors filed by an applicant pursuant to the foregoing provisions of this Act, and any other person who claims, in writing addressed to the Registrar, that he is a creditor of the applicant, may at any time during the office hours of the court inspect the filed list of creditors or debtors or the filed statement of the applicant's assets and liabilities, and any amendment of such list or statement. If any person, not being a creditor of the applicant, knowingly makes to the Registrar for the purposes of this section a false representation to the effect that he is a creditor of the applicant, he shall be guilty of an offence, and shall be liable on summary conviction to a fine of 50 pounds.
+(1) Any person whose name appears on any list of creditors or debtors filed by an applicant pursuant to the foregoing provisions of this Act, and any other person who claims, in writing addressed to the Registrar, that he is a creditor of the applicant, may at any time during the office hours of the court inspect the filed list of creditors or debtors or the filed statement of the applicant's assets and liabilities, and any amendment of such list or statement. If any person, not being a creditor of the applicant, knowingly makes to the Registrar for the purposes of this section a false representation to the effect that he is a creditor of the applicant, he shall be guilty of an offence, and shall be liable on conviction to a fine of 50 pounds.
 
 (2) Any inspection under this section may be made personally by the creditor or debtor or person claiming to be a creditor, as aforesaid, or may be made by any other person acting as the authorised agent of a creditor or debtor.
 
 (3) Any person inspecting the list of creditors or debtors or statement of assets and liabilities pursuant to the foregoing provisions of this section may take any copy thereof or extract therefrom.
+
+<details><summary>Amendment history</summary>
+
+- Section 34(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM220244"></a>
 
@@ -829,7 +835,13 @@ Provision may from time to time be made by regulations under this Act for the pu
 
 (1) Except with the consent of the court or Adjustment Commission, no report or account of any sitting of the court or of any Adjustment Commission, or of any application, evidence, or proceedings before the court or Adjustment Commission, or of any list published in the *Gazette* as provided in the last preceding section, shall be published in any newspaper or other document.
 
-(2) Every person who publishes or causes to be published any report or account in contravention of the provisions of this section commits an offence, and shall be liable on summary conviction to a fine of 50 pounds.
+(2) Every person who publishes or causes to be published any report or account in contravention of the provisions of this section commits an offence, and shall be liable on conviction to a fine of 50 pounds.
+
+<details><summary>Amendment history</summary>
+
+- Section 65(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM220286"></a>
 
@@ -1077,7 +1089,7 @@ provided that nothing in this subsection shall be construed to continue any such
 
 ### 1 General
 
-This is a reprint of the Mortgagors and Lessees Rehabilitation Act 1936. The reprint incorporates all the amendments to the Act as at 1 August 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Mortgagors and Lessees Rehabilitation Act 1936. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1117,6 +1129,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Evidence Act 2006 (2006 No 69): [section 216](../2006/69-evidence-act-2006.md#DLM394552)
 
