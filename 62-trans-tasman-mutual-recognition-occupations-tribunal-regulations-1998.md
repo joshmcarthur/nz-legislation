@@ -10,9 +10,9 @@ gazetted: "1998-04-02"
 
 # Trans-Tasman Mutual Recognition (Occupations Tribunal) Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/62-trans-tasman-mutual-recognition-occupations-tribunal-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/62-trans-tasman-mutual-recognition-occupations-tribunal-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/62-trans-tasman-mutual-recognition-occupations-tribunal-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/62/en/2003-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/62-trans-tasman-mutual-recognition-occupations-tribunal-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/62-trans-tasman-mutual-recognition-occupations-tribunal-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/62-trans-tasman-mutual-recognition-occupations-tribunal-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/62/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2003
+**Version as at:** 1 July 2013
 
 Michael Hardie Boys, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry of Economic Development.
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [section 73](../../../act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM411362) of the Trans-Tasman Mutual Recognition Act 1997, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
 
@@ -74,9 +74,15 @@ In these regulations, unless the context otherwise requires, **the Act** means t
 
 #### 4 Fee payable in respect of application
 
-(1) An application under [section 42](../../../act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM411327) of the Act must be accompanied by a fee of $500.
+(1) An application under [section 42](../../../act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM411327) of the Act must be accompanied by a fee of $600.
 
 (2) The fee prescribed by subclause (1) is inclusive of goods and services tax.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(1): amended, on 1 July 2013, by [regulation 4](../2013/225-trans-tasman-mutual-recognition-occupations-tribunal-amendment-regulations-2013.md#DLM5186591) of the Trans-Tasman Mutual Recognition (Occupations Tribunal) Amendment Regulations 2013 (SR 2013/225).
+
+</details>
 
 <a id="DLM245787"></a>
 
@@ -144,21 +150,11 @@ The Registrar
 
 Trans-Tasman Occupations Tribunal
 
-Tribunals Division
-
 Ministry of Justice
-
-Level 5, District Court Building
-
-49 Ballance Street
-
-PO Box 5027
-
-Wellington
 
 <details><summary>Amendment history</summary>
 
-- Schedule: amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41)
+- Schedule: amended, on 1 July 2013, by [regulation 5](../2013/225-trans-tasman-mutual-recognition-occupations-tribunal-amendment-regulations-2013.md#DLM5186592) of the Trans-Tasman Mutual Recognition (Occupations Tribunal) Amendment Regulations 2013 (SR 2013/225).
 
 </details>
 
@@ -172,9 +168,9 @@ Date of notification in *Gazette*: 2 April 1998.
 
 ### 1 General
 
-This is a reprint of the Trans-Tasman Mutual Recognition (Occupations Tribunal) Regulations 1998. The reprint incorporates all the amendments to the regulations as at 1 October 2003, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Trans-Tasman Mutual Recognition (Occupations Tribunal) Regulations 1998. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -212,5 +208,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Trans-Tasman Mutual Recognition (Occupations Tribunal) Amendment Regulations 2013](../2013/225-trans-tasman-mutual-recognition-occupations-tribunal-amendment-regulations-2013.md#DLM5186584) (SR 2013/225)
 
 State Sector Amendment Act 2003 (2003 No 41): [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md)
