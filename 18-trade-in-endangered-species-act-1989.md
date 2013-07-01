@@ -9,9 +9,9 @@ assent: "1989-04-28"
 
 # Trade in Endangered Species Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/18/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/18/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 28 April 1989
 
@@ -867,11 +867,12 @@ Any officer may stop and seize any vehicle on the ground or in water, or stop in
 
 (1) Proceedings in respect of an offence against this Act shall be commenced promptly and prosecuted with due diligence if they arise in connection with the use of any vehicle or container seized under [section 39A](#DLM146599).
 
-(2) If no proceedings are taken in respect of the offence concerned within 6 months of the seizure under [section 39A](#DLM146599) of any vehicle or container, or if the proceedings concerned are discharged or dismissed, the vehicle or container shall be released from the custody of the Director-General.
+(2) If no proceedings are taken in respect of the offence concerned within 6 months of the seizure under [section 39A](#DLM146599) of any vehicle or container, or if the proceedings concerned are dismissed, the vehicle or container shall be released from the custody of the Director-General.
 
 <details><summary>Amendment history</summary>
 
 - Section 39C: inserted, on 12 August 1991, by section 7 of the Trade in Endangered Species Amendment Act 1991 (1991 No 100).
+- Section 39C(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -950,15 +951,18 @@ cannot, at the time of seizure or within 90 days from the date of seizure, be as
 
 shall be held in the custody of the Crown until—
 
-- (c) a decision is made not to lay any information or charge in respect of the alleged offence for which the specimen, receptacle, or thing was seized; or
-- (d) where such a charge or information is laid, upon the completion of proceedings in respect of the alleged offence for which the specimen, receptacle, or thing was seized, or such sooner time as the court may determine.
+- (c) a decision is made not to file any charging document in respect of the alleged offence for which the specimen, receptacle, or thing was seized; or
+- (d) where such a charging document is filed, upon the completion of proceedings in respect of the alleged offence for which the specimen, receptacle, or thing was seized, or such sooner time as the court may determine.
 
-(4) The decision whether or not to lay any information or charge in respect of an alleged offence for which any specimen, receptacle, or thing is seized under [section 39](#DLM146598) shall be made as soon as reasonably practicable after that specimen, receptacle, or thing is seized, taken possession of, or detained.
+(4) The decision whether or not to file any charging document in respect of an alleged offence for which any specimen, receptacle, or thing is seized under [section 39](#DLM146598) shall be made as soon as reasonably practicable after that specimen, receptacle, or thing is seized, taken possession of, or detained.
 
 <details><summary>Amendment history</summary>
 
 - Section 40(2)(b): amended, on 17 May 2005, by [section 3(1)](../2005/71-trade-in-endangered-species-amendment-act-2005.md#DLM348996) of the Trade in Endangered Species Amendment Act 2005 (2005 No 71).
 - Section 40(3)(b): amended, on 17 May 2005, by [section 3(2)](../2005/71-trade-in-endangered-species-amendment-act-2005.md#DLM348996) of the Trade in Endangered Species Amendment Act 2005 (2005 No 71).
+- Section 40(3)(c): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 40(3)(d): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 40(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 40(4): amended, on 17 May 2005, by [section 3(3)](../2005/71-trade-in-endangered-species-amendment-act-2005.md#DLM348996) of the Trade in Endangered Species Amendment Act 2005 (2005 No 71).
 
 </details>
@@ -969,7 +973,7 @@ shall be held in the custody of the Crown until—
 
 Subject to subsection (1) of section 39 and subsections (1) and (2) of [section 40](#DLM147011), where any specimen, receptacle, or thing has been seized under [section 39](#DLM146598) and not previously returned by the court pursuant to the proviso to subsection (4) of section 39, then—
 
-- (a) on a decision being made not to lay an information or charge; or
+- (a) on a decision being made not to file a charging document; or
 - (b) on the acquittal of any person charged with an offence for which the specimen, receptacle, or thing is subject to forfeiture—
 
 such specimen, receptacle, or thing shall forthwith be released from the custody of the Crown to the owner or person who had possession of the specimen, receptacle, or thing at the time of seizure.
@@ -978,6 +982,7 @@ such specimen, receptacle, or thing shall forthwith be released from the custody
 
 - Section 41: amended, on 17 May 2005, by [section 4](../2005/71-trade-in-endangered-species-amendment-act-2005.md#DLM348997) of the Trade in Endangered Species Amendment Act 2005 (2005 No 71).
 - Section 41: amended, on 12 August 1991, by section 8 of the Trade in Endangered Species Amendment Act 1991 (1991 No 100).
+- Section 41(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1045,17 +1050,17 @@ such specimen, receptacle, or thing shall forthwith be released from the custody
 - (b) trades in any specimen of a threatened species without the appropriate permit or certificate granted under any of [sections 17 to 20](#DLM146549); or
 - (c) trades in any specimen of an exploited species without the appropriate permit or certificate granted under any of [sections 21 to 24](#DLM146555).
 
-(2) Every person who commits an offence against subsection (1)(a) is liable on conviction on indictment,—
+(2) Every person who commits an offence against subsection (1)(a) is liable on conviction,—
 
 - (a) in the case of a natural person, to imprisonment for a term not exceeding 5 years or to a fine not exceeding $100,000, or to both:
 - (b) in the case of a body corporate, to a fine not exceeding $200,000.
 
-(3) Every person who commits an offence against subsection (1)(b) is liable on conviction on indictment,—
+(3) Every person who commits an offence against subsection (1)(b) is liable on conviction,—
 
 - (a) in the case of a natural person, to imprisonment for a term not exceeding 3 years or to a fine not exceeding $50,000, or to both:
 - (b) in the case of a body corporate, to a fine not exceeding $100,000.
 
-(4) Every person who commits an offence against subsection (1)(c) is liable on summary conviction,—
+(4) Every person who commits an offence against subsection (1)(c) is liable on conviction,—
 
 - (a) in the case of a natural person, to a fine not exceeding $37,500:
 - (b) in the case of a body corporate, to a fine not exceeding $75,000.
@@ -1063,6 +1068,9 @@ such specimen, receptacle, or thing shall forthwith be released from the custody
 <details><summary>Amendment history</summary>
 
 - Section 44: substituted, on 12 August 1991, by section 9 of the Trade in Endangered Species Amendment Act 1991 (1991 No 100).
+- Section 44(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 44(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 44(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1075,17 +1083,17 @@ such specimen, receptacle, or thing shall forthwith be released from the custody
 - (a) has been imported or introduced from the sea into New Zealand otherwise than in accordance with this Act; or
 - (b) is intended to be exported or re-exported from New Zealand otherwise than in accordance with this Act.
 
-(2) Every person who commits an offence against subsection (1) in respect of a specimen of an endangered species is liable on conviction on indictment,—
+(2) Every person who commits an offence against subsection (1) in respect of a specimen of an endangered species is liable on conviction,—
 
 - (a) in the case of a natural person, to imprisonment for a term not exceeding 5 years or to a fine not exceeding $100,000, or to both:
 - (b) in the case of a body corporate, to a fine not exceeding $200,000.
 
-(3) Every person who commits an offence against subsection (1) in respect of a specimen of a threatened species is liable on conviction on indictment,—
+(3) Every person who commits an offence against subsection (1) in respect of a specimen of a threatened species is liable on conviction,—
 
 - (a) in the case of a natural person, to imprisonment for a term not exceeding 3 years or to a fine not exceeding $50,000, or to both:
 - (b) in the case of a body corporate, to a fine not exceeding $100,000.
 
-(4) Every person who commits an offence against subsection (1) in respect of a specimen of an exploited species is liable on summary conviction,—
+(4) Every person who commits an offence against subsection (1) in respect of a specimen of an exploited species is liable on conviction,—
 
 - (a) in the case of a natural person, to a fine not exceeding $37,500:
 - (b) in the case of a body corporate, to a fine not exceeding $75,000.
@@ -1094,6 +1102,9 @@ such specimen, receptacle, or thing shall forthwith be released from the custody
 
 - Section 45: substituted, on 12 August 1991, by section 9 of the Trade in Endangered Species Amendment Act 1991 (1991 No 100).
 - Section 45(1): amended, on 14 May 1998, by [section 12](../1998/17-trade-in-endangered-species-amendment-act-1998.md#DLM425617) of the Trade in Endangered Species Amendment Act 1998 (1998 No 17).
+- Section 45(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 45(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 45(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1103,7 +1114,7 @@ such specimen, receptacle, or thing shall forthwith be released from the custody
 
 (1) Every person commits an offence who fails to comply with any of the conditions specified by the Director-General in respect of any permit or certificate granted to him or her under [Part 1](#DLM146536).
 
-(2) Every person who commits an offence against subsection (1) is liable on summary conviction,—
+(2) Every person who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of a natural person, to a fine not exceeding $10,000:
 - (b) in the case of a body corporate, to a fine not exceeding $20,000.
@@ -1111,6 +1122,7 @@ such specimen, receptacle, or thing shall forthwith be released from the custody
 <details><summary>Amendment history</summary>
 
 - Section 46: substituted, on 12 August 1991, by section 9 of the Trade in Endangered Species Amendment Act 1991 (1991 No 100).
+- Section 46(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1123,11 +1135,12 @@ such specimen, receptacle, or thing shall forthwith be released from the custody
 - (a) makes a statement that he or she knows to be false in a material particular; or
 - (b) recklessly makes a statement that is false in a material particular.
 
-(2) Every person who commits an offence against subsection (1) is liable on summary conviction to imprisonment for a term not exceeding 2 years or to a fine not exceeding $5,000.
+(2) Every person who commits an offence against subsection (1) is liable on conviction to imprisonment for a term not exceeding 2 years or to a fine not exceeding $5,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 47: substituted, on 12 August 1991, by section 9 of the Trade in Endangered Species Amendment Act 1991 (1991 No 100).
+- Section 47(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1141,7 +1154,13 @@ Every person commits an offence against this Act who intentionally obstructs or 
 
 #### 49 General offence
 
-Every person who commits an offence against this Act for which no penalty is provided otherwise than in this section is liable, on summary conviction, to a fine not exceeding $2,000.
+Every person who commits an offence against this Act for which no penalty is provided otherwise than in this section is liable, on conviction, to a fine not exceeding $2,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 49: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM147036"></a>
 
@@ -2464,88 +2483,11 @@ The Governor-General may from time to time, by Order in Council, make regulation
 | 12 | Logs, sawn wood, veneer sheets, plywood, and essential oil (excluding finished products packaged and ready for retail trade). |
 | 13 | Kernel and any derivative thereof. |
 
-**Search and Surveillance Act 2012**
-
-2012-04-05
-
-see section 2
-
-<a id="DLM4847278"></a>
-
-#### 1 Title
-
-This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
-
-<a id="DLM4847279"></a>
-
-#### 2 Commencement
-
-(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
-
-(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
-
-(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
-
-(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
-
-<details><summary>Amendment history</summary>
-
-- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
-
-</details>
-
-<a id="DLM4847282"></a>
-
-## Part 1 General provisions
-
-<a id="DLM4847283"></a>
-
-#### 5 Purpose
-
-The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
-
-- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
-- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
-- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
-
-<a id="DLM4847284"></a>
-
-## Part 5 Amendments, repeals, and miscellaneous provisions
-
-<a id="DLM4847285"></a>
-
-### Subpart 4 Regulation-making powers, transitional provisions, and review provision
-
-### Transitional provisions
-
-<a id="DLM4847287"></a>
-
-#### 351 Transitional provision relating to provisions brought into force under section 2
-
-(1) Despite any amendment in Part 5 of this Act,—
-
-- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
-
-(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
-
-(3) In this section,—
-
-**authorising Act** means an Act amended by Part 5
-
-**continuing warrant** means a warrant or other authority issued under an authorising Act—
-
-- (a) before the relevant commencement; or
-- (b) on or after that date on an application made before that date
-
-**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
-
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Trade in Endangered Species Act 1989. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Trade in Endangered Species Act 1989. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2587,6 +2529,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 303](../2012/24-search-and-surveillance-act-2012.md#DLM2137084)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Trade in Endangered Species Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/369-trade-in-endangered-species-order-2011.md) (SR 2011/369)
 
