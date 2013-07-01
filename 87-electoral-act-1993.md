@@ -9,9 +9,9 @@ assent: "1993-08-17"
 
 # Electoral Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 17 August 1993
 
@@ -1338,11 +1338,17 @@ The Chairperson and every member of the Commission who holds office under [secti
 
 #### 30 Extraordinary vacancies
 
-The Chairperson or any member of the Commission who holds office under [section 28(2)(e)](#DLM308185) or section 28(3)(b) may resign his or her appointment by writing addressed to the Governor-General, in which case, or in case of any such member being convicted of any indictable offence, or of his or her refusing to act, or of his or her death or mental or physical incapacity, or of his or her absence from New Zealand when his or her services are required, the Governor-General may, by Order in Council, appoint another person in his or her stead on the same nomination as in the case of the original appointment:
+The Chairperson or any member of the Commission who holds office under [section 28(2)(e)](#DLM308185) or section 28(3)(b) may resign his or her appointment by writing addressed to the Governor-General, in which case, or in case of any such member being convicted of an offence punishable by imprisonment for life or by 2 or more years' imprisonment, or of his or her refusing to act, or of his or her death or mental or physical incapacity, or of his or her absence from New Zealand when his or her services are required, the Governor-General may, by Order in Council, appoint another person in his or her stead on the same nomination as in the case of the original appointment:
 
 provided that, if Parliament is not in session at the time, an appointment of a member to represent the Government or the Opposition may be made on the nomination of the Prime Minister or of the Leader of the Opposition, as the case may be.
 
 1956 No 107 s 15(7); 1991 No 68 s 2(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 30: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM308188"></a>
 
@@ -1747,13 +1753,14 @@ The following persons are not qualified to be a candidate or to be elected as a 
 
 #### 48 Offence for public servant or Returning Officer to sit
 
-Every member of Parliament who sits or votes therein after his or her seat has become vacant by reason of that member having become a public servant or having been appointed as a Returning Officer, knowing that his or her seat is so vacant, shall be liable on summary conviction to a fine not exceeding $400.
+Every member of Parliament who sits or votes therein after his or her seat has become vacant by reason of that member having become a public servant or having been appointed as a Returning Officer, knowing that his or her seat is so vacant, shall be liable on conviction to a fine not exceeding $400.
 
 1956 No 107 s 26; 1990 No 1 s 3(1)
 
 <details><summary>Amendment history</summary>
 
 - Section 48 heading: amended, on 1 October 2010, by [section 12(1)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469756) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 48: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 48: amended, on 1 October 2010, by [section 12(2)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469756) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
 </details>
@@ -1908,7 +1915,7 @@ he or she shall, on the date on which his or her election is so given to his or 
 - (cb) if he or she accepts nomination as, or otherwise agrees to be, a candidate for election, or agrees to appointment as—
   - (i) a member of Parliament (or other governing body) of a country, State, territory, or municipality, in any country other than New Zealand; or
   - (ii) a member of any governing body of any association of countries, States, territories, or municipalities exercising governing powers, of which New Zealand is not a member (for example, the European Union); or
-- (d) if he or she is convicted of a crime punishable by imprisonment for a term of 2 years or upwards, or is convicted of a corrupt practice, or is reported by the High Court in its report on the trial of an election petition to have been proved guilty of a corrupt practice; or
+- (d) if he or she is convicted of an offence punishable by imprisonment for life or by 2 or more years' imprisonment, or is convicted of a corrupt practice, or is reported by the High Court in its report on the trial of an election petition to have been proved guilty of a corrupt practice; or
 - (e) if he or she becomes a public servant; or
 - (ea) if he or she is appointed as a Returning Officer; or
 - (f) if he or she resigns his or her seat by signing a written notice that is addressed and delivered to the Speaker; or
@@ -1926,6 +1933,7 @@ he or she shall, on the date on which his or her election is so given to his or 
 - Section 55(1)(b): substituted, on 18 September 2005, by [section 5(1)](../2004/99-electoral-amendment-act-2004.md#DLM322666) of the Electoral Amendment Act 2004 (2004 No 99).
 - Section 55(1)(ca): inserted, on 18 September 2005, by [section 5(2)](../2004/99-electoral-amendment-act-2004.md#DLM322666) of the Electoral Amendment Act 2004 (2004 No 99).
 - Section 55(1)(cb): inserted, on 18 September 2005, by [section 5(2)](../2004/99-electoral-amendment-act-2004.md#DLM322666) of the Electoral Amendment Act 2004 (2004 No 99).
+- Section 55(1)(d): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 55(1)(ea): inserted, on 1 October 2010, by [section 13](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469757) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 55(1)(f): substituted, on 28 February 2002, by [section 9(1)](../2002/1-electoral-amendment-act-2002.md#DLM130214) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 55(1)(j): repealed, on 28 February 2002, by [section 9(2)](../2002/1-electoral-amendment-act-2002.md#DLM130214) of the Electoral Amendment Act 2002 (2002 No 1).
@@ -2021,7 +2029,7 @@ Despite [section 55(1)(b) and (c)](#DLM308531), the seat of a member of Parliame
 
 (4) If the report is to the effect that the member is mentally disordered the Speaker shall, at the expiration of 6 months from the date of the report if Parliament is then in session, and, if not, then as soon as may be after the date of the commencement of the next ensuing session, require the said Director-General, together with the said medical practitioner or some other medical practitioner named by the Speaker, again to visit and examine the member; and, if they report that he or she is still mentally disordered, the Speaker shall forthwith lay both reports before the House of Representatives, and thereupon the seat of the member shall be vacant.
 
-(5) Every person having charge of any hospital in which any member of Parliament is so received or detained, who wilfully commits a breach of subsection (2) shall be liable on summary conviction to a fine not exceeding $2,000.
+(5) Every person having charge of any hospital in which any member of Parliament is so received or detained, who wilfully commits a breach of subsection (2) shall be liable on conviction to a fine not exceeding $2,000.
 
 1956 No 107 s 33; 1990 No 1 s 4(1)
 
@@ -2029,6 +2037,7 @@ Despite [section 55(1)(b) and (c)](#DLM308531), the seat of a member of Parliame
 
 - Section 56(3): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 56(4): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 56(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2036,15 +2045,17 @@ Despite [section 55(1)(b) and (c)](#DLM308531), the seat of a member of Parliame
 
 #### 57 Registrar of court to notify cause of vacancy in certain cases
 
-(1) The Registrar of the court in which any member of Parliament has been convicted of a crime punishable by imprisonment for a term of 2 years or upwards, or has been convicted of a corrupt practice, shall, within 48 hours after the conviction, notify the fact to the Speaker.
+(1) The Registrar of the court in which any member of Parliament has been convicted of an offence punishable by imprisonment for life or by 2 or more years' imprisonment, or has been convicted of a corrupt practice, shall, within 48 hours after the conviction, notify the fact to the Speaker.
 
-(2) Every person commits an offence and shall be liable on summary conviction to a fine not exceeding $100 who, being the Registrar of a court, fails to send any notice required by subsection (1).
+(2) Every person commits an offence and shall be liable on conviction to a fine not exceeding $100 who, being the Registrar of a court, fails to send any notice required by subsection (1).
 
 1956 No 107 s 34; 1975 No 28 s 12(e); 1990 No 1 s 5(1)
 
 <details><summary>Amendment history</summary>
 
+- Section 57(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 57(1): amended, on 28 February 2002, by [section 10](../2002/1-electoral-amendment-act-2002.md#DLM130215) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 57(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2054,13 +2065,14 @@ Despite [section 55(1)(b) and (c)](#DLM308531), the seat of a member of Parliame
 
 (1) The Registrar of Births and Deaths by whom the death of any member of Parliament is registered shall, within 12 hours of making the registration, notify the fact to the Speaker.
 
-(2) Every person commits an offence and shall be liable on summary conviction to a fine not exceeding $100 who, being a Registrar of Births and Deaths, fails to send any notice required by subsection (1).
+(2) Every person commits an offence and shall be liable on conviction to a fine not exceeding $100 who, being a Registrar of Births and Deaths, fails to send any notice required by subsection (1).
 
 1956 No 107 s 35; 1990 No 1 s 5(1)
 
 <details><summary>Amendment history</summary>
 
 - Section 58(1): amended, on 28 February 2002, by [section 11](../2002/1-electoral-amendment-act-2002.md#DLM130216) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 58(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2885,7 +2897,7 @@ Except as provided in [sections 76 to 78](#DLM308829),—
 
 (7) No person who applies for registration as an elector shall be liable to prosecution for an earlier failure to apply for registration as an elector.
 
-(8) Every person who commits an offence against this section shall be liable on summary conviction to a fine not exceeding $100 on a first conviction, and to a fine not exceeding $200 on any subsequent conviction.
+(8) Every person who commits an offence against this section shall be liable on conviction to a fine not exceeding $100 on a first conviction, and to a fine not exceeding $200 on any subsequent conviction.
 
 (9) Notwithstanding anything in subsections (1) to (7) or in [section 72(9)](#DLM308818), no person is required to apply for registration as an elector while that person is living on Campbell Island or Raoul Island.
 
@@ -2897,6 +2909,7 @@ Except as provided in [sections 76 to 78](#DLM308829),—
 - Section 82(4A): inserted, on 17 August 2011, by [section 8](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367620) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 82(4A): amended, on 1 July 2012, by [section 52(17)(c)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 82(4B): inserted, on 17 August 2011, by [section 8](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367620) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 82(8): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3249,7 +3262,7 @@ the person holding office as that welfare guardian or the person holding office 
 
 (3) Every person commits an offence who knowingly and wilfully fails to comply with subsection (1) or subsection (2).
 
-(4) Every person who commits an offence against this section shall be liable on summary conviction to a fine not exceeding $50 on a first conviction, and to a fine not exceeding $100 on any subsequent conviction.
+(4) Every person who commits an offence against this section shall be liable on conviction to a fine not exceeding $50 on a first conviction, and to a fine not exceeding $100 on any subsequent conviction.
 
 1956 No 107 s 44; 1990 No 1 s 13(1)
 
@@ -3257,6 +3270,7 @@ the person holding office as that welfare guardian or the person holding office 
 
 - Section 90(2A): inserted, on 17 August 2011, by [section 11](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367627) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 90(2A): amended, on 1 July 2012, by [section 52(17)(h)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 90(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -4426,7 +4440,7 @@ exercise in respect of that person’s name, and without further evidence or inq
 
 (1) Every person commits an offence who knowingly and wilfully supplies, receives, or uses information supplied in electronic form, or derived from information supplied in electronic form, under [section 112](#DLM309170), [113](#DLM309174), or [114](#DLM309195) for a purpose other than a purpose authorised by those sections.
 
-(2) Every person who commits an offence against this section is liable on summary conviction,—
+(2) Every person who commits an offence against this section is liable on conviction,—
 
 - (a) in the case of information supplied, received, or used for a commercial purpose, to a fine not exceeding $50,000; or
 - (b) in any other case, to a fine not exceeding $10,000.
@@ -4436,6 +4450,7 @@ exercise in respect of that person’s name, and without further evidence or inq
 <details><summary>Amendment history</summary>
 
 - Section 116(1): substituted, on 18 March 2002, by [section 40](../2002/1-electoral-amendment-act-2002.md#DLM130284) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 116(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -4452,7 +4467,7 @@ exercise in respect of that person’s name, and without further evidence or inq
 
 (3) It shall not be an offence against subsection (1) to process, manipulate, or otherwise change information obtained pursuant to any of the provisions of [sections 112 to 114](#DLM309170) or contained in any habitation index or any printed roll into a different form if the information was obtained under this Act more than 10 years before the date on which the processing or manipulation is done or the change is effected.
 
-(4) Every person who commits a breach of subsection (1) is liable on summary conviction to a fine not exceeding $50,000.
+(4) Every person who commits a breach of subsection (1) is liable on conviction to a fine not exceeding $50,000.
 
 (5) Every person commits an offence who—
 
@@ -4461,12 +4476,19 @@ exercise in respect of that person’s name, and without further evidence or inq
 
 any information the production of which contravenes subsection (1).
 
-(6) Every person who commits a breach of subsection (5) is liable on summary conviction,—
+(6) Every person who commits a breach of subsection (5) is liable on conviction,—
 
 - (a) where the use or supply was for a commercial purpose, to a fine not exceeding $50,000; or
 - (b) where the use or supply was for any other purpose, to a fine not exceeding $10,000.
 
 1956 No 107 s 64BC; 1990 No 1 s 28(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 117(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 17(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM309411"></a>
 
@@ -4474,7 +4496,7 @@ any information the production of which contravenes subsection (1).
 
 (1) Every person commits an offence who knowingly and wilfully supplies, receives, or uses information of a kind described in [section 111C(2)](#DLM309162) that is provided by, or derived from information provided by, the Electoral Commission under [section 111D](#DLM309164), for any purpose other than a purpose authorised by section 111D(4) or [section 111F(4)](#DLM309168).
 
-(2) Every person who commits an offence against this section is liable on summary conviction,—
+(2) Every person who commits an offence against this section is liable on conviction,—
 
 - (a) in the case of information supplied, received, or used for a commercial purpose, to a fine not exceeding $50,000; or
 - (b) in any other case, to a fine not exceeding $10,000.
@@ -4483,6 +4505,7 @@ any information the production of which contravenes subsection (1).
 
 - Section 117A: inserted, on 10 November 2003, by [section 41](../2002/1-electoral-amendment-act-2002.md#DLM130285) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 117A(1): amended, on 1 July 2012, by [section 52(17)(s)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 117A(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -4490,12 +4513,13 @@ any information the production of which contravenes subsection (1).
 
 #### 118 False statements or declarations
 
-Every person who knowingly and wilfully makes a false statement in any application, certificate, declaration, or information supplied (by written notice or electronically) under [section 82(4A)](#DLM308853), [83A(3)](#DLM308860), or [90](#DLM308884) for the purposes of this Part shall be liable on summary conviction to a fine not exceeding $2,000 or to imprisonment for a term not exceeding 3 months.
+Every person who knowingly and wilfully makes a false statement in any application, certificate, declaration, or information supplied (by written notice or electronically) under [section 82(4A)](#DLM308853), [83A(3)](#DLM308860), or [90](#DLM308884) for the purposes of this Part shall be liable on conviction to a fine not exceeding $2,000 or to imprisonment for a term not exceeding 3 months.
 
 1956 No 107 s 66; 1975 No 28 s 46; 1990 No 1 s 31(1)
 
 <details><summary>Amendment history</summary>
 
+- Section 118: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 118: amended, on 17 August 2011, by [section 36](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367653) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 
 </details>
@@ -4504,13 +4528,19 @@ Every person who knowingly and wilfully makes a false statement in any applicati
 
 #### 119 Wilfully misleading Registrar
 
-Every person shall for each offence be liable on summary conviction to a fine not exceeding $2,000 who—
+Every person shall for each offence be liable on conviction to a fine not exceeding $2,000 who—
 
 - (a) wilfully misleads any Registrar in the compilation of any roll or list, or wilfully enters or causes to be entered thereon any false or fictitious name or qualification or the name of any person whom he or she knows to be dead:
 - (b) signs the name of any person, whether requested to do so or not, or any false or fictitious name to any form of application or objection for the purposes of this Part either as applicant, objector, or witness:
 - (c) signs his or her name as witness to any signature upon any such form of application or objection without either seeing the signature written or hearing the person signing declare that the signature is in his or her own handwriting and that the name so signed is his or her own proper name.
 
 1956 No 107 s 67(1); 1980 No 29 s 5(7); 1990 No 1 s 32(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 119: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM309415"></a>
 
@@ -4530,9 +4560,15 @@ Where the Registrar believes that any person has committed an offence against [s
 
 #### 121 Failure to deliver application
 
-Every person shall be liable on summary conviction to a fine not exceeding $2,000 who, having obtained possession of an application for registration signed by any other person for the purpose of being delivered to the Registrar for registration, wilfully fails so to deliver it so that the applicant’s name is not entered on the roll.
+Every person shall be liable on conviction to a fine not exceeding $2,000 who, having obtained possession of an application for registration signed by any other person for the purpose of being delivered to the Registrar for registration, wilfully fails so to deliver it so that the applicant’s name is not entered on the roll.
 
 1956 No 107 s 68; 1980 No 29 s 5(7); 1990 No 1 s 33(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 121: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Miscellaneous provisions
 
@@ -6048,7 +6084,7 @@ The provisions of this Act as to an equality of votes between constituency candi
 - (b) the use of the school shall be granted in the order of receipt of applications by or on behalf of the candidates:
 - (c) no candidate shall have the use of the same room on a second occasion if any other candidate who has not before used it desires to make use of it at the same time under this section.
 
-(2) If it is proved that any such meeting was not a public meeting within the meaning of this section, the person by whom and the candidate on whose behalf the meeting was convened shall each be liable on summary conviction to a fine not exceeding $1,000.
+(2) If it is proved that any such meeting was not a public meeting within the meaning of this section, the person by whom and the candidate on whose behalf the meeting was convened shall each be liable on conviction to a fine not exceeding $1,000.
 
 (3) For the purposes of this section, the term **candidate** means—
 
@@ -6056,6 +6092,12 @@ The provisions of this Act as to an equality of votes between constituency candi
 - (b) any person whose name has been included in a list submitted under [section 127](#DLM309429).
 
 1956 No 107 s 90; 1975 No 28 s 35(1)(a); 1990 No 1 s 42(1), (2)
+
+<details><summary>Amendment history</summary>
+
+- Section 154(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Polling at elections
 
@@ -6246,9 +6288,9 @@ The provisions of this Act as to an equality of votes between constituency candi
 
 (2) Where any such worker is required to work after 3 o’clock in the afternoon of polling day for the purpose of carrying on any essential work or service, his or her employer shall on that day allow the worker to leave his or her work for a reasonable time for the purpose of voting, and it shall not be lawful for the employer to make any deduction from any remuneration payable to the worker in respect of any time, not exceeding 2 hours, occupied in voting as aforesaid.
 
-(3) Every person commits an offence and shall be liable on summary conviction to a fine not exceeding $1,000 who contravenes subsection (1) or subsection (2).
+(3) Every person commits an offence and shall be liable on conviction to a fine not exceeding $1,000 who contravenes subsection (1) or subsection (2).
 
-(4) Every master of a ship that happens to be in any port in New Zealand at the time of any general election or by-election in any district, at the request of any of the crew being registered or qualified to be registered as electors of that district, shall allow them to go ashore at a proper time to admit of their voting at the election; and every master who without reasonable cause commits any breach of this subsection shall be liable on summary conviction to a fine not exceeding $1,000.
+(4) Every master of a ship that happens to be in any port in New Zealand at the time of any general election or by-election in any district, at the request of any of the crew being registered or qualified to be registered as electors of that district, shall allow them to go ashore at a proper time to admit of their voting at the election; and every master who without reasonable cause commits any breach of this subsection shall be liable on conviction to a fine not exceeding $1,000.
 
 (5) For the purposes of this section,—
 
@@ -6264,9 +6306,11 @@ The provisions of this Act as to an equality of votes between constituency candi
 
 <details><summary>Amendment history</summary>
 
-- Section 162 **employer**: inserted, on 1 April 2004, by [section 91(2)](../2003/129-holidays-act-2003.md#DLM237502) of the Holidays Act 2003 (2003 No 129).
-- Section 162 **employer** and **worker**: repealed, on 1 April 2004, by [section 91(2)](../2003/129-holidays-act-2003.md#DLM237502) of the Holidays Act 2003 (2003 No 129).
-- Section 162 **worker**: added, on 1 April 2004, by [section 91(2)](../2003/129-holidays-act-2003.md#DLM237502) of the Holidays Act 2003 (2003 No 129).
+- Section 162(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 162(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 162(5) **employer**: inserted, on 1 April 2004, by [section 91(2)](../2003/129-holidays-act-2003.md#DLM237502) of the Holidays Act 2003 (2003 No 129).
+- Section 162(5) **employer** and **worker**: repealed, on 1 April 2004, by [section 91(2)](../2003/129-holidays-act-2003.md#DLM237502) of the Holidays Act 2003 (2003 No 129).
+- Section 162(5) **worker**: added, on 1 April 2004, by [section 91(2)](../2003/129-holidays-act-2003.md#DLM237502) of the Holidays Act 2003 (2003 No 129).
 
 </details>
 
@@ -6327,7 +6371,7 @@ No person not actually engaged in voting may remain in a polling place other tha
 - (a) all the constituency candidates in alphabetical order with their party designations; and
 - (b) all the parties in alphabetical order who have submitted a party list, and the names of the candidates on each list in the order of preference submitted by the party in accordance with [section 127](#DLM309429).
 
-(2) Every person who offends against this section shall be liable on summary conviction to a fine not exceeding $400 and may at once be removed from the polling place by order of the manager.
+(2) Every person who offends against this section shall be liable on conviction to a fine not exceeding $400 and may at once be removed from the polling place by order of the manager.
 
 1956 No 107 s 103; 1990 No 1 s 53(1)
 
@@ -6335,6 +6379,7 @@ No person not actually engaged in voting may remain in a polling place other tha
 
 - Section 165 heading: amended, on 28 February 2002, by [section 101(1)](../2002/1-electoral-amendment-act-2002.md#DLM131138) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 165(1): amended, on 28 February 2002, by [section 101(1)](../2002/1-electoral-amendment-act-2002.md#DLM131138) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 165(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 165(2): amended, on 28 February 2002, by [section 101(1)](../2002/1-electoral-amendment-act-2002.md#DLM131138) of the Electoral Amendment Act 2002 (2002 No 1).
 
 </details>
@@ -6350,9 +6395,9 @@ No person not actually engaged in voting may remain in a polling place other tha
 
 (2) In every such case the issuing officer shall require the questions to be answered in writing signed by the person to whom they are put.
 
-(3) Every person to whom those questions are put who does not answer them, or does not answer the first in the affirmative and the second in the negative, shall be liable on summary conviction to a fine not exceeding $1,000, and shall be prohibited from voting then or afterwards at that election.
+(3) Every person to whom those questions are put who does not answer them, or does not answer the first in the affirmative and the second in the negative, shall be liable on conviction to a fine not exceeding $1,000, and shall be prohibited from voting then or afterwards at that election.
 
-(4) Every person who wilfully and knowingly makes a false answer to either of the questions that the issuing officer may put to that person under this section shall be liable on summary conviction to a fine not exceeding $1,000.
+(4) Every person who wilfully and knowingly makes a false answer to either of the questions that the issuing officer may put to that person under this section shall be liable on conviction to a fine not exceeding $1,000.
 
 1956 No 107 s 104; 1990 No 1 s 54(1)
 
@@ -6360,6 +6405,8 @@ No person not actually engaged in voting may remain in a polling place other tha
 
 - Section 166(1): amended, on 28 February 2002, by [section 101(1)](../2002/1-electoral-amendment-act-2002.md#DLM131138) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 166(2): amended, on 28 February 2002, by [section 101(1)](../2002/1-electoral-amendment-act-2002.md#DLM131138) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 166(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 166(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 166(4): amended, on 28 February 2002, by [section 101(1)](../2002/1-electoral-amendment-act-2002.md#DLM131138) of the Electoral Amendment Act 2002 (2002 No 1).
 
 </details>
@@ -6382,11 +6429,12 @@ No person not actually engaged in voting may remain in a polling place other tha
 - (d) ensure that the official mark of the issuing officer is placed on the ballot paper to indicate that it was issued by an authorised person:
 - (e) issue the ballot paper to the elector.
 
-(4) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who, being an issuing officer, fails to comply with the requirements of this section.
+(4) Every person commits an offence and is liable on conviction to a fine not exceeding $1,000 who, being an issuing officer, fails to comply with the requirements of this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 167: substituted, on 28 February 2002, by [section 65(1)](../2002/1-electoral-amendment-act-2002.md#DLM130655) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 167(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -6453,7 +6501,7 @@ No person not actually engaged in voting may remain in a polling place other tha
 
 (4) Any elector voting as a special voter may vote in the manner prescribed by this section, with any necessary modifications, or in any manner prescribed by regulations made under this Act.
 
-(5) Every person commits an offence, and shall be liable on summary conviction to a fine not exceeding $1,000, who, being a person who is present in accordance with this section or with any regulations when an elector votes, communicates at any time to any person any information obtained as to the constituency candidate or party for whom the voter is about to vote or has voted, or as to the number on the ballot paper given to the voter.
+(5) Every person commits an offence, and shall be liable on conviction to a fine not exceeding $1,000, who, being a person who is present in accordance with this section or with any regulations when an elector votes, communicates at any time to any person any information obtained as to the constituency candidate or party for whom the voter is about to vote or has voted, or as to the number on the ballot paper given to the voter.
 
 (6) Regulations made under [section 267](#DLM310486) may make provision for electors who are wholly or partially blind to vote by means of devices that enable them to vote without assistance despite the fact that they are wholly or partially blind.
 
@@ -6462,6 +6510,7 @@ No person not actually engaged in voting may remain in a polling place other tha
 <details><summary>Amendment history</summary>
 
 - Section 170(2): amended, on 28 February 2002, by [section 101(1)](../2002/1-electoral-amendment-act-2002.md#DLM131138) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 170(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 170(5): amended, on 6 December 1995, by [section 48](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370855) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
 
 </details>
@@ -6730,7 +6779,7 @@ provided that the ballot paper of any such person shall not be deposited in the 
 
 #### 174G Offences in relation to count of early votes conducted before close of poll
 
-(1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $2,000 who,—
+(1) Every person commits an offence and is liable on conviction to a fine not exceeding $2,000 who,—
 
 - (a) not being a scrutineer appointed under [section 174F](#DLM309869), enters, on polling day, a restricted area without the express authorisation of the Returning Officer; or
 - (b) being a scrutineer appointed under [section 174F](#DLM309869), enters, on polling day, a restricted area with a device that enables information to be conveyed to a person or machine outside the area; or
@@ -6741,6 +6790,7 @@ provided that the ballot paper of any such person shall not be deposited in the 
 <details><summary>Amendment history</summary>
 
 - Section 174G: inserted, on 28 February 2002, by [section 67(1)](../2002/1-electoral-amendment-act-2002.md#DLM130658) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 174G(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -7467,11 +7517,12 @@ provided that, before declaring any candidates to be elected under subsection (5
 - (a) the Returning Officer must give or send the printer a receipt specifying the total number of ballot papers received by the Returning Officer; and
 - (b) the printer must see that all copies of ballot papers other than those delivered to the Returning Officer are immediately destroyed.
 
-(4) Every person commits an offence and is liable on summary conviction to a fine of $2,000 who fails to comply with a requirement imposed on the person by this section.
+(4) Every person commits an offence and is liable on conviction to a fine of $2,000 who fails to comply with a requirement imposed on the person by this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 196: substituted, on 28 February 2002, by [section 79](../2002/1-electoral-amendment-act-2002.md#DLM130685) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 196(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -7479,13 +7530,15 @@ provided that, before declaring any candidates to be elected under subsection (5
 
 #### 196A Unlawful possession of ballot paper
 
-(1) Every person is liable on summary conviction to a fine not exceeding $2,000 who, without authority under this Act or regulations made under this Act, obtains possession of any ballot paper.
+(1) Every person is liable on conviction to a fine not exceeding $2,000 who, without authority under this Act or regulations made under this Act, obtains possession of any ballot paper.
 
-(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $2,000 who retains any ballot paper in his or her possession after leaving a polling place.
+(2) Every person commits an offence and is liable on conviction to a fine not exceeding $2,000 who retains any ballot paper in his or her possession after leaving a polling place.
 
 <details><summary>Amendment history</summary>
 
 - Section 196A: inserted, on 28 February 2002, by [section 79](../2002/1-electoral-amendment-act-2002.md#DLM130685) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 196A(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 196A(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -7495,7 +7548,7 @@ provided that, before declaring any candidates to be elected under subsection (5
 
 #### 197 Interfering with or influencing voters
 
-(1) Every person commits an offence and shall be liable on summary conviction to a fine not exceeding $20,000 who at an election—
+(1) Every person commits an offence and shall be liable on conviction to a fine not exceeding $20,000 who at an election—
 
 - (a) in any way interferes with any elector, either in the polling place or while the elector is on the way to the polling place with the intention of influencing the elector or advising the elector as to the elector’s vote:
 - (b) at any time on polling day before the close of the poll in or in view or hearing of any public place holds or takes part in any demonstration or procession having direct or indirect reference to the poll by any means whatsoever:
@@ -7546,6 +7599,7 @@ provided that, before declaring any candidates to be elected under subsection (5
 
 <details><summary>Amendment history</summary>
 
+- Section 197(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 197(1): amended, on 20 December 2007, by [section 20](../2007/113-electoral-amendment-act-2007.md#DLM1093366) of the Electoral Amendment Act 2007 (2007 No 113).
 - Section 197(1)(a): amended, on 28 February 2002, by [section 101(1)](../2002/1-electoral-amendment-act-2002.md#DLM131138) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 197(1)(c)(i): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
@@ -7599,12 +7653,13 @@ Every person is guilty of a corrupt practice who, with the intention of influenc
 
 #### 200 Erasing and altering official mark on ballot paper
 
-Every person shall be liable on summary conviction to a fine not exceeding $2,000 who erases, obliterates, or alters any official mark, stamp, or writing on any ballot paper, or places thereon any writing, print, or other matter which might lead persons to believe that it was put thereon by any official or person duly authorised in that behalf.
+Every person shall be liable on conviction to a fine not exceeding $2,000 who erases, obliterates, or alters any official mark, stamp, or writing on any ballot paper, or places thereon any writing, print, or other matter which might lead persons to believe that it was put thereon by any official or person duly authorised in that behalf.
 
 1956 No 107 s 129; 1990 No 1 s 67(1)
 
 <details><summary>Amendment history</summary>
 
+- Section 200: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 200: amended, on 6 December 1995, by [section 70](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370877) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
 
 </details>
@@ -7621,12 +7676,12 @@ Every person shall be liable on summary conviction to a fine not exceeding $2,00
 - (d) fraudulently takes out of a polling place any ballot paper:
 - (e) without due authority destroys, takes, opens, or otherwise interferes with any ballot box, or box or packet or parcel of ballot papers, then in use for the purposes of an election, or in course of transmission by post or otherwise, or thereafter whenever the same may be kept as a record of the election.
 
-(2) Every person who commits an offence against this section shall be liable on conviction on indictment,—
+(2) Every person who commits an offence against this section shall be liable on conviction,—
 
 - (a) if a Returning Officer or a polling place official in attendance at a polling place, to imprisonment for a term not exceeding 2 years:
 - (b) if any other person, to imprisonment for a term not exceeding 6 months.
 
-(3) Every person who attempts to commit any offence against this section shall be liable on conviction on indictment to imprisonment for a term not exceeding one-half of the longest term to which a person committing the offence may be sentenced.
+(3) Every person who attempts to commit any offence against this section shall be liable on conviction to imprisonment for a term not exceeding one-half of the longest term to which a person committing the offence may be sentenced.
 
 (4) Every person who commits an offence against this section or who attempts to commit an offence against this section is guilty of a corrupt practice.
 
@@ -7640,7 +7695,9 @@ Every person shall be liable on summary conviction to a fine not exceeding $2,00
 - Section 201(1)(d): amended, on 28 February 2002, by [section 101(1)](../2002/1-electoral-amendment-act-2002.md#DLM131138) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 201(1)(d): amended, on 6 December 1995, by [section 71(1)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370878) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
 - Section 201(1)(e): amended, on 6 December 1995, by [section 71(2)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370878) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
+- Section 201(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 201(2)(a): substituted, on 28 February 2002, by [section 101(1)](../2002/1-electoral-amendment-act-2002.md#DLM131138) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 201(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -7781,7 +7838,7 @@ In this Part, unless the context otherwise requires,—
 - (a) a party secretary:
 - (b) a candidate:
 - (c) a registered promoter:
-- (d) an unregistered promoter who does not incur advertising expenses exceeding $12,200 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)) in relation to election advertisements published during the regulated period.
+- (d) an unregistered promoter who does not incur advertising expenses exceeding $12,300 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)) in relation to election advertisements published during the regulated period.
 
 (2) The amount in subsection (1)(d) is inclusive of goods and services tax.
 
@@ -7792,7 +7849,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 204B: inserted, on 1 January 2011, by [section 7](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926341) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Section 204B(1)(d): amended, on 1 July 2012, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/86-electoral-expenditure-limit-order-2012.md) of the Electoral (Expenditure Limit) Order 2012 (SR 2012/86).
+- Section 204B(1)(d): amended, on 1 July 2013, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/136-electoral-expenditure-limit-order-2013.md) of the Electoral (Expenditure Limit) Order 2013 (SR 2013/136).
 
 </details>
 
@@ -7853,11 +7910,12 @@ In this Part, unless the context otherwise requires,—
 
 (3) Subsection (2) applies until the close of the day that is 3 years after polling day for the election to which the advertisement relates.
 
-(4) Every promoter who fails, without reasonable excuse, to comply with subsection (2) commits an offence and is liable on summary conviction to a fine not exceeding $40,000.
+(4) Every promoter who fails, without reasonable excuse, to comply with subsection (2) commits an offence and is liable on conviction to a fine not exceeding $40,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 204E: inserted, on 1 January 2011, by [section 7](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926341) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 204E(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -8321,8 +8379,8 @@ Every person is guilty of—
 
 (1) The total election expenses of a candidate in respect of any regulated period must not exceed—
 
-- (a) $25,400 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)), in the case of a candidate at a general election; and
-- (b) $50,800 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)), in the case of a candidate at a by-election.
+- (a) $25,700 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)), in the case of a candidate at a general election; and
+- (b) $51,300 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)), in the case of a candidate at a by-election.
 
 (2) The amounts in subsection (1) are inclusive of goods and services tax.
 
@@ -8331,8 +8389,8 @@ Every person is guilty of—
 <details><summary>Amendment history</summary>
 
 - Section 205C: substituted, on 1 January 2011, by [section 8](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926387) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Section 205C(1)(a): amended, on 1 July 2012, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/86-electoral-expenditure-limit-order-2012.md) of the Electoral (Expenditure Limit) Order 2012 (SR 2012/86).
-- Section 205C(1)(b): amended, on 1 July 2012, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/86-electoral-expenditure-limit-order-2012.md) of the Electoral (Expenditure Limit) Order 2012 (SR 2012/86).
+- Section 205C(1)(a): amended, on 1 July 2013, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/136-electoral-expenditure-limit-order-2013.md) of the Electoral (Expenditure Limit) Order 2013 (SR 2013/136).
+- Section 205C(1)(b): amended, on 1 July 2013, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/136-electoral-expenditure-limit-order-2013.md) of the Electoral (Expenditure Limit) Order 2013 (SR 2013/136).
 
 </details>
 
@@ -8559,7 +8617,7 @@ If a candidate considers that there is no relevant information to disclose under
 
 #### 205N Offences relating to return of candidate's election expenses
 
-(1) A candidate who fails to comply with [section 205K](#DLM1867453) is liable on summary conviction to—
+(1) A candidate who fails to comply with [section 205K](#DLM1867453) is liable on conviction to—
 
 - (a) a fine not exceeding $40,000; and
 - (b) if he or she has been elected, a further fine not exceeding $400 for every day that he or she sits or votes in the House of Representatives until the return is filed.
@@ -8578,6 +8636,7 @@ If a candidate considers that there is no relevant information to disclose under
 <details><summary>Amendment history</summary>
 
 - Section 205N: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 205N(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -8587,13 +8646,14 @@ If a candidate considers that there is no relevant information to disclose under
 
 (1) A candidate must take all reasonable steps to ensure that all records, documents, and accounts that are reasonably necessary to enable a return under [section 205K](#DLM1867453) to be verified are retained until the expiry of the period within which a prosecution may be commenced under this Act in relation to the return or in relation to any matter to which the return relates.
 
-(2) A candidate who fails, without reasonable excuse, to comply with subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $40,000.
+(2) A candidate who fails, without reasonable excuse, to comply with subsection (1) commits an offence and is liable on conviction to a fine not exceeding $40,000.
 
 1993 No 87 s 214L (pre-20 December 2007); 2007 No 111 [s 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 205O: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 205O(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -8744,10 +8804,10 @@ Every person is guilty of—
 
 (1) If a party is listed in the part of the ballot paper that relates to the party vote, the total election expenses of that party in respect of any regulated period must not exceed—
 
-- (a) $1,082,000 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)); and
-- (b) $25,400 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)) for each electoral district contested by a candidate for the party.
+- (a) $1,091,000 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)); and
+- (b) $25,700 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)) for each electoral district contested by a candidate for the party.
 
-(2) If a party is not listed in the part of the ballot paper that relates to the party vote, the total election expenses of that party in respect of any regulated period must not exceed $25,400 for each electoral district contested by a candidate for the party.
+(2) If a party is not listed in the part of the ballot paper that relates to the party vote, the total election expenses of that party in respect of any regulated period must not exceed $25,700 for each electoral district contested by a candidate for the party.
 
 (3) The amounts in subsections (1) and (2) are inclusive of goods and services tax.
 
@@ -8756,9 +8816,9 @@ Every person is guilty of—
 <details><summary>Amendment history</summary>
 
 - Section 206C: substituted, on 1 January 2011, by [section 12](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926410) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Section 206C(1)(a): amended, on 1 July 2012, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/86-electoral-expenditure-limit-order-2012.md) of the Electoral (Expenditure Limit) Order 2012 (SR 2012/86).
-- Section 206C(1)(b): amended, on 1 July 2012, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/86-electoral-expenditure-limit-order-2012.md) of the Electoral (Expenditure Limit) Order 2012 (SR 2012/86).
-- Section 206C(2): amended, on 1 July 2012, by [clause 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/86-electoral-expenditure-limit-order-2012.md) of the Electoral (Expenditure Limit) Order 2012 (SR 2012/86).
+- Section 206C(1)(a): amended, on 1 July 2013, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/136-electoral-expenditure-limit-order-2013.md) of the Electoral (Expenditure Limit) Order 2013 (SR 2013/136).
+- Section 206C(1)(b): amended, on 1 July 2013, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/136-electoral-expenditure-limit-order-2013.md) of the Electoral (Expenditure Limit) Order 2013 (SR 2013/136).
+- Section 206C(2): amended, on 1 July 2013, by [clause 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/136-electoral-expenditure-limit-order-2013.md) of the Electoral (Expenditure Limit) Order 2013 (SR 2013/136).
 
 </details>
 
@@ -9050,7 +9110,7 @@ If a party secretary considers that there is no relevant information to disclose
 
 #### 206N Offences relating to return of party's election expenses
 
-(1) A party secretary who fails, without reasonable excuse, to comply with [section 206I](#DLM1867474) is liable on summary conviction to a fine not exceeding $40,000.
+(1) A party secretary who fails, without reasonable excuse, to comply with [section 206I](#DLM1867474) is liable on conviction to a fine not exceeding $40,000.
 
 (2) A party secretary who files a return under [section 206I](#DLM1867474) that is false in any material particular is guilty of—
 
@@ -9066,6 +9126,7 @@ If a party secretary considers that there is no relevant information to disclose
 <details><summary>Amendment history</summary>
 
 - Section 206N: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 206N(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -9075,13 +9136,14 @@ If a party secretary considers that there is no relevant information to disclose
 
 (1) A party secretary must take all reasonable steps to ensure that all records, documents, and accounts that are reasonably necessary to enable a return under [section 206I](#DLM1867474) to be verified are retained until the expiry of the period within which a prosecution may be commenced under this Act in relation to the return or in relation to any matter to which the return relates.
 
-(2) A party secretary who fails, without reasonable excuse, to comply with subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $40,000.
+(2) A party secretary who fails, without reasonable excuse, to comply with subsection (1) commits an offence and is liable on conviction to a fine not exceeding $40,000.
 
 1993 No 87 s 214L (pre-20 December 2007); 2007 No 111 [s 110](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 206O: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 206O(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -9210,14 +9272,14 @@ Every person is guilty of—
 
 #### 206V Maximum amount of registered promoter's total election expenses
 
-(1) The total election expenses of a registered promoter in respect of any regulated period must not exceed $305,000 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)).
+(1) The total election expenses of a registered promoter in respect of any regulated period must not exceed $308,000 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)).
 
 (2) The amount in subsection (1) is inclusive of goods and services tax.
 
 <details><summary>Amendment history</summary>
 
 - Section 206V: inserted, on 1 January 2011, by [section 15](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383735) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Section 206V(1): amended, on 1 July 2012, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/86-electoral-expenditure-limit-order-2012.md) of the Electoral (Expenditure Limit) Order 2012 (SR 2012/86).
+- Section 206V(1): amended, on 1 July 2013, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/136-electoral-expenditure-limit-order-2013.md) of the Electoral (Expenditure Limit) Order 2013 (SR 2013/136).
 
 </details>
 
@@ -9394,7 +9456,7 @@ Every person is guilty of—
 
 #### 206ZE Offences relating to return of registered promoter's election expenses
 
-(1) A registered promoter who fails, without reasonable excuse, to comply with [section 206ZC](#DLM3489728) is liable on summary conviction to a fine not exceeding $40,000.
+(1) A registered promoter who fails, without reasonable excuse, to comply with [section 206ZC](#DLM3489728) is liable on conviction to a fine not exceeding $40,000.
 
 (2) A registered promoter who files a return under [section 206ZC](#DLM3489728) that is false in any material particular is guilty of—
 
@@ -9412,6 +9474,7 @@ Every person is guilty of—
 <details><summary>Amendment history</summary>
 
 - Section 206ZE: inserted, on 1 January 2011, by [section 15](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383735) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 206ZE(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -9421,13 +9484,14 @@ Every person is guilty of—
 
 (1) A registered promoter must take all reasonable steps to ensure that all records, documents, and accounts that are reasonably necessary to enable a return filed under [section 206ZC](#DLM3489728) to be verified are retained until the expiry of the period within which a prosecution may be commenced under this Act in relation to the return or in relation to any matter to which the return relates.
 
-(2) A registered promoter who fails, without reasonable excuse, to comply with subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $40,000.
+(2) A registered promoter who fails, without reasonable excuse, to comply with subsection (1) commits an offence and is liable on conviction to a fine not exceeding $40,000.
 
 2007 No 111 [s 131](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 206ZF: inserted, on 1 January 2011, by [section 15](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383735) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 206ZF(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -9632,13 +9696,14 @@ All references to an amount or value of a donation or contribution are inclusive
 
 #### 207D Offence relating to contravention of section 207C
 
-A donor who fails to comply with [section 207C](#DLM1868307) with the intention of concealing the identity of any or all of the contributors commits an offence and is liable on summary conviction to a fine not exceeding $40,000.
+A donor who fails to comply with [section 207C](#DLM1868307) with the intention of concealing the identity of any or all of the contributors commits an offence and is liable on conviction to a fine not exceeding $40,000.
 
 2007 No 111 [s 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 207D: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 207D: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -9666,13 +9731,14 @@ A donor who fails to comply with [section 207C](#DLM1868307) with the intention 
 
 #### 207F Offence relating to contravention of section 207E
 
-A transmitter who fails to comply with [section 207E](#DLM1868309) with the intention of concealing the identity of the donor or any or all of the contributors commits an offence and is liable on summary conviction to a fine not exceeding $40,000.
+A transmitter who fails to comply with [section 207E](#DLM1868309) with the intention of concealing the identity of the donor or any or all of the contributors commits an offence and is liable on conviction to a fine not exceeding $40,000.
 
 2007 No 111 [s 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 207F: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 207F: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -9698,13 +9764,14 @@ A transmitter who fails to comply with [section 207E](#DLM1868309) with the inte
 
 #### 207H Offence relating to contravention of section 207G
 
-A person who fails to comply with [section 207G](#DLM1868311) with the intention of concealing the identity of the donor commits an offence and is liable on summary conviction to a fine not exceeding $40,000.
+A person who fails to comply with [section 207G](#DLM1868311) with the intention of concealing the identity of the donor commits an offence and is liable on conviction to a fine not exceeding $40,000.
 
 2007 No 111 [s 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 207H: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 207H: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -9832,13 +9899,14 @@ A person who fails to comply with [section 207G](#DLM1868311) with the intention
 
 (1) A candidate must keep proper records of all candidate donations received by him or her.
 
-(2) A candidate who fails, without reasonable excuse, to comply with subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $40,000.
+(2) A candidate who fails, without reasonable excuse, to comply with subsection (1) commits an offence and is liable on conviction to a fine not exceeding $40,000.
 
 2007 No 111 [s 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 207M: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 207M(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -9848,13 +9916,14 @@ A person who fails to comply with [section 207G](#DLM1868311) with the intention
 
 (1) A party secretary must keep proper records of all party donations received by him or her.
 
-(2) A party secretary who fails, without reasonable excuse, to comply with subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $40,000.
+(2) A party secretary who fails, without reasonable excuse, to comply with subsection (1) commits an offence and is liable on conviction to a fine not exceeding $40,000.
 
 2007 No 111 [s 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 207N: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 207N(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -10187,7 +10256,7 @@ If a candidate considers that there is no relevant information to disclose under
 
 #### 209B Offences relating to return of candidate donations
 
-(1) A candidate who fails, without reasonable excuse, to comply with [section 209](#DLM1868338) is liable on summary conviction to—
+(1) A candidate who fails, without reasonable excuse, to comply with [section 209](#DLM1868338) is liable on conviction to—
 
 - (a) a fine not exceeding $40,000; and
 - (b) if he or she has been elected, a further fine not exceeding $400 for every day that he or she sits or votes in the House of Representatives until the return is filed.
@@ -10204,6 +10273,7 @@ If a candidate considers that there is no relevant information to disclose under
 <details><summary>Amendment history</summary>
 
 - Section 209B: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 209B(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -10213,13 +10283,14 @@ If a candidate considers that there is no relevant information to disclose under
 
 (1) A candidate must take all reasonable steps to ensure that all records, documents, and accounts that are necessary to enable a return under [section 209](#DLM1868338) to be verified are retained until the expiry of the period within which a prosecution may be commenced under this Act in relation to the return or in relation to any matter to which the return relates.
 
-(2) A candidate who fails, without reasonable excuse, to comply with subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $40,000.
+(2) A candidate who fails, without reasonable excuse, to comply with subsection (1) commits an offence and is liable on conviction to a fine not exceeding $40,000.
 
 2007 No 111 [s 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 209C: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 209C(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -10448,7 +10519,7 @@ If a party secretary considers that there is no relevant information to disclose
 
 #### 210D Offences relating to return of party donations
 
-(1) A party secretary commits an offence and is liable on summary conviction to a fine not exceeding $40,000 who fails, without reasonable excuse, to comply with—
+(1) A party secretary commits an offence and is liable on conviction to a fine not exceeding $40,000 who fails, without reasonable excuse, to comply with—
 
 - (a) [section 210](#DLM1868345):
 - (b) [section 210C.](#DLM1868348)
@@ -10466,6 +10537,7 @@ If a party secretary considers that there is no relevant information to disclose
 
 - Section 210D: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
 - Section 210D(1): substituted, on 1 January 2011, by [section 29](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926445) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 210D(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -10475,13 +10547,14 @@ If a party secretary considers that there is no relevant information to disclose
 
 (1) A party secretary must take all reasonable steps to ensure that all records, documents, and accounts that are necessary to enable returns under [sections 210](#DLM1868345) and [210C](#DLM1868348) to be verified are retained until the expiry of the period within which a prosecution may be commenced under this Act in relation to the returns or in relation to any matter to which the returns relate.
 
-(2) A party secretary who fails, without reasonable excuse, to comply with subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $40,000.
+(2) A party secretary who fails, without reasonable excuse, to comply with subsection (1) commits an offence and is liable on conviction to a fine not exceeding $40,000.
 
 2007 No 111 [s 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 210E: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 210E(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -11000,14 +11073,14 @@ Every person is guilty of an illegal practice who induces or procures to vote at
 
 #### 224 Punishment for corrupt or illegal practice
 
-(1) Every person who is guilty of any corrupt practice is liable on conviction on indictment to either or both of the following:
+(1) Every person who is guilty of any corrupt practice is liable on conviction to either or both of the following:
 
 - (a) a term of imprisonment not exceeding 2 years:
 - (b) a fine not exceeding—
   - (i) $100,000 in the case of a person who is a constituency candidate, party secretary, or registered promoter and who is convicted of any corrupt practice under [Part 6A](#DLM1867438); or
   - (ii) $40,000 in any other case.
 
-(2) Every person who is guilty of any illegal practice is liable on conviction on indictment to a fine not exceeding—
+(2) Every person who is guilty of any illegal practice is liable on conviction to a fine not exceeding—
 
 - (a) $40,000 in the case of a person who is a constituency candidate, party secretary, or registered promoter and who is convicted of any illegal practice under [Part 6AA](#DLM3486945) or [6A](#DLM1867438); or
 - (b) $40,000 in the case of a person who is an unregistered promoter and who is convicted of any illegal practice under [section 204B](#DLM3486963) or [204D](#DLM3486965); or
@@ -11023,8 +11096,10 @@ Every person is guilty of an illegal practice who induces or procures to vote at
 <details><summary>Amendment history</summary>
 
 - Section 224: substituted, on 1 March 2009, by [section 10](../2009/1-electoral-amendment-act-2009.md#DLM1833687) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 224(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 224(1)(b)(i): amended, on 1 January 2011, by [section 32(1)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383776) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 224(2): substituted, on 1 January 2011, by [section 32(2)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383776) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 224(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 224 compare note: amended, on 1 October 2010, by [section 14](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469758) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
 </details>
@@ -11041,19 +11116,19 @@ Any person charged with a corrupt practice may, if the circumstances warrant tha
 
 #### 226 Time limit for prosecutions
 
-(1) A prosecution under any of the following provisions must be commenced within 6 months of the date on which the return was required to be filed:
+(1) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, a prosecution under any of the following provisions must be commenced within 6 months of the date on which the return was required to be filed:
 
 - (a) [section 205N(1)](#DLM1867456):
 - (b) [section 206N(1)](#DLM1867479):
 - (c) [section 209B(1)](#DLM1868340):
 - (d) [section 210D(1)(a)](#DLM1868350).
 
-(1A) A prosecution under [section 210D(1)(b)](#DLM1868350) or [206ZE(1)](#DLM3489730) must be commenced—
+(1A) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, a prosecution under [section 210D(1)(b)](#DLM1868350) or [206ZE(1)](#DLM3489730) must be commenced—
 
 - (a) within 6 months of the date on which the prosecutor is satisfied that there is sufficient evidence to warrant the commencement of the proceedings; but
 - (b) not later than 3 years after the offence was committed.
 
-(2) A prosecution against any person for a corrupt practice or an illegal practice must be commenced—
+(2) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, a prosecution against any person for a corrupt practice or an illegal practice must be commenced—
 
 - (a) within 6 months of the date on which the prosecutor is satisfied that there is sufficient evidence to warrant the commencement of the proceedings; but
 - (b) not later than 3 years after the corrupt practice or illegal practice was committed.
@@ -11063,8 +11138,11 @@ Any person charged with a corrupt practice may, if the circumstances warrant tha
 <details><summary>Amendment history</summary>
 
 - Section 226: substituted, on 1 March 2009, by [section 11](../2009/1-electoral-amendment-act-2009.md#DLM1833689) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 226(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 226(1)(d): substituted, on 1 January 2011, by [section 33(1)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926448) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 226(1A): inserted, on 1 January 2011, by [section 33(2)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926448) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 226(1A): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 226(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -11084,9 +11162,15 @@ Any person charged with a corrupt practice may, if the circumstances warrant tha
 
 #### 227 Punishment for disqualified person voting
 
-If any person, while his or her name is on the Corrupt Practices List for any district, votes or applies for a ballot paper or applies to vote as a special voter at any election in that or any other district, he or she shall, notwithstanding that his or her name may be on the main roll or any supplementary roll, be liable on summary conviction to a fine not exceeding $4,000, and his or her vote shall be void.
+If any person, while his or her name is on the Corrupt Practices List for any district, votes or applies for a ballot paper or applies to vote as a special voter at any election in that or any other district, he or she shall, notwithstanding that his or her name may be on the main roll or any supplementary roll, be liable on conviction to a fine not exceeding $4,000, and his or her vote shall be void.
 
 1956 No 107 s 153; 1990 No 1 s 77
+
+<details><summary>Amendment history</summary>
+
+- Section 227: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM310426"></a>
 
@@ -13358,7 +13442,7 @@ Proceedings relating to an existing right, interest, title, immunity, or duty, c
 
 ### 1 General
 
-This is a reprint of the Electoral Act 1993. The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Electoral Act 1993. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -13399,7 +13483,9 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-[Electoral (Expenditure Limit) Order 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/86-electoral-expenditure-limit-order-2012.md) (SR 2012/86)
+Electoral (Expenditure Limit) Order 2013 (SR 2013/136): [clauses 3–6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/136-electoral-expenditure-limit-order-2013.md)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Student Loan Scheme Act 2011 (2011 No 62): [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446)
 
