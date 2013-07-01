@@ -10,9 +10,9 @@ gazetted: "1985-09-09"
 
 # Criminal Justice Regulations 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1985/232-criminal-justice-regulations-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1985/232-criminal-justice-regulations-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1985/232-criminal-justice-regulations-1985.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1985/232/en/2002-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1985/232-criminal-justice-regulations-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1985/232-criminal-justice-regulations-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1985/232-criminal-justice-regulations-1985.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1985/232/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2002
+**Version as at:** 1 July 2013
 
 David Beattie, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 These regulations are administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Criminal Justice Regulations 1985: revoked, on 1 July 2013, by [section 412](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360664) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 Pursuant to [section 149](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985, His Excellency the Govenor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -238,7 +244,7 @@ Signature:
 
 (Deputy) Registrar
 
-**Notice:** If you are convicted of another offence while this sentence is suspended you are liable to serve this sentence in addition to any other sentence that may be imposed for the later offence.
+**Notice: If you are convicted of another offence while this sentence is suspended you are liable to serve this sentence in addition to any other sentence that may be imposed for the later offence.**
 
 [Section 21A(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985 provides that where an offender who is subject to a suspended sentence of imprisonment is convicted of another offence punishable by imprisonment the court shall order that the suspended sentence take effect for the period specified in the order unless it would be unjust to do so in view of all the circumstances which have arisen since the suspended sentence was imposed, including the circumstances of any further offending.
 
@@ -698,7 +704,7 @@ Date of notification in *Gazette*: 19 September 1985.
 
 ### 1 General
 
-This is a reprint of the Criminal Justice Regulations 1985. The reprint incorporates all the amendments to the regulations as at 30 June 2002, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Criminal Justice Regulations 1985. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -710,7 +716,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -738,6 +744,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 412](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360664)
 
 Criminal Justice Amendment Regulations 2002 (SR 2002/180)
 
