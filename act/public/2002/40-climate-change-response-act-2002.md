@@ -9,9 +9,9 @@ assent: "2002-11-18"
 
 # Climate Change Response Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2013-05-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 May 2013
+**Version as at:** 1 July 2013
 
 **Assent:** 18 November 2002
 
@@ -57,7 +57,9 @@ This Act comes into force on a date to be appointed by the Governor-General by O
   - (ii) the person, if carrying out an activity listed in [subpart 2](#DLM1662856) or [4](#DLM1662860) of Part 5 of Schedule 3, falls within a class of persons prescribed in an Order in Council that applies that subpart; and
 - (b) applies subject to [sections 2C(3)](#DLM2636624), [217 to 221](#DLM1662831), and [63A](#DLM4970286), [64A](#DLM4970289), [178A](#DLM4973130), and [178B](#DLM4973136).
 
-(2) [Part 1](#DLM1662842) of Schedule 3 and [Parts 1](#DLM1662865) and [3](#DLM1662874) of Schedule 4 apply on and after 1 January 2008.
+(2) [Part 1](#DLM1662842) of Schedule 3 and [Part 1](#DLM1662865) of Schedule 4 apply on and after 1 January 2008.
+
+(2A) [Part 3](#DLM1662874) of Schedule 4 applies on and after 1 July 2013.
 
 (3) Subpart 1 of Part 2 of Schedule 3 and [Part 4](#DLM1662876) of Schedule 4 apply on and after 1 January 2009.
 
@@ -110,6 +112,8 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 - Section 2A: inserted, on 26 September 2008, by [section 4](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1130939) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 2A(1): substituted, on 8 December 2009, by [section 4(1)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595400) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 2A(1)(b): amended, on 1 January 2013, by [section 4(1)](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4676524) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 2A(2): amended, on 1 July 2013, by [section 4(2)](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4676524) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 2A(2A): inserted, on 1 July 2013, by [section 4(3)](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4676524) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 2A(3): amended, on 1 January 2013, by [section 4(4)](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4676524) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 2A(5): amended, on 8 December 2009, by [section 4(2)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595400) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 2A(6): amended, on 8 December 2009, by [section 4(3)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595400) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
@@ -5620,7 +5624,7 @@ Any amendment or assessment made by the EPA for the purpose of this Act that is 
   - (iv) fails to notify the EPA of a matter that is required to be notified under [section 112](#DLM1662679); or
   - (v) fails to notify the EPA, within the time required, of a matter required to be notified under [section 84(2)(b)](#DLM1662646) or [192(3)](#DLM1662791).
 
-(2) Every person who is convicted of an offence against subsection (1) is liable on summary conviction,—
+(2) Every person who is convicted of an offence against subsection (1) is liable on conviction,—
 
 - (a) the first time the person is convicted of that offence, to a fine not exceeding $8,000:
 - (b) the second time the person is convicted of that offence, to a fine not exceeding $16,000:
@@ -5637,6 +5641,7 @@ Any amendment or assessment made by the EPA for the purpose of this Act that is 
 - Section 129(1)(b)(iv): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 129(1)(b)(v): substituted, on 8 December 2009, by [section 42(2)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595532) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 129(1)(b)(v): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 129(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -5644,7 +5649,7 @@ Any amendment or assessment made by the EPA for the purpose of this Act that is 
 
 #### 130 Offence for breach of section 99
 
-Every person to whom [section 99(1)](#DLM1662665) applies who knowingly acts in contravention of section 99 commits an offence and is liable on summary conviction to—
+Every person to whom [section 99(1)](#DLM1662665) applies who knowingly acts in contravention of section 99 commits an offence and is liable on conviction to—
 
 - (a) imprisonment for a term not exceeding 6 months; or
 - (b) a fine not exceeding $15,000; or
@@ -5653,6 +5658,7 @@ Every person to whom [section 99(1)](#DLM1662665) applies who knowingly acts in 
 <details><summary>Amendment history</summary>
 
 - Section 130: added, on 26 September 2008, by [section 50](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131123) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 130: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -5665,7 +5671,7 @@ Every person to whom [section 99(1)](#DLM1662665) applies who knowingly acts in 
 - (a) fails to provide information to the EPA or an enforcement officer when required to do so under [section 94](#DLM1662660); or
 - (b) fails to appear before the EPA or an enforcement officer, or fails to produce any document or documents, when required to do so under [section 95](#DLM1662661).
 
-(2) Every person who is convicted of an offence against subsection (1) is liable on summary conviction,—
+(2) Every person who is convicted of an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $12,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $24,000.
@@ -5675,6 +5681,7 @@ Every person to whom [section 99(1)](#DLM1662665) applies who knowingly acts in 
 - Section 131: added, on 26 September 2008, by [section 50](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131123) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 131(1)(a): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 131(1)(b): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 131(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -5698,7 +5705,7 @@ Every person to whom [section 99(1)](#DLM1662665) applies who knowingly acts in 
 - (h) wilfully interferes with any survey, investigation, test, or measurement carried out by an enforcement officer or a person assisting an enforcement officer under [section 100](#DLM1662666); or
 - (i) refuses to provide information that an enforcement officer has demanded from that person under [section 100(2)(d)](#DLM1662666).
 
-(2) Every person who is convicted of an offence against subsection (1) is liable on summary conviction,—
+(2) Every person who is convicted of an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $25,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $50,000.
@@ -5711,6 +5718,7 @@ Every person to whom [section 99(1)](#DLM1662665) applies who knowingly acts in 
 - Section 132(1)(e): substituted, on 8 December 2009, by [section 43(1)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595533) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 132(1)(f): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 132(1)(f): amended, on 8 December 2009, by [section 43(2)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595533) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 132(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -5730,7 +5738,7 @@ Every person to whom [section 99(1)](#DLM1662665) applies who knowingly acts in 
 - (d) fails to provide information to the EPA or any other person when required to do so under this Part or [Part 5](#DLM1662760); or
 - (e) provides altered, false, incomplete, or misleading information (including emissions returns) to the Minister or the EPA or any other person in respect of a matter in this Part and [Part 5](#DLM1662760).
 
-(2) Every person who commits an offence against subsection (1) is liable on conviction on indictment to—
+(2) Every person who commits an offence against subsection (1) is liable on conviction to—
 
 - (a) imprisonment for a term not exceeding 5 years; or
 - (b) a fine not exceeding $50,000; or
@@ -5745,6 +5753,7 @@ Every person to whom [section 99(1)](#DLM1662665) applies who knowingly acts in 
 - Section 133(1)(d): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 133(1)(e): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 133(1)(e): amended, on 8 December 2009, by [section 44(2)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595534) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 133(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -6047,16 +6056,16 @@ If a body corporate is convicted of an offence under this Part, every director a
 
 #### 142 Limitation period for commencement of proceedings
 
-Despite [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, an information for an offence against—
+(1) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against—
 
-- (a) [section 131](#DLM1662700) or [132(1)(a), (b), (g), (h), or (i)](#DLM1662701) may be laid at any time within 2 years from the time when the matter of the information arose:
-- (b) [section 129](#DLM1662698), [130](#DLM1662699), or [132(1)(c) to (f)](#DLM1662701) may be commenced at any time within 7 years from the time when the matter of the information arose.
+- (a) [section 131](#DLM1662700) or [132(1)(a), (b), (g), (h), or (i)](#DLM1662701) ends on the date that is 2 years from the date on which the offence was committed:
+- (b) [section 129](#DLM1662698), [130](#DLM1662699), or [132(1)(c) to (f)](#DLM1662701) ends on the date that is 7 years from the date on which the offence was committed.
+
+(2) Nothing in subsection (1) affects the application of [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011 in relation to any offence not mentioned in that subsection.
 
 <details><summary>Amendment history</summary>
 
-- Section 142: added, on 26 September 2008, by [section 50](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131123) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 142(a): amended, on 1 January 2013, by [section 57(1)](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677245) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Section 142(b): amended, on 1 January 2013, by [section 57(2)](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677245) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 142: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -9045,7 +9054,7 @@ Despite anything in this Act, the first emissions return submitted by a person t
 
 <a id="DLM1662804"></a>
 
-#### 198 Registration as participant by purchasers of jet fuel
+#### 198 Registration as participant by purchasers of obligation fuel
 
 (1) An application under [section 57](#DLM1662487) to be registered as a participant in respect of an activity listed in [Part 3](#DLM1662874) of Schedule 4 may be submitted to the EPA at any time.
 
@@ -9062,6 +9071,7 @@ Despite anything in this Act, the first emissions return submitted by a person t
 <details><summary>Amendment history</summary>
 
 - Section 198: added, on 26 September 2008, by [section 50](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131123) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 198 heading: amended, on 1 July 2013, by [section 89](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677299) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 198(1): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 198(2): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 198(2)(a): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
@@ -9073,9 +9083,9 @@ Despite anything in this Act, the first emissions return submitted by a person t
 
 #### 199 Historical information sufficient to satisfy EPA
 
-(1) A person who carries out an activity listed in [Part 3](#DLM1662874) of Schedule 4 may, in an application to register as a participant in respect of that activity submitted under [section 57](#DLM1662487), include with the application information about the total volume of obligation jet fuel purchased by the person in the year prior to the year in which the person submits the application (and any other prior years the person wishes).
+(1) A person who carries out an activity listed in [Part 3](#DLM1662874) of Schedule 4 may, in an application to register as a participant in respect of that activity submitted under [section 57](#DLM1662487), include with the application information about the total volume of obligation fuel purchased by the person in the year prior to the year in which the person submits the application (and any other prior years the person wishes).
 
-(2) If the EPA receives an application under [section 57](#DLM1662487) that includes the information specified in subsection (1), the EPA may, for the purposes of section 57(4), satisfy him or herself that the person is, or will be when the person’s registration takes effect, carrying out the activity listed in [Part 3](#DLM1662874) of Schedule 4 on the basis of that information.
+(2) If the EPA receives an application under [section 57](#DLM1662487) that includes the information specified in subsection (1), the EPA may, for the purposes of section 57(4), satisfy itself that the person is, or will be when the person’s registration takes effect, carrying out the activity listed in [Part 3](#DLM1662874) of Schedule 4 on the basis of that information.
 
 (3) Nothing in this section prevents the EPA from requiring a person specified in subsection (1) to provide any further information that the EPA requires to satisfy him or herself that the person is, (or will, when the person's registration takes effect, be) carrying out the activity listed in [Part 3](#DLM1662874) of Schedule 4.
 
@@ -9083,6 +9093,8 @@ Despite anything in this Act, the first emissions return submitted by a person t
 
 - Section 199: added, on 26 September 2008, by [section 50](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131123) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 199 heading: amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 199(1): amended, on 1 July 2013, by [section 90(1)](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677299) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 199(2): amended, on 1 July 2013, by [section 90(2)](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677299) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 199(2): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 199(3): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 
@@ -9090,9 +9102,9 @@ Despite anything in this Act, the first emissions return submitted by a person t
 
 <a id="DLM1662806"></a>
 
-#### 200 Effect of purchasing less than the threshold level of obligation jet fuel
+#### 200 Effect of purchasing less than threshold level of obligation fuel
 
-If a person is a participant in respect of the activity listed in [Part 3](#DLM1662874) of Schedule 4, and in any year the volume of obligation jet fuel that the person purchases is less than, or the person knows that the volume purchased will be less than, the threshold specified in Part 3 of Schedule 4—
+If a person is a participant in respect of the activity listed in [Part 3](#DLM1662874) of Schedule 4, and in any year the volume of obligation fuel that the person purchases is less than, or the person knows that the volume purchased will be less than, the threshold specified in Part 3 of Schedule 4—
 
 - (a) the person is not required to notify the EPA under [section 59(1)](#DLM1662489) that the person has ceased, or will cease, to carry out the activity; and
 - (b) the EPA must not, under [section 59(2)](#DLM1662489), treat the person as having ceased to carry out the activity; and
@@ -9101,6 +9113,8 @@ If a person is a participant in respect of the activity listed in [Part 3](#DLM1
 <details><summary>Amendment history</summary>
 
 - Section 200: added, on 26 September 2008, by [section 50](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131123) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 200 heading: amended, on 1 July 2013, by [section 91(1)](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677299) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 200: amended, on 1 July 2013, by [section 91(2)](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677299) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 200(a): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 200(b): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 
@@ -9108,13 +9122,15 @@ If a person is a participant in respect of the activity listed in [Part 3](#DLM1
 
 <a id="DLM1662807"></a>
 
-#### 201 Effect of registration by purchasers of jet fuel
+#### 201 Effect of registration by purchasers of obligation fuel
 
-A participant in respect of an activity listed in [Part 2](#DLM1662844) of Schedule 3 is not required to surrender units in respect of obligation jet fuel that is purchased by a person who is a participant in respect of an activity listed in [Part 3](#DLM1662874) of Schedule 4.
+A participant in respect of an activity listed in [Part 2](#DLM1662844) of Schedule 3 is not required to surrender units in respect of obligation fuel that is purchased by a person who is a participant in respect of an activity listed in [Part 3](#DLM1662874) of Schedule 4.
 
 <details><summary>Amendment history</summary>
 
 - Section 201: substituted, on 8 December 2009, by [section 70](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2381802) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 201 heading: amended, on 1 July 2013, by [section 92(1)](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677299) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 201: amended, on 1 July 2013, by [section 92(2)](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677299) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 
 </details>
 
@@ -12246,9 +12262,15 @@ Destroying hydrofluorocarbons or perfluorocarbons where any prescribed threshold
 
 <a id="DLM1662875"></a>
 
-##### (applies, subject to sections 218, 219, and 221, on and after 1 January 2008)
+##### (applies on and after 1 July 2013)
 
-Purchasing obligation jet fuel from 1 or more participants who carry out an activity listed in [Part 2](#DLM1662844) of Schedule 3, if the obligation jet fuel purchased exceeds 10 million litres per year.
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 3: replaced, on 1 July 2013, by [section 102(2)](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677374) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+
+</details>
+
+Purchasing obligation fuel from 1 or more participants who carry out an activity listed in [Part 2](#DLM1662844) of Schedule 3 where any prescribed threshold is met.
 
 <a id="DLM1662876"></a>
 
@@ -12302,7 +12324,7 @@ This Act is the [Climate Change Response (Emissions Trading) Amendment Act 2008]
 
 ### 1 General
 
-This is a reprint of the Climate Change Response Act 2002. The reprint incorporates all the amendments to the Act as at 24 May 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Climate Change Response Act 2002. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -12348,6 +12370,8 @@ Crown Minerals Amendment Act 2013 (2013 No 14): [section 65](../2013/14-crown-mi
 [Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4676511) (2012 No 89)
 
 Biosecurity Law Reform Act 2012 (2012 No 73): [section 93](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388552)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Climate Change Response Amendment Act 2011](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718904) (2011 No 15)
 
