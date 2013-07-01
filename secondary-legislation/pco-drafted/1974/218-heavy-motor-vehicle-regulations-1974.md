@@ -10,9 +10,9 @@ gazetted: "1974-08-29"
 
 # Heavy Motor Vehicle Regulations 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/218-heavy-motor-vehicle-regulations-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1974/218-heavy-motor-vehicle-regulations-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1974/218-heavy-motor-vehicle-regulations-1974.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1974/218/en/2011-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/218-heavy-motor-vehicle-regulations-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1974/218-heavy-motor-vehicle-regulations-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1974/218-heavy-motor-vehicle-regulations-1974.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1974/218/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 May 2011
+**Version as at:** 1 July 2013
 
 Denis Blundell, Governor-General
 
@@ -587,12 +587,13 @@ In any prosecution for a breach of these regulations, the distance between any a
 - (a) fails to comply in any respect with any of the provisions of these regulations or does any act in contravention thereof, not being an overloading offence as defined in section 2 of the Land Transport Act 1998; or
 - (b) knowingly supplies any false or misleading information in or concerning any application under these regulations or concerning any obligation under these regulations.
 
-(2) A person who commits an offence against these regulations is liable on summary conviction to a fine not exceeding $500.
+(2) A person who commits an offence against these regulations is liable on conviction to a fine not exceeding $500.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 18(1)(a): amended, on 3 May 1999, by [regulation 3(1)](../1999/86-heavy-motor-vehicle-amendment-regulations-1999.md#DLM279013) of the Heavy Motor Vehicle Amendment Regulations 1999 (SR 1999/86).
 - Regulation 18(2): replaced, on 3 May 1999, by [regulation 3(2)](../1999/86-heavy-motor-vehicle-amendment-regulations-1999.md#DLM279013) of the Heavy Motor Vehicle Amendment Regulations 1999 (SR 1999/86).
+- Regulation 18(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -702,11 +703,9 @@ Signature:
 
 Notice is hereby given that pursuant to [regulation 11(3)](#DLM44715) of the Heavy Motor Vehicle Regulations 1974, the \[*name of controlling authority*\] has fixed the following maximum weight (speed) (weight and speed) limits for heavy motor vehicles and combinations including a heavy motor vehicle on the bridge(s) described hereunder:
 
-|  |  |  |  |  |
+| **Name of**<br>**road** | **Name of**<br>**bridge** | **Weight limits**<br>**Maximum weight on any 1 axle** | **Gross weight (maximum sum of axle weights)** | **Maximum speed limit**<br>**(km/h)** |
 | --- | --- | --- | --- | --- |
-|  |  | **Weight limits** |  |  |
-| **Name of**<br>**road** | **Name of**<br>**bridge** | **Maximum weight on any 1 axle** | **Gross weight (maximum sum of axle weights)** | **Maximum speed limit** |
-|  |  |  |  | **(km/h)** |
+|  |  |  |  |  |
 
 Attention is drawn to the applicable infringement fees set out in [Schedule 1](../1999/99-land-transport-offences-and-penalties-regulations-1999.md#DLM280158) of the Land Transport (Offences and Penalties) Regulations 1999, which apply to infringements of these limits.
 
@@ -838,6 +837,10 @@ Present:<br>Her Excellency the Governor-General in Council
 
 Pursuant to sections 167 and 218 of the Land Transport Act 1998, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
+|  |
+| --- |
+| \_\_\_\_ |
+
 **Regulations**
 
 #### 1 Title
@@ -867,7 +870,7 @@ Date of notification in *Gazette*: 30 May 2002.
 
 ### 1 General
 
-This is a reprint of the Heavy Motor Vehicle Regulations 1974. The reprint incorporates all the amendments to the regulations as at 10 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Heavy Motor Vehicle Regulations 1974. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -879,7 +882,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -907,6 +910,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
