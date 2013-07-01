@@ -9,9 +9,9 @@ assent: "2004-07-01"
 
 # Meat Board Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/58-meat-board-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/58-meat-board-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/58-meat-board-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/58/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/58-meat-board-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/58-meat-board-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/58-meat-board-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/58/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 1 July 2004
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Primary Industries.
+This Act is administered by the Ministry for Primary Industries.
 
 <a id="DLM301710"></a>
 
@@ -1257,12 +1257,19 @@ No authorised person or person carrying out a quota compliance audit who does an
 
 #### 67 Export-related offences
 
-(1) Every person commits an offence, and is liable on summary conviction to a fine not exceeding $200,000, who—
+(1) Every person commits an offence, and is liable on conviction to a fine not exceeding $200,000, who—
 
 - (a) exports any meat product contrary to [section 28](#DLM302008); or
 - (b) while the person's ability to export meat products of any kind to a market is suspended under [section 34(2)(a)](#DLM302015), exports or attempts to export meat products of that kind to that market.
 
-(2) Every person commits an offence, and is liable on summary conviction to a fine not exceeding $15,000, who, without reasonable excuse exports any meat product at any time when the person is not registered as an exporter under this Act.
+(2) Every person commits an offence, and is liable on conviction to a fine not exceeding $15,000, who, without reasonable excuse exports any meat product at any time when the person is not registered as an exporter under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 67(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 67(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM302064"></a>
 
@@ -1270,17 +1277,25 @@ No authorised person or person carrying out a quota compliance audit who does an
 
 (1) Every person commits an offence who—
 
-- (a) without reasonable excuse, fails or refuses to comply with a request for information under [section 65(1) or section 65(2)](#DLM302060); or
-- (b) in response to a request under [section 65(1) or section 65(2)](#DLM302060), wilfully gives the Board false or misleading information.
+- (a) without reasonable excuse, fails or refuses to comply with a request for information under [section 65(1)](#DLM302060) or section 65(2); or
+- (b) in response to a request under [section 65(1)](#DLM302060) or section 65(2), wilfully gives the Board false or misleading information.
 
-(2) Every person commits an offence, and is liable on summary conviction to a fine not exceeding $20,000, who without reasonable excuse publishes, discloses, or uses information in contravention of [section 65(7), section 65(8)](#DLM302060), [section 79(3), section 79(4), or section 79(5)](#DLM302076).
+(2) Every person commits an offence, and is liable on conviction to a fine not exceeding $20,000, who without reasonable excuse publishes, discloses, or uses information in contravention of [section 65(7)](#DLM302060), section 65(8), [section 79(3)](#DLM302076), section 79(4), or section 79(5).
 
-(3) Every person commits an offence, and is liable on summary conviction to a fine not exceeding $20,000, who without reasonable excuse fails to return or destroy information, in contravention of [section 79(9)](#DLM302076).
+(3) Every person commits an offence, and is liable on conviction to a fine not exceeding $20,000, who without reasonable excuse fails to return or destroy information, in contravention of [section 79(9)](#DLM302076).
 
-(4) A person who commits an offence against subsection (1) is liable on summary conviction to—
+(4) A person who commits an offence against subsection (1) is liable on conviction to—
 
 - (a) a fine not exceeding $15,000; and
 - (b) a further fine not exceeding $750 for each day during which the offence continues.
+
+<details><summary>Amendment history</summary>
+
+- Section 68(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 68(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 68(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM302065"></a>
 
@@ -1298,10 +1313,16 @@ No authorised person or person carrying out a quota compliance audit who does an
 - (a) wilfully prevents, obstructs, or hinders a person conducting a quota compliance audit in the performance of that person's audit function; or
 - (b) fails without reasonable excuse to comply with any reasonable request or requirement of that person.
 
-(3) A person who commits an offence against this section is liable on summary conviction to—
+(3) A person who commits an offence against this section is liable on conviction to—
 
 - (a) a fine not exceeding $20,000; and
 - (b) a further fine not exceeding $1,000 for each day during which the offence continues.
+
+<details><summary>Amendment history</summary>
+
+- Section 69(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM302066"></a>
 
@@ -1339,9 +1360,15 @@ No authorised person or person carrying out a quota compliance audit who does an
 - (a) the contravention was due to an event or cause beyond the control of the defendant, including natural disaster, mechanical failure, or sabotage; and
 - (b) the defendant took reasonable precautions and exercised due diligence to avoid the contravention.
 
-(2) A defendant is not, without leave of the court, entitled as part of a defence provided by this section to rely on any of the matters specified in subsection (1)(a) unless the defendant has, not later than 7 working days before the date on which the hearing of the proceedings commences, served on the informant a notice in writing identifying the event or cause relied on by the defendant.
+(2) A defendant is not, without leave of the court, entitled as part of a defence provided by this section to rely on any of the matters specified in subsection (1)(a) unless the defendant has, not later than 7 working days before the date on which the hearing of the proceedings commences, served on the prosecutor a notice in writing identifying the event or cause relied on by the defendant.
 
 2001 No 51 [s 33](../2001/51-dairy-industry-restructuring-act-2001.md#DLM108999)
+
+<details><summary>Amendment history</summary>
+
+- Section 72(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM302069"></a>
 
@@ -1387,11 +1414,17 @@ is treated, for the purpose of proceedings for an offence against this Act, also
 - (a) the act or omission that constituted the offence took place with the director's or person's authority, permission, or consent; or
 - (b) the director or person knew or should have known that the offence was to be or was being committed and failed to take all reasonable steps to prevent or stop it.
 
-(2) Every person to whom subsection (1) applies is liable on summary conviction to the fine specified in [section 67(1)](#DLM302063).
+(2) Every person to whom subsection (1) applies is liable on conviction to the fine specified in [section 67(1)](#DLM302063).
 
 (3) A person may be convicted of the offence even though the body corporate has not been charged with that offence or a similar offence.
 
 2001 No 51 [s 35](../2001/51-dairy-industry-restructuring-act-2001.md#DLM109101)
+
+<details><summary>Amendment history</summary>
+
+- Section 74(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM302071"></a>
 
@@ -1403,9 +1436,15 @@ A return, record, transaction, form, application, or other information purportin
 
 <a id="DLM302072"></a>
 
-#### 76 Proceedings for offences
+#### 76 Time for filing charging document
 
-Despite [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, an information in respect of an offence against this Act may be laid at any time within 2 years after the time when the matter of the information arose.
+Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this Act ends on the date that is 2 years after the date on which the offence was committed.
+
+<details><summary>Amendment history</summary>
+
+- Section 76: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Supply of information
 
@@ -1765,7 +1804,13 @@ A director, when exercising powers or performing duties as a director, must exer
 
 (3) A failure by a director to comply with subclause (1) does not affect the validity of a transaction entered into by the Board or the director.
 
-(4) Every director who fails to comply with subclause (1) commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+(4) Every director who fails to comply with subclause (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 10(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM302430"></a>
 
@@ -2164,88 +2209,11 @@ the director is personally liable to the Board for the cost of effecting the ins
 
 </details>
 
-**Search and Surveillance Act 2012**
-
-2012-04-05
-
-see section 2
-
-<a id="DLM4848752"></a>
-
-#### 1 Title
-
-This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
-
-<a id="DLM4848753"></a>
-
-#### 2 Commencement
-
-(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
-
-(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
-
-(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
-
-(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
-
-<details><summary>Amendment history</summary>
-
-- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
-
-</details>
-
-<a id="DLM4848756"></a>
-
-## Part 1 General provisions
-
-<a id="DLM4848757"></a>
-
-#### 5 Purpose
-
-The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
-
-- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
-- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
-- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
-
-<a id="DLM4848758"></a>
-
-## Part 5 Amendments, repeals, and miscellaneous provisions
-
-<a id="DLM4848759"></a>
-
-### Subpart 4 Regulation-making powers, transitional provisions, and review provision
-
-### Transitional provisions
-
-<a id="DLM4848761"></a>
-
-#### 351 Transitional provision relating to provisions brought into force under section 2
-
-(1) Despite any amendment in Part 5 of this Act,—
-
-- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
-
-(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
-
-(3) In this section,—
-
-**authorising Act** means an Act amended by Part 5
-
-**continuing warrant** means a warrant or other authority issued under an authorising Act—
-
-- (a) before the relevant commencement; or
-- (b) on or after that date on an application made before that date
-
-**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
-
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Meat Board Act 2004. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Meat Board Act 2004. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -2287,6 +2255,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Search and Surveillance Act 2012 (2012 No 24): [sections 282](../2012/24-search-and-surveillance-act-2012.md#DLM2137038), [283](../2012/24-search-and-surveillance-act-2012.md#DLM2137039)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
 
