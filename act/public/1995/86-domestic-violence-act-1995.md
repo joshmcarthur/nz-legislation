@@ -9,9 +9,9 @@ assent: "1995-12-15"
 
 # Domestic Violence Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/86-domestic-violence-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/86-domestic-violence-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/86/en/2012-02-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/86-domestic-violence-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/86-domestic-violence-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/86/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 February 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 15 December 1995
 
@@ -1413,13 +1413,14 @@ as they apply in relation to the making of an application for a protection order
 
 (2) It is a defence in a prosecution for an offence under subsection (1) if the defendant proves that he or she had a reasonable excuse for breaching the protection order.
 
-(3) Every person who is convicted on indictment of an offence against this section is liable to imprisonment for a term not exceeding 2 years.
+(3) Every person who is convicted of an offence against this section is liable to imprisonment for a term not exceeding 2 years.
 
 (4) To avoid doubt, a failure to comply with a direction made under [section 32(1) or (2)](#DLM372172) to attend a specified programme is not a breach of a protection order under subsection (1)(b).
 
 <details><summary>Amendment history</summary>
 
 - Section 49: substituted, on 28 October 2009, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/43-domestic-violence-amendment-act-2009.md) of the Domestic Violence Amendment Act 2009 (2009 No 43).
+- Section 49(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1429,11 +1430,12 @@ as they apply in relation to the making of an application for a protection order
 
 (1) Every person commits an offence who, without reasonable excuse, fails on any occasion to comply with a direction made under [section 32(1) or (2)](#DLM372172) to attend a specified programme.
 
-(2) Every person who commits an offence against this section is liable on summary conviction to imprisonment for a term not exceeding 6 months or to a fine not exceeding $5,000.
+(2) Every person who commits an offence against this section is liable on conviction to imprisonment for a term not exceeding 6 months or to a fine not exceeding $5,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 49A: inserted, on 28 October 2009, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/43-domestic-violence-amendment-act-2009.md) of the Domestic Violence Amendment Act 2009 (2009 No 43).
+- Section 49A(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2155,7 +2157,7 @@ as if the minor were of full age.
   - (ii) by or on behalf of any party to the proceedings:
   - (iii) by any lawyer appointed pursuant to [section 81](#DLM372454) in respect of the proceedings.
 
-(4) [Sections 20](../1957/87-summary-proceedings-act-1957.md#DLM311316), [38](../1957/87-summary-proceedings-act-1957.md#DLM311638), and [39](../1957/87-summary-proceedings-act-1957.md#DLM311640) of the Summary Proceedings Act 1957, so far as applicable and with the necessary modifications, apply to every person called as a witness by the court under this section as if that person had been called by a party to the proceedings.
+(4) [Sections 159](../2011/81-criminal-procedure-act-2011.md#DLM3360276) and [161 to 165](../2011/81-criminal-procedure-act-2011.md#DLM3360278) of the Criminal Procedure Act 2011, so far as applicable and with the necessary modifications, apply to every person called as a witness by the court under this section as if that person had been called by a party to the proceedings.
 
 (5) The expenses of any witness called by the court under this section are payable—
 
@@ -2167,6 +2169,7 @@ as if the minor were of full age.
 <details><summary>Amendment history</summary>
 
 - Section 82(2)(b): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 82(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3010,7 +3013,7 @@ On the issue of an order, and for the period that the order is in force,—
 
 (2) If a person who is detained under subsection (1) fails or refuses to remain at the place where he or she is detained, that person—
 
-- (a) commits an offence and is liable on summary conviction to the penalty specified in subsection (4); and
+- (a) commits an offence and is liable on conviction to the penalty specified in subsection (4); and
 - (b) may be arrested without warrant.
 
 (3) To avoid doubt, subsection (2) applies in respect of a person detained under subsection (1)(a) regardless of whether an order is issued.
@@ -3022,6 +3025,7 @@ On the issue of an order, and for the period that the order is in force,—
 <details><summary>Amendment history</summary>
 
 - Section 124I: inserted, on 1 July 2010, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/43-domestic-violence-amendment-act-2009.md) of the Domestic Violence Amendment Act 2009 (2009 No 43).
+- Section 124I(2)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3427,7 +3431,7 @@ has effect and may be varied, discharged, and enforced, for the purposes of this
 
 ### 1 General
 
-This is a reprint of the Domestic Violence Act 1995. The reprint incorporates all the amendments to the Act as at 25 February 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Domestic Violence Act 1995. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3469,6 +3473,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Domestic Violence Amendment Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/10-domestic-violence-amendment-act-2012.md) (2012 No 10)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Domestic Violence Amendment Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/58-domestic-violence-amendment-act-2011.md) (2011 No 58)
 
