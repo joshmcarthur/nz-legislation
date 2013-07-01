@@ -9,15 +9,21 @@ assent: "1863-08-07"
 
 # Nelson Waterworks Act 1863
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/provincial/1863/1-nelson-waterworks-act-1863.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/provincial/1863/1-nelson-waterworks-act-1863.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/provincial/1863/1-nelson-waterworks-act-1863.md) · [Official version](https://www.legislation.govt.nz/act/provincial/1863/1/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/provincial/1863/1-nelson-waterworks-act-1863.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/provincial/1863/1-nelson-waterworks-act-1863.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/provincial/1863/1-nelson-waterworks-act-1863.md) · [Official version](https://www.legislation.govt.nz/act/provincial/1863/1/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2013
 
 **Assent:** 7 August 1863
 
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
 <details><summary>Amendment history</summary>
 
-- References to the “Parliament of New Zealand” were substituted for references to the “General Assembly of New Zealand” by section [29(2)](../../public/1986/114-constitution-act-1986.md#DLM94263) Constitution Act 1986.
-- References in this Act to decimal currency were substituted for references to the former currency by section [7](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
-- References to a District Court Judge were substituted for references to a Magistrate pursuant to section [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979.
+- References to the “Parliament of New Zealand” were substituted for references to the “General Assembly of New Zealand” by [section 29(2)](../../public/1986/114-constitution-act-1986.md#DLM94263) Constitution Act 1986.
+- References in this Act to decimal currency were substituted for references to the former currency by [section 7](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+- References to a District Court Judge were substituted for references to a Magistrate pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979.
 
 </details>
 
@@ -77,9 +83,9 @@ He may from time to time divert, impound, and take such water as may be found in
 
 He may without previous payment, tender or deposit, enter upon, and use any land within the said City, or District of Brook Street Valley, for the purpose of taking any earth, stone, or clay therefrom, and he may enter upon and use any lands adjacent for making temporary roads or approaches to the works:
 
-Provided always that before he shall make such temporary use of any such lands, he shall give 10 days' notice of such his intention to the occupiers of such lands except in the case of accident to the works requiring immediate reparation:
+provided always that before he shall make such temporary use of any such lands, he shall give 10 days' notice of such his intention to the occupiers of such lands except in the case of accident to the works requiring immediate reparation:
 
-Provided also that the Superintendent shall until any land taken by him for temporary use be given up to the owner pay to the owner or occupier half yearly reasonable compensation for the use of such lands, and for any damage or injury done to the crop or to the surface of the land or otherwise, and such compensation shall, if the parties cannot agree, be settled by arbitration, in manner hereinafter provided.
+provided also that the Superintendent shall until any land taken by him for temporary use be given up to the owner pay to the owner or occupier half yearly reasonable compensation for the use of such lands, and for any damage or injury done to the crop or to the surface of the land or otherwise, and such compensation shall, if the parties cannot agree, be settled by arbitration, in manner hereinafter provided.
 
 <a id="DLM124385"></a>
 
@@ -159,7 +165,7 @@ If any person shall think himself aggrieved by such assessment on the ground tha
 
 <details><summary>Amendment history</summary>
 
-- Section 17 was repealed by section [3](../../public/1892/11-provincial-ordinances-act-1892.md#DLM133472) Provincial Ordinances Act 1892.
+- Section 17 was repealed by [section 3](../../public/1892/11-provincial-ordinances-act-1892.md#DLM133472) Provincial Ordinances Act 1892.
 
 </details>
 
@@ -181,7 +187,7 @@ All buildings used as breweries or manufactories to which water shall be laid on
 
 #### 20 Water not to be used for working machinery without consent of Superintendent
 
-No water to be supplied under the powers of this Act shall be used as a water power for the purpose of working any machinery without authority in writing from the Superintendent for that purpose: AND it shall be lawful for the Superintendent to charge such sum of money by way of rate for the use of water for such purposes as he shall think fit: AND any person who shall use any water so to be supplied as aforesaid for any such purpose without such authority first had and obtained, shall forfeit and pay for every day the water shall be so used, any sum not exceeding $40, and it shall be lawful for the Superintendent to stop the supply of water to such person.
+No water to be supplied under the powers of this Act shall be used as a water power for the purpose of working any machinery without authority in writing from the Superintendent for that purpose: And it shall be lawful for the Superintendent to charge such sum of money by way of rate for the use of water for such purposes as he shall think fit: And any person who shall use any water so to be supplied as aforesaid for any such purpose without such authority first had and obtained, shall forfeit and pay for every day the water shall be so used, any sum not exceeding $40, and it shall be lawful for the Superintendent to stop the supply of water to such person.
 
 <a id="DLM124702"></a>
 
@@ -201,7 +207,7 @@ No rates shall be paid in respect of any buildings belonging to the Crown, or re
 
 <details><summary>Amendment history</summary>
 
-- Section 23 was repealed by section [3](../../public/1892/11-provincial-ordinances-act-1892.md#DLM133472) Provincial Ordinances Act 1892.
+- Section 23 was repealed by [section 3](../../public/1892/11-provincial-ordinances-act-1892.md#DLM133472) Provincial Ordinances Act 1892.
 
 </details>
 
@@ -213,7 +219,7 @@ No rates shall be paid in respect of any buildings belonging to the Crown, or re
 
 <details><summary>Amendment history</summary>
 
-- Section 24 was repealed by section [3](../../public/1892/11-provincial-ordinances-act-1892.md#DLM133472) Provincial Ordinances Act 1892.
+- Section 24 was repealed by [section 3](../../public/1892/11-provincial-ordinances-act-1892.md#DLM133472) Provincial Ordinances Act 1892.
 
 </details>
 
@@ -247,7 +253,13 @@ Any person who shall commit or cause any act whereby the water in any reservoir,
 
 #### 29 Penalties, how recovered
 
-All penalties incurred under the authority of this Act may be recovered in a summary manner before any Justice or Justices of the Peace.
+All penalties incurred under the authority of this Act may be recovered on conviction in accordance with [Part 3](../../public/1957/87-summary-proceedings-act-1957.md#DLM311863) of the Summary Proceedings Act 1957.
+
+<details><summary>Amendment history</summary>
+
+- Section 29: amended, on 1 July 2013, by [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM124713"></a>
 
@@ -260,3 +272,19 @@ No penalty to be imposed on any one conviction under this Act shall exceed the s
 #### 31 Money to be paid to Provincial Treasurer, and appropriated by Superintendent for purposes of Act
 
 All money collected under the authority of this Act shall be paid to the Provincial Treasurer, and shall be appropriated by the Superintendent, by warrant under his hand, in carrying out the provisions of this Act, and in repayment of any money borrowed for the purposes hereof and the interest thereon.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Nelson Waterworks Act 1863. The eprint incorporates all the amendments to the Act as at 1 July 2013. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
