@@ -9,17 +9,17 @@ assent: "1992-06-15"
 
 # Mental Health (Compulsory Assessment and Treatment) Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/46/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/46/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2009
+**Version as at:** 1 July 2013
 
 **Assent:** 15 June 1992
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Health.
 
@@ -44,7 +44,7 @@ An Act to redefine the circumstances in which and the conditions under which per
 **court** means—
 
 - (a) a District Court; or
-- (b) as the case may be, the Court Martial of New Zealand established under [section 8](../2007/101-court-martial-act-2007.md#DLM1001934) of the Court Martial Act 2007 when acting under [Part 10](../1971/53-armed-forces-discipline-act-1971.md#DLM403884)  of the Armed Forces Discipline Act 1971
+- (b) as the case may be, the Court Martial of New Zealand established under [section 8](../2007/101-court-martial-act-2007.md#DLM1001934) of the Court Martial Act 2007 when acting under [Part 10](../1971/53-armed-forces-discipline-act-1971.md#DLM403884) of the Armed Forces Discipline Act 1971
 
 **Deputy Director** means the person who for the time being holds the office of Deputy Director of Mental Health pursuant to [section 91](#DLM263825)
 
@@ -137,7 +137,7 @@ and **mentally disordered**, in relation to any such person, has a corresponding
 
 - (a) a person who is liable to be detained in a hospital under an order made under—
   - (i) [section 24(2)(a)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223889) or [section 38(2)(c)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224509) or [section 44(1)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224521) of the Criminal Procedure (Mentally Impaired Persons) Act 2003; or
-  - (ii) [section 184T(3)](../1957/87-summary-proceedings-act-1957.md#DLM2185875) of the Summary Proceedings Act 1957; or
+  - (ii) [section 169](../2011/81-criminal-procedure-act-2011.md#DLM3360289) of the Criminal Procedure Act 2011; or
 - (b) a person who is remanded to a hospital under [section 23](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223888) or [section 35](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224505) of the Criminal Procedure (Mentally Impaired Persons) Act 2003; or
 - (c) a person who is liable to be detained in a hospital under [section 34(1)(a)(i)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224504) of the Criminal Procedure (Mentally Impaired Persons) Act 2003, and who has not ceased, under [section 48](#DLM263421) of this Act, to be a special patient; or
 - (d) a person who is liable to be detained in a hospital, either following an application under [section 45(2)](#DLM263090) or arrangements made under [section 46](#DLM263406), and who has not ceased, under [section 48](#DLM263421), to be a special patient; or
@@ -152,28 +152,28 @@ and **mentally disordered**, in relation to any such person, has a corresponding
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1) **Board**: repealed, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the  Health Sector (Transfers) Act 1993 (1993 No 23).
-- Section 2(1) **court**: substituted, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
-- Section 2(1) **Director of Area Mental Health Services**: substituted, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Sector (Transfers) Act 1993 (1993 No 23).
-- Section 2(1) **duly authorised officer**: substituted, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Sector (Transfers) Act 1993 (1993 No 23).
+- Section 2(1) **Board**: repealed, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Sector (Transfers) Act 1993 (1993 No 23).
+- Section 2(1) **court**: replaced, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
+- Section 2(1) **Director of Area Mental Health Services**: replaced, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Sector (Transfers) Act 1993 (1993 No 23).
+- Section 2(1) **duly authorised officer**: replaced, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Sector (Transfers) Act 1993 (1993 No 23).
 - Section 2(1) **first period**: inserted, on 1 April 2000, by [section 2(1)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM48978) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 2(1) **hospital**: substituted, on 1 October 2002, by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
-- Section 2(1)  **hospital mental health care**: inserted, on 1 October 2002, by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
-- Section 2(1) **medical officer**: substituted, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Sector (Transfers) Act 1993 (1993 No 23).
-- Section 2(1)  **medical practitioner**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) **hospital**: replaced, on 1 October 2002, by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
+- Section 2(1) **hospital mental health care**: inserted, on 1 October 2002, by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
+- Section 2(1) **medical officer**: replaced, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Sector (Transfers) Act 1993 (1993 No 23).
+- Section 2(1) **medical practitioner**: replaced, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **nurse**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **penal institution**: repealed, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 2(1) **person in charge**: inserted, on 1 April 2000, by [section 2(2)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM48978) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 2(1) **prison**: inserted, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 2(1) **proposed patient**: inserted, on 1 April 2000, by [section 2(3)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM48978) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 2(1) **psychiatrist**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) **psychiatrist**: replaced, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **psychologist**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **relative**: inserted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) **second period**: inserted, on 1 April 2000, by [section 2(4)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM48978) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 2(1) **service**: substituted, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Sector (Transfers) Act 1993 (1993 No 23).
-- Section 2(1) **service** paragraph (a): substituted, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
-- Section 2(1) **special patient**: substituted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
-- Section 2(1) **special patient** paragraph (a)(ii): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 2(1) **service**: replaced, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Sector (Transfers) Act 1993 (1993 No 23).
+- Section 2(1) **service** paragraph (a): replaced, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 2(1) **special patient**: replaced, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 2(1) **special patient** paragraph (a)(ii): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 2(1) **special patient** paragraph (da): inserted, on 1 July 2009, by [section 81](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034362) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 2(2): repealed, on 1 April 2000, by [section 2(6)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM48978) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 
@@ -206,7 +206,7 @@ This Act shall bind the Crown.
 
 #### 4 General rules relating to liability to assessment or treatment
 
-The procedures prescribed by [Parts 1](#DLM262793) and [2](#DLM263029)  shall not be invoked in respect of any person by reason only of—
+The procedures prescribed by [Parts 1](#DLM262793) and [2](#DLM263029) shall not be invoked in respect of any person by reason only of—
 
 - (a) that person's political, religious, or cultural beliefs; or
 - (b) that person's sexual preferences; or
@@ -218,7 +218,7 @@ Mental Health Act 1983 s 1(3) (UK)
 
 <details><summary>Amendment history</summary>
 
-- Section 4(e): substituted, on 1 April 2000, by [section 4](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM48991) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 4(e): replaced, on 1 April 2000, by [section 4](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM48991) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 
 </details>
 
@@ -239,7 +239,7 @@ Mental Health Act 1983 s 1(3) (UK)
 
 <details><summary>Amendment history</summary>
 
-- Section 5: substituted, on 1 April 2000, by [section 5](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM48992) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 5: replaced, on 1 April 2000, by [section 5](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM48992) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 
 </details>
 
@@ -263,7 +263,7 @@ Mental Health Act 1983 s 1(3) (UK)
 
 <details><summary>Amendment history</summary>
 
-- Section 6: substituted, on 1 April 2000, by [section 6](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM48994) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 6: replaced, on 1 April 2000, by [section 6](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM48994) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 
 </details>
 
@@ -325,7 +325,7 @@ For the purposes of this Act, the Director of Area Mental Health Services shall 
 
 <details><summary>Amendment history</summary>
 
-- Section 8: substituted, on 1 April 2000, by [section 8](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM48999) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 8: replaced, on 1 April 2000, by [section 8](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM48999) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 
 </details>
 
@@ -410,7 +410,7 @@ An application is made under this section when the Director of Area Mental Healt
 - Section 9(3): amended, on 1 April 2000, by [section 9(2)(a)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49305) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 9(3): amended, on 1 April 2000, by [section 9(2)(b)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49305) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 9(3): amended, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Sector (Transfers) Act 1993 (1993 No 23).
-- Section 9(4): substituted, on 1 April 2000, by [section 9(3)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49305) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 9(4): replaced, on 1 April 2000, by [section 9(3)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49305) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 
 </details>
 
@@ -447,10 +447,10 @@ An application is made under this section when the Director of Area Mental Healt
 
 <details><summary>Amendment history</summary>
 
-- Section 10(1)(b): substituted, on 1 April 2000, by [section 10(1)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49306) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 10(1)(b): replaced, on 1 April 2000, by [section 10(1)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49306) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 10(2)(c): amended, on 1 April 2000, by [section 10(2)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49306) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 10(2)(d): amended, on 1 April 2000, by [section 10(3)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49306) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 10(3): substituted, on 1 April 2000, by [section 10(4)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49306) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 10(3): replaced, on 1 April 2000, by [section 10(4)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49306) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 
 </details>
 
@@ -488,7 +488,7 @@ An application is made under this section when the Director of Area Mental Healt
 
 <details><summary>Amendment history</summary>
 
-- Section 11: substituted, on 1 April 2000, by [section 11](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49307) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 11: replaced, on 1 April 2000, by [section 11](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49307) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 
 </details>
 
@@ -576,7 +576,7 @@ An application is made under this section when the Director of Area Mental Healt
 
 <details><summary>Amendment history</summary>
 
-- Section 13: substituted, on 1 April 2000, by [section 13](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49310) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 13: replaced, on 1 April 2000, by [section 13](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49310) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 
 </details>
 
@@ -608,7 +608,7 @@ An application is made under this section when the Director of Area Mental Healt
 <details><summary>Amendment history</summary>
 
 - Section 14(3): amended, on 1 April 2000, by [section 76](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49612) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 14(4): substituted, on 1 April 2000, by [section 14(1)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49312) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 14(4): replaced, on 1 April 2000, by [section 14(1)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49312) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 14(5): repealed, on 1 April 2000, by [section 14(1)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49312) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 14(6): repealed, on 1 April 2000, by [section 14(1)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49312) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 14(7): repealed, on 1 April 2000, by [section 14(1)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49312) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
@@ -710,11 +710,11 @@ An application is made under this section when the Director of Area Mental Healt
 
 <details><summary>Amendment history</summary>
 
-- Section 16(1): substituted, on 1 April 2000, by [section 16(1)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49316) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 16(1): replaced, on 1 April 2000, by [section 16(1)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49316) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 16(1A): inserted, on 1 April 2000, by [section 16(1)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49316) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 16(1B): inserted, on 1 April 2000, by [section 16(1)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49316) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 16(1C): inserted, on 1 April 2000, by [section 16(1)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49316) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 16(3): substituted, on 1 April 2000, by [section 16(2)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49316) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 16(3): replaced, on 1 April 2000, by [section 16(2)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49316) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 
 </details>
 
@@ -762,7 +762,7 @@ An application is made under this section when the Director of Area Mental Healt
 <details><summary>Amendment history</summary>
 
 - Section 18(1): amended, on 1 April 2000, by [section 14(2)(b)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49312) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 18(3): substituted, on 1 April 2000, by [section 17](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49317) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 18(3): replaced, on 1 April 2000, by [section 17](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49317) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 
 </details>
 
@@ -832,10 +832,10 @@ An application is made under this section when the Director of Area Mental Healt
 
 <details><summary>Amendment history</summary>
 
-- Section 21(5): substituted, on 1 April 2000, by [section 18](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49318) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 21(6): substituted, on 1 April 2000, by [section 18](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49318) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 21(7): substituted, on 1 April 2000, by [section 18](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49318) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 21(8): added, on 1 April 2000, by [section 18](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49318) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 21(5): replaced, on 1 April 2000, by [section 18](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49318) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 21(6): replaced, on 1 April 2000, by [section 18](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49318) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 21(7): replaced, on 1 April 2000, by [section 18](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49318) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 21(8): inserted, on 1 April 2000, by [section 18](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49318) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 
 </details>
 
@@ -855,13 +855,14 @@ In any proceedings on an application for a compulsory treatment order, whether b
 
 (3) A witness called by the court under this section may be examined and re-examined by the court, and may be cross-examined by or on behalf of any party to the proceedings.
 
-(4) [Sections 20](../1957/87-summary-proceedings-act-1957.md#DLM311316), [38](../1957/87-summary-proceedings-act-1957.md#DLM311638), and [39](../1957/87-summary-proceedings-act-1957.md#DLM311640) of the Summary Proceedings Act 1957, so far as they are applicable and with the necessary modifications, shall apply with respect to every person called as a witness by the court under this section as if that person had been called by a party to the proceedings.
+(4) [Sections 159](../2011/81-criminal-procedure-act-2011.md#DLM3360276) and [161 to 165](../2011/81-criminal-procedure-act-2011.md#DLM3360278) of the Criminal Procedure Act 2011, so far as they are applicable and with the necessary modifications, shall apply with respect to every person called as a witness by the court under this section as if that person had been called by a party to the proceedings.
 
 (5) The expenses of any witness called by the court under this section must be met, in accordance with the prescribed scale of witnesses' expenses, in the first instance from any appropriation by Parliament for the purpose.
 
 <details><summary>Amendment history</summary>
 
-- Section 23(5): substituted, on 1 April 2000, by [section 19](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49319) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 23(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 23(5): replaced, on 1 April 2000, by [section 19](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49319) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 
 </details>
 
@@ -899,7 +900,7 @@ In any proceedings on an application for a compulsory treatment order, whether b
 
 <details><summary>Amendment history</summary>
 
-- Section 25: substituted, on 18 May 2009, by [section 4](../2008/82-mental-health-compulsory-assessment-and-treatment-amendment-act-2008.md#DLM1303707) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2008 (2008 No 82).
+- Section 25: replaced, on 18 May 2009, by [section 4](../2008/82-mental-health-compulsory-assessment-and-treatment-amendment-act-2008.md#DLM1303707) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2008 (2008 No 82).
 
 </details>
 
@@ -945,7 +946,7 @@ and on making a compulsory treatment order the court shall specify the kind of o
 
 - Section 28(3): amended, on 1 April 2000, by [section 21(1)(a)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49321) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 28(3): amended, on 1 April 2000, by [section 21(1)(b)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49321) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 28(4): substituted, on 1 April 2000, by [section 21(2)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49321) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 28(4): replaced, on 1 April 2000, by [section 21(2)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49321) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 
 </details>
 
@@ -984,10 +985,10 @@ and on making a compulsory treatment order the court shall specify the kind of o
 
 - Section 29(1): amended, on 1 April 2000, by [section 22(1)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49323) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 29(2): amended, on 1 April 2000, by [section 22(2)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49323) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 29(3): substituted, on 1 April 2000, by [section 22(3)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49323) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 29(4): added, on 1 April 2000, by [section 22(3)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49323) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 29(5): added, on 1 April 2000, by [section 22(3)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49323) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 29(6): added, on 1 April 2000, by [section 22(3)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49323) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 29(3): replaced, on 1 April 2000, by [section 22(3)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49323) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 29(4): inserted, on 1 April 2000, by [section 22(3)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49323) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 29(5): inserted, on 1 April 2000, by [section 22(3)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49323) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 29(6): inserted, on 1 April 2000, by [section 22(3)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49323) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 
 </details>
 
@@ -1060,7 +1061,7 @@ Subject to [section 34](#DLM263062), every compulsory treatment order shall cont
 
 <details><summary>Amendment history</summary>
 
-- Section 34(3): substituted, on 1 April 2000, by [section 24](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49325) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 34(3): replaced, on 1 April 2000, by [section 24](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49325) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 
 </details>
 
@@ -1088,7 +1089,7 @@ Subject to [section 34](#DLM263062), every compulsory treatment order shall cont
 <details><summary>Amendment history</summary>
 
 - Section 36(1): amended, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
-- Section 36(2)(a): substituted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 36(2)(a): replaced, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 36(2)(b): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 
 </details>
@@ -1099,7 +1100,7 @@ Subject to [section 34](#DLM263062), every compulsory treatment order shall cont
 
 <details><summary>Amendment history</summary>
 
-- Part 3 heading: substituted, on 1 April 2000, by [section 26](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49327) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Part 3 heading: replaced, on 1 April 2000, by [section 26](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49327) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 
 </details>
 
@@ -1145,7 +1146,7 @@ So far as practicable, duly authorised officers shall act as a ready point of co
 
 <details><summary>Amendment history</summary>
 
-- Section 38: substituted, on 1 April 2000, by [section 27](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49328) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 38: replaced, on 1 April 2000, by [section 27](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49328) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 
 </details>
 
@@ -1169,7 +1170,7 @@ So far as practicable, duly authorised officers shall act as a ready point of co
 
 <details><summary>Amendment history</summary>
 
-- Section 39(2): substituted, on 1 April 2000, by [section 28](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49330) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 39(2): replaced, on 1 April 2000, by [section 28](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49330) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 
 </details>
 
@@ -1203,7 +1204,7 @@ So far as practicable, duly authorised officers shall act as a ready point of co
 
 <details><summary>Amendment history</summary>
 
-- Section 40: substituted, on 1 April 2000, by [section 29](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49331) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 40: replaced, on 1 April 2000, by [section 29](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49331) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 
 </details>
 
@@ -1248,7 +1249,7 @@ So far as practicable, duly authorised officers shall act as a ready point of co
 
 <details><summary>Amendment history</summary>
 
-- Section 41: substituted, on 1 April 2000, by [section 30](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49333) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 41: replaced, on 1 April 2000, by [section 30](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49333) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 41(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 41(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 41(2)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
@@ -1283,7 +1284,7 @@ So far as practicable, duly authorised officers shall act as a ready point of co
 
 <details><summary>Amendment history</summary>
 
-- Section 42: substituted, on 1 April 2000, by [section 31](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49335) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 42: replaced, on 1 April 2000, by [section 31](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49335) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 
 </details>
 
@@ -1307,7 +1308,7 @@ So far as practicable, duly authorised officers shall act as a ready point of co
 
 <details><summary>Amendment history</summary>
 
-- Section 43: substituted, on 1 April 2000, by [section 31](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49335) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 43: replaced, on 1 April 2000, by [section 31](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49335) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 
 </details>
 
@@ -1368,14 +1369,14 @@ Subject to the provisions of any other enactment, every special patient shall be
 - Section 45 heading: amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 45(1) **institution** paragraph (a): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 45(1) **superintendent** paragraph (a): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
-- Section 45(2): substituted, on 1 April 2000, by [section 32(1)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49338) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 45(3): substituted, on 1 April 2000, by [section 32(1)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49338) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 45(2): replaced, on 1 April 2000, by [section 32(1)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49338) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 45(3): replaced, on 1 April 2000, by [section 32(1)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49338) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 45(4): amended, on 1 April 2000, by [section 32(2)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49338) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 45(4)(b): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 45(4)(c): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 45(4)(c)(ii): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 45(4)(e): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
-- Section 45(5): substituted, on 1 April 2000, by [section 32(3)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49338) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 45(5): replaced, on 1 April 2000, by [section 32(3)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49338) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 45(5): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 
 </details>
@@ -1415,7 +1416,7 @@ If it appears to the chief executive of the Department of Corrections that any p
 
 - Section 47 heading: amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 47 heading: amended, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
-- Section 47(1): substituted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 47(1): replaced, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 47(1): amended, on 1 June 2005, pursuant to [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 47(2): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 47(3): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
@@ -1492,9 +1493,9 @@ If it appears to the chief executive of the Department of Corrections that any p
 
 <details><summary>Amendment history</summary>
 
-- Section 48: substituted, on 1 April 2000, by [section 33](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49339) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 48(1)(a)(i): substituted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
-- Section 48(1)(d): substituted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 48: replaced, on 1 April 2000, by [section 33](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49339) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 48(1)(a)(i): replaced, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 48(1)(d): replaced, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 48(3)(ba): inserted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 
 </details>
@@ -1654,7 +1655,7 @@ A proposed patient or patient may refuse consent to any form of treatment for me
 
 <details><summary>Amendment history</summary>
 
-- Section 57: substituted, on 1 April 2000, by [section 35](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49342) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 57: replaced, on 1 April 2000, by [section 35](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49342) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 
 </details>
 
@@ -1775,7 +1776,7 @@ Every patient is entitled to medical treatment and other health care appropriate
 
 #### 67 Right to be informed about treatment
 
-Every patient is entitled to receive an explanation of the expected effects of any treatment offered to the patient, including the expected benefits and the likely side-effects, before the treatment is commenced.
+Every patient is entitled to receive an explanation of the expected effects of any treatment offered to the patient, including the expected benefits and the likely side effects, before the treatment is commenced.
 
 <a id="DLM263462"></a>
 
@@ -1794,7 +1795,7 @@ Every patient is entitled to receive an explanation of the expected effects of a
 <details><summary>Amendment history</summary>
 
 - Section 68(2): amended, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Sector (Transfers) Act 1993 (1993 No 23).
-- Section 68(3): added, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Sector (Transfers) Act 1993 (1993 No 23).
+- Section 68(3): inserted, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Sector (Transfers) Act 1993 (1993 No 23).
 - Section 68(3)(c): amended, on 1 April 2000, by [section 38](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49348) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 
 </details>
@@ -1927,10 +1928,10 @@ Subject to [section 124](#DLM264227), every patient is entitled to the prompt di
 
 - Section 76(1): amended, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 76(1A): inserted, on 1 April 2000, by [section 40(1)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49350) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 76(6): substituted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 76(6): replaced, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 76(6A): inserted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 76(7)(a): repealed, on 1 April 2000, by [section 40(2)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49350) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 76(9): substituted, on 1 April 2000, by [section 40(3)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49350) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 76(9): replaced, on 1 April 2000, by [section 40(3)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49350) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 
 </details>
 
@@ -1977,10 +1978,10 @@ Subject to [section 124](#DLM264227), every patient is entitled to the prompt di
 - Section 77(3)(a)(iii): amended, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 77(3)(b)(i): repealed, on 1 April 2000, by [section 41(b)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49351) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 77(3)(c): amended, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
-- Section 77(3)(d): substituted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 77(3)(d): replaced, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 77(4)(b)(i): repealed, on 1 April 2000, by [section 41(c)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49351) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 77(4)(c): amended, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
-- Section 77(4)(d): substituted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 77(4)(d): replaced, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 
 </details>
 
@@ -2029,7 +2030,7 @@ Subject to [section 124](#DLM264227), every patient is entitled to the prompt di
 
 #### 79 Tribunal reviews of persons subject to compulsory treatment orders
 
-(1) Any person to whom a copy of a certificate of clinical review is sent under [section 76](#DLM263475)  may apply to the Review Tribunal for a review of the patient's condition.
+(1) Any person to whom a copy of a certificate of clinical review is sent under [section 76](#DLM263475) may apply to the Review Tribunal for a review of the patient's condition.
 
 (2) Without limiting anything in subsection (1),—
 
@@ -2086,8 +2087,8 @@ Subject to [section 124](#DLM264227), every patient is entitled to the prompt di
 <details><summary>Amendment history</summary>
 
 - Section 79(2)(b): repealed, on 1 April 2000, by [section 43(a)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49353) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 79(5): substituted, on 1 April 2000, by [section 43(b)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49353) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 79(6): substituted, on 1 April 2000, by [section 43(b)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49353) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 79(5): replaced, on 1 April 2000, by [section 43(b)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49353) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 79(6): replaced, on 1 April 2000, by [section 43(b)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49353) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 79(9): amended, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 79(9A): inserted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 
@@ -2101,7 +2102,7 @@ Subject to [section 124](#DLM264227), every patient is entitled to the prompt di
 
 (2) Without limiting anything in subsection (1), the Review Tribunal shall review the patient's condition on the application of the Attorney-General pursuant to subsection (3)(d) of [section 77](#DLM263482) or of the Minister of Health pursuant to subsection (4)(d) of that section.
 
-(3) The provisions of subsections (2) to (6) of [section 79](#DLM263496)  shall apply in respect of every review under this section as if it were a review under that section.
+(3) The provisions of subsections (2) to (6) of [section 79](#DLM263496) shall apply in respect of every review under this section as if it were a review under that section.
 
 (4) In the case of a special patient who was ordered to be detained following a finding of unfitness to stand trial, the following provisions shall apply to any review of that patient's condition under this section:
 
@@ -2137,7 +2138,7 @@ Subject to [section 124](#DLM264227), every patient is entitled to the prompt di
 
 (2) Without limiting anything in subsection (1), the Review Tribunal shall review the patient's condition on the application of the Director pursuant to subsection (5)(b) of [section 78](#DLM263494) or of the Minister of Health pursuant to subsection (6)(b)(ii) of that section.
 
-(3) The provisions of subsections (2) to (6) of [section 79](#DLM263496)  shall apply in respect of every review under this section as if it were a review under that section.
+(3) The provisions of subsections (2) to (6) of [section 79](#DLM263496) shall apply in respect of every review under this section as if it were a review under that section.
 
 (4) At the conclusion of the review, the Review Tribunal shall record its findings in a certificate of Tribunal review, stating whether, in its opinion,—
 
@@ -2185,9 +2186,9 @@ The provisions set out in [Schedule 1](#DLM264262) shall apply in respect of a r
 
 the Judge shall, unless the person is a special patient or is legally detained for some other cause, order that the person be discharged from the hospital forthwith.
 
-(4) If the person has been found to be unfit to stand trial and is detained as a special patient under [section 24](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223889) of the Criminal Procedure (Mentally Impaired Persons) Act 2003, and it appears to the satisfaction of the Judge that the person is capable of being tried or committed for trial on the charge or indictment against him or her, the Judge has (without prejudice to subsection (5)) the same powers as the Attorney-General has under [section 31](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223898) of that Act to direct that the person be brought before a court under that section.
+(4) If the person has been found to be unfit to stand trial and is detained as a special patient under [section 24](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223889) of the Criminal Procedure (Mentally Impaired Persons) Act 2003, and it appears to the satisfaction of the Judge that the person is capable of being tried on the charge against him or her, the Judge has (without prejudice to subsection (5)) the same powers as the Attorney-General has under [section 31](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223898) of that Act to direct that the person be brought before a court under that section.
 
-(5) If the person has been found unfit to stand trial and is detained as a special patient by virtue of [section 24](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223889) of the Criminal Procedure (Mentally Impaired Persons) Act 2003, the Judge may, if in the circumstances of the case the Judge considers it proper to do so and if the interests of justice so permit (whether or not the person is capable of being tried or committed for trial), direct that the charge or indictment be dismissed.
+(5) If the person has been found unfit to stand trial and is detained as a special patient by virtue of [section 24](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223889) of the Criminal Procedure (Mentally Impaired Persons) Act 2003, the Judge may, if in the circumstances of the case the Judge considers it proper to do so and if the interests of justice so permit (whether or not the person is capable of being tried), direct that the charge be dismissed.
 
 (6) On giving any direction under subsection (5), the Judge may order that the person be released from compulsory status; but if it appears to the Judge that the person is not fit to be released from that status, the Judge shall order that the person be further detained in a hospital under this Act, and the last-mentioned order shall have effect as an inpatient order made under [Part 2](#DLM263029).
 
@@ -2202,8 +2203,10 @@ the Judge shall, unless the person is a special patient or is legally detained f
 
 <details><summary>Amendment history</summary>
 
-- Section 84(4): substituted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
-- Section 84(5): substituted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 84(4): replaced, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 84(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 84(5): replaced, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 84(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2328,7 +2331,7 @@ Wherever practicable, for the purposes of a review by a Review Tribunal of the c
 
 <details><summary>Amendment history</summary>
 
-- Section 92: substituted, on 1 April 2000, by [section 46](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49356) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 92: replaced, on 1 April 2000, by [section 46](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49356) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 
 </details>
 
@@ -2399,7 +2402,7 @@ Wherever practicable, for the purposes of a review by a Review Tribunal of the c
 
 <details><summary>Amendment history</summary>
 
-- Section 93: substituted, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Sector (Transfers) Act 1993 (1993 No 23).
+- Section 93: replaced, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Sector (Transfers) Act 1993 (1993 No 23).
 
 </details>
 
@@ -2438,11 +2441,11 @@ in respect of such locations as the Minister may specify in the instrument of ap
 
 <details><summary>Amendment history</summary>
 
-- Section 94(1): substituted, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Sector (Transfers) Act 1993 (1993 No 23).
-- Section 94(2): substituted, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Sector (Transfers) Act 1993 (1993 No 23).
-- Section 94(5): substituted, on 1 April 2000, by [section 47](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49360) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 94(6): substituted, on 1 April 2000, by [section 47](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49360) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 94(7): added, on 1 April 2000, by [section 47](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49360) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 94(1): replaced, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Sector (Transfers) Act 1993 (1993 No 23).
+- Section 94(2): replaced, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Sector (Transfers) Act 1993 (1993 No 23).
+- Section 94(5): replaced, on 1 April 2000, by [section 47](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49360) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 94(6): replaced, on 1 April 2000, by [section 47](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49360) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 94(7): inserted, on 1 April 2000, by [section 47](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49360) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 
 </details>
 
@@ -2514,7 +2517,7 @@ in respect of such locations as the Minister may specify in the instrument of ap
 
 <details><summary>Amendment history</summary>
 
-- Section 96(1): substituted, on 1 April 2000, by [section 50(1)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49364) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 96(1): replaced, on 1 April 2000, by [section 50(1)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49364) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 96(2): amended, on 1 April 2000, by [section 50(2)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49364) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 
 </details>
@@ -2549,7 +2552,7 @@ A district inspector or an official visitor who visits any hospital or service m
 
 <details><summary>Amendment history</summary>
 
-- Section 98: substituted, on 1 April 2000, by [section 52](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49366) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 98: replaced, on 1 April 2000, by [section 52](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49366) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 
 </details>
 
@@ -2576,7 +2579,7 @@ In relation to any hospital, or any ward, unit, or other part of a hospital, in 
 
 <details><summary>Amendment history</summary>
 
-- Section 99: substituted, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Sector (Transfers) Act 1993 (1993 No 23).
+- Section 99: replaced, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Sector (Transfers) Act 1993 (1993 No 23).
 
 </details>
 
@@ -2746,11 +2749,11 @@ Nothing in this Act limits the operation of [Part 2](../1989/106-crimes-of-tortu
 
 #### 107 Convener
 
-(1) The members of a Review Tribunal shall from time to time elect 1 of their number to be the convener of the Review Tribunal.
+(1) The members of a Review Tribunal shall from time to time elect one of their number to be the convener of the Review Tribunal.
 
 (2) The convener shall preside at every meeting of the Review Tribunal at which he or she is present.
 
-(3) If the convener is not present at any meeting, the members present shall elect 1 of their number to preside at that meeting.
+(3) If the convener is not present at any meeting, the members present shall elect one of their number to preside at that meeting.
 
 <details><summary>Amendment history</summary>
 
@@ -2770,8 +2773,8 @@ Nothing in this Act limits the operation of [Part 2](../1989/106-crimes-of-tortu
 
 <details><summary>Amendment history</summary>
 
-- Section 108(2): substituted, on 1 April 2000, by [section 57](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49375) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 108(3): added, on 1 April 2000, by [section 57](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49375) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 108(2): replaced, on 1 April 2000, by [section 57](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49375) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 108(3): inserted, on 1 April 2000, by [section 57](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49375) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 
 </details>
 
@@ -2797,7 +2800,7 @@ Nothing in this Act limits the operation of [Part 2](../1989/106-crimes-of-tortu
 
 #### 109 Police powers in relation to person appearing to be mentally disordered in public place
 
-(1) If any person is found wandering at large in any public place and acting in a manner that gives rise to a reasonable belief that he or she may be mentally disordered, any  may, if he or she thinks that it would be desirable in the interests of the person or of the public to do so,—
+(1) If any person is found wandering at large in any public place and acting in a manner that gives rise to a reasonable belief that he or she may be mentally disordered, any constable may, if he or she thinks that it would be desirable in the interests of the person or of the public to do so,—
 
 - (a) take that person to a Police station, hospital, or surgery, or to some other appropriate place; and
 - (b) arrange for a medical practitioner to examine the person at that place as soon as practicable.
@@ -2828,14 +2831,14 @@ Nothing in this Act limits the operation of [Part 2](../1989/106-crimes-of-tortu
 
 <details><summary>Amendment history</summary>
 
-- Section 109 heading: substituted, on 1 April 2000, by [section 59](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49378) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 109 heading: replaced, on 1 April 2000, by [section 59](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49378) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 109(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 109(3): substituted, on 1 April 2000, by [section 59(1)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49378) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 109(3): replaced, on 1 April 2000, by [section 59(1)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49378) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 109(3A): inserted, on 1 April 2000, by [section 59(1)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49378) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 109(4): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 109(4)(a): amended, on 1 April 2000, by [section 59(2)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49378) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 109(4)(b): amended, on 1 April 2000, by [section 59(2)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49378) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 109(5): substituted, on 1 April 2000, by [section 59(3)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49378) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 109(5): replaced, on 1 April 2000, by [section 59(3)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49378) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 
 </details>
 
@@ -2861,7 +2864,7 @@ Nothing in this Act limits the operation of [Part 2](../1989/106-crimes-of-tortu
 
 <details><summary>Amendment history</summary>
 
-- Section 110: substituted, on 1 April 2000, by [section 60](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49379) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 110: replaced, on 1 April 2000, by [section 60](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49379) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 
 </details>
 
@@ -3000,7 +3003,7 @@ the nurse shall arrange as soon as practicable for a medical practitioner to exa
 
 <details><summary>Amendment history</summary>
 
-- Section 113: substituted, on 1 April 2000, by [section 63](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49386) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 113: replaced, on 1 April 2000, by [section 63](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49386) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 
 </details>
 
@@ -3066,11 +3069,12 @@ the nurse shall arrange as soon as practicable for a medical practitioner to exa
   - (ii) in the assessment or treatment of a patient; and
 - (d) the person in charge of a home, house, or other place where a proposed patient or patient resides.
 
-(2) Every such person who intentionally ill-treats or intentionally neglects any such proposed patient or patient commits an offence and is liable on conviction on indictment to imprisonment for a term not exceeding 2 years.
+(2) Every such person who intentionally ill-treats or intentionally neglects any such proposed patient or patient commits an offence and is liable on conviction to imprisonment for a term not exceeding 2 years.
 
 <details><summary>Amendment history</summary>
 
-- Section 114: substituted, on 1 April 2000, by [section 65](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49392) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 114: replaced, on 1 April 2000, by [section 65](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49392) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 114(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3080,19 +3084,21 @@ the nurse shall arrange as soon as practicable for a medical practitioner to exa
 
 (1) Subsection (2) applies to a person who is employed in or about a place at which a patient who is subject to a community treatment order is required to attend for treatment.
 
-(2) Every such person commits an offence and is liable to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000, if he or she—
+(2) Every such person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000, if he or she—
 
 - (a) intentionally permits any such patient not to attend, or to attempt not to attend, at the place; or
 - (b) connives at any such absence or attempted absence.
 
-(3) Every person commits an offence and is liable to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000, if he or she—
+(3) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000, if he or she—
 
 - (a) intentionally instigates or assists any patient who is subject to a community treatment order not to attend, or to attempt not to attend, at any place at which the patient is required to attend for treatment; or
 - (b) intentionally assists any patient who is so absent to avoid, or to attempt to avoid, being taken to the place.
 
 <details><summary>Amendment history</summary>
 
-- Section 115: substituted, on 1 April 2000, by [section 65](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49392) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 115: replaced, on 1 April 2000, by [section 65](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49392) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 115(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 115(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3122,11 +3128,12 @@ the nurse shall arrange as soon as practicable for a medical practitioner to exa
 
 #### 116 Unlawful publication of reports of proceedings before Review Tribunal
 
-A person who contravenes [clause 8(1)](#DLM264272) of Schedule 1 commits an offence against this Act and is liable to a fine not exceeding $10,000.
+A person who contravenes [clause 8(1)](#DLM264272) of Schedule 1 commits an offence against this Act and is liable on conviction to a fine not exceeding $10,000.
 
 <details><summary>Amendment history</summary>
 
-- Section 116: substituted, on 1 April 2000, by [section 66](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49396) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 116: replaced, on 1 April 2000, by [section 66](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49396) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 116: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3134,48 +3141,62 @@ A person who contravenes [clause 8(1)](#DLM264272) of Schedule 1 commits an offe
 
 #### 117 Obstruction of inspection
 
-Every person commits an offence and is liable to a fine not exceeding $2,000 who, being the Director of Area Mental Health Services in respect of any hospital or service that is being visited by a district inspector or an official visitor, or a responsible clinician, or an employee in any such hospital or service,—
+Every person commits an offence and is liable on conviction to a fine not exceeding $2,000 who, being the Director of Area Mental Health Services in respect of any hospital or service that is being visited by a district inspector or an official visitor, or a responsible clinician, or an employee in any such hospital or service,—
 
 - (a) conceals or attempts to conceal from the district inspector or official visitor, or refuses or wilfully neglects to show to the district inspector or official visitor, any part of the hospital or service or any person detained or being treated in it; or
 - (b) in any other manner wilfully obstructs or attempts to obstruct the district inspector or official visitor in the conduct of his or her official duties.
 
 1969 No 16 s 57(2)
 
+<details><summary>Amendment history</summary>
+
+- Section 117: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM264214"></a>
 
 #### 118 False or misleading certificates
 
-Every person commits an offence and is liable to a fine not exceeding $5,000 who—
+Every person commits an offence and is liable on conviction to a fine not exceeding $5,000 who—
 
 - (a) includes or causes to be included in any certificate under this Act any particular that he or she knows to be false or misleading in any material respect; or
 - (b) negligently includes or negligently causes to be included in any such certificate any particular that is false or misleading in any material respect.
+
+<details><summary>Amendment history</summary>
+
+- Section 118: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM264215"></a>
 
 #### 119 Further offences involving false or misleading documents, etc
 
-Every person commits an offence and is liable to a fine not exceeding $2,000 who—
+Every person commits an offence and is liable on conviction to a fine not exceeding $2,000 who—
 
 - (a) intentionally omits, or intentionally causes any other person to omit, to state in any notice, statement, or entry under this Act any particular prescribed or required by or under this Act to be included in the notice, statement, or entry; or
 - (b) includes or causes to be included in any such notice, statement, or entry any particular that he or she knows to be false in any material respect; or
 - (c) negligently includes or negligently causes to be included in any such notice, statement, or entry any particular that is false or misleading in any material respect.
 
+<details><summary>Amendment history</summary>
+
+- Section 119: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM264216"></a>
 
-#### 120 Offences punishable on summary conviction
+#### 120 Who may commence proceedings
 
-(1) Except where this Act otherwise provides, every offence against this Act, or against any regulations made under this Act, shall be punishable on summary conviction.
-
-(2) Every information for any such offence, not being an offence punishable on conviction on indictment, shall be laid by—
+Proceedings for an offence against this Act must be commenced by—
 
 - (a) the Director or some other person authorised in writing by the Director in a particular case; or
-- (b) any .
-
-1969 No 16 s 115
+- (b) any constable.
 
 <details><summary>Amendment history</summary>
 
-- Section 120(2)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 120: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3183,7 +3204,13 @@ Every person commits an offence and is liable to a fine not exceeding $2,000 who
 
 #### 121 General penalty
 
-Every person who commits an offence against this Act, or against any regulations made under this Act, for which no penalty is provided elsewhere than in this section is liable to a fine not exceeding $500.
+Every person who commits an offence against this Act, or against any regulations made under this Act, for which no penalty is provided elsewhere than in this section is liable on conviction to a fine not exceeding $500.
+
+<details><summary>Amendment history</summary>
+
+- Section 121: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM264218"></a>
 
@@ -3460,7 +3487,7 @@ The responsible clinician shall send to the Director-General of Health, or to su
 
 <details><summary>Amendment history</summary>
 
-- Section 133: substituted, on 1 April 2000, by [section 73](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49606) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 133: replaced, on 1 April 2000, by [section 73](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49606) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 
 </details>
 
@@ -3501,7 +3528,7 @@ The responsible clinician shall send to the Director-General of Health, or to su
 
 <details><summary>Amendment history</summary>
 
-- Section 134: substituted, on 1 April 2000, by [section 74](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49609) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 134: replaced, on 1 April 2000, by [section 74](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49609) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 
 </details>
 
@@ -3705,10 +3732,10 @@ Where a Review Tribunal is to review the condition of any patient under any of t
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 4(5): substituted, on 1 April 2000, by [section 75(1)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49611) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Schedule 1 clause 4(6): substituted, on 1 April 2000, by [section 75(1)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49611) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Schedule 1 clause 4(7): substituted, on 1 April 2000, by [section 75(1)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49611) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Schedule 1 clause 4(8): added, on 1 April 2000, by [section 75(1)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49611) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Schedule 1 clause 4(5): replaced, on 1 April 2000, by [section 75(1)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49611) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Schedule 1 clause 4(6): replaced, on 1 April 2000, by [section 75(1)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49611) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Schedule 1 clause 4(7): replaced, on 1 April 2000, by [section 75(1)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49611) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Schedule 1 clause 4(8): inserted, on 1 April 2000, by [section 75(1)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49611) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 
 </details>
 
@@ -3728,13 +3755,14 @@ For the purposes of any review of a patient's condition, a Review Tribunal may r
 
 (3) A witness called by the Tribunal under this clause may be examined and re-examined by the Tribunal, and may be cross-examined by or on behalf of any party to the proceedings.
 
-(4) [Sections 20](../1957/87-summary-proceedings-act-1957.md#DLM311316), [38](../1957/87-summary-proceedings-act-1957.md#DLM311638), and [39](../1957/87-summary-proceedings-act-1957.md#DLM311640) of the Summary Proceedings Act 1957, so far as they are applicable and with the necessary modifications, shall apply with respect to every person called as a witness by the Tribunal under this clause as if that person had been called by a party to the proceedings.
+(4) [Sections 159](../2011/81-criminal-procedure-act-2011.md#DLM3360276) and [161 to 165](../2011/81-criminal-procedure-act-2011.md#DLM3360278) of the Criminal Procedure Act 2011, so far as they are applicable and with the necessary modifications, shall apply with respect to every person called as a witness by the Tribunal under this clause as if that person had been called by a party to the proceedings.
 
 (5) The expenses of any witness called by the Tribunal under this clause must be met, in accordance with the prescribed scale of witnesses' expenses, in the first instance from any appropriation by Parliament for the purpose.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 6(5): substituted, on 1 April 2000, by [section 75(2)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49611) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Schedule 1 clause 6(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Schedule 1 clause 6(5): replaced, on 1 April 2000, by [section 75(2)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49611) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 
 </details>
 
@@ -3769,7 +3797,7 @@ For the purposes of any review of a patient's condition, a Review Tribunal may r
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 8(2)(b): substituted, on 1 April 2000, by [section 75(3)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49611) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Schedule 1 clause 8(2)(b): replaced, on 1 April 2000, by [section 75(3)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49611) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Schedule 1 clause 8(2)(b)(iv): amended, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 
 </details>
@@ -3898,56 +3926,27 @@ Notwithstanding any of the preceding provisions of this schedule, a Review Tribu
 
 *Amendment(s) incorporated in the [Act(s)](../1971/53-armed-forces-discipline-act-1971.md#DLM404071).*
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Mental Health (Compulsory Assessment and Treatment) Act 1992. The reprint incorporates all the amendments to the Act as at 1 July 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Mental Health (Compulsory Assessment and Treatment) Act 1992 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Mental Health (Compulsory Assessment and Treatment) Amendment Act 2008](../2008/82-mental-health-compulsory-assessment-and-treatment-amendment-act-2008.md#DLM1303702) (2008 No 82)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
-
-Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41): [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050)
 
 Court Martial Act 2007 (2007 No 101): [section 87](../2007/101-court-martial-act-2007.md#DLM1002056)
 
