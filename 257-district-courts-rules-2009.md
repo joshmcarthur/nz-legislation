@@ -10,9 +10,9 @@ gazetted: "2009-09-03"
 
 # District Courts Rules 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/257/en/2013-02-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/257/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 February 2013
+**Version as at:** 1 July 2013
 
 Anand Satyanand, Governor-General
 
@@ -4132,6 +4132,7 @@ SR 1992/109 [rr 440](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 - (g) [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990:
 - (h) [sections 9](../../../act/public/2004/36-criminal-records-clean-slate-act-2004.md#DLM293501) and [10](../../../act/public/2004/36-criminal-records-clean-slate-act-2004.md#DLM293502) of the Criminal Records (Clean Slate) Act 2004:
 - (i) [sections 52](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246701), [58(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246711), and [78(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246743) of the Crown Minerals Act 1991:
+- (ia) [sections 32](../../../act/public/2012/118-cultural-property-protection-in-armed-conflict-act-2012.md#DLM1559905) and [33](../../../act/public/2012/118-cultural-property-protection-in-armed-conflict-act-2012.md#DLM1559907) of the Cultural Property (Protection in Armed Conflict) Act 2012:
 - (j) [section 23(3)](../../../act/public/1992/105-defamation-act-1992.md#DLM281236) of the Defamation Act 1992:
 - (k) [sections 95D](../../../act/public/1993/87-electoral-act-1993.md#DLM309115), [96](../../../act/public/1993/87-electoral-act-1993.md#DLM309117), [180](../../../act/public/1993/87-electoral-act-1993.md#DLM309898), and [208](../../../act/public/1993/87-electoral-act-1993.md#DLM1868323) of the Electoral Act 1993:
 - (l) [Fencing Act 1978](../../../act/public/1978/50-fencing-act-1978.md#DLM21806):
@@ -4162,6 +4163,7 @@ SR 1992/109 [r 452](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <details><summary>Amendment history</summary>
 
+- Rule 6.1.1(ia): inserted, on 1 July 2013, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/195-district-courts-cultural-property-protection-in-armed-conflict-act-2012.md) of the District Courts (Cultural Property (Protection in Armed Conflict) Act 2012) Amendment Rules 2013 (SR 2013/195).
 - Rule 6.1.1(t): substituted, on 1 December 2009, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/312-district-courts-criminal-proceeds-recovery-act-2009-amendment-rules-2009.md) of the District Courts (Criminal Proceeds (Recovery) Act 2009) Amendment Rules 2009 (SR 2009/312).
 - Rule 6.1.1(z): inserted, on 14 June 2012, by [rule 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) of the District Courts (General) Amendment Rules 2012 (SR 2012/85).
 
@@ -18712,7 +18714,7 @@ Date of notification in *Gazette*: 22 April 2010.
 
 ### 1 General
 
-This is a reprint of the District Courts Rules 2009. The reprint incorporates all the amendments to the rules as at 4 February 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the District Courts Rules 2009. The reprint incorporates all the amendments to the rules as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -18752,6 +18754,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[District Courts (Cultural Property (Protection in Armed Conflict) Act 2012) Amendment Rules 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/195-district-courts-cultural-property-protection-in-armed-conflict-act-2012.md) (SR 2013/195)
 
 [District Courts (Case Management) Amendment Rules 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/406-district-courts-case-management-amendment-rules-2012.md) (SR 2012/406)
 
