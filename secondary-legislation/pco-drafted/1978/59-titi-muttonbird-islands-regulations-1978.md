@@ -10,9 +10,9 @@ gazetted: "1978-03-16"
 
 # Titi (Muttonbird) Islands Regulations 1978
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1978/59-titi-muttonbird-islands-regulations-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1978/59-titi-muttonbird-islands-regulations-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1978/59-titi-muttonbird-islands-regulations-1978.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1978/59/en/2008-01-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1978/59-titi-muttonbird-islands-regulations-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1978/59-titi-muttonbird-islands-regulations-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1978/59-titi-muttonbird-islands-regulations-1978.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1978/59/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 January 2008
+**Version as at:** 1 July 2013
 
 Keith Holyoake, Governor-General
 
@@ -331,19 +331,21 @@ Nothing in [regulations 7](#DLM61962) and [8](#DLM61965) shall in any way limit 
 
 #### 11 Breach of regulations
 
-(1) The Director-General, any person appointed by the Director-General in writing, any person authorised by the Committee in writing, any Supervisor, or any Police constable may lay an information against any person who commits a breach of these regulations, and may seize all muttonbirds which he reasonably believes to have been illegally taken or to be illegally had in possession without lawful excuse. All muttonbirds found in the possession of any person on or in the vicinity of the said land shall be presumed to have been taken contrary to the provisions of these regulations until proof to the contrary is given.
+(1) The Director-General, any person appointed by the Director-General in writing, any person authorised by the Committee in writing, any Supervisor, or any Police constable may file a charging document against any person who commits a breach of these regulations, and may seize all muttonbirds which he reasonably believes to have been illegally taken or to be illegally had in possession without lawful excuse. All muttonbirds found in the possession of any person on or in the vicinity of the said land shall be presumed to have been taken contrary to the provisions of these regulations until proof to the contrary is given.
 
 (2) The Director-General, any person appointed by the Director-General in writing, any person authorised by the Committee in writing, any Supervisor, or any Police constable may enter any part of the said land at any time to ensure that no breaches of these regulations are being committed, and any person who hinders or obstructs the Director-General, the person appointed by the Director-General, the person authorised by the Committee, the Supervisor, or the Police constable commits a breach of these regulations.
 
-(3) Any person who commits a breach of these regulations is liable on summary conviction to a fine not exceeding $200.
+(3) Any person who commits a breach of these regulations is liable on conviction to a fine not exceeding $200.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 11(1): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Regulation 11(1): amended, on 3 January 2008, by [regulation 10(1)](../2007/375-titi-muttonbird-islands-amendment-regulations-2007.md#DLM1061367) of the Titi (Muttonbird) Islands Amendment Regulations 2007 (SR 2007/375).
 - Regulation 11(1): amended, on 1 April 1987, by [section 65(3)](../../../act/public/1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Regulation 11(2): amended, on 3 January 2008, by [regulation 10(2)(a)](../2007/375-titi-muttonbird-islands-amendment-regulations-2007.md#DLM1061367) of the Titi (Muttonbird) Islands Amendment Regulations 2007 (SR 2007/375).
 - Regulation 11(2): amended, on 3 January 2008, by [regulation 10(2)(b)](../2007/375-titi-muttonbird-islands-amendment-regulations-2007.md#DLM1061367) of the Titi (Muttonbird) Islands Amendment Regulations 2007 (SR 2007/375).
 - Regulation 11(2): amended, on 1 April 1987, by [section 65(3)](../../../act/public/1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Regulation 11(3): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -449,7 +451,7 @@ provided that any change in requirements as to any consent, renewal, amendment, 
 
 ### 1 General
 
-This is a reprint of the Titi (Muttonbird) Islands Regulations 1978. The reprint incorporates all the amendments to the regulations as at 3 January 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Titi (Muttonbird) Islands Regulations 1978. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -489,6 +491,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Titi (Muttonbird) Islands Amendment Regulations 2007](../2007/375-titi-muttonbird-islands-amendment-regulations-2007.md#DLM1061344) (SR 2007/375)
 
