@@ -9,9 +9,9 @@ assent: "1992-10-13"
 
 # Passports Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/92-passports-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/92-passports-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/92-passports-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/92/en/2012-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/92-passports-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/92-passports-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/92-passports-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/92/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 December 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 13 October 1992
 
@@ -46,8 +46,6 @@ In this Act, unless the context otherwise requires,—
 **applicant**, in relation to an application for a New Zealand travel document, means the person who will be the holder of the document if the application is granted
 
 **certificate of identity** means a document (other than a passport or an emergency travel document or a refugee travel document) issued by the Government of any country to any person for the purposes of facilitating his or her entry into or exit from any country, and purporting to establish the identity but not the nationality of that person
-
-**conviction on indictment** has the same meaning as in the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381)
 
 **emergency travel document** means a document (other than a passport or a certificate of identity or a refugee travel document) issued, pursuant to [section 23](#DLM278038), by or on behalf of the Government of New Zealand to any person who may be a New Zealand citizen for the purposes of urgently facilitating his or her entry into or exit from any country, and purporting to establish the identity but not the nationality of that person
 
@@ -87,6 +85,7 @@ In this Act, unless the context otherwise requires,—
 
 - Section 2 **applicant**: substituted, on 21 April 2005, by [section 4(1)](../2005/44-passports-amendment-act-2005.md#DLM346790) of the Passports Amendment Act 2005 (2005 No 44).
 - Section 2 **certificate of identity**: amended, on 21 April 2005, by [section 4(2)(a)](../2005/44-passports-amendment-act-2005.md#DLM346790) of the Passports Amendment Act 2005 (2005 No 44).
+- Section 2 **conviction on indictment**: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 2 **emergency travel document**: amended, on 21 April 2005, by [section 4(2)(b)](../2005/44-passports-amendment-act-2005.md#DLM346790) of the Passports Amendment Act 2005 (2005 No 44).
 - Section 2 **holder**: substituted, on 21 April 2005, by [section 4(3)](../2005/44-passports-amendment-act-2005.md#DLM346790) of the Passports Amendment Act 2005 (2005 No 44).
 - Section 2 **New Zealand refugee travel document**: inserted, on 21 April 2005, by [section 4(4)](../2005/44-passports-amendment-act-2005.md#DLM346790) of the Passports Amendment Act 2005 (2005 No 44).
@@ -1051,12 +1050,13 @@ is dissatisfied with any decision of the Minister made in relation to the applic
 
 **forges** and **forged** have meanings corresponding to the meaning given to forgery by [section 256](../1961/43-crimes-act-1961.md#DLM330444) of the Crimes Act 1961.
 
-(3) Every person who commits an offence against subsection (1) is liable on conviction on indictment to imprisonment for a term not exceeding 10 years, a fine not exceeding $250,000, or both.
+(3) Every person who commits an offence against subsection (1) is liable on conviction to imprisonment for a term not exceeding 10 years, a fine not exceeding $250,000, or both.
 
 <details><summary>Amendment history</summary>
 
 - Section 29A: inserted, on 18 June 2002, by [section 9](../2002/24-passports-amendment-act-2002.md#DLM146279) of the Passports Amendment Act 2002 (2002 No 24).
 - Section 29A(2) **forges** and **forged**: amended, on 21 April 2005, by [section 25](../2005/44-passports-amendment-act-2005.md#DLM347037) of the Passports Amendment Act 2005 (2005 No 44).
+- Section 29A(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1085,11 +1085,12 @@ is dissatisfied with any decision of the Minister made in relation to the applic
 
 (3) In subsection (1), **passport database** means a file, register, or device in or on which information is or is to be recorded by officers for the purposes of this Act.
 
-(4) Every person who commits an offence against subsection (1) is liable on conviction on indictment to imprisonment for a term not exceeding 10 years, a fine not exceeding $250,000, or both.
+(4) Every person who commits an offence against subsection (1) is liable on conviction to imprisonment for a term not exceeding 10 years, a fine not exceeding $250,000, or both.
 
 <details><summary>Amendment history</summary>
 
 - Section 30: substituted, on 18 June 2002, by [section 9](../2002/24-passports-amendment-act-2002.md#DLM146279) of the Passports Amendment Act 2002 (2002 No 24).
+- Section 30(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1099,11 +1100,12 @@ is dissatisfied with any decision of the Minister made in relation to the applic
 
 (1) Every person commits an offence who, without lawful authority or reasonable excuse, issues a New Zealand travel document (whether or not to the person to whom it relates) knowing that the person to whom it relates is not entitled to be issued it.
 
-(2) Every person who commits an offence against subsection (1) is liable on conviction on indictment to imprisonment for a term not exceeding 10 years, a fine not exceeding $250,000, or both.
+(2) Every person who commits an offence against subsection (1) is liable on conviction to imprisonment for a term not exceeding 10 years, a fine not exceeding $250,000, or both.
 
 <details><summary>Amendment history</summary>
 
 - Section 30A: inserted, on 18 June 2002, by [section 9](../2002/24-passports-amendment-act-2002.md#DLM146279) of the Passports Amendment Act 2002 (2002 No 24).
+- Section 30A(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1111,7 +1113,7 @@ is dissatisfied with any decision of the Minister made in relation to the applic
 
 #### 31 Other offences
 
-(1) Every person commits a crime who—
+(1) Every person commits an offence who—
 
 - (a) for purposes of travel and without reasonable excuse, uses a New Zealand travel document that he or she knows or has reasonable cause to suspect has expired or has been cancelled; or
 - (b) for purposes of travel or identification and without reasonable excuse, uses a New Zealand travel document that he or she knows or has reasonable cause to suspect was issued to or in respect of another person; or
@@ -1122,24 +1124,28 @@ is dissatisfied with any decision of the Minister made in relation to the applic
   - (i) a passport issued by or on behalf of the Government of any country other than New Zealand, being a passport that he or she knows or has reason to suspect has been falsified or has been obtained by false representation; or
   - (ii) a document purporting to be a passport issued by or on behalf of the Government of any country other than New Zealand that he or she knows or has reason to suspect is not such a passport.
 
-(2) Every person commits a crime who intentionally defaces or destroys a New Zealand travel document.
+(2) Every person commits an offence who intentionally defaces or destroys a New Zealand travel document.
 
-(3) Every person who commits an offence against subsection (1) is liable on conviction on indictment to imprisonment for a term not exceeding 10 years, a fine not exceeding $250,000, or both.
+(3) Every person who commits an offence against subsection (1) is liable on conviction to imprisonment for a term not exceeding 10 years, a fine not exceeding $250,000, or both.
 
-(4) Every person who commits an offence against subsection (2) is liable on conviction on indictment to imprisonment for a term not exceeding 2 years.
+(4) Every person who commits an offence against subsection (2) is liable on conviction to imprisonment for a term not exceeding 2 years.
 
 1980 No 58 s 12
 
 <details><summary>Amendment history</summary>
 
+- Section 31(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 31(1)(a): amended, on 21 April 2005, by [section 26](../2005/44-passports-amendment-act-2005.md#DLM347038) of the Passports Amendment Act 2005 (2005 No 44).
 - Section 31(1)(b): amended, on 21 April 2005, by [section 26](../2005/44-passports-amendment-act-2005.md#DLM347038) of the Passports Amendment Act 2005 (2005 No 44).
 - Section 31(1)(c): amended, on 21 April 2005, by [section 26](../2005/44-passports-amendment-act-2005.md#DLM347038) of the Passports Amendment Act 2005 (2005 No 44).
 - Section 31(1)(d): amended, on 21 April 2005, by [section 26](../2005/44-passports-amendment-act-2005.md#DLM347038) of the Passports Amendment Act 2005 (2005 No 44).
 - Section 31(1)(e): repealed, on 18 June 2002, by [section 10(1)](../2002/24-passports-amendment-act-2002.md#DLM146289) of the Passports Amendment Act 2002 (2002 No 24).
+- Section 31(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 31(2): amended, on 21 April 2005, by [section 26](../2005/44-passports-amendment-act-2005.md#DLM347038) of the Passports Amendment Act 2005 (2005 No 44).
 - Section 31(3): substituted, on 18 June 2002, by [section 10(2)](../2002/24-passports-amendment-act-2002.md#DLM146289) of the Passports Amendment Act 2002 (2002 No 24).
+- Section 31(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 31(4): added, on 18 June 2002, by [section 10(2)](../2002/24-passports-amendment-act-2002.md#DLM146289) of the Passports Amendment Act 2002 (2002 No 24).
+- Section 31(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1164,11 +1170,12 @@ Proceedings may be brought for an offence against [section 29A(1)](#DLM278086), 
 - (a) makes a written or oral statement that he or she knows to be false or misleading in a material particular; or
 - (b) recklessly makes a written or oral statement that is false or misleading in a material particular.
 
-(2) Every person who commits an offence against subsection (1) is liable on conviction on indictment to imprisonment for a term not exceeding 5 years, a fine not exceeding $15,000, or both.
+(2) Every person who commits an offence against subsection (1) is liable on conviction to imprisonment for a term not exceeding 5 years, a fine not exceeding $15,000, or both.
 
 <details><summary>Amendment history</summary>
 
 - Section 32: substituted, on 18 June 2002, by [section 11](../2002/24-passports-amendment-act-2002.md#DLM146290) of the Passports Amendment Act 2002 (2002 No 24).
+- Section 32(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1342,22 +1349,15 @@ Nothing in this Act limits access to information that is recorded under this Act
 
 #### 38 Penalties
 
-(1) Every person who commits an offence under this Act in respect of which either—
+(1) Every person who commits an offence under this Act in respect of which no penalty is provided elsewhere than in this section is liable on conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $2,000.
 
-- (a) no penalty is provided elsewhere than in this section; or
-- (b) proceedings in respect of that offence have been taken in a summary way in accordance with the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742),—
+(2) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this Act ends on the date that is 2 years after the date on which the offence was committed.
 
-is liable on summary conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $2,000.
-
-(2) Notwithstanding [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, an information in respect of any offence against this Act may be laid at any time within 2 years after the time when the matter of the information arose.
-
-(3) Subsection (2) does not limit the time for laying an information for an offence for which a defendant may be proceeded against by indictment.
-
-1980 No 58 s 16
+(3) Subsection (2) does not limit the time for filing a charging document for an offence against any of [sections 29A(1)](#DLM278086), [30(1)](#DLM278094), [30A(1)](#DLM278097), [31(1) or (2)](#DLM278099), or [32(1)](#DLM278310).
 
 <details><summary>Amendment history</summary>
 
-- Section 38(3): added, on 21 April 2005, by [section 31](../2005/44-passports-amendment-act-2005.md#DLM347045) of the Passports Amendment Act 2005 (2005 No 44).
+- Section 38: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1479,7 +1479,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 ### 1 General
 
-This is a reprint of the Passports Act 1992. The reprint incorporates all the amendments to the Act as at 19 December 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Passports Act 1992. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1521,6 +1521,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Identity Information Confirmation Act 2012 (2012 No 124): [section 22](../2012/124-identity-information-confirmation-act-2012.md#DLM3136868)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
