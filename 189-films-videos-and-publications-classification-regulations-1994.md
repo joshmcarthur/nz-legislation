@@ -10,9 +10,9 @@ gazetted: "1994-09-01"
 
 # Films, Videos, and Publications Classification Regulations 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/189-films-videos-and-publications-classification-regulations-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/189-films-videos-and-publications-classification-regulations-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/189-films-videos-and-publications-classification-regulations-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/189/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/189-films-videos-and-publications-classification-regulations-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/189-films-videos-and-publications-classification-regulations-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/189-films-videos-and-publications-classification-regulations-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/189/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 1 July 2013
 
 Catherine A Tizard, Governor-General
 
@@ -26,9 +26,9 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry of Justice.
+These regulations are administered by the Department of Internal Affairs.
 
-Pursuant to [sections 149](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM314419) and [176](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM314473) of the Films, Videos, and Publications Classification Act 1993, Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+Pursuant to [sections 149](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM314419) and [176](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM314473) of the [Films, Videos, and Publications Classification Act 1993](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM312894), Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
 **Regulations**
 
@@ -234,7 +234,7 @@ the labelling body shall view that film to determine the rating to be assigned t
 (5) Notwithstanding anything in subclause (4), where,—
 
 - (a) after viewing a film in accordance with subclause (1); and
-- (b) having taking into account the matters referred to in subclause (2),—
+- (b) having taken into account the matters referred to in subclause (2),—
 
 the labelling body is satisfied that if that film were submitted to the Classification Office, it would be likely to be classified by the Classification Office as an objectionable publication or as a restricted publication, the labelling body shall not assign a rating to that film, but shall submit it to the Classification Office in accordance with [section 12(1)](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313434) of the Act.
 
@@ -304,7 +304,7 @@ The table referred to in [regulation 11(3)](#DLM194178) is as follows:
 
 (2) The symbol “R” in [regulation 11B](#DLM194182) represents every kind of classification as a restricted publication (regardless of the restriction that has been or would be imposed by the Classification Office or the Board of Review), and that symbol applies regardless of—
 
-- (a) the description (if any) that has been or would be assigned under [regulation 15(2)(b)(i) and (4)](#DLM194191)  or under [section 36(3)(b)](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313473) of the Act; and
+- (a) the description (if any) that has been or would be assigned under [regulation 15(2)(b)(i) and (4)](#DLM194191) or under [section 36(3)(b)](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313473) of the Act; and
 - (b) the conditions (if any) that have been or would be imposed pursuant to [section 27](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313459) of the Act.
 
 <details><summary>Amendment history</summary>
@@ -1075,11 +1075,12 @@ The Classification Office may refuse to examine any publication whose condition 
 - (a) fails without reasonable excuse to display the notice required by subclause (1A) of [regulation 42](#DLM194642); or
 - (b) without reasonable excuse displays any such notice otherwise than in accordance with the requirements of subclause (2) of that regulation.
 
-(3) Every person who commits an offence against these regulations is liable on summary conviction to a fine not exceeding $2,000.
+(3) Every person who commits an offence against these regulations is liable on conviction to a fine not exceeding $2,000.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 46(2A): inserted, on 1 May 1999, by [section 5(1)](../../../act/public/1999/13-films-videos-and-publications-classification-amendment-act-1999.md#DLM20883) of the Films, Videos, and Publication Classification Amendment Act 1999 (1999 No 13).
+- Regulation 46(3): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1141,7 +1142,7 @@ The Classification Office may refuse to examine any publication whose condition 
 
 #### 51 Service by means of document exchange or facsimile
 
-(1) Where a notice or document is served on, or given to, any person in accordance with paragraph (d) or paragraph (e) of [regulation 49(2)](#DLM194655), that notice or document shall—
+(1) Where a notice or document is served on, or given to, any person in accordance with paragraph (d) or paragraph (e) of [regulation 49(2)](#DLM194655), that notice or document shall,—
 
 - (a) if left at a document exchange, be deemed to have been duly served or given on the earlier of—
   - (i) the second working day after the day on which it was so left; or
@@ -1171,9 +1172,9 @@ For the purposes of [regulation 49](#DLM194655), where the person on or to whom 
 
 <a id="DLM194660"></a>
 
-#### 54 Regulations as to service, etc to be read subject to express provision
+#### 54 Regulations as to service, etc, to be read subject to express provision
 
-[Regulations 49 to 53](#DLM194655)  shall be read subject to any provision of the Act that prescribes a particular and exclusive mode of serving or giving any notice or document.
+[Regulations 49 to 53](#DLM194655) shall be read subject to any provision of the Act that prescribes a particular and exclusive mode of serving or giving any notice or document.
 
 ### Revocations
 
@@ -1430,23 +1431,23 @@ Where the labelling body issues a label in respect of a film to which this Part 
 
 **Diagram A**
 
-![Image](189-films-videos-and-publications-classification-regulations-1994/filmssch1diagrama.jpg)
+![Diagram A](189-films-videos-and-publications-classification-regulations-1994/filmssch1diagrama.jpg)
 
 **Diagram B**
 
-![Image](189-films-videos-and-publications-classification-regulations-1994/filmssch1diagramb.jpg)
+![Diagram B](189-films-videos-and-publications-classification-regulations-1994/filmssch1diagramb.jpg)
 
 **Diagram C**
 
-![Image](189-films-videos-and-publications-classification-regulations-1994/filmssch1diagramc.jpg)
+![Diagram C](189-films-videos-and-publications-classification-regulations-1994/filmssch1diagramc.jpg)
 
 **Diagram D**
 
-![Image](189-films-videos-and-publications-classification-regulations-1994/filmssch1diagramd.jpg)
+![Diagram D](189-films-videos-and-publications-classification-regulations-1994/filmssch1diagramd.jpg)
 
 **Diagram E**
 
-![Image](189-films-videos-and-publications-classification-regulations-1994/filmssch1diagrame.jpg)
+![Diagram E](189-films-videos-and-publications-classification-regulations-1994/filmssch1diagrame.jpg)
 
 <a id="DLM3288506"></a>
 
@@ -1469,11 +1470,11 @@ Where the labelling body issues a label in respect of a film to which this Part 
 
 **Diagram A**
 
-![Image](189-films-videos-and-publications-classification-regulations-1994/filmssch1adiagrama.jpg)
+![Diagram A](189-films-videos-and-publications-classification-regulations-1994/filmssch1adiagrama.jpg)
 
 **Diagram B**
 
-![Image](189-films-videos-and-publications-classification-regulations-1994/filmssch1adiagramb.jpg)
+![Diagram B](189-films-videos-and-publications-classification-regulations-1994/filmssch1adiagramb.jpg)
 
 <a id="DLM3288511"></a>
 
@@ -1610,7 +1611,7 @@ Date of notification in *Gazette*: 1 September 1994.
 
 ### 1 General
 
-This is a reprint of the Films, Videos, and Publications Classification Regulations 1994. The reprint incorporates all the amendments to the regulations as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Films, Videos, and Publications Classification Regulations 1994. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1654,6 +1655,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62): [section 27](../../../act/public/2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444239)
 
 [Films, Videos, and Publications Classification Amendment Regulations 2012](../2012/236-films-videos-and-publications-classification-amendment-regulations-2012.md#DLM4680249) (SR 2012/236)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Films, Videos, and Publications Classification Amendment Regulations 2005](../2005/46-films-videos-and-publications-classification-amendment-regulations-2005.md#DLM314794) (SR 2005/46)
 
