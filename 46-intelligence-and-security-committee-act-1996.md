@@ -9,9 +9,9 @@ assent: "1996-07-01"
 
 # Intelligence and Security Committee Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/46-intelligence-and-security-committee-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/46-intelligence-and-security-committee-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/46-intelligence-and-security-committee-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/46/en/1996-07-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/46-intelligence-and-security-committee-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/46-intelligence-and-security-committee-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/46-intelligence-and-security-committee-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/46/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 July 1996
+**Version as at:** 1 July 2013
 
 **Assent:** 1 July 1996
 
@@ -328,17 +328,23 @@ unless the Committee considers that there are compelling reasons in the public i
 - (a) make a record of, or disclose to any person, any information acquired by the person assisting the Committee in his or her capacity as a person assisting the Committee or acquired by the person appearing before the Committee by virtue of that person's appearance before the Committee; or
 - (b) make use of any such information.
 
-(2) Every person commits an offence and shall be liable on conviction on indictment to imprisonment for a term not exceeding 2 years or to a fine not exceeding $10,000 or to both who acts in contravention of [section 19](#DLM392281) or subsection (1).
+(2) Every person commits an offence and shall be liable on conviction to imprisonment for a term not exceeding 2 years or to a fine not exceeding $10,000 or to both who acts in contravention of [section 19](#DLM392281) or subsection (1).
 
 (3) No prosecution for an offence against this section shall be commenced except with the leave of the Attorney-General.
 
 (4) *Amendment(s) incorporated in the [Act(s)](../1957/87-summary-proceedings-act-1957.md#DLM314314).*
 
+<details><summary>Amendment history</summary>
+
+- Section 20(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Intelligence and Security Committee Act 1996. The reprint incorporates all the amendments to the Act as at 2 July 1996, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Intelligence and Security Committee Act 1996. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -378,3 +384,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
