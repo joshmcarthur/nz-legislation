@@ -9,9 +9,9 @@ assent: "1957-10-24"
 
 # Justices of the Peace Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/89-justices-of-the-peace-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/89-justices-of-the-peace-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/89-justices-of-the-peace-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/89/en/2007-04-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/89-justices-of-the-peace-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/89-justices-of-the-peace-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/89-justices-of-the-peace-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/89/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 April 2007
+**Version as at:** 1 July 2013
 
 **Assent:** 24 October 1957
 
@@ -167,7 +167,120 @@ Every Justice appointed under [section 3(1)](#DLM316511) continues in office unt
 The functions and powers of Justices shall be—
 
 - (a) to take oaths and declarations under the provisions of the [Oaths and Declarations Act 1957](88-oaths-and-declarations-act-1957.md#DLM314552) or any other enactment:
-- (b) to carry out such functions and exercise such powers as are conferred on Justices by the [Summary Proceedings Act 1957](87-summary-proceedings-act-1957.md#DLM310742) or by any other enactment.
+- (b) to carry out such functions and exercise such powers as are conferred on Justices by the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) or by any other enactment.
+
+<details><summary>Amendment history</summary>
+
+- Section 4(b): amended, on 1 July 2013, by [section 4](../2011/91-justices-of-the-peace-amendment-act-2011.md#DLM4058607) of the Justices of the Peace Amendment Act 2011 (2011 No 91).
+
+</details>
+
+<a id="DLM5344702"></a>
+
+#### 4A Application of sections 4B to 4F
+
+[Sections 4B to 4F](#DLM5344703) apply to Justices performing judicial powers and functions under section 4(b).
+
+<details><summary>Amendment history</summary>
+
+- Section 4A: inserted, on 1 July 2013, by [section 5](../2011/91-justices-of-the-peace-amendment-act-2011.md#DLM4058608) of the Justices of the Peace Amendment Act 2011 (2011 No 91).
+
+</details>
+
+<a id="DLM5344703"></a>
+
+#### 4B No proceeding against Justice unless he or she acted without jurisdiction
+
+(1) No proceeding may be commenced against any Justice for any act done by him or her, unless he or she has exceeded his or her jurisdiction or has acted without jurisdiction.
+
+(2) If a warrant to seize property or warrant of commitment is granted by a Justice in good faith in reliance on a conviction or order entered or made by 1 or more Justices or 1 or more Community Magistrates, no proceeding may be commenced against the Justice who granted the warrant by reason of any defect in the conviction or order, or by reason of any want of jurisdiction in the Justice or Justices or Community Magistrate or Community Magistrates who entered or made it.
+
+1927 No 37 ss 341, 344, 345, 348; 1957 No 87 [s 193](87-summary-proceedings-act-1957.md#DLM313782)
+
+<details><summary>Amendment history</summary>
+
+- Section 4B: inserted, on 1 July 2013, by [section 5](../2011/91-justices-of-the-peace-amendment-act-2011.md#DLM4058608) of the Justices of the Peace Amendment Act 2011 (2011 No 91).
+
+</details>
+
+<a id="DLM5344704"></a>
+
+#### 4C No proceeding against Justice to be commenced in District Court
+
+No proceeding against any Justice by any person claiming to have been injured by an act done by the Justice in excess of jurisdiction or without jurisdiction may be commenced in a District Court.
+
+1927 No 37 s 353; 1957 No 87 [s 194](87-summary-proceedings-act-1957.md#DLM313791)
+
+<details><summary>Amendment history</summary>
+
+- Section 4C: inserted, on 1 July 2013, by [section 5](../2011/91-justices-of-the-peace-amendment-act-2011.md#DLM4058608) of the Justices of the Peace Amendment Act 2011 (2011 No 91).
+
+</details>
+
+<a id="DLM5344705"></a>
+
+#### 4D Onus of proof
+
+In any proceeding commenced against a Justice by a person claiming to have been injured by an act done by the Justice in excess of jurisdiction or without jurisdiction, the onus of proving the excess or want of jurisdiction lies on the person alleging it.
+
+1927 No 37 s 365; 1957 No 87 [s 195](87-summary-proceedings-act-1957.md#DLM313795)
+
+<details><summary>Amendment history</summary>
+
+- Section 4D: inserted, on 1 July 2013, by [section 5](../2011/91-justices-of-the-peace-amendment-act-2011.md#DLM4058608) of the Justices of the Peace Amendment Act 2011 (2011 No 91).
+
+</details>
+
+<a id="DLM5344706"></a>
+
+#### 4E Plaintiff may be ordered to give security for costs
+
+(1) This section applies to any proceedings commenced against a Justice by a person claiming to have been injured by an act done by the Justice in excess of jurisdiction or without jurisdiction.
+
+(2) The High Court or any Judge of that court, on application by the Justice at any time before the day fixed for the trial of the proceeding, may order the plaintiff to give security for the costs of the proceeding to the satisfaction of the Registrar of the High Court in a sum not exceeding $500.
+
+(3) If security is ordered to be given, the court or Judge may direct that in the meantime all proceedings are stayed.
+
+1927 No 37 ss 357, 359; 1957 No 87 [s 196](87-summary-proceedings-act-1957.md#DLM313798)
+
+<details><summary>Amendment history</summary>
+
+- Section 4E: inserted, on 1 July 2013, by [section 5](../2011/91-justices-of-the-peace-amendment-act-2011.md#DLM4058608) of the Justices of the Peace Amendment Act 2011 (2011 No 91).
+
+</details>
+
+<a id="DLM5344707"></a>
+
+#### 4F Indemnity to Justice
+
+(1) Subsection (2) applies to any Justice against whom a judgment has been entered to pay damages or costs to any person injured as a result of any act done by the Justice in excess of jurisdiction or without jurisdiction.
+
+(2) The Justice must be indemnified by the Crown to the full amount of the judgment if he or she produces a certificate signed by a Judge of the High Court stating that, in the Judge's opinion,—
+
+- (a) the Justice acted in good faith under the belief that he or she had in fact jurisdiction; and
+- (b) in all the circumstances the Justice ought fairly and reasonably to be excused.
+
+(3) Subsections (4) and (5) apply if a Justice settles a claim against him or her by paying or agreeing to pay an agreed amount of damages or costs before proceedings are commenced, or before or during trial of the proceeding.
+
+(4) The Justice must be indemnified by the Crown to the full amount paid or agreed to be paid if he or she produces a certificate signed by a Judge of the High Court stating that, in the Judge's opinion,—
+
+- (a) the Justice acted in good faith under the belief that he or she had in fact jurisdiction; and
+- (b) in all the circumstances the Justice ought fairly and reasonably to be excused; and
+- (c) the amount paid or agreed to be paid was fair and reasonable.
+
+(5) If the High Court Judge is not satisfied of the matter in subsection (4)(c), the Judge may issue the certificate in respect of any lesser sum that in the Judge's opinion is adequate to settle the plaintiff's claim, and in that case the Justice must be indemnified by the Crown to the amount specified in the certificate.
+
+(6) Application for a certificate under any of subsections (2), (4), or (5) may be made by a Justice at any time to a Judge in Chambers, and the Judge has power to grant the certificate after considering all evidence that is given before him or her either orally or in the form of affidavits.
+
+(7) A copy of the application must be served by the Justice on the Attorney-General, who is entitled to appear and oppose it.
+
+1957 No 87 [s 197](87-summary-proceedings-act-1957.md#DLM314005)
+
+<details><summary>Amendment history</summary>
+
+- Section 4F: inserted, on 1 July 2013, by [section 5](../2011/91-justices-of-the-peace-amendment-act-2011.md#DLM4058608) of the Justices of the Peace Amendment Act 2011 (2011 No 91).
+
+</details>
 
 <a id="DLM316520"></a>
 
@@ -396,7 +509,7 @@ The legality of anything done by any person while he is a Justice shall not be a
 
 ### 1 General
 
-This is a reprint of the Justices of the Peace Act 1957. The reprint incorporates all the amendments to the Act as at 15 April 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Justices of the Peace Act 1957. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -436,6 +549,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Justices of the Peace Amendment Act 2011](../2011/91-justices-of-the-peace-amendment-act-2011.md#DLM4058603) (2011 No 91)
 
 [Justices of the Peace Amendment Act 2007](../2007/14-justices-of-the-peace-amendment-act-2007.md#DLM406903) (2007 No 14)
 
