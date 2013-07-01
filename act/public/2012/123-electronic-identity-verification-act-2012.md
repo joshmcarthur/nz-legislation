@@ -9,9 +9,9 @@ assent: "2012-12-18"
 
 # Electronic Identity Verification Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/123-electronic-identity-verification-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/123-electronic-identity-verification-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/123-electronic-identity-verification-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/123/en/2013-04-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/123-electronic-identity-verification-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/123-electronic-identity-verification-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/123-electronic-identity-verification-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/123/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 April 2013
+**Version as at:** 1 July 2013
 
 **Assent:** 18 December 2012
 
@@ -149,8 +149,6 @@ In this Act, unless the context otherwise requires,—
 
 **chief executive** means the chief executive of the department
 
-**conviction on indictment** has the same meaning as convicted on indictment in [section 3](../1961/43-crimes-act-1961.md#DLM328016) of the Crimes Act 1961
-
 **core identity information** means the information specified in [section 9(1)](#DLM1777863)
 
 **current**, in relation to an electronic identity credential, means that the electronic identity credential has been issued and has not expired and is not cancelled, suspended, or revoked
@@ -241,6 +239,12 @@ In this Act, unless the context otherwise requires,—
 
 - (a) in relation to the use of an electronic identity credential by an individual, means to use the credential as described in [section 17](#DLM4469201); or
 - (b) in relation to the use of an electronic identity credential by a participating agency, means to use the credential to obtain or verify information about the identity of an individual by electronic means.
+
+<details><summary>Amendment history</summary>
+
+- Section 7 **conviction on indictment**: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1777859"></a>
 
@@ -1158,7 +1162,7 @@ The following provisions apply to the relationship between this Act and the [Off
 - (a) the deletion or alteration of information recorded in the Service database, or the recording or storage of information in the Service database, whether it is achieved directly or by altering or damaging the database, its programming, another device, the programming of another device, or any electronic storage; and
 - (b) the copying of information recorded in the Service database (whether it is achieved directly from the database, by means of another device, by the interception or copying of an electronic message, or from any form of electronic storage).
 
-(3) A person who commits an offence against this section is liable on conviction on indictment to,—
+(3) A person who commits an offence against this section is liable on conviction to,—
 
 - (a) if an individual,—
   - (i) imprisonment for a term not exceeding 10 years; or
@@ -1166,13 +1170,25 @@ The following provisions apply to the relationship between this Act and the [Off
   - (iii) both:
 - (b) if an organisation, a fine not exceeding $1,000,000.
 
+<details><summary>Amendment history</summary>
+
+- Section 60(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM1777906"></a>
 
 #### 61 Offence relating to improper issue
 
 (1) A person commits an offence who intentionally or recklessly issues an electronic identity credential to an individual to whom it does not relate.
 
-(2) A person who commits an offence against this section is liable on conviction on indictment to imprisonment for a term not exceeding 10 years, or to a fine not exceeding $250,000, or to both.
+(2) A person who commits an offence against this section is liable on conviction to imprisonment for a term not exceeding 10 years, or to a fine not exceeding $250,000, or to both.
+
+<details><summary>Amendment history</summary>
+
+- Section 61(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1777907"></a>
 
@@ -1190,13 +1206,19 @@ The following provisions apply to the relationship between this Act and the [Off
 
 (3) A person commits an offence who knowingly uses an electronic identity credential that has not been issued to him or her.
 
-(4) A person who commits an offence against this section is liable on conviction on indictment to,—
+(4) A person who commits an offence against this section is liable on conviction to,—
 
 - (a) if an individual,—
   - (i) imprisonment for a term not exceeding 2 years; or
   - (ii) a fine not exceeding $50,000; or
   - (iii) both:
 - (b) if an organisation, a fine not exceeding $200,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 62(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1777908"></a>
 
@@ -1208,7 +1230,13 @@ The following provisions apply to the relationship between this Act and the [Off
 - (b) makes a written or oral statement that is recklessly false or misleading in a material particular; or
 - (c) provides any means of identification knowing that it is false or having reason to suspect that it has been forged or falsified.
 
-(2) A person who commits an offence against this section is liable on conviction on indictment to imprisonment for a term not exceeding 5 years, or to a fine not exceeding $50,000, or to both.
+(2) A person who commits an offence against this section is liable on conviction to imprisonment for a term not exceeding 5 years, or to a fine not exceeding $50,000, or to both.
+
+<details><summary>Amendment history</summary>
+
+- Section 63(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Court orders
 
@@ -1720,7 +1748,7 @@ New section 239A: insert:
 
 ### 1 General
 
-This is a reprint of the Electronic Identity Verification Act 2012. The reprint incorporates all the amendments to the Act as at 2 April 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Electronic Identity Verification Act 2012. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1762,3 +1790,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Electronic Identity Verification Act Commencement Order 2013](../../../secondary-legislation/pco-drafted/2013/8-electronic-identity-verification-act-commencement-order-2013.md#DLM5018300) (SR 2013/8)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
