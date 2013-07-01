@@ -9,9 +9,9 @@ assent: "1988-03-30"
 
 # State Sector Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/20-state-sector-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/20-state-sector-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/20/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/20-state-sector-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/20-state-sector-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/20/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 30 March 1988
 
@@ -2101,7 +2101,7 @@ for negotiating under the [Employment Relations Act 2000](../2000/24-employment-
 
 (1) Every person commits an offence against this section who directly or indirectly solicits or endeavours to influence, with respect to decisions on the matters described in [section 77F](#DLM130168), any employer or any other person or persons to whom the employer has, under this Act or any other Act, delegated powers.
 
-(2) Every person who commits an offence against this section is liable on summary conviction to a fine not exceeding $2,000.
+(2) Every person who commits an offence against this section is liable on conviction to a fine not exceeding $2,000.
 
 (3) Nothing in this section shall apply to any person giving information or advice or making representations to the employer or to any other person or persons acting under delegation from the employer in respect of any matter at the request or invitation of the employer or to any other person or persons acting under delegation.
 
@@ -2110,6 +2110,7 @@ for negotiating under the [Employment Relations Act 2000](../2000/24-employment-
 <details><summary>Amendment history</summary>
 
 - Section 76: substituted, on 15 May 1991, by section 9 of the State Sector Amendment Act 1991 (1991 No 31).
+- Section 76(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 76(4): substituted, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
 
 </details>
@@ -2756,7 +2757,7 @@ An employer in the State services may contribute to a superannuation scheme for 
 
 (1) Every person commits an offence against this section who directly or indirectly solicits or endeavours to influence the Commissioner or any Commissioner or any chief executive or any other person or persons to whom the Commissioner or the chief executive has delegated powers under [section 23](#DLM129495) or [section 41](#DLM129566) with respect to decisions on the matters described in [section 5](#DLM129444) or [section 33](#DLM129549).
 
-(2) Every person who commits an offence against this section is liable on summary conviction to a fine not exceeding $2,000.
+(2) Every person who commits an offence against this section is liable on conviction to a fine not exceeding $2,000.
 
 (3) Nothing in this section shall apply to any person giving information or advice or making representations to the Commissioner or to the chief executive or to any other person or persons acting under delegation from the Commissioner or the chief executive in respect of any matter at the request or invitation of the Commissioner or the chief executive or to any other person or persons acting under delegation.
 
@@ -2770,6 +2771,7 @@ An employer in the State services may contribute to a superannuation scheme for 
 
 - Section 85 heading: amended, on 19 December 1989, pursuant to [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 - Section 85(1): amended, on 19 December 1989, pursuant to [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 85(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 85(3): amended, on 19 December 1989, pursuant to [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 - Section 85(4): amended, on 19 December 1989, pursuant to [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 - Section 85(5): amended, on 19 December 1989, pursuant to [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
@@ -3803,7 +3805,7 @@ Date of notification in *Gazette*: 17 May 2012.
 
 ### 1 General
 
-This is a reprint of the State Sector Act 1988. The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the State Sector Act 1988. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3847,6 +3849,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 [State Sector (Ministry of Business, Innovation, and Employment) Order 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/91-state-sector-ministry-of-business-innovation-and-employment-order-2012.md) (SR 2012/91)
 
 [State Sector (Ministry for Primary Industries) Order 2012](../../../secondary-legislation/pco-drafted/2012/54-state-sector-ministry-for-primary-industries-order-2012.md#DLM4362109) (SR 2012/54)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [State Sector (Application of Certain Provisions to Transfer of Functions from Ministry of Fisheries to Ministry of Agriculture and Forestry) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/136-state-sector-application-of-certain-provisions-to-transfer-of-functions-from.md) (SR 2011/136)
 
