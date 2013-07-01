@@ -10,9 +10,9 @@ gazetted: "1999-10-14"
 
 # Health and Safety in Employment (Pipelines) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/350-health-and-safety-in-employment-pipelines-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/350-health-and-safety-in-employment-pipelines-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/350-health-and-safety-in-employment-pipelines-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/350/en/2012-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/350-health-and-safety-in-employment-pipelines-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/350-health-and-safety-in-employment-pipelines-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/350-health-and-safety-in-employment-pipelines-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/350/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2013
+**Version as at:** 1 July 2013
 
 Michael Hardie Boys, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 11th day of October 1999
 
 Present:<br>The Right Hon Jenny Shipley presiding in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
@@ -54,7 +54,7 @@ In these regulations, unless the context otherwise requires,—
 
 **geothermal fluid** means all steam, water, and water vapour, and every mixture of all or any of them (which mixture may include gases), that has been heated within the earth by natural phenomena to a temperature in excess of 70°C or more
 
-**inspection body** means a person or organisation recognised by WorkSafe under [regulation 9](#DLM298892)
+**inspection body** means a person or organisation recognised by the Secretary under [regulation 9](#DLM298892)
 
 **manager** means a person appointed under [regulation 5](#DLM298886)
 
@@ -109,7 +109,6 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 2 **certificate of fitness**: amended, on 26 September 2006, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/45-testing-laboratory-registration-amendment-act-2006.md) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
 - Regulation 2 **certifying authority**: revoked, on 26 September 2006, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/45-testing-laboratory-registration-amendment-act-2006.md) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
 - Regulation 2 **inspection body**: inserted, on 26 September 2006, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/45-testing-laboratory-registration-amendment-act-2006.md) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
-- Regulation 2 **inspection body**: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
 </details>
 
@@ -194,7 +193,7 @@ An employer must take all practicable steps to ensure that the location of any p
 
 #### 9 Recognition of inspection bodies
 
-(1) WorkSafe may recognise a person or organisation as an inspection body, if satisfied that—
+(1) The Secretary may recognise a person or organisation as an inspection body, if satisfied that—
 
 - (a) the person or organisation operates an effective and relevant quality assurance programme; and
 - (b) the person or organisation has appropriate experience and background relevant to the certification work; and
@@ -206,32 +205,27 @@ An employer must take all practicable steps to ensure that the location of any p
 
 - (a) that any certificate of fitness issued by the inspection body is in the form specified in Schedule 1:
 - (b) that any certificate of fitness issued by the inspection body contains the date on which the certificate expires, which is to be no longer than 5 years from the date of issue of the certificate:
-- (c) any other conditions from time to time prescribed by WorkSafe in the *Gazette* on the ground that it is in the interests of safety to do so.
+- (c) any other conditions from time to time prescribed by the Secretary in the *Gazette* on the ground that it is in the interests of safety to do so.
 
-(3) WorkSafe may withdraw recognition of an inspection body if WorkSafe is satisfied that—
+(3) The Secretary may withdraw recognition of an inspection body if the Secretary is satisfied that—
 
 - (a) it is appropriate to do so; or
 - (b) the inspection body no longer complies with any provision of subclause (1) or is not complying with any condition imposed by or under subclause (2).
 
-(4) Before withdrawing recognition of an inspection body, WorkSafe must put his or her concerns to the inspection body and consider the inspection body's response.
+(4) Before withdrawing recognition of an inspection body, the Secretary must put his or her concerns to the inspection body and consider the inspection body's response.
 
-(5) If WorkSafe has recognised any person or organisation under this regulation, or withdrawn recognition from any person or organisation, WorkSafe must publish a notice to that effect in the *Gazette*.
+(5) If the Secretary has recognised any person or organisation under this regulation, or withdrawn recognition from any person or organisation, the Secretary must publish a notice to that effect in the *Gazette*.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 9 heading: amended, on 26 September 2006, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/45-testing-laboratory-registration-amendment-act-2006.md) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
-- Regulation 9(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 9(1): amended, on 26 September 2006, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/45-testing-laboratory-registration-amendment-act-2006.md) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
 - Regulation 9(2): amended, on 26 September 2006, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/45-testing-laboratory-registration-amendment-act-2006.md) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
 - Regulation 9(2)(a): amended, on 26 September 2006, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/45-testing-laboratory-registration-amendment-act-2006.md) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
 - Regulation 9(2)(b): amended, on 26 September 2006, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/45-testing-laboratory-registration-amendment-act-2006.md) Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
-- Regulation 9(2)(c): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
-- Regulation 9(3): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 9(3): amended, on 26 September 2006, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/45-testing-laboratory-registration-amendment-act-2006.md) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
 - Regulation 9(3)(b): amended, on 26 September 2006, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/45-testing-laboratory-registration-amendment-act-2006.md) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
-- Regulation 9(4): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 9(4): amended, on 26 September 2006, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/45-testing-laboratory-registration-amendment-act-2006.md) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
-- Regulation 9(5): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
 </details>
 
@@ -266,7 +260,7 @@ An employer must take all practicable steps to ensure that the location of any p
 
 (2) The matters referred to in subclause (1)(a) and (b) may be covered by 1 certificate, if appropriate.
 
-(3) An employer must take all practicable steps to ensure that a copy of any certificate of fitness is provided to WorkSafe before the pipeline is operated.
+(3) An employer must take all practicable steps to ensure that a copy of any certificate of fitness is provided to the Secretary before the pipeline is operated.
 
 (4) The pipeline or equipment no longer complies with the relevant certificate of fitness if it—
 
@@ -288,7 +282,6 @@ An employer must take all practicable steps to ensure that the location of any p
 
 <details><summary>Amendment history</summary>
 
-- Regulation 11(3): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 11(5)(a): amended, on 26 September 2006, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/45-testing-laboratory-registration-amendment-act-2006.md) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
 - Regulation 11(5)(b): amended, on 26 September 2006, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/45-testing-laboratory-registration-amendment-act-2006.md) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
 - Regulation 11(5)(c): amended, on 26 September 2006, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/45-testing-laboratory-registration-amendment-act-2006.md) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
@@ -301,44 +294,28 @@ An employer must take all practicable steps to ensure that the location of any p
 
 #### 12 Notification of certain operations
 
-(1) No employer may commence the construction, operation, or abandonment of a pipeline operation unless WorkSafe has first been notified in writing of—
+(1) No employer may commence the construction, operation, or abandonment of a pipeline operation unless the Secretary has first been notified in writing of—
 
 - (a) the nature of that work; and
 - (b) the time when the employer intends to commence that work.
 
 (2) The notification must contain the particulars set out in [Parts 1](#DLM299626) and [2](#DLM299638) (as appropriate) of Schedule 2.
 
-(3) An employer must take all practicable steps to ensure that WorkSafe is notified at least 20 days before the day on which the employer intends to commence the construction, operation, or abandonment of the pipeline operation.
+(3) An employer must take all practicable steps to ensure that the Secretary is notified at least 20 days before the day on which the employer intends to commence the construction, operation, or abandonment of the pipeline operation.
 
-(4) If any material alteration occurs in respect of the particulars supplied under subclause (2), an employer must take all practicable steps to ensure that WorkSafe is notified in writing of the alteration as soon as practicable after the date of the alteration.
+(4) If any material alteration occurs in respect of the particulars supplied under subclause (2), an employer must take all practicable steps to ensure that the Secretary is notified in writing of the alteration as soon as practicable after the date of the alteration.
 
 (5) An employer must take all practicable steps to ensure that the construction, operation, or abandonment of the pipeline operation is carried out in a manner that is consistent with the notification.
 
-(6) Within 6 months after a pipeline begins operating, the employer must confirm to WorkSafe the notification details supplied to WorkSafe under subclause (1), together with such additions and other amendments as may be necessary.
-
-<details><summary>Amendment history</summary>
-
-- Regulation 12(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
-- Regulation 12(3): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
-- Regulation 12(4): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
-- Regulation 12(6): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
-
-</details>
+(6) Within 6 months after a pipeline begins operating, the employer must confirm to the Secretary the notification details supplied to the Secretary under subclause (1), together with such additions and other amendments as may be necessary.
 
 <a id="DLM299610"></a>
 
 #### 13 Other notifications
 
-(1) If a hydrostatic test is to be carried out, an employer must take all practicable steps to ensure that WorkSafe is given at least 8 days' notice of the likely date and location of the proposed hydrostatic test.
+(1) If a hydrostatic test is to be carried out, an employer must take all practicable steps to ensure that the Secretary is given at least 8 days' notice of the likely date and location of the proposed hydrostatic test.
 
-(2) An employer must take all practicable steps to ensure that WorkSafe is notified as soon as practicable of any fault, damage, or incident in relation to the pipeline that has caused or might have caused serious harm to pipeline workers or to other people in the vicinity of the pipeline.
-
-<details><summary>Amendment history</summary>
-
-- Regulation 13(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
-- Regulation 13(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
-
-</details>
+(2) An employer must take all practicable steps to ensure that the Secretary is notified as soon as practicable of any fault, damage, or incident in relation to the pipeline that has caused or might have caused serious harm to pipeline workers or to other people in the vicinity of the pipeline.
 
 ### Duties relating to land occupiers and controlling authorities
 
@@ -390,19 +367,11 @@ An employer must take all practicable steps to ensure that no hazard is created 
 (2) The procedures include—
 
 - (a) identifying the person or persons responsible for instructing pipeline workers in the emergency procedures; and
-- (b) ensuring that a copy of the emergency procedures is sent to WorkSafe before commencement of the pipeline operation; and
+- (b) ensuring that a copy of the emergency procedures is sent to the Secretary before commencement of the pipeline operation; and
 - (c) reviewing the emergency procedures from time to time to ensure that they remain adequate; and
-- (d) ensuring that any revision of emergency procedures is provided to WorkSafe as soon as practicable after the revision is made.
+- (d) ensuring that any revision of emergency procedures is provided to the Secretary as soon as practicable after the revision is made.
 
-(3) The principal or other person must ensure that a copy of the procedures is provided to WorkSafe as soon as practicable after they have been developed.
-
-<details><summary>Amendment history</summary>
-
-- Regulation 17(2)(b): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
-- Regulation 17(2)(d): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
-- Regulation 17(3): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
-
-</details>
+(3) The principal or other person must ensure that a copy of the procedures is provided to the Secretary as soon as practicable after they have been developed.
 
 ### Revocation
 
@@ -456,7 +425,7 @@ Signed
 
 Date
 
-\_\_\_\_  \_\_\_\_  is an inspection body recognised by WorkSafe, such recognition being notified in the *Gazette* of \[*year*\], at page  \_\_\_\_ .
+\_\_\_\_  \_\_\_\_  is an inspection body recognised by the Secretary of Labour, such recognition being notified in the *Gazette* of \[*year*\], at page  \_\_\_\_ .
 
 |  |
 | --- |
@@ -464,7 +433,6 @@ Date
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Schedule 1: amended, on 26 September 2006, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/45-testing-laboratory-registration-amendment-act-2006.md) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
 - Schedule 1: amended, on 26 September 2006, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/45-testing-laboratory-registration-amendment-act-2006.md) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
 
@@ -472,25 +440,13 @@ Date
 
 <a id="DLM299625"></a>
 
-## Schedule 2 Particulars to be notified to WorkSafe
+## Schedule 2 Particulars to be notified to Secretary
 
 [r 12(2)](#DLM299609)
 
-<details><summary>Amendment history</summary>
-
-- Schedule 2 heading: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
-
-</details>
-
 <a id="DLM299626"></a>
 
-### Part 1 Particulars required to be notified to WorkSafe before construction or operation of pipeline
-
-<details><summary>Amendment history</summary>
-
-- Schedule 2 Part 1 heading: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
-
-</details>
+### Part 1 Particulars required to be notified to Secretary before construction or operation of pipeline
 
 - (1) The name and address of every employer, and of any manager appointed under [regulation 5](#DLM298886).
 - (2) The material to be transported in the pipeline.
@@ -510,13 +466,7 @@ Date
 
 <a id="DLM299638"></a>
 
-### Part 2 Particulars required to be notified to WorkSafe before abandonment of pipeline
-
-<details><summary>Amendment history</summary>
-
-- Schedule 2 Part 2 heading: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
-
-</details>
+### Part 2 Particulars required to be notified to Secretary before abandonment of pipeline
 
 - (1) The name and address of every employer, and of any manager appointed under [regulation 5](#DLM298886).
 - (2) The estimated date of abandonment.
@@ -526,27 +476,54 @@ Date
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 14 October 1999.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Health and Safety in Employment (Pipelines) Regulations 1999 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a reprint of the Health and Safety in Employment (Pipelines) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
-### 2 Legal status
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+### 2 Status of reprints
 
-### 3 Editorial and format changes
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
 
-### 4 Amendments incorporated in this reprint
+### 3 How reprints are prepared
 
-WorkSafe New Zealand Act 2013 (2013 No 94): [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071)
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
