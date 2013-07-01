@@ -10,9 +10,9 @@ gazetted: "1998-06-30"
 
 # Biosecurity (National Bovine Tuberculosis Pest Management Plan) Order 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/179/en/2012-09-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/179/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 September 2012
+**Version as at:** 1 July 2013
 
 **Former title:** Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Order 1998
 
@@ -28,7 +28,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This order is administered by the Ministry of Primary Industries.
+This order is administered by the Ministry for Primary Industries.
 
 <details><summary>Amendment history</summary>
 
@@ -71,8 +71,6 @@ Pursuant to [section 68](../../../act/public/1993/95-biosecurity-act-1993.md#DLM
 
 **authorised person** means a person, appointed under [section 103(1)(b)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316059) of the Act for the purposes of the plan
 
-**Board** means the Animal Health Board (Incorporated)
-
 **breakdown** means changing a herd’s status from uninfected herd to infected herd
 
 **cattle** means any animal of the family Bovidae, subfamily Bovinae
@@ -108,17 +106,19 @@ and, in respect of that herd, the information available from the subsequent test
 
 **plan** means the National Bovine Tuberculosis Pest Management Plan made by this order
 
+**TBfree New Zealand** means TBfree New Zealand Limited
+
 **test** means a procedure to establish the presence or absence of bovine tuberculosis, carried out on—
 
 - (a) any animal; or
 - (b) any blood or serum sample taken from any animal; or
 - (c) any tissue sample taken from any animal
 
-**tuberculosis vector free area** means an area classified by the Board as an area where vectors are not present, or if present do not have the potential to infect herds
+**tuberculosis vector free area** means an area classified by TBfree New Zealand (or, before 1 July 2013, by the Animal Health Board (Incorporated)) as an area where vectors are not present, or if present do not have the potential to infect herds
 
-**tuberculosis vector risk area** means an area classified by the Board as an area where vectors are present and have the potential to infect herds
+**tuberculosis vector risk area** means an area classified by TBfree New Zealand (or, before 1 July 2013, by the Animal Health Board (Incorporated)) as an area where vectors are present and have the potential to infect herds
 
-**vector** means an animal that is not kept within an enclosure or behind a fence and that is known or suspected by the Board to be capable of harbouring the pest
+**vector** means an animal that is not kept within an enclosure or behind a fence and that is known or suspected by TBfree New Zealand to be capable of harbouring the pest
 
 **vector control** means any action taken for the purpose of—
 
@@ -133,6 +133,7 @@ and, in respect of that herd, the information available from the subsequent test
 <details><summary>Amendment history</summary>
 
 - Clause 2(1) **authorised person**: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Clause 2(1) **Board**: revoked, on 1 July 2013, by [clause 4(1)](../2013/203-biosecurity-national-bovine-tuberculosis-pest-management-plan-amendment-order.md#DLM5201140) of the Biosecurity (National Bovine Tuberculosis Pest Management Plan) Amendment Order 2013 (SR 2013/203).
 - Clause 2(1) **breakdown**: inserted, on 30 September 2004, by [clause 3(1)](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283061) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
 - Clause 2(1) **cattle**: amended, on 26 May 2011, by [clause 4](../2011/151-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM3696907) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order (No 2) 2011 (SR 2011/151).
 - Clause 2(1) **common costs**: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
@@ -142,7 +143,11 @@ and, in respect of that herd, the information available from the subsequent test
 - Clause 2(1) **person in charge**: inserted, on 30 September 2004, by [clause 3(3)](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283061) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
 - Clause 2(1) **plan**: inserted, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Clause 2(1) **strategy**: revoked, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Clause 2(1) **TBfree New Zealand**: inserted, on 1 July 2013, by [clause 4(2)](../2013/203-biosecurity-national-bovine-tuberculosis-pest-management-plan-amendment-order.md#DLM5201140) of the Biosecurity (National Bovine Tuberculosis Pest Management Plan) Amendment Order 2013 (SR 2013/203).
 - Clause 2(1) **test**: inserted, on 30 September 2004, by [clause 3(4)](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283061) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+- Clause 2(1) **tuberculosis vector free area**: amended, on 1 July 2013, by [clause 4(3)](../2013/203-biosecurity-national-bovine-tuberculosis-pest-management-plan-amendment-order.md#DLM5201140) of the Biosecurity (National Bovine Tuberculosis Pest Management Plan) Amendment Order 2013 (SR 2013/203).
+- Clause 2(1) **tuberculosis vector risk area**: amended, on 1 July 2013, by [clause 4(4)](../2013/203-biosecurity-national-bovine-tuberculosis-pest-management-plan-amendment-order.md#DLM5201140) of the Biosecurity (National Bovine Tuberculosis Pest Management Plan) Amendment Order 2013 (SR 2013/203).
+- Clause 2(1) **vector**: amended, on 1 July 2013, by [clause 4(5)](../2013/203-biosecurity-national-bovine-tuberculosis-pest-management-plan-amendment-order.md#DLM5201140) of the Biosecurity (National Bovine Tuberculosis Pest Management Plan) Amendment Order 2013 (SR 2013/203).
 - Clause 2(1) **veterinarian**: amended, on 22 December 2005, by [section 105](../../../act/public/2005/126-veterinarians-act-2005.md#DLM364675) of the Veterinarians Act 2005 (2005 No 126).
 
 </details>
@@ -221,10 +226,11 @@ The principal measures to be taken to implement the plan are—
 
 #### 6 Management agency
 
-The management agency responsible for implementing the plan is the Animal Health Board (Incorporated).
+The management agency responsible for implementing the plan is TBfree New Zealand.
 
 <details><summary>Amendment history</summary>
 
+- Clause 6: amended, on 1 July 2013, by [clause 5](../2013/203-biosecurity-national-bovine-tuberculosis-pest-management-plan-amendment-order.md#DLM5201147) of the Biosecurity (National Bovine Tuberculosis Pest Management Plan) Amendment Order 2013 (SR 2013/203).
 - Clause 6: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
@@ -280,14 +286,16 @@ The plan remains in force until 30 June 2026.
 
 <a id="DLM252650"></a>
 
-#### 10 Obligation to notify Board of place where herd is kept
+#### 10 Obligation to notify TBfree New Zealand of place where herd is kept
 
-(1) Every person who owns or is in charge of a herd must notify the Board or an authorised person of the place where the herd is, for the time being, kept.
+(1) Every person who owns or is in charge of a herd must notify TBfree New Zealand or an authorised person of the place where the herd is, for the time being, kept.
 
 (2) A breach of this rule is an offence under [section 154N(18)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4759461) of the Act.
 
 <details><summary>Amendment history</summary>
 
+- Clause 10 heading: amended, on 1 July 2013, by [clause 6(1)](../2013/203-biosecurity-national-bovine-tuberculosis-pest-management-plan-amendment-order.md#DLM5201148) of the Biosecurity (National Bovine Tuberculosis Pest Management Plan) Amendment Order 2013 (SR 2013/203).
+- Clause 10(1): amended, on 1 July 2013, by [clause 6(2)](../2013/203-biosecurity-national-bovine-tuberculosis-pest-management-plan-amendment-order.md#DLM5201148) of the Biosecurity (National Bovine Tuberculosis Pest Management Plan) Amendment Order 2013 (SR 2013/203).
 - Clause 10(2): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
@@ -382,18 +390,18 @@ The plan remains in force until 30 June 2026.
 
 (1) A declaration required under [clause 12B](#DLM252656) must—
 
-- (a) be in a form approved by the Board; and
+- (a) be in a form approved by TBfree New Zealand (or, if the form of the declaration was approved before 1 July 2013, the Animal Health Board (Incorporated)); and
 - (b) be completed, signed, and dated by—
   - (i) the owner of the cattle beast or deer to which it relates; or
   - (ii) a person acting with the authority of the owner; and
 - (c) include—
   - (i) the name and address of the person completing, signing, and dating the form:
-  - (ii) the herd identification number of the herd from which the animal is being moved as given to that herd in accordance with an identification system approved under the [Biosecurity (Animal Identification Systems) Regulations 1999](../1999/125-biosecurity-animal-identification-systems-regulations-1999.md#DLM284288):
+  - (ii) the herd identification number of the herd from which the animal is being moved as given to that herd in accordance with the identification system approved by the Director, Preparedness and Partnerships, on 22 June 2012 for the purposes of bovine tuberculosis control, marking the presence or absence in organisms of particular qualities, and meeting the certification requirements of overseas authorities and notified in the *Gazette* on 28 June 2012 at 2074 (or any other identification system that is approved in its place):
   - (iii) the species or class of the animal (examples include hind, dairy cow, heifer, and beef bull):
   - (iv) information on whether the animal was born at the place or establishment from which it is being moved:
   - (v) if the animal was not born at the place or establishment from which it is being moved, information on whether the animal has been managed or kept at that place or establishment for 60 days or more:
   - (vi) if the animal was not born at the place or establishment from which it is being moved and has not been managed or kept at that place or establishment for 60 days or more, information on whether there is a declaration under [clause 12B](#DLM252656) that relates to a movement of the animal in the previous 60 days:
-  - (vii) the bovine tuberculosis status, if any, assigned by the Board to the animal’s herd of origin:
+  - (vii) the bovine tuberculosis status, if any, assigned by TBfree New Zealand (or, if the status was assigned before 1 July 2013, the Animal Health Board (Incorporated)) to the animal’s herd of origin:
   - (viii) information on whether the animal has been tested while at the place or establishment from which it is being moved:
   - (ix) the date of the latest test carried out on the animal:
   - (x) the date of the latest test carried out on the animal’s herd of origin:
@@ -410,6 +418,9 @@ The plan remains in force until 30 June 2026.
 <details><summary>Amendment history</summary>
 
 - Clause 12C: inserted, on 30 September 2004, by [clause 10](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283083) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+- Clause 12C(1)(a): amended, on 1 July 2013, by [clause 7(1)](../2013/203-biosecurity-national-bovine-tuberculosis-pest-management-plan-amendment-order.md#DLM5201149) of the Biosecurity (National Bovine Tuberculosis Pest Management Plan) Amendment Order 2013 (SR 2013/203).
+- Clause 12C(1)(c)(ii): replaced, on 1 July 2013, by [clause 7(2)](../2013/203-biosecurity-national-bovine-tuberculosis-pest-management-plan-amendment-order.md#DLM5201149) of the Biosecurity (National Bovine Tuberculosis Pest Management Plan) Amendment Order 2013 (SR 2013/203).
+- Clause 12C(1)(c)(vii): amended, on 1 July 2013, by [clause 7(3)](../2013/203-biosecurity-national-bovine-tuberculosis-pest-management-plan-amendment-order.md#DLM5201149) of the Biosecurity (National Bovine Tuberculosis Pest Management Plan) Amendment Order 2013 (SR 2013/203).
 - Clause 12C(3): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
@@ -551,7 +562,7 @@ The plan remains in force until 30 June 2026.
 - (b) submit those specimens, in a manner that ensures the specimens are suitable for pathological and bacteriological investigation, to—
   - (i) the person in charge of verifying compliance with ante- and post-mortem examination procedures at the premises; or
   - (ii) if the premises do not have such a verifier, to an approved diagnostic laboratory; and
-- (c) keep records of the specimens in a form approved by the Board.
+- (c) keep records of the specimens in a form approved by TBfree New Zealand (or, if the form of the records was approved before 1 July 2013, the Animal Health Board (Incorporated)).
 
 (3) In this clause, the terms **deer slaughtering premises**, **packing house**, and **slaughterhouse** have the same meanings as in section 2(1) of the Meat Act 1981.
 
@@ -560,6 +571,7 @@ The plan remains in force until 30 June 2026.
 <details><summary>Amendment history</summary>
 
 - Clause 14A: inserted, on 30 September 2004, by [clause 13](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283098) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+- Clause 14A(2)(c): amended, on 1 July 2013, by [clause 8](../2013/203-biosecurity-national-bovine-tuberculosis-pest-management-plan-amendment-order.md#DLM5201150) of the Biosecurity (National Bovine Tuberculosis Pest Management Plan) Amendment Order 2013 (SR 2013/203).
 - Clause 14A(4): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
@@ -571,13 +583,14 @@ The plan remains in force until 30 June 2026.
 (1) A person in charge of verifying compliance with ante- and post-mortem examination procedures to whom specimens are submitted in accordance with [clause 14A](#DLM252676) must—
 
 - (a) submit those specimens to an approved diagnostic laboratory in a manner that ensures the specimens are suitable for pathological and bacteriological investigation; and
-- (b) keep records of the specimens in a form approved by the Board.
+- (b) keep records of the specimens in a form approved by TBfree New Zealand (or, if the form of the records was approved before 1 July 2013, the Animal Health Board (Incorporated)).
 
 (2) A breach of this rule is an offence under [section 154N(18)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4759461) of the Act.
 
 <details><summary>Amendment history</summary>
 
 - Clause 14B: inserted, on 30 September 2004, by [clause 13](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283098) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+- Clause 14B(1)(b): amended, on 1 July 2013, by [clause 9](../2013/203-biosecurity-national-bovine-tuberculosis-pest-management-plan-amendment-order.md#DLM5201151) of the Biosecurity (National Bovine Tuberculosis Pest Management Plan) Amendment Order 2013 (SR 2013/203).
 - Clause 14B(2): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
@@ -586,13 +599,14 @@ The plan remains in force until 30 June 2026.
 
 #### 15 Obligation of laboratories to provide results
 
-(1) If a tissue specimen is sent to a laboratory in accordance with [clause 14](#DLM252669), [14A](#DLM252676), or [14B](#DLM252681), the laboratory must provide the Board with the results of the investigation and the name of the person who collected the sample.
+(1) If a tissue specimen is sent to a laboratory in accordance with [clause 14](#DLM252669), [14A](#DLM252676), or [14B](#DLM252681), the laboratory must provide TBfree New Zealand with the results of the investigation and the name of the person who collected the sample.
 
 (2) A breach of this rule is an offence under [section 154N(18)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4759461) of the Act.
 
 <details><summary>Amendment history</summary>
 
 - Clause 15: substituted, on 30 September 2004, by [clause 14](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283604) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+- Clause 15(1): amended, on 1 July 2013, by [clause 10](../2013/203-biosecurity-national-bovine-tuberculosis-pest-management-plan-amendment-order.md#DLM5201152) of the Biosecurity (National Bovine Tuberculosis Pest Management Plan) Amendment Order 2013 (SR 2013/203).
 - Clause 15(2): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
@@ -622,11 +636,11 @@ The plan remains in force until 30 June 2026.
 
 (5) The operator must report under subclauses (3) and (4)—
 
-- (a) to the Board; and
-- (b) in the form required by the Board; and
+- (a) to TBfree New Zealand; and
+- (b) in the form required by TBfree New Zealand (or, if the form of the report was approved before 1 July 2013, the Animal Health Board (Incorporated)); and
 - (c) as soon as is practicable after the cattle beast or deer is slaughtered.
 
-(6) The operator must enable the Board to audit the operator's compliance with this rule and must assist the Board to do so when the Board requires.
+(6) The operator must enable TBfree New Zealand to audit the operator's compliance with this rule and must assist TBfree New Zealand to do so when TBfree New Zealand requires.
 
 (7) In this rule,—
 
@@ -639,6 +653,9 @@ The plan remains in force until 30 June 2026.
 <details><summary>Amendment history</summary>
 
 - Clause 15A: inserted, on 1 February 2012, by [clause 7](../2011/150-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM3765101) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2011 (SR 2011/150).
+- Clause 15A(5)(a): amended, on 1 July 2013, by [clause 11(1)](../2013/203-biosecurity-national-bovine-tuberculosis-pest-management-plan-amendment-order.md#DLM5201153) of the Biosecurity (National Bovine Tuberculosis Pest Management Plan) Amendment Order 2013 (SR 2013/203).
+- Clause 15A(5)(b): amended, on 1 July 2013, by [clause 11(2)](../2013/203-biosecurity-national-bovine-tuberculosis-pest-management-plan-amendment-order.md#DLM5201153) of the Biosecurity (National Bovine Tuberculosis Pest Management Plan) Amendment Order 2013 (SR 2013/203).
+- Clause 15A(6): amended, on 1 July 2013, by [clause 11(3)](../2013/203-biosecurity-national-bovine-tuberculosis-pest-management-plan-amendment-order.md#DLM5201153) of the Biosecurity (National Bovine Tuberculosis Pest Management Plan) Amendment Order 2013 (SR 2013/203).
 - Clause 15A(8): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
@@ -662,7 +679,7 @@ The plan remains in force until 30 June 2026.
 - (k) a person subject to the requirements of a regulated control scheme made under [Part 3](../../../act/public/1999/93-animal-products-act-1999.md#DLM34388) of the Animal Products Act 1999:
 - (l) a person listed (or deemed by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the Animal Products (Ancillary and Transitional Provisions) Act 1999 to be listed) as a homekill or recreational catch service provider under [Part 6](../../../act/public/1999/93-animal-products-act-1999.md#DLM34877) of the Animal Products Act 1999.
 
-(2) The Board, or an authorised person, may require any person to whom this clause applies to provide information held by that person, if the Board or authorised person reasonably believes that that information is necessary for monitoring—
+(2) TBfree New Zealand, or an authorised person, may require any person to whom this clause applies to provide information held by that person, if TBfree New Zealand or authorised person reasonably believes that that information is necessary for monitoring—
 
 - (a) the distribution of the pest; or
 - (b) changes in the composition of a herd; or
@@ -673,9 +690,9 @@ The plan remains in force until 30 June 2026.
 - (a) an identification system for cattle or deer; or
 - (b) a system for identifying cattle or deer established by or under an enactment other than the [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314622).
 
-(2B) The Board may require the operator to provide it with information to enable it to monitor the distribution of bovine tuberculosis and the location and movement of cattle or deer.
+(2B) TBfree New Zealand may require the operator to provide it with information to enable it to monitor the distribution of bovine tuberculosis and the location and movement of cattle or deer.
 
-(2C) The operator must provide the Board with the information that the Board specifies.
+(2C) The operator must provide TBfree New Zealand with the information that TBfree New Zealand specifies.
 
 (3) A breach of this rule is an offence under [section 154N(18)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4759461) of the Act.
 
@@ -686,25 +703,32 @@ The plan remains in force until 30 June 2026.
 - Clause 16(1)(k): added, on 1 November 1999, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
 - Clause 16(1)(l): added, on 1 November 1999, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
 - Clause 16(2): substituted, on 30 September 2004, by [clause 15](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283606) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+- Clause 16(2): amended, on 1 July 2013, by [clause 12(1)](../2013/203-biosecurity-national-bovine-tuberculosis-pest-management-plan-amendment-order.md#DLM5201154) of the Biosecurity (National Bovine Tuberculosis Pest Management Plan) Amendment Order 2013 (SR 2013/203).
+- Clause 16(2): amended, on 1 July 2013, by [clause 12(2)](../2013/203-biosecurity-national-bovine-tuberculosis-pest-management-plan-amendment-order.md#DLM5201154) of the Biosecurity (National Bovine Tuberculosis Pest Management Plan) Amendment Order 2013 (SR 2013/203).
 - Clause 16(2A): inserted, on 1 July 2011, by [clause 8(2)](../2011/150-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM3765133) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2011 (SR 2011/150).
 - Clause 16(2B): inserted, on 1 July 2011, by [clause 8(2)](../2011/150-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM3765133) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2011 (SR 2011/150).
+- Clause 16(2B): amended, on 1 July 2013, by [clause 12(3)](../2013/203-biosecurity-national-bovine-tuberculosis-pest-management-plan-amendment-order.md#DLM5201154) of the Biosecurity (National Bovine Tuberculosis Pest Management Plan) Amendment Order 2013 (SR 2013/203).
 - Clause 16(2C): inserted, on 1 July 2011, by [clause 8(2)](../2011/150-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM3765133) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2011 (SR 2011/150).
+- Clause 16(2C): amended, on 1 July 2013, by [clause 12(4)](../2013/203-biosecurity-national-bovine-tuberculosis-pest-management-plan-amendment-order.md#DLM5201154) of the Biosecurity (National Bovine Tuberculosis Pest Management Plan) Amendment Order 2013 (SR 2013/203).
 - Clause 16(3): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
 
 <a id="DLM252688"></a>
 
-#### 17 Obligation to report suspected presence of bovine tuberculosis to Board
+#### 17 Obligation to report suspected presence of bovine tuberculosis to TBfree New Zealand
 
-(1) Every person who, in the course of their business or occupation or in the course of hunting (whether recreational or as a business), encounters an animal which that person suspects may harbour bovine tuberculosis must report the possible presence of bovine tuberculosis in that animal to the Board or an authorised person.
+(1) Every person who, in the course of their business or occupation or in the course of hunting (whether recreational or as a business), encounters an animal which that person suspects may harbour bovine tuberculosis must report the possible presence of bovine tuberculosis in that animal to TBfree New Zealand or an authorised person.
 
-(2) The obligation in subclause (1) does not apply if that person has reasonable grounds to believe that the Board is aware of the possible presence of bovine tuberculosis in that animal.
+(2) The obligation in subclause (1) does not apply if that person has reasonable grounds to believe that TBfree New Zealand is aware of the possible presence of bovine tuberculosis in that animal.
 
 (3) A breach of this rule is an offence under [section 154N(18)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4759461) of the Act.
 
 <details><summary>Amendment history</summary>
 
+- Clause 17 heading: amended, on 1 July 2013, by [clause 13(1)](../2013/203-biosecurity-national-bovine-tuberculosis-pest-management-plan-amendment-order.md#DLM5201155) of the Biosecurity (National Bovine Tuberculosis Pest Management Plan) Amendment Order 2013 (SR 2013/203).
+- Clause 17(1): amended, on 1 July 2013, by [clause 13(2)](../2013/203-biosecurity-national-bovine-tuberculosis-pest-management-plan-amendment-order.md#DLM5201155) of the Biosecurity (National Bovine Tuberculosis Pest Management Plan) Amendment Order 2013 (SR 2013/203).
+- Clause 17(2): amended, on 1 July 2013, by [clause 13(3)](../2013/203-biosecurity-national-bovine-tuberculosis-pest-management-plan-amendment-order.md#DLM5201155) of the Biosecurity (National Bovine Tuberculosis Pest Management Plan) Amendment Order 2013 (SR 2013/203).
 - Clause 17(3): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
@@ -720,13 +744,14 @@ The plan remains in force until 30 June 2026.
 - (a) is—
   - (i) a wild animal, as defined in [section 2(1)](../../../act/public/1977/111-wild-animal-control-act-1977.md#DLM16628) of the Wild Animal Control Act 1977; and
   - (ii) released on land that is administered under any of the Acts listed in [Schedule 1](../../../act/public/1987/65-conservation-act-1987.md#DLM107200) of the Conservation Act 1987; or
-- (b) is released by the Board for research purposes.
+- (b) is released by TBfree New Zealand for research purposes.
 
 (3) A breach of this rule is an offence under [section 154N(18)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4759461) of the Act.
 
 <details><summary>Amendment history</summary>
 
 - Clause 17A: inserted, on 30 September 2004, by [clause 16](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283607) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+- Clause 17A(2)(b): amended, on 1 July 2013, by [clause 14](../2013/203-biosecurity-national-bovine-tuberculosis-pest-management-plan-amendment-order.md#DLM5201156) of the Biosecurity (National Bovine Tuberculosis Pest Management Plan) Amendment Order 2013 (SR 2013/203).
 - Clause 17A(3): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
@@ -763,10 +788,10 @@ whichever is the lesser.
 The implementation of the plan is to be funded by payments from the following sources:
 
 - (a) subject to [section 100L(5)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4758114) of the Act, by a levy under [section 100L(1)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4758114) of the Act on all cattle beasts slaughtered where that cattle beast weighs more than 27 kilograms dressed weight:
-- (b) by payments made by Dairy Insight Incorporated in accordance with the funding agreement, dated 24 November 2003, between the Board and Dairy Insight Incorporated (or any agreement that replaces that agreement):
+- (b) by payments made by Dairy Insight Incorporated in accordance with the funding agreement, dated 24 November 2003, between the Animal Health Board (Incorporated) (which was replaced as the management agency by TBfree New Zealand on 1 July 2013) and Dairy Insight Incorporated (or any agreement that replaces that agreement):
 - (c) by payments made by deer farmers in accordance with regulations made under the Act:
 - (d) by payments made by cattle farmers in accordance with regulations made under the Act:
-- (e) by payments made by the Game Industry Board (established under the Game Industry Board Regulations 1985) in accordance with the funding agreement, dated 15 December 2003, between the Board and the Game Industry Board (or any agreement that replaces that agreement):
+- (e) by payments made by Deer Industry New Zealand (established under the [Deer Industry New Zealand Regulations 2004](../2004/323-deer-industry-new-zealand-regulations-2004.md#DLM289175)) in accordance with the funding agreement, dated 15 December 2003, between the Animal Health Board (Incorporated) (which was replaced as the management agency by TBfree New Zealand on 1 July 2013) and the Game Industry Board (which was replaced by Deer Industry New Zealand on 21 October 2004) (or any agreement that replaces that agreement):
 - (f) by a payment made at the discretion of the Crown:
 - (g) by a payment made at the discretion of each regional council:
 - (h) subject to [section 100L(5)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4758114) of the Act, by a levy under [section 100L(1)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4758114) of the Act on persons within a region.
@@ -777,7 +802,8 @@ The implementation of the plan is to be funded by payments from the following so
 - Clause 19: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Clause 19(a): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Clause 19(b): substituted, on 30 September 2004, by [clause 17(1)](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283609) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
-- Clause 19(e): substituted, on 30 September 2004, by [clause 17(2)](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283609) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+- Clause 19(b): amended, on 1 July 2013, by [clause 15(1)](../2013/203-biosecurity-national-bovine-tuberculosis-pest-management-plan-amendment-order.md#DLM5201157) of the Biosecurity (National Bovine Tuberculosis Pest Management Plan) Amendment Order 2013 (SR 2013/203).
+- Clause 19(e): replaced, on 1 July 2013, by [clause 15(2)](../2013/203-biosecurity-national-bovine-tuberculosis-pest-management-plan-amendment-order.md#DLM5201157) of the Biosecurity (National Bovine Tuberculosis Pest Management Plan) Amendment Order 2013 (SR 2013/203).
 - Clause 19(h): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
@@ -822,7 +848,7 @@ Date of notification in the *Gazette*: 30 June 1998.
 
 ### 1 General
 
-This is a reprint of the Biosecurity (National Bovine Tuberculosis Pest Management Plan) Order 1998. The reprint incorporates all the amendments to the order as at 18 September 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Biosecurity (National Bovine Tuberculosis Pest Management Plan) Order 1998. The reprint incorporates all the amendments to the order as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -862,6 +888,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Biosecurity (National Bovine Tuberculosis Pest Management Plan) Amendment Order 2013](../2013/203-biosecurity-national-bovine-tuberculosis-pest-management-plan-amendment-order.md#DLM5201132) (SR 2013/203)
 
 Biosecurity Law Reform Act 2012 (2012 No 73): [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552)
 
