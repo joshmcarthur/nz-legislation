@@ -9,9 +9,9 @@ assent: "1990-08-08"
 
 # Civil Aviation Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/98-civil-aviation-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/98-civil-aviation-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/98/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/98-civil-aviation-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/98-civil-aviation-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/98/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 8 August 1990
 
@@ -2760,7 +2760,7 @@ This order deemed expired on close of 31 December 2013 unless validated or confi
 
 (1) Every holder of an aviation document commits an offence who, in respect of any activity or service to which the document relates, does or omits to do any act or causes or permits any act or omission, if the act or omission causes unnecessary danger to any other person or to any property.
 
-(2) Every person who commits an offence against subsection (1) is liable,—
+(2) Every person who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or a fine not exceeding $10,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $100,000.
@@ -2769,6 +2769,7 @@ This order deemed expired on close of 31 December 2013 unless validated or confi
 
 <details><summary>Amendment history</summary>
 
+- Section 43(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 43(2)(b): amended, on 10 August 1992, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 
 </details>
@@ -2779,7 +2780,7 @@ This order deemed expired on close of 31 December 2013 unless validated or confi
 
 (1) Every person commits an offence who operates any aircraft in a careless manner.
 
-(2) Every person who commits an offence against subsection (1) is liable,—
+(2) Every person who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $7,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $35,000.
@@ -2789,6 +2790,7 @@ This order deemed expired on close of 31 December 2013 unless validated or confi
 <details><summary>Amendment history</summary>
 
 - Section 43A: inserted, on 13 August 1996, by section 17 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 43A(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2810,7 +2812,7 @@ any aircraft, aeronautical product, or aviation related service, in a manner whi
 
 in a manner which causes unnecessary danger to any other person or to any property.
 
-(3) Every person who commits an offence against subsection (1) or subsection (2) is liable,—
+(3) Every person who commits an offence against subsection (1) or subsection (2) is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or a fine not exceeding $10,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $100,000.
@@ -2819,6 +2821,7 @@ in a manner which causes unnecessary danger to any other person or to any proper
 
 <details><summary>Amendment history</summary>
 
+- Section 44(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 44(3)(b): amended, on 10 August 1992, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 
 </details>
@@ -2829,7 +2832,7 @@ in a manner which causes unnecessary danger to any other person or to any proper
 
 (1) Every person commits an offence who, without reasonable excuse, fails to comply with any requirement of the Director under subsection (1) or subsection (3) of [section 15](#DLM215778).
 
-(2) Every person who commits an offence against subsection (1) is liable,—
+(2) Every person who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $10,000 and, if the offence is a continuing one, to a further fine not exceeding $2,000 for every day or part of a day during which the offence is continued; or
 - (b) in the case of a body corporate, to a fine not exceeding $100,000 and, if the offence is a continuing one, to a further fine not exceeding $20,000 for every day or part of a day during which the offence is continued.
@@ -2838,6 +2841,7 @@ in a manner which causes unnecessary danger to any other person or to any proper
 
 - Section 44A: inserted, on 10 August 1992, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 44A heading: amended, on 1 June 2002, by [section 11](../2002/15-civil-aviation-amendment-act-2002.md#DLM143155) of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 44A(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2873,13 +2877,14 @@ for such period not exceeding 12 months as the court thinks fit.
 
 any aircraft, aeronautical product, or aviation related service, either without holding the appropriate current aviation document or knowing that a current aviation document is required to be held in respect of that aircraft, product, or service before that act may lawfully be done and knowing that the appropriate aviation document is not held.
 
-(2) Every person who commits an offence against subsection (1) is liable,—
+(2) Every person who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or a fine not exceeding $10,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $100,000.
 
 <details><summary>Amendment history</summary>
 
+- Section 46(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 46(2)(b): amended, on 10 August 1992, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 
 </details>
@@ -2894,11 +2899,12 @@ any aircraft, aeronautical product, or aviation related service, either without 
 - (b) knows or has reasonable grounds to suspect that he or she can no longer exercise safely the privileges to which his or her medical certificate relates; or
 - (c) fails to comply with any conditions, restrictions, or endorsements specified by the Director under [section 27B(4)](#DLM216192).
 
-(2) Every person who commits an offence under subsection (1) is liable to imprisonment for a term not exceeding 12 months or to a fine not exceeding $10,000.
+(2) Every person who commits an offence under subsection (1) is liable on conviction to imprisonment for a term not exceeding 12 months or to a fine not exceeding $10,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 46A: inserted, on 1 April 2002, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/87-civil-aviation-medical-certification-amendment-act-2001.md) of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
+- Section 46A(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2913,11 +2919,12 @@ any aircraft, aeronautical product, or aviation related service, either without 
 - (c) any reproduction or alteration for fraudulent purposes of any medical certificate issued under [Part 2A](#DLM216176); or
 - (d) any fraudulent, misleading, or intentionally false statement during an investigation under [section 27H](#DLM216307) or a review under [section 27L](#DLM216316) or an assessment under [section 27M](#DLM216318).
 
-(2) Every person who commits an offence under subsection (1) is liable to imprisonment for a term not exceeding 12 months or to a fine not exceeding $10,000.
+(2) Every person who commits an offence under subsection (1) is liable on conviction to imprisonment for a term not exceeding 12 months or to a fine not exceeding $10,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 46B: inserted, on 1 April 2002, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/87-civil-aviation-medical-certification-amendment-act-2001.md) of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
+- Section 46B(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2927,11 +2934,12 @@ any aircraft, aeronautical product, or aviation related service, either without 
 
 (1) Every person commits an offence who fails to disclose, without reasonable excuse, information required by the Director under [section 27C(1)](#DLM216195) or [section 27H](#DLM216307).
 
-(2) Every person who commits an offence under subsection (1) is liable to imprisonment for a term not exceeding 12 months or to a fine not exceeding $5,000.
+(2) Every person who commits an offence under subsection (1) is liable on conviction to imprisonment for a term not exceeding 12 months or to a fine not exceeding $5,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 46C: inserted, on 1 April 2002, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/87-civil-aviation-medical-certification-amendment-act-2001.md) of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
+- Section 46C(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2941,7 +2949,7 @@ any aircraft, aeronautical product, or aviation related service, either without 
 
 (1) Every person commits an offence who conducts an air operation in New Zealand while in breach of [section 11B(1) or (2)](#DLM215740).
 
-(2) Every person who commits an offence against subsection (1) is liable,—
+(2) Every person who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $25,000.
@@ -2949,6 +2957,7 @@ any aircraft, aeronautical product, or aviation related service, either without 
 <details><summary>Amendment history</summary>
 
 - Section 46D: inserted, on 30 March 2007, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 46D(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2958,7 +2967,7 @@ any aircraft, aeronautical product, or aviation related service, either without 
 
 (1) Every person commits an offence who fails to comply with [section 11C(3)](#DLM215742).
 
-(2) Every person who commits an offence against subsection (1) is liable,—
+(2) Every person who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $10,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $100,000.
@@ -2966,6 +2975,7 @@ any aircraft, aeronautical product, or aviation related service, either without 
 <details><summary>Amendment history</summary>
 
 - Section 46E: inserted, on 30 March 2007, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 46E(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2991,7 +3001,7 @@ any aircraft, aeronautical product, or aviation related service, either without 
 
 (1) Every person commits an offence who applies for or obtains an aviation document while disqualified by an order of the court from obtaining such a document and any such document so obtained shall be of no effect.
 
-(2) Every person who commits an offence against subsection (1) is liable,—
+(2) Every person who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 6 months or a fine not exceeding $2,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $20,000,—
@@ -3000,6 +3010,7 @@ and the court may order the person to be disqualified from holding or obtaining 
 
 <details><summary>Amendment history</summary>
 
+- Section 48(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 48(2)(b): amended, on 10 August 1992, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 
 </details>
@@ -3014,7 +3025,7 @@ and the court may order the person to be disqualified from holding or obtaining 
 - (b) being an applicant for an aviation document, fails, without reasonable excuse, to provide to the Authority or the Director information known to that person which is relevant to the Authority's or the Director's exercise of powers under this Act, or under regulations or rules made under this Act; or
 - (c) being the holder of an aviation document, fails, without reasonable excuse, to provide to the Authority or the Director information known to that person which is relevant to the condition specified in [section 9(3)](#DLM215701).
 
-(2) Every person who commits an offence against subsection (1) is liable,—
+(2) Every person who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or a fine not exceeding $10,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $50,000.
@@ -3022,6 +3033,7 @@ and the court may order the person to be disqualified from holding or obtaining 
 <details><summary>Amendment history</summary>
 
 - Section 49(1): substituted, on 10 August 1992, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 49(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 49(2)(a): amended, on 1 June 2004, by [section 21(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 49(2)(b): amended, on 1 June 2004, by [section 21(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 49(2)(b): amended, on 10 August 1992, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
@@ -3037,7 +3049,7 @@ and the court may order the person to be disqualified from holding or obtaining 
 - (a) carries on a scheduled international air service in New Zealand without a licence granted under [Part 8A](#DLM217810); or
 - (b) being the holder of a licence granted under [Part 8A](#DLM217810), carries on a scheduled international air service in New Zealand in a manner contrary to the terms and conditions of the licence.
 
-(2) Every person who commits an offence against subsection (1) is liable,—
+(2) Every person who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $10,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $50,000.
@@ -3045,6 +3057,7 @@ and the court may order the person to be disqualified from holding or obtaining 
 <details><summary>Amendment history</summary>
 
 - Section 49A: inserted, on 13 August 1996, by section 19 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 49A(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 49A(2)(a): amended, on 1 June 2004, by [section 22(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 49A(2)(b): amended, on 1 June 2004, by [section 22(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 
@@ -3059,7 +3072,7 @@ and the court may order the person to be disqualified from holding or obtaining 
 - (a) operates a non-scheduled international flight to which [section 87ZE](#DLM217894) applies contrary to the provisions of that section; or
 - (b) being the holder of an open aviation market licence, carries on a non-scheduled international flight in a manner contrary to the terms and conditions of the licence.
 
-(2) Every person who commits an offence against subsection (1) is liable,—
+(2) Every person who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $6,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $30,000.
@@ -3067,6 +3080,7 @@ and the court may order the person to be disqualified from holding or obtaining 
 <details><summary>Amendment history</summary>
 
 - Section 49B: inserted, on 13 August 1996, by section 19 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 49B(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 49B(2)(a): amended, on 1 June 2004, by [section 23(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 49B(2)(b): amended, on 1 June 2004, by [section 23(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 
@@ -3076,7 +3090,7 @@ and the court may order the person to be disqualified from holding or obtaining 
 
 #### 50 Obstruction of persons duly authorised by Director
 
-(1) Every person commits an offence who obstructs or impedes any person who is duly authorised by the Director and acting in the performance or exercise of any functions, duties, or powers conferred on him or her by this Act, or by any rules made under this Act, and is liable,—
+(1) Every person commits an offence who obstructs or impedes any person who is duly authorised by the Director and acting in the performance or exercise of any functions, duties, or powers conferred on him or her by this Act, or by any rules made under this Act, and is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 3 months or a fine not exceeding $2,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $10,000.
@@ -3086,6 +3100,7 @@ and the court may order the person to be disqualified from holding or obtaining 
 <details><summary>Amendment history</summary>
 
 - Section 50 heading: amended, on 10 August 1992, pursuant to [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 50(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 50(1): amended, on 10 August 1992, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 50(1)(b): amended, on 10 August 1992, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 
@@ -3097,11 +3112,12 @@ and the court may order the person to be disqualified from holding or obtaining 
 
 (1) Every person commits an offence who, without reasonable excuse, fails or refuses to comply with a requirement made in accordance with [section 24(3)](#DLM216149).
 
-(2) Every person who commits an offence against subsection (1) is liable to a fine not exceeding $1,000.
+(2) Every person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding $1,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 50A: inserted, on 13 August 1996, by section 20 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 50A(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3109,10 +3125,11 @@ and the court may order the person to be disqualified from holding or obtaining 
 
 #### 51 Trespass
 
-Every person commits an offence and is liable to imprisonment for a term not exceeding 3 months or a fine not exceeding $2,000 who, without reasonable excuse, enters or remains within any aerodrome or any building or area in which are operated technical facilities or services for civil aviation, when directed not to enter or not to remain by a person duly authorised by the Director in writing for that purpose, a constable, or an aviation security officer, or by notice posted by one of those persons.
+Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $2,000 who, without reasonable excuse, enters or remains within any aerodrome or any building or area in which are operated technical facilities or services for civil aviation, when directed not to enter or not to remain by a person duly authorised by the Director in writing for that purpose, a constable, or an aviation security officer, or by notice posted by one of those persons.
 
 <details><summary>Amendment history</summary>
 
+- Section 51: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 51: amended, on 1 October 2008, pursuant to [section 116(a)(iii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 51: amended, on 20 August 1993, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/90-civil-aviation-amendment-act-1993.md) of the Civil Aviation Amendment Act 1993 (1993 No 90).
 
@@ -3128,7 +3145,7 @@ Every person commits an offence and is liable to imprisonment for a term not exc
 - (b) to maintain an accurate record; or
 - (c) to produce to the Authority or the Director an accurate record.
 
-(2) Every person who commits an offence against subsection (1) is liable,—
+(2) Every person who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $30,000.
@@ -3136,6 +3153,7 @@ Every person commits an offence and is liable to imprisonment for a term not exc
 <details><summary>Amendment history</summary>
 
 - Section 52(1)(c): amended, on 10 August 1992, by [section 40(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 52(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 52(2)(b): amended, on 10 August 1992, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 
 </details>
@@ -3144,11 +3162,12 @@ Every person commits an offence and is liable to imprisonment for a term not exc
 
 #### 52A Failure to notify emergency breach of Act or regulations or rules
 
-Every pilot-in-command commits an offence and is liable to a fine not exceeding $5,000 who, without reasonable excuse, fails to comply with [section 13A(6)](#DLM215767) (which relates to the notification of breaches of this Act or regulations or rules made under this Act that are committed during an emergency).
+Every pilot-in-command commits an offence and is liable on conviction to a fine not exceeding $5,000 who, without reasonable excuse, fails to comply with [section 13A(6)](#DLM215767) (which relates to the notification of breaches of this Act or regulations or rules made under this Act that are committed during an emergency).
 
 <details><summary>Amendment history</summary>
 
 - Section 52A: inserted, on 10 August 1992, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 52A: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 52A: amended, on 1 June 2002, by [section 12](../2002/15-civil-aviation-amendment-act-2002.md#DLM143156) of the Civil Aviation Amendment Act 2002 (2002 No 15).
 
 </details>
@@ -3159,7 +3178,7 @@ Every pilot-in-command commits an offence and is liable to a fine not exceeding 
 
 (1) Every pilot-in-command or operator commits an offence who, without reasonable excuse, fails to comply with subsection (1) or subsection (1A) or subsection (2) of [section 26](#DLM216164) (which subsections relate to the notification of an accident or incident).
 
-(2) Every pilot-in-command or operator who commits an offence against subsection (1) is liable,—
+(2) Every pilot-in-command or operator who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $10,000 and, if the offence is a continuing one, to a further fine not exceeding $2,000 for every day or part of a day during which the offence is continued; or
 - (b) in the case of a body corporate, to a fine not exceeding $50,000 and, if the offence is a continuing one, to a further fine not exceeding $10,000 for every day or part of a day during which the offence is continued.
@@ -3168,6 +3187,7 @@ Every pilot-in-command commits an offence and is liable to a fine not exceeding 
 
 - Section 52B: inserted, on 10 August 1992, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 52B(2): substituted, on 1 June 2004, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 52B(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3177,7 +3197,7 @@ Every pilot-in-command commits an offence and is liable to a fine not exceeding 
 
 (1) Every operator of an aircraft or holder of a certificate of registration commits an offence who, without reasonable excuse, fails to comply with [section 26A(1)](#DLM216170) (which relates to the identification of the pilot-in-command of an aircraft).
 
-(2) Every operator or holder of a certificate of registration who commits an offence against subsection (1) is liable,—
+(2) Every operator or holder of a certificate of registration who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $10,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $50,000.
@@ -3185,6 +3205,7 @@ Every pilot-in-command commits an offence and is liable to a fine not exceeding 
 <details><summary>Amendment history</summary>
 
 - Section 52C: inserted, on 1 June 2002, by [section 13](../2002/15-civil-aviation-amendment-act-2002.md#DLM143157) of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 52C(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 52C(2)(a): amended, on 1 June 2004, by [section 25(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 52C(2)(b): amended, on 1 June 2004, by [section 25(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 
@@ -3194,13 +3215,14 @@ Every pilot-in-command commits an offence and is liable to a fine not exceeding 
 
 #### 53 Contravention of emergency rule, prohibition, or condition
 
-Every person who, without reasonable excuse, acts in contravention of or fails to comply with any emergency rule made under [section 31](#DLM216354) or any prohibition or condition notified under [section 21](#DLM216122) commits an offence and is liable,—
+Every person who, without reasonable excuse, acts in contravention of or fails to comply with any emergency rule made under [section 31](#DLM216354) or any prohibition or condition notified under [section 21](#DLM216122) commits an offence and is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $30,000.
 
 <details><summary>Amendment history</summary>
 
+- Section 53: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 53(b): amended, on 10 August 1992, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 
 </details>
@@ -3258,8 +3280,8 @@ unless the lives of persons on board the aircraft or the safety of the aircraft 
 
 (2) Every person who commits an offence under subsection (1) in relation to a—
 
-- (a) security area is liable to imprisonment for a term not exceeding 3 months or a fine not exceeding $2,000:
-- (b) security enhanced area is liable to imprisonment for a term not exceeding 3 months or a fine not exceeding $5,000.
+- (a) security area is liable on conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $2,000:
+- (b) security enhanced area is liable on conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $5,000.
 
 1964 No 68 s 21E(3), (6); 1976 No 153 s 4
 
@@ -3271,6 +3293,8 @@ unless the lives of persons on board the aircraft or the safety of the aircraft 
 - Section 54(1)(a)(i): amended, on 18 January 2008, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Section 54(1)(b): amended, on 18 January 2008, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Section 54(2): substituted, on 18 January 2008, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 54(2)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 54(2)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3283,9 +3307,15 @@ unless the lives of persons on board the aircraft or the safety of the aircraft 
 - (a) by words, conduct, demeanor, or the assumption of the dress, name, designation, or description of an aviation security officer, holds himself or herself out as being an aviation security officer; or
 - (b) wilfully obstructs, or incites or encourages any person to obstruct an aviation security officer in the execution of his or her duty.
 
-(2) Every person who commits an offence against subsection (1) is liable to imprisonment for a term not exceeding 3 months or a fine not exceeding $2,000.
+(2) Every person who commits an offence against subsection (1) is liable on conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $2,000.
 
 1964 No 68 s 21I; 1976 No 153 s 4
+
+<details><summary>Amendment history</summary>
+
+- Section 55(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM216975"></a>
 
@@ -3293,7 +3323,7 @@ unless the lives of persons on board the aircraft or the safety of the aircraft 
 
 (1) Every person commits an offence who by any means provides to another person information relating to the safety of an aircraft, aerodrome, aeronautical product, aviation related service, or any other facility or product used in or connected with aviation, or any person associated therewith, knowing the information to be false or in a manner reckless as to whether it is false.
 
-(2) Every person who commits an offence against subsection (1) is liable,—
+(2) Every person who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or a fine not exceeding $10,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $100,000.
@@ -3302,6 +3332,7 @@ unless the lives of persons on board the aircraft or the safety of the aircraft 
 
 <details><summary>Amendment history</summary>
 
+- Section 56(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 56(2)(b): amended, on 10 August 1992, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 
 </details>
@@ -3315,11 +3346,12 @@ unless the lives of persons on board the aircraft or the safety of the aircraft 
 - (a) provides information that the person knows is false or misleading in a material particular; or
 - (b) fails to disclose, without reasonable excuse, information that the person knows to be materially relevant.
 
-(2) Every person who commits an offence under subsection (1) is liable to imprisonment for a term not exceeding 12 months or a fine not exceeding $10,000.
+(2) Every person who commits an offence under subsection (1) is liable on conviction to imprisonment for a term not exceeding 12 months or a fine not exceeding $10,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 56A: inserted, on 26 September 2007, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 56A(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3333,13 +3365,14 @@ unless the lives of persons on board the aircraft or the safety of the aircraft 
 
 (2) Subject to [section 65P](#DLM217139), if any person is alleged to have committed an infringement offence that person may either—
 
-- (a) be proceeded against summarily for the alleged offence; or
+- (a) be proceeded against by filing a charging document under [section 14](../2011/81-criminal-procedure-act-2011.md#DLM3360057) of the Criminal Procedure Act 2011; or
 - (b) be served with an infringement notice as provided in [section 58](#DLM216982).
 
 <details><summary>Amendment history</summary>
 
 - Section 57(1): amended, on 1 June 2004, by [section 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 57(2): amended, on 1 June 2004, by [section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 57(2)(a): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3355,7 +3388,7 @@ unless the lives of persons on board the aircraft or the safety of the aircraft 
 - (b) by sending it by post addressed to him or her at his or her last known place of residence or business; or
 - (c) where the person is a holder of an aviation document, by serving it by post on that person at his or her last address for service provided under [section 8](#DLM215598).
 
-(3) For the purposes of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), an infringement notice sent to a person by post under paragraph (b) or paragraph (c) of subsection (2) shall be deemed to have been served on the person when it would have been delivered in the ordinary course of post.
+(3) An infringement notice sent to a person by post under paragraph (b) or paragraph (c) of subsection (2) shall be deemed to have been served on the person when it would have been delivered in the ordinary course of post.
 
 (4) Every infringement notice shall be in the prescribed form and shall contain the following particulars:
 
@@ -3375,6 +3408,7 @@ unless the lives of persons on board the aircraft or the safety of the aircraft 
 <details><summary>Amendment history</summary>
 
 - Section 58(1): amended, on 10 August 1992, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 58(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3465,11 +3499,11 @@ Where a court makes an order disqualifying a person from holding or obtaining an
 
 #### 64 Appeals against disqualification
 
-(1) For the purposes of [Part 4](../1957/87-summary-proceedings-act-1957.md#DLM312656) of the Summary Proceedings Act 1957, an order of a District Court by which any person is disqualified from holding or obtaining an aviation document shall be deemed to be a sentence or part of a sentence, as the case may be. If a notice of appeal against any such order is filed, the court may, if it thinks fit, defer the operation of the order pending the appeal, but otherwise the order shall have immediate effect.
+(1) For the purposes of [Part 6](../2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Criminal Procedure Act 2011, an order of a District Court by which any person is disqualified from holding or obtaining an aviation document shall be deemed to be a sentence or part of a sentence, as the case may be. If a notice of appeal against any such order is filed, the court may, if it thinks fit, defer the operation of the order pending the appeal, but otherwise the order shall have immediate effect.
 
-(2) Any person who is disqualified by an order of a District Court from holding or obtaining an aviation document and who applies for a removal of that disqualification and whose application is refused, may appeal against the refusal to the High Court, and in any such case the provisions of [Part 4](../1957/87-summary-proceedings-act-1957.md#DLM312656) of the Summary Proceedings Act 1957 shall, with the necessary modifications, apply.
+(2) Any person who is disqualified by an order of a District Court from holding or obtaining an aviation document, and who applies for a removal of that disqualification and whose application is refused, may appeal against the refusal to the High Court in accordance with [Part 6](../2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Criminal Procedure Act 2011 and that Part applies with the necessary modifications as if the refusal were a sentence.
 
-(3) Any person who is disqualified by an order of the High Court from holding or obtaining an aviation document and who applies for a removal of that disqualification and whose application is refused, may, with the leave of the Court of Appeal, appeal to the Court of Appeal against the refusal, and in any such case the provisions of subsections (3) to (5) of [section 379A](../1961/43-crimes-act-1961.md#DLM331903) of the Crimes Act 1961 shall, with the necessary modifications, apply as if it were an appeal under that section.
+(3) Any person who is disqualified by an order of the High Court from holding or obtaining an aviation document, and who applies for a removal of that disqualification and whose application is refused, may appeal to the Court of Appeal against the refusal in accordance with [Part 6](../2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Criminal Procedure Act 2011 and that Part applies with the necessary modifications as if the refusal were a sentence.
 
 (4) Where application is made to the Court of Appeal for leave to appeal to that court against a sentence of the High Court that is or includes an order of disqualification, the High Court may, if it thinks fit, defer the operation of the order pending the application for leave to appeal and, if leave is granted, pending the appeal.
 
@@ -3481,24 +3515,45 @@ Where a court makes an order disqualifying a person from holding or obtaining an
 
 <details><summary>Amendment history</summary>
 
+- Section 64(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 64(2): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 64(3): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 64(5): amended, on 10 August 1992, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 
 </details>
 
-### Offences punishable on summary conviction
-
-<a id="DLM216998"></a>
-
-#### 65 Offences to be punishable on summary conviction
-
-(1) Subject to [section 57(2)](#DLM216978) and [Part 5A](#DLM217101), every offence against this Act shall be punishable on summary conviction.
-
-(2) Notwithstanding anything in the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), any information for an offence against this Act may be laid at any time within 12 months after the date of the offence.
+### Charging documents and burden of proof
 
 <details><summary>Amendment history</summary>
 
-- Section 65(1): amended, on 1 June 2004, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 65(2): added, on 13 August 1996, by section 22 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Heading: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
+<a id="DLM216998"></a>
+
+#### 65 Time for filing charging document
+
+Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011 the limitation period in respect of an offence against this Act ends on the date that is 12 months after the date on which the offence was committed.
+
+<details><summary>Amendment history</summary>
+
+- Section 65: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
+<a id="DLM5366600"></a>
+
+#### 65AA Burden of proof of reasonable excuse
+
+In proceedings for an offence against any of [sections 44A(1)](#DLM216909), [46C(1)](#DLM216922), [49(1)(b) and (c)](#DLM216933), [50A(1)](#DLM216950), [51](#DLM216952), [52A](#DLM216957), [52B(1)](#DLM216960), [52C(1)](#DLM216963), [53](#DLM216967), [56A(1)(b)](#DLM1031175), [65P(6)](#DLM217139), [77I(1)](#DLM1031185), [96B(1) and (2)](#DLM218586), and [99C(1)(a) and (b)](#DLM218589),—
+
+- (a) the prosecutor need not assert absence of reasonable excuse in the charging document; and
+- (b) the burden of proving that the defendant had a reasonable excuse lies on the defendant.
+
+<details><summary>Amendment history</summary>
+
+- Section 65AA: inserted, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3609,17 +3664,20 @@ Any person who commits an act or omission on an aircraft in flight outside New Z
 
 #### 65E Proceedings for offences
 
-(1) Subject to [section 65Q(2)](#DLM217142), the offences specified in this Part (except [sections 65F](#DLM217117) and [65G(1)(d)](#DLM217119)) are triable summarily.
+(1) *\[Repealed\]*
 
-(2) The offences specified in [sections 65F](#DLM217117) and [65G(1)(d)](#DLM217119) are triable on indictment.
+(2) *\[Repealed\]*
 
-(3) Despite anything to the contrary in the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), any information for an offence referred to in subsection (1) may be laid at any time within 12 months after the date of the offence.
+(3) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011 the limitation period in respect of the offences specified in this Part (except [sections 65F](#DLM217117) and [65G(1)(d)](#DLM217119)) ends on the date that is 12 months after the date on which the offence was committed.
 
 (4) Subject to [section 65C](#DLM217109), nothing in this Part affects the liability of any person under any other enactment.
 
 <details><summary>Amendment history</summary>
 
 - Section 65E: inserted, on 1 June 2004, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 65E(1): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 65E(2): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 65E(3): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3637,11 +3695,12 @@ Any person who commits an act or omission on an aircraft in flight outside New Z
 
 (1) A person commits an offence who acts in a manner that endangers an aircraft or any person in an aircraft.
 
-(2) Every person who commits an offence against subsection (1) is liable to imprisonment for a term not exceeding 2 years or a fine not exceeding $10,000.
+(2) Every person who commits an offence against subsection (1) is liable on conviction to imprisonment for a term not exceeding 2 years or a fine not exceeding $10,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 65F: inserted, on 1 June 2004, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 65F(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3656,15 +3715,17 @@ Any person who commits an act or omission on an aircraft in flight outside New Z
 - (c) behaves in a manner that interferes with the performance by a crew member of his or her duties; or
 - (d) intentionally interferes with the performance by a crew member of his or her duties.
 
-(2) Every person who commits an offence against subsection (1)(a) or (b) or (c) is liable to a fine not exceeding $5,000.
+(2) Every person who commits an offence against subsection (1)(a) or (b) or (c) is liable on conviction to a fine not exceeding $5,000.
 
-(3) Every person who commits an offence against subsection (1)(d) is liable to imprisonment for a term not exceeding 2 years or a fine not exceeding $10,000.
+(3) Every person who commits an offence against subsection (1)(d) is liable on conviction to imprisonment for a term not exceeding 2 years or a fine not exceeding $10,000.
 
 (4) It is a defence in a prosecution under subsection (1)(a) for using offensive or insulting words if the defendant proves that he or she had reasonable grounds to believe that his or her words would not be overheard by a crew member.
 
 <details><summary>Amendment history</summary>
 
 - Section 65G: inserted, on 1 June 2004, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 65G(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 65G(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3674,11 +3735,12 @@ Any person who commits an act or omission on an aircraft in flight outside New Z
 
 (1) Every person commits an offence who tampers or interferes with any aircraft, any component of an aircraft, or its equipment, including, but not limited to, smoke detectors.
 
-(2) Every person who commits an offence against subsection (1) is liable to a fine not exceeding $10,000.
+(2) Every person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding $10,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 65H: inserted, on 1 June 2004, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 65H(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3691,10 +3753,15 @@ Any person who commits an act or omission on an aircraft in flight outside New Z
 - (a) is intoxicated and boards an aircraft; or
 - (b) becomes intoxicated on an aircraft.
 
+(1A) In proceedings for an offence against subsection (1),—
+
+- (a) the prosecutor need not assert, in the charging document, that the defendant was not a person under medical care; and
+- (b) the burden of proving that the defendant was under medical care lies on the defendant.
+
 (2) Every person who commits an offence against—
 
-- (a) subsection (1)(a) is liable to a fine not exceeding $5,000:
-- (b) subsection (1)(b) is liable to a fine not exceeding $3,000.
+- (a) subsection (1)(a) is liable on conviction to a fine not exceeding $5,000:
+- (b) subsection (1)(b) is liable on conviction to a fine not exceeding $3,000.
 
 (3) For the purposes of this section, a person is **intoxicated** if the pilot-in-command (or senior flight attendant authorised by the pilot-in-command for this purpose) has reasonable grounds to believe that the person is under the influence of an intoxicating liquor, or substance to such an extent as to—
 
@@ -3710,6 +3777,9 @@ Any person who commits an act or omission on an aircraft in flight outside New Z
 <details><summary>Amendment history</summary>
 
 - Section 65I: inserted, on 1 June 2004, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 65I(1A): inserted, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 65I(2)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 65I(2)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3719,11 +3789,12 @@ Any person who commits an act or omission on an aircraft in flight outside New Z
 
 (1) Every person commits an offence who fails to comply with any commands given to the person directly by the pilot-in-command, or indirectly by the pilot-in-command through a crew member, in accordance with his or her duties under [section 13](#DLM215763) or the rules.
 
-(2) Despite [section 28(6)](#DLM216335), every person who commits an offence against subsection (1) is liable to a fine not exceeding $5,000.
+(2) Despite [section 28(6)](#DLM216335), every person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding $5,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 65J: inserted, on 1 June 2004, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 65J(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3736,13 +3807,14 @@ Any person who commits an act or omission on an aircraft in flight outside New Z
 - (a) behaves in a threatening, offensive, insulting, or disorderly manner; or
 - (b) uses threatening, offensive, or insulting words.
 
-(2) Every person who commits an offence against subsection (1) is liable to a fine not exceeding $2,500.
+(2) Every person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding $2,500.
 
 (3) It is a defence in a prosecution under subsection (1)(b) for using offensive or insulting words if the defendant proves that he or she had reasonable grounds to believe that his or her words would not be overheard.
 
 <details><summary>Amendment history</summary>
 
 - Section 65K: inserted, on 1 June 2004, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 65K(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3752,11 +3824,12 @@ Any person who commits an act or omission on an aircraft in flight outside New Z
 
 (1) Every person commits an offence who operates a portable electronic device on board an aircraft in breach of the rules.
 
-(2) Despite [section 28(6)](#DLM216335), every person who commits an offence against subsection (1) is liable to a fine not exceeding $2,500.
+(2) Despite [section 28(6)](#DLM216335), every person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding $2,500.
 
 <details><summary>Amendment history</summary>
 
 - Section 65L: inserted, on 1 June 2004, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 65L(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3769,11 +3842,12 @@ Any person who commits an act or omission on an aircraft in flight outside New Z
 - (a) occupy a seat or berth; and
 - (b) fasten and keep fastened about the person any installed safety belt or safety harness.
 
-(2) Every person who commits an offence against subsection (1) is liable to a fine not exceeding $2,500.
+(2) Every person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding $2,500.
 
 <details><summary>Amendment history</summary>
 
 - Section 65M: inserted, on 1 June 2004, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 65M(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3787,13 +3861,14 @@ Any person who commits an act or omission on an aircraft in flight outside New Z
 - (b) while on any aircraft that is carrying passengers for hire or reward on any internal flight; or
 - (c) in contravention of [section 96A(6)](#DLM218577).
 
-(2) Every person who commits an offence against subsection (1) is liable to a fine not exceeding $2,500.
+(2) Every person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding $2,500.
 
 (3) In subsection (1), **to smoke** has the meaning set out in [section 96A(1)](#DLM218577).
 
 <details><summary>Amendment history</summary>
 
 - Section 65N: inserted, on 1 June 2004, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 65N(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3803,11 +3878,12 @@ Any person who commits an act or omission on an aircraft in flight outside New Z
 
 (1) Every person commits an offence who, in breach of the rules, carries or causes to be carried on an aircraft any dangerous goods.
 
-(2) Despite [section 28(6)](#DLM216335), every person who commits an offence against subsection (1) is liable to a fine not exceeding $2,500.
+(2) Despite [section 28(6)](#DLM216335), every person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding $2,500.
 
 <details><summary>Amendment history</summary>
 
 - Section 65O: inserted, on 1 June 2004, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 65O(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3822,7 +3898,7 @@ Any person who commits an act or omission on an aircraft in flight outside New Z
 
 (2) If the Director or a person authorised by the Director has reason to believe that a defendant has committed any offence specified in [section 65Q(2)](#DLM217142),—
 
-- (a) the defendant may be proceeded against for the alleged offence under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742); or
+- (a) the defendant may be proceeded against by filing a charging document under [section 14](../2011/81-criminal-procedure-act-2011.md#DLM3360057) of the Criminal Procedure Act 2011; or
 - (b) the Director or the person authorised by the Director may issue an infringement notice in respect of the alleged offence.
 
 (3) If the Director or a person authorised by the Director has reasonable cause to suspect that a person has committed any offence specified in [section 65G(1)(a) to (c)](#DLM217119) or [section 65H](#DLM217121) or [section 65J](#DLM217126) or [section 65K](#DLM217128) or [section 65Q(2)](#DLM217142), he or she may require the person to give his or her full name, address, and date of birth.
@@ -3831,7 +3907,7 @@ Any person who commits an act or omission on an aircraft in flight outside New Z
 
 (5) If the person, without reasonable excuse, refuses or fails to comply with a request under subsection (3) or subsection (4), and persists in that refusal or failure after being warned by the Director or a person authorised by the Director that he or she may be arrested for committing an offence by that refusal or failure, a constable may arrest that person without warrant.
 
-(6) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who, without reasonable excuse,—
+(6) Every person commits an offence and is liable on conviction to a fine not exceeding $1,000 who, without reasonable excuse,—
 
 - (a) refuses or fails to comply with a request under subsection (3) or subsection (4); or
 - (b) gives details that are false or misleading in a material respect to the Director or a person authorised by the Director in response to such a request.
@@ -3846,7 +3922,9 @@ Any person who commits an act or omission on an aircraft in flight outside New Z
 <details><summary>Amendment history</summary>
 
 - Section 65P: inserted, on 1 June 2004, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 65P(2)(a): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 65P(5): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 65P(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -4870,11 +4948,12 @@ The Minister shall ensure that aviation security services are provided at all se
 - (a) during a period when that authorisation has been withdrawn under [section 77F(7)(d) or (e)](#DLM1031110); or
 - (b) if that authorisation has been revoked under [section 77G(4)](#DLM1031108).
 
-(2) Every person who commits an offence against subsection (1) is liable on summary conviction to a fine not exceeding $5,000.
+(2) Every person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding $5,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 77H: inserted, on 26 September 2007, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 77H(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -4887,11 +4966,12 @@ The Minister shall ensure that aviation security services are provided at all se
 - (a) withdraw an authorisation under [section 77F(7)(e)](#DLM1031110); or
 - (b) revoke an authorisation under [section 77G(4)(b)](#DLM1031108).
 
-(2) Every person who commits an offence against subsection (1) is liable on summary conviction to a fine not exceeding $10,000.
+(2) Every person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding $10,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 77I: inserted, on 26 September 2007, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 77I(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -5204,16 +5284,23 @@ Without limiting the powers, functions, duties, or responsibilities of the Polic
 
 (2) The driver of a vehicle that is stopped by an aviation security officer must remain stopped for as long as is reasonably necessary for the aviation security officer to screen or search the vehicle, and any item, substance, or person in the vehicle.
 
-(3) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000, who, without lawful authority or reasonable excuse, fails to—
+(3) Every person commits an offence and is liable on conviction to a fine not exceeding $1,000, who, without lawful authority or reasonable excuse, fails to—
 
 - (a) stop a vehicle in a security enhanced area as soon as is practicable when required to do so by an aviation security officer; or
 - (b) remain stopped for as long as is reasonably necessary for the aviation security officer to screen or search the vehicle, and any item, substance, or person in the vehicle.
+
+(4) In proceedings for an offence against subsection (3),—
+
+- (a) the prosecutor need not assert absence of lawful authority or reasonable excuse in the charging document; and
+- (b) the burden of proving that the defendant had lawful authority or a reasonable excuse lies on the defendant.
 
 1998 No 110 [s 114](../1998/110-land-transport-act-1998.md#DLM435105)
 
 <details><summary>Amendment history</summary>
 
 - Section 80H: inserted, on 18 January 2008, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 80H(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 80H(4): inserted, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -7141,11 +7228,11 @@ In this Part, the expression **joint venture airport** means an aerodrome or air
 (2) The Governor-General may, from time to time, by Order in Council, make regulations for either or both of the following purposes:
 
 - (a) prescribing the circumstances and conditions relating to the control of the sale of liquor at international airports to passengers on aircraft departing from or arriving in New Zealand, being passengers who have attained the age of 18 years:
-- (b) prescribing offences in respect of the contravention of or non-compliance with any provision of any regulations made under this section, and prescribing fines, not exceeding $1,000, that may, on summary conviction, be imposed in respect of any such offence.
+- (b) prescribing offences in respect of the contravention of or non-compliance with any provision of any regulations made under this section, and prescribing fines, not exceeding $1,000, that may, on conviction, be imposed in respect of any such offence.
 
-(3) Every person who does any act in contravention of this section commits an offence and is liable to a fine not exceeding $1,000.
+(3) Every person who does any act in contravention of this section commits an offence and is liable on conviction to a fine not exceeding $1,000.
 
-(4) Nothing in the [Sale of Liquor Act Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) shall apply to the sale of liquor pursuant to the authority of this section or of any regulations made under this section.
+(4) Nothing in the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) shall apply to the sale of liquor pursuant to the authority of this section or of any regulations made under this section.
 
 1964 No 68 s 25; 1989 No 146 s 2
 
@@ -7154,6 +7241,8 @@ In this Part, the expression **joint venture airport** means an aerodrome or air
 - Section 96(1): amended, on 1 April 2000, by [section 119](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 96(1): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 96(2)(a): amended, on 1 April 2000, by [section 119](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 96(2)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 96(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -7200,7 +7289,7 @@ In this Part, the expression **joint venture airport** means an aerodrome or air
 
 (3) *\[Repealed\]*
 
-(4) Every person who commits an offence against subsection (1) or subsection (2) is liable to a fine not exceeding $4,000.
+(4) Every person who commits an offence against subsection (1) or subsection (2) is liable on conviction to a fine not exceeding $4,000.
 
 (5) *\[Repealed\]*
 
@@ -7208,6 +7297,7 @@ In this Part, the expression **joint venture airport** means an aerodrome or air
 
 - Section 96B: inserted, on 13 August 1996, by section 31 of the Civil Aviation Amendment Act 1996 (1996 No 91).
 - Section 96B(3): repealed, on 1 June 2004, by [section 40(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 96B(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 96B(5): repealed, on 1 June 2004, by [section 40(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 
 </details>
@@ -7373,13 +7463,15 @@ Without limiting [section 100](#DLM218720), the Governor-General may from time t
 
 (2) Every person commits an offence against this section who makes a false declaration when supplying any statement, report, agreement, particulars, or information pursuant to [section 99B](#DLM218710).
 
-(3) Every person who commits an offence against subsection (1) is liable to a fine not exceeding $200,000 and, if the offence is a continuing one, to a further fine not exceeding $10,000 for every day or part of a day during which the offence is continued.
+(3) Every person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding $200,000 and, if the offence is a continuing one, to a further fine not exceeding $10,000 for every day or part of a day during which the offence is continued.
 
-(4) Every person who commits an offence against subsection (2) is liable to a fine not exceeding $20,000.
+(4) Every person who commits an offence against subsection (2) is liable on conviction to a fine not exceeding $20,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 99C: inserted, on 10 August 1992, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 99C(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 99C(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -7457,6 +7549,25 @@ Without limiting [section 100](#DLM218720), the Governor-General may from time t
 - Section 100(3): added, on 26 September 2007, by [section 17(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Section 100(4): added, on 26 September 2007, by [section 17(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Section 100(5): added, on 26 September 2007, by [section 17(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+
+</details>
+
+<a id="DLM5367049"></a>
+
+#### 100A Burden of proof of exceptions, etc, for offences in rules and regulations
+
+(1) This section applies to any offence contained in rules or regulations made pursuant to this Act.
+
+(2) Any exception, exemption, proviso, excuse, or qualification, whether it does or does not accompany the description of the offence,—
+
+- (a) may be proved by the defendant; but
+- (b) need not be negatived in the charging document, and, whether or not it is so negatived, no proof in relation to the matter is required on the part of the prosecutor.
+
+(3) Subsection (2)(b) is subject to [section 17(4)](../2011/81-criminal-procedure-act-2011.md#DLM3360059) of the Criminal Procedure Act 2011.
+
+<details><summary>Amendment history</summary>
+
+- Section 100A: inserted, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -12596,88 +12707,11 @@ This Act amends the Civil Aviation Act 1990.
 
 Despite section 9 of this Act, which substitutes a new incorporation by reference provision, section 36 of the Civil Aviation Act 1990, as in force immediately before the commencement of this section, continues to apply to any material incorporated by reference under that section.
 
-**Search and Surveillance Act 2012**
-
-2012-04-05
-
-see section 2
-
-<a id="DLM4840301"></a>
-
-#### 1 Title
-
-This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
-
-<a id="DLM4840302"></a>
-
-#### 2 Commencement
-
-(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
-
-(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
-
-(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
-
-(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
-
-<details><summary>Amendment history</summary>
-
-- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
-
-</details>
-
-<a id="DLM4840305"></a>
-
-## Part 1 General provisions
-
-<a id="DLM4840306"></a>
-
-#### 5 Purpose
-
-The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
-
-- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
-- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
-- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
-
-<a id="DLM4840307"></a>
-
-## Part 5 Amendments, repeals, and miscellaneous provisions
-
-<a id="DLM4840308"></a>
-
-### Subpart 4 Regulation-making powers, transitional provisions, and review provision
-
-### Transitional provisions
-
-<a id="DLM4840310"></a>
-
-#### 351 Transitional provision relating to provisions brought into force under section 2
-
-(1) Despite any amendment in Part 5 of this Act,—
-
-- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
-
-(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
-
-(3) In this section,—
-
-**authorising Act** means an Act amended by Part 5
-
-**continuing warrant** means a warrant or other authority issued under an authorising Act—
-
-- (a) before the relevant commencement; or
-- (b) on or after that date on an application made before that date
-
-**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
-
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Civil Aviation Act 1990. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Civil Aviation Act 1990. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -12719,6 +12753,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 210](../2012/24-search-and-surveillance-act-2012.md#DLM2136940)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Environmental Protection Authority Act 2011 (2011 No 14): [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997)
 
