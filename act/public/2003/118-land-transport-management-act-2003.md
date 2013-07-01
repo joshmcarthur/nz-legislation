@@ -9,9 +9,9 @@ assent: "2003-11-12"
 
 # Land Transport Management Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2013-06-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 June 2013
+**Version as at:** 1 July 2013
 
 **Assent:** 12 November 2003
 
@@ -2011,9 +2011,16 @@ In preparing any programme or plan under this Part, the Agency, the Commissioner
 
 (1) A person commits an offence who, for the purposes of obtaining a refund under [section 41](#DLM227543), makes any application or furnishes any information that he or she knows to be false in any material particular.
 
-(2) A person who commits an offence against subsection (1) is liable on summary conviction to a fine not exceeding $2,000.
+(2) A person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding $2,000.
 
-(3) Despite anything in the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), any information for an offence against subsection (1) may be laid at any time within 3 years after the date of the offence.
+(3) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against subsection (1) ends on the date that is 3 years after the date on which the offence was committed.
+
+<details><summary>Amendment history</summary>
+
+- Section 43(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 43(3): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM227546"></a>
 
@@ -2271,13 +2278,14 @@ A toll operator may deny a motor vehicle physical access to its toll road, or pa
 
 (3) A person commits an offence if, for the purpose of [section 52(3)](#DLM227558), the person gives a sworn statement in writing or a statutory declaration and, in that statement or declaration, gives information that the person knows to be false or misleading.
 
-(4) A person who commits an offence against subsection (3) is liable on summary conviction to a fine not exceeding $500.
+(4) A person who commits an offence against subsection (3) is liable on conviction to a fine not exceeding $500.
 
 (5) Subsection (3) does not limit [section 111](../1961/43-crimes-act-1961.md#DLM328799) of the Crimes Act 1961.
 
 <details><summary>Amendment history</summary>
 
 - Section 54(1): amended, on 13 June 2013, by [section 47](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663308) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 54(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2480,7 +2488,9 @@ Despite anything in the [Land Transfer Act 1952](https://github.com/joshmcarthur
 
 - (a) enforcement officers who are not constables but who are Police employees authorised for the purpose by the Commissioner may enforce the provisions of this Part and the other enactments referred to in [section 113(1)](../1998/110-land-transport-act-1998.md#DLM435099) of the Land Transport Act 1998, and, to avoid doubt, the road must be regarded for this purpose as a road as defined in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of that Act; and
 - (b) other enforcement officers who are appointed for the purposes of this Part under [section 208(1) or (3)(a)(iii)](../1998/110-land-transport-act-1998.md#DLM435637) of the Land Transport Act 1998 may enforce the provisions of this Part relating to tolls, and, to avoid doubt, the road must be regarded for this purpose as a road as defined in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of that Act; and
-- (c) the provisions of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) and the regulations in force under that Act apply accordingly.
+- (c) the following provisions apply accordingly:
+  - (i) the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) and the rules and regulations made under it:
+  - (ii) the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) and the regulations made under it.
 
 (3) For the purposes of [sections 52(1)(c)](../1998/110-land-transport-act-1998.md#DLM434682) and [53](../1998/110-land-transport-act-1998.md#DLM434687) of the Land Transport Act 1998, an enforcement officer who gives or imposes any lawful requirement, direction, notice, request, or prohibition in relation to a person, vehicle, or animal on a toll road must be regarded as acting in the execution of his or her functions or powers under that Act.
 
@@ -2490,6 +2500,7 @@ Despite anything in the [Land Transfer Act 1952](https://github.com/joshmcarthur
 - Section 65(2): amended, on 13 June 2013, by [section 53(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663318) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 65(2)(a): amended, on 13 June 2013, by [section 53(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663318) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 65(2)(b): amended, on 13 June 2013, by [section 53(4)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663318) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 65(2)(c): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 65(3): amended, on 13 June 2013, by [section 53(5)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663318) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
@@ -5486,7 +5497,7 @@ If a matter or thing is continued with a specified effect by this Act, the matte
 
 ### 1 General
 
-This is a reprint of the Land Transport Management Act 2003. The reprint incorporates all the amendments to the Act as at 13 June 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport Management Act 2003. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5530,6 +5541,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 [Land Transport Management Amendment Act 2013](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662906) (2013 No 35)
 
 Road User Charges Act 2012 (2012 No 1): [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
