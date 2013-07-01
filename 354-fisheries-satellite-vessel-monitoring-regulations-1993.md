@@ -10,9 +10,9 @@ gazetted: "1993-10-29"
 
 # Fisheries (Satellite Vessel Monitoring) Regulations 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/354-fisheries-satellite-vessel-monitoring-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/354-fisheries-satellite-vessel-monitoring-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/354-fisheries-satellite-vessel-monitoring-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/354/en/2010-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/354-fisheries-satellite-vessel-monitoring-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/354-fisheries-satellite-vessel-monitoring-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/354-fisheries-satellite-vessel-monitoring-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/354/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2010
+**Version as at:** 1 July 2013
 
 Catherine A Tizard, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry of Fisheries.
+These regulations are administered by the Ministry for Primary Industries.
 
 Pursuant to [sections 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) and [92](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983, Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -196,7 +196,7 @@ The operator and the master of any vessel required by these regulations to carry
 - (d) supplies false or misleading information to the chief executive for the purposes of these regulations; or
 - (e) fails to comply with any other provision of these regulations.
 
-(2) Every person who commits an offence against these regulations is liable on summary conviction to a fine not exceeding $100,000 and, if the offence is a continuing one, to a further fine not exceeding $1,000 for each day during which the offence is continued.
+(2) Every person who commits an offence against these regulations is liable on conviction to a fine not exceeding $100,000 and, if the offence is a continuing one, to a further fine not exceeding $1,000 for each day during which the offence is continued.
 
 <details><summary>Amendment history</summary>
 
@@ -204,6 +204,7 @@ The operator and the master of any vessel required by these regulations to carry
 - Regulation 8(1)(b)(i): amended, on 16 December 2010, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/407-fisheries-satellite-vessel-monitoring-amendment-regulations-2010.md) of the Fisheries (Satellite Vessel Monitoring) Amendment Regulations 2010 (SR 2010/407).
 - Regulation 8(1)(c): amended, on 1 October 2001, by [regulation 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/260-fisheries-satellite-vessel-monitoring-amendment-regulations-2001.md) of the Fisheries (Satellite Vessel Monitoring) Amendment Regulations 2001 (SR 2001/260).
 - Regulation 8(1)(d): amended, on 1 October 2001, by [regulation 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/260-fisheries-satellite-vessel-monitoring-amendment-regulations-2001.md) of the Fisheries (Satellite Vessel Monitoring) Amendment Regulations 2001 (SR 2001/260).
+- Regulation 8(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Regulation 8(2): amended, on 1 October 2001, by [regulation 7(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/260-fisheries-satellite-vessel-monitoring-amendment-regulations-2001.md) of the Fisheries (Satellite Vessel Monitoring) Amendment Regulations 2001 (SR 2001/260).
 - Regulation 8(2): amended, on 1 October 2001, by [regulation 7(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/260-fisheries-satellite-vessel-monitoring-amendment-regulations-2001.md) of the Fisheries (Satellite Vessel Monitoring) Amendment Regulations 2001 (SR 2001/260).
 
@@ -242,7 +243,7 @@ Date of notification in *Gazette*: 29 October 1993.
 
 ### 1 General
 
-This is a reprint of the Fisheries (Satellite Vessel Monitoring) Regulations 1993. The reprint incorporates all the amendments to the regulations as at 16 December 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (Satellite Vessel Monitoring) Regulations 1993. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -282,6 +283,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Fisheries (Satellite Vessel Monitoring) Amendment Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/407-fisheries-satellite-vessel-monitoring-amendment-regulations-2010.md) (SR 2010/407)
 
