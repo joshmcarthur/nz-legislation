@@ -9,9 +9,9 @@ assent: "1972-10-20"
 
 # Aviation Crimes Act 1972
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/137-aviation-crimes-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1972/137-aviation-crimes-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1972/137-aviation-crimes-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/public/1972/137/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/137-aviation-crimes-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1972/137-aviation-crimes-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1972/137-aviation-crimes-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/public/1972/137/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 20 October 1972
 
@@ -66,8 +66,6 @@ An Act to give effect to the provisions of the Hague Convention for the Suppress
 
 **commander**, in relation to an aircraft, means the pilot for the time being in lawful command of the aircraft
 
-**conviction on indictment** has the same meaning as in [section 3](../1961/43-crimes-act-1961.md#DLM328016) of the Crimes Act 1961
-
 **international airport** means any airport designated as an airport of entry and departure for international air traffic where the formalities incident to customs, immigration, public health, animal and plant quarantine, and similar procedures are carried out
 
 **military service** includes naval and air force service; and a certificate by the Minister of Foreign Affairs that any aircraft is or is not used in military service for the purposes of this Act shall be conclusive evidence of the fact certified
@@ -116,6 +114,7 @@ whichever is the latest.
 - Section 2(1)  **aviation security officer**: amended, on 1 September 1990, pursuant to [section 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (1990 No 98).
 - Section 2(1) **baggage**, **cargo**, **carrier**, **contract**, and **passenger**: repealed, on 1 June 2004, by [section 41(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 2(1) **carrier and contract**: inserted, on 1 June 2004, by [section 41(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 2(1) **conviction on indictment**: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 2(1)  **international airport**: inserted, on 1 September 1999, by [section 3](../1999/57-aviation-crimes-amendment-act-1999.md#DLM28264) of the Aviation Crimes Amendment Act 1999 (1999 No 57).
 - Section 2(1) **New Zealand**: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 2(1) **New Zealand**: amended, on 1 October 1977, by [section 33(2)(a)](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442752) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977 (1977 No 28).
@@ -139,13 +138,19 @@ whichever is the latest.
 
 #### 3 Hijacking
 
-Everyone commits the crime of hijacking and is liable on conviction on indictment to imprisonment for life, who, while on board an aircraft in flight, whether in or outside New Zealand, unlawfully, by force or by threat of force or by any form of intimidation, seizes or exercises control, or attempts to seize or exercise control, of that aircraft.
+Everyone commits the crime of hijacking and is liable on conviction to imprisonment for life, who, while on board an aircraft in flight, whether in or outside New Zealand, unlawfully, by force or by threat of force or by any form of intimidation, seizes or exercises control, or attempts to seize or exercise control, of that aircraft.
+
+<details><summary>Amendment history</summary>
+
+- Section 3: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM409173"></a>
 
 #### 4 Crimes in connection with hijacking
 
-(1) Everyone who, while on board an aircraft in flight outside New Zealand, does or omits anything which, if done or omitted by that person in New Zealand, would be a crime, commits that crime if the act or omission occurred in connection with the crime of hijacking.
+(1) Everyone who, while on board an aircraft in flight outside New Zealand, does or omits anything which, if done or omitted by that person in New Zealand, would be an offence punishable by imprisonment for life or by 2 or more years' imprisonment, commits that offence if the act or omission occurred in connection with the crime of hijacking.
 
 (2) Without limiting the generality of subsection (1), an act or omission by any person shall be deemed to occur in connection with the crime of hijacking if it was done or omitted with intent—
 
@@ -153,11 +158,17 @@ Everyone commits the crime of hijacking and is liable on conviction on indictmen
 - (b) to avoid the detection of himself or of any other person in the commission of the crime of hijacking; or
 - (c) to avoid the arrest or facilitate the flight of himself or of any other person upon the commission of the crime of hijacking.
 
+<details><summary>Amendment history</summary>
+
+- Section 4(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM409174"></a>
 
 #### 5 Other crimes relating to aircraft
 
-Everyone commits a crime, and is liable on conviction on indictment to imprisonment for a term not exceeding 14 years, who, whether in or outside New Zealand,—
+Everyone commits a crime, and is liable on conviction to imprisonment for a term not exceeding 14 years, who, whether in or outside New Zealand,—
 
 - (a) on board an aircraft in flight, commits an act of violence which is likely to endanger the safety of the aircraft; or
 - (b) destroys an aircraft in service; or
@@ -168,6 +179,7 @@ Everyone commits a crime, and is liable on conviction on indictment to imprisonm
 
 <details><summary>Amendment history</summary>
 
+- Section 5: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 5(a): amended, on 1 September 1999, by [section 5](../1999/57-aviation-crimes-amendment-act-1999.md#DLM28266) of the Aviation Crimes Amendment Act 1999 (1999 No 57).
 
 </details>
@@ -183,16 +195,19 @@ Everyone commits a crime, and is liable on conviction on indictment to imprisonm
 - (c) destroys or seriously damages an aircraft that is not in service and is located at the international airport; or
 - (d) disrupts the services of the international airport.
 
-(2) Subject to subsection (3), a person who commits a crime against this section is liable on conviction on indictment to imprisonment for a term not exceeding 14 years.
+(2) Subject to subsection (3), a person who commits a crime against this section is liable on conviction to imprisonment for a term not exceeding 14 years.
 
 (3) A person who commits a crime against subsection (1)(a),—
 
-- (a) in circumstances where the conduct concerned is the same as conduct described as murder under [sections 158](../1961/43-crimes-act-1961.md#DLM329300), [160](../1961/43-crimes-act-1961.md#DLM329302), [167](../1961/43-crimes-act-1961.md#DLM329311), and [168](../1961/43-crimes-act-1961.md#DLM329312) of the Crimes Act 1961, must on conviction on indictment be sentenced to imprisonment for life; and
-- (b) in circumstances where the conduct concerned is the same as conduct described as manslaughter under [sections 158](../1961/43-crimes-act-1961.md#DLM329300), [160](../1961/43-crimes-act-1961.md#DLM329302), and [171](../1961/43-crimes-act-1961.md#DLM329319) of the Crimes Act 1961, is liable on conviction on indictment to imprisonment for life.
+- (a) in circumstances where the conduct concerned is the same as conduct described as murder under [sections 158](../1961/43-crimes-act-1961.md#DLM329300), [160](../1961/43-crimes-act-1961.md#DLM329302), [167](../1961/43-crimes-act-1961.md#DLM329311), and [168](../1961/43-crimes-act-1961.md#DLM329312) of the Crimes Act 1961, must on conviction be sentenced to imprisonment for life; and
+- (b) in circumstances where the conduct concerned is the same as conduct described as manslaughter under [sections 158](../1961/43-crimes-act-1961.md#DLM329300), [160](../1961/43-crimes-act-1961.md#DLM329302), and [171](../1961/43-crimes-act-1961.md#DLM329319) of the Crimes Act 1961, is liable on conviction to imprisonment for life.
 
 <details><summary>Amendment history</summary>
 
 - Section 5A: inserted, on 1 September 1999, by [section 6](../1999/57-aviation-crimes-amendment-act-1999.md#DLM28267) of the Aviation Crimes Amendment Act 1999 (1999 No 57).
+- Section 5A(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 5A(3)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 5A(3)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -339,7 +354,7 @@ Nothing in [section 8](../1961/43-crimes-act-1961.md#DLM328038) of the Crimes Ac
 
 #### 11 Taking firearms, explosives, etc, on to aircraft or into sterile area or security enhanced area
 
-(1) Everyone commits a crime, and is liable on conviction on indictment to imprisonment for a term not exceeding 5 years, who, without lawful authority or reasonable excuse, or without the permission of the owner or operator of the aircraft or of a person duly authorised by either of them to give such permission, takes or attempts to take on board any aircraft—
+(1) Everyone commits a crime, and is liable on conviction to imprisonment for a term not exceeding 5 years, who, without lawful authority or reasonable excuse, or without the permission of the owner or operator of the aircraft or of a person duly authorised by either of them to give such permission, takes or attempts to take on board any aircraft—
 
 - (a) any firearm; or
 - (b) any other dangerous or offensive weapon or instrument of any kind whatsoever; or
@@ -347,9 +362,9 @@ Nothing in [section 8](../1961/43-crimes-act-1961.md#DLM328038) of the Crimes Ac
 - (d) any explosive substance or device, or any other injurious substance or device of any kind whatsoever which could be used to endanger the safety of the aircraft or of persons on board the aircraft; or
 - (e) an imitation of an item or substance specified in paragraphs (a) to (d).
 
-(1A) Every person commits an offence and is liable on conviction on indictment to imprisonment for a term not exceeding 5 years, who, without lawful authority or reasonable excuse, takes, or attempts to take, into a sterile area or a security enhanced area an item or substance specified in subsection (1).
+(1A) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 5 years, who, without lawful authority or reasonable excuse, takes, or attempts to take, into a sterile area or a security enhanced area an item or substance specified in subsection (1).
 
-(1B) Every person commits an offence and is liable on conviction on indictment to imprisonment for a term not exceeding 5 years, who—
+(1B) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 5 years, who—
 
 - (a) has the intention of causing bodily injury or of doing any act that would constitute a crime under [section 3](#DLM409172), [4](#DLM409173), [5](#DLM409174), or [5A](#DLM409176); and
 - (b) takes on board an aircraft or into a sterile area or a security enhanced area an item or substance that is capable of—
@@ -363,10 +378,13 @@ Nothing in [section 8](../1961/43-crimes-act-1961.md#DLM328038) of the Crimes Ac
 <details><summary>Amendment history</summary>
 
 - Section 11 heading: amended, on 26 September 2007, by [section 5(1)](../2007/88-aviation-crimes-amendment-act-2007.md#DLM968776) of the Aviation Crimes Amendment Act 2007 (2007 No 88).
+- Section 11(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 11(1)(d): amended, on 26 September 2007, by [section 5(2)](../2007/88-aviation-crimes-amendment-act-2007.md#DLM968776) of the Aviation Crimes Amendment Act 2007 (2007 No 88).
 - Section 11(1)(e): inserted, on 26 September 2007, by [section 5(2)](../2007/88-aviation-crimes-amendment-act-2007.md#DLM968776) of the Aviation Crimes Amendment Act 2007 (2007 No 88).
 - Section 11(1A): inserted, on 26 September 2007, by [section 5(3)](../2007/88-aviation-crimes-amendment-act-2007.md#DLM968776) of the Aviation Crimes Amendment Act 2007 (2007 No 88).
+- Section 11(1A): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 11(1B): inserted, on 26 September 2007, by [section 5(3)](../2007/88-aviation-crimes-amendment-act-2007.md#DLM968776) of the Aviation Crimes Amendment Act 2007 (2007 No 88).
+- Section 11(1B): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 11(3): inserted, on 26 September 2007, by [section 5(4)](../2007/88-aviation-crimes-amendment-act-2007.md#DLM968776) of the Aviation Crimes Amendment Act 2007 (2007 No 88).
 
 </details>
@@ -386,7 +404,7 @@ Nothing in [section 8](../1961/43-crimes-act-1961.md#DLM328038) of the Crimes Ac
 
 (3) A carrier is not liable to any civil proceeding, other than a proceeding in respect of any right that the passenger may have for the recovery of the fare or any part of the fare, by reason of the fact that the carrier has refused to carry—
 
-- (a) a passenger who has declined to allow himself or her self or his or her baggage to be searched:
+- (a) a passenger who has declined to allow himself or herself or his or her baggage to be searched:
 - (b) the baggage of a passenger who has declined to allow himself or herself or his or her baggage to be searched.
 
 (4) With respect to a search made under subsection (1),—
@@ -510,9 +528,15 @@ he may, if he considers it necessary to do so in order to protect the safety of 
 
 (7) If the commander of an aircraft intends to deliver any person in accordance with subsection (5) in New Zealand or, in the case of a New Zealand aircraft, in any other country which is a party to the Tokyo Convention, he shall, before or as soon as practicable after landing, give notification of his intention and of the reasons for his intention to an appropriate authority in that country (being, in New Zealand, a member of the New Zealand Police).
 
-(8) Any commander of an aircraft who without reasonable cause fails to comply with the requirements of subsection (6) or subsection (7) is liable on summary conviction to a fine not exceeding $400.
+(8) Any commander of an aircraft who without reasonable cause fails to comply with the requirements of subsection (6) or subsection (7) is liable on conviction to a fine not exceeding $400.
 
 (9) A person who in good faith imposes reasonable measures, including restraint, on another person in accordance with the provisions of this section is not guilty of an offence and is not liable to any civil proceeding in respect of those measures.
+
+<details><summary>Amendment history</summary>
+
+- Section 15(8): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM409214"></a>
 
@@ -569,88 +593,11 @@ Nothing in this Act shall be construed to limit or affect the operation of any p
 
 </details>
 
-**Search and Surveillance Act 2012**
-
-2012-04-05
-
-see section 2
-
-<a id="DLM4839209"></a>
-
-#### 1 Title
-
-This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
-
-<a id="DLM4839210"></a>
-
-#### 2 Commencement
-
-(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
-
-(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
-
-(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
-
-(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
-
-<details><summary>Amendment history</summary>
-
-- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
-
-</details>
-
-<a id="DLM4839213"></a>
-
-## Part 1 General provisions
-
-<a id="DLM4839214"></a>
-
-#### 5 Purpose
-
-The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
-
-- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
-- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
-- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
-
-<a id="DLM4839215"></a>
-
-## Part 5 Amendments, repeals, and miscellaneous provisions
-
-<a id="DLM4839216"></a>
-
-### Subpart 4 Regulation-making powers, transitional provisions, and review provision
-
-### Transitional provisions
-
-<a id="DLM4839218"></a>
-
-#### 351 Transitional provision relating to provisions brought into force under section 2
-
-(1) Despite any amendment in Part 5 of this Act,—
-
-- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
-
-(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
-
-(3) In this section,—
-
-**authorising Act** means an Act amended by Part 5
-
-**continuing warrant** means a warrant or other authority issued under an authorising Act—
-
-- (a) before the relevant commencement; or
-- (b) on or after that date on an application made before that date
-
-**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
-
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Aviation Crimes Act 1972. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Aviation Crimes Act 1972. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -692,6 +639,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 202](../2012/24-search-and-surveillance-act-2012.md#DLM2136927)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
