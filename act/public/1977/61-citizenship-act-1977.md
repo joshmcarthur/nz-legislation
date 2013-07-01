@@ -9,9 +9,9 @@ assent: "1977-12-01"
 
 # Citizenship Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/61-citizenship-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/61-citizenship-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/61-citizenship-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/61/en/2012-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/61-citizenship-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/61-citizenship-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/61-citizenship-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/61/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 December 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 1 December 1977
 
@@ -47,7 +47,7 @@ An Act to make better provision with respect to the status of New Zealand citize
 
 **employee** has the meaning given to it by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, except that it includes—
 
-- (a) any chief executive; and
+- (a) any chief executive
 - (b) *\[Repealed\]*
 
 **Minister** means the Minister of Internal Affairs
@@ -58,7 +58,7 @@ An Act to make better provision with respect to the status of New Zealand citize
 
 **prescribed** means prescribed by regulations made under this Act or by the Minister
 
-**protected state** means a State or territory that is declared by Her Majesty by Order in Council to be a protected state for the purposes of the British Nationality Act 1948 (UK); and includes the New Hebrides and Canton Island
+**protected State** means a State or territory that is declared by Her Majesty by Order in Council to be a protected State for the purposes of the British Nationality Act 1948 (UK); and includes the New Hebrides and Canton Island
 
 **protectorate** means a State or territory that is declared by Her Majesty by Order in Council to be a protectorate for the purposes of the British Nationality Act 1948 (UK)
 
@@ -141,18 +141,18 @@ provided that, on the discharge for any reason of the adoption order in accordan
 
 <details><summary>Amendment history</summary>
 
-- Section 3(1)(a): substituted, on 21 April 2005, by [section 4(1)](../2005/43-citizenship-amendment-act-2005.md#DLM346740) of the Citizenship Amendment Act 2005 (2005 No 43).
-- Section 3(2): substituted, on 18 November 1992, by [section 3](../1992/104-citizenship-amendment-act-1992.md#DLM280674) of the Citizenship Amendment Act 1992 (1992 No 104).
-- Section 3(2) proviso: amended, on 10 December 2001, by [section 3(2)](../2001/95-citizenship-amendment-act-no-2-2001.md#DLM121273) of the Citizenship Amendment Act (No 2) 2001 (2001 No 95).
+- Section 3(1)(a): replaced, on 21 April 2005, by [section 4(1)](../2005/43-citizenship-amendment-act-2005.md#DLM346740) of the Citizenship Amendment Act 2005 (2005 No 43).
+- Section 3(2): replaced, on 18 November 1992, by [section 3](../1992/104-citizenship-amendment-act-1992.md#DLM280674) of the Citizenship Amendment Act 1992 (1992 No 104).
 - Section 3(2)(aa): inserted, on 10 December 2001, by [section 3(1)](../2001/95-citizenship-amendment-act-no-2-2001.md#DLM121273) of the Citizenship Amendment Act (No 2) 2001 (2001 No 95).
 - Section 3(2)(b)(ii): amended, on 1 January 1999, by [section 29(1)](../1997/109-adoption-intercountry-act-1997.md#DLM423065) of the Adoption (Intercountry) Act 1997 (1997 No 109).
 - Section 3(2)(ba): inserted, on 1 January 1999, by [section 29(1)](../1997/109-adoption-intercountry-act-1997.md#DLM423065) of the Adoption (Intercountry) Act 1997 (1997 No 109).
+- Section 3(2) proviso: amended, on 10 December 2001, by [section 3(2)](../2001/95-citizenship-amendment-act-no-2-2001.md#DLM121273) of the Citizenship Amendment Act (No 2) 2001 (2001 No 95).
 - Section 3(2A): inserted, on 18 November 1992 by [section 3](../1992/104-citizenship-amendment-act-1992.md#DLM280674) of the Citizenship Amendment Act 1992 (1992 No 104).
 - Section 3(2B): inserted, on 21 April 2005, by [section 4(2)](../2005/43-citizenship-amendment-act-2005.md#DLM346740) of the Citizenship Amendment Act 2005 (2005 No 43).
 - Section 3(2B)(a): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 3(2B)(b): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 3(5A): inserted, on 21 April 2005, by [section 4(3)](../2005/43-citizenship-amendment-act-2005.md#DLM346740) of the Citizenship Amendment Act 2005 (2005 No 43).
-- Section 3(6): added, on 1 January 1999, by [section 29(2)](../1997/109-adoption-intercountry-act-1997.md#DLM423065) of the Adoption (Intercountry) Act 1997 (1997 No 109).
+- Section 3(6): inserted, on 1 January 1999, by [section 29(2)](../1997/109-adoption-intercountry-act-1997.md#DLM423065) of the Adoption (Intercountry) Act 1997 (1997 No 109).
 
 </details>
 
@@ -203,7 +203,7 @@ This Act binds the Crown.
 (1) Subject to subsection (2), a person is a New Zealand citizen by birth if—
 
 - (a) the person was born in New Zealand on or after l January 1949 and before 1 January 2006; or
-- (b) the person was born in New Zealand on or after 1 January 2006, and, at the time of the person's birth, at least 1 of the person's parents was—
+- (b) the person was born in New Zealand on or after 1 January 2006, and, at the time of the person's birth, at least one of the person's parents was—
   - (i) a New Zealand citizen; or
   - (ii) entitled in terms of the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) to be in New Zealand indefinitely, or entitled to reside indefinitely in the Cook Islands, Niue, or Tokelau.
 
@@ -217,7 +217,7 @@ This Act binds the Crown.
 - (a) every person born in New Zealand on or after 1 January 1978 is a New Zealand citizen by birth if the person would otherwise be stateless:
 - (b) a person is deemed to be a New Zealand citizen by birth if—
   - (i) the person, having recently been born, has been found abandoned in New Zealand; and
-  - (ii) investigations have failed to establish the identity of at least 1 of the person's parents.
+  - (ii) investigations have failed to establish the identity of at least one of the person's parents.
 
 (4) Notwithstanding [section 7](#DLM443848), a person born outside New Zealand shall be deemed to be a New Zealand citizen otherwise than by descent if that person's father or mother is then—
 
@@ -244,15 +244,15 @@ This Act binds the Crown.
 
 <details><summary>Amendment history</summary>
 
-- Section 6(1): substituted, on 21 April 2005, by [section 5(1)](../2005/43-citizenship-amendment-act-2005.md#DLM346745) of the Citizenship Amendment Act 2005 (2005 No 43).
+- Section 6(1): replaced, on 21 April 2005, by [section 5(1)](../2005/43-citizenship-amendment-act-2005.md#DLM346745) of the Citizenship Amendment Act 2005 (2005 No 43).
 - Section 6(1)(b)(ii): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
-- Section 6(3): substituted, on 21 April 2005, by [section 5(2)](../2005/43-citizenship-amendment-act-2005.md#DLM346745) of the Citizenship Amendment Act 2005 (2005 No 43).
-- Section 6(4): substituted, on 18 November 1992, by [section 4(1)](../1992/104-citizenship-amendment-act-1992.md#DLM280675) of the Citizenship Amendment Act 1992 (1992 No 104).
+- Section 6(3): replaced, on 21 April 2005, by [section 5(2)](../2005/43-citizenship-amendment-act-2005.md#DLM346745) of the Citizenship Amendment Act 2005 (2005 No 43).
+- Section 6(4): replaced, on 18 November 1992, by [section 4(1)](../1992/104-citizenship-amendment-act-1992.md#DLM280675) of the Citizenship Amendment Act 1992 (1992 No 104).
 - Section 6(4)(b)(i): amended, on 1 July 1993, pursuant to [section 2(3)](../1993/48-foreign-affairs-amendment-act-1993.md#DLM302521) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
 - Section 6(4)(b)(iia): inserted, on 10 December 2001, by [section 4](../2001/95-citizenship-amendment-act-no-2-2001.md#DLM121274) of the Citizenship Amendment Act (No 2) 2001 (2001 No 95).
-- Section 6(4)(b)(iii): substituted, on 1 July 2003, by [section 84](../2003/27-new-zealand-trade-and-enterprise-act-2003.md#DLM197801) of the New Zealand Trade and Enterprise Act 2003 (2003 No 27).
-- Sections 6(5): added, on 21 April 2005, by [section 5(3)](../2005/43-citizenship-amendment-act-2005.md#DLM346745) of the Citizenship Amendment Act 2005 (2005 No 43).
-- Sections 6(6): added, on 21 April 2005, by [section 5(3)](../2005/43-citizenship-amendment-act-2005.md#DLM346745) of the Citizenship Amendment Act 2005 (2005 No 43).
+- Section 6(4)(b)(iii): replaced, on 1 July 2003, by [section 84](../2003/27-new-zealand-trade-and-enterprise-act-2003.md#DLM197801) of the New Zealand Trade and Enterprise Act 2003 (2003 No 27).
+- Sections 6(5): inserted, on 21 April 2005, by [section 5(3)](../2005/43-citizenship-amendment-act-2005.md#DLM346745) of the Citizenship Amendment Act 2005 (2005 No 43).
+- Sections 6(6): inserted, on 21 April 2005, by [section 5(3)](../2005/43-citizenship-amendment-act-2005.md#DLM346745) of the Citizenship Amendment Act 2005 (2005 No 43).
 - Section 6(6)(b): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 
 </details>
@@ -276,10 +276,10 @@ This Act binds the Crown.
 
 <details><summary>Amendment history</summary>
 
-- Section 7(1): substituted, on 21 April 2005, by [section 6](../2005/43-citizenship-amendment-act-2005.md#DLM346746) of the Citizenship Amendment Act 2005 (2005 No 43).
-- Section 7(2): substituted, on 10 December 2001, by [section 5](../2001/95-citizenship-amendment-act-no-2-2001.md#DLM121275) of the Citizenship Amendment Act (No 2) 2001 (2001 No 95).
-- Section 7(3): added, on 18 November 1992, by [section 5](../1992/104-citizenship-amendment-act-1992.md#DLM280676) of the Citizenship Amendment Act 1992 (1992 No 104).
-- Section 7(4): added, on 8 April 2000, by [section 3(2)](../2000/9-citizenship-amendment-act-2000.md#DLM54927) of the Citizenship Amendment Act 2000 (2000 No 9).
+- Section 7(1): replaced, on 21 April 2005, by [section 6](../2005/43-citizenship-amendment-act-2005.md#DLM346746) of the Citizenship Amendment Act 2005 (2005 No 43).
+- Section 7(2): replaced, on 10 December 2001, by [section 5](../2001/95-citizenship-amendment-act-no-2-2001.md#DLM121275) of the Citizenship Amendment Act (No 2) 2001 (2001 No 95).
+- Section 7(3): inserted, on 18 November 1992, by [section 5](../1992/104-citizenship-amendment-act-1992.md#DLM280676) of the Citizenship Amendment Act 1992 (1992 No 104).
+- Section 7(4): inserted, on 8 April 2000, by [section 3(2)](../2000/9-citizenship-amendment-act-2000.md#DLM54927) of the Citizenship Amendment Act 2000 (2000 No 9).
 
 </details>
 
@@ -352,12 +352,12 @@ This Act binds the Crown.
 
 <details><summary>Amendment history</summary>
 
-- Section 8: substituted, on 21 April 2005, by [section 7](../2005/43-citizenship-amendment-act-2005.md#DLM346747) of the Citizenship Amendment Act 2005 (2005 No 43).
+- Section 8: replaced, on 21 April 2005, by [section 7](../2005/43-citizenship-amendment-act-2005.md#DLM346747) of the Citizenship Amendment Act 2005 (2005 No 43).
 - Section 8(2)(a): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 -
-- Section 8(2)(b)(ii): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 8(2)(b): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 -
-- Section 8(3)(a): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 8(3)(a): replaced, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 8(3)(b): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 8(7)(a)(ii): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 
@@ -393,7 +393,7 @@ This Act binds the Crown.
 
 <details><summary>Amendment history</summary>
 
-- Section 9: substituted, on 21 April 2005, by [section 7](../2005/43-citizenship-amendment-act-2005.md#DLM346747) of the Citizenship Amendment Act 2005 (2005 No 43).
+- Section 9: replaced, on 21 April 2005, by [section 7](../2005/43-citizenship-amendment-act-2005.md#DLM346747) of the Citizenship Amendment Act 2005 (2005 No 43).
 
 </details>
 
@@ -441,7 +441,7 @@ Notwithstanding that the Minister may have authorised a grant of citizenship und
 
 <details><summary>Amendment history</summary>
 
-- Section 10(2): added, on 10 December 2001, by [section 8](../2001/95-citizenship-amendment-act-no-2-2001.md#DLM121278) of the Citizenship Amendment Act (No 2) 2001 (2001 No 95).
+- Section 10(2): inserted, on 10 December 2001, by [section 8](../2001/95-citizenship-amendment-act-no-2-2001.md#DLM121278) of the Citizenship Amendment Act (No 2) 2001 (2001 No 95).
 
 </details>
 
@@ -455,7 +455,7 @@ Notwithstanding that the Minister may have authorised a grant of citizenship und
 
 <details><summary>Amendment history</summary>
 
-- Section 11: substituted, on 21 April 2005, by [section 8](../2005/43-citizenship-amendment-act-2005.md#DLM346752) of the Citizenship Amendment Act 2005 (2005 No 43).
+- Section 11: replaced, on 21 April 2005, by [section 8](../2005/43-citizenship-amendment-act-2005.md#DLM346752) of the Citizenship Amendment Act 2005 (2005 No 43).
 
 </details>
 
@@ -469,7 +469,7 @@ Notwithstanding that the Minister may have authorised a grant of citizenship und
 
 (3) Where a certificate of New Zealand citizenship is issued to a person who is a New Zealand citizen by descent, he shall cease to have that status as from the specified date.
 
-(4) For the purposes of subsections (2) and (3) the specified date shall be—
+(4) For the purposes of subsections (2) and (3) the **specified date** shall be—
 
 - (a) in the case of a person required under [section 11](#DLM443878) to take an oath of allegiance, the date on which he takes that oath or makes an affirmation to the same effect:
 - (b) in every other case, the date specified in the certificate.
@@ -493,7 +493,7 @@ Notwithstanding that the Minister may have authorised a grant of citizenship und
 
 (4) A person shall not be a New Zealand citizen by virtue of subsection (3) if that person's relevant parent was a New Zealand citizen by descent only, unless—
 
-- (a) that person or his relevant parent was born in a protectorate, protected state, mandated territory, or trust territory, or any place in a foreign country where by treaty, capitulation, grant, usage, sufferance, or other lawful means Her Majesty then had jurisdiction over British subjects; or
+- (a) that person or his relevant parent was born in a protectorate, protected State, mandated territory, or trust territory, or any place in a foreign country where by treaty, capitulation, grant, usage, sufferance, or other lawful means Her Majesty then had jurisdiction over British subjects; or
 - (b) in the case of a person born in a place other than a place mentioned in paragraph (a), his birth or citizenship by descent is registered, in accordance with regulations made under this Act, before that person has attained the age of 16 years; or
 - (c) the relevant parent of that person was, at the time of the person's birth, in Crown service under the New Zealand Government.
 
@@ -537,7 +537,7 @@ in accordance with the provisions of the British Nationality and New Zealand Cit
 <details><summary>Amendment history</summary>
 
 - Section 15(3)(a): amended, on 21 April 2005, by [section 9](../2005/43-citizenship-amendment-act-2005.md#DLM346754) of the Citizenship Amendment Act 2005 (2005 No 43).
-- Section 15(4): added, on 10 December 2001, by [section 9](../2001/95-citizenship-amendment-act-no-2-2001.md#DLM121279) of the Citizenship Amendment Act (No 2) 2001 (2001 No 95).
+- Section 15(4): inserted, on 10 December 2001, by [section 9](../2001/95-citizenship-amendment-act-no-2-2001.md#DLM121279) of the Citizenship Amendment Act (No 2) 2001 (2001 No 95).
 
 </details>
 
@@ -582,7 +582,7 @@ Subject to [section 19](#DLM443897), the Minister may, by order, deprive a perso
 
 - Section 17(1)(c): amended, on 15 September 1982, by [section 10](../1982/11-citizenship-western-samoa-act-1982.md#DLM59033) of the Citizenship (Western Samoa) Act 1982 (1982 No 11).
 - Section 17(2): amended, on 21 April 2005, by [section 11(1)](../2005/43-citizenship-amendment-act-2005.md#DLM346756) of the Citizenship Amendment Act 2005 (2005 No 43).
-- Section 17(3): added, on 21 April 2005, by [section 11(2)](../2005/43-citizenship-amendment-act-2005.md#DLM346756) of the Citizenship Amendment Act 2005 (2005 No 43).
+- Section 17(3): inserted, on 21 April 2005, by [section 11(2)](../2005/43-citizenship-amendment-act-2005.md#DLM346756) of the Citizenship Amendment Act 2005 (2005 No 43).
 
 </details>
 
@@ -628,7 +628,7 @@ A person in respect of whom an order is made under [section 16](#DLM443889) or [
 
 - Section 19(2): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 19(5): repealed, on 15 August 1991, by [section 3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) of the Judicature Amendment Act 1991 (1991 No 60).
-- Section 19(9): added, on 15 August 1991, by [section 3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) of the Judicature Amendment Act 1991 (1991 No 60).
+- Section 19(9): inserted, on 15 August 1991, by [section 3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) of the Judicature Amendment Act 1991 (1991 No 60).
 
 </details>
 
@@ -654,7 +654,7 @@ A person who ceases to be a New Zealand citizen shall not thereby be discharged 
 
 <details><summary>Amendment history</summary>
 
-- Section 21: substituted, on 18 November 1992, by [section 10](../1992/104-citizenship-amendment-act-1992.md#DLM280681) of the Citizenship Amendment Act 1992 (1992 No 104).
+- Section 21: replaced, on 18 November 1992, by [section 10](../1992/104-citizenship-amendment-act-1992.md#DLM280681) of the Citizenship Amendment Act 1992 (1992 No 104).
 
 </details>
 
@@ -691,7 +691,7 @@ A person who ceases to be a New Zealand citizen shall not thereby be discharged 
 
 <details><summary>Amendment history</summary>
 
-- Section 23(2)(c): substituted, on 25 August 2005, by [section 75](../2005/82-overseas-investment-act-2005.md#DLM358540) of the Overseas Investment Act 2005 (2005 No 82).
+- Section 23(2)(c): replaced, on 25 August 2005, by [section 75](../2005/82-overseas-investment-act-2005.md#DLM358540) of the Overseas Investment Act 2005 (2005 No 82).
 
 </details>
 
@@ -800,7 +800,7 @@ Nothing in this Act limits access to information that is recorded under this Act
 
 #### 27 Offences and penalties
 
-(1) Every person commits an offence, and is liable on conviction on indictment to imprisonment for a term not exceeding 5 years or a fine not exceeding $15,000, or both, who—
+(1) Every person commits an offence, and is liable on conviction to imprisonment for a term not exceeding 5 years or a fine not exceeding $15,000, or both, who—
 
 - (a) for the purpose of procuring anything to be done or not to be done under this Act,—
   - (i) makes any statement that he or she knows to be false in a material particular; or
@@ -812,7 +812,7 @@ Nothing in this Act limits access to information that is recorded under this Act
 - (d) knowingly or recklessly lends or parts with a document (as defined in [section 24(1)](#DLM444010)) for unlawful purposes; or
 - (e) knowingly resists, obstructs, or deceives any person who is exercising or attempting to exercise any function or power imposed or conferred under this Act.
 
-(2) Every person commits an offence, and is liable on conviction on indictment to imprisonment for a term not exceeding 10 years or a fine not exceeding $50,000, or both, who, knowingly and without reasonable excuse,—
+(2) Every person commits an offence, and is liable on conviction to imprisonment for a term not exceeding 10 years or a fine not exceeding $50,000, or both, who, knowingly and without reasonable excuse,—
 
 - (a) records, deletes, or alters any entry in a citizenship register or database; or
 - (b) takes a citizenship document (including any blank certificate) from where it is officially kept; or
@@ -820,7 +820,9 @@ Nothing in this Act limits access to information that is recorded under this Act
 
 <details><summary>Amendment history</summary>
 
-- Section 27: substituted, on 21 April 2005, by [section 14](../2005/43-citizenship-amendment-act-2005.md#DLM346761) of the Citizenship Amendment Act 2005 (2005 No 43).
+- Section 27: replaced, on 21 April 2005, by [section 14](../2005/43-citizenship-amendment-act-2005.md#DLM346761) of the Citizenship Amendment Act 2005 (2005 No 43).
+- Section 27(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 27(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -836,8 +838,8 @@ Nothing in this Act limits access to information that is recorded under this Act
 - (d) providing for the giving of any notice required or authorised to be given to any person under this Act:
 - (e) providing for the cancellation and amendment of certificates of naturalisation and certificates of New Zealand citizenship, and for the cancellation of the registration of such certificates, relating to persons deprived of New Zealand citizenship under this Act, and providing for the surrender of such certificates by such persons:
 - (f) providing for the registration, by officers in the service of the New Zealand Government,—
-  - (i) of the births and deaths of persons of any class or description born or dying in any Commonwealth country, or in a protected state, or in any foreign country:
-  - (ii) of citizenship by descent of persons born in any Commonwealth country, or in a protected state, or in any foreign country:
+  - (i) of the births and deaths of persons of any class or description born or dying in any Commonwealth country, or in a protected State, or in any foreign country:
+  - (ii) of citizenship by descent of persons born in any Commonwealth country, or in a protected State, or in any foreign country:
 - (g) enabling the births and deaths, and the citizenship by descent, of New Zealand citizens and British protected persons to be registered in any country in which the New Zealand Government has for the time being no overseas representatives—
   - (i) by persons serving in the diplomatic, consular, or other foreign service of any country that, by arrangement with the New Zealand Government, has undertaken to represent that Government's interests in that country; or
   - (ii) by any person authorised in that behalf by the Governor-General:
@@ -864,14 +866,14 @@ Nothing in this Act limits access to information that is recorded under this Act
 
 <details><summary>Amendment history</summary>
 
-- Section 28(1)(f): substituted, on 18 November 1992, by [section 12(1)](../1992/104-citizenship-amendment-act-1992.md#DLM280683) of the Citizenship Amendment Act 1992 (1992 No 104).
-- Section 28(1)(g): substituted, on 18 November 1992, by [section 12(1)](../1992/104-citizenship-amendment-act-1992.md#DLM280683) of the Citizenship Amendment Act 1992 (1992 No 104).
-- Section 28(1)(h): substituted, on 1 April 1987, by [section 25(1)](../1987/8-official-information-amendment-act-1987.md#DLM101353) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 28(1)(f): replaced, on 18 November 1992, by [section 12(1)](../1992/104-citizenship-amendment-act-1992.md#DLM280683) of the Citizenship Amendment Act 1992 (1992 No 104).
+- Section 28(1)(g): replaced, on 18 November 1992, by [section 12(1)](../1992/104-citizenship-amendment-act-1992.md#DLM280683) of the Citizenship Amendment Act 1992 (1992 No 104).
+- Section 28(1)(h): replaced, on 1 April 1987, by [section 25(1)](../1987/8-official-information-amendment-act-1987.md#DLM101353) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 28(1)(i): amended, on 18 November 1992, by [section 12(2)](../1992/104-citizenship-amendment-act-1992.md#DLM280683) of the Citizenship Amendment Act 1992 (1992 No 104).
 - Section 28(1)(i)(viia): inserted, on 18 November 1992, by [section 12(3)](../1992/104-citizenship-amendment-act-1992.md#DLM280683) of the Citizenship Amendment Act 1992 (1992 No 104).
 - Section 28(1)(i)(viib): inserted, on 18 November 1992, by [section 12(3)](../1992/104-citizenship-amendment-act-1992.md#DLM280683) of the Citizenship Amendment Act 1992 (1992 No 104).
 - Section 28(1)(j): repealed, on 1 September 1995, by [section 96](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995 (1995 No 16).
-- Section 28(2): added, on 18 November 1992, by [section 12(4)](../1992/104-citizenship-amendment-act-1992.md#DLM280683) of the Citizenship Amendment Act 1992 (1992 No 104).
+- Section 28(2): inserted, on 18 November 1992, by [section 12(4)](../1992/104-citizenship-amendment-act-1992.md#DLM280683) of the Citizenship Amendment Act 1992 (1992 No 104).
 
 </details>
 
@@ -907,7 +909,7 @@ The provisions of this Act shall extend to the Cook Islands as part of the law o
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1: substituted, on 14 December 1979, by section 2 of the Citizenship Amendment Act 1979 (1979 No 80).
+- Schedule 1: replaced, on 14 December 1979, by section 2 of the Citizenship Amendment Act 1979 (1979 No 80).
 
 </details>
 
@@ -1011,7 +1013,7 @@ So help me God.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4: added, on 27 September 2001, by [section 4](../2001/58-citizenship-amendment-act-2001.md#DLM110991) of the Citizenship Amendment Act 2001 (2001 No 58).
+- Schedule 4: inserted, on 27 September 2001, by [section 4](../2001/58-citizenship-amendment-act-2001.md#DLM110991) of the Citizenship Amendment Act 2001 (2001 No 58).
 
 </details>
 
@@ -1028,37 +1030,11 @@ So help me God.
 
 - Schedule 4: amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Schedule 4: amended, on 21 April 2005, by [section 15](../2005/43-citizenship-amendment-act-2005.md#DLM346763) of the Citizenship Amendment Act 2005 (2005 No 43).
+- Schedule 4: amended (with effect on 1 October 2001), on 2 August 2003, pursuant to [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 - Schedule 4: amended, on 19 December 2002, by [section 3(1)](../2002/62-citizenship-amendment-act-2002.md#DLM167883) of the Citizenship Amendment Act 2002 (2002 No 62).
 - Schedule 4: amended, on 19 December 2002, by [section 3(2)](../2002/62-citizenship-amendment-act-2002.md#DLM167883) of the Citizenship Amendment Act 2002 (2002 No 62).
-- Schedule 4: amended, on 1 October 2001, pursuant to [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 
 </details>
-
-**Citizenship Amendment Act (No 2) 2001**
-
-2001-12-09
-
-see section 2
-
-#### 1 Title
-
-(1) This Act is the Citizenship Amendment Act (No 2) 2001.
-
-(2) In this Act, the Citizenship Act 1977 is called “the principal Act”.
-
-<a id="DLM4173109"></a>
-
-#### 2 Commencement
-
-This Act comes into force on the day after the date on which it receives the Royal assent.
-
-## Part 2 Reinstatement of lapsed citizenship
-
-<a id="DLM121281"></a>
-
-#### 10 Reinstatement of lapsed citizenship by descent
-
-The citizenship of any New Zealand citizen by descent that has lapsed under section 7(2) of the principal Act before the commencement of this Act is reinstated with effect from the time it lapsed.
 
 **Citizenship Amendment Act 2005**
 
@@ -1110,8 +1086,8 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 <details><summary>Amendment history</summary>
 
-- Section 17(2)(d)(i): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
-- Section 17(3)(b): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 17(2)(d)(i): replaced, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 17(3)(b): replaced, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 
 </details>
 
@@ -1119,7 +1095,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 ### 1 General
 
-This is a reprint of the Citizenship Act 1977. The reprint incorporates all the amendments to the Act as at 19 December 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Citizenship Act 1977. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1161,6 +1137,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Identity Information Confirmation Act 2012 (2012 No 124): [section 22](../2012/124-identity-information-confirmation-act-2012.md#DLM3136868)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
