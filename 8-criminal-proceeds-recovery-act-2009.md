@@ -9,9 +9,9 @@ assent: "2009-04-21"
 
 # Criminal Proceeds (Recovery) Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/8/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/8/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 21 April 2009
 
@@ -186,8 +186,8 @@ This Act comes into force on 1 December 2009.
 - (a) means, in relation to an application for a restraining order relating to an instrument of crime or to any matter relating to an instrument forfeiture order, the person who is for the time being in charge of the file or files that relate to the criminal proceeding for the qualifying instrument forfeiture offence to which the restraining order or instrument forfeiture order relates; and
 - (b) includes—
   - (i) any other employee of the person or agency by whom the prosecutor is employed who has responsibilities for any matter directly connected with the proceedings; and
-  - (ii) any counsel representing the person who laid the information in the proceedings; and
-  - (iii) in the case of a private prosecution, the person who laid the information and any counsel representing that person
+  - (ii) any counsel representing the person who commenced the proceedings; and
+  - (iii) in the case of a private prosecution, the person who commenced the proceedings and any counsel representing that person
 
 **qualifying instrument forfeiture offence**—
 
@@ -232,6 +232,8 @@ This Act comes into force on 1 December 2009.
 
 - Section 5(1) **financial institution**: substituted, on 17 October 2009, by [section 161(2)](35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
 - Section 5(1) **lawyer**: replaced, on 25 February 2012, by [section 4](../2012/9-criminal-proceeds-recovery-amendment-act-2012.md#DLM4014307) of the Criminal Proceeds (Recovery) Amendment Act 2012 (2012 No 9).
+- Section 5(1) **prosecutor** paragraph (b)(ii): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 5(1) **prosecutor** paragraph (b)(iii): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -300,9 +302,15 @@ This Act applies in respect of—
 - (i) registering a foreign forfeiture order in New Zealand:
 - (j) an order for relief from a foreign restraining order or foreign forfeiture order registered in New Zealand.
 
-(2) Proceedings relating to instrument forfeiture orders are proceedings under the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341) and, in relation to an appeal from an instrument forfeiture order, the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) or the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381), as the case requires.
+(2) Proceedings relating to instrument forfeiture orders are proceedings under the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341) and, in relation to an appeal from an instrument forfeiture order, [subpart 4](../2011/81-criminal-procedure-act-2011.md#DLM3360417) of Part 6 of the Criminal Procedure Act 2011.
 
 Criminal Assets Recovery Act 1990 s 5 (NSW)
+
+<details><summary>Amendment history</summary>
+
+- Section 10(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1451117"></a>
 
@@ -398,10 +406,16 @@ An application for a restraining order must be made to,—
 
 - (a) in the case of an application made under [section 24](#DLM1451137) or [25](#DLM1451139), the High Court; and
 - (b) in the case of an application made under [section 26](#DLM1451141),—
-  - (i) the High Court; or
-  - (ii) if the charge of the offence with which the instrument of crime is associated has been or is to be tried in a District Court, the District Court.
+  - (i) the High Court, if the offence with which the instrument of crime is associated is for a category 4 offence, or if an order has been made under [section 68](../2011/81-criminal-procedure-act-2011.md#DLM3360130) or [70](../2011/81-criminal-procedure-act-2011.md#DLM3360133) of the Criminal Procedure Act 2011 transferring the proceedings in relation to the offence to the High Court:
+  - (ii) the District Court, if subparagraph (i) does not apply.
 
 1991 No 120 [s 39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 20(b): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Applications for restraining order made on and without notice
 
@@ -1299,8 +1313,8 @@ If, on any application for relief made under [section 142J](../2002/9-sentencing
 
 (2) For the purposes of subsection (1),—
 
-- (a) the provisions of [sections 115](../1957/87-summary-proceedings-act-1957.md#DLM312674) and [116 to 144B](../1957/87-summary-proceedings-act-1957.md#DLM312699) of the Summary Proceedings Act 1957 apply as if every reference to a defendant were a reference to a person referred to in subsection (1):
-- (b) the provisions of [sections 383](../1961/43-crimes-act-1961.md#DLM331956), [383A](../1961/43-crimes-act-1961.md#DLM331965), and [385 to 399](../1961/43-crimes-act-1961.md#DLM331971) of the Crimes Act 1961 apply as if every reference to a person convicted on indictment were a reference to a person referred to in subsection (1):
+- (a) [subpart 6](../2011/81-criminal-procedure-act-2011.md#DLM3360449) of Part 6 of the Criminal Procedure Act 2011 applies as far as applicable with the necessary modifications:
+- (b) *\[Repealed\]*
 - (c) the court with jurisdiction to consider the appeal must determine—
   - (i) in the case where an application for relief was made and determined under [sections 142J to 142M](../2002/9-sentencing-act-2002.md#DLM136872) of the Sentencing Act 2002, whether the decision of the court was correct:
   - (ii) in the case where no application for relief was made before sentence was imposed, whether—
@@ -1309,6 +1323,13 @@ If, on any application for relief made under [section 142J](../2002/9-sentencing
 - (d) any notice or other document required to be given to either the prosecutor or the offender (whether under any provisions referred to in paragraph (a) or otherwise) must be given to both those persons.
 
 (3) Any appeal by an offender against sentence does not affect the right of any other person who claims to have an interest in the property that is the subject of the appeal to bring an appeal under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 78(2)(a): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 78(2)(b): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1451222"></a>
 
@@ -1767,15 +1788,17 @@ In this subpart, unless the context otherwise requires,—
 - (a) by a member of the police:
 - (b) before, on, or after the making of a restraining order.
 
-(4) A warrant may be issued under subsection (1) whether or not an information has been laid in respect of the relevant qualifying instrument forfeiture offence.
+(4) A warrant may be issued under subsection (1) whether or not a charging document has been filed in respect of the relevant qualifying instrument forfeiture offence.
 
-(5) However, if an information has not been laid in respect of that offence at the time when the application for the warrant is made, the Judge must not issue a warrant unless the Judge is satisfied that an information will be laid in respect of the offence within 48 hours of the issue of the warrant.
+(5) However, if a charging document has not been filed in respect of that offence at the time when the application for the warrant is made, the Judge must not issue a warrant unless the Judge is satisfied that a charging document will be filed in respect of the offence within 48 hours of the issue of the warrant.
 
 1991 No 120 [s 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 101(1): amended, on 1 October 2012, by [section 215(1)](../2012/24-search-and-surveillance-act-2012.md#DLM4355909) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 101(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 101(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2587,12 +2610,18 @@ A person who claims an interest in property sought to be forfeited under a forei
 
 (1) Every person commits an offence who, knowing that a restraining order has been made or that a foreign restraining order has been registered in New Zealand in respect of property, disposes or otherwise deals with that property in contravention of the order.
 
-(2) Every person who commits an offence against this section is liable on conviction on indictment,—
+(2) Every person who commits an offence against this section is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 5 years or a fine not exceeding $20,000 or both:
 - (b) in the case of a body corporate, to a fine not exceeding $60,000.
 
 1991 No 120 [s 58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 150(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1451362"></a>
 
@@ -2600,12 +2629,18 @@ A person who claims an interest in property sought to be forfeited under a forei
 
 (1) Every person commits an offence who, knowing that an assets forfeiture order or profit forfeiture order or instrument forfeiture order is in force or a foreign forfeiture order is registered in New Zealand in relation to property to which title is passed by registration on a register maintained under any New Zealand enactment, disposes of or otherwise deals with the property before the Crown’s interest in the property has been registered in the manner required by law.
 
-(2) Every person who commits an offence against this section is liable on conviction on indictment,—
+(2) Every person who commits an offence against this section is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 5 years or a fine not exceeding $20,000, or both:
 - (b) in the case of a body corporate, to a fine not exceeding $60,000.
 
 1991 No 120 [s 84](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 151(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1451363"></a>
 
@@ -2618,12 +2653,18 @@ A person who claims an interest in property sought to be forfeited under a forei
 
 (2) Every person commits an offence who fails, without reasonable excuse, to comply with a search warrant issued under this Act that relates to his or her premises.
 
-(3) Every person who commits an offence against subsection (1) or (2) is liable on indictment—
+(3) Every person who commits an offence against subsection (1) or (2) is liable on conviction—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 1 year or a fine not exceeding $15,000, or both:
 - (b) in the case of a body corporate, to a fine not exceeding $40,000.
 
 1991 No 120 [s 76](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 152(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1451364"></a>
 
@@ -2661,21 +2702,33 @@ A person who claims an interest in property sought to be forfeited under a forei
 
 #### 154 Offence to disclose existence or operation of search order
 
-Every person who knowingly contravenes any of subsections (1) to (4) of [section 153](#DLM1451364) commits an offence and is liable on indictment—
+Every person who knowingly contravenes any of subsections (1) to (4) of [section 153](#DLM1451364) commits an offence and is liable on conviction—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 1 year or a fine not exceeding $15,000, or both:
 - (b) in the case of a body corporate, to a fine not exceeding $40,000.
 
 1991 No 120 [s 81](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 154: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM1451367"></a>
 
 #### 155 Offence of obstruction
 
-Every person who, without reasonable excuse, intentionally obstructs any person exercising a power or carrying out a duty under this Act commits an offence and is liable on indictment—
+Every person who, without reasonable excuse, intentionally obstructs any person exercising a power or carrying out a duty under this Act commits an offence and is liable on conviction—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 1 year or a fine not exceeding $15,000 or both:
 - (b) in the case of a body corporate, to a fine not exceeding $40,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 155: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Compliance not actionable
 
@@ -3522,88 +3575,11 @@ Rule 19.2(r) of [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob
 
 [Section 81](../2002/34-terrorism-suppression-act-2002.md#DLM153379) is repealed.
 
-**Search and Surveillance Act 2012**
-
-2012-04-05
-
-see section 2
-
-<a id="DLM4840356"></a>
-
-#### 1 Title
-
-This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
-
-<a id="DLM4840357"></a>
-
-#### 2 Commencement
-
-(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
-
-(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
-
-(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
-
-(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
-
-<details><summary>Amendment history</summary>
-
-- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
-
-</details>
-
-<a id="DLM4840360"></a>
-
-## Part 1 General provisions
-
-<a id="DLM4840361"></a>
-
-#### 5 Purpose
-
-The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
-
-- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
-- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
-- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
-
-<a id="DLM4840362"></a>
-
-## Part 5 Amendments, repeals, and miscellaneous provisions
-
-<a id="DLM4840363"></a>
-
-### Subpart 4 Regulation-making powers, transitional provisions, and review provision
-
-### Transitional provisions
-
-<a id="DLM4840365"></a>
-
-#### 351 Transitional provision relating to provisions brought into force under section 2
-
-(1) Despite any amendment in Part 5 of this Act,—
-
-- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
-
-(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
-
-(3) In this section,—
-
-**authorising Act** means an Act amended by Part 5
-
-**continuing warrant** means a warrant or other authority issued under an authorising Act—
-
-- (a) before the relevant commencement; or
-- (b) on or after that date on an application made before that date
-
-**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
-
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Criminal Proceeds (Recovery) Act 2009. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Criminal Proceeds (Recovery) Act 2009. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3647,6 +3623,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 Search and Surveillance Act 2012 (2012 No 24): [sections 214–219](../2012/24-search-and-surveillance-act-2012.md#DLM4355908)
 
 [Criminal Proceeds (Recovery) Amendment Act 2012](../2012/9-criminal-proceeds-recovery-amendment-act-2012.md#DLM4014300) (2012 No 9)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Criminal Proceeds (Recovery) Amendment Act 2011](../2011/35-criminal-proceeds-recovery-amendment-act-2011.md#DLM3555904) (2011 No 35)
 
