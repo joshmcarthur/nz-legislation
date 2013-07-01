@@ -9,9 +9,9 @@ assent: "2003-11-25"
 
 # Children's Commissioner Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/121-childrens-commissioner-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/121-childrens-commissioner-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/121/en/2007-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/121-childrens-commissioner-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/121-childrens-commissioner-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/121/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2007
+**Version as at:** 1 July 2013
 
 **Assent:** 25 November 2003
 
@@ -352,10 +352,16 @@ In conducting an investigation, the Commissioner must have regard to the questio
 
 (2) Subsection (1) does not require a person to provide any information or produce any document that would be privileged in a court of law.
 
-(3) Every person commits an offence, and is liable on summary conviction to a fine not exceeding $2,000, who, when required to comply with a notice given under [section 20](#DLM230483),—
+(3) Every person commits an offence, and is liable on conviction to a fine not exceeding $2,000, who, when required to comply with a notice given under [section 20](#DLM230483),—
 
 - (a) refuses or fails without reasonable excuse to comply with the notice; or
 - (b) knowingly or recklessly provides information that is false or misleading in any material particular.
+
+<details><summary>Amendment history</summary>
+
+- Section 21(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM230485"></a>
 
@@ -1476,7 +1482,7 @@ IN WITNESS THEREOF the undersigned plenipotentiaries, being duly authorised ther
 
 ### 1 General
 
-This is a reprint of the Children's Commissioner Act 2003. The reprint incorporates all the amendments to the Act as at 29 November 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Children's Commissioner Act 2003. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -1517,6 +1523,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-Independent Police Conduct DunedinAuthority Amendment Act 2007 (2007 No 38): [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974)
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
+
+Independent Police Conduct Authority Amendment Act 2007 (2007 No 38): [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974)
 
 Crown Entities Act 2004 (2004 No 115): [section 200](../2004/115-crown-entities-act-2004.md#DLM331111)
