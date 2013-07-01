@@ -9,9 +9,9 @@ assent: "1974-06-28"
 
 # Commonwealth Games Symbol Protection Act 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/23-commonwealth-games-symbol-protection-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/23-commonwealth-games-symbol-protection-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/23-commonwealth-games-symbol-protection-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/23/en/1974-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/23-commonwealth-games-symbol-protection-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/23-commonwealth-games-symbol-protection-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/23-commonwealth-games-symbol-protection-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/23/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 June 1974
+**Version as at:** 1 July 2013
 
 **Assent:** 28 June 1974
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Department of Internal Affairs.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 An Act to control the use of the official symbol of the Xth British Commonwealth Games
 
@@ -58,9 +58,15 @@ In this Act, unless the context otherwise requires,—
 - (a) to the use of the symbol by The Shipping Corporation of New Zealand Limited for any purpose for which the Corporation was entitled to use it immediately before the commencement of this Act:
 - (b) to the use by any person for any purpose of any article incorporating in its design or imprinted with the symbol, if that article was lawfully manufactured in or imported into New Zealand before the commencement of this Act.
 
-(4) Every person who acts in contravention of subsection (1) commits an offence and shall be liable on summary conviction to a fine not exceeding $200.
+(4) Every person who acts in contravention of subsection (1) commits an offence and shall be liable on conviction to a fine not exceeding $200.
 
 (5) In any prosecution for an offence against this section it shall be for the defendant to prove that he acted with the consent of the Minister, or that the act complained of was not an offence by virtue of subsection (3).
+
+<details><summary>Amendment history</summary>
+
+- Section 3(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM412748"></a>
 
@@ -87,13 +93,13 @@ that person shall, for the purposes of subsection (1) of [section 3](#DLM412747)
 
 [s 2](#DLM412740)
 
-![Image](23-commonwealth-games-symbol-protection-act-1974/act_nzl_pub.1974_023_end_sch_gph.13_v1.jpg)
+![Official symbol of the Xth British Commonwealth Games](23-commonwealth-games-symbol-protection-act-1974/act_nzl_pub.1974_023_end_sch_gph.13_v1.jpg)
 
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Commonwealth Games Symbol Protection Act 1974. The reprint incorporates all the amendments to the Act as at 29 June 1974, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Commonwealth Games Symbol Protection Act 1974. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -133,3 +139,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
