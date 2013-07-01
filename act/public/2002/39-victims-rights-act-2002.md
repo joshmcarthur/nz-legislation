@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Victims' Rights Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/39-victims-rights-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/39-victims-rights-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/39-victims-rights-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/39/en/2012-03-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/39-victims-rights-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/39-victims-rights-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/39-victims-rights-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/39/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 March 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 17 October 2002
 
@@ -257,15 +257,22 @@ A victim or member of a victim's family who has welfare, health, counselling, me
 
 - (a) the first appearance in court, in connection with the offence, of the person accused of the offence:
 - (b) any preliminary hearing relating to the offence:
-- (c) any defended hearing, or trial, relating to the offence:
+- (c) any trial relating to the offence:
 - (d) any hearings set down for sentencing for the offence:
 - (e) any hearings of appeals (if any) against conviction of the offence, or against the sentence imposed, or to be imposed, for the offence, or both.
 
 (3) Nothing in this section prevents information of a kind that, under this section, must be given to a victim of an offence, from also being given to any other person (for example, to a person who was disadvantaged by the offence).
 
-(4) In this section, **investigating authorities** means persons or bodies investigating the offence in the performance or exercise of their official functions, powers, or duties; but does not include a person exercising or performing functions, powers, or duties of a probation officer under the [Criminal Justice Act 1985](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) or any other enactment.
+(4) In this section, **investigating authorities** means persons or bodies investigating the offence in the performance or exercise of their official functions, powers, or duties; but does not include a person exercising or performing functions, powers, or duties of a probation officer under any enactment.
 
 1987 No 173 s 6
+
+<details><summary>Amendment history</summary>
+
+- Section 12(2)(c): amended, on 1 July 2013, by [section 8](../2011/95-victims-rights-amendment-act-2011.md#DLM4059513) of the Victims' Rights Amendment Act 2011 (2011 No 95).
+- Section 12(4): amended, on 1 July 2013, by [section 8](../2011/95-victims-rights-amendment-act-2011.md#DLM4059513) of the Victims' Rights Amendment Act 2011 (2011 No 95).
+
+</details>
 
 <a id="DLM157868"></a>
 
@@ -527,7 +534,7 @@ A judicial officer must not take into account in sentencing the offender a part 
 
 <details><summary>Amendment history</summary>
 
-- Section 28(1): amended, on 5 March 2012 (applying in relation to a proceeding for an offence that was committed before that date in accordance with the provisions of sections 397 and 399–401 of the Criminal Procedure Act 2011), by [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 28(1): amended, on 5 March 2012 (applying in relation to a proceeding for an offence that was commenced before that date), by [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -701,7 +708,7 @@ If a person accused of the offence or, as the case requires, the offender, appli
 (3) In this section, **prison detention**—
 
 - (a) means detention in a prison (or in a Police station or other place of confinement in accordance with [section 35](../2004/50-corrections-act-2004.md#DLM295441) of the Corrections Act 2004); and
-- (b) includes, if a child or young person is serving a sentence of imprisonment, detention of the child or young person under that sentence in a residence of the kind referred to in [section 142A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985; but
+- (b) includes, if a child or young person is serving a sentence of imprisonment, detention of the child or young person under that sentence in a residence of the kind referred to in [section 34A(1)](../2004/50-corrections-act-2004.md#DLM5340700) of the Corrections Act 2004; but
 - (c) does not include detention of a child or young person in Police custody, or in the custody of the chief executive, an Iwi Social Service, or a Cultural Social Service, and pending hearing, under [section 238(1)(d) or (e)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152948) of the Children, Young Persons, and Their Families Act 1989; and
 - (d) does not include detention of a kind referred to in [section 37(1)(a) or (b)](#DLM158522) of this Act.
 
@@ -713,6 +720,7 @@ If a person accused of the offence or, as the case requires, the offender, appli
 - Section 35(1)(a)(i): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 35(1)(a)(ii): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 35(3)(a): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 35(3)(b): amended, on 1 July 2013, by [section 8](../2011/95-victims-rights-amendment-act-2011.md#DLM4059513) of the Victims' Rights Amendment Act 2011 (2011 No 95).
 
 </details>
 
@@ -1112,7 +1120,7 @@ A victim impact statement may be submitted under section 21A of the principal Ac
 
 ### 1 General
 
-This is a reprint of the Victims' Rights Act 2002. The reprint incorporates all the amendments to the Act as at 5 March 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Victims' Rights Act 2002. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
