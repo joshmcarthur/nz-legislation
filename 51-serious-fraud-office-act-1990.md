@@ -9,9 +9,9 @@ assent: "1990-07-03"
 
 # Serious Fraud Office Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/51-serious-fraud-office-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/51-serious-fraud-office-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/51-serious-fraud-office-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/51/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/51-serious-fraud-office-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/51-serious-fraud-office-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/51-serious-fraud-office-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/51/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 July 2013
 
 **Assent:** 3 July 1990
 
@@ -472,7 +472,7 @@ Nothing in [section 5](#DLM211429) or [section 6](#DLM211430) or [section 9](#DL
 
 - (a) any person in his or her capacity as an officer of the Inland Revenue Department; or
 - (b) any person in his or her capacity as a constable or the Police Department; or
-- (c) any person in his or her capacity as a member of the Statistics New Zealand,—
+- (c) any person in his or her capacity as a member of Statistics New Zealand,—
 
 to comply with any requirement imposed pursuant to any of those sections.
 
@@ -620,9 +620,15 @@ and, except as provided in subsection (2), shall not disclose any such informati
 
 (3) This section is subject to [section 37](#DLM211473) and [section 39](#DLM211478).
 
-(4) Every member of the Serious Fraud Office commits an offence, and is liable on summary conviction to a fine not exceeding $5,000, who knowingly contravenes this section.
+(4) Every member of the Serious Fraud Office commits an offence, and is liable on conviction to a fine not exceeding $5,000, who knowingly contravenes this section.
 
 SR 1985/259 r 33; 1988 No 2 [s 32](../1988/2-police-complaints-authority-act-1988.md#DLM126508); 1989 No 11 [s 23](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144925)
+
+<details><summary>Amendment history</summary>
+
+- Section 36(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM211473"></a>
 
@@ -644,12 +650,13 @@ SR 1985/259 r 33; 1988 No 2 [s 32](../1988/2-police-complaints-authority-act-198
   - (iii) to any person commencing or conducting any proceedings relating to any suspected inland revenue offence; or
   - (iv) to any court hearing any proceedings relating to any suspected inland revenue offence.
 
-(4) Every member of the Serious Fraud Office commits an offence, and is liable on summary conviction to imprisonment for a term not exceeding 6 months or to a fine not exceeding $15,000, who knowingly contravenes this section.
+(4) Every member of the Serious Fraud Office commits an offence, and is liable on conviction to imprisonment for a term not exceeding 6 months or to a fine not exceeding $15,000, who knowingly contravenes this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 37(2)(a): amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 37(3): amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 37(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -684,11 +691,12 @@ SR 1985/259 r 33; 1988 No 2 [s 32](../1988/2-police-complaints-authority-act-198
   - (iii) to any person commencing or conducting any proceedings relating to any suspected offence involving serious or complex fraud:
   - (iv) to any court hearing any proceedings relating to any suspected offence involving serious or complex fraud.
 
-(3) Every member of the Serious Fraud Office commits an offence, and is liable on summary conviction to a fine not exceeding $5,000, who knowingly contravenes this section.
+(3) Every member of the Serious Fraud Office commits an offence, and is liable on conviction to a fine not exceeding $5,000, who knowingly contravenes this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 39(1): amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 39(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -701,7 +709,13 @@ SR 1985/259 r 33; 1988 No 2 [s 32](../1988/2-police-complaints-authority-act-198
 - (a) that the recipient is, in accordance with [section 41](#DLM211481), under an obligation to observe the strictest secrecy in relation to the information; and
 - (b) that, if the recipient discloses the information pursuant to [section 41](#DLM211481), the recipient will be bound by the obligation that is imposed by paragraph (a).
 
-(2) Every person commits an offence, and is liable on summary conviction to a fine not exceeding $1,000, who knowingly contravenes this section.
+(2) Every person commits an offence, and is liable on conviction to a fine not exceeding $1,000, who knowingly contravenes this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 40(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM211481"></a>
 
@@ -719,14 +733,16 @@ SR 1985/259 r 33; 1988 No 2 [s 32](../1988/2-police-complaints-authority-act-198
   - (i) authorised by the person who disclosed the information to the Serious Fraud Office; or
   - (ii) necessary for the purposes of commencing or conducting any proceedings relating to any suspected offence involving serious or complex fraud.
 
-(2) Every person commits an offence, and is liable on summary conviction to a fine not exceeding $5,000, who knowingly contravenes subsection (1)(a) or subsection (1)(c).
+(2) Every person commits an offence, and is liable on conviction to a fine not exceeding $5,000, who knowingly contravenes subsection (1)(a) or subsection (1)(c).
 
-(3) Every person commits an offence, and is liable on summary conviction to imprisonment for a term not exceeding 6 months or to a fine not exceeding $15,000, who knowingly contravenes subsection (1)(b).
+(3) Every person commits an offence, and is liable on conviction to imprisonment for a term not exceeding 6 months or to a fine not exceeding $15,000, who knowingly contravenes subsection (1)(b).
 
 <details><summary>Amendment history</summary>
 
 - Section 41(1)(b): amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 41(1)(c): amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 41(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 41(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -768,7 +784,7 @@ Every person who ceases to be a member of the Serious Fraud Office—
 
 #### 45 Offence to obstruct investigation, etc
 
-Every person commits an offence, and is liable on conviction on indictment,—
+Every person commits an offence, and is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or to a fine not exceeding $15,000:
 - (b) in the case of a corporation, to a fine not exceeding $40,000,—
@@ -790,11 +806,17 @@ who,—
 
 1989 No 11 [ss 20](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144921), [70](../1989/11-corporations-investigation-and-management-act-1989.md#DLM145329)
 
+<details><summary>Amendment history</summary>
+
+- Section 45: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM211488"></a>
 
 #### 46 Offence to destroy, alter, or conceal records, etc
 
-(1) Every person commits an offence, and is liable on conviction on indictment to imprisonment for a term not exceeding 2 years or to a fine not exceeding $50,000, who, with intent to defeat any investigation being carried out or likely to be carried out by the Serious Fraud Office, or with intent to prevent the Serious Fraud Office exercising any power under this Act,—
+(1) Every person commits an offence, and is liable on conviction to imprisonment for a term not exceeding 2 years or to a fine not exceeding $50,000, who, with intent to defeat any investigation being carried out or likely to be carried out by the Serious Fraud Office, or with intent to prevent the Serious Fraud Office exercising any power under this Act,—
 
 - (a) destroys, alters, or conceals any book, document, or record; or
 - (b) sends any book, document, or record out of New Zealand.
@@ -808,11 +830,23 @@ the onus of proving that in so doing that person had not acted in contravention 
 
 1989 No 11 [s 68](../1989/11-corporations-investigation-and-management-act-1989.md#DLM145326)
 
+<details><summary>Amendment history</summary>
+
+- Section 46(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM211489"></a>
 
 #### 47 Offence to resist search
 
-Every person commits an offence, and is liable on summary conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $5,000, who intentionally resists, obstructs, or delays any person executing, or assisting in the execution of, any warrant issued under this Act.
+Every person commits an offence, and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $5,000, who intentionally resists, obstructs, or delays any person executing, or assisting in the execution of, any warrant issued under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 47: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Miscellaneous provisions
 
@@ -934,7 +968,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 ### 1 General
 
-This is a reprint of the Serious Fraud Office Act 1990. The reprint incorporates all the amendments to the Act as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Serious Fraud Office Act 1990. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -974,6 +1008,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
 
