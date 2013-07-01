@@ -9,9 +9,9 @@ assent: "2011-10-17"
 
 # Victims' Rights Amendment Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/95-victims-rights-amendment-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/95-victims-rights-amendment-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/95-victims-rights-amendment-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/95/en/2012-03-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/95-victims-rights-amendment-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/95-victims-rights-amendment-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/95-victims-rights-amendment-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/95/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 March 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 17 October 2011
 
@@ -44,6 +44,7 @@ This Act is the Victims' Rights Amendment Act 2011.
 <details><summary>Amendment history</summary>
 
 - Section 2(1): sections 4–7 brought into force, on 5 March 2012, by the [Victims' Rights Amendment Act 2011 Commencement Order 2011](../../../secondary-legislation/pco-drafted/2011/416-victims-rights-amendment-act-2011-commencement-order-2011.md#DLM4152905) (SR 2011/416).
+- Section 2(2): section 8 brought into force, on 1 July 2013, by the [Victims' Rights Amendment Act 2011 Commencement Order 2013](../../../secondary-legislation/pco-drafted/2013/171-victims-rights-amendment-act-2011-commencement-order-2013.md#DLM5192600) (SR 2013/171).
 
 </details>
 
@@ -132,7 +133,7 @@ Omit “section 142A(1) of the Criminal Justice Act 1985” and substitute “se
 
 ### 1 General
 
-This is a reprint of the Victims' Rights Amendment Act 2011. The reprint incorporates all the amendments to the Act as at 5 March 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Victims' Rights Amendment Act 2011. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -172,5 +173,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Victims' Rights Amendment Act 2011 Commencement Order 2013](../../../secondary-legislation/pco-drafted/2013/171-victims-rights-amendment-act-2011-commencement-order-2013.md#DLM5192600) (SR 2013/171)
 
 [Victims' Rights Amendment Act 2011 Commencement Order 2011](../../../secondary-legislation/pco-drafted/2011/416-victims-rights-amendment-act-2011-commencement-order-2011.md#DLM4152905) (SR 2011/416)
