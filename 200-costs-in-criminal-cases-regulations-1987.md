@@ -10,9 +10,9 @@ gazetted: "1987-07-16"
 
 # Costs in Criminal Cases Regulations 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1987/200-costs-in-criminal-cases-regulations-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1987/200-costs-in-criminal-cases-regulations-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1987/200-costs-in-criminal-cases-regulations-1987.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1987/200/en/2009-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1987/200-costs-in-criminal-cases-regulations-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1987/200-costs-in-criminal-cases-regulations-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1987/200-costs-in-criminal-cases-regulations-1987.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1987/200/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 June 2009
+**Version as at:** 1 July 2013
 
 Paul Reeves, Governor-General
 
@@ -48,25 +48,49 @@ In these regulations, unless the context otherwise requires,—
 
 **Act** means the [Costs in Criminal Cases Act 1967](../../../act/public/1967/129-costs-in-criminal-cases-act-1967.md#DLM385031)
 
-**Registrar**, in relation to a court, includes a Deputy Registrar of the court.
+**Registrar**, in relation to a court, includes a Deputy Registrar of the court
+
+**working day** has the same meaning as in [section 5](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359970) of the Criminal Procedure Act 2011.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2 **working day**: inserted, on 1 July 2013, by [regulation 4](../2013/173-costs-in-criminal-cases-amendment-regulations-2013.md#DLM5187826) of the Costs in Criminal Cases Amendment Regulations 2013 (SR 2013/173).
+
+</details>
+
+<a id="DLM5451025"></a>
+
+#### 2A Application of these regulations
+
+[Schedule 2](#DLM5451040) contains application, savings, and transitional provisions that affect these regulations' other provisions as from time to time amended, revoked, or revoked and replaced.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2A: inserted, on 1 July 2013, by [regulation 5](../2013/173-costs-in-criminal-cases-amendment-regulations-2013.md#DLM5187829) of the Costs in Criminal Cases Amendment Regulations 2013 (SR 2013/173).
+
+</details>
 
 <a id="DLM120032"></a>
 
 #### 3 Heads of costs and maximum scales of costs
 
-Subject to [section 13(3)](../../../act/public/1967/129-costs-in-criminal-cases-act-1967.md#DLM385069) of the Act, the heads of costs and the maximum scales of costs that may be ordered to be paid under the Act shall be those set out in the [Schedule](#DLM120044).
+Subject to [section 13(3)](../../../act/public/1967/129-costs-in-criminal-cases-act-1967.md#DLM385069) of the Act, the heads of costs and the maximum scales of costs that may be ordered to be paid under the Act shall be those set out in [Schedule 1](#DLM120042).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3: amended, on 1 July 2013, by [regulation 6](../2013/173-costs-in-criminal-cases-amendment-regulations-2013.md#DLM5187831) of the Costs in Criminal Cases Amendment Regulations 2013 (SR 2013/173).
+
+</details>
 
 <a id="DLM120033"></a>
 
 #### 4 Delegation to Registrar
 
-(1) Subject to subclause (2), where a court makes an order for the payment of costs under the Act, the court may delegate to a Registrar of the court the power to determine the amount of the costs to be allowed under any particular head.
-
-(2) A power may not be delegated under subclause (1) to a Registrar who is a constable.
+Where a court makes an order for the payment of costs under the Act, the court may delegate to a Registrar the power to determine the amount of the costs to be allowed under any particular head.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 4(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Regulation 4: replaced, on 1 July 2013, by [regulation 7](../2013/173-costs-in-criminal-cases-amendment-regulations-2013.md#DLM5187832) of the Costs in Criminal Cases Amendment Regulations 2013 (SR 2013/173).
 
 </details>
 
@@ -81,7 +105,13 @@ Subject to [section 13(3)](../../../act/public/1967/129-costs-in-criminal-cases-
 - (a) give to that party a certificate for all or such part of the amounts claimed as the Registrar is satisfied are payable under the Act and these regulations; or
 - (b) if not satisfied as to the amounts payable under the Act and these regulations, refer the particulars of the claim to a Judge who shall, where possible, be the Judge who presided at the proceedings.
 
-(3) Where the Registrar gives a certificate for less than all the amounts claimed, the person who made the claim may, within 10 days of the date of the certificate, require the Registrar, by notice in writing, to refer the particulars of the claim to a Judge who shall, where possible, be the Judge who presided at the proceedings.
+(3) Where the Registrar gives a certificate for less than all the amounts claimed, the person who made the claim may, within 10 working days of the date of the certificate, require the Registrar, by notice in writing, to refer the particulars of the claim to a Judge who shall, where possible, be the Judge who presided at the proceedings.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(3): amended, on 1 July 2013, by [regulation 8](../2013/173-costs-in-criminal-cases-amendment-regulations-2013.md#DLM5187834) of the Costs in Criminal Cases Amendment Regulations 2013 (SR 2013/173).
+
+</details>
 
 <a id="DLM120035"></a>
 
@@ -120,7 +150,13 @@ Where any costs are payable under the Act by the chief executive of the Ministry
 
 #### 9 Transitional provision
 
-These regulations shall apply to proceedings commenced on or after the date of the commencement of these regulations and to proceedings commenced but not completed before that date.
+<details><summary>Amendment history</summary>
+
+- Regulation 9: revoked, on 1 July 2013, by [regulation 9](../2013/173-costs-in-criminal-cases-amendment-regulations-2013.md#DLM5187835) of the Costs in Criminal Cases Amendment Regulations 2013 (SR 2013/173).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM120040"></a>
 
@@ -130,108 +166,93 @@ The Costs in Criminal Cases Regulations 1970 (SR 1970/20) are hereby revoked.
 
 <a id="DLM120042"></a>
 
-## Schedule
+## Schedule 1 Fees payable to barristers and solicitors in respect of proceedings under Criminal Procedure Act 2011
 
 [r 3](#DLM120032)
 
 <details><summary>Amendment history</summary>
 
-- Schedule: substituted on 1 August 1988, by regulation 2 of the Costs in Criminal Cases Regulations 1987, Amendment No 1 (SR 1988/144).
+- Schedule 1: replaced, on 1 July 2013, by [regulation 10](../2013/173-costs-in-criminal-cases-amendment-regulations-2013.md#DLM5187811) of the Costs in Criminal Cases Amendment Regulations 2013 (SR 2013/173).
 
 </details>
 
-<a id="DLM120044"></a>
+<a id="DLM5451009"></a>
 
-### Part 1 Fees payable to barristers and solicitors in respect of proceedings under the Summary Proceedings Act 1957
+### Part 1 Trials, sentences, and appeals
 
-<a id="DLM120045"></a>
+<a id="DLM5451010"></a>
 
-##### A Hearings
+#### Subpart A Trials
 
-|  |  | **$** |
+| **Particulars** |  | **Maximum fee ($)** |
 | --- | --- | --- |
-| (a) | For conducting a prosecution or defence in cases that are dealt with before a Judge or before 1 or more Justices, including all matters and proceedings connected with or incidental thereto—For each half day or part half day occupied in court, a maximum of | 226 |
-| (b) | Where for any reason the information is withdrawn or is dismissed without a hearing, or where the defendant pleads guilty—For each half day or part half day occupied in court, a maximum of | 113 |
-| (c) | In respect of the committal hearing of an indictable offence, the maximum shall be the same as for a trial before the High Court. |  |
+| 1 | For conducting a prosecution or defence in a case, including all matters and proceedings connected with or incidental to the case—for each half day or part half day occupied in court | 226 |
+| 2 | Where for any reason the charge is withdrawn or is dismissed without a trial, or where the defendant pleads guilty—for each half day or part half day occupied in court | 113 |
+
+<a id="DLM5451012"></a>
+
+#### Subpart B Sentences
+
+| **Particulars** | **Maximum fee ($)** |
+| --- | --- |
+| For appearance upon sentence, irrespective of the number of charges or the number of appearances, provided that no fee is payable in respect of appearance upon the sentencing of an offender where the sentence is pronounced on the same day as the verdict, unless the appearance alone necessitates a separate attendance of the defendant's lawyer, when a fee not exceeding $56 may be paid | 56 |
+
+<a id="DLM5451014"></a>
+
+#### Subpart C Appeals
+
+| **Particulars** |  | **Maximum fee ($)** |
+| --- | --- | --- |
+| 1 | In respect of an appeal (except an appeal against sentence only) or an application for leave to appeal or an ancillary application or matter—for each half day or part half day occupied in court | 226 |
+| 2 | In respect of an appeal against sentence only—for each half day or part half day in court | 130 |
+| 3 | In respect of an appeal that is dismissed for non-prosecution | 130 |
+
+<a id="DLM5451016"></a>
+
+### Part 2 Provisions of general application
+
+<a id="DLM5451017"></a>
+
+#### Subpart A Second counsel
+
+Fees may be paid in respect of second counsel if second counsel is employed and if the court so directs, but the fees paid must not exceed the maximum fees prescribed in [Part 1](#DLM5451009), reduced by half.
+
+<a id="DLM5451018"></a>
+
+#### Subpart B Costs of convicted defendant
+
+| **Particulars** | **Maximum fee ($)** |
+| --- | --- |
+| Where costs are awarded to a convicted defendant under [section 6](../../../act/public/1967/129-costs-in-criminal-cases-act-1967.md#DLM385053) of the Act | 212 |
+
+<a id="DLM5451020"></a>
+
+#### Subpart C Travelling expenses and costs incidental to proceedings
+
+Expenses that may be ordered to be paid under the Act are—
+
+- (a) the reasonable travelling expenses and allowances of the parties to the proceedings and those of their lawyers:
+- (b) all other disbursements reasonably and properly incurred, including—
+  - (i) fees, allowances, and expenses paid to witnesses and interpreters, which must not exceed the fees, allowances, and travelling expenses prescribed by the [Witnesses and Interpreters Fees Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/124-witnesses-and-interpreters-fees-regulations-1974.md); and
+  - (ii) the costs of enquiries, scientific and other investigations, and tests.
+
+<a id="DLM5451040"></a>
+
+## Schedule 2 Application, savings, and transitional provisions
+
+[r 2A](#DLM5451025)
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 1 paragraph (c): amended, on 29 June 2009, by [section 18](../../../act/public/2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Schedule 2: inserted, on 1 July 2013, by [regulation 10](../2013/173-costs-in-criminal-cases-amendment-regulations-2013.md#DLM5187811) of the Costs in Criminal Cases Amendment Regulations 2013 (SR 2013/173).
 
 </details>
 
-<a id="DLM120047"></a>
+<a id="DLM5451024"></a>
 
-##### B Appeals
+#### 1 Costs in Criminal Cases Amendment Regulations 2013
 
-|  |  | **$** |
-| --- | --- | --- |
-| (a) | In respect of an appeal (except an appeal against sentence only)—For each half day or part half day occupied in court, a maximum of | 226.00 |
-| (b) | In respect of an appeal against sentence only—For each half day or part half day occupied in court, a maximum of | 130.50 |
-| (c) | On dismissal for non-prosecution or on a certificate being given under [section 107(8)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312658) of the Summary Proceedings Act 1957 that the appeal has not been prosecuted, a maximum of | 130.50 |
-
-<a id="DLM120049"></a>
-
-### Part 2 Fees payable to barristers and solicitors in respect of proceedings under the [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md#DLM327381)
-
-<a id="DLM120050"></a>
-
-##### A Trials
-
-In proceedings in the High Court on trials of indictable offences—
-
-|  |  | **$** |
-| --- | --- | --- |
-| (a) | for conducting a prosecution or defence (including interlocutory or ancillary proceedings or matters)—For each half day or part half day occupied in court, a maximum of | 226 |
-| (b) | in respect of arraignment where for any reason the trial does not proceed further, a maximum of | 113 |
-
-<a id="DLM120052"></a>
-
-##### B Sentences
-
-|  | **$** |
-| --- | --- |
-| For appearance upon sentence, irrespective of the number of charges or the number of appearances, a maximum of | 56 |
-| provided that no fee shall be payable in respect of appearance upon the sentencing of a prisoner where the sentence is pronounced on the same day as the verdict, unless the appearance alone necessitates a separate attendance of counsel, when a fee not exceeding $56 may be paid. |  |
-
-<a id="DLM120054"></a>
-
-##### C Appeals
-
-|  |  | **$** |
-| --- | --- | --- |
-| (a) | In respect of an appeal (except an appeal against sentence only) or an application for leave to appeal or a case stated or question of law reserved or an ancillary application or matter—For each half day or part half day occupied in court, a maximum of | 226 |
-| (b) | In respect of an appeal against sentence only—For each half day or part half day in court, a maximum of | 130 |
-| (c) | In respect of an appeal which is dismissed for non-prosecution, a maximum of | 130 |
-
-<a id="DLM120056"></a>
-
-### Part 3 Provisions of general application
-
-<a id="DLM120057"></a>
-
-##### A Second counsel
-
-Fees may be paid in respect of second counsel if such counsel is employed and if the court so directs, but the fees paid shall not exceed the maxima above prescribed, reduced by half.
-
-<a id="DLM120058"></a>
-
-##### B Costs of a convicted defendant
-
-|  | **$** |
-| --- | --- |
-| Where costs are awarded to a convicted defendant pursuant to [section 6](../../../act/public/1967/129-costs-in-criminal-cases-act-1967.md#DLM385053) of the Act they shall not exceed | 212 |
-
-<a id="DLM120060"></a>
-
-##### C Travelling expenses and costs incidental to the proceedings
-
-Expenses which may be ordered to be paid under the Act shall be—
-
-- (a) the reasonable travelling expenses and allowances of the parties to the proceedings and those of their counsel or solicitors:
-- (b) all other disbursements reasonably and properly incurred; including—
-  - (i) fees, allowances, and expenses paid to witnesses and interpreters, which shall not exceed the fees, allowances, and travelling expenses prescribed by the [Witnesses and Interpreters Fees Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/124-witnesses-and-interpreters-fees-regulations-1974.md) (SR 1974/124); and
-  - (ii) the costs of enquiries and scientific and other investigations and tests.
+On the commencement of the [Costs in Criminal Cases Amendment Regulations 2013](../2013/173-costs-in-criminal-cases-amendment-regulations-2013.md#DLM5187819) (the **2013 regulations**), these regulations continue to apply, as if they had not been amended by the 2013 regulations, to a proceeding conducted under the [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742) or the [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md#DLM327381).
 
 C J Hill,<br>for Clerk of the Executive Council.
 
@@ -239,39 +260,11 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in the *Gazette*: 16 July 1987.
 
-**Costs in Criminal Cases Regulations 1987, Amendment No 1**
-
-Paul Reeves, Governor-General
-
-**Order in Council**
-
-At Wellington this 27th day of June 1988
-
-Present:<br>His Excellency the Governor-General in Council
-
-Pursuant to the Costs in Criminal Cases Act 1967, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
-
-**Regulations**
-
-#### 1 Title and commencement
-
-(1) These regulations may be cited as the Costs in Criminal Cases Regulations 1987, Amendment No 1, and shall be read together with and deemed part of the Costs in Criminal Cases Regulations 1987 (SR 1987/200) (hereinafter referred to as “the principal regulations”).
-
-(2) These regulations shall come into force on 1 August 1988.
-
-#### 3 Goods and services tax not included
-
-The scales of costs prescribed by these regulations do not include any goods and services tax that is payable under the Goods and Services Tax Act 1985.
-
-Marie Shroff,<br>Clerk of the Executive Council.
-
-Date of notification in *Gazette*: 30 June 1988.
-
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Costs in Criminal Cases Regulations 1987. The reprint incorporates all the amendments to the regulations as at 29 June 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Costs in Criminal Cases Regulations 1987. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -312,12 +305,10 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349)
+[Costs in Criminal Cases Amendment Regulations 2013](../2013/173-costs-in-criminal-cases-amendment-regulations-2013.md#DLM5187819) (SR 2013/173)
 
 Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41): [section 18](../../../act/public/2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050)
 
 State Sector Amendment Act 2003 (2003 No 41): [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md)
 
 Department of Justice (Restructuring) Act 1995 (1995 No 39): [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md)
-
-Costs in Criminal Cases Regulations 1987, Amendment No 1 (SR 1988/144)
