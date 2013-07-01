@@ -9,9 +9,15 @@ assent: "1877-11-29"
 
 # Otago Boys' and Girls' High Schools Act 1877
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1877/52-otago-boys-and-girls-high-schools-act-1877.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1877/52-otago-boys-and-girls-high-schools-act-1877.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1877/52-otago-boys-and-girls-high-schools-act-1877.md) · [Official version](https://www.legislation.govt.nz/act/local/1877/52/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1877/52-otago-boys-and-girls-high-schools-act-1877.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1877/52-otago-boys-and-girls-high-schools-act-1877.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1877/52-otago-boys-and-girls-high-schools-act-1877.md) · [Official version](https://www.legislation.govt.nz/act/local/1877/52/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2013
 
 **Assent:** 29 November 1877
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 An Act to provide for the Control and Management of the Otago Boys' and Girls' High Schools.
 
@@ -21,11 +27,9 @@ An Act to provide for the Control and Management of the Otago Boys' and Girls' H
 
 <details><summary>Amendment history</summary>
 
-- The Preamble was repealed, as from 19 November 1907, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
+- The Preamble was repealed, as from 19 November 1907, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
 
 </details>
-
-BE IT THEREFORE ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
 
 <a id="DLM13345"></a>
 
@@ -43,20 +47,20 @@ A Board of Governors, to be composed and appointed as hereinafter provided, shal
 
 #### 3 Constitution of Board of Governors
 
-The said Board shall consist of —
+The said Board shall consist of—
 
-- (a) The Mayor for the time being of the City of Dunedin:
+- (a) the Mayor for the time being of the City of Dunedin:
 
-  Provided that the Mayor of Dunedin may at any time, by notice in writing to the Town Clerk, retire from the membership of the Board, and the Dunedin City Council may at any time thereafter by resolution appoint one of their number to be a member of the Board to hold office until the expiry of the then current term of office of the Mayor:
+  provided that the Mayor of Dunedin may at any time, by notice in writing to the Town Clerk, retire from the membership of the Board, and the Dunedin City Council may at any time thereafter by resolution appoint 1 of their number to be a member of the Board to hold office until the expiry of the then current term of office of the Mayor:
 
-- (b) Two members appointed by the Education Board of the District of Otago:
-- (c) Two members appointed by the Council of the University of Otago:
-- (d) One member elected by the parents of the pupils of each of the schools under the control of the Board:
-- (e) Two members appointed by the Board itself.
+- (b) 2 members appointed by the Education Board of the District of Otago:
+- (c) 2 members appointed by the Council of the University of Otago:
+- (d) 1 member elected by the parents of the pupils of each of the schools under the control of the Board:
+- (e) 2 members appointed by the Board itself.
 
 <details><summary>Amendment history</summary>
 
-- The original section 3 was amended, as from 22 December 1933, by section [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1933/37-education-law-amendment-act-1933.md) Education Law Amendment Act 1933 (1933 No 37) by inserting the proviso.
+- The original section 3 was amended, as from 22 December 1933, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1933/37-education-law-amendment-act-1933.md) Education Law Amendment Act 1933 (1933 No 37) by inserting the proviso.
 - Section 3 was substituted, as from 1 June 1965, by section 2(1) Otago Boys' and Girls' High Schools Amendment Act 1961 (1961 No 92).
 
 </details>
@@ -78,9 +82,15 @@ The said Board shall consist of —
 
 #### 4 Governors to vacate office in certain cases
 
-If any member of the said Board shall cease to reside within the Provincial District of Otago for a period of six months, or shall by writing under his hand resign his office, or become bankrupt, or be convicted of any indictable offence, he shall immediately thereupon cease to be a member of such Board: Provided that, if any such member shall be absent from the Provincial District of Otago with the previous permission of the said Board, any period for which such permission is expressed to be granted shall not be included in the computation of the said period of six months.
+If any member of the said Board shall cease to reside within the Provincial District of Otago for a period of 6 months, or shall by writing under his hand resign his office, or become bankrupt, or be convicted of any offence punishable by 2 or more years' imprisonment, he shall immediately thereupon cease to be a member of such Board: Provided that, if any such member shall be absent from the Provincial District of Otago with the previous permission of the said Board, any period for which such permission is expressed to be granted shall not be included in the computation of the said period of 6 months.
 
 In the event of any vacancy occurring by reason of the death, resignation, or otherwise of any elected member of the said Board such vacancy may be forthwith filled up by the election of a new member by the said Education Board of the District of Otago, or by the said Council of the University of Otago, or by the nomination of the Governor, according as the vacancy shall have occurred in the case of a member who had been elected by the said Education Board or the said Council, or been nominated by the Governor.
+
+<details><summary>Amendment history</summary>
+
+- Section 4: amended, on 1 July 2013, by [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM13354"></a>
 
@@ -88,7 +98,7 @@ In the event of any vacancy occurring by reason of the death, resignation, or ot
 
 <details><summary>Amendment history</summary>
 
-- Section 5 was repealed, as from 19 November 1907, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
+- Section 5 was repealed, as from 19 November 1907, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
 
 </details>
 
@@ -126,8 +136,8 @@ The parcel of land described in the [Schedule](#DLM13374) to this Act and all mo
 
 <details><summary>Amendment history</summary>
 
-- Section 10 was repealed, as from 19 November 1907, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
-- Section [19](../../public/1942/13-reserves-and-other-lands-disposal-act-1942.md#DLM235184) Reserves and Other Lands Disposal Act 1942 (1942 No 13) provided that section 10 was revived, and that section shall continue in force and shall be deemed to have been and to have remained in force at all times since the passing of this Act as if it had never been repealed.
+- Section 10 was repealed, as from 19 November 1907, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
+- [Section 19](../../public/1942/13-reserves-and-other-lands-disposal-act-1942.md#DLM235184) Reserves and Other Lands Disposal Act 1942 (1942 No 13) provided that section 10 was revived, and that section shall continue in force and shall be deemed to have been and to have remained in force at all times since the passing of this Act as if it had never been repealed.
 
 </details>
 
@@ -141,7 +151,7 @@ All real and personal estate which may be purchased by, or granted, devised, beq
 
 #### 12 Power to deal with and lease lands vested in Board
 
-The said Board shall have power with respect to all lands that may be vested in them by virtue of this Act to manage and deal with the same as they may see fit, and from time to time to let the same or any part thereof for any term not exceeding twenty-one years from the time when such lease shall be made, at such rent and on such terms and conditions as they shall think fit: Provided that every such lease shall be put up to public competition by auction or tender, of which one month's previous notice shall have been given by public advertisement within the district in which the land about to be leased shall be situated: And provided also that no fine, premium, or foregift shall be taken by the said Board in respect of any such lease.
+The said Board shall have power with respect to all lands that may be vested in them by virtue of this Act to manage and deal with the same as they may see fit, and from time to time to let the same or any part thereof for any term not exceeding 21 years from the time when such lease shall be made, at such rent and on such terms and conditions as they shall think fit: Provided that every such lease shall be put up to public competition by auction or tender, of which one month's previous notice shall have been given by public advertisement within the district in which the land about to be leased shall be situated: And provided also that no fine, premium, or foregift shall be taken by the said Board in respect of any such lease.
 
 <a id="DLM13365"></a>
 
@@ -163,7 +173,7 @@ The said Board may, out of such moneys as shall come into their hands by virtue 
 
 <details><summary>Amendment history</summary>
 
-- The reference to “twenty thousand dollars” was substituted for the reference to “ten thousand pounds” pursuant to section [7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+- The reference to “twenty thousand dollars” was substituted for the reference to “ten thousand pounds” pursuant to [section 7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
 
 </details>
 
@@ -177,12 +187,12 @@ There shall be vested in the Board the whole control and management of the Otago
 
 #### 17 Reserves how granted
 
-It shall be lawful for the Commissioners appointed under The Education Reserves Act 1877, passed or to be passed in the present session of Parliament, or for two Commissioners appointed for that purpose by the Governor, to select out of the reserves for education in the Educational District of Otago such reserves as will give an annual income at present of two thousand five hundred dollars; and, on the Proclamation of the Governor that such reserves have been selected and set apart for the said Otago Boys' and Girls' High Schools, the said reserves shall absolutely vest in the Otago Boys' and Girls' High Schools Board incorporated by this Act: Provided that the reserves to be so selected shall be taken from those to be set apart within the Otago Education District for the purposes of secondary education under the provisions of The Education Reserves Act 1877.
+It shall be lawful for the Commissioners appointed under The Education Reserves Act 1877, passed or to be passed in the present session of Parliament, or for two Commissioners appointed for that purpose by the Governor, to select out of the reserves for education in the Educational District of Otago such reserves as will give an annual income at present of $2,500; and, on the Proclamation of the Governor that such reserves have been selected and set apart for the said Otago Boys' and Girls' High Schools, the said reserves shall absolutely vest in the Otago Boys' and Girls' High Schools Board incorporated by this Act: Provided that the reserves to be so selected shall be taken from those to be set apart within the Otago Education District for the purposes of secondary education under the provisions of The Education Reserves Act 1877.
 
 <details><summary>Amendment history</summary>
 
-- Section 17 was repealed, as from 19 November 1907, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40). Section 19 Reserves and Other Lands Disposal Act 1942 (1942 No 13) provided that section 17 was revived, and that section shall continue in force and shall be deemed to have been and to have remained in force at all times since the passing of this Act as if it had never been repealed.
-- The expression “two thousand five hundred dollars” was substituted, as from 10 July 1967, for the expression “one thousand two hundred and fifty pounds” pursuant to section [7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+- Section 17 was repealed, as from 19 November 1907, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40). Section 19 Reserves and Other Lands Disposal Act 1942 (1942 No 13) provided that section 17 was revived, and that section shall continue in force and shall be deemed to have been and to have remained in force at all times since the passing of this Act as if it had never been repealed.
+- The expression “two thousand five hundred dollars” was substituted, as from 10 July 1967, for the expression “one thousand two hundred and fifty pounds” pursuant to [section 7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
 
 </details>
 
@@ -198,8 +208,24 @@ The said Otago Boys' and Girls' Schools shall be subject to inspection by an Ins
 
 <details><summary>Amendment history</summary>
 
-- Schedule was repealed, as from 19 November 1907, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40). Section 19 Reserves and Other Lands Disposal Act 1942 (1942 No 13) provided that the Schedule was revived, and that it shall continue in force and shall be deemed to have been and to have remained in force at all times since the passing of this Act as if it had never been repealed.
+- Schedule was repealed, as from 19 November 1907, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40). Section 19 Reserves and Other Lands Disposal Act 1942 (1942 No 13) provided that the Schedule was revived, and that it shall continue in force and shall be deemed to have been and to have remained in force at all times since the passing of this Act as if it had never been repealed.
 
 </details>
 
-Sections 12, 13, 47, 48, 49, 50, 51, 52, 53, and 54, Block XIII, on the record map of the City of Dunedin, and containing an area of about two acres and a half.
+Sections 12, 13, 47, 48, 49, 50, 51, 52, 53, and 54, Block XIII, on the record map of the City of Dunedin, and containing an area of about 2 acres and a half.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Otago Boys' and Girls' High Schools Act 1877. The eprint incorporates all the amendments to the Act as at 1 July 2013. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
