@@ -9,9 +9,9 @@ assent: "2011-10-17"
 
 # Bail Amendment Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/82-bail-amendment-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/82-bail-amendment-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/82-bail-amendment-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/82/en/2012-03-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/82-bail-amendment-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/82-bail-amendment-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/82-bail-amendment-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/82/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 March 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 17 October 2011
 
@@ -44,6 +44,7 @@ This Act is the Bail Amendment Act 2011.
 <details><summary>Amendment history</summary>
 
 - Section 2(1): sections 4, 5, and 7–14 brought into force, on 5 March 2012, by the [Bail Amendment Act 2011 Commencement Order 2011](../../../secondary-legislation/pco-drafted/2011/411-bail-amendment-act-2011-commencement-order-2011.md#DLM4153507) (SR 2011/411).
+- Section 2(2): sections 6, 15, and 16 brought into force, on 1 July 2013, by the [Bail Amendment Act 2011 Commencement Order 2013](../../../secondary-legislation/pco-drafted/2013/157-bail-amendment-act-2011-commencement-order-2013.md#DLM5194600) (SR 2013/157).
 
 </details>
 
@@ -154,27 +155,37 @@ Sections 4, 5 and 7 to 14, come into force on a date appointed by the Governor-G
 
 #### 7 Conditions of bail
 
-(1) [Section 31](../2000/38-bail-act-2000.md#DLM68947) is amended by inserting the following subsection after subsection (2):
+<details><summary>Amendment history</summary>
 
-> (2A) When considering bail pending sentencing, the District Court or Registrar may impose any condition that the court or the Registrar considers reasonably necessary to ensure that the defendant takes the steps necessary for the proceedings to be progressed within a reasonable time frame.
+- Section 7: expired, on 1 July 2013, by [section 14](#DLM4057415).
 
-(2) [Section 31(3)](../2000/38-bail-act-2000.md#DLM68947) is amended by inserting “or (2A)” after “subsection (2)”.
+</details>
+
+*\[Expired\]*
 
 <a id="DLM4056200"></a>
 
 #### 8 Issue of warrant to arrest defendant absconding or breaching bail condition or who fails to answer bail
 
-(1) [Section 36(4)(a)](../2000/38-bail-act-2000.md#DLM68958) is amended by inserting “, or a copy of it,” after “warrant”.
+<details><summary>Amendment history</summary>
 
-(2) [Section 36(4)(b)](../2000/38-bail-act-2000.md#DLM68958) is amended by inserting “, or a copy of it,” after “it”.
+- Section 8: expired, on 1 July 2013, by [section 14](#DLM4057415).
+
+</details>
+
+*\[Expired\]*
 
 <a id="DLM4056201"></a>
 
 #### 9 Issue of warrant to arrest defendant absconding or breaching bail condition
 
-(1) [Section 60(4)(a)](../2000/38-bail-act-2000.md#DLM69605) is amended by inserting “, or a copy of it,” after “warrant”.
+<details><summary>Amendment history</summary>
 
-(2) [Section 60(4)(b)](../2000/38-bail-act-2000.md#DLM69605) is amended by inserting “, or a copy of it” after “it”.
+- Section 9: expired, on 1 July 2013, by [section 14](#DLM4057415).
+
+</details>
+
+*\[Expired\]*
 
 <a id="DLM4057412"></a>
 
@@ -220,7 +231,7 @@ Sections 4, 5 and 7 to 14, come into force on a date appointed by the Governor-G
 
 #### 15 Further amendments to principal Act
 
-The principal [Act](../2000/38-bail-act-2000.md#DLM68379) is amended as set out in the [Schedule](#DLM4056244).
+The principal Act is amended as set out in the [Schedule](#DLM4056244).
 
 <a id="DLM4057417"></a>
 
@@ -857,7 +868,7 @@ Repeal.
 
 ### 1 General
 
-This is a reprint of the Bail Amendment Act 2011. The reprint incorporates all the amendments to the Act as at 5 March 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Bail Amendment Act 2011. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -898,4 +909,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+[Bail Amendment Act 2011 Commencement Order 2013](../../../secondary-legislation/pco-drafted/2013/157-bail-amendment-act-2011-commencement-order-2013.md#DLM5194600) (SR 2013/157)
+
 [Bail Amendment Act 2011 Commencement Order 2011](../../../secondary-legislation/pco-drafted/2011/411-bail-amendment-act-2011-commencement-order-2011.md#DLM4153507) (SR 2011/411)
+
+Bail Amendment Act 2011 (2011 No 82): [section 14](#DLM4057415)
