@@ -9,9 +9,9 @@ assent: "1956-10-25"
 
 # Trustee Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/61-trustee-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/61-trustee-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/61/en/2013-05-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/61-trustee-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/61-trustee-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/61/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 May 2013
+**Version as at:** 1 July 2013
 
 **Assent:** 25 October 1956
 
@@ -1061,7 +1061,7 @@ provided that a person being the only other co-trustee and not being a trustee c
 
 (7B) Where any such certificate relates to the execution of any instrument, it shall be sufficient if the certificate is endorsed on the instrument and signed by the donee of the power or by any of the persons specified in subsection (7A), as the case may be.
 
-(7C) Every person commits an offence and is liable on summary conviction to a fine not exceeding $100 who wilfully or negligently signs any certificate for the purposes of subsection (7) or subsection (7A) if the certificate is false in any material respect.
+(7C) Every person commits an offence and is liable on conviction to a fine not exceeding $100 who wilfully or negligently signs any certificate for the purposes of subsection (7) or subsection (7A) if the certificate is false in any material respect.
 
 (8) The fact that it appears from any power of attorney given under this section, or from any evidence required for the purposes of any power of attorney or otherwise, that in any transaction the donee of the power is acting in the execution of a trust shall not be deemed for any purpose to affect any person dealing in good faith with the donee with any notice of the trust.
 
@@ -1077,6 +1077,7 @@ provided that a person being the only other co-trustee and not being a trustee c
 - Section 31(7A): inserted, on 1 October 1988, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md) of the Trustee Amendment Act 1988 (1988 No 119).
 - Section 31(7B): inserted, on 1 October 1988, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md) of the Trustee Amendment Act 1988 (1988 No 119).
 - Section 31(7C): inserted, on 1 October 1988, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md) of the Trustee Amendment Act 1988 (1988 No 119).
+- Section 31(7C): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1800,7 +1801,7 @@ provided that—
 (2) In particular and without prejudice to the generality of the foregoing provision, the court may make an order appointing a new trustee in substitution for a trustee who—
 
 - (a) has been held by the court to have misconducted himself in the administration of the trust; or
-- (b) is convicted, whether summarily or on indictment, of a crime involving dishonesty as defined by [section 2](../1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961; or
+- (b) is convicted of a crime involving dishonesty as defined by [section 2](../1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961; or
 - (c) is a mentally disordered person within the meaning of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175), or whose estate or any part thereof is subject to a property order made under the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527); or
 - (d) is a bankrupt; or
 - (e) is a corporation which has ceased to carry on business, or is in liquidation, or has been dissolved.
@@ -1815,6 +1816,7 @@ provided that—
 
 <details><summary>Amendment history</summary>
 
+- Section 51(2)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 51(2)(b): amended, on 1 January 1962, pursuant to [section 412(2)](../1961/43-crimes-act-1961.md#DLM332403) of the Crimes Act 1961 (1961 No 43).
 - Section 51(2)(c): amended, on 1 November 1992, pursuant to [section 137(1)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM264250) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
 - Section 51(2)(c): amended, on 1 October 1988, pursuant to [section 113](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM128103) of the Protection of Personal and Property Rights Act 1988 (1988 No 4).
@@ -2326,7 +2328,7 @@ provided that nothing in this subsection shall prejudice any remedy which any pe
 
 (7) Where any securities have been transferred to or deposited with any Registrar under section 67 of the Trustee Act 1908 or under the corresponding provisions of any former enactment and are held by him at the commencement of this Act, those securities shall thereupon vest without transfer or assignment in the Crown.
 
-(8) Where any trustee has obtained or is seeking a discharge in respect of any money or securities under this section or has obtained such a discharge under the corresponding provisions of any former section, the Secretary to the Treasury may at any time require that trustee to give such information in his possession or control as he may require in relation to the persons beneficially entitled to the money or securities, including information as to the steps taken to trace those persons; and if any person refuses or wilfully neglects to give any such information that is in his possession or control when so required, or wilfully gives any false information in answer to any such requisition, he commits an offence and shall be liable on summary conviction to a fine not exceeding 100 pounds.
+(8) Where any trustee has obtained or is seeking a discharge in respect of any money or securities under this section or has obtained such a discharge under the corresponding provisions of any former section, the Secretary to the Treasury may at any time require that trustee to give such information in his possession or control as he may require in relation to the persons beneficially entitled to the money or securities, including information as to the steps taken to trace those persons; and if any person refuses or wilfully neglects to give any such information that is in his possession or control when so required, or wilfully gives any false information in answer to any such requisition, he or she commits an offence and is liable on conviction to a fine not exceeding $200.
 
 1908 No 200 ss 66, 67, 68, 71; Trustee Act 1925 s 63 (UK)
 
@@ -2334,6 +2336,7 @@ provided that nothing in this subsection shall prejudice any remedy which any pe
 
 - Section 77(1): amended, on 1 April 1978, pursuant to section 163(1) of the Public Finance Act 1977 (1977 No 65).
 - Section 77(1): amended, on 1 April 1964, pursuant to section 7(3) of the Public Revenues Amendment Act 1963 (1963 No 46).
+- Section 77(8): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2505,7 +2508,7 @@ provided that—
 
 (8) Subject to any rules of court, applications under or for the purposes of this section to the court shall be made to a Judge in Chambers.
 
-(9) If any person in any statement of accounts, report, or certificate required for the purposes of this section wilfully makes a statement that is false in any material particular, he shall be liable on conviction on indictment to imprisonment for a term not exceeding 2 years, or on summary conviction to imprisonment for a term not exceeding 6 months, and in either case to a fine not exceeding 100 pounds instead of or in addition to that imprisonment.
+(9) If any person in any statement of accounts, report, or certificate required for the purposes of this section wilfully makes a statement that is false in any material particular, he or she is liable on conviction to imprisonment for a term not exceeding 2 years or a fine not exceeding $200, or both.
 
 (10) Public Trust shall not be liable for any expenses or costs under this section.
 
@@ -2526,6 +2529,7 @@ provided that—
 - Section 83B(1) proviso paragraph (c): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Section 83B(3): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Section 83B(6): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
+- Section 83B(9): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 83B(10): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Section 83B(12): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 
@@ -3067,7 +3071,7 @@ Nothing in the amendment made under section 4 affects any proceeding commenced b
 
 ### 1 General
 
-This is a reprint of the Trustee Act 1956. The reprint incorporates all the amendments to the Act as at 14 May 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Trustee Act 1956. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3109,6 +3113,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Trustee (Public Trust) Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/21-trustee-public-trust-amendment-act-2013.md) (2013 No 21)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Trustee (Prescribed Rate of Interest) Order 2011 (SR 2011/178): [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/178-trustee-prescribed-rate-of-interest-order-2011.md)
 
