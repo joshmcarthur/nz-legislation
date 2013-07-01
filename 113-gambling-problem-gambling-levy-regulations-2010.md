@@ -10,9 +10,9 @@ gazetted: "2010-05-13"
 
 # Gambling (Problem Gambling Levy) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/113-gambling-problem-gambling-levy-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/113-gambling-problem-gambling-levy-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/113-gambling-problem-gambling-levy-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/113/en/2010-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/113-gambling-problem-gambling-levy-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/113-gambling-problem-gambling-levy-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/113-gambling-problem-gambling-levy-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/113/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 November 2010
+**Version as at:** 1 July 2013
 
 Anand Satyanand, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 These regulations are administered by the Department of Internal Affairs.
+
+<details><summary>Amendment history</summary>
+
+- Gambling (Problem Gambling Levy) Regulations 2010: revoked, on 1 July 2013, by [regulation 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/190-gambling-problem-gambling-levy-regulations-2013.md) of the Gambling (Problem Gambling Levy) Regulations 2013 (SR 2013/190).
+
+</details>
 
 Pursuant to [sections 319 to 321](../../../act/public/2003/51-gambling-act-2003.md#DLM210257) of the Gambling Act 2003, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and in accordance with a recommendation of the Minister of Internal Affairs and the Minister of Health after having considered the report submitted by the Gambling Commission under [section 318(5)](../../../act/public/2003/51-gambling-act-2003.md#DLM210256) of the Gambling Act 2003, makes the following regulations.
 
@@ -186,7 +192,7 @@ Date of notification in *Gazette*: 13 May 2010.
 
 ### 1 General
 
-This is a reprint of the Gambling (Problem Gambling Levy) Regulations 2010. The reprint incorporates all the amendments to the regulations as at 27 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Gambling (Problem Gambling Levy) Regulations 2010. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -226,5 +232,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Gambling (Problem Gambling Levy) Regulations 2013 (SR 2013/190): [regulation 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/190-gambling-problem-gambling-levy-regulations-2013.md)
 
 Subordinate Legislation (Confirmation and Validation) Act 2010 (2010 No 127): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/127-subordinate-legislation-confirmation-and-validation-act-2010.md)
