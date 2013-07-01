@@ -9,9 +9,9 @@ assent: "1981-10-14"
 
 # Food Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/45-food-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/45-food-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/45/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/45-food-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/45-food-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/45/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 14 October 1981
 
@@ -1314,14 +1314,14 @@ Every territorial authority shall observe every guideline, so far as the guideli
 
 (1) Every person commits an offence against this Act who, being the holder of an exemption, acts in contravention of, or fails or refuses to comply with, any condition of that exemption, in any case where that action, failure, or refusal may create, directly or indirectly, a risk to human health.
 
-(2) Every individual who commits an offence against subsection (1) is liable,—
+(2) Every individual who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in any case where the court is satisfied that the individual intended to commit the offence, to a fine not exceeding $5,000:
 - (b) in any other case, to a fine not exceeding $3,000,—
 
 and, where the offence is a continuing one, to a further fine not exceeding $500 for every day or part of a day during which the offence continues.
 
-(3) Every body corporate who commits an offence against subsection (1) is liable,—
+(3) Every body corporate who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in any case where the court is satisfied that the body corporate intended to commit the offence, to a fine not exceeding $20,000:
 - (b) in any other case, to a fine not exceeding $5,000,—
@@ -1331,6 +1331,8 @@ and, where the offence is a continuing one, to a further fine not exceeding $1,0
 <details><summary>Amendment history</summary>
 
 - Section 8ZQ: inserted, on 1 July 1997, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/97-food-amendment-act-no-2-1996.md) of the Food Amendment Act (No 2) 1996 (1996 No 97).
+- Section 8ZQ(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 8ZQ(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1362,12 +1364,12 @@ in writing, of that change, and of the name of the new approved auditor.
 
 (3) Every person commits an offence against this Act who, being the holder of an exemption, fails to comply with the requirements of subsection (1) or subsection (2).
 
-(4) Every individual who commits an offence against subsection (3) is liable,—
+(4) Every individual who commits an offence against subsection (3) is liable on conviction,—
 
 - (a) in any case where the court is satisfied that the individual intended to commit the offence, to a fine not exceeding $2,000:
 - (b) in any other case, to a fine not exceeding $1,000.
 
-(5) Every body corporate who commits an offence against subsection (3) is liable,—
+(5) Every body corporate who commits an offence against subsection (3) is liable on conviction,—
 
 - (a) in any case where the court is satisfied that the body corporate intended to commit the offence, to a fine not exceeding $10,000:
 - (b) in any other case, to a fine not exceeding $2,000.
@@ -1375,6 +1377,8 @@ in writing, of that change, and of the name of the new approved auditor.
 <details><summary>Amendment history</summary>
 
 - Section 8ZR: inserted, on 1 July 1997, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/97-food-amendment-act-no-2-1996.md) of the Food Amendment Act (No 2) 1996 (1996 No 97).
+- Section 8ZR(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 8ZR(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1643,12 +1647,12 @@ that person shall, within 14 days of so ceasing to be the approved auditor in re
 
 (1) Every person commits an offence against this Act who fails to comply with the requirements of [section 8ZZ(3)](#DLM50149) or [section 8ZZD](#DLM50157).
 
-(2) Every individual who commits an offence against subsection (1) is liable,—
+(2) Every individual who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in any case where the court is satisfied that the individual intended to commit the offence, to a fine not exceeding $2,000:
 - (b) in any other case, to a fine not exceeding $1,000.
 
-(3) Every body corporate who commits an offence against subsection (1) is liable,—
+(3) Every body corporate who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in any case where the court is satisfied that the body corporate intended to commit the offence, to a fine not exceeding $10,000:
 - (b) in any other case, to a fine not exceeding $2,000.
@@ -1656,6 +1660,8 @@ that person shall, within 14 days of so ceasing to be the approved auditor in re
 <details><summary>Amendment history</summary>
 
 - Section 8ZZE: inserted, on 1 July 1997, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/97-food-amendment-act-no-2-1996.md) of the Food Amendment Act (No 2) 1996 (1996 No 97).
+- Section 8ZZE(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 8ZZE(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1738,12 +1744,12 @@ no person shall sell any article under such a name or description as to lead an 
 - (c) any food in any package, or any package intended to contain food, if that package is made wholly or partly of a material that may render the food injurious to health or that may taint the food; or
 - (d) any appliance that may render the food injurious to health or that may taint the food.
 
-(5) Every individual who contravenes any of the provisions of this section commits an offence and is liable,—
+(5) Every individual who contravenes any of the provisions of this section commits an offence and is liable on conviction,—
 
 - (a) in any case where the court is satisfied that the individual intended to commit the offence, to a fine not exceeding $5,000:
 - (b) in any other case, to a fine not exceeding $3,000.
 
-(6) Every body corporate who contravenes any of the provisions of this section commits an offence and is liable,—
+(6) Every body corporate who contravenes any of the provisions of this section commits an offence and is liable on conviction,—
 
 - (a) in any case where the court is satisfied that the body corporate intended to commit the offence, to a fine not exceeding $20,000:
 - (b) in any other case, to a fine not exceeding $5,000.
@@ -1751,6 +1757,8 @@ no person shall sell any article under such a name or description as to lead an 
 <details><summary>Amendment history</summary>
 
 - Section 9: substituted, on 1 July 1996, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/41-food-amendment-act-1996.md) of the Food Amendment Act 1996 (1996 No 41).
+- Section 9(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 9(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1763,12 +1771,12 @@ no person shall sell any article under such a name or description as to lead an 
 - (a) that bears or has attached to it, or is contained in a package that bears or has attached to it, any false or misleading statement, word, brand, picture, label, or mark purporting to indicate the nature, suitability, quantity, quality, strength, purity, composition, weight, origin, age, effects, or proportion of the food or appliance, or of the food or appliance contained in the package, as the case may require, or of any ingredient or nutrient or other constituent of the food or any component of the appliance; or
 - (b) that has been packaged, processed, or treated in a manner that is false or misleading in relation to any of the matters mentioned in paragraph (a).
 
-(2) Every individual who contravenes any of the provisions of this section commits an offence and is liable,—
+(2) Every individual who contravenes any of the provisions of this section commits an offence and is liable on conviction,—
 
 - (a) in any case where the court is satisfied that the individual intended to commit the offence, to a fine not exceeding $5,000:
 - (b) in any other case, to a fine not exceeding $3,000.
 
-(3) Every body corporate who contravenes any of the provisions of this section commits an offence and is liable,—
+(3) Every body corporate who contravenes any of the provisions of this section commits an offence and is liable on conviction,—
 
 - (a) in any case where the court is satisfied that the body corporate intended to commit the offence, to a fine not exceeding $20,000:
 - (b) in any other case, to a fine not exceeding $5,000.
@@ -1778,7 +1786,9 @@ no person shall sell any article under such a name or description as to lead an 
 <details><summary>Amendment history</summary>
 
 - Section 10(2): substituted, on 1 July 1996, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/41-food-amendment-act-1996.md) of the Food Amendment Act 1996 (1996 No 41).
+- Section 10(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 10(3): added, on 1 July 1996, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/41-food-amendment-act-1996.md) of the Food Amendment Act 1996 (1996 No 41).
+- Section 10(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1797,12 +1807,12 @@ no person shall sell any article under such a name or description as to lead an 
 
 (2) For the purposes of subsection (1), any words, the inclusion of which in an advertisement are necessary in order to avoid a contravention of that subsection, shall, where they appear in an advertisement published by television or otherwise in a transitory manner on a screen, be disregarded unless they are exposed in clearly legible lettering for a length of time sufficient to enable them to be read by the ordinary viewer.
 
-(3) Every individual who contravenes any of the provisions of subsection (1) commits an offence and is liable,—
+(3) Every individual who contravenes any of the provisions of subsection (1) commits an offence and is liable on conviction,—
 
 - (a) in any case where the court is satisfied that the individual intended to commit the offence, to a fine not exceeding $5,000:
 - (b) in any other case, to a fine not exceeding $3,000.
 
-(4) Every body corporate who contravenes any of the provisions of subsection (1) commits an offence and is liable,—
+(4) Every body corporate who contravenes any of the provisions of subsection (1) commits an offence and is liable on conviction,—
 
 - (a) in any case where the court is satisfied that the body corporate intended to commit the offence, to a fine not exceeding $20,000:
 - (b) in any other case, to a fine not exceeding $5,000.
@@ -1813,7 +1823,9 @@ no person shall sell any article under such a name or description as to lead an 
 
 - Section 11(1): substituted, on 1 July 1996, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/41-food-amendment-act-1996.md) of the Food Amendment Act 1996 (1996 No 41).
 - Section 11(3): substituted, on 1 July 1996, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/41-food-amendment-act-1996.md) of the Food Amendment Act 1996 (1996 No 41).
+- Section 11(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 11(4): added, on 1 July 1996, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/41-food-amendment-act-1996.md) of the Food Amendment Act 1996 (1996 No 41).
+- Section 11(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1823,11 +1835,12 @@ no person shall sell any article under such a name or description as to lead an 
 
 (1) Every person commits an offence against this Act who wilfully acts in contravention of, or fails or refuses to comply with any provision of, this Act or any regulations made under this Act or any food standard, knowing that the action, failure, or refusal may create, directly or indirectly, a risk to human health.
 
-(2) Every person who commits an offence against subsection (1) is liable on conviction on indictment to imprisonment for a term not exceeding 12 months or a fine not exceeding $100,000, and, where the offence is a continuing one, to a further fine not exceeding $1,000 for every day or part of a day during which the offence continues.
+(2) Every person who commits an offence against subsection (1) is liable on conviction to imprisonment for a term not exceeding 12 months or a fine not exceeding $100,000, and, where the offence is a continuing one, to a further fine not exceeding $1,000 for every day or part of a day during which the offence continues.
 
 <details><summary>Amendment history</summary>
 
 - Section 11AA: inserted, on 1 July 1996, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/41-food-amendment-act-1996.md) of the Food Amendment Act 1996 (1996 No 41).
+- Section 11AA(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2279,14 +2292,14 @@ that person shall, in addition to satisfying that officer with respect to the ot
 
 #### 11Q Offences and penalties
 
-(1) Every individual who contravenes any of the provisions of [section 11O](#DLM50716) or [section 11P](#DLM50718) commits an offence and is liable,—
+(1) Every individual who contravenes any of the provisions of [section 11O](#DLM50716) or [section 11P](#DLM50718) commits an offence and is liable on conviction,—
 
 - (a) in any case where the court is satisfied that the individual intended to commit the offence, to a fine not exceeding $5,000:
 - (b) in any other case, to a fine not exceeding $3,000,—
 
 and, where the offence is a continuing one, to a further fine not exceeding $500 for every day or part of a day during which the offence continues.
 
-(2) Every body corporate who contravenes any of the provisions of [section 11O](#DLM50716) or [section 11P](#DLM50718) commits an offence and is liable,—
+(2) Every body corporate who contravenes any of the provisions of [section 11O](#DLM50716) or [section 11P](#DLM50718) commits an offence and is liable on conviction,—
 
 - (a) in any case where the court is satisfied that the body corporate intended to commit the offence, to a fine not exceeding $20,000:
 - (b) in any other case, to a fine not exceeding $5,000,—
@@ -2296,6 +2309,8 @@ and, where the offence is a continuing one, to a further fine not exceeding $1,0
 <details><summary>Amendment history</summary>
 
 - Section 11Q: inserted, on 1 July 1996, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/41-food-amendment-act-1996.md) of the Food Amendment Act 1996 (1996 No 41).
+- Section 11Q(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 11Q(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2565,14 +2580,14 @@ that person shall, on request by any other person, promptly tell the other perso
 
 (1) Every person commits an offence against this Act who fails to comply with the requirements of [section 11ZC](#DLM50757) or [section 11ZD](#DLM50759).
 
-(2) Every individual who commits an offence against subsection (1) is liable,—
+(2) Every individual who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in any case where the court is satisfied that the individual intended to commit the offence, to a fine not exceeding $5,000:
 - (b) in any other case, to a fine not exceeding $3,000,—
 
 and, where the offence is a continuing one, to a further fine not exceeding $500 for every day or part of a day during which the offence continues.
 
-(3) Every body corporate who commits an offence against subsection (1) is liable,—
+(3) Every body corporate who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in any case where the court is satisfied that the body corporate intended to commit the offence, to a fine not exceeding $20,000:
 - (b) in any other case, to a fine not exceeding $5,000,—
@@ -2582,6 +2597,8 @@ and, where the offence is a continuing one, to a further fine not exceeding $1,0
 <details><summary>Amendment history</summary>
 
 - Section 11ZE: inserted, on 1 July 1996, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/41-food-amendment-act-1996.md) of the Food Amendment Act 1996 (1996 No 41).
+- Section 11ZE(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 11ZE(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3003,25 +3020,15 @@ In any prosecution for an offence against this Act or against any regulations ma
 
 <a id="DLM51307"></a>
 
-#### 27 Jurisdiction of District Courts
+#### 27 Time for filing charging document
 
-(1) Subject to [section 11AA](#DLM50175), every offence against this Act or against any regulations made under this Act shall be punishable on summary conviction.
+(1) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this Act or any regulations made under it ends on the date that is 12 months after the date on which the offence was committed.
 
-(2) Notwithstanding anything in [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, any information in respect of any offence against this Act or against any regulations made under this Act may be laid at any time within 1 year after the time when the matter of the information arose.
-
-(3) The summons in any such proceedings shall not be made returnable in less than 14 days from the day on which it is served.
-
-(4) *\[Repealed\]*
-
-(5) *\[Repealed\]*
-
-1969 No 7 s 38; 1979 No 27 s 61
+(2) Subsection (1) does not apply to an offence against [section 11AA](#DLM50175).
 
 <details><summary>Amendment history</summary>
 
-- Section 27(1): amended, on 1 July 1996, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/41-food-amendment-act-1996.md) of the Food Amendment Act 1996 (1996 No 41).
-- Section 27(4): repealed, on 1 July 1996, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/41-food-amendment-act-1996.md) of the Food Amendment Act 1996 (1996 No 41).
-- Section 27(5): repealed, on 1 July 1996, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/41-food-amendment-act-1996.md) of the Food Amendment Act 1996 (1996 No 41).
+- Section 27: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3046,12 +3053,13 @@ In any prosecution for an offence against this Act or against any regulations ma
 
 #### 28 General penalty
 
-Every person who commits any offence against this Act for which no penalty is provided elsewhere than in this section is liable to imprisonment for a term not exceeding 3 months or a fine not exceeding $2,000, and, if the offence is a continuing one, to a further fine not exceeding $100 for every day or part of a day during which the offence has continued.
+Every person who commits any offence against this Act for which no penalty is provided elsewhere than in this section is liable on conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $2,000, and, if the offence is a continuing one, to a further fine not exceeding $100 for every day or part of a day during which the offence has continued.
 
 1969 No 7 s 39; 1979 No 27 s 62
 
 <details><summary>Amendment history</summary>
 
+- Section 28: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 28: amended, on 1 July 1996, by [section 19(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/41-food-amendment-act-1996.md) of the Food Amendment Act 1996 (1996 No 41).
 - Section 28: amended, on 1 July 1996, by [section 19(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/41-food-amendment-act-1996.md) of the Food Amendment Act 1996 (1996 No 41).
 
@@ -3434,88 +3442,11 @@ in respect of different classes of persons, foods, or other matters.
 
 </details>
 
-**Search and Surveillance Act 2012**
-
-2012-04-05
-
-see section 2
-
-<a id="DLM4842468"></a>
-
-#### 1 Title
-
-This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
-
-<a id="DLM4842469"></a>
-
-#### 2 Commencement
-
-(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
-
-(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
-
-(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
-
-(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
-
-<details><summary>Amendment history</summary>
-
-- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
-
-</details>
-
-<a id="DLM4842472"></a>
-
-## Part 1 General provisions
-
-<a id="DLM4842473"></a>
-
-#### 5 Purpose
-
-The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
-
-- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
-- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
-- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
-
-<a id="DLM4842474"></a>
-
-## Part 5 Amendments, repeals, and miscellaneous provisions
-
-<a id="DLM4842475"></a>
-
-### Subpart 4 Regulation-making powers, transitional provisions, and review provision
-
-### Transitional provisions
-
-<a id="DLM4842477"></a>
-
-#### 351 Transitional provision relating to provisions brought into force under section 2
-
-(1) Despite any amendment in Part 5 of this Act,—
-
-- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
-
-(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
-
-(3) In this section,—
-
-**authorising Act** means an Act amended by Part 5
-
-**continuing warrant** means a warrant or other authority issued under an authorising Act—
-
-- (a) before the relevant commencement; or
-- (b) on or after that date on an application made before that date
-
-**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
-
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Food Act 1981. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Food Act 1981. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3557,6 +3488,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 253](../2012/24-search-and-surveillance-act-2012.md#DLM2136989)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Environmental Protection Act 2011 (2011 No 14): [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997)
 
