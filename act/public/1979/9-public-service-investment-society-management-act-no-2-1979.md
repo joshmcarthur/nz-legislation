@@ -9,9 +9,9 @@ assent: "1979-07-05"
 
 # Public Service Investment Society Management Act (No 2) 1979
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/9-public-service-investment-society-management-act-no-2-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1979/9-public-service-investment-society-management-act-no-2-1979.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1979/9-public-service-investment-society-management-act-no-2-1979.md) · [Official version](https://www.legislation.govt.nz/act/public/1979/9/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/9-public-service-investment-society-management-act-no-2-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1979/9-public-service-investment-society-management-act-no-2-1979.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1979/9-public-service-investment-society-management-act-no-2-1979.md) · [Official version](https://www.legislation.govt.nz/act/public/1979/9/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2010
+**Version as at:** 1 July 2013
 
 **Assent:** 5 July 1979
 
@@ -296,13 +296,19 @@ provided that, where a security has been given over stock in trade, sale of that
 
 (1) It shall be the duty of all persons having possession and control of any books or records or documents or other property, whatsoever and wheresoever situated, belonging to any body corporate to which this Act applies forthwith after the commencement of this Act in the case of the Society or of any company specified in [Schedule 1](#DLM31555), or forthwith after the first manager (if any) is appointed in respect of any other company to which this Act applies, to deliver or yield up possession of all such books, records, documents, or other property as aforesaid to the manager in respect of the body corporate or to his authorised agent.
 
-(2) If any person fails for 14 days to comply with the requirements of subsection (1), he commits an offence, and is liable on summary conviction to a fine not exceeding $500 and to a further fine not exceeding $10 for every day after the expiration of those 14 days during which the offence has continued.
+(2) If any person fails for 14 days to comply with the requirements of subsection (1), he commits an offence, and is liable on conviction to a fine not exceeding $500 and to a further fine not exceeding $10 for every day after the expiration of those 14 days during which the offence has continued.
 
 (3) If any person fails to comply with the requirements of subsection (1), the manager may at any time certify the failure to the court (whether or not an offence has been committed under subsection (2)), and the court may thereupon inquire into the matter of the failure and, after hearing any witnesses who may be produced against or by or on behalf of the alleged offender, and after hearing any statement which may be offered in defence, may punish the offender in like manner as if he had been guilty of contempt of the court.
 
 (4) It shall be no defence to any proceedings under this section that the person in possession or control of any property as aforesaid is or was a trustee of the property for the Society or any company to which this Act applies or entitled to a lien or other charge over the property, or was a receiver or manager of the property.
 
 (5) The rights of any person who, in accordance with this section, delivers any property to the manager in respect of the Society or any company to which this Act applies or his authorised agent shall continue while the management continues as if the person had not so delivered the property; and on the termination of the management, subject to the provisions of this Act and unless the court otherwise orders, the property shall be returned to the person who delivered it or to someone who derives a right to possession of the property from that person. The provisions of this subsection shall apply whether the person who delivers the property is a receiver or manager, or a person entitled to a lien or charge in respect of the property, or any other person having any rights whatsoever in respect thereof.
+
+<details><summary>Amendment history</summary>
+
+- Section 16(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM31536"></a>
 
@@ -386,11 +392,17 @@ All costs, charges, liabilities, and expenses incurred in good faith by a manage
 - (a) with intent to defeat the purposes of this Act, destroys or alters any book, document, or record of any such body corporate, or sends or attempts to send out of New Zealand any such book, document, or record, or any property of any description belonging to or in the disposition or under the control of any such body corporate; or
 - (b) fails or refuses to answer to the best of his knowledge and ability any question which he may be asked by the manager in relation to any such book or document or record or property, or wilfully gives a false answer to any such question,—
 
-he commits an offence and is liable on conviction on indictment to imprisonment for a term not exceeding 2 years or to a fine not exceeding $5,000.
+he commits an offence and is liable on conviction to imprisonment for a term not exceeding 2 years or to a fine not exceeding $5,000.
 
 (2) If in any prosecution for an offence alleged to have been committed against this section it is proved that the person charged with the offence has destroyed or altered any book, document, or record as aforesaid, or has sent or attempted to send out of New Zealand any such book, document, or record, or any other thing, the onus of proving that in so doing he had not acted in contravention of this section shall lie on him.
 
 (3) *Amendment(s) incorporated in the [Act(s)](../1957/87-summary-proceedings-act-1957.md#DLM314314)*.
+
+<details><summary>Amendment history</summary>
+
+- Section 22(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM31550"></a>
 
@@ -484,7 +496,7 @@ Sections 41, 130 to 135, 152 to 162, subsections (2) and (2A) of section 354, an
 
 ### 1 General
 
-This is a reprint of the Public Service Investment Society Management Act (No 2) 1979. The reprint incorporates all the amendments to the Act as at 1 April 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Public Service Investment Society Management Act (No 2) 1979. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -524,6 +536,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [section 861](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401902)
 
