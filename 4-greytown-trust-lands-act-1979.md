@@ -9,9 +9,9 @@ assent: "1979-08-22"
 
 # Greytown District Trust Lands Act 1979
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1979/4-greytown-trust-lands-act-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1979/4-greytown-trust-lands-act-1979.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1979/4-greytown-trust-lands-act-1979.md) · [Official version](https://www.legislation.govt.nz/act/local/1979/4/en/2003-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1979/4-greytown-trust-lands-act-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1979/4-greytown-trust-lands-act-1979.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1979/4-greytown-trust-lands-act-1979.md) · [Official version](https://www.legislation.govt.nz/act/local/1979/4/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2003
+**Version as at:** 1 July 2013
 
 **Former title:** Greytown Trust Lands Act 1979
 
@@ -201,13 +201,14 @@ The following persons shall not be capable of being elected or appointed as a me
 - (a) the disqualification shall not take effect until the expiration of the time for appealing against conviction and, in the event of an appeal against conviction, until the appeal is determined; and
 - (b) the member concerned shall be deemed to have been granted leave of absence until the expiration of that time, and shall not be capable of acting as a member during the period of that leave of absence.
 
-(3) If any person does any act as a member after the person's office has become vacant under this section (other than under subsection (1)(c)) or while on leave of absence under subsection (2), the persons commits an offence and shall be liable on summary conviction to a fine not exceeding $100.
+(3) If any person does any act as a member after the person's office has become vacant under this section (other than under subsection (1)(c)) or while on leave of absence under subsection (2), the persons commits an offence and shall be liable on conviction to a fine not exceeding $100.
 
 <details><summary>Amendment history</summary>
 
 - Section 9: substituted, on 17 June 1986, by section 12 of the Local Government Amendment Act 1986 (1986 No 21).
 - Section 9(1)(c): substituted, on 26 August 1993, by [section 8(1)](../../public/1993/7-forests-amendment-act-1993.md#DLM293073) of the Greytown District Trust Lands Amendment Act 1993 (1993 No 7 (L)).
 - Section 9(1)(d): amended, on 26 August 1993, by [section 8(2)](../../public/1993/7-forests-amendment-act-1993.md#DLM293073) of the Greytown District Trust Lands Amendment Act 1993 (1993 No 7 (L)).
+- Section 9(3): amended, on 1 July 2013, by [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -717,7 +718,7 @@ The Greytown Trust Lands Act 1956 is hereby repealed.
 
 ### 1 General
 
-This is a reprint of the Greytown District Trust Lands Act 1979. The reprint incorporates all the amendments to the Act as at 1 July 2003, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Greytown District Trust Lands Act 1979. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -757,6 +758,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Local Electoral Amendment Act 2002 (2002 No 85): [section 52](../../public/2002/85-local-electoral-amendment-act-2002.md#DLM181939)
 
