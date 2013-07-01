@@ -10,9 +10,9 @@ gazetted: "2002-11-21"
 
 # Medicines (Standing Order) Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/373-medicines-standing-order-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/373-medicines-standing-order-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/373-medicines-standing-order-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/373/en/2011-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/373-medicines-standing-order-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/373-medicines-standing-order-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/373-medicines-standing-order-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/373/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2011
+**Version as at:** 1 July 2013
 
 Silvia Cartwright, Governor-General
 
@@ -197,7 +197,13 @@ A person who administers or supplies a medicine under a standing order must ensu
 - (b) a health provider:
 - (c) a practitioner who is an employer of a person who is permitted to supply or administer a medicine under a standing order.
 
-(3) Every person who commits an offence against these regulations is liable on summary conviction to a fine not exceeding $500.
+(3) Every person who commits an offence against these regulations is liable on conviction to a fine not exceeding $500.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(3): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM170138"></a>
 
@@ -271,7 +277,7 @@ Date of notification in *Gazette*: 21 November 2002.
 
 ### 1 General
 
-This is a reprint of the Medicines (Standing Order) Regulations 2002. The reprint incorporates all the amendments to the regulations as at 1 August 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Medicines (Standing Order) Regulations 2002. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -311,5 +317,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Medicines (Standing Order) Amendment Regulations 2011](../2011/246-medicines-standing-order-amendment-regulations-2011.md#DLM3867815) (SR 2011/246)
