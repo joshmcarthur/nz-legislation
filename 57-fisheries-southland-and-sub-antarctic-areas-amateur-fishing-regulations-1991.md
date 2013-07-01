@@ -10,9 +10,9 @@ gazetted: "1991-04-11"
 
 # Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1991/57/en/2012-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1991/57/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2012
+**Version as at:** 1 July 2013
 
 Catherine A Tizard, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry of Fisheries.
+These regulations are administered by the Ministry for Primary Industries.
 
 Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983, Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -615,9 +615,9 @@ No person shall take any red coral from the Southland and Sub-Antarctic Fishery 
 
 #### 7 Offences and penalties
 
-(1) A person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 if the person contravenes, or fails to comply with, any of [regulations 3A(1)](#DLM146176), [4(7)](#DLM146180), [4AA(5)](#DLM146190), [4AAB(3)](#DLM146193) or (4), [4A](#DLM146195), [5(1A) or (3)](#DLM146198), [5A](#DLM146302), [5AA(1)(a) or (2)](#DLM146305), [5B(2)](#DLM146310), [5C](#DLM1089619), or [6](#DLM146313).
+(1) A person commits an offence and is liable on conviction to a fine not exceeding $10,000 if the person contravenes, or fails to comply with, any of [regulations 3A(1)](#DLM146176), [4(7)](#DLM146180), [4AA(5)](#DLM146190), [4AAB(3)](#DLM146193) or (4), [4A](#DLM146195), [5(1A) or (3)](#DLM146198), [5A](#DLM146302), [5AA(1)(a) or (2)](#DLM146305), [5B(2)](#DLM146310), [5C](#DLM1089619), or [6](#DLM146313).
 
-(2) A person commits a serious non-commercial offence and is liable on summary conviction to a fine not exceeding $20,000 if the person contravenes, or fails to comply with, any of [regulations 4(8)](#DLM146180), [4AA(6)](#DLM146190), [4AAC(1)](#DLM1659700), [5(1B) or (4)](#DLM146198), [5AA(3)](#DLM146305), or [5B(3)](#DLM146310).
+(2) A person commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000 if the person contravenes, or fails to comply with, any of [regulations 4(8)](#DLM146180), [4AA(6)](#DLM146190), [4AAC(1)](#DLM1659700), [5(1B) or (4)](#DLM146198), [5AA(3)](#DLM146305), or [5B(3)](#DLM146310).
 
 (3) It is a defence to a charge of possessing more than the specified maximum daily number of any fish in contravention of these regulations if the defendant satisfies the court that the number of fish possessed in excess of the relevant specified daily number were not taken in breach of the regulations.
 
@@ -643,11 +643,13 @@ No person shall take any red coral from the Southland and Sub-Antarctic Fishery 
 <details><summary>Amendment history</summary>
 
 - Regulation 7: substituted, on 1 October 2001, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/272-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations (No 2) 2001 (SR 2001/272).
+- Regulation 7(1): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Regulation 7(1): amended, on 1 October 2009, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/251-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations (No 3) 2009 (SR 2009/251).
 - Regulation 7(1): amended, on 30 June 2009, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/177-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations (No 2) 2009 (SR 2009/177).
 - Regulation 7(1): amended, on 1 October 2007, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/246-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations (No 3) 2007 (SR 2007/246).
 - Regulation 7(1): amended, on 30 June 2005, by [regulation 7(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/141-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2005 (SR 2005/141).
 - Regulation 7(1): amended, on 30 June 2005, by [regulation 7(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/141-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2005 (SR 2005/141).
+- Regulation 7(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Regulation 7(2): amended, on 1 October 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/278-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations (No 2) 2008 (SR 2008/278).
 - Regulation 7(2): amended, on 30 June 2005, by [regulation 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/141-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2005 (SR 2005/141).
 - Regulation 7(4): added, on 30 June 2005, by [regulation 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/141-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2005 (SR 2005/141).
@@ -706,7 +708,7 @@ Date of notification in *Gazette*: 11 April 1991.
 
 ### 1 General
 
-This is a reprint of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991. The reprint incorporates all the amendments to the regulations as at 1 May 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -718,7 +720,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -748,6 +750,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/51-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) (SR 2012/51)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations (No 3) 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/251-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) (SR 2009/251)
 
