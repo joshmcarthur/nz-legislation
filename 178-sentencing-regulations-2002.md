@@ -10,9 +10,9 @@ gazetted: "2002-06-20"
 
 # Sentencing Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/178/en/2012-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/178/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2012
+**Version as at:** 1 July 2013
 
 Silvia Cartwright, Governor-General
 
@@ -1207,11 +1207,12 @@ You have the right to seek a review of the decision to serve you with this writt
 - (c) you are a secured party under a security agreement relating to the motor vehicle or the lessor of the motor vehicle under a lease, but have no relationship of another kind with the offender:
 - (d) the motor vehicle was let on hire at the material time in accordance with a rental service licence under the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612).
 
-To apply for a review, you must send an application to the court that issued this caution within 20 working days of the date that this written caution was served on you. Your application must include a statutory declaration stating why 1 or more of the grounds above applies. You may use [form 61](../1958/38-summary-proceedings-regulations-1958.md#DLM12123) of the Summary Proceedings Regulations 1958 as a guide on how to make your application. The [Summary Proceedings Regulations 1958](../1958/38-summary-proceedings-regulations-1958.md#DLM11295) are available online at www.legislation.govt.nz.
+To apply for a review, you must send an application to the court that issued this caution within 20 working days of the date that this written caution was served on you. Your application must include a statutory declaration stating why 1 or more of the grounds above applies.
 
 <details><summary>Amendment history</summary>
 
 - Schedule form 11B: inserted, on 1 December 2009, by [regulation 6](../2009/360-sentencing-amendment-regulations-2009.md#DLM2544480) of the Sentencing Amendment Regulations 2009 (SR 2009/360).
+- Schedule form 11B: amended, on 1 July 2013, by [regulation 15](../2013/183-summary-proceedings-amendment-regulations-2013.md#DLM5185637) of the Summary Proceedings Amendment Regulations 2013 (SR 2013/183).
 - Schedule form 11B: amended, on 1 August 2012, by [regulation 8(2)](../2012/132-sentencing-amendment-regulations-2012.md#DLM4508820) of the Sentencing Amendment Regulations 2012 (SR 2012/132).
 
 </details>
@@ -2337,7 +2338,7 @@ Date of notification in *Gazette*: 20 June 2002.
 
 ### 1 General
 
-This is a reprint of the Sentencing Regulations 2002. The reprint incorporates all the amendments to the regulations as at 1 August 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Sentencing Regulations 2002. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2377,6 +2378,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Summary Proceedings Amendment Regulations 2013 (SR 2013/183): [regulation 15](../2013/183-summary-proceedings-amendment-regulations-2013.md#DLM5185637)
 
 [Sentencing Amendment Regulations 2012](../2012/132-sentencing-amendment-regulations-2012.md#DLM4508838) (SR 2012/132)
 
