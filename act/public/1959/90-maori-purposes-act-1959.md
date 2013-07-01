@@ -2,16 +2,16 @@
 title: "Maori Purposes Act 1959"
 work: "act/public/1959/90"
 number: "1959 No 90"
-assent: "1959-10-22"
+assent: "1959-10-21"
 ---
 
 <a id="DLM323845"></a>
 
 # Maori Purposes Act 1959
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1959/90-maori-purposes-act-1959.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1959/90-maori-purposes-act-1959.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1959/90-maori-purposes-act-1959.md) · [Official version](https://www.legislation.govt.nz/act/public/1959/90/en/2012-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1959/90-maori-purposes-act-1959.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1959/90-maori-purposes-act-1959.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1959/90-maori-purposes-act-1959.md) · [Official version](https://www.legislation.govt.nz/act/public/1959/90/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 22 October 1959
 
@@ -182,7 +182,7 @@ provided that, where the waters of the Lake cover land adjoining Lake Rotoaira r
 - (b) at all times enter upon any boat or launch in or upon the Lake:
 - (c) exercise such powers as may be vested in wardens or stipendiary rangers, as the case may be, by this Part or by any regulations made under this Part.
 
-(2) Every person who assaults, resists, or obstructs any warden or stipendiary ranger in the execution of any powers conferred on him by this Part or by any regulations under this Part commits on offence against this Part.
+(2) Every person who assaults, resists, or obstructs any warden or stipendiary ranger in the execution of any powers conferred on him by this Part or by any regulations under this Part commits an offence against this Part.
 
 (3) The production by a warden or stipendiary ranger of his warrant of appointment shall be sufficient evidence of that appointment.
 
@@ -215,7 +215,13 @@ Every person commits an offence against this Part who does any act in contravent
 
 #### 11 Penalty for offences
 
-Every person who commits an offence against this Part is liable on summary conviction to a fine not exceeding $100.
+Every person who commits an offence against this Part is liable on conviction to a fine not exceeding $100.
+
+<details><summary>Amendment history</summary>
+
+- Section 11: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM323872"></a>
 
@@ -523,7 +529,7 @@ The following enactments are hereby repealed:
 
 ### 1 General
 
-This is a reprint of the Maori Purposes Act 1959. The reprint incorporates all the amendments to the Act as at 30 June 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Maori Purposes Act 1959. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -535,7 +541,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -565,6 +571,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45): [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Cadastral Survey Act 2002 (2002 No 12): [section 68(2)](../2002/12-cadastral-survey-act-2002.md#DLM142638)
 
