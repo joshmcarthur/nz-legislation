@@ -10,9 +10,9 @@ gazetted: "2009-10-22"
 
 # District Courts Fees Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/318/en/2013-02-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/318/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 February 2013
+**Version as at:** 1 July 2013
 
 Anand Satyanand, Governor-General
 
@@ -48,12 +48,61 @@ These regulations come into force on 20 November 2009.
 
 #### 3 Application
 
-(1) These regulations apply to—
+(1) These regulations apply to civil proceedings in a District Court.
 
-- (a) any civil proceedings taken in a District Court under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md); and
-- (b) any proceedings under [section 357](../../../act/public/2007/91-property-law-act-2007.md#DLM969630) of the Property Law Act 2007 (which relates to orders dispensing with, or directing the manner of, service of notices, cross-notices, or other documents).
+(2) Nothing in these regulations applies to—
 
-(2) Subject to subclause (1), these regulations do not apply to proceedings under an enactment other than the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) unless the enactment otherwise provides.
+- (a) applications under the following:
+  - (i) the [Harassment Act 1997](../../../act/public/1997/92-harassment-act-1997.md#DLM417077):
+  - (ii) the [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493):
+  - (iii) the [Criminal Proceeds (Recovery) Act 2009](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242):
+  - (iv) the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300):
+  - (v) the [Search and Surveillance Act 2012](../../../act/public/2012/24-search-and-surveillance-act-2012.md#DLM2136500); or
+- (b) matters under [Part 6](../2012/415-criminal-procedure-rules-2012.md#DLM4914133) of the Criminal Procedure Rules 2012 (access to court documents).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3: replaced, on 1 July 2013, by [regulation 4](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201047) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
+
+</details>
+
+<a id="DLM5455661"></a>
+
+#### 3A Interpretation
+
+In these regulations, unless the context otherwise requires,—
+
+**actual hearing fee** means the fee payable under item 11 of the fees table in respect of the actual hearing time
+
+**DCR** means District Courts rule
+
+**District Courts Rules** means the [District Courts Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+
+**document** has the meaning given in [DCR 1.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+
+**estimated hearing fee** means the fee payable under item 11 of the fees table in respect of the estimated hearing time
+
+**estimated hearing time** means the time allocated for a hearing and notified to the parties by the Registrar when written confirmation of the hearing date is given
+
+**fees table** means the table in the [Schedule](#DLM2438104)
+
+**initiating document** means,—
+
+- (a) in the case of a proceeding commenced by notice of claim, the notice of claim in form 2 filed under [DCR 2.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md); and
+- (b) in the case of an appeal or a cross-appeal, the notice of appeal or other document by which the appeal or cross-appeal is instituted; and
+- (c) in every other case, the first document (other than a caveat or an application for directions as to service) filed in the proceeding by the plaintiff that gives to the court and to the opposite party (if any) particulars of the claim made or of other relief sought by the plaintiff
+
+**item** means a matter described in the third column, and with the reference number given in the second column, of the fees table
+
+**scheduling fee** means the fee (if any) payable under item 10 of the fees table in respect of an application or proceeding
+
+**working day** has the meaning given in [DCR 1.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3A: inserted, on 1 July 2013, by [regulation 5](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201049) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
+
+</details>
 
 <a id="DLM2438129"></a>
 
@@ -61,7 +110,32 @@ These regulations come into force on 20 November 2009.
 
 (1) The fees payable for proceedings to which these regulations apply are those specified in the [Schedule](#DLM2438104); and all those fees must be prepaid.
 
-(2) Subclause (1) is subject to [regulations 5](#DLM2438106) and [6](#DLM2438108).
+(2) Subclause (1) is subject to [regulations 5](#DLM2438106), [6](#DLM2438108), and [10(1)](#DLM2438164).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(2): amended, on 1 July 2013, by [regulation 6](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201051) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
+
+</details>
+
+<a id="DLM5455664"></a>
+
+#### 4A Application of fee for item 11 (hearings)
+
+(1) The fee for item 11 applies in respect of the hearing of every application or proceeding, including—
+
+- (a) the hearing of every claim, counterclaim, cross-claim, and claim against a third or subsequent party; and
+- (b) the hearing of every appeal and cross-appeal; and
+- (c) the hearing of every interlocutory application; and
+- (d) the hearing of land valuation proceedings.
+
+(2) However, the fee for item 11 does not apply to a short trial (as allocated under [DCR 2.40](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)) following the filing of a notice of pursuit of claim or counterclaim.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4A: inserted, on 1 July 2013, by [regulation 7](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201053) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
+
+</details>
 
 <a id="DLM2438106"></a>
 
@@ -132,37 +206,107 @@ These regulations come into force on 20 November 2009.
 
 <a id="DLM2438163"></a>
 
-#### 9 Payment of fees for determining close of pleadings dates
+#### 9 Prepayment of scheduling fees and estimated hearing fees
 
-(1) If the close of pleadings date for a proceeding is determined under [High Court Rule 7.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (as applied by [rule 3.51.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009), the fee specified for item 7 of the [Schedule](#DLM2438104) is payable by the plaintiff in the proceeding by the earlier of the following days:
+(1) An applicant must pay a scheduling fee no later than—
 
-- (a) the working day before the commencement of the substantive hearing:
-- (b) the 30th working day after the close of pleadings date for the proceeding.
+- (a) 15 working days after the date on which the Registrar gives to the parties written confirmation of the date on which the hearing is scheduled to begin (the **scheduled hearing date**); or
+- (b) if the Registrar gives less than 15 working days' notice of the scheduled hearing date, a date specified by the Registrar.
 
-(2) Despite subclause (1), the fee ceases to be payable if the Registrar is, before the day by which the fee must be paid, notified that the proceeding has been settled or discontinued or abandoned.
+(2) The applicant must pay an estimated hearing fee,—
 
-(3) This regulation is subject to [regulations 5](#DLM2438106) and [6](#DLM2438108).
+- (a) if the estimated hearing time is 10 days or less, no later than—
+  - (i) 30 working days before the scheduled hearing date; or
+  - (ii) if the Registrar gives less than 30 working days' notice of the scheduled hearing date, the date specified by the Registrar; or
+- (b) if the estimated hearing time is more than 10 days, no later than—
+  - (i) 45 working days before the scheduled hearing date; or
+  - (ii) if the Registrar gives less than 45 working days' notice of the scheduled hearing date, the date specified by the Registrar.
+
+(3) If 2 or more proceedings are to be heard together, scheduling fees (if any) and hearing fees must be paid in respect of each proceeding unless the court otherwise directs.
+
+(4) For the purpose of subclause (3), a proceeding does not constitute 2 or more proceedings by reason only that it involves—
+
+- (a) a claim and 1 or more counterclaims, cross-claims, or claims against a third or subsequent party; or
+- (b) an appeal and 1 or more cross-appeals.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 9 heading: amended, on 4 February 2013, by [regulation 4(1)](../2012/407-district-courts-fees-amendment-regulations-no-2-2012.md#DLM4896322) of the District Courts Fees Amendment Regulations (No 2) 2012 (SR 2012/407).
-- Regulation 9(1): replaced, on 4 February 2013, by [regulation 4(2)](../2012/407-district-courts-fees-amendment-regulations-no-2-2012.md#DLM4896322) of the District Courts Fees Amendment Regulations (No 2) 2012 (SR 2012/407).
+- Regulation 9: replaced, on 1 July 2013, by [regulation 8](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201055) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
 
 </details>
 
 <a id="DLM2438164"></a>
 
-#### 10 Manner in which hearing fees to be prepaid
+#### 10 Failure to prepay scheduling fees or estimated hearing fees
 
-(1) The hearing fees specified in item 9 of the [Schedule](#DLM2438104) must be prepaid not later than the beginning of the hearing on the day or half-day to which they relate.
+(1) If a scheduling fee or an estimated hearing fee is not paid in accordance with [regulation 9](#DLM2438163), the Registrar may vacate the hearing.
 
-(2) A party who applies for a direction allocating or requiring the allocation of a hearing date under High Court Rule [7.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (as applied by [rule 3.51.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009) is responsible for the payment of the hearing fee or fees.
+(2) If the Registrar vacates a hearing under subclause (1), the Registrar must promptly notify the parties.
 
-(3) If a claim in any proceeding is discontinued but a counterclaim remains to be heard, the party still requiring the hearing is responsible for the payment of the hearing fee or fees for that hearing.
+<details><summary>Amendment history</summary>
 
-(4) If 2 or more proceedings are to be heard together, hearing fees must be paid for each proceeding unless the Court otherwise directs.
+- Regulation 10: replaced, on 1 July 2013, by [regulation 8](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201055) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
 
-(5) This regulation is subject to regulations 5 and 6.
+</details>
+
+<a id="DLM5455644"></a>
+
+#### 10A Payment of balance of hearing fees if hearing exceeds estimated hearing time
+
+(1) If the actual hearing time exceeds the estimated hearing time, the applicant must pay, on the final day of the hearing, the balance of the hearing fee (being the actual hearing fee less any amount that has been prepaid).
+
+(2) Subclause (1) is subject to any order made under [regulation 10D(2)(b)(ii)](#DLM5455646).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10A: inserted, on 1 July 2013, by [regulation 8](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201055) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
+
+</details>
+
+<a id="DLM5455669"></a>
+
+#### 10B Refund of prepaid hearing fees if hearing shorter than estimated hearing time
+
+If the actual hearing time is less than the estimated hearing time, the Registrar must refund to the applicant the portion of any prepaid hearing fee that relates to the period of hearing time not used.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10B: inserted, on 1 July 2013, by [regulation 8](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201055) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
+
+</details>
+
+<a id="DLM5455671"></a>
+
+#### 10C Refund of prepaid hearing fees if proceeding settled, discontinued, abandoned, or determined before hearing date
+
+(1) If a proceeding is settled, discontinued, abandoned, or determined before the hearing date, the Registrar must refund any prepaid hearing fee to the applicant.
+
+(2) However, subclause (1) does not apply if a counterclaim, cross-claim, claim against a third or subsequent party, or cross-appeal remains to be heard (*see* [regulation 10D](#DLM5455646)).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10C: inserted, on 1 July 2013, by [regulation 8](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201055) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
+
+</details>
+
+<a id="DLM5455646"></a>
+
+#### 10D Hearing fees in proceedings involving counterclaims, cross-claims, claims against third or subsequent parties, or cross-appeals
+
+(1) This regulation applies if a hearing involves 1 or more counterclaims, cross-claims, claims against a third or subsequent party, or cross-appeals.
+
+(2) At the end of the hearing, the court—
+
+- (a) may give a direction as to what portion of the scheduling fee and actual hearing fee each party is liable to pay; and
+- (b) may, in order to give effect to a direction under paragraph (a), make 1 or both of the following orders:
+  - (i) an order that a party other than the applicant pay an amount to the applicant:
+  - (ii) an order that a portion of the balance of the hearing fee payable under [regulation 10A](#DLM5455644) (if applicable) be paid by a party other than the applicant.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10D: inserted, on 1 July 2013, by [regulation 8](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201055) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
+
+</details>
 
 <a id="DLM2438165"></a>
 
@@ -172,15 +316,28 @@ The fees fixed by these regulations are inclusive of goods and services tax.
 
 <a id="DLM2438166"></a>
 
-#### 12 Revocation
+#### 12 Transitional and savings provision
 
-(1) The [District Courts Fees Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/106-district-courts-fees-regulations-2001.md) (SR 2001/106) are consequentially revoked.
+(1) In respect of proceedings commenced before 1 July 2013,—
 
-(2) No further fee is payable under the [District Courts Fees Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/106-district-courts-fees-regulations-2001.md) for proceedings commenced before the date on which these regulations come into force, and the appropriate fees, if any, set out in the Schedule of these regulations are payable in respect of any step taken on or after that date.
+- (a) these regulations as in force immediately before 1 July 2013 apply in respect of any step taken before that date; and
+- (b) these regulations as in force on and from 1 July 2013 apply in respect of any step taken on or after that date.
+
+(2) However,—
+
+- (a) item 12 of the fees table as in force immediately before 1 July 2013 continues to apply until immediately before the date on which [regulation 11(3)](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201001) of the District Courts Fees Amendment Regulations 2013 (the **amendment regulations**) comes into force; and
+- (b) item 13 of the fees table as in force immediately before 1 July 2013 continues to apply until immediately before the date on which [regulation 11(2)](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201001) of the amendment regulations comes into force; and
+- (c) item 14 of the fees table as in force immediately before 1 July 2013 continues to apply until immediately before the date on which [regulation 11(5)](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201001) of the amendment regulations comes into force.
 
 2009-11-20
 
 [District Courts Fees Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/106-district-courts-fees-regulations-2001.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12: replaced, on 1 July 2013, by [regulation 9](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201057) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
+
+</details>
 
 <a id="DLM2438104"></a>
 
@@ -190,67 +347,72 @@ The fees fixed by these regulations are inclusive of goods and services tax.
 
 <details><summary>Amendment history</summary>
 
-- Schedule: substituted, on 1 July 2011, by [regulation 4](../2011/160-district-courts-fees-amendment-regulations-2011.md#DLM3745105) of the District Courts Fees Amendment Regulations 2011 (SR 2011/160).
+- Schedule: replaced, on 1 July 2013, by [regulation 10](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201030) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
 
 </details>
 
-|  |  | **$** |
-| --- | --- | --- |
-| 1 | Filing of the original document commencing any proceeding (other than an interlocutory proceeding) to which these regulations apply, unless otherwise provided for | 169.20 |
-|  | For the purposes of this item, the original document commencing any proceeding is,— |  |
-|  | - (a) in the case of a proceeding commenced by notice of claim, the notice of claim in [form 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) filed under [rule 2.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009; and |  |
-|  | - (b) in the case of an appeal or cross-appeal, the notice of appeal or other document by which the appeal or cross-appeal is instituted; and |  |
-|  | - (c) in every other case, the first document (other than a caveat or an application for directions as to service) filed in the proceeding by the plaintiff that gives to the court and to the opposite party (if any) particulars of the claim made or other relief sought by the plaintiff. |  |
-| 2 | Filing an interlocutory application (including an application for summary judgment) | 223.50 |
-|  | However, no fee is payable for an application made under [High Court Rule 5.41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (as applied by [rule 3.37.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009). |  |
-| 3 | Filing— | 72.50 |
-|  | - (a) a statement of defence; or |  |
-|  | - (b) an amended statement of defence; or |  |
-|  | - (c) an amended statement of claim; or |  |
-|  | - (ca) an amended notice of claim; or |  |
-|  | - (d) an appearance |  |
-| 4 | Filing a counterclaim, or statement of defence and counterclaim if both are included in 1 document | 169.20 |
-| 5 | Filing the first affidavit filed by a party in answer to an affidavit filed in support of an interlocutory application for summary judgment | 84.60 |
-| 6 | Filing— | 906.30 |
-|  | - (a) a notice of pursuit of claim in [form 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) under [rule 2.17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009; or |  |
-|  | - (b) a notice of pursuit of counterclaim in [form 6CC](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) under [rule 2.27](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009 |  |
-|  | This fee includes the claim allocation process, and the Short Trial or the Judicial Settlement Conference. |  |
-| 7 | Determination of the close of pleadings date for a proceeding (other than for an interlocutory proceeding or an appeal or cross-appeal or a hearing for an undefended demand for an unliquidated amount) | 906.30 |
-| 8 | Setting down appeal or cross-appeal for hearing | 906.30 |
-| 9 | Hearing fee,—<br>- (a) in the case of a trial that is allocated on dismissal of an application for summary judgment, for each half-day or part of a half-day; and<br>- (b) in the case of a trial that is allocated after a judicial conference, for each half-day or part of each half-day; and<br>- (c) in every other case, for each half-day or part of a half-day after the first half-day.<br>This item applies, unless otherwise provided, in respect of the hearing of every proceeding, including the hearing of every appeal and every cross-appeal, and the hearing of every interlocutory application. | 906.30 |
-| 10 | Sealing the original copy of any document (this includes filing application for judgment in [form 6A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), and application for judgment (for counterclaim) in [form 6CCA](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)) | 48.30 |
-|  | However, no sealing fee is payable in respect of any order made in an interlocutory proceeding, other than an order made on a summary judgment application. |  |
-| 11 | Attendance before Registrar in inquiry or reference or examination of witnesses by Registrar under an order of the court | 404.80 |
-| 12 | Filing application for an attachment order | 96.70 |
-| 13 | Filing application under [section 84B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 for an examination of judgment debtor | 108.80 |
-| 14 | Filing application for distress warrant or warrant for recovery of specific chattels or warrant for recovery of land | 66.50 |
-| 15 | Filing application under [rule 3.24](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009 for an order that a witness be examined otherwise than at the time and place appointed for the hearing of the proceeding | 175.20 |
-| 16 | Filing application under [rule 15.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009 for an order that any party be examined, for each party | 163.10 |
-| 17 | Application for an interim charging order or a final charging order | 96.70 |
-| 18 | Filing affidavit in support of garnishee summons | 126.90 |
-| 19 | Issue of certificate of judgment or order | 36.30 |
-| 20 | Searching or inspecting the formal court record kept in an office of a court ([rule 3.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009) | 25.56 |
-| 21 | Request for access to a document under [rule 3.15.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009, or application under [rule 3.19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009 for permission to access documents, court files, or formal court record, but no fee is payable if a fee has been paid under item 20 in respect of the same matter | 25.56 |
-| 22 | Copy of any document, other than a document specified in item 23, per page | actual and reasonable costs |
-| 23 | Copy of notes of District Court Judge or Registrar, or of any judgment or order (other than a copy supplied to a party to the proceeding),— |  |
-|  | - (a) not exceeding 5 pages | 18.10 |
-|  | - (b) exceeding 5 pages but not exceeding 50 pages | 36.30 |
-|  | - (c) exceeding 50 pages but not exceeding 75 pages | 48.30 |
-|  | - (d) exceeding 75 pages | 60.40 |
-| 24 | For faxing documents at the request of a party (except where documents have to be faxed for operational reasons) | $2.40 plus, per page faxed, $1.20 |
-| 25 | For expenses of execution of any warrant of committal or writ of arrest: the actual expenses incurred by the bailiff or constable, including the costs of conveyance and lodging in prison of the person arrested |  |
-| 26 | For storage, cartage, and removal of goods, or advertising of goods for sale: actual and reasonable disbursements |  |
-| 27 | For each person left in possession of any premises: fees, allowances, and expenses as allowed to a witness in accordance with the [Witnesses and Interpreters Fees Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/124-witnesses-and-interpreters-fees-regulations-1974.md) |  |
-
-<details><summary>Amendment history</summary>
-
-- Schedule item 3(ca): inserted, on 14 June 2012, by [regulation 4(1)](../2012/84-district-courts-fees-amendment-regulations-2012.md#DLM4448308) of the District Courts Fees Amendment Regulations 2012 (SR 2012/84).
-- Schedule item 7: amended, on 4 February 2013, by [regulation 5(1)](../2012/407-district-courts-fees-amendment-regulations-no-2-2012.md#DLM4896323) of the District Courts Fees Amendment Regulations (No 2) 2012 (SR 2012/407).
-- Schedule item 9: replaced, on 14 June 2012, by [regulation 4(2)](../2012/84-district-courts-fees-amendment-regulations-2012.md#DLM4448308) of the District Courts Fees Amendment Regulations 2012 (SR 2012/84).
-- Schedule item 9(b): replaced, on 4 February 2013, by [regulation 5(2)](../2012/407-district-courts-fees-amendment-regulations-no-2-2012.md#DLM4896323) of the District Courts Fees Amendment Regulations (No 2) 2012 (SR 2012/407).
-- Schedule item 9(c): inserted, on 4 February 2013, by [regulation 5(2)](../2012/407-district-courts-fees-amendment-regulations-no-2-2012.md#DLM4896323) of the District Courts Fees Amendment Regulations (No 2) 2012 (SR 2012/407).
-
-</details>
+| **Category** |  | **Item** | **Matter for which fee is payable** |  | **Fee ($)** |
+| --- | --- | --- | --- | --- | --- |
+| *Documents initiating proceedings* |  | 1 | Filing an initiating document (as defined in regulation 3A), unless a different filing fee is prescribed for that document elsewhere in the fees table |  | 200 |
+|  | 2 |  | Filing a claim, an objection, an application, or other proceedings under section 21 of the Land Valuation Proceedings Act 1948 |  | 50 |
+|  |  |  |  |  |  |
+| *Interlocutory applications* |  | 3 | Filing an interlocutory application (including an application for summary judgment and a review of a Registrar's decision),— |  |  |
+|  |  |  | - (a) in the case of an application made under rule 5.41 of the High Court Rules (as applied by DCR 3.37.6) |  | no fee |
+|  |  |  | - (b) in the case of an application to vary, discharge, or suspend an attachment order made under section 84M of the District Courts Act 1947 |  | no fee |
+|  |  |  | - (c) in any other case |  | 250 |
+|  |  | 4 | Filing an application under DCR 3.24 for an order that a witness be examined otherwise than at the time and place appointed for the hearing of the proceeding |  | 180 |
+|  |  |  |  |  |  |
+| *Statements of defence and other documents in response* |  | 5 | Filing— |  |  |
+|  |  |  | - (a) a statement of defence |  | 75 |
+|  |  |  | - (b) an amended statement of defence |  | 75 |
+|  |  |  | - (c) an amended statement of claim |  | 75 |
+|  |  |  | - (d) an amended notice of claim |  | 75 |
+|  |  |  | - (e) an appearance |  | 75 |
+|  |  | 6 | Filing a counterclaim (which may include in the same document, for no additional fee, a statement of defence) |  | 200 |
+|  |  | 7 | Filing the first affidavit filed by a party in answer to an affidavit filed in support of an interlocutory application for summary judgment |  | 90 |
+|  |  |  |  |  |  |
+| *Other filing fees* |  | 8 | Filing— |  |  |
+|  |  |  | - (a) a notice of pursuit of claim in form 6 of the District Courts Rules under DCR 2.17 |  | 900 |
+|  |  |  | - (b) a notice of pursuit of counterclaim in form 6CC of the District Courts Rules under DCR 2.27 |  | 900 |
+|  |  |  | **Note:** The fee for item 8 includes the claim allocation process and the short trial (DCR 2.40) or the judicial settlement conference (DCR 2.47) |  |  |
+|  |  | 9 | Filing— |  |  |
+|  |  |  | - (a) an application for judgment in form 6A of the District Courts Rules (the fee for this item also covers sealing of the judgment) |  | 90 |
+|  |  |  | - (b) an application for judgment (for counterclaim) in form 6CCA of the District Courts Rules (the fee for this item also covers sealing of the judgment) |  | 90 |
+|  |  |  |  |  |  |
+| *Scheduling* |  | 10 | For scheduling the hearing date for an application or a proceeding,— |  |  |
+|  |  |  | - (a) in the case of an interlocutory application |  | no fee |
+|  |  |  | - (b) in any other case |  | 900 |
+|  |  |  |  |  |  |
+| *Hearings (see regulation 4A)* |  | 11 | Hearing fee for each half-day or part of a half-day after the first half-day |  | 900 |
+|  |  |  |  |  |  |
+| *Attendance before Registrar* |  | 12 | Attendance before a Registrar in an inquiry or a reference |  | 400 |
+|  | 13 |  | Examination of witnesses by Registrar under an order of the court |  | 400 |
+|  |  |  |  |  |  |
+| *Enforcing judgments* |  | 14 | Filing an application under DCR 15.3 for an order that any party be examined, for each party |  | 180 |
+|  |  | 15 | Filing an application for an interim charging order or a final charging order |  | 250 |
+|  |  | 16 | Filing an affidavit in support of garnishee summons |  | 250 |
+|  |  | 17 | For expenses of execution of any warrant of committal or writ of arrest<br>**Note:** For the purposes of this item, **actual expenses** means the actual expenses incurred by the bailiff or constable, including the costs of conveyance and lodging in prison of the person arrested |  | actual expenses |
+|  |  | 18 | For storage, cartage, and removal of goods, advertising goods for sale, or auctioning or otherwise disposing of goods |  | actual and reasonable disbursements |
+|  |  | 19 | For each person left in possession of any premises<br>**Note:** For the purposes of this item, **fees, allowances, and expenses** means fees, allowances, and expenses as allowed to a witness in accordance with the Witnesses and Interpreters Fees Regulations 1974 |  | fees, allowances, and expenses |
+|  |  |  |  |  |  |
+| *Administrative fees* |  | 20 | Sealing the original copy of any document |  | 50 |
+|  | 21 |  | Issuing a certificate of judgment or order |  | 50 |
+|  | 22 |  | Copying any document (other than a document specified in item 23)— |  |  |
+|  |  |  | - (a) for the first copy of any part or parts of the court file or any document relating to the proceeding that is provided to a party to the proceeding or that party's counsel |  | no fee |
+|  |  |  | - (b) where paragraph (a) does not apply,— |  |  |
+|  |  |  |  | - (i) for each black and white page | 0.20 |
+|  |  |  |  | - (ii) for each colour page | 0.40 |
+|  |  |  |  | - (iii) for documents in electronic form | actual and reasonable costs |
+|  |  | 23 | Copying a judgment or order,— |  |  |
+|  |  |  | - (a) for the first copy provided to a party to the proceeding or that party's counsel |  | no fee |
+|  |  |  | - (b) where paragraph (a) does not apply |  | 10 |
+|  |  |  |  |  |  |
+| *Searching and accessing court records* |  | 24 | Searching or inspecting the formal court record kept in an office of a court (DCR 3.13)— |  |  |
+|  |  |  | - (a) for the first name or case searched |  | 30 |
+|  |  |  | - (b) for each additional name or case searched |  | 5 |
+|  |  | 25 | Requesting access to a document under DCR 3.15.4, or applying under DCR 3.19 for permission to access documents, a court file, or the formal court record,— |  |  |
+|  |  |  | - (a) if a fee has been paid under item 24 in respect of the document, court file, or formal court record |  | no fee |
+|  |  |  | - (b) in any other case |  | 30 |
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
@@ -262,7 +424,7 @@ Date of notification in *Gazette*: 22 October 2009.
 
 ### 1 General
 
-This is a reprint of the District Courts Fees Regulations 2009. The reprint incorporates all the amendments to the regulations as at 4 February 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the District Courts Fees Regulations 2009. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -303,8 +465,4 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-[District Courts Fees Amendment Regulations (No 2) 2012](../2012/407-district-courts-fees-amendment-regulations-no-2-2012.md#DLM4896314) (SR 2012/407)
-
-[District Courts Fees Amendment Regulations 2012](../2012/84-district-courts-fees-amendment-regulations-2012.md#DLM4448300) (SR 2012/84)
-
-[District Courts Fees Amendment Regulations 2011](../2011/160-district-courts-fees-amendment-regulations-2011.md#DLM3745109) (SR 2011/160)
+[District Courts Fees Amendment Regulations 2013](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201073) (SR 2013/213)
