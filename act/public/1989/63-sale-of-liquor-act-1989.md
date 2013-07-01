@@ -9,9 +9,9 @@ assent: "1989-08-17"
 
 # Sale of Liquor Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/63-sale-of-liquor-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/63-sale-of-liquor-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/63/en/2013-06-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/63-sale-of-liquor-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/63-sale-of-liquor-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/63/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 June 2013
+**Version as at:** 1 July 2013
 
 **Assent:** 17 August 1989
 
@@ -2213,11 +2213,18 @@ Where any person has neglected or omitted to do any act or thing in the precise 
 
 (2) *\[Repealed\]*
 
-(3) The provisions of [section 78](../1957/87-summary-proceedings-act-1957.md#DLM311855) of the Summary Proceedings Act 1957, so far as they are applicable and with the necessary modifications, shall apply to any case stated under this section as if the reference in subsection (3) of that section to either party were a reference to any party to the proceedings before the Authority or Agency.
+(3) The High Court may order the removal into the Court of Appeal of any case stated under this section; and on the removal the Court of Appeal has the same power to adjudicate on the proceedings as the High Court had.
+
+(4) Either party may, with the leave of the High Court or of the Court of Appeal, appeal to the Court of Appeal against any decision of the High Court on a case stated under this section, and [subpart 8](../2011/81-criminal-procedure-act-2011.md#DLM3360482) of Part 6 of the Criminal Procedure Act 2011 applies as far as applicable with the necessary modifications as if it were an appeal under [section 303](../2011/81-criminal-procedure-act-2011.md#DLM3360492) of that Act.
+
+(5) On the removal of any case to the Court of Appeal or on an appeal to the Court of Appeal under this section, the decision of the Court of Appeal is final; and the same judgment must be entered in the High Court, and the same execution and other consequences and proceedings follow, as if the decision had been given in the High Court.
 
 <details><summary>Amendment history</summary>
 
 - Section 112(2): repealed, on 15 August 1991, by [section 3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) of the Judicature Amendment Act 1991 (1991 No 60).
+- Section 112(3): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 112(4): inserted, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 112(5): inserted, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2606,16 +2613,18 @@ In considering any application for the renewal of a manager's certificate, the L
 - (a) require the production of any licence, or any book, notice, record, list, or other document that is required by this Act to be kept, and examine and make copies of it; and
 - (b) require the licensee or manager to provide any information or assistance reasonably required by the inspector relating to any matter within the duties of the licensee or manager.
 
-(4) Every person commits an offence and is liable to a fine not exceeding $2,000 who, without reasonable excuse, refuses or fails to admit to any licensed premises any inspector who demands entry under this section.
+(4) Every person commits an offence and is liable on conviction to a fine not exceeding $2,000 who, without reasonable excuse, refuses or fails to admit to any licensed premises any inspector who demands entry under this section.
 
-(5) Every person commits an offence and is liable to a fine not exceeding $2,000 who, being the licensee or a manager of any licensed premises, without reasonable excuse, refuses or fails—
+(5) Every person commits an offence and is liable on conviction to a fine not exceeding $2,000 who, being the licensee or a manager of any licensed premises, without reasonable excuse, refuses or fails—
 
 - (a) to produce the licence or any document when required to do so under paragraph (a) of subsection (3); or
 - (b) to provide any assistance or information when required to do so under paragraph (b) of that subsection.
 
 <details><summary>Amendment history</summary>
 
+- Section 131(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 131(4): amended, on 1 December 1999, by [section 75(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 131(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 131(5): amended, on 1 December 1999, by [section 75(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 
 </details>
@@ -3166,10 +3175,11 @@ unless and until that party exercises that right of appeal and the appeal is fin
 
 #### 151 Sales by unlicensed person
 
-Every person commits an offence and is liable to imprisonment for a term not exceeding 3 months or a fine not exceeding $40,000 who, not being the holder of a licence, sells, or exposes or keeps for sale, any liquor.
+Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $40,000 who, not being the holder of a licence, sells, or exposes or keeps for sale, any liquor.
 
 <details><summary>Amendment history</summary>
 
+- Section 151: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 151: amended, on 1 December 1999, by [section 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 
 </details>
@@ -3178,10 +3188,11 @@ Every person commits an offence and is liable to imprisonment for a term not exc
 
 #### 152 Allowing unlicensed premises to be used for sale of liquor
 
-Every person commits an offence and is liable to imprisonment for a term not exceeding 3 months or a fine not exceeding $40,000 who, being the occupier or one of the occupiers of any unlicensed premises, allows any other person to sell, or expose or keep for sale, any liquor on or from the premises.
+Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $40,000 who, being the occupier or one of the occupiers of any unlicensed premises, allows any other person to sell, or expose or keep for sale, any liquor on or from the premises.
 
 <details><summary>Amendment history</summary>
 
+- Section 152: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 152: amended, on 1 December 1999, by [section 79](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 
 </details>
@@ -3190,7 +3201,7 @@ Every person commits an offence and is liable to imprisonment for a term not exc
 
 #### 153 Use of unlicensed premises as place of resort for consumption of liquor
 
-(1) Every person commits an offence and is liable to a fine not exceeding $20,000 who, being the occupier or having or taking part in the care, management, or control of any unlicensed premises, allows those premises to be kept or used as a place of resort for the consumption of liquor.
+(1) Every person commits an offence and is liable on conviction to a fine not exceeding $20,000 who, being the occupier or having or taking part in the care, management, or control of any unlicensed premises, allows those premises to be kept or used as a place of resort for the consumption of liquor.
 
 (2) Subsection (1) does not apply to the consumption of liquor—
 
@@ -3203,6 +3214,7 @@ Every person commits an offence and is liable to imprisonment for a term not exc
 
 <details><summary>Amendment history</summary>
 
+- Section 153(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 153(1): amended, on 1 December 1999, by [section 80](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 
 </details>
@@ -3211,7 +3223,7 @@ Every person commits an offence and is liable to imprisonment for a term not exc
 
 #### 154 Persons found on unlicensed premises kept as place of resort for consumption of liquor
 
-(1) Every person commits an offence and is liable to a fine not exceeding $2,000 who, not being a constable in the execution of his or her duty, is found on any unlicensed premises kept or used in breach of [section 153](#DLM166335).
+(1) Every person commits an offence and is liable on conviction to a fine not exceeding $2,000 who, not being a constable in the execution of his or her duty, is found on any unlicensed premises kept or used in breach of [section 153](#DLM166335).
 
 (2) It is a defence to a charge under subsection (1) if the defendant satisfies the court that he or she—
 
@@ -3220,6 +3232,7 @@ Every person commits an offence and is liable to imprisonment for a term not exc
 
 <details><summary>Amendment history</summary>
 
+- Section 154(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 154(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 154(1): amended, on 1 December 1999, by [section 81](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 
@@ -3237,11 +3250,12 @@ Every person commits an offence and is liable to imprisonment for a term not exc
 
 #### 154A Promotion of excessive consumption of alcohol
 
-Every person commits an offence and is liable to a fine not exceeding $5,000 who, being a licensee or manager of licensed premises, does anything in the promotion of the business conducted on the premises, or in the promotion of any event or activity held or conducted on the premises, that is intended or likely to encourage persons on the licensed premises to consume alcohol to an excessive extent.
+Every person commits an offence and is liable on conviction to a fine not exceeding $5,000 who, being a licensee or manager of licensed premises, does anything in the promotion of the business conducted on the premises, or in the promotion of any event or activity held or conducted on the premises, that is intended or likely to encourage persons on the licensed premises to consume alcohol to an excessive extent.
 
 <details><summary>Amendment history</summary>
 
 - Section 154A: inserted, on 1 December 1999, by [section 82](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 154A: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3251,9 +3265,9 @@ Every person commits an offence and is liable to a fine not exceeding $5,000 who
 
 #### 155 Sale or supply of liquor to minors
 
-(1) Every person commits an offence and is liable to the penalty set out in subsection (2A) who, being the licensee or a manager of any licensed premises, sells or supplies any liquor, or allows any liquor to be sold or supplied, on or from the licensed premises to any person who is under the age of 18 years.
+(1) Every person commits an offence and is liable on conviction to the penalty set out in subsection (2A) who, being the licensee or a manager of any licensed premises, sells or supplies any liquor, or allows any liquor to be sold or supplied, on or from the licensed premises to any person who is under the age of 18 years.
 
-(2) Every person commits an offence and is liable to the penalty set out in subsection (2A) who, not being the licensee or a manager of any licensed premises, sells or supplies any liquor, on or from the licensed premises to any person who is under the age of 18 years.
+(2) Every person commits an offence and is liable on conviction to the penalty set out in subsection (2A) who, not being the licensee or a manager of any licensed premises, sells or supplies any liquor, on or from the licensed premises to any person who is under the age of 18 years.
 
 (2A) The penalty is,—
 
@@ -3274,8 +3288,10 @@ Every person commits an offence and is liable to a fine not exceeding $5,000 who
 
 <details><summary>Amendment history</summary>
 
+- Section 155(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 155(1): amended, on 1 December 1999, by [section 83(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 155(1): amended, on 1 December 1999, by [section 83(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 155(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 155(2): amended, on 1 December 1999, by [section 83(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 155(2): amended, on 1 December 1999, by [section 83(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 155(2A): inserted, on 1 December 1999, by [section 83(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
@@ -3340,7 +3356,7 @@ Subsections (1) and (2) of [section 155](#DLM166343) do not apply to the supply 
 
 #### 160 Purchasing liquor for minors
 
-(1) Every person commits an offence and is liable to a fine not exceeding $2,000 who purchases or acquires any liquor on or from any licensed premises with the intention of supplying the liquor, or any of it, to any person who is under the age of 18 years.
+(1) Every person commits an offence and is liable on conviction to a fine not exceeding $2,000 who purchases or acquires any liquor on or from any licensed premises with the intention of supplying the liquor, or any of it, to any person who is under the age of 18 years.
 
 (2) Subsection (1) applies irrespective of any liability that may attach to the licensee or any manager or other person in respect of the sale or supply of the liquor.
 
@@ -3355,6 +3371,7 @@ Subsections (1) and (2) of [section 155](#DLM166343) do not apply to the supply 
 
 <details><summary>Amendment history</summary>
 
+- Section 160(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 160(1): amended, on 1 December 1999, by [section 88(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 160(1): amended, on 1 December 1999, by [section 88(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 160(3)(a): repealed, on 1 December 1999, by [section 88(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
@@ -3369,7 +3386,7 @@ Subsections (1) and (2) of [section 155](#DLM166343) do not apply to the supply 
 
 (1) *\[Repealed\]*
 
-(2) Every person commits an offence and is liable to a fine not exceeding $2,000 who, being the licensee of any licensed premises, employs any person who is under the age of 18 years in any capacity in any restricted area on the licensed premises while that area is open for the sale of liquor.
+(2) Every person commits an offence and is liable on conviction to a fine not exceeding $2,000 who, being the licensee of any licensed premises, employs any person who is under the age of 18 years in any capacity in any restricted area on the licensed premises while that area is open for the sale of liquor.
 
 (3) Subsection (2) does not apply to the employment in a restricted area of any person—
 
@@ -3384,6 +3401,7 @@ Subsections (1) and (2) of [section 155](#DLM166343) do not apply to the supply 
 <details><summary>Amendment history</summary>
 
 - Section 161(1): repealed, on 12 December 1989, by section 2(1) of the Sale of Liquor Amendment Act (No 2) 1989 (1989 No 134).
+- Section 161(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 161(2): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 161(2): amended, on 1 December 1999, by [section 89(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 161(2): amended, on 1 December 1999, by [section 89(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
@@ -3439,12 +3457,13 @@ In [sections 162B to 162D](#DLM166380),—
 
 Where any person is alleged to have committed an infringement offence, that person may either—
 
-- (a) be proceeded against for the alleged offence under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742); or
+- (a) be proceeded against by filing a charging document under [section 14](../2011/81-criminal-procedure-act-2011.md#DLM3360057) of the Criminal Procedure Act 2011; or
 - (b) be served with an infringement notice as provided for in [section 162C](#DLM166382).
 
 <details><summary>Amendment history</summary>
 
 - Section 162B: inserted, on 1 December 1999, by [section 91](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 162B(a): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3454,7 +3473,7 @@ Where any person is alleged to have committed an infringement offence, that pers
 
 (1) Where a constable observes a person committing an infringement offence, or has reasonable cause to believe such an offence is being or has been committed by that person, an infringement notice in respect of that offence may be served on that person.
 
-(2) Any constable (not necessarily the constable who issued the notice) may deliver the infringement notice (or a copy of it) to the person alleged to have committed an infringement offence personally or by post addressed to that person's last known place of residence; and, in that case, for the purposes of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), it (or the copy) is to be treated as having been served on that person when it was posted.
+(2) Any constable (not necessarily the constable who issued the notice) may deliver the infringement notice (or a copy of it) to the person alleged to have committed an infringement offence personally or by post addressed to that person's last known place of residence; and, in that case, it (or the copy) is to be treated as having been served on that person when it was posted.
 
 (3) Every infringement notice must be in the prescribed form and must contain the following particulars:
 
@@ -3473,6 +3492,7 @@ Where any person is alleged to have committed an infringement offence, that pers
 
 - Section 162C: inserted, on 1 December 1999, by [section 91](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 162C(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 162C(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 162C(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -3494,9 +3514,9 @@ All infringement fees paid in respect of infringement offences must be paid into
 
 #### 163 Minors in restricted areas or supervised areas
 
-(1) Every person commits an offence and is liable to a fine not exceeding $1,000 who, being under the age of 18 years, is found in any restricted area on any licensed premises.
+(1) Every person commits an offence and is liable on conviction to a fine not exceeding $1,000 who, being under the age of 18 years, is found in any restricted area on any licensed premises.
 
-(2) Every person commits an offence and is liable to a fine not exceeding $1,000 who, being under the age of 18 years, is found in any supervised area on any licensed premises unless that person is accompanied by his or her parent or guardian.
+(2) Every person commits an offence and is liable on conviction to a fine not exceeding $1,000 who, being under the age of 18 years, is found in any supervised area on any licensed premises unless that person is accompanied by his or her parent or guardian.
 
 (3) Subsections (1) and (2) do not apply to any person—
 
@@ -3514,7 +3534,9 @@ All infringement fees paid in respect of infringement offences must be paid into
 <details><summary>Amendment history</summary>
 
 - Section 163(1): substituted, on 1 December 1999, by [section 92(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 163(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 163(2): substituted, on 1 December 1999, by [section 92(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 163(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 163(3)(c): repealed, on 1 December 1999, by [section 92(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 163(3)(d): added, on 1 December 1999, by [section 92(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 163(4): added, on 6 April 2004, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
@@ -3526,7 +3548,7 @@ All infringement fees paid in respect of infringement offences must be paid into
 
 #### 164 Permitting minors to be in restricted areas or supervised areas
 
-(1) Every person commits an offence and is liable to a fine not exceeding $2,000 who, being the licensee or manager of any licensed premises, allows any person who is under the age of 18 years to enter or remain in any restricted area or supervised area on the licensed premises in contravention of [section 163](#DLM166386).
+(1) Every person commits an offence and is liable on conviction to a fine not exceeding $2,000 who, being the licensee or manager of any licensed premises, allows any person who is under the age of 18 years to enter or remain in any restricted area or supervised area on the licensed premises in contravention of [section 163](#DLM166386).
 
 (2) It is a defence to a charge under subsection (1) if the defendant proves that he or she believed on reasonable grounds that the person to whom the charge relates had attained the age of 18 years.
 
@@ -3536,6 +3558,7 @@ All infringement fees paid in respect of infringement offences must be paid into
 
 <details><summary>Amendment history</summary>
 
+- Section 164(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 164(1): amended, on 1 December 1999, by [section 93(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 164(1): amended, on 1 December 1999 by [section 93(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 164(2): amended, on 1 December 1999, by [section 93(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
@@ -3549,7 +3572,7 @@ All infringement fees paid in respect of infringement offences must be paid into
 
 #### 165 Unauthorised sale or supply
 
-(1) Every person commits an offence and is liable to the penalty set out in subsection (2) who, being the licensee or a manager of any licensed premises, sells or supplies liquor to any person at any time when the licensee is not authorised by the licence or this Act to sell to that person.
+(1) Every person commits an offence and is liable on conviction to the penalty set out in subsection (2) who, being the licensee or a manager of any licensed premises, sells or supplies liquor to any person at any time when the licensee is not authorised by the licence or this Act to sell to that person.
 
 (2) The penalty is,—
 
@@ -3561,6 +3584,7 @@ All infringement fees paid in respect of infringement offences must be paid into
 
 <details><summary>Amendment history</summary>
 
+- Section 165(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 165(1): amended, on 1 December 1999, by [section 94(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 165(2): added, on 1 December 1999, by [section 94(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 
@@ -3570,9 +3594,9 @@ All infringement fees paid in respect of infringement offences must be paid into
 
 #### 166 Sale or supply of liquor to intoxicated person
 
-(1) Every person commits an offence and is liable to the penalty set out in subsection (4) who, being the licensee or a manager of any licensed premises, sells or supplies liquor to any other person who is already intoxicated.
+(1) Every person commits an offence and is liable on conviction to the penalty set out in subsection (4) who, being the licensee or a manager of any licensed premises, sells or supplies liquor to any other person who is already intoxicated.
 
-(2) Every person commits an offence and is liable to the penalty set out in subsection (4) who, not being the licensee or a manager of any licensed premises, sells or supplies liquor to any other person who is already intoxicated.
+(2) Every person commits an offence and is liable on conviction to the penalty set out in subsection (4) who, not being the licensee or a manager of any licensed premises, sells or supplies liquor to any other person who is already intoxicated.
 
 (3) Subsection (2) applies irrespective of any liability that may attach to the licensee or any manager in respect of the same offence.
 
@@ -3587,7 +3611,9 @@ All infringement fees paid in respect of infringement offences must be paid into
 
 <details><summary>Amendment history</summary>
 
+- Section 166(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 166(1): amended, on 1 December 1999, by [section 95(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 166(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 166(2): amended, on 1 December 1999, by [section 95(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 166(4): added, on 1 December 1999, by [section 95(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 
@@ -3597,7 +3623,7 @@ All infringement fees paid in respect of infringement offences must be paid into
 
 #### 167 Allowing person to become intoxicated
 
-(1) Every person commits an offence and is liable to the penalty set out in subsection (2) who, being the licensee or a manager of any licensed premises, allows any person to become intoxicated on the licensed premises.
+(1) Every person commits an offence and is liable on conviction to the penalty set out in subsection (2) who, being the licensee or a manager of any licensed premises, allows any person to become intoxicated on the licensed premises.
 
 (2) The penalty is,—
 
@@ -3609,6 +3635,7 @@ All infringement fees paid in respect of infringement offences must be paid into
 
 <details><summary>Amendment history</summary>
 
+- Section 167(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 167(1): amended, on 1 December 1999, by [section 96(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 167(2): added, on 1 December 1999, by [section 96(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 
@@ -3618,7 +3645,7 @@ All infringement fees paid in respect of infringement offences must be paid into
 
 #### 168 Allowing drunkenness or disorderly conduct on licensed premises
 
-(1) Every person commits an offence and is liable to a fine not exceeding $4,000 who, being the licensee or a manager of any licensed premises,—
+(1) Every person commits an offence and is liable on conviction to a fine not exceeding $4,000 who, being the licensee or a manager of any licensed premises,—
 
 - (a) allows any intoxicated person to be or to remain on the licensed premises; or
 - (b) allows any violent, quarrelsome, insulting, or disorderly conduct to take place on the licensed premises.
@@ -3627,6 +3654,7 @@ All infringement fees paid in respect of infringement offences must be paid into
 
 <details><summary>Amendment history</summary>
 
+- Section 168(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 168(1): amended, on 1 December 1999, by [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 
 </details>
@@ -3635,12 +3663,13 @@ All infringement fees paid in respect of infringement offences must be paid into
 
 #### 169 Sales of spirits otherwise than in a glass
 
-(1) Every person commits an offence and is liable to a fine not exceeding $2,000 who, being the licensee or a manager of any licensed premises or an employee of the licensee, sells or supplies any spirits to any person, for consumption on the licensed premises, otherwise than in a drinking vessel of a capacity not exceeding 500 millilitres.
+(1) Every person commits an offence and is liable on conviction to a fine not exceeding $2,000 who, being the licensee or a manager of any licensed premises or an employee of the licensee, sells or supplies any spirits to any person, for consumption on the licensed premises, otherwise than in a drinking vessel of a capacity not exceeding 500 millilitres.
 
 (2) Subsection (1) does not apply to the sale or supply of any spirits to a person who is a lodger on the licensed premises for consumption in that part of the licensed premises in which that person lodges.
 
 <details><summary>Amendment history</summary>
 
+- Section 169(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 169(1): amended, on 1 December 1999, by [section 98](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 
 </details>
@@ -3649,7 +3678,7 @@ All infringement fees paid in respect of infringement offences must be paid into
 
 #### 170 Being on licensed premises outside licensing hours
 
-(1) Every person commits an offence and is liable to a fine not exceeding $2,000 who is found in any part of any licensed premises, other than club premises, that is used principally or exclusively for the sale, supply, or consumption of liquor—
+(1) Every person commits an offence and is liable on conviction to a fine not exceeding $2,000 who is found in any part of any licensed premises, other than club premises, that is used principally or exclusively for the sale, supply, or consumption of liquor—
 
 - (a) at any time later than 30 minutes after the premises are required to close for the sale of liquor; or
 - (b) at any other time when the premises are required to be closed for the sale of liquor.
@@ -3673,6 +3702,7 @@ All infringement fees paid in respect of infringement offences must be paid into
 
 <details><summary>Amendment history</summary>
 
+- Section 170(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 170(1): amended, on 1 December 1999, by [section 99(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 170(2)(a): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 170(2)(d)(iv): substituted, on 1 December 1999, by [section 99(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
@@ -3684,10 +3714,11 @@ All infringement fees paid in respect of infringement offences must be paid into
 
 #### 171 Allowing person on licensed premises outside licensing hours
 
-Every person commits an offence and is liable to a fine not exceeding $10,000 who, being the licensee or a manager of any licensed premises, allows any person to be on the licensed premises in contravention of [section 170](#DLM166611).
+Every person commits an offence and is liable on conviction to a fine not exceeding $10,000 who, being the licensee or a manager of any licensed premises, allows any person to be on the licensed premises in contravention of [section 170](#DLM166611).
 
 <details><summary>Amendment history</summary>
 
+- Section 171: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 171: amended, on 1 December 1999, by [section 100](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 
 </details>
@@ -3696,13 +3727,15 @@ Every person commits an offence and is liable to a fine not exceeding $10,000 wh
 
 #### 172 Making false representation to licensees, etc
 
-(1) Every person commits an offence and is liable to a fine not exceeding $2,000 who falsely represents in writing to the licensee or a manager of any licensed premises, or to any employee of the licensee, that he or she is a person to whom liquor may be sold or supplied under the licence.
+(1) Every person commits an offence and is liable on conviction to a fine not exceeding $2,000 who falsely represents in writing to the licensee or a manager of any licensed premises, or to any employee of the licensee, that he or she is a person to whom liquor may be sold or supplied under the licence.
 
-(2) Every person commits an offence and is liable to a fine not exceeding $1,000 who falsely represents otherwise than in writing to the licensee or a manager of any licensed premises, or to any employee of the licensee, that he or she is a person to whom liquor may be sold or supplied under the licence.
+(2) Every person commits an offence and is liable on conviction to a fine not exceeding $1,000 who falsely represents otherwise than in writing to the licensee or a manager of any licensed premises, or to any employee of the licensee, that he or she is a person to whom liquor may be sold or supplied under the licence.
 
 <details><summary>Amendment history</summary>
 
+- Section 172(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 172(1): amended, on 1 December 1999, by [section 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 172(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 172(2): amended, on 1 December 1999, by [section 101(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 
 </details>
@@ -3711,7 +3744,7 @@ Every person commits an offence and is liable to a fine not exceeding $10,000 wh
 
 #### 172A Licensee's offences in respect of manager
 
-Every person commits an offence and is liable to a fine not exceeding $5,000 who, being a licensee, fails, without reasonable excuse, to—
+Every person commits an offence and is liable on conviction to a fine not exceeding $5,000 who, being a licensee, fails, without reasonable excuse, to—
 
 - (a) appoint a manager as required by any of [sections 26](#DLM165612), [49](#DLM165692), [71](#DLM165758), or [84](#DLM165790):
 - (b) ensure that [section 115](#DLM166139) is complied with:
@@ -3720,6 +3753,7 @@ Every person commits an offence and is liable to a fine not exceeding $5,000 who
 <details><summary>Amendment history</summary>
 
 - Section 172A: inserted, on 1 December 1999, by [section 102](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 172A: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3735,16 +3769,18 @@ Every person commits an offence and is liable to a fine not exceeding $5,000 who
 
 (3) No order made under this section shall have any effect beyond the expiry of the day on which it is made.
 
-(4) Every person commits an offence and is liable to a fine not exceeding $10,000 who, being the licensee or a manager of any licensed premises to which the order applies, keeps the premises open for the sale of liquor in contravention of the order.
+(4) Every person commits an offence and is liable on conviction to a fine not exceeding $10,000 who, being the licensee or a manager of any licensed premises to which the order applies, keeps the premises open for the sale of liquor in contravention of the order.
 
-(5) Every person commits an offence and is liable to a fine not exceeding $2,000 who sells any liquor on or from any licensed premises to which the order applies at any time while the order remains in force.
+(5) Every person commits an offence and is liable on conviction to a fine not exceeding $2,000 who sells any liquor on or from any licensed premises to which the order applies at any time while the order remains in force.
 
 <details><summary>Amendment history</summary>
 
 - Section 173(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 173(1): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
 - Section 173(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 173(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 173(4): amended, on 1 December 1999, by [section 103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 173(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 173(5): amended, on 1 December 1999, by [section 103(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 
 </details>
@@ -3766,9 +3802,9 @@ Every person commits an offence and is liable to a fine not exceeding $5,000 who
 
 (5) No order made under this section shall have any effect beyond the expiry of the day on which it is made.
 
-(6) Every person commits an offence and is liable to a fine not exceeding $10,000 who, being the licensee or a manager of the licensed premises, keeps the premises or the specified part of them open for the sale of liquor in contravention of the order.
+(6) Every person commits an offence and is liable on conviction to a fine not exceeding $10,000 who, being the licensee or a manager of the licensed premises, keeps the premises or the specified part of them open for the sale of liquor in contravention of the order.
 
-(7) Every person commits an offence and is liable to a fine not exceeding $2,000 who sells any liquor on or from the licensed premises or the specified part of them at any time while the order remains in effect.
+(7) Every person commits an offence and is liable on conviction to a fine not exceeding $2,000 who sells any liquor on or from the licensed premises or the specified part of them at any time while the order remains in effect.
 
 <details><summary>Amendment history</summary>
 
@@ -3776,7 +3812,9 @@ Every person commits an offence and is liable to a fine not exceeding $5,000 who
 - Section 174(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 174(3): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
 - Section 174(4): substituted, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 174(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 174(6): amended, on 1 December 1999, by [section 104(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 174(7): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 174(7): amended, on 1 December 1999, by [section 104(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 
 </details>
@@ -3796,12 +3834,12 @@ Every person commits an offence and is liable to a fine not exceeding $5,000 who
 - (a) require the production of any licence, or any book, notice, record, list, or other document that is required by this Act to be kept, and examine and make copies of it; and
 - (b) require the licensee or manager to provide any information or assistance reasonably required by the constable relating to any matter within the duties of the licensee or manager.
 
-(4) Every person commits an offence and is liable to a fine not exceeding $2,000 who, without reasonable excuse,—
+(4) Every person commits an offence and is liable on conviction to a fine not exceeding $2,000 who, without reasonable excuse,—
 
 - (a) refuses or fails to admit to any licensed premises any constable who demands entry under this section; or
 - (b) delays unreasonably in admitting to any licensed premises any constable who demands entry under this section.
 
-(5) Every person commits an offence and is liable to a fine not exceeding $2,000 who, being the licensee or a manager of any licensed premises, without reasonable excuse, refuses or fails—
+(5) Every person commits an offence and is liable on conviction to a fine not exceeding $2,000 who, being the licensee or a manager of any licensed premises, without reasonable excuse, refuses or fails—
 
 - (a) to produce the licence or any document when required to do so under paragraph (a) of subsection (3); or
 - (b) to provide any assistance or information when required to do so under paragraph (b) of that subsection.
@@ -3813,9 +3851,11 @@ Every person commits an offence and is liable to a fine not exceeding $5,000 who
 - Section 175(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 175(3)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 175(4): substituted, on 2 September 1996, by section 10 of the Sale of Liquor Amendment Act 1996 (1996 No 143).
+- Section 175(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 175(4): amended, on 1 December 1999, by [section 105(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 175(4)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 175(4)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 175(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 175(5): amended, on 1 December 1999, by [section 105(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 
 </details>
@@ -3833,7 +3873,7 @@ Every person commits an offence and is liable to a fine not exceeding $5,000 who
 
 (3) If any person, without reasonable excuse, refuses or fails to supply any particulars or evidence when required to do so by any constable under this section, and persists in that refusal or failure after being cautioned by the constable, that person may be arrested, without warrant, by any constable.
 
-(4) Every person commits an offence and is liable to a fine not exceeding $1,000 who, having been required by any constable to supply any particulars or evidence under this section, without reasonable excuse,—
+(4) Every person commits an offence and is liable on conviction to a fine not exceeding $1,000 who, having been required by any constable to supply any particulars or evidence under this section, without reasonable excuse,—
 
 - (a) refuses or fails to supply the particulars or evidence; or
 - (b) supplies any particulars or evidence knowing that the particulars or evidence are false in a material respect.
@@ -3843,6 +3883,7 @@ Every person commits an offence and is liable to a fine not exceeding $5,000 who
 - Section 176(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 176(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 176(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 176(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 176(4): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 176(4): amended, on 1 December 1999, by [section 106](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 
@@ -3941,7 +3982,13 @@ The licensee of any licensed premises shall not be responsible for any offence a
 
 #### 182 Offences to be punishable on summary conviction
 
-Every offence against this Act shall be punishable on summary conviction.
+<details><summary>Amendment history</summary>
+
+- Section 182: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM166652"></a>
 
@@ -3959,7 +4006,7 @@ On the conviction of any person of an offence against this Act, the court may de
 
 #### 184 Notice of prosecution or conviction of managers and licensees
 
-(1) Any person who lays an information for an offence against this Act against a manager of any licensed premises shall send a copy of the information to the licensee.
+(1) Any person who files a charging document in respect of an offence against this Act against a manager of any licensed premises must send a copy of the charging document to the licensee.
 
 (2) On the conviction of any manager of any licensed premises of an offence against this Act, the Registrar of the court by which the conviction is entered shall send a notice of the conviction, together with any recommendation made by the court in respect of the manager's certificate, to—
 
@@ -3967,6 +4014,12 @@ On the conviction of any person of an offence against this Act, the court may de
 - (b) the Secretary of the Licensing Authority.
 
 (3) On the conviction of any licensee of an offence against this Act, the Registrar of the court by which the conviction was entered shall send a notice of the conviction, together with any recommendation made by the court in respect of the licence, to the Secretary of the Licensing Authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 184(1): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM166655"></a>
 
@@ -4190,7 +4243,7 @@ If on the day appointed for the first or any subsequent election of members of a
 - (a) the disqualification shall not take effect until the expiration of the time for appealing against the conviction or the sentence and, in the event of an appeal against the conviction or against the sentence or both, until the appeal is determined; and
 - (b) the member concerned shall be deemed to have been granted leave of absence until the expiration of that time, and shall not be capable of acting as a member during the period of that leave of absence.
 
-(4) Every person commits an offence and is liable to a fine not exceeding $1,000 who does any act as a member of a trust while incapacitated under subsection (1), except—
+(4) Every person commits an offence and is liable on conviction to a fine not exceeding $1,000 who does any act as a member of a trust while incapacitated under subsection (1), except—
 
 - (a) where the incapacity arises under paragraph (e) of that subsection; or
 - (b) while on leave of absence pursuant to paragraph (g) or paragraph (h) of that subsection.
@@ -4204,6 +4257,7 @@ If on the day appointed for the first or any subsequent election of members of a
 - Section 200(1)(e): substituted, on 10 September 2008, by [section 17(2)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404060) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Section 200(1A): inserted, on 1 July 1994, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/61-sale-of-liquor-amendment-act-1994.md) of the Sale of Liquor Amendment Act 1994 (1994 No 61).
 - Section 200(1A): amended, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 200(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -6593,7 +6647,7 @@ Constituted by clause 2 of the Wiri Licensing Trust Constitution Notice 1969 (*G
 
 ### 1 General
 
-This is a reprint of the Sale of Liquor Act 1989. The reprint incorporates all the amendments to the Act as at 18 June 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Sale of Liquor Act 1989. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -6637,6 +6691,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 Sale and Supply of Alcohol Act 2012 (2012 No 120): [section 418(1), (2)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339985)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 301](../2012/24-search-and-surveillance-act-2012.md#DLM2137072)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Financial Reporting Amendment Act 2011 (2011 No 22): [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759)
 
