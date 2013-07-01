@@ -9,9 +9,15 @@ assent: "1908-08-04"
 
 # Legislature Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/101-legislature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/101-legislature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/101-legislature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/101/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/101-legislature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/101-legislature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/101-legislature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/101/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2013
 
 **Assent:** 4 August 1908
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 An Act to consolidate certain enactments of the General Assembly relating to the Legislature of New Zealand
 
@@ -21,23 +27,23 @@ An Act to consolidate certain enactments of the General Assembly relating to the
 
 (1) The Short Title of this Act is the Legislature Act 1908.
 
-(2) This Act is a consolidation of the enactments mentioned in Schedule [1](#DLM168977) hereto, and with respect to those enactments the following provisions shall apply:
+(2) This Act is a consolidation of the enactments mentioned in [Schedule 1](#DLM168977), and with respect to those enactments the following provisions shall apply:
 
-- (a) All districts, appointments, offices, Representation Commissioners, Proclamations, Orders in Council, orders, warrants, regulations, rules, rolls, lists, electors' rights, voting permits, claims, applications, declarations, notices, instruments, records, and generally all acts of authority which originated under any of the said enactments or any enactment thereby repealed, and are subsisting or in force on the coming into operation of this Act, shall enure for the purposes of this Act as fully and effectually as if they had originated under the corresponding provisions of this Act, and accordingly shall, where necessary, be deemed to have so originated.
-- (b) All matters and proceedings commenced under any such enactment, and pending or in progress on the coming into operation of this Act, may be continued, completed, and enforced under this Act.
+- (a) all districts, appointments, offices, Representation Commissioners, Proclamations, Orders in Council, orders, warrants, regulations, rules, rolls, lists, electors' rights, voting permits, claims, applications, declarations, notices, instruments, records, and generally all acts of authority which originated under any of the said enactments or any enactment thereby repealed, and are subsisting or in force on the coming into operation of this Act, shall enure for the purposes of this Act as fully and effectually as if they had originated under the corresponding provisions of this Act, and accordingly shall, where necessary, be deemed to have so originated.
+- (b) all matters and proceedings commenced under any such enactment, and pending or in progress on the coming into operation of this Act, may be continued, completed, and enforced under this Act.
 
 (3) This Act is divided into Divisions and Parts, as follows:
 
-- DIVISION I—The Legislative Council. (Sections [2 to 11](#DLM167392).)
-- DIVISION II—The House of Representatives. (Sections [12 to 241](#DLM168013).)
-- Part 1—Constitution of House. (Sections [13 to 34](#DLM168015).)
-- Part 2—Preliminary to the Election. (Sections [35 to 96](#DLM168059).)
-- Part 3—Regulation of Elections. (Sections [97 to 179](#DLM168183).)
-- Part 4—Maori Representation. (Sections [180 to 187](#DLM168449).)
-- Part 5—Election Petitions and Corrupt and Illegal Practices. (Sections [188 to 232](#DLM168465).)
-- Part 6—Miscellaneous. (Sections [233 to 241](#DLM168655).)
-- DIVISION III—Privileges of Parliament. (Sections [242 to 271](#DLM168675).)
-- DIVISION IV—Private, Local, and Private Estates Bills. (Sections [272 to 284](#DLM168951).)
+- Division I—The Legislative Council. ([Sections 2 to 11](#DLM167392).)
+- Division II—The House of Representatives. ([Sections 12 to 241](#DLM168013).)
+- Part 1—Constitution of House. ([Sections 13 to 34](#DLM168015).)
+- Part 2—Preliminary to the Election. ([Sections 35 to 96](#DLM168059).)
+- Part 3—Regulation of Elections. ([Sections 97 to 179](#DLM168183).)
+- Part 4—Maori Representation. ([Sections 180 to 187](#DLM168449).)
+- Part 5—Election Petitions and Corrupt and Illegal Practices. ([Sections 188 to 232](#DLM168465).)
+- Part 6—Miscellaneous. ([Sections 233 to 241](#DLM168655).)
+- Division III—Privileges of Parliament. ([Sections 242 to 271](#DLM168675).)
+- Division IV—Private, Local, and Private Estates Bills. ([Sections 272 to 284](#DLM168951).)
 
 (4) In this Act, if not inconsistent with the context,—
 
@@ -2943,7 +2949,7 @@ An Act to consolidate certain enactments of the General Assembly relating to the
 
 #### 242 Privileges of House of Representatives. Journals as evidence
 
-(1) The House of Representatives and the Committees and members thereof shall hold, enjoy, and exercise such and the like privileges, immunities, and powers as on the 1st day of January 1865 were held, enjoyed, and exercised by the Commons House of Parliament of Great Britain and Ireland, and by the Committees and members thereof, so far as the same are not inconsistent with or repugnant to such of the provisions of the Constitution Act as on the 26th day of September 1865 (being the date of the coming into operation of the Parliamentary Privileges Act 1865) were unrepealed, whether such privileges, immunities, or powers were so held, possessed, or enjoyed by custom, statute, or otherwise.
+(1) The House of Representatives and the Committees and members thereof shall hold, enjoy, and exercise such and the like privileges, immunities, and powers as on 1 January 1865 were held, enjoyed, and exercised by the Commons House of Parliament of Great Britain and Ireland, and by the Committees and members thereof, so far as the same are not inconsistent with or repugnant to such of the provisions of the Constitution Act as on 26 September 1865 (being the date of the coming into operation of the Parliamentary Privileges Act 1865) were unrepealed, whether such privileges, immunities, or powers were so held, possessed, or enjoyed by custom, statute, or otherwise.
 
 (2) Such privileges, immunities, and powers shall be deemed to be part of the general and public law of New Zealand, and it shall not be necessary to plead the same, and the same shall be judicially taken notice of in all Courts and by and before all Judges.
 
@@ -2953,7 +2959,7 @@ An Act to consolidate certain enactments of the General Assembly relating to the
 
 <details><summary>Amendment history</summary>
 
-- In subsections (1) and (3) the references to the “House of Representatives” were substituted, as from 1 January 1951, for references to the “Legislative Council and the House of Representatives” by section [2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/3-legislative-council-abolition-act-1950.md) Legislative Council Abolition Act 1950 (1950 No 3). The word “respectively” has been consequentially omitted from subsections (1) and (3) in one place.
+- In subsections (1) and (3) the references to the “House of Representatives” were substituted, as from 1 January 1951, for references to the “Legislative Council and the House of Representatives” by [section 2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/3-legislative-council-abolition-act-1950.md) Legislative Council Abolition Act 1950 (1950 No 3). The word “respectively” has been consequentially omitted from subsections (1) and (3) in one place.
 
 </details>
 
@@ -3077,7 +3083,7 @@ The House of Representatives and any Committee of such House may respectively ad
 
 <details><summary>Amendment history</summary>
 
-- The references to the “House of Representatives” were substituted, as from 1 January 1951, for references to the “Legislative Council and the House of Representatives” by section [2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/3-legislative-council-abolition-act-1950.md) Legislative Council Abolition Act 1950 (1950 No 3). The word “either” and the words “and any joint Committee of such Council and House” have been consequentially omitted.
+- The references to the “House of Representatives” were substituted, as from 1 January 1951, for references to the “Legislative Council and the House of Representatives” by [section 2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/3-legislative-council-abolition-act-1950.md) Legislative Council Abolition Act 1950 (1950 No 3). The word “either” and the words “and any joint Committee of such Council and House” have been consequentially omitted.
 
 </details>
 
@@ -3091,16 +3097,17 @@ The House of Representatives and any Committee of such House may respectively ad
 
 (3) On production and proof in any Court of law of such certificate, the Court shall stay the proceedings in any action or prosecution against such witness for any act or thing done by him before that time and revealed by the evidence of such witness, and may at its discretion award to such witness such costs as he may have been put to.
 
-(4) No statement made by any person in answer to any question put by or before any Committee as aforesaid shall, except in cases of indictment for perjury, be admissible as evidence in any proceeding, civil or criminal.
+(4) No statement made by any person in answer to any question put by or before any Committee as aforesaid shall, except in cases of a charge of perjury, be admissible as evidence in any proceeding, civil or criminal.
 
 (5) Every witness sworn and examined under this or the last preceding section shall have, in respect of the testimony given by him when so sworn, the like privileges, immunities, and indemnities in all respects as are possessed by or belong to any witness sworn and examined in the High Court.
 
-1875 No 20 s 2; 1883 No 3 ss 2-5
+1875 No 20 s 2; 1883 No 3 ss 2–5
 
 <details><summary>Amendment history</summary>
 
-- In subsection (1) the references to the “House of Representatives” were substituted, as from 1 January 1951, for references to “either House of the General Assembly, and to the House by which the Committee was appointed”, by section [2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/3-legislative-council-abolition-act-1950.md) Legislative Council Abolition Act 1950 (1950 No 3).
+- In subsection (1) the references to the “House of Representatives” were substituted, as from 1 January 1951, for references to “either House of the General Assembly, and to the House by which the Committee was appointed”, by [section 2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/3-legislative-council-abolition-act-1950.md) Legislative Council Abolition Act 1950 (1950 No 3).
 - The words “or any Joint Committee of the two Houses” have been consequentially omitted.
+- Section 253(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3172,17 +3179,17 @@ The House of Representatives and any Committee of such House may respectively ad
 
 </details>
 
-**Process** includes every writ, summons, and subpoena
+**process** includes every writ, summons, and subpoena
 
 **Speaker** includes the person for the time being acting in that capacity.
 
-(2) Where any member of Parliament or any of the officers specified in Schedule [6](#DLM168986) hereto, not being in attendance on Parliament, is required by the process of any Court of record to attend thereat personally, either during any session of the General Assembly or within 10 days before the commencement thereof, as a party or witness in any civil proceeding, or as a witness in any criminal proceeding, such member or officer may apply to such Court to be exempted from attendance on such Court.
+(2) Where any member of Parliament or any of the officers specified in [Schedule 6](#DLM168986), not being in attendance on Parliament, is required by the process of any Court of record to attend thereat personally, either during any session of the General Assembly or within 10 days before the commencement thereof, as a party or witness in any civil proceeding, or as a witness in any criminal proceeding, such member or officer may apply to such Court to be exempted from attendance on such Court.
 
 1866 No 73 ss 2, 3
 
 <details><summary>Amendment history</summary>
 
-- In subsection (2) the words “member of the Legislative Council or” were consequentially repealed, as from 1 January 1951, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/3-legislative-council-abolition-act-1950.md) Legislative Council Abolition Act 1950 (1950 No 3).
+- In subsection (2) the words “member of the Legislative Council or” were consequentially repealed, as from 1 January 1951, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/3-legislative-council-abolition-act-1950.md) Legislative Council Abolition Act 1950 (1950 No 3).
 
 </details>
 
@@ -3217,9 +3224,9 @@ On any such application for an exemption from attendance being made to any such 
 
 #### 260 Exemption of Speaker from attendance on Courts
 
-Where the Speaker of the House of Representatives, being in attendance on Parliament, is required by the process of any Court to attend thereat personally either as a party or a witness in any civil proceeding, or as a witness in any criminal proceeding, he shall submit the matter to the House of Representatives and such order may be made thereon as the House thinks fit; and if it is resolved that the Speaker shall be exempted from attendance, such resolution shall be presented in like manner and shall have the same effect as the certificate mentioned in section [263](#DLM168932) hereof in respect of any other member not being a Speaker:
+Where the Speaker of the House of Representatives, being in attendance on Parliament, is required by the process of any Court to attend thereat personally either as a party or a witness in any civil proceeding, or as a witness in any criminal proceeding, he shall submit the matter to the House of Representatives and such order may be made thereon as the House thinks fit; and if it is resolved that the Speaker shall be exempted from attendance, such resolution shall be presented in like manner and shall have the same effect as the certificate mentioned in [section 263](#DLM168932) in respect of any other member not being a Speaker:
 
-Provided that if the House is under adjournment, and it is necessary to act without delay, the Speaker whose attendance is required may sign a certificate to the like effect as is hereinafter provided in the said section in respect of any other member not being a Speaker, but such certificate shall remain in force only until the matter is submitted by the Speaker at the first convenient opportunity to the House, and order is made thereon.
+provided that if the House is under adjournment, and it is necessary to act without delay, the Speaker whose attendance is required may sign a certificate to the like effect as is hereinafter provided in the said section in respect of any other member not being a Speaker, but such certificate shall remain in force only until the matter is submitted by the Speaker at the first convenient opportunity to the House, and order is made thereon.
 
 1866 No 73 s 6
 
@@ -3239,7 +3246,7 @@ Where any member of Parliament (other than the Speaker thereof) or any such offi
 
 <details><summary>Amendment history</summary>
 
-- Section 261 was consequentially amended, as from 1 January 1951, by omitting the words “member of the Legislative Council or” by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/3-legislative-council-abolition-act-1950.md) of the Legislative Council Abolition Act 1950 (1950 No 3). The reference to the Speaker thereof has accordingly been substituted for a reference to the Speakers thereof respectively. The reference to the House was substituted for a reference to the Council or House, as the case may be, by section [2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/3-legislative-council-abolition-act-1950.md) Legislative Council Abolition Act 1950 (1950 No 3).
+- Section 261 was consequentially amended, as from 1 January 1951, by omitting the words “member of the Legislative Council or” by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/3-legislative-council-abolition-act-1950.md) of the Legislative Council Abolition Act 1950 (1950 No 3). The reference to the Speaker thereof has accordingly been substituted for a reference to the Speakers thereof respectively. The reference to the House was substituted for a reference to the Council or House, as the case may be, by [section 2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/3-legislative-council-abolition-act-1950.md) Legislative Council Abolition Act 1950 (1950 No 3).
 
 </details>
 
@@ -3249,7 +3256,6 @@ Where any member of Parliament (other than the Speaker thereof) or any such offi
 
 <details><summary>Amendment history</summary>
 
-- The reference to the House was substituted for a reference to the Council or House, as the case may be, as from 1 January 1951, by section [2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/3-legislative-council-abolition-act-1950.md) of the Legislative Council Abolition Act 1950.
 - Section 262 was repealed, as from 11 June 1985, by section 3(1) Legislation Amendment Act 1985 (1985 No 91).
 
 </details>
@@ -3290,16 +3296,16 @@ On such certificate being presented to the Court in which the attendance of such
 
 Where any civil proceedings are pending in any Court of record against any such member or officer as aforesaid, and such proceedings are set down for trial or hearing, or are likely in the ordinary course to come on for trial or hearing, at a sitting of any such Court to be held within the period extending from 10 days before the holding of any session of the General Assembly, to 30 days after the termination of the said session, such member or officer may obtain an adjournment or appointment of such trial or hearing to some day later than the period of 30 days last mentioned, upon the conditions following:
 
-- (a) Where such member or officer is not in attendance on Parliament, and the proceedings are likely to come on or are set down for trial or hearing at a sitting of any such Court to be held within 10 days before the commencement of the session or during such session, such member or officer shall make application to the Court in which such proceedings are pending for an adjournment or appointment of such trial or hearing to some day beyond the period of 30 days after the end of such session, accompanying such application with an affidavit made by such member or officer that he has been summoned to attend in his place in Parliament, and that it is necessary that opportunity should be afforded him of being personally present at the trial or hearing of such proceedings, and that his attendance on Parliament will prevent his being able so to be present on such trial or hearing:
-- (b) Where such member or officer is in attendance on Parliament, and such proceedings are likely to come on or are set down for trial or hearing at a sitting of such Court to be held at any time during a session of Parliament or within 30 days thereafter, then such member or officer shall apply to the Speaker of the House of Representatives for a certificate entitling him to an adjournment of such trial or hearing, whereupon the following provisions shall apply:
-  - (i) Such application shall be supported by an affidavit made by such member or officer, and delivered to the Speaker, that such proceedings are likely to come on or are set down for trial or hearing at a sitting of such Court to be held during such session or within 30 days thereafter, and that the personal attendance of such member or officer at such trial or hearing is necessary for his interest:
-  - (ii) The Speaker shall, after making inquiry in manner provided by section [263](#DLM168932) hereof, and unless satisfied that irreparable injury would be caused to any party to such proceedings if the trial or hearing thereof was postponed, forward such affidavit, together with a certificate in terms of the said section, to the Court in which such proceedings are pending.
+- (a) where such member or officer is not in attendance on Parliament, and the proceedings are likely to come on or are set down for trial or hearing at a sitting of any such Court to be held within 10 days before the commencement of the session or during such session, such member or officer shall make application to the Court in which such proceedings are pending for an adjournment or appointment of such trial or hearing to some day beyond the period of 30 days after the end of such session, accompanying such application with an affidavit made by such member or officer that he has been summoned to attend in his place in Parliament, and that it is necessary that opportunity should be afforded him of being personally present at the trial or hearing of such proceedings, and that his attendance on Parliament will prevent his being able so to be present on such trial or hearing:
+- (b) where such member or officer is in attendance on Parliament, and such proceedings are likely to come on or are set down for trial or hearing at a sitting of such Court to be held at any time during a session of Parliament or within 30 days thereafter, then such member or officer shall apply to the Speaker of the House of Representatives for a certificate entitling him to an adjournment of such trial or hearing, whereupon the following provisions shall apply:
+  - (i) such application shall be supported by an affidavit made by such member or officer, and delivered to the Speaker, that such proceedings are likely to come on or are set down for trial or hearing at a sitting of such Court to be held during such session or within 30 days thereafter, and that the personal attendance of such member or officer at such trial or hearing is necessary for his interest:
+  - (ii) the Speaker shall, after making inquiry in manner provided by [section 263](#DLM168932), and unless satisfied that irreparable injury would be caused to any party to such proceedings if the trial or hearing thereof was postponed, forward such affidavit, together with a certificate in terms of the said section, to the Court in which such proceedings are pending.
 
 1872 No 73 s 3
 
 <details><summary>Amendment history</summary>
 
-- In paragraph (b) the reference to the “House of Representatives” was substituted, as from 1 January 1951, for a reference to the Council or House of which he is a member or officer by section [2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/3-legislative-council-abolition-act-1950.md) Legislative Council Abolition Act 1950 (1950 No 3).
+- In paragraph (b) the reference to the “House of Representatives” was substituted, as from 1 January 1951, for a reference to the Council or House of which he is a member or officer by [section 2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/3-legislative-council-abolition-act-1950.md) Legislative Council Abolition Act 1950 (1950 No 3).
 
 </details>
 
@@ -3309,13 +3315,13 @@ Where any civil proceedings are pending in any Court of record against any such 
 
 The Court in which such civil proceedings are pending shall, in either of the cases referred to in the last preceding section, cause the trial or hearing of such proceedings to be adjourned without cost to such member or officer, from time to time, to some sitting of the Court to be held after the expiration of 30 days after the termination of the session:
 
-Provided that in the case referred to in paragraph [(a)](#DLM168936) of the said last preceding section, the Court may make the same inquiries as the Speaker of the House of Representatives is required to make under the said section [263](#DLM168932), and shall not be bound to adjourn or postpone the trial or hearing if it is satisfied that irreparable injury would be caused to any party to such proceedings by such adjournment or postponement.
+provided that in the case referred to in paragraph (a) of the said last preceding section, the Court may make the same inquiries as the Speaker of the House of Representatives is required to make under the said [section 263](#DLM168932), and shall not be bound to adjourn or postpone the trial or hearing if it is satisfied that irreparable injury would be caused to any party to such proceedings by such adjournment or postponement.
 
 1872 No 73 s 4
 
 <details><summary>Amendment history</summary>
 
-- The reference to the “House of Representatives” was substituted, as from 1 January 1951, for a reference to either House by section [2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/3-legislative-council-abolition-act-1950.md) Legislative Council Abolition Act 1950 (1950 No 3).
+- The reference to the “House of Representatives” was substituted, as from 1 January 1951, for a reference to either House by [section 2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/3-legislative-council-abolition-act-1950.md) Legislative Council Abolition Act 1950 (1950 No 3).
 
 </details>
 
@@ -3343,7 +3349,7 @@ It shall be the duty of all Courts, Judges, and Justices, and all other persons,
 
 <details><summary>Amendment history</summary>
 
-- The reference to the “House of Representatives” was substituted, as from 1 January 1951, for a reference to the Legislative Council and the House of Representatives by section [2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/3-legislative-council-abolition-act-1950.md) Legislative Council Abolition Act 1950 (1950 No 3).
+- The reference to the “House of Representatives” was substituted, as from 1 January 1951, for a reference to the Legislative Council and the House of Representatives by [section 2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/3-legislative-council-abolition-act-1950.md) Legislative Council Abolition Act 1950 (1950 No 3).
 
 </details>
 
@@ -3353,13 +3359,13 @@ It shall be the duty of all Courts, Judges, and Justices, and all other persons,
 
 Nothing in this Act shall be construed to limit or abridge in any respect the power of the House of Representatives to give leave to any of the members or officers of the House of Representatives to attend any Court in respect of which it appears desirable to the House of Representatives that such leave should be granted:
 
-Provided that any member of the House of Representatives having obtained leave of absence without any reference to the process of any Court shall, so far as regards any Court not being a Court of record, but not as regards a Court of record, be considered as in attendance upon his duties in Parliament.
+provided that any member of the House of Representatives having obtained leave of absence without any reference to the process of any Court shall, so far as regards any Court not being a Court of record, but not as regards a Court of record, be considered as in attendance upon his duties in Parliament.
 
 1866 No 73 s 13
 
 <details><summary>Amendment history</summary>
 
-- The references to the “House of Representatives” were substituted, as from 1 January 1951, for references to the Legislative Council and the House of Representatives by section [2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/3-legislative-council-abolition-act-1950.md) Legislative Council Abolition Act 1950 (1950 No 3).
+- The references to the “House of Representatives” were substituted, as from 1 January 1951, for references to the Legislative Council and the House of Representatives by [section 2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/3-legislative-council-abolition-act-1950.md) Legislative Council Abolition Act 1950 (1950 No 3).
 
 </details>
 
@@ -3551,29 +3557,101 @@ Provided that any member of the House of Representatives having obtained leave o
 
 ## Schedule 1 Enactments consolidated
 
-Section [1(2)](#DLM167386)
+[s 1(2)](#DLM167386)
 
-- 1865, No 13—The Parliamentary Privileges Act 1865.
-- 1866, No 73—The Privileges Act 1866.
-- 1867, No 17—The Private Estates Bills Act 1867.
-- 1867, No 85—The Legislative Officers' Salaries Act 1867.
-- 1872, No 73—The Privileges Act 1866 Amendment Act 1872.
-- 1875, No 20—The Parliamentary Privileges Act 1865 Amendment Act 1875.
-- 1878, No 16—The Privileges Act 1866 Amendment Act 1878.
-- 1878, No 30—The Disqualification Act 1878.
-- 1882, No 24—The Private and Local Bills Costs Act 1882.
-- 1883, No 3—The Parliamentary Witnesses Indemnity Act 1883.
-- 1891, No 25—The Legislative Council Act 1891.
-- 1893, No 18—The Electoral Act 1893.
-- 1895, No 45—The Alcoholic Liquors Sale Control Act Amendment Act 1895: Section 13.
-- 1902, No 50—The Legislative Council Act Amendment Act 1902.
-- 1904, No 24—The Payment of Members Act 1904.
-- 1904, No 42—The Licensing Acts Amendment Act 1904: Section 54.
-- 1905, No 29—The Electoral Act 1905.
-- 1906, No 54—The Legislative Officers' Salaries Act Amendment Act 1906.
-- 1906, No 58—The Statute Law Amendment Act 1906: Section 5, and section 11 so far as applicable.
-- 1907, No 50—The Parliamentary and Executive Titles Act 1907: Except sections 2 and 3.
-- 1907, No 55—The Public Service Classification Act 1907: Sections 17 and 18.
+<a id="DLM4524100"></a>
+
+#### Alcoholic Liquors Sale Control Act Amendment Act 1895 (1895 No 45)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM4524101"></a>
+
+#### Disqualification Act 1878 (1878 No 30)
+
+<a id="DLM4524102"></a>
+
+#### Electoral Act 1893 (1893 No 18)
+
+<a id="DLM4524103"></a>
+
+#### Electoral Act 1905 (1905 No 29)
+
+<a id="DLM4524104"></a>
+
+#### Legislative Council Act 1891 (1891 No 25)
+
+<a id="DLM4524105"></a>
+
+#### Legislative Council Act Amendment Act 1902 (1902 No 50)
+
+<a id="DLM4524106"></a>
+
+#### Legislative Officers' Salaries Act 1867 (1867 No 85)
+
+<a id="DLM4524107"></a>
+
+#### Legislative Officers' Salaries Act Amendment Act 1906 (1906 No 54)
+
+<a id="DLM4524108"></a>
+
+#### Licensing Acts Amendment Act 1904 (1904 No 42)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM4524109"></a>
+
+#### Parliamentary and Executive Titles Act 1907 (1907 No 50)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM4524110"></a>
+
+#### Parliamentary Privileges Act 1865 (1865 No 13)
+
+<a id="DLM4524111"></a>
+
+#### Parliamentary Privileges Act 1865 Amendment Act 1875 (1875 No 20)
+
+<a id="DLM4524112"></a>
+
+#### Parliamentary Witnesses Indemnity Act 1883 (1883 No 3)
+
+<a id="DLM4524113"></a>
+
+#### Payment of Members Act 1904 (1904 No 24)
+
+<a id="DLM4524114"></a>
+
+#### Private and Local Bills Costs Act 1882 (1882 No 24)
+
+<a id="DLM4524115"></a>
+
+#### Private Estates Bills Act 1867 (1867 No 17)
+
+<a id="DLM4524116"></a>
+
+#### Privileges Act 1866 (1866 No 73)
+
+<a id="DLM4524117"></a>
+
+#### Privileges Act 1866 Amendment Act 1872 (1872 No 73)
+
+<a id="DLM4524118"></a>
+
+#### Privileges Act 1866 Amendment Act 1878 (1878 No 16)
+
+<a id="DLM4524119"></a>
+
+#### Public Service Classification Act 1907 (1907 No 55)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM4524120"></a>
+
+#### Statute Law Amendment Act 1906 (1906 No 58)
+
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM168978"></a>
 
@@ -3627,17 +3705,21 @@ Section [1(2)](#DLM167386)
 
 ## Schedule 6
 
-Section [257](#DLM168911)
+[s 257](#DLM168911)
 
-- HOUSE OF REPRESENTATIVES
-- The Clerk of the House of Representatives.
-- The Deputy Clerk of the House of Representatives.
-- The Sergeant-at-Arms.
-- The Clerk Assistant of the House of Representatives.
+HOUSE OF REPRESENTATIVES
+
+The Clerk of the House of Representatives.
+
+The Deputy Clerk of the House of Representatives.
+
+The Sergeant-at-Arms.
+
+The Clerk Assistant of the House of Representatives.
 
 <details><summary>Amendment history</summary>
 
-- Part of this Schedule, relating to the Legislative Council, has been omitted as impliedly repealed by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/3-legislative-council-abolition-act-1950.md) of the Legislative Council Abolition Act 1950.
+- Part of this Schedule, relating to the Legislative Council, has been omitted as impliedly repealed by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/3-legislative-council-abolition-act-1950.md) of the Legislative Council Abolition Act 1950.
 - The words “the Deputy Clerk of the House of Representatives” were inserted, as from 9 October 1975, by section s.2 Legislature Amendment Act 1975 (1975 No 84).
 
 </details>
@@ -3664,9 +3746,9 @@ Section [257](#DLM168911)
 
 #### 1 Short Title and commencement
 
-(1) This Act may be cited as the Legislature Amendment Act 1992, and shall be read together with and deemed part of The [Legislature Act 1908](#DLM167381).
+(1) This Act may be cited as the Legislature Amendment Act 1992, and shall be read together with and deemed part of the [Legislature Act 1908](#DLM167381).
 
-(2) This Act shall come into force on the 1st day of February 1993.
+(2) This Act shall come into force on 1 February 1993.
 
 <a id="DLM1710301"></a>
 
@@ -3674,7 +3756,7 @@ Section [257](#DLM168911)
 
 In this Act, unless the context otherwise requires,—
 
-**Authorised Parliamentary paper** means a Parliamentary paper published by order or under the authority of the House of Representatives
+**authorised Parliamentary paper** means a Parliamentary paper published by order or under the authority of the House of Representatives
 
 **Parliamentary paper** means any report, paper, votes, or proceedings.
 
@@ -3688,13 +3770,13 @@ This Act binds the Crown.
 
 #### 4 Stay of proceedings where publication made by order of House of Representatives
 
-(1) Where any proceedings (whether civil or criminal) are commenced against any person in respect of the publication, by that person or that person's employee, by order or under the authority of the House of Representatives, of any Parliamentary paper, that person may, subject to subsections [(2)](#DLM1710307) and [(3)](#DLM1710307) of this section, produce to the Court a certificate signed by the Speaker of the House of Representatives stating that the Parliamentary paper in respect of which the proceedings are commenced was published, by that person or that person's employee, by order or under the authority of the House of Representatives.
+(1) Where any proceedings (whether civil or criminal) are commenced against any person in respect of the publication, by that person or that person's employee, by order or under the authority of the House of Representatives, of any Parliamentary paper, that person may, subject to subsections (2) and (3), produce to the Court a certificate signed by the Speaker of the House of Representatives stating that the Parliamentary paper in respect of which the proceedings are commenced was published, by that person or that person's employee, by order or under the authority of the House of Representatives.
 
-(2) No certificate may be produced to any Court under subsection [(1)](#DLM1710307) of this section unless the person seeking to produce it has given to the plaintiff or prosecutor in the proceedings, or to the plaintiff's or prosecutor's solicitor, at least 24 hours' notice of that person's intention to do so.
+(2) No certificate may be produced to any Court under subsection (1) unless the person seeking to produce it has given to the plaintiff or prosecutor in the proceedings, or to the plaintiff's or prosecutor's solicitor, at least 24 hours' notice of that person's intention to do so.
 
-(3) Every certificate produced under subsection [(1)](#DLM1710307) of this section shall be accompanied by an affidavit verifying the certificate.
+(3) Every certificate produced under subsection (1) shall be accompanied by an affidavit verifying the certificate.
 
-(4) Where a certificate is produced to any Court in accordance with subsections [(1) to (3)](#DLM1710307) of this section, the Court shall immediately stay the proceedings, and the proceedings shall be deemed to be finally determined by virtue of this section.
+(4) Where a certificate is produced to any Court in accordance with subsections (1) to (3), the Court shall immediately stay the proceedings, and the proceedings shall be deemed to be finally determined by virtue of this section.
 
 1954 No 46 s 18; Parliamentary Papers Act 1840, s 1 (UK)
 
@@ -3704,6 +3786,22 @@ This Act binds the Crown.
 
 (1) Where any proceedings (whether civil or criminal) are commenced in respect of the publication of a copy of an authorised Parliamentary paper, the defendant in those proceedings may, at any stage of the proceedings, produce to the Court the authorised Parliamentary paper and the copy, together with an affidavit verifying the authorised Parliamentary paper and the correctness of the copy.
 
-(2) Where, in any proceedings, the defendant produces the documents required by subsection [(1)](#DLM1710308) of this section, the Court shall immediately stay the proceedings, and the proceedings shall be deemed to be finally determined by virtue of this section.
+(2) Where, in any proceedings, the defendant produces the documents required by subsection (1), the Court shall immediately stay the proceedings, and the proceedings shall be deemed to be finally determined by virtue of this section.
 
 1954 No 46 s 19; Parliamentary Papers Act 1840, s 1 (UK)
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Legislature Act 1908. The eprint incorporates all the amendments to the Act as at 1 July 2013. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
