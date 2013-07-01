@@ -9,9 +9,9 @@ assent: "2001-10-08"
 
 # Summit Road (Canterbury) Protection Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2001/3-summit-road-canterbury-protection-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2001/3-summit-road-canterbury-protection-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2001/3-summit-road-canterbury-protection-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/local/2001/3/en/2008-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2001/3-summit-road-canterbury-protection-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2001/3-summit-road-canterbury-protection-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2001/3-summit-road-canterbury-protection-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/local/2001/3/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 September 2008
+**Version as at:** 1 July 2013
 
 **Assent:** 8 October 2001
 
@@ -573,9 +573,15 @@ A notice must be served in accordance with [sections 352](../../public/1991/69-r
 
 <a id="DLM85792"></a>
 
-#### 32 Time within which information may be laid
+#### 32 Time for filing charging document
 
-Despite [section 14](../../public/1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, an information in respect of any offence against this Act may be laid at any time within 6 months from the date of the offence first coming to the notice of the Authority.
+Despite anything to the contrary in [section 25](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this Act ends on the date that is 6 months after the date on which the offence first came to the notice of the Authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 32: replaced, on 1 July 2013, by [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM85793"></a>
 
@@ -587,14 +593,22 @@ Every person who commits an offence under this Act is liable to a fine not excee
 
 #### 34 Proceedings in respect of offences
 
-(1) An offence against this Act is punishable on summary conviction on the information of—
+(1) A charging document for an offence against this Act may be filed in the name of—
 
 - (a) the principal administrative officer of the Authority; or
 - (b) a person appointed in writing by the Authority.
 
-(2) An appointment under subsection (1) may be for the purpose of laying an information in respect of a particular offence or may be a general appointment authorising the person to lay informations in respect of all offences against this Act.
+(2) An appointment under subsection (1) may be for the purpose of filing a charging document in respect of a particular offence or may be a general appointment authorising the person to file charging documents in respect of all offences against this Act.
 
-(3) An officer or servant of the Authority (whether or not an informant) may appear and conduct the prosecution in all proceedings for offences against this Act.
+(3) An officer or servant of the Authority may appear and conduct the prosecution in all proceedings for offences against this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 34(1): amended, on 1 July 2013, by [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 34(2): amended, on 1 July 2013, by [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 34(3): amended, on 1 July 2013, by [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM85795"></a>
 
@@ -892,69 +906,11 @@ The whole of the District of Selwyn
 
 #### Summit Road (Canterbury) Protection Act 1963 (1963 No 16)
 
-**Local Government (Banks Peninsula District) Reorganisation Order 2005**
-
-|  |
-| --- |
-| *New Zealand Gazette* 2005, p 5179 |
-|  |
-| Dame Silvia Cartwright, Governor-General |
-
-|  |
-| --- |
-|  |
-| **Order in Council** |
-
-|  |
-| --- |
-|  |
-| At Wellington this 5th day of December 2005 |
-|  |
-| Present:<br>The Honourable Dr Michael Cullen presiding in Council |
-|  |
-
-Pursuant to section 25 of the Local Government Act 2002, Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following order.
-
-|  |
-| --- |
-| \_\_\_\_ |
-
-|  |
-| --- |
-| **Order** |
-
-#### 1 Title
-
-This order may be cited as the Local Government (Banks Peninsula District) Reorganisation Order 2005.
-
-#### 2 Commencement
-
-(1) Except as provided in subclause (2) and clause 14(2), this order comes into force on the day after the day on which the electoral officer, pursuant to the Local Electoral Act 2001, declares the results of the first election of the members for the Banks Peninsula Ward, Lyttelton-Mount Herbert Community Board and Akaroa-Wairewa Community Board constituted by this order.
-
-(2) The provisions of this order necessary to provide for the first election of the members for the Banks Peninsula Ward, Lyttelton-Mount Herbert Community Board and Akaroa-Wairewa Community Board constituted by this order come into force on the day after the date on which this order is made.
-
-<details><summary>Amendment history</summary>
-
-- Clause 2(1): Local Government (Banks Peninsula District) Reorganisation Order 2005 (except clauses 2(2) and 14(2)) brought into force, on 5 March 2006, pursuant to the declaration of the results of the first election of the members for the Banks Peninsula Ward (*The Press*, 4 March 2006, p J4).
-
-</details>
-
-#### 17 Summit Road Protection Authority
-
-The functions exercised by local authorities, under paragraphs (a) to (c) of section 7(1) of the Summit Road (Canterbury) Protection Act 2001, are to be exercised as if, for those paragraphs were substituted the following paragraphs:
-
-- (a) 2 members appointed by the Christchurch City Council; and
-- (b) 1 member appointed by the Selwyn District Council.
-
-|  |
-| --- |
-| Diane Morcom,<br> Clerk of the Executive Council. |
-
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Summit Road (Canterbury) Protection Act 2001. The reprint incorporates all the amendments to the Act as at 30 September 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Summit Road (Canterbury) Protection Act 2001. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -994,6 +950,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Walking Access Act 2008 (2008 No 101): [section 82](../../public/2008/101-walking-access-act-2008.md#DLM1244216)
 
