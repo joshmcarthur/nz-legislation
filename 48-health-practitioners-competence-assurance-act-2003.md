@@ -9,9 +9,9 @@ assent: "2003-09-18"
 
 # Health Practitioners Competence Assurance Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/48/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/48/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 18 September 2003
 
@@ -207,9 +207,15 @@ This Act binds the Crown.
 
 (4) Subsection (2) does not prohibit a person from stating his or her willingness to practise a profession for the purposes of seeking employment if the person is, or would on obtaining that employment be, qualified to be registered as a health practitioner of that profession and to hold a current practising certificate as a health practitioner of that profession.
 
-(5) Every person commits an offence punishable on summary conviction by a fine not exceeding $10,000 who contravenes this section.
+(5) Every person commits an offence punishable on conviction by a fine not exceeding $10,000 who contravenes this section.
 
 1995 No 95 ss 9(1), 10(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 7(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM203381"></a>
 
@@ -249,9 +255,15 @@ This Act binds the Crown.
 - (b) in the course of training or instruction and under the control of a health practitioner of the kind described in that subsection; or
 - (c) in the course of an examination, assessment, or competence review required or ordered by the responsible authority.
 
-(6) Every person commits an offence punishable on summary conviction by a fine not exceeding $30,000 who contravenes subsection (4).
+(6) Every person commits an offence punishable on conviction by a fine not exceeding $30,000 who contravenes subsection (4).
 
 (7) An Order in Council under this section is a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
+
+<details><summary>Amendment history</summary>
+
+- Section 9(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM203383"></a>
 
@@ -686,9 +698,15 @@ The Registrar must endorse on every annual practising certificate or interim pra
 
 (2) A person to whom subsection (1) applies must, within 14 days after the date on which notice of the removal, suspension, or requirement for endorsement is given to him or her, deliver to the Registrar any current annual practising certificate or interim practising certificate that he or she holds.
 
-(3) Every person commits an offence and is liable on summary conviction to a fine not exceeding $2,000 who, being required to comply with subsection (2), fails to comply with that subsection.
+(3) Every person commits an offence and is liable on conviction to a fine not exceeding $2,000 who, being required to comply with subsection (2), fails to comply with that subsection.
 
 1995 No 95 s 59
+
+<details><summary>Amendment history</summary>
+
+- Section 33(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM203811"></a>
 
@@ -913,7 +931,7 @@ An authority that is reviewing the competence of a health practitioner or that h
 
 (2) Subsection (1)(c)(ii) does not affect the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
 
-(3) Every person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 who discloses any information in contravention of subsection (1).
+(3) Every person commits an offence and is liable on conviction to a fine not exceeding $10,000 who discloses any information in contravention of subsection (1).
 
 (4) No information, statement, or admission that is disclosed or made by any health practitioner in the course of, or for the purposes of satisfying the requirements of, any competence review, competence programme, or recertification programme and that relates to any conduct of that health practitioner (whether that conduct occurred before or during that review or programme)—
 
@@ -921,6 +939,12 @@ An authority that is reviewing the competence of a health practitioner or that h
 - (b) is admissible against that person, or any other person, in any proceedings in any court or before any person acting judicially.
 
 1995 No 95 s 65
+
+<details><summary>Amendment history</summary>
+
+- Section 44(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Inability to perform required functions
 
@@ -1268,9 +1292,15 @@ A quality assurance activity ceases to be a protected quality assurance activity
 - (a) information that became known solely as a result of the activity at any time when it was a protected quality assurance activity; and
 - (b) documents brought into existence solely for the purposes of that activity at any time when it was a protected quality assurance activity.
 
-(6) Every person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 who acts in contravention of subsection (1).
+(6) Every person commits an offence and is liable on conviction to a fine not exceeding $10,000 who acts in contravention of subsection (1).
 
 1995 No 95 ss 70, 142(1)(b)
+
+<details><summary>Amendment history</summary>
+
+- Section 59(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM203861"></a>
 
@@ -1570,10 +1600,16 @@ A registrar of a court in New Zealand who knows that a person convicted in the c
 
 (3) No person is required to produce to a committee any papers, records, documents, or things if compliance with that requirement would be in breach of an obligation of secrecy or non-disclosure imposed on the person by an enactment (other than the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)).
 
-(4) Every person commits an offence, and is liable on summary conviction to a fine not exceeding $10,000, who, when required to comply with a notice given under [section 77](#DLM203883),—
+(4) Every person commits an offence, and is liable on conviction to a fine not exceeding $10,000, who, when required to comply with a notice given under [section 77](#DLM203883),—
 
 - (a) refuses or fails without reasonable excuse to comply with the notice; or
 - (b) knowingly or recklessly provides information that is false or misleading in any material particular.
+
+<details><summary>Amendment history</summary>
+
+- Section 78(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM203885"></a>
 
@@ -1886,9 +1922,15 @@ The provisions set out in [Schedule 1](#DLM205210) apply to the Tribunal and its
 - (a) until a time specified in it; or
 - (b) if no time is specified, until it is revoked under [section 99](#DLM204309).
 
-(7) Every person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 who contravenes an order made under subsection (2).
+(7) Every person commits an offence and is liable on conviction to a fine not exceeding $10,000 who contravenes an order made under subsection (2).
 
 1995 No 95 ss 106(1)–(5), 142(1)(d)
+
+<details><summary>Amendment history</summary>
+
+- Section 95(7): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM204305"></a>
 
@@ -1965,11 +2007,17 @@ The provisions set out in [Schedule 1](#DLM205210) apply to the Tribunal and its
 
 (4) If it thinks that the interests of the complainant require it to do so, the Tribunal may make an order under [section 95(2)(b)](#DLM204304) forbidding publication of any report or account of any part of the evidence relating to the particulars of the acts referred to in subsection (1).
 
-(5) Every person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 who contravenes subsection (2).
+(5) Every person commits an offence and is liable on conviction to a fine not exceeding $10,000 who contravenes subsection (2).
 
 (6) Except for subsection (3), nothing in this section nor in [section 97](#DLM204306) limits the Tribunal's power to make an order under [section 95](#DLM204304).
 
 1995 No 95 s 107
+
+<details><summary>Amendment history</summary>
+
+- Section 98(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM204309"></a>
 
@@ -2254,7 +2302,7 @@ Except as provided in [section 113](#DLM204326), the decision of a court on an a
 
 (3) The appeal must be heard and determined in accordance with the appropriate rules of court.
 
-(4) [Part 4](../1957/87-summary-proceedings-act-1957.md#DLM312656) of the Summary Proceedings Act 1957 (together with the other provisions of that Act that are applied in that Part) applies to the appeal—
+(4) [Part 6](../2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Criminal Procedure Act 2011 applies to the appeal—
 
 - (a) so far as it is applicable and with all necessary modifications; but
 - (b) only so far as it relates to appeals on questions of law.
@@ -2262,6 +2310,12 @@ Except as provided in [section 113](#DLM204326), the decision of a court on an a
 (5) Subsection (4) overrides subsection (3).
 
 1995 No 95 s 121
+
+<details><summary>Amendment history</summary>
+
+- Section 113(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM204327"></a>
 
@@ -3125,7 +3179,7 @@ The Governor-General may, by Order in Council made on the advice of the Minister
 
 #### 172 False declarations and representations
 
-Every person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 who, for any purpose relating to this Act, either on his or her own behalf or on behalf of any other person,—
+Every person commits an offence and is liable on conviction to a fine not exceeding $10,000 who, for any purpose relating to this Act, either on his or her own behalf or on behalf of any other person,—
 
 - (a) either orally or in writing, makes any declaration or representation that, to his or her knowledge, is false or misleading in any material particular; or
 - (b) produces to an authority, the Tribunal, or a professional conduct committee, or makes use of, any document knowing it to contain any declaration or representation of that kind; or
@@ -3133,11 +3187,23 @@ Every person commits an offence and is liable on summary conviction to a fine no
 
 1995 No 95 s 141
 
+<details><summary>Amendment history</summary>
+
+- Section 172: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM205006"></a>
 
-#### 173 Information for offences against this Act may be laid within 3 years
+#### 173 Time for filing charging document
 
-Despite [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, an information for an offence against this Act may be laid at any time within 3 years after the time when the matter of the information arose.
+Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this Act ends on the date that is 3 years after the date on which the offence was committed.
+
+<details><summary>Amendment history</summary>
+
+- Section 173: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM205007"></a>
 
@@ -3948,7 +4014,7 @@ any deputy chairperson of the Tribunal has and may exercise or perform all the f
 
 #### 10 Witnesses' allowances
 
-(1) Every witness attending before the Tribunal to give evidence under a summons is entitled to be paid witnesses' fees, allowances, and travelling expenses according to the scales for the time being prescribed by regulations made under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), and those regulations apply accordingly.
+(1) Every witness attending before the Tribunal to give evidence under a summons is entitled to be paid witnesses' fees, allowances, and travelling expenses according to the scales for the time being prescribed by regulations made under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902), and those regulations apply accordingly.
 
 (2) On each occasion on which the Tribunal issues a summons under [clause 8(1)](#DLM205219), the Tribunal, or the person exercising the power of the Tribunal under clause 8(3), must fix an amount that, on the service of the summons, or at some other reasonable time before the date on which the witness is required to attend, must be paid or tendered to the witness.
 
@@ -3962,6 +4028,12 @@ any deputy chairperson of the Tribunal has and may exercise or perform all the f
 - (b) be paid out of the funds of the authority with which the health practitioner or former health practitioner to whom the proceedings relate is or was registered.
 
 1995 No 95 Schedule 1 cl 10
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 10(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM205222"></a>
 
@@ -3989,17 +4061,23 @@ any deputy chairperson of the Tribunal has and may exercise or perform all the f
 - (b) without sufficient cause, fails to comply with any requirement of the Tribunal or any authorised person made under [clause 7(1)(b) or (c)](#DLM205218); or
 - (c) without sufficient cause, acts in contravention of, or fails to comply with, any order made by the Tribunal under [clause 7(3)](#DLM205218) or any term or condition of the order.
 
-(3) Every person who commits an offence against subclause (1) or subclause (2) is liable on summary conviction to a fine not exceeding $1,500.
+(3) Every person who commits an offence against subclause (1) or subclause (2) is liable on conviction to a fine not exceeding $1,500.
 
 (4) No person summoned to attend before the Tribunal may be convicted of an offence against subclause (1) unless there was tendered or paid to that person travelling expenses in accordance with [clause 10](#DLM205221).
 
 1995 No 95 Schedule 1 cl 12
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 12(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM205224"></a>
 
 #### 13 Contempt of Tribunal
 
-(1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 who—
+(1) Every person commits an offence and is liable on conviction to a fine not exceeding $10,000 who—
 
 - (a) assaults, threatens, or intimidates, or intentionally insults, the Tribunal or any member of it or any adviser to, or officer of, the Tribunal, during a sitting of the Tribunal, or in going to, or returning from, any sitting; or
 - (b) intentionally interrupts the proceedings of the Tribunal or otherwise misbehaves while the Tribunal is sitting; or
@@ -4011,6 +4089,7 @@ any deputy chairperson of the Tribunal has and may exercise or perform all the f
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 clause 13(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Schedule 1 clause 13(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -5313,88 +5392,11 @@ An authority may, by an instrument in writing executed as a deed, appoint a pers
 
 #### Psychologists Amendment Act Commencement Order 1996 (SR 1996/121)
 
-**Search and Surveillance Act 2012**
-
-2012-04-05
-
-see section 2
-
-<a id="DLM4843364"></a>
-
-#### 1 Title
-
-This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
-
-<a id="DLM4843365"></a>
-
-#### 2 Commencement
-
-(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
-
-(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
-
-(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
-
-(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
-
-<details><summary>Amendment history</summary>
-
-- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
-
-</details>
-
-<a id="DLM4843368"></a>
-
-## Part 1 General provisions
-
-<a id="DLM4843369"></a>
-
-#### 5 Purpose
-
-The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
-
-- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
-- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
-- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
-
-<a id="DLM4843370"></a>
-
-## Part 5 Amendments, repeals, and miscellaneous provisions
-
-<a id="DLM4843371"></a>
-
-### Subpart 4 Regulation-making powers, transitional provisions, and review provision
-
-### Transitional provisions
-
-<a id="DLM4843373"></a>
-
-#### 351 Transitional provision relating to provisions brought into force under section 2
-
-(1) Despite any amendment in Part 5 of this Act,—
-
-- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
-
-(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
-
-(3) In this section,—
-
-**authorising Act** means an Act amended by Part 5
-
-**continuing warrant** means a warrant or other authority issued under an authorising Act—
-
-- (a) before the relevant commencement; or
-- (b) on or after that date on an application made before that date
-
-**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
-
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Health Practitioners Competence Assurance Act 2003. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Health Practitioners Competence Assurance Act 2003. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5436,6 +5438,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 256](../2012/24-search-and-surveillance-act-2012.md#DLM2136997)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Health Practitioners Competence Assurance (Designation of Anaesthetic Technology Services as Health Profession) Order 2011 (SR 2011/227): [clause 7](../../../secondary-legislation/pco-drafted/2011/227-health-practitioners-competence-assurance-designation-of-anaesthetic-technology.md#DLM3825714)
 
