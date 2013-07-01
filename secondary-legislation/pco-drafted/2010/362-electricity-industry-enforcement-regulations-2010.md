@@ -10,9 +10,9 @@ gazetted: "2010-10-14"
 
 # Electricity Industry (Enforcement) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/362-electricity-industry-enforcement-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/362-electricity-industry-enforcement-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/362-electricity-industry-enforcement-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/362/en/2012-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/362-electricity-industry-enforcement-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/362-electricity-industry-enforcement-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/362-electricity-industry-enforcement-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/362/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2012
+**Version as at:** 1 July 2013
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -153,9 +153,15 @@ SR 2003/374 [r 61](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (3) This regulation does not limit any specific obligation to report a breach that is imposed on an industry participant elsewhere in these regulations or the Code.
 
-(4) An industry participant that fails to comply with subclause (1) commits an offence and is liable on summary conviction to a fine not exceeding $20,000.
+(4) An industry participant that fails to comply with subclause (1) commits an offence and is liable on conviction to a fine not exceeding $20,000.
 
 SR 2003/374 [rr 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md), [64](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(4): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM3285334"></a>
 
@@ -762,9 +768,15 @@ SR 2003/374 [r 141](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 49 Offence not to comply with direction or arrangement
 
-Every industry participant that fails to comply with a direction or arrangement made by the Rulings Panel under [regulation 48](#DLM3285389) commits an offence and is liable on summary conviction to a fine not exceeding $20,000.
+Every industry participant that fails to comply with a direction or arrangement made by the Rulings Panel under [regulation 48](#DLM3285389) commits an offence and is liable on conviction to a fine not exceeding $20,000.
 
 SR 2003/374 [r 142](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 49: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM3285391"></a>
 
@@ -1699,7 +1711,7 @@ Date of notification in *Gazette*: 14 October 2010.
 
 ### 1 General
 
-This is a reprint of the Electricity Industry (Enforcement) Regulations 2010. The reprint incorporates all the amendments to the regulations as at 1 June 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Electricity Industry (Enforcement) Regulations 2010. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1741,3 +1753,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Electricity Industry (Enforcement) Amendment Regulations 2012](../2012/73-electricity-industry-enforcement-amendment-regulations-2012.md#DLM4421764) (SR 2012/73)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
