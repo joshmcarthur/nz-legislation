@@ -10,9 +10,9 @@ gazetted: "2000-12-14"
 
 # Marine Safety Charges Regulations 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/268-marine-safety-charges-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/268-marine-safety-charges-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/268-marine-safety-charges-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/268/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/268-marine-safety-charges-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/268-marine-safety-charges-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/268-marine-safety-charges-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/268/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2010
+**Version as at:** 1 July 2013
 
 Michael Hardie Boys, Governor-General
 
@@ -54,7 +54,7 @@ These regulations are the Marine Safety Charges Regulations 2000.
 
 **Act** means the [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM334659)
 
-**chartered fishing vessel** means a ship registered under the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) with consent under [section 57(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of that Act
+**chartered fishing vessel** means a ship licensed under [Part 5](../../../act/public/1996/88-fisheries-act-1996.md#DLM396589) of the Fisheries Act 1996 or registered with consent under [section 103(4)](../../../act/public/1996/88-fisheries-act-1996.md#DLM396970) of that Act
 
 **deadweight** means the difference in tonnes between the displacement of the ship in water of specific gravity of 1.025 at the load waterline corresponding to the assigned summer load line and the lightweight of the ship
 
@@ -82,7 +82,7 @@ These regulations are the Marine Safety Charges Regulations 2000.
 
 **levy** means an invoice—
 
-- (a) issued for an oil pollution levy or levies payable under [clause 15A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/356-oil-pollution-levies-order-1998.md) of the Oil Pollution Levies Order 1998; and
+- (a) issued for an oil pollution levy or levies payable under [clause 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/154-maritime-transport-oil-pollution-levies-order-2013.md) of the Maritime Transport (Oil Pollution Levies) Order 2013; and
 - (b) payable in the same year and by the same person as any marine safety charges payable under these regulations
 
 **lightweight** means the displacement of a ship in tonnes without cargo, fuel, lubricating oil, ballast water, fresh water and feed water in tanks, consumable stores, and passengers and crew and their effects
@@ -151,6 +151,7 @@ These regulations are the Marine Safety Charges Regulations 2000.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3(1) **chartered fishing vessel**: replaced, on 1 July 2013, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/153-marine-safety-charges-amendment-regulations-2013.md) of the Marine Safety Charges Amendment Regulations 2013 (SR 2013/153).
 - Regulation 3(1) **deadweight**: inserted, on 1 December 2008, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/319-marine-safety-charges-amendment-regulations-2008.md) of the Marine Safety Charges Amendment Regulations 2008 (SR 2008/319).
 - Regulation 3(1) **Director**: amended, on 1 July 2005, by [section 11(4)](../../../act/public/2004/98-maritime-transport-amendment-act-2004.md#DLM322600) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Regulation 3(1) **foreign commercial ship**: inserted, on 1 December 2008, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/319-marine-safety-charges-amendment-regulations-2008.md) of the Marine Safety Charges Amendment Regulations 2008 (SR 2008/319).
@@ -161,6 +162,7 @@ These regulations are the Marine Safety Charges Regulations 2000.
 - Regulation 3(1) **invoice**: inserted, on 15 July 2004, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/207-marine-safety-charges-amendment-regulations-2004.md) of the Marine Safety Charges Amendment Regulations 2004 (SR 2004/207).
 - Regulation 3(1) **length**: revoked, on 1 December 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/319-marine-safety-charges-amendment-regulations-2008.md) of the Marine Safety Charges Amendment Regulations 2008 (SR 2008/319).
 - Regulation 3(1) **levy**: inserted, on 15 July 2004, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/207-marine-safety-charges-amendment-regulations-2004.md) of the Marine Safety Charges Amendment Regulations 2004 (SR 2004/207).
+- Regulation 3(1) **levy** paragraph (a): amended, on 1 July 2013, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/153-marine-safety-charges-amendment-regulations-2013.md) of the Marine Safety Charges Amendment Regulations 2013 (SR 2013/153).
 - Regulation 3(1) **lightweight**: inserted, on 1 December 2008, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/319-marine-safety-charges-amendment-regulations-2008.md) of the Marine Safety Charges Amendment Regulations 2008 (SR 2008/319).
 - Regulation 3(1) **Load Line Certificate**: inserted, on 1 December 2008, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/319-marine-safety-charges-amendment-regulations-2008.md) of the Marine Safety Charges Amendment Regulations 2008 (SR 2008/319).
 - Regulation 3(1) **Load Lines Convention**: inserted, on 1 December 2008, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/319-marine-safety-charges-amendment-regulations-2008.md) of the Marine Safety Charges Amendment Regulations 2008 (SR 2008/319).
@@ -218,19 +220,40 @@ Marine safety charges are not payable for any ship of any of the following class
 
 #### 7 Rates of marine safety charges
 
-(1) Marine safety charges are payable for each category of ship set out in the first column of the [Schedule](#DLM1757012) at the appropriate rate set out in the second column of the Schedule on the basis set out in the third column of the Schedule.
+(1) Marine safety charges are payable in accordance with subclauses (1A) to (1C).
+
+(1A) The marine safety charges payable in respect of foreign ships for each levy year specified in the first column of the table in [Part 1](#DLM5451211) of the Schedule must be calculated,—
+
+- (a) in respect of a foreign non-passenger ship with a summer load line,—
+  - (i) in relation to the first New Zealand port that the ship visits on each voyage in the corresponding levy year, by multiplying the deadweight tonnage of the ship by the amount specified in the second column; and
+  - (ii) in relation to each New Zealand port that the ship subsequently visits on that voyage in that levy year, by multiplying the deadweight tonnage of the ship by the amount specified in the third column:
+- (b) in respect of a foreign non-passenger ship without a summer load line,—
+  - (i) in relation to the first New Zealand port that the ship visits on each voyage in the corresponding levy year, by multiplying the deadweight tonnage of the ship by the amount specified in the second column; and
+  - (ii) in relation to each New Zealand port that the ship subsequently visits on that voyage in that levy year, by multiplying the deadweight tonnage of the ship by the amount specified in the third column:
+- (c) in respect of a foreign passenger ship, by multiplying the passenger capacity of the ship by the amount specified in the second column.
+
+(1B) The marine safety charges payable in respect of New Zealand ships for each levy year specified in the first column of the table in [Part 2](#DLM5451218) of the Schedule must be calculated, as an annual rate,—
+
+- (a) in respect of a New Zealand non-passenger ship, by multiplying the deadweight tonnage of the ship by the amount specified in the second column:
+- (b) in respect of a New Zealand passenger ship, by multiplying the passenger capacity of the ship by the amount specified in the third column.
+
+(1C) The marine safety charges payable in respect of New Zealand fishing ships, and any other New Zealand commercial ships or commercial river rafts not referred to in subclause (1B), for each levy year specified in the first column of the table in [Part 3](#DLM5451220) of the Schedule must be calculated, as an annual rate,—
+
+- (a) in respect of a New Zealand fishing ship, by multiplying the overall length of the ship in metres or the gross tonnage of the ship by the amount specified in the second or third column (as the case may be), whichever produces the greater rate:
+- (b) in respect of any other New Zealand commercial ship or commercial river raft not referred to in subclause (1B), by multiplying the overall length of the ship in metres or the gross tonnage of the ship by the amount specified in the fourth or fifth column (as the case may be), whichever produces the greater rate.
 
 (2) Marine safety charges payable on an annual basis are payable in advance.
 
-(3) Marine safety charges for a ship in category 6 or 7 of the [Schedule](#DLM1757012) must be calculated—
-
-- (a) by overall length, if the ship does not have an International Tonnage Certificate; and
-- (b) at 45% of the applicable rate set out in the [Schedule](#DLM1757012), if the ship is required by the Maritime Rules to operate only within enclosed water limits.
+(3) Marine safety charges for New Zealand ships and vessels referred to in subclause (1C) in respect of which no international tonnage certificate is held must, in all cases, be calculated by reference to the overall length of the ship or vessel.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 7: substituted, on 1 December 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/319-marine-safety-charges-amendment-regulations-2008.md) of the Marine Safety Charges Amendment Regulations 2008 (SR 2008/319).
-- Regulation 7(1): substituted, on 1 October 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/184-marine-safety-charges-amendment-regulations-2010.md) of the Marine Safety Charges Amendment Regulations 2010 (SR 2010/184).
+- Regulation 7(1): replaced, on 1 July 2013, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/153-marine-safety-charges-amendment-regulations-2013.md) of the Marine Safety Charges Amendment Regulations 2013 (SR 2013/153).
+- Regulation 7(1A): inserted, on 1 July 2013, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/153-marine-safety-charges-amendment-regulations-2013.md) of the Marine Safety Charges Amendment Regulations 2013 (SR 2013/153).
+- Regulation 7(1B): inserted, on 1 July 2013, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/153-marine-safety-charges-amendment-regulations-2013.md) of the Marine Safety Charges Amendment Regulations 2013 (SR 2013/153).
+- Regulation 7(1C): inserted, on 1 July 2013, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/153-marine-safety-charges-amendment-regulations-2013.md) of the Marine Safety Charges Amendment Regulations 2013 (SR 2013/153).
+- Regulation 7(3): replaced, on 1 July 2013, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/153-marine-safety-charges-amendment-regulations-2013.md) of the Marine Safety Charges Amendment Regulations 2013 (SR 2013/153).
 
 </details>
 
@@ -417,21 +440,80 @@ The Marine Safety Charges Regulations 1990 (SR 1990/335) are revoked.
 
 <details><summary>Amendment history</summary>
 
-- Schedule: substituted, on 1 October 2010, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/184-marine-safety-charges-amendment-regulations-2010.md) of the Marine Safety Charges Amendment Regulations 2010 (SR 2010/184).
+- Schedule: replaced, on 1 July 2013, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/153-marine-safety-charges-amendment-regulations-2013.md) of the Marine Safety Charges Amendment Regulations 2013 (SR 2013/153).
 
 </details>
 
-| **Category of ship** |  |  | **Rate** |  | **Basis of payment** |
-| --- | --- | --- | --- | --- | --- |
-| 1 | Foreign non-passenger ship (with summer load line) |  | 11.84 cents per deadweight tonne |  | First New Zealand port visit per voyage |
-|  |  | 4.02 cents per deadweight tonne |  | Subsequent New Zealand port visits per voyage |  |
-| 2 | Foreign non-passenger ship (with no summer load line) |  | 17.25 cents per unit of gross tonnage of the ship |  | First New Zealand port visit per voyage |
-| 4.31 cents per unit of gross tonnage of the ship | Subsequent New Zealand port visits per voyage |  |  |  |  |
-| 3 | Foreign passenger ship |  | $3.30 multiplied by the passenger capacity of the ship |  | Each New Zealand port visit |
-| 4 | New Zealand non-passenger ship |  | $2.86 per deadweight tonne |  | Annual |
-| 5 | New Zealand passenger ship |  | $277.00 multiplied by the passenger capacity of the ship |  | Annual |
-| 6 | New Zealand fishing ship |  | Greater of—<br>- (a) $15.00 multiplied by the overall length of the ship in metres:<br>- (b) $4.50 per unit of gross tonnage of the ship |  | Annual |
-| 7 | Any commercial ship or commercial river raft not included in any other category |  | Greater of—<br>- (a) $18.75 multiplied by the overall length of the ship in metres:<br>- (b) $5.63 per unit of gross tonnage of the ship |  | Annual |
+<a id="DLM5451211"></a>
+
+### Part 1 Foreign ships
+
+<a id="DLM5451212"></a>
+
+##### Foreign non-passenger ship with a summer load line
+
+|  |  |  |
+| --- | --- | --- |
+| **Levy year** | **Rate per deadweight tonne (first visit to New Zealand port) (cents)** | **Rate per deadweight tonne (each subsequent visit to New Zealand port) (cents)** |
+| 2013/2014 | 11.08 | 3.76 |
+| 2014/2015 | 10.89 | 3.70 |
+| 2015/2016 | 10.54 | 3.58 |
+| 2016/2017 | 10.10 | 3.43 |
+| 2017/2018 | 9.67 | 3.28 |
+| 2018 | 9.03 | 3.07 |
+
+<a id="DLM5451214"></a>
+
+##### Foreign non-passenger ship without a summer load line
+
+|  |  |  |
+| --- | --- | --- |
+| **Levy year** | **Rate per deadweight tonne (first visit to New Zealand port) (cents)** | **Rate per deadweight tonne (each subsequent visit to New Zealand port) (cents)** |
+| 2013/2014 | 16.14 | 4.03 |
+| 2014/2015 | 15.87 | 3.96 |
+| 2015/2016 | 15.35 | 3.84 |
+| 2016/2017 | 14.71 | 3.68 |
+| 2017/2018 | 14.09 | 3.52 |
+| 2018 | 13.16 | 3.29 |
+
+<a id="DLM5451216"></a>
+
+##### Foreign passenger ship
+
+| **Levy year** | **Rate per passenger ($)** |
+| --- | --- |
+| 2013/2014 | 3.09 |
+| 2014/2015 | 3.04 |
+| 2015/2016 | 2.94 |
+| 2016/2017 | 2.81 |
+| 2017/2018 | 2.70 |
+| 2018 | 2.52 |
+
+<a id="DLM5451218"></a>
+
+### Part 2 New Zealand ships
+
+| **Levy year** | **Rate per deadweight tonne ($)** | **Rate per passenger ($)** |
+| --- | --- | --- |
+| 2013/2014 | 2.12 | 205.35 |
+| 2014/2015 | 2.12 | 205.35 |
+| 2015/2016 | 2.12 | 205.35 |
+| 2016/2017 | 2.12 | 205.35 |
+| 2017/2018 | 2.12 | 205.35 |
+| 2018 | 2.12 | 205.35 |
+
+<a id="DLM5451220"></a>
+
+### Part 3 Other New Zealand commercial ships and commercial river rafts
+
+| **Levy year** | **Rate per metre (New Zealand fishing ship) ($)** | **Rate per gross ton (New Zealand fishing ship) ($)** | **Rate per metre (commercial river raft and other commercial ships) ($)** | **Rate per gross ton (commercial river raft and other commercial ships) ($)** |
+| --- | --- | --- | --- | --- |
+| 2013/2014 | 8.27 | 2.48 | 10.33 | 3.10 |
+| 2014/2015 | 8.27 | 2.48 | 10.33 | 3.10 |
+| 2015/2016 | 8.27 | 2.48 | 10.33 | 3.10 |
+| 2016/2017 | 8.27 | 2.48 | 10.33 | 3.10 |
+| 2017/2018 | 8.27 | 2.48 | 10.33 | 3.10 |
+| 2018 | 8.27 | 2.48 | 10.33 | 3.10 |
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
@@ -443,7 +525,7 @@ Date of notification in *Gazette*: 14 December 2000.
 
 ### 1 General
 
-This is a reprint of the Marine Safety Charges Regulations 2000. The reprint incorporates all the amendments to the regulations as at 1 October 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Marine Safety Charges Regulations 2000. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -484,7 +566,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-[Marine Safety Charges Amendment Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/184-marine-safety-charges-amendment-regulations-2010.md) (SR 2010/184)
+[Marine Safety Charges Amendment Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/153-marine-safety-charges-amendment-regulations-2013.md) (SR 2013/153)
 
 [Marine Safety Charges Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/319-marine-safety-charges-amendment-regulations-2008.md) (SR 2008/319)
 
