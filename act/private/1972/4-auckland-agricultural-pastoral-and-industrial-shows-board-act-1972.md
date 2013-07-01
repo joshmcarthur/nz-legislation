@@ -9,9 +9,9 @@ assent: "1972-10-20"
 
 # Auckland Agricultural Pastoral and Industrial Shows Board Act 1972
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1972/4-auckland-agricultural-pastoral-and-industrial-shows-board-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1972/4-auckland-agricultural-pastoral-and-industrial-shows-board-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1972/4-auckland-agricultural-pastoral-and-industrial-shows-board-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/private/1972/4/en/2009-05-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1972/4-auckland-agricultural-pastoral-and-industrial-shows-board-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1972/4-auckland-agricultural-pastoral-and-industrial-shows-board-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1972/4-auckland-agricultural-pastoral-and-industrial-shows-board-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/private/1972/4/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 May 2009
+**Version as at:** 1 July 2013
 
 **Assent:** 20 October 1972
 
@@ -182,12 +182,13 @@ The Board may from time to time by resolution make bylaws for all or any of the 
 
 #### 14 Penalty for breach of bylaws
 
-(1) Every person who contravenes or fails to comply with any bylaw made under this Act commits an offence and shall be liable on summary conviction to a fine not exceeding $40, and shall also be civilly liable for all damage caused by the contravention or non-compliance.
+(1) Every person who contravenes or fails to comply with any bylaw made under this Act commits an offence and shall be liable on conviction to a fine not exceeding $40, and shall also be civilly liable for all damage caused by the contravention or non-compliance.
 
 (2) The Board is hereby declared to be a local authority for the purposes of [section 73](../../public/1989/44-public-finance-act-1989.md#DLM163137) of the Public Finance Act 1989.
 
 <details><summary>Amendment history</summary>
 
+- Section 14(1): amended, on 1 July 2013, by [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 14(2): replaced, on 1 April 1978, by section 160(1) of the Public Finance Act 1977 (1977 No 65).
 - Section 14(2): amended, on 1 July 1989, by [section 86(1)](../../public/1989/44-public-finance-act-1989.md#DLM163175) of the Public Finance Act 1989 (1989 No 44).
 
@@ -421,7 +422,7 @@ All those the assets of whatsoever kind of the joint venture between the 2 const
 
 ### 1 General
 
-This is a reprint of the Auckland Agricultural Pastoral and Industrial Shows Board Act 1972. The reprint incorporates all the amendments to the Act as at 15 May 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Auckland Agricultural Pastoral and Industrial Shows Board Act 1972. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -461,6 +462,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 *Gazette* 2009, p 1511
 
