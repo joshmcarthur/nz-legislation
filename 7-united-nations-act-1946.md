@@ -9,9 +9,9 @@ assent: "1946-09-16"
 
 # United Nations Act 1946
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1946/7-united-nations-act-1946.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1946/7-united-nations-act-1946.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1946/7-united-nations-act-1946.md) · [Official version](https://www.legislation.govt.nz/act/public/1946/7/en/1990-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1946/7-united-nations-act-1946.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1946/7-united-nations-act-1946.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1946/7-united-nations-act-1946.md) · [Official version](https://www.legislation.govt.nz/act/public/1946/7/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 August 1990
+**Version as at:** 1 July 2013
 
 **Assent:** 16 September 1946
 
@@ -67,16 +67,18 @@ This Act may be cited as the United Nations Act 1946.
 
 #### 3 Liability for breach of regulations
 
-(1) Every person who commits, or attempts to commit, or does any act with intent to commit, or counsels, procures, aids, abets, or incites any other person to commit, or conspires with any other person (whether in New Zealand or elsewhere) to commit any offence against any regulations made under this Act shall be liable on summary conviction, in the case of an individual, to imprisonment for a term not exceeding 12 months or to a fine not exceeding $10,000, or, in the case of a company or other corporation, to a fine not exceeding $100,000.
+(1) Every person who commits, or attempts to commit, or does any act with intent to commit, or counsels, procures, aids, abets, or incites any other person to commit, or conspires with any other person (whether in New Zealand or elsewhere) to commit any offence against any regulations made under this Act shall be liable on conviction, in the case of an individual, to imprisonment for a term not exceeding 12 months or to a fine not exceeding $10,000, or, in the case of a company or other corporation, to a fine not exceeding $100,000.
 
-(2) The publication in the *Gazette* or in accordance with the Regulations Act 1936 of any regulations made under this Act or of any Order in Council, Proclamation, order, notice, warrant, license, or other act of authority under this Act or under any such regulations shall for all purposes be deemed to be notice thereof to all persons concerned, and in any prosecution the liability of the accused shall be determined accordingly.
+(2) The publication in the *Gazette* or in accordance with the Regulations Act 1936 of any regulations made under this Act or of any Order in Council, Proclamation, order, notice, warrant, license, or other act of authority under this Act or under any such regulations shall for all purposes be deemed to be notice thereof to all persons concerned, and in any prosecution the liability of the defendant shall be determined accordingly.
 
 (3) Nothing in this Act or in any regulations made under this Act shall be so construed or shall so operate as to take away or restrict the liability of any person for any offence punishable independently of this Act, but no person shall be punished twice for the same offence.
 
 <details><summary>Amendment history</summary>
 
+- Section 3(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 3(1): amended, on 31 August 1990, by section 2(a) of the United Nations Amendment Act 1990 (1990 No 124).
 - Section 3(1): amended, on 31 August 1990, by section 2(b) of the United Nations Amendment Act 1990 (1990 No 124).
+- Section 3(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -107,7 +109,7 @@ The League of Nations Sanctions (Enforcement in New Zealand) Act 1935 and the Le
 
 ### 1 General
 
-This is a reprint of the United Nations Act 1946. The reprint incorporates all the amendments to the Act as at 31 August 1990, as specified in the list of amendments at the end of these notes.
+This is a reprint of the United Nations Act 1946. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -147,6 +149,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 United Nations Amendment Act 1990 (1990 No 124)
 
