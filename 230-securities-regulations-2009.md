@@ -10,9 +10,9 @@ gazetted: "2009-08-27"
 
 # Securities Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/230/en/2012-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/230/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 August 2012
+**Version as at:** 1 July 2013
 
 Anand Satyanand, Governor-General
 
@@ -596,12 +596,20 @@ SR 1983/121 [r 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (a) a statement of financial position that complies with generally accepted accounting practice; or
 - (b) a summary statement of financial position prepared in accordance with FRS-43.
 
+(3A) This regulation does not apply in respect of an annual or a quarterly disclosure statement (including its data file) that is made publicly available under the [KiwiSaver (Periodic Disclosure) Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/47-kiwisaver-periodic-disclosure-regulations-2013.md).
+
 (4) In this regulation, **guarantor** means, in relation to securities, a person (other than the issuer of the securities) who—
 
 - (a) is unconditionally liable (whether or not jointly or severally with the issuer or any other person) to repay the securities; or
 - (b) is liable to repay the securities subject only to the condition that the issuer or any other person has failed to do so.
 
 SR 1983/121 [r 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26(3A): inserted, on 1 July 2013, by [regulation 44(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/47-kiwisaver-periodic-disclosure-regulations-2013.md) of the KiwiSaver (Periodic Disclosure) Regulations 2013 (SR 2013/47).
+
+</details>
 
 <a id="DLM2285649"></a>
 
@@ -663,6 +671,7 @@ SR 1983/121 [r 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
   - (vi) a description, or the amounts or rates, of the fees and charges payable by a subscriber for the securities; and
   - (vii) the information specified in [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act:
 - (ab) in respect of a document, information, or other matter required to be made publicly available under [section 54C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act that is an advertisement only by reason of [section 2A(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act:
+- (ac) in respect of an annual or a quarterly disclosure statement (including its data file) that is made publicly available under the [KiwiSaver (Periodic Disclosure) Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/47-kiwisaver-periodic-disclosure-regulations-2013.md):
 - (b) in respect of an advertisement if it is the same as another advertisement in respect of which a certificate that complies with [regulation 30(2)](#DLM2284249) has been completed except for either or both of the following differences:
   - (i) a rate or rates of interest shown in one of the advertisements differs from a rate or rates of interest shown in the other advertisement:
   - (ii) the advertisement contains prospective financial information personal to a person to whom the advertisement is distributed calculated in accordance with assumptions and a method of calculation stated in both advertisements.
@@ -672,6 +681,7 @@ SR 1983/121 [r 17(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 <details><summary>Amendment history</summary>
 
 - Regulation 31(ab): inserted, on 1 May 2011, by [section 82](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Regulation 31(ac): inserted, on 1 July 2013, by [regulation 44(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/47-kiwisaver-periodic-disclosure-regulations-2013.md) of the KiwiSaver (Periodic Disclosure) Regulations 2013 (SR 2013/47).
 
 </details>
 
@@ -681,11 +691,17 @@ SR 1983/121 [r 17(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 (1) Every certificate completed in respect of an advertisement for the purposes of [regulation 30](#DLM2284249) must be held by or on behalf of the issuer of the securities to which the advertisement relates for at least 12 months from the date of the last distribution of the advertisement.
 
-(2) If an issuer fails to comply with subclause (1), the issuer, and every principal officer of the issuer, commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
+(2) If an issuer fails to comply with subclause (1), the issuer, and every principal officer of the issuer, commits an offence and is liable on conviction to a fine not exceeding $5,000.
 
 (3) It is a defence to a charge against a principal officer under subclause (2) if the defendant proves that the disposal of the certificate by the issuer took place without his or her knowledge or against his or her advice.
 
 SR 1983/121 [r 17(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md), (5), (8)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 32(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2291556"></a>
 
@@ -701,15 +717,21 @@ SR 1983/121 [r 17(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 (2) Subclause (1) does not limit [regulation 34](#DLM2285660).
 
-(3) Every person who commits an offence against this regulation is liable on summary conviction to a fine not exceeding $5,000.
+(3) Every person who commits an offence against this regulation is liable on conviction to a fine not exceeding $5,000.
 
 SR 1983/121 [r 17(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md), (8)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 33(3): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2285660"></a>
 
 #### 34 Issuers and principal officers commit offence if they distribute contravening advertisement
 
-(1) If an advertisement is distributed to the public in contravention of [regulation 30(1)](#DLM2284249), the issuer, and every principal officer of the issuer, commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
+(1) If an advertisement is distributed to the public in contravention of [regulation 30(1)](#DLM2284249), the issuer, and every principal officer of the issuer, commits an offence and is liable on conviction to a fine not exceeding $5,000.
 
 (2) It is a defence to a charge under subclause (1) if—
 
@@ -719,6 +741,12 @@ SR 1983/121 [r 17(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 (3) Subclause (1) does not limit [regulation 33](#DLM2291556).
 
 SR 1983/121 [r 17(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md), (8)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 34(1): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2284218"></a>
 
@@ -4834,11 +4862,19 @@ A statement of the type of information (if any) that is required to be, or other
 
 #### 20 On request information
 
-A statement—
+(1) A statement—
 
 - (a) describing the type of information relating to the issuer or the securities being offered that is required to be, or otherwise will be, available on request from the issuer; and
 - (b) explaining how the request should be made; and
 - (c) as to whether any charge may be made for the information and the amount of the charge.
+
+(2) This clause does not apply to an investment statement dated before 1 July 2013 in respect of an annual or a quarterly disclosure statement (including its data file) that is made publicly available under the [KiwiSaver (Periodic Disclosure) Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/47-kiwisaver-periodic-disclosure-regulations-2013.md).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 13 clause 20(2): inserted, on 1 July 2013, by [regulation 44(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/47-kiwisaver-periodic-disclosure-regulations-2013.md) of the KiwiSaver (Periodic Disclosure) Regulations 2013 (SR 2013/47).
+
+</details>
 
 <a id="DLM2287810"></a>
 
@@ -5488,7 +5524,7 @@ Date of notification in *Gazette*: 25 August 2011.
 
 ### 1 General
 
-This is a reprint of the Securities Regulations 2009. The reprint incorporates all the amendments to the regulations as at 31 August 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Regulations 2009. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5529,7 +5565,11 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+KiwiSaver (Periodic Disclosure) Regulations 2013 (SR 2013/47): [regulation 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/47-kiwisaver-periodic-disclosure-regulations-2013.md)
+
 Unit Trusts Amendment Act 2012 (2012 No 69): [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/69-unit-trusts-amendment-act-2012.md)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Securities Amendment Regulations (No 2) 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/281-securities-amendment-regulations-no-2-2011.md) (SR 2011/281)
 
