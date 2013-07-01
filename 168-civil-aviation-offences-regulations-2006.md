@@ -10,9 +10,9 @@ gazetted: "2006-06-29"
 
 # Civil Aviation (Offences) Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/168/en/2013-06-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/168/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 June 2013
+**Version as at:** 1 July 2013
 
 Dame Sian Elias, Administrator of the Government
 
@@ -64,14 +64,21 @@ These regulations come into force on 1 August 2006.
 
 <a id="DLM390900"></a>
 
-#### 4 Summary offences and penalties
+#### 4 Offences and penalties
 
 (1) A breach of a provision specified in the first column of [Schedule 1](#DLM390905) is an offence against the Act.
 
-(2) A person who commits an offence referred to in subclause (1) is liable on summary conviction,—
+(2) A person who commits an offence referred to in subclause (1) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding the amount specified in relation to that offence in the third column of [Schedule 1](#DLM390905):
 - (b) in the case of a body corporate, to a fine not exceeding the amount specified in relation to that offence in the fourth column of [Schedule 1](#DLM390905).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4 heading: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Regulation 4(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM390901"></a>
 
@@ -113,7 +120,7 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 
 [rr 4](#DLM390900), [5](#DLM390901)
 
-| **Provision** | **Brief description** | **Fines and fees ($)**<br>**Summary conviction**<br>**Individual** | **Body corporate** | **Infringement fee**<br>**Individual** | **Body corporate** |
+| **Provision** | **Brief description** | **Fines and fees ($)**<br>**Conviction**<br>**Individual** | **Body corporate** | **Infringement fee**<br>**Individual** | **Body corporate** |
 | --- | --- | --- | --- | --- | --- |
 | **Part 12** | **Accidents, incidents, and statistics** |  |  |  |  |
 | Rule 12.53 | Pilot-in-command or operator involved in accident must provide occurrence details within prescribed time. | 4,000 | 25,000 | 1,000 |  |
@@ -1800,6 +1807,7 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Schedule 1: amended, on 13 June 2013, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/132-civil-aviation-offences-amendment-regulations-2013.md) of the Civil Aviation (Offences) Amendment Regulations 2013 (SR 2013/132).
 - Schedule 1: amended, on 5 April 2012, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/31-civil-aviation-offences-amendment-regulations-2012.md) of the Civil Aviation (Offences) Amendment Regulations 2012 (SR 2012/31).
 - Schedule 1: amended, on 21 October 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/323-civil-aviation-offences-amendment-regulations-2011.md) of the Civil Aviation (Offences) Amendment Regulations 2011 (SR 2011/323).
@@ -2081,7 +2089,7 @@ Date of notification in *Gazette*: 29 June 2006.
 
 ### 1 General
 
-This is a reprint of the Civil Aviation (Offences) Regulations 2006. The reprint incorporates all the amendments to the regulations as at 13 June 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Civil Aviation (Offences) Regulations 2006. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2125,6 +2133,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 [Civil Aviation (Offences) Amendment Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/132-civil-aviation-offences-amendment-regulations-2013.md) (SR 2013/132)
 
 [Civil Aviation (Offences) Amendment Regulations 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/31-civil-aviation-offences-amendment-regulations-2012.md) (SR 2012/31)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Civil Aviation (Offences) Amendment Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/323-civil-aviation-offences-amendment-regulations-2011.md) (SR 2011/323)
 
