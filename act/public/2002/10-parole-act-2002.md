@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Parole Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/10-parole-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/10-parole-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/10-parole-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/10/en/2012-03-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/10-parole-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/10-parole-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/10-parole-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/10/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 March 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 5 May 2002
 
@@ -314,10 +314,11 @@ This Act binds the Crown.
 
 #### 11 Application of Part to offenders detained in social welfare residence
 
-This Part applies to every offender detained under [section 142A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985 in a residence approved for the purpose of that section as if the offender were detained in a prison, and a reference to an offender detained in a prison is a reference to an offender detained in such a residence.
+This Part applies to every offender detained under [section 34A](../2004/50-corrections-act-2004.md#DLM5340700) of the Corrections Act 2004 in a residence approved for the purpose of that section as if the offender were detained in a prison, and a reference to an offender detained in a prison is a reference to an offender detained in such a residence.
 
 <details><summary>Amendment history</summary>
 
+- Section 11: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 11: amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 
 </details>
@@ -354,7 +355,7 @@ For the avoidance of doubt, a requirement in this Part that an offender be relea
 
 (7) The Board must give a written copy of every order or determination to the offender who is the subject of the order or determination, along with information about how the offender may exercise any review or appeal rights that he or she has in relation to the order or determination.
 
-(8) Any person who publishes information provided under this section in a form that identifies, or enables the identification of, a victim (as defined in [section 4](39-victims-rights-act-2002.md#DLM157820) of the Victims' Rights Act 2002) commits an offence and is liable on summary conviction to,—
+(8) Any person who publishes information provided under this section in a form that identifies, or enables the identification of, a victim (as defined in [section 4](39-victims-rights-act-2002.md#DLM157820) of the Victims' Rights Act 2002) commits an offence and is liable on conviction to,—
 
 - (a) in the case of an individual, a term of imprisonment not exceeding 3 months or a fine not exceeding $2,000; and
 - (b) in the case of a body corporate, a fine not exceeding $10,000.
@@ -366,6 +367,7 @@ For the avoidance of doubt, a requirement in this Part that an offender be relea
 - Section 13(2)(a): amended, on 17 December 2002, by [section 53](39-victims-rights-act-2002.md#DLM158562) of the Victims' Rights Act 2002 (2002 No 39).
 - Section 13(2)(b): amended, on 17 December 2002, by [section 53](39-victims-rights-act-2002.md#DLM158562) of the Victims' Rights Act 2002 (2002 No 39).
 - Section 13(5A): inserted, on 1 October 2007, by [section 8](../2007/28-parole-amendment-act-2007.md#DLM411053) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 13(8): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 13(8): amended, on 17 December 2002, by [section 53](39-victims-rights-act-2002.md#DLM158562) of the Victims' Rights Act 2002 (2002 No 39).
 
 </details>
@@ -428,7 +430,7 @@ For the avoidance of doubt, a requirement in this Part that an offender be relea
 
 #### 13AC Effect of confidentiality order
 
-(1) A person commits an offence, and is liable on summary conviction to a fine not exceeding $10,000, or to imprisonment for a term not exceeding 3 months, or to both, who intentionally contravenes a confidentiality order.
+(1) A person commits an offence, and is liable on conviction to a fine not exceeding $10,000, or to imprisonment for a term not exceeding 3 months, or to both, who intentionally contravenes a confidentiality order.
 
 (2) Despite any other enactment, the Board may hear a person whose identity may not be disclosed under a confidentiality order only if it is satisfied that procedures are in place to ensure that the hearing will not result in the disclosure of the person's identity to any person who is not, in terms of the order, permitted to have access to that information.
 
@@ -439,6 +441,7 @@ For the avoidance of doubt, a requirement in this Part that an offender be relea
 <details><summary>Amendment history</summary>
 
 - Section 13AC: inserted, on 1 October 2007, by [section 9](../2007/28-parole-amendment-act-2007.md#DLM411054) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 13AC(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2127,13 +2130,25 @@ If no interim recall order is made following a recall application, the Board mus
 
 (3) The Registrar of the High Court must, on receipt of the information from the Board, set down the appeal for hearing on the first practicable sitting day in the most convenient place where sittings of the High Court are held, and must notify the appellant and the Board accordingly.
 
-(4) Subject to this section and, with any necessary modifications, [sections 119](../1957/87-summary-proceedings-act-1957.md#DLM312910), [120](../1957/87-summary-proceedings-act-1957.md#DLM312911), [123](../1957/87-summary-proceedings-act-1957.md#DLM312919), [129](../1957/87-summary-proceedings-act-1957.md#DLM312951), [130](../1957/87-summary-proceedings-act-1957.md#DLM312952), [133](../1957/87-summary-proceedings-act-1957.md#DLM312961), [134](../1957/87-summary-proceedings-act-1957.md#DLM312962), [136](../1957/87-summary-proceedings-act-1957.md#DLM312974), and [143](../1957/87-summary-proceedings-act-1957.md#DLM313119) of the Summary Proceedings Act 1957 apply to an appeal under [section 68](#DLM139303) as if the order appealed against were an order made by a District Court Judge.
+(4) Subject to this section, [sections 323](../2011/81-criminal-procedure-act-2011.md#DLM3360518), [325](../2011/81-criminal-procedure-act-2011.md#DLM3360521), [326](../2011/81-criminal-procedure-act-2011.md#DLM3360522), [328](../2011/81-criminal-procedure-act-2011.md#DLM3360525), [334](../2011/81-criminal-procedure-act-2011.md#DLM3360535), [335](../2011/81-criminal-procedure-act-2011.md#DLM3360536), [337 to 342](../2011/81-criminal-procedure-act-2011.md#DLM3360539), [351](../2011/81-criminal-procedure-act-2011.md#DLM3360556), [379](../2011/81-criminal-procedure-act-2011.md#DLM3360596), and [382](../2011/81-criminal-procedure-act-2011.md#DLM3360599) of the Criminal Procedure Act 2011 apply to an appeal under [section 68](#DLM139303) with the necessary modifications as if the order appealed against were an order made by a District Court Judge.
+
+(4A) Any Judge of the High Court may, on the application of the appellant or intending appellant,—
+
+- (a) review a decision of a District Court to refuse to extend the time allowed for lodging an appeal under [section 68](#DLM139303), and confirm the decision or reverse it and allow any extension of time that he or she thinks fit:
+- (b) in any other case, extend any time allowed for lodging an appeal under [section 68](#DLM139303).
 
 (5) On an appeal under [section 68](#DLM139303), the court may receive in evidence anything that the Board could have received at first instance.
 
 (6) The court is not bound to allow the appeal on the ground merely of the improper admission or rejection of evidence unless, in the opinion of the court, a substantive wrong or miscarriage of justice occurred because of it.
 
 1985 No 120 [s 107M(2), (5), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 69(4): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 69(4A): inserted, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM139305"></a>
 
@@ -2170,7 +2185,7 @@ If no interim recall order is made following a recall application, the Board mus
 
 #### 71 Offence to breach conditions
 
-(1) Every offender commits an offence, and is liable on summary conviction to imprisonment for a term not exceeding 1 year or to a fine not exceeding $2,000, who breaches, without reasonable excuse, any standard release conditions or any special conditions imposed by the Board.
+(1) Every offender commits an offence, and is liable on conviction to imprisonment for a term not exceeding 1 year or to a fine not exceeding $2,000, who breaches, without reasonable excuse, any standard release conditions or any special conditions imposed by the Board.
 
 (2) The conviction and sentencing of an offender under this section does not limit the power to recall the offender from parole or compassionate release.
 
@@ -2178,6 +2193,7 @@ If no interim recall order is made following a recall application, the Board mus
 
 <details><summary>Amendment history</summary>
 
+- Section 71(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 71(1): amended, on 1 October 2007, by [section 45(1)](../2007/28-parole-amendment-act-2007.md#DLM411410) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 71(2): amended, on 1 October 2007, by [section 45(2)](../2007/28-parole-amendment-act-2007.md#DLM411410) of the Parole Amendment Act 2007 (2007 No 28).
 
@@ -2189,9 +2205,9 @@ If no interim recall order is made following a recall application, the Board mus
 
 (1) This section applies to a residence (the **residence**) in which an offender is required to reside under residential restrictions.
 
-(2) Every person commits an offence, and is liable on summary conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $5,000, who refuses or fails, without reasonable excuse, to allow a probation officer who has identified himself or herself to enter into the residence if the offender is required to be in the residence at the time that the probation officer seeks entry.
+(2) Every person commits an offence, and is liable on conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $5,000, who refuses or fails, without reasonable excuse, to allow a probation officer who has identified himself or herself to enter into the residence if the offender is required to be in the residence at the time that the probation officer seeks entry.
 
-(3) Every person commits an offence, and is liable on summary conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $5,000, who refuses or fails, without reasonable excuse, to allow an authorised person to enter into the residence for the purpose of servicing or inspecting any equipment used in the electronic monitoring of the offender's compliance with the residential restrictions (whether or not the offender is required to be in the residence at that time).
+(3) Every person commits an offence, and is liable on conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $5,000, who refuses or fails, without reasonable excuse, to allow an authorised person to enter into the residence for the purpose of servicing or inspecting any equipment used in the electronic monitoring of the offender's compliance with the residential restrictions (whether or not the offender is required to be in the residence at that time).
 
 (4) For the purposes of subsection (3), an **authorised person** is a person who—
 
@@ -2202,6 +2218,8 @@ If no interim recall order is made following a recall application, the Board mus
 <details><summary>Amendment history</summary>
 
 - Section 72: substituted, on 1 October 2007, by [section 46](../2007/28-parole-amendment-act-2007.md#DLM411411) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 72(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 72(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2498,7 +2516,9 @@ Pre-cd sentences do not have non-parole periods under this Act and, except for t
 - (a) in a prison (or in a Police station in accordance with [section 35](../2004/50-corrections-act-2004.md#DLM295441) of the Corrections Act 2004):
 - (b) in a residence established under [section 364](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154320) of the Children, Young Persons, and Their Families Act 1989, or detention in Police custody under [section 238(1)(e)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152948) of that Act:
 - (c) in a hospital or secure facility under any of [sections 23](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223888), [35](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224505), [38(2)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224509), and [44(1)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224521) of the Criminal Procedure (Mentally Impaired Persons) Act 2003:
-- (d) in a hospital or secure facility pursuant to an order under [section 171(2)](../1957/87-summary-proceedings-act-1957.md#DLM313552) of the Summary Proceedings Act 1957:
+- (d) in a hospital or secure facility pursuant to an order under—
+  - (i) [section 171(2)](../1957/87-summary-proceedings-act-1957.md#DLM313552) or [184T(3) or (4)](../1957/87-summary-proceedings-act-1957.md#DLM2185875) of the Summary Proceedings Act 1957; or
+  - (ii) [section 169](../2011/81-criminal-procedure-act-2011.md#DLM3360289) of the Criminal Procedure Act 2011:
 - (e) in a hospital following an application under [section 45(2)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263090) of the Mental Health (Compulsory Assessment and Treatment) Act 1992:
 - (ea) in a secure facility following an application under [section 29(1)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225412) of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003:
 - (f) in a hospital under [section 46](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263406) of the Mental Health (Compulsory Assessment and Treatment) Act 1992.
@@ -2526,7 +2546,7 @@ Pre-cd sentences do not have non-parole periods under this Act and, except for t
 - Section 91(2): amended, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 91(2)(a): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 91(2)(c): substituted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
-- Section 91(2)(d): amended, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 91(2)(d): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 91(2)(ea): inserted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 91(4A): inserted, on 30 June 2002, by [section 18(1)](23-mutual-assistance-in-criminal-matters-amendment-act-2002.md#DLM146256) of the Mutual Assistance in Criminal Matters Amendment Act 2002 (2002 No 23).
 - Section 91(5)(a): substituted, on 1 October 2007, by [section 50(1)](../2007/28-parole-amendment-act-2007.md#DLM411418) of the Parole Amendment Act 2007 (2007 No 28).
@@ -2550,7 +2570,7 @@ Pre-cd sentences do not have non-parole periods under this Act and, except for t
 - (a) whether the record is confirmed; or
 - (b) the manner in which the record is amended.
 
-(4) If the offender is dissatisfied with the outcome of the review, he or she may appeal the review to the court that imposed the sentence, in which case [Part 4](../1957/87-summary-proceedings-act-1957.md#DLM312656) of the Summary Proceedings Act 1957, or (as the case may require) [Part 13](../1961/43-crimes-act-1961.md#DLM331790) of the Crimes Act 1961, applies so far as it is applicable and with any necessary modifications, to the appeal.
+(4) If the offender is dissatisfied with the outcome of the review, he or she may appeal the review to the court that imposed the sentence, in which case [subpart 4](../2011/81-criminal-procedure-act-2011.md#DLM3360417) of Part 6 of the Criminal Procedure Act 2011 applies so far as it is applicable and with any necessary modifications, to the appeal.
 
 (5) An extradition offender or an ICC offender or a MACM offender (as defined in [section 93](#DLM139367)) may exercise the rights in this section to review and appeal a record of pre-sentence detention (as recorded on their relevant certificates) in the same way as any other offender may seek a review and appeal against a determination of the record of pre-sentence detention.
 
@@ -2560,6 +2580,7 @@ Pre-cd sentences do not have non-parole periods under this Act and, except for t
 
 - Section 92(1): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 92(1): amended, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 92(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 92(5): amended, on 30 June 2002, by [section 18(2)](23-mutual-assistance-in-criminal-matters-amendment-act-2002.md#DLM146256) of the Mutual Assistance in Criminal Matters Amendment Act 2002 (2002 No 23).
 
 </details>
@@ -3045,9 +3066,9 @@ The chief executive must ensure that, before an eligible offender is released fr
 - (c) copies of any affidavits accompanying the application; and
 - (d) a notice setting out the offender's rights and the procedures relating to the application.
 
-(2) A Judge of a sentencing court, or a Registrar, Justice, or Community Magistrate, may issue a summons to an offender in respect of whom an application under [section 107F](#DLM139622) is made; and, in that case, [sections 24](../1957/87-summary-proceedings-act-1957.md#DLM311378) and [25](../1957/87-summary-proceedings-act-1957.md#DLM311391) of the Summary Proceedings Act 1957 apply with all necessary modifications.
+(2) A Judge of a sentencing court, or a Registrar, Justice, or Community Magistrate, may issue a summons to an offender in respect of whom an application under [section 107F](#DLM139622) is made; and, in that case, rules in relation to service made under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) apply with all necessary modifications.
 
-(3) A Judge of a sentencing court may issue a warrant for the arrest of the offender if the Judge is of the opinion that a warrant is necessary to compel the attendance of the offender; and, in that case, [sections 22](../1957/87-summary-proceedings-act-1957.md#DLM311373) and [23](../1957/87-summary-proceedings-act-1957.md#DLM311374) of the Summary Proceedings Act 1957 and [section 316](../1961/43-crimes-act-1961.md#DLM331233) of the Crimes Act 1961 apply with all necessary modifications.
+(3) A Judge of a sentencing court may issue a warrant for the arrest of the offender if the Judge is of the opinion that a warrant is necessary to compel the attendance of the offender; and, in that case, [sections 162](../2011/81-criminal-procedure-act-2011.md#DLM3360280) and [163](../2011/81-criminal-procedure-act-2011.md#DLM3360281) of the Criminal Procedure Act 2011 and [section 316](../1961/43-crimes-act-1961.md#DLM331233) of the Crimes Act 1961 apply with all necessary modifications.
 
 (4) An offender who is the subject of an application for an extended supervision order must be present at the hearing of the application and may be represented by counsel.
 
@@ -3059,21 +3080,15 @@ The chief executive must ensure that, before an eligible offender is released fr
   - (i) the court may allow the offender to go at large during the period of the adjournment; or
   - (ii) the offender may be granted bail in accordance with subsection (6).
 
-(6) If an offender who is the subject of an application for an extended supervision order may be granted bail,—
+(6) If an offender who is the subject of an application for an extended supervision order may be granted bail, the [Bail Act 2000](../2000/38-bail-act-2000.md#DLM68379) applies, with all necessary modifications, as if the offender were charged with an offence and was not bailable as of right.
 
-- (a) the [Bail Act 2000](../2000/38-bail-act-2000.md#DLM68379) applies, with all necessary modifications, as if the offender were charged with an offence and was not bailable as of right; and
-- (b) if the sentencing court is a District Court, [Part 3](../2000/38-bail-act-2000.md#DLM68938) of that Act applies; and
-- (c) if the sentencing court is the High Court, [Part 4](../2000/38-bail-act-2000.md#DLM68985) of that Act applies.
+(7) The following provisions of the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) apply, with all necessary modifications, to proceedings for an extended supervision order:
 
-(7) The following provisions of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) apply, with all necessary modifications, to proceedings for an extended supervision order:
+- (a) [section 184](../2011/81-criminal-procedure-act-2011.md#DLM3360317) (criminal records):
+- (b) [section 365](../2011/81-criminal-procedure-act-2011.md#DLM3360580) (contempt of court):
+- (c) [section 379](../2011/81-criminal-procedure-act-2011.md#DLM3360596) (proceedings not to be questioned for want of form).
 
-- (a) [section 71](../1957/87-summary-proceedings-act-1957.md#DLM311813) (criminal records):
-- (b) [section 201](../1957/87-summary-proceedings-act-1957.md#DLM314065) (amendment of conviction, order, or warrant):
-- (c) [section 203](../1957/87-summary-proceedings-act-1957.md#DLM314068) (acts not generally to be done on Sunday), as if a warrant to arrest issued under this section were a warrant to arrest a person charged with an offence:
-- (d) [section 204](../1957/87-summary-proceedings-act-1957.md#DLM314078) (proceedings not to be questioned for want of form):
-- (e) [section 206](../1957/87-summary-proceedings-act-1957.md#DLM314081) (contempt of court).
-
-(8) Any summons, warrant, or other form that is prescribed under [section 212](../1957/87-summary-proceedings-act-1957.md#DLM314098) of the Summary Proceedings Act 1957 may, if modified appropriately, be used for the purposes of this section.
+(8) Any summons, warrant, or other form for which the content is prescribed under [section 386](../2011/81-criminal-procedure-act-2011.md#DLM3360605) of the Criminal Procedure Act 2011 may, if modified appropriately, be used for the purposes of this section.
 
 (9) Before the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848) comes into force, section 26(2) of the Penal Institutions Act 1954 applies as if paragraph (a) of that subsection applies to an offender who is subject to an application for an extended supervision order.
 
@@ -3084,8 +3099,13 @@ The chief executive must ensure that, before an eligible offender is released fr
 <details><summary>Amendment history</summary>
 
 - Section 107G: inserted, on 7 July 2004, by [section 11](../2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304079) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 107G(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 107G(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 107G(5)(b): amended, on 1 October 2007, by [section 58](../2007/28-parole-amendment-act-2007.md#DLM411426) of the Parole Amendment Act 2007 (2007 No 28).
-- Section 107G(10): amended, on 5 March 2012 (applying in relation to a proceeding for an offence that was committed before that date in accordance with the provisions of sections 397 and 399–401 of the Criminal Procedure Act 2011), by [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 107G(6): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 107G(7): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 107G(8): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 107G(10): amended, on 5 March 2012 (applying in relation to a proceeding for an offence that was commenced before that date), by [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3463,13 +3483,14 @@ The chief executive must ensure that, before an eligible offender is released fr
 
 (1) An appeal against a decision or order made by the sentencing court under [section 107I](#DLM139630), [section 107M](#DLM139644), or [section 107N](#DLM139646) may be made by the offender to whom the decision or order relates or by the chief executive.
 
-(2) Every appeal must be to the Court of Appeal, and [Part 13](../1961/43-crimes-act-1961.md#DLM331790) of the Crimes Act 1961 applies, with all necessary modifications and subject to [section 107H](#DLM139628) of this Act, as if the appeal were an appeal against sentence under [section 383](../1961/43-crimes-act-1961.md#DLM331956) of the Crimes Act 1961.
+(2) Every appeal must be to the Court of Appeal, and [Part 6](../2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Criminal Procedure Act 2011 applies as far as applicable with the necessary modifications, and subject to [section 107H](#DLM139628) of this Act, as if the appeal were an appeal against sentence.
 
 (3) The lodging of an appeal against a decision or order does not prevent that decision or order taking effect according to its terms.
 
 <details><summary>Amendment history</summary>
 
 - Section 107R: inserted, on 7 July 2004, by [section 11](../2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304079) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 107R(2): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3497,11 +3518,12 @@ The chief executive must ensure that, before an eligible offender is released fr
 
 #### 107T Offence to breach extended supervision order
 
-An offender who is subject to an extended supervision order and who breaches, without reasonable excuse, any conditions attaching to that order commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 2 years.
+An offender who is subject to an extended supervision order and who breaches, without reasonable excuse, any conditions attaching to that order commits an offence and is liable on conviction to imprisonment for a term not exceeding 2 years.
 
 <details><summary>Amendment history</summary>
 
 - Section 107T: inserted, on 7 July 2004, by [section 11](../2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304079) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 107T: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3866,7 +3888,7 @@ The Board may regulate its own procedure as it thinks fit, subject to this Act a
 
 (2) The chairperson or panel convenor may not exercise the power conferred by subsection (1) on the basis of an application or request, but may do so only on his or her own initiative.
 
-(3) A witness is not required to attend and give evidence or produce any things in accordance with a summons issued under subsection (1) unless, at the time of the service of the summons or at some other reasonable time before the day on which the attendance of the witness would, apart from this subsection, be required, there is tendered or paid to the witness a sum in respect of the witness's allowances and travelling expenses in accordance with the scale prescribed for the time being by regulations made under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
+(3) A witness is not required to attend and give evidence or produce any things in accordance with a summons issued under subsection (1) unless, at the time of the service of the summons or at some other reasonable time before the day on which the attendance of the witness would, apart from this subsection, be required, there is tendered or paid to the witness a sum in respect of the witness's allowances and travelling expenses in accordance with the scale prescribed for the time being by regulations made under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902).
 
 (4) The summons must be in writing and state the place and time at which the witness is required to attend.
 
@@ -3875,6 +3897,7 @@ The Board may regulate its own procedure as it thinks fit, subject to this Act a
 <details><summary>Amendment history</summary>
 
 - Section 118A: inserted, on 1 October 2007, by [section 71](../2007/28-parole-amendment-act-2007.md#DLM411445) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 118A(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3924,13 +3947,14 @@ Every witness giving evidence before the Board has the same privileges and immun
 - (b) refuses to be sworn or to give evidence, or having been sworn refuses to answer any question that the person is lawfully required by any member of the Board to answer concerning the subject of the matter before the Board; or
 - (c) fails to produce any such book, paper, document, record, or thing.
 
-(2) Every person who commits an offence against this section is liable on summary conviction to a fine not exceeding $10,000.
+(2) Every person who commits an offence against this section is liable on conviction to a fine not exceeding $10,000.
 
 1908 No 25 [s 9](../1908/25-commissions-of-inquiry-act-1908.md#DLM139167)
 
 <details><summary>Amendment history</summary>
 
 - Section 118D: inserted, on 1 October 2007, by [section 71](../2007/28-parole-amendment-act-2007.md#DLM411445) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 118D(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -4147,7 +4171,7 @@ Sections 44, 47, and 49 of the principal Act, as in force immediately before the
 
 ### 1 General
 
-This is a reprint of the Parole Act 2002. The reprint incorporates all the amendments to the Act as at 5 March 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Parole Act 2002. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -4188,7 +4212,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-Criminal Procedure Act 2011 (2011 No 81): [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810)
+Criminal Procedure Act 2011 (2011 No 81): [sections 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810), [413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Sentencing and Parole Reform Act 2010 (2010 No 33) [sections 15–17(1)](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845346)
 
