@@ -10,9 +10,9 @@ gazetted: "1962-05-03"
 
 # Spray Coating Regulations 1962
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1962/54-spray-coating-regulations-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1962/54-spray-coating-regulations-1962.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1962/54-spray-coating-regulations-1962.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1962/54/en/1982-10-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1962/54-spray-coating-regulations-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1962/54-spray-coating-regulations-1962.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1962/54-spray-coating-regulations-1962.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1962/54/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 October 1982
+**Version as at:** 1 July 2013
 
 Cobham, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Department of Labour.
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to the [Health Act 1956](../../../act/public/1956/65-health-act-1956.md#DLM305839) and to the Factories Act 1946, His Excellency the Governor General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -506,7 +506,7 @@ When requested by an Inspector, a sample of any material in use or mixed for use
 
 #### 40A Offences
 
-Every person commits an offence against these regulations, and shall be liable on summary conviction to the penalties provided in that behalf in section 62(1)(b) of the Factories and Commercial Premises Act 1981, who—
+Every person commits an offence against these regulations, and shall be liable on conviction to the penalties provided in that behalf in section 62(1)(b) of the Factories and Commercial Premises Act 1981, who—
 
 - (a) acts in contravention of, or fails or refuses duly and faithfully to observe or comply with, any requirement, obligation, rule, or provision, imposed or enacted, or required to be observed, under these regulations; or
 - (b) introduces any food or drink into, or keeps, prepares, or partakes of any food or drink in, a room booth or in any room in which any other booth is situated; or
@@ -517,6 +517,7 @@ Every person commits an offence against these regulations, and shall be liable o
 <details><summary>Amendment history</summary>
 
 - Regulation 40A: inserted, on 1 February 1982, by regulation 2 of the Spray Coating Regulations 1962, Amendment No 2 (SR 1981/367).
+- Regulation 40A: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -664,7 +665,7 @@ Date of notification in *Gazette*: 28 August 1975
 
 ### 1 General
 
-This is a reprint of the Spray Coating Regulations 1962. The reprint incorporates all the amendments to the regulations as at 14 October 1982, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Spray Coating Regulations 1962. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -704,6 +705,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Spray Coating Regulations 1962, Amendment No 3 (SR 1982/220)
 
