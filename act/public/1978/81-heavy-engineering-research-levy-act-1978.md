@@ -9,9 +9,9 @@ assent: "1978-10-18"
 
 # Heavy Engineering Research Levy Act 1978
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/81-heavy-engineering-research-levy-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/81-heavy-engineering-research-levy-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/81-heavy-engineering-research-levy-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/81/en/2012-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/81-heavy-engineering-research-levy-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/81-heavy-engineering-research-levy-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/81-heavy-engineering-research-levy-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/81/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 December 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 18 October 1978
 
@@ -334,9 +334,9 @@ The provisions of [sections 14 to 16](#DLM25963) shall apply to the Association 
 
 #### 18 Offences and penalties
 
-(1) Every person commits an offence, and is liable on summary conviction to a fine not exceeding $250 or, in the case of a second or subsequent conviction for a similar offence, $500, who without reasonable excuse fails to provide any information or deliver any return as and when required by the Association pursuant to any provision of this Act.
+(1) Every person commits an offence, and is liable on conviction to a fine not exceeding $250 or, in the case of a second or subsequent conviction for a similar offence, $500, who without reasonable excuse fails to provide any information or deliver any return as and when required by the Association pursuant to any provision of this Act.
 
-(2) Every person commits an offence, and is liable on summary conviction to a fine not exceeding $500, who—
+(2) Every person commits an offence, and is liable on conviction to a fine not exceeding $500, who—
 
 - (a) provides any information or makes any return pursuant to this Act which to his knowledge is false in any material particular:
 - (b) fraudulently avoids or attempts to avoid paying any research levy payable by him pursuant to this Act:
@@ -344,16 +344,29 @@ The provisions of [sections 14 to 16](#DLM25963) shall apply to the Association 
 
 (3) Where an offence under this section committed by a body corporate is proved to have been committed with the consent or connivance of, or to be attributable to any neglect on the part of, any director, manager, secretary, or other similar officer of the body corporate, or any person who was purporting to act in any such capacity, he, as well as the body corporate, shall be liable to be proceeded against for the offence and punished accordingly.
 
+<details><summary>Amendment history</summary>
+
+- Section 18(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 18(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM25970"></a>
 
 #### 19 Offences by officers of Association
 
-(1) Every officer of the Association commits an offence, and is liable on summary conviction to a fine not exceeding $500, who—
+(1) Every officer of the Association commits an offence, and is liable on conviction to a fine not exceeding $500, who—
 
 - (a) fails, without reasonable excuse, to take all reasonable steps to secure compliance by the Association with any requirement imposed on it by this Act; or
 - (b) wilfully does any act in contravention of the provisions of this Act, or, in any case where the Association contravenes any such provisions, connives at the contravention.
 
 (2) For the purposes of this section, the term **officer** means any member of the board of the Association and any paid secretary of it.
+
+<details><summary>Amendment history</summary>
+
+- Section 19(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM25972"></a>
 
@@ -789,7 +802,7 @@ The provisions of [sections 14 to 16](#DLM25963) shall apply to the Association 
 
 ### 1 General
 
-This is a reprint of the Heavy Engineering Research Levy Act 1978. The reprint incorporates all the amendments to the Act as at 12 December 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Heavy Engineering Research Levy Act 1978. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -831,6 +844,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Heavy Engineering Research Levy Amendment Act 2012](../2012/104-heavy-engineering-research-levy-amendment-act-2012.md#DLM4990105) (2012 No 104)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Research, Science, and Technology Act 2010 (2010 No 131): [section 18](../2010/131-research-science-and-technology-act-2010.md#DLM3431046)
 
