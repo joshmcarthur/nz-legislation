@@ -9,9 +9,9 @@ assent: "2011-07-22"
 
 # District Courts Amendment Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/30-district-courts-amendment-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/30-district-courts-amendment-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/30/en/2012-02-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/30-district-courts-amendment-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/30-district-courts-amendment-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/30/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 February 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 22 July 2011
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This order is administered by the Ministry of Justice.
+This Act is administered by the Ministry of Justice.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -317,7 +317,7 @@ The heading above [section 84A](https://github.com/joshmcarthur/nz-legislation/b
 >
 > - (a) the judgment debtor or relevant officer must be brought before a Judge or Registrar as soon as possible for the purpose of commencing or continuing the hearing:
 > - (b) the judgment debtor or relevant officer is bailable as of right:
-> - (c) section 46 of the Summary Proceedings Act 1957 and Parts 1 to 3 of the Bail Act 2000 apply, with any necessary modifications, as if an appearance at the hearing before a Judge or Registrar constituted part of the hearing of a charge, and as if references in those provisions to a court included references to a Judge or Registrar:
+> - (c) section 168 of the Criminal Procedure Act 2011 and Parts 1 to 3 of the Bail Act 2000 apply, with any necessary modifications, as if an appearance at the hearing before a Judge or Registrar constituted part of the hearing of a charge, and as if references in those provisions to a court included references to a Judge or Registrar:
 > - (d) if the judgment debtor or relevant officer cannot practicably be brought before a Judge or Registrar, then a Police employee or bailiff may take the bail bond of the judgment debtor or relevant officer, and Parts 1 to 3 of the Bail Act 2000 apply, with any necessary modifications, as if the bail bond were taken by a Police employee under section 21(1) of that Act.
 >
 > (6) In this section, **summons** means—
@@ -365,6 +365,12 @@ The heading above [section 84A](https://github.com/joshmcarthur/nz-legislation/b
 > - (d) in a case where a financial statement is filed in the court by 1 party, the other party has not had the opportunity to make representations to the court about the financial statement.
 >
 > (4) The jurisdiction of the court under this section may be exercised by the Registrar.
+
+<details><summary>Amendment history</summary>
+
+- Section 14: amended, on 1 July 2013, by [section 6(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
+
+</details>
 
 <a id="DLM2929765"></a>
 
@@ -550,7 +556,7 @@ The heading above [section 84A](https://github.com/joshmcarthur/nz-legislation/b
 >
 > (5) An order made under subsection (3) has effect as if it were a sentence of community work, and the relevant provisions of Part 2 of the Sentencing Act 2002, with any necessary modifications, apply accordingly.
 >
-> (6) If a District Court, acting under this section, orders a respondent to do community work, the judgment debtor has the same right of appeal to the High Court against the order as the judgment debtor would have had if the judgment debtor had been convicted and sentenced by the District Court on an information.
+> (6) If a District Court, acting under this section, orders a respondent to do community work, the judgment debtor has the same right of appeal to the High Court against the order as the judgment debtor would have had if the judgment debtor had been convicted and sentenced by the District Court before a Judge alone in relation to a charge.
 >
 > (7) An order made under subsection (3) does not operate to extinguish or affect the liability of the judgment debtor to pay the judgment debt.
 >
@@ -587,8 +593,15 @@ The heading above [section 84A](https://github.com/joshmcarthur/nz-legislation/b
 > - (a) the judgment debtor must be brought before a Judge or, if a Judge is not available, the Registrar:
 > - (b) if the judgment debtor is brought before the Registrar, the Registrar must appoint a time and place for the judgment debtor to appear before a Judge for the purpose of commencing or continuing the hearing:
 > - (c) the judgment debtor is bailable as of right:
-> - (d) section 46 of the Summary Proceedings Act 1957 and Parts 1 to 3 of the Bail Act 2000 apply, with any modifications that may be necessary, as if the hearing of the application referred to in subsection (1) were the hearing of a charge:
+> - (d) section 168 of the Criminal Procedure Act 2011 and Parts 1 to 3 of the Bail Act 2000 apply, with any modifications that may be necessary, as if the hearing of the application referred to in subsection (1) were the hearing of a charge:
 > - (e) if the judgment debtor cannot practicably be brought immediately before a Judge or Registrar, then any Police employee or any bailiff may take the bail bond of the judgment debtor, and Parts 1 to 3 of the Bail Act 2000 apply with any necessary modifications as if the bail bond were taken by a Police employee under section 21(1) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 23: amended, on 1 July 2013, by [section 9(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
+- Section 23: amended, on 1 July 2013, by [section 11(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
+
+</details>
 
 <a id="DLM2929783"></a>
 
@@ -912,7 +925,7 @@ Definition of **writ of execution** in [section 2(1)](https://github.com/joshmca
 
 ### 1 General
 
-This is a reprint of the District Courts Amendment Act 2011. The reprint incorporates all the amendments to the Act as at 13 February 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the District Courts Amendment Act 2011. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -954,3 +967,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [District Courts Amendment Act 2011 Commencement Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/386-district-courts-amendment-act-2011-commencement-order-2011.md) (SR 2011/386)
+
+District Courts Amendment Act (No 2) 2011 (2011 No 88): [sections 6(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md), [9(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md), [11(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md)
