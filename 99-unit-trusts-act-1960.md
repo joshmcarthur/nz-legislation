@@ -9,9 +9,9 @@ assent: "1960-10-25"
 
 # Unit Trusts Act 1960
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1960/99-unit-trusts-act-1960.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1960/99-unit-trusts-act-1960.md) · [Official version](https://www.legislation.govt.nz/act/public/1960/99/en/2012-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1960/99-unit-trusts-act-1960.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1960/99-unit-trusts-act-1960.md) · [Official version](https://www.legislation.govt.nz/act/public/1960/99/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 August 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 25 October 1960
 
@@ -589,7 +589,7 @@ provided that nothing in this subsection shall make it necessary to apply to the
 
 (2) Every such inspector shall have in relation to the unit trust and its manager and affairs all the powers conferred on an inspector in relation to a company and its affairs by section 171 of the Companies Act 1955 (except subsection (3) of that section); and those provisions, so far as they are applicable and with the necessary modifications, shall apply accordingly. The report of every such inspector who is appointed by the High Court shall be made to that court.
 
-(3) If any officer or agent of a company that is manager of a unit trust in respect of which an inspector has been appointed under this section refuses to produce to the inspector any book or paper which it is his duty under this section so to produce, or refuses to answer any question which is put to him by the inspector with respect to the affairs of the company or unit trust, that officer or agent commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding 100 pounds.
+(3) If any officer or agent of a company that is manager of a unit trust in respect of which an inspector has been appointed under this section refuses to produce to the inspector any book or paper which it is his duty under this section so to produce, or refuses to answer any question which is put to him by the inspector with respect to the affairs of the company or unit trust, that officer or agent commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding 100 pounds.
 
 (4) No such officer or agent shall be excused from answering any question put to him by an inspector with respect to the affairs of the company or unit trust on the ground that the answer may incriminate or tend to incriminate him, but no statement made by him in answer to any such question shall be admissible against him in criminal proceedings, except proceedings under the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) for making a false statement upon oath.
 
@@ -599,6 +599,7 @@ provided that nothing in this subsection shall make it necessary to apply to the
 - Section 21(1)(b): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 21(2): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 21(2): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 21(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 21(4): amended, on 1 January 1962, pursuant to [section 412(2)](../1961/43-crimes-act-1961.md#DLM332403) of the Crimes Act 1961 (1961 No 43).
 
 </details>
@@ -640,22 +641,25 @@ provided that nothing in this subsection shall make it necessary to apply to the
 
 #### 25 Offences
 
-(1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000,000 who—
+(1) Every person commits an offence and is liable on conviction to a fine not exceeding $1,000,000 who—
 
 - (a) issues any interest in a unit trust or offers any such interest to the public for subscription or purchase, or invites the public to subscribe for or purchase such an interest, in contravention of any provision of this Act; or
 - (b) continues any activities related to any unit trust in contravention of subsection (3) of [section 19](#DLM325470).
 
-(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 who fails to comply with any of the provisions of [sections 9](#DLM325450), [11](#DLM325453), [11A](#DLM4722901), [11B](#DLM4722902), [14](#DLM325462), and [20](#DLM325471).
+(2) Every person commits an offence and is liable on conviction to a fine not exceeding $10,000 who fails to comply with any of the provisions of [sections 9](#DLM325450), [11](#DLM325453), [11A](#DLM4722901), [11B](#DLM4722902), [14](#DLM325462), and [20](#DLM325471).
 
-(3) Every person who has at any time, whether before or after the commencement of this Act, been convicted of a crime involving dishonesty within the meaning of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $200,000, if, after the commencement of this Act, without the consent of the FMA, proof whereof shall lie on the person alleging consent, he acts as a director, officer, or responsible employee of a company that is the manager of a unit trust.
+(3) Every person who has at any time, whether before or after the commencement of this Act, been convicted of a crime involving dishonesty within the meaning of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $200,000, if, after the commencement of this Act, without the consent of the FMA, proof whereof shall lie on the person alleging consent, he acts as a director, officer, or responsible employee of a company that is the manager of a unit trust.
 
 <details><summary>Amendment history</summary>
 
+- Section 25(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 25(1): amended, on 15 April 2004, by [section 5(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/34-unit-trusts-amendment-act-2004.md) of the Unit Trusts Amendment Act 2004 (2004 No 34).
 - Section 25(1)(b): amended, on 15 April 2004, by [section 5(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/34-unit-trusts-amendment-act-2004.md) of the Unit Trusts Amendment Act 2004 (2004 No 34).
+- Section 25(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 25(2): amended, on 31 August 2012, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/69-unit-trusts-amendment-act-2012.md) of the Unit Trusts Amendment Act 2012 (2012 No 69).
 - Section 25(2): amended, on 15 April 2004, by [section 5(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/34-unit-trusts-amendment-act-2004.md) of the Unit Trusts Amendment Act 2004 (2004 No 34).
 - Section 25(2): amended, on 15 April 2004, by [section 5(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/34-unit-trusts-amendment-act-2004.md) of the Unit Trusts Amendment Act 2004 (2004 No 34).
+- Section 25(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 25(3): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 25(3): amended, on 15 April 2004, by [section 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/34-unit-trusts-amendment-act-2004.md) of the Unit Trusts Amendment Act 2004 (2004 No 34).
 - Section 25(3): amended, on 1 January 1962, pursuant to [section 412(2)](../1961/43-crimes-act-1961.md#DLM332403) of the Crimes Act 1961 (1961 No 43).
@@ -807,7 +811,7 @@ The purpose of this Act is to—
 
 ### 1 General
 
-This is a reprint of the Unit Trusts Act 1960. The reprint incorporates all the amendments to the Act as at 31 August 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Unit Trusts Act 1960. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -849,6 +853,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Unit Trusts Amendment Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/69-unit-trusts-amendment-act-2012.md) (2012 No 69)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10): [sections 78–84](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651325)
 
