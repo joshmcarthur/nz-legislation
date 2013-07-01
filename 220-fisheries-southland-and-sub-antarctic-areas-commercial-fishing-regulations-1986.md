@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/220/en/2012-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/220/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2012
+**Version as at:** 1 July 2013
 
 Paul Reeves, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry of Fisheries.
+These regulations are administered by the Ministry for Primary Industries.
 
 Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -452,7 +452,7 @@ but does not include a Danish seine net
   - (ix) *Breaksea Sound*: all those waters of Breaksea Sound to the east of a line drawn from Oliver Point (at 45°34.49′S and 166°40.31′E) to a point on Resolution Island (at 45°36.17′S and 166°36.35′E):
   - (x) *Dusky Sound*: all those waters of Dusky Sound to the east of a line drawn from Five Fingers Point on Resolution Island (at 45°44.30′S and 166°27.04′E) to South Point (at 45°48.79′S and 166°27.40′E):
   - (xi) *Preservation and Chalky Inlets*: all those waters of Preservation and Chalky Inlets to the east of a line drawn from Cape Providence (at 46°00.45′S and 166°28.12′E) to Puysegur Point (46°09.38′S and 166°36.60′E):
-- (c) *Paterson Inlet, Stewart Island*: all those waters of Paterson Inlet lying generally south and east of a line from the end of Sawyers Beach commencing at a point (at 46°49.85′S and 168°05.24′E), then across to Fish Rock at a point (at 46°51.49′S and 168°10.27′E), then across to Passage Island (Whero Rock) at a point at 46°54.80′S and 168°12.36′E, finishing at the easternmost tip of The Neck at a point (at 46°55.66′S and 168°12.06′E).
+- (c) *Paterson Inlet, Stewart Island*: all those waters of Paterson Inlet lying generally south and east of a line from the eastern end of Sawyers Beach commencing at a point (at 46°49.85′S and 168°05.24′E), then across to Fish Rock at a point (at 46°51.49′S and 168°10.27′E), then across to Passage Island (Whero Rock) at a point at 46°54.80′S and 168°12.36′E, finishing at the easternmost tip of The Neck at a point (at 46°55.66′S and 168°12.06′E).
 
 (2) No commercial fisher shall set any net within 60 metres of any other net in any of the waters defined in subclause (1).
 
@@ -1314,15 +1314,17 @@ No commercial fisher shall take any black coral or any red coral from the waters
 
 #### 16 Offences
 
-(1) A person commits an offence and is liable on summary conviction to a fine not exceeding $20,000 if the person acts in contravention of, or fails to comply with, any of [regulations 3C](#DLM112259), [5C](#DLM112400), [5E](#DLM112417), [10](#DLM112441), [15A(2)](#DLM112466), or [15I](#DLM112628).
+(1) A person commits an offence and is liable on conviction to a fine not exceeding $20,000 if the person acts in contravention of, or fails to comply with, any of [regulations 3C](#DLM112259), [5C](#DLM112400), [5E](#DLM112417), [10](#DLM112441), [15A(2)](#DLM112466), or [15I](#DLM112628).
 
-(2) A person commits an offence and is liable on summary conviction to a fine not exceeding $100,000 if the person acts in contravention of, or fails to comply with, any of [regulations 3](#DLM112239), [3A](#DLM112246), [3AB](#DLM1658803), [3B](#DLM112251), [3BA](#DLM112256), [3D](#DLM112262), [3E](#DLM112265), [4](#DLM1658805), [4A](#DLM112275), [4B](#DLM112279), [6](#DLM112424), [11](#DLM112444), [12](#DLM112446), [13A to 15](#DLM112449), [15C](#DLM112476), [15F(2)](#DLM112606), [15H](#DLM112620), or [15J to 15K](#DLM112635).
+(2) A person commits an offence and is liable on conviction to a fine not exceeding $100,000 if the person acts in contravention of, or fails to comply with, any of [regulations 3](#DLM112239), [3A](#DLM112246), [3AB](#DLM1658803), [3B](#DLM112251), [3BA](#DLM112256), [3D](#DLM112262), [3E](#DLM112265), [4](#DLM1658805), [4A](#DLM112275), [4B](#DLM112279), [6](#DLM112424), [11](#DLM112444), [12](#DLM112446), [13A to 15](#DLM112449), [15C](#DLM112476), [15F(2)](#DLM112606), [15H](#DLM112620), or [15J to 15K](#DLM112635).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 16: substituted, on 1 October 2001, by [regulation 14](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83297) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
+- Regulation 16(1): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Regulation 16(1): amended, on 1 June 2009, by [regulation 14](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944824) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
 - Regulation 16(1): amended, on 11 July 2002, by [regulation 4(a)](../2002/158-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM129997) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2002 (SR 2002/158).
+- Regulation 16(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Regulation 16(2): amended, on 1 October 2008, by [regulation 7](../2008/279-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1564123) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2008 (SR 2008/279).
 - Regulation 16(2): amended, on 21 October 2004, by [regulation 5(a)](../2004/335-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM290874) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 2) 2004 (SR 2004/335).
 - Regulation 16(2): amended, on 21 October 2004, by [regulation 5(b)](../2004/335-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM290874) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 2) 2004 (SR 2004/335).
@@ -1381,7 +1383,7 @@ Date of notification in *Gazette*: 4 September 1986.
 
 ### 1 General
 
-This is a reprint of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986. The reprint incorporates all the amendments to the regulations as at 1 May 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1423,6 +1425,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2012](../2012/52-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM4362166) (SR 2012/52)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Fisheries Regulations Revocation Order 2011](../2011/96-fisheries-regulations-revocation-order-2011.md#DLM3643612) (SR 2011/96)
 
