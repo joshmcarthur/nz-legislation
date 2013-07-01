@@ -9,9 +9,9 @@ assent: "2009-10-16"
 
 # Anti-Money Laundering and Countering Financing of Terrorism Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/35/en/2013-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/35/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2013
+**Version as at:** 1 July 2013
 
 **Assent:** 16 October 2009
 
@@ -139,7 +139,7 @@ In this Act, unless the context otherwise requires,—
 - (a) physical currency:
 - (b) bearer-negotiable instruments
 
-**cash report** means a report made under [subpart 6 of Part 2](#DLM2140932)
+**cash report** means a report made under [subpart 6](#DLM2140932) of Part 2
 
 **casino** means the holder of a casino operator’s licence under the [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496)
 
@@ -1860,7 +1860,13 @@ A person commits an offence if the person acts in contravention of [section 47(1
 
 #### 99 Time limit for prosecution of offences relating to civil liability act and suspicious transaction reports
 
-Despite anything in [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, any information in respect of an offence under any of [sections 91 to 97](#DLM2140971) may be laid at any time within 3 years after the time when the matter of the information arose.
+Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence under any of [sections 91 to 97](#DLM2140971) of this Act ends on the date that is 3 years after the date on which the offence was committed.
+
+<details><summary>Amendment history</summary>
+
+- Section 99: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2140981"></a>
 
@@ -1897,11 +1903,11 @@ A person commits an offence if, without reasonable excuse, the person provides i
 
 #### 104 Time limit for prosecution of offences relating to non-compliance with AML/CFT requirements
 
-Despite anything in [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, any information in respect of an offence under any of [sections 101 to 103](#DLM2140983) may be laid at any time within 3 years after the time when the matter of the information arose.
+Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence under any of [sections 101 to 103](#DLM2140983) of this Act ends on the date that is 3 years after the date on which the offence was committed.
 
 <details><summary>Amendment history</summary>
 
-- Section 104: amended, on 12 December 2012, by [section 7](../2012/98-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2012.md#DLM4989305) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2012 (2012 No 98).
+- Section 104: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1976,12 +1982,18 @@ A person commits an offence if, without reasonable excuse, the person makes or c
 
 #### 112 Penalties
 
-A person who commits an offence under any of [sections 106](#DLM2140989), [107](#DLM2140990), [108](#DLM2140991), [110](#DLM2140993), and [111](#DLM2140994) is liable, on summary conviction, to,—
+A person who commits an offence under any of [sections 106](#DLM2140989), [107](#DLM2140990), [108](#DLM2140991), [110](#DLM2140993), and [111](#DLM2140994) is liable, on conviction, to,—
 
 - (a) in the case of an individual, either or both of the following:
   - (i) a term of imprisonment of not more than 3 months:
   - (ii) a fine of up to $10,000; and
 - (b) in the case of a body corporate, a fine of up to $50,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 112: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2140996"></a>
 
@@ -1989,11 +2001,17 @@ A person who commits an offence under any of [sections 106](#DLM2140989), [107](
 
 (1) This section applies if, in any case to which [section 106](#DLM2140989) or [107](#DLM2140990) applies, a person admits in writing that he or she has committed the offence and requests that the offence be dealt with summarily by the chief executive of the New Zealand Customs Service.
 
-(2) If this section applies, the chief executive of the New Zealand Customs Service may, at any time before an information has been laid in respect of the offence, accept from that person a sum, not exceeding $500, that the chief executive of the New Zealand Customs Service thinks just in the circumstances of the case, in full satisfaction of any fine to which the person would otherwise be liable under [section 112](#DLM2140995).
+(2) If this section applies, the chief executive of the New Zealand Customs Service may, at any time before a charging document has been filed in respect of the offence, accept from that person a sum, not exceeding $500, that the chief executive of the New Zealand Customs Service thinks just in the circumstances of the case, in full satisfaction of any fine to which the person would otherwise be liable under [section 112](#DLM2140995).
 
 (3) If the chief executive of the New Zealand Customs Service accepts any sum under this section, the offender is not liable to be prosecuted for the offence in respect of which the payment was made.
 
 1996 No 9 [s 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 113(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Relationship with Customs and Excise Act 1996
 
@@ -2928,7 +2946,7 @@ Any proceedings that have been commenced under the [Financial Transactions Repor
 
 ## Schedule 2 Consequential amendments
 
-s 161
+[s 161](#DLM2141072)
 
 <a id="DLM2141078"></a>
 
@@ -3111,7 +3129,7 @@ Section 47A(1)(a): insert after subparagraph (i):
 
 ### 1 General
 
-This is a reprint of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009. The reprint incorporates all the amendments to the Act as at 30 June 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3123,7 +3141,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -3155,6 +3173,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 [Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2012](../2012/98-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2012.md#DLM4109800) (2012 No 98)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 201](../2012/24-search-and-surveillance-act-2012.md#DLM4355905)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Anti-Money Laundering and Countering Financing of Terrorism Act Commencement Order 2011](../../../secondary-legislation/pco-drafted/2011/221-anti-money-laundering-and-countering-financing-of-terrorism-act-commencement.md#DLM3831000) (SR 2011/221)
 
