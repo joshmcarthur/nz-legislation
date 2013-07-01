@@ -9,9 +9,9 @@ assent: "1988-11-29"
 
 # Imports and Exports (Restrictions) Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/157-import-control-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/157-import-control-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/157-import-control-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/157/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/157-import-control-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/157-import-control-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/157-import-control-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/157/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 1 July 2013
 
 **Former title:** Import Control Act 1988
 
@@ -23,7 +23,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Economic Development.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 <details><summary>Amendment history</summary>
 
@@ -434,11 +434,11 @@ whichever is the greater.
 
 (6) Any Order in Council made under [section 3](#DLM137920) or [section 3A](#DLM137924) may prescribe fines, in the case of an individual, not exceeding $5,000, and in the case of a body corporate, not exceeding $25,000, for the breach of any provision of any such Order in Council not being a breach which is an offence against any of the foregoing provisions of this section.
 
-(7) Every offence against this section or against any Order in Council made under [section 3](#DLM137920) or [section 3A](#DLM137924) shall be punishable on summary conviction.
+(7) *\[Repealed\]*
 
-(8) Every information under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) for an offence against this section or against any Order in Council made under [section 3](#DLM137920) or [section 3A](#DLM137924) shall be laid by the chief executive.
+(8) Proceedings for an offence against this section or against any Order in Council made under [section 3](#DLM137920) or [3A](#DLM137924) of this Act must be commenced by the chief executive.
 
-(9) Notwithstanding anything in the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), any information for an offence against this section or against any Order in Council made under [section 3](#DLM137920) or [section 3A](#DLM137924) may be laid within 3 years after the date of the offence.
+(9) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this section or against any Order in Council made under [section 3](#DLM137920) or [3A](#DLM137924) ends on the date that is 3 years after the date on which the offence was committed.
 
 (10) When the amount of a fine under this section is to be determined by reference to the value of any goods, their value shall be estimated according to the price for which goods of the like kind and of the best quality, on which duties (if any) have been paid, are available in New Zealand at the time of the offence.
 
@@ -452,10 +452,9 @@ whichever is the greater.
 - Section 4(3): substituted, on 8 July 2003, by [section 10(4)](../2003/36-imports-and-exports-restrictions-amendment-act-2003.md#DLM198979) of the Imports and Exports (Restrictions) Amendment Act 2003 (2003 No 36).
 - Section 4(3A): inserted, on 8 July 2003, by [section 10(4)](../2003/36-imports-and-exports-restrictions-amendment-act-2003.md#DLM198979) of the Imports and Exports (Restrictions) Amendment Act 2003 (2003 No 36).
 - Section 4(6): amended, on 8 July 2003, by [section 10(5)](../2003/36-imports-and-exports-restrictions-amendment-act-2003.md#DLM198979) of the Imports and Exports (Restrictions) Amendment Act 2003 (2003 No 36).
-- Section 4(7): amended, on 8 July 2003, by [section 10(5)](../2003/36-imports-and-exports-restrictions-amendment-act-2003.md#DLM198979) of the Imports and Exports (Restrictions) Amendment Act 2003 (2003 No 36).
-- Section 4(8): amended, on 8 July 2003, by [section 10(5)](../2003/36-imports-and-exports-restrictions-amendment-act-2003.md#DLM198979) of the Imports and Exports (Restrictions) Amendment Act 2003 (2003 No 36).
-- Section 4(8): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 4(9): amended, on 8 July 2003, by [section 10(5)](../2003/36-imports-and-exports-restrictions-amendment-act-2003.md#DLM198979) of the Imports and Exports (Restrictions) Amendment Act 2003 (2003 No 36).
+- Section 4(7): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 4(8): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 4(9): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -515,7 +514,7 @@ Despite this Act and section 54 of the Environmental Protection Authority Act 20
 
 ### 1 General
 
-This is a reprint of the Imports and Exports (Restrictions) Act 1988. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Imports and Exports (Restrictions) Act 1988. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -555,6 +554,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Imports and Exports (Restrictions) Amendment Act 2011](../2011/17-imports-and-exports-restrictions-amendment-act-2011.md#DLM3719062) (2011 No 17)
 
