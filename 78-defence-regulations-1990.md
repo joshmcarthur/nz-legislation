@@ -10,9 +10,9 @@ gazetted: "1990-04-05"
 
 # Defence Regulations 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/78-defence-regulations-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/78-defence-regulations-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/78-defence-regulations-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/78/en/2011-10-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/78-defence-regulations-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/78-defence-regulations-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/78-defence-regulations-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/78/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 October 2011
+**Version as at:** 1 July 2013
 
 Paul Reeves, Governor-General
 
@@ -654,11 +654,12 @@ Any power that may be exercised in a defence area or on board a naval ship or mi
 
 #### 39 Penalties
 
-Every person who commits an offence against this Part is liable on summary conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 or both.
+Every person who commits an offence against this Part is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 or both.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 39: substituted, on 21 April 2005, by [regulation 7](../2005/73-defence-amendment-regulations-2005.md#DLM321338) of the Defence Amendment Regulations 2005 (SR 2005/73).
+- Regulation 39: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -808,7 +809,7 @@ Date of notification in *Gazette*: 5 April 1990.
 
 ### 1 General
 
-This is a reprint of the Defence Regulations 1990. The reprint incorporates all the amendments to the regulations as at 20 October 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Defence Regulations 1990. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -848,6 +849,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Defence Amendment Regulations 2011](../2011/322-defence-amendment-regulations-2011.md#DLM3921007) (SR 2011/322)
 
