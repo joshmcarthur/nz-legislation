@@ -9,9 +9,9 @@ assent: "2004-06-03"
 
 # Corrections Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2013-06-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 June 2013
+**Version as at:** 1 July 2013
 
 **Assent:** 3 June 2004
 
@@ -748,7 +748,7 @@ A hearing adjudicator has the following powers and functions:
 - (b) ceases to hold office if he or she dies:
 - (c) ceases to hold office if he or she is, under the [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298), adjudged bankrupt:
 - (d) may, at any time, be removed from the office by the Governor-General for inability to perform the functions of office, neglect of duty, or misconduct, proved to the satisfaction of the Governor-General:
-- (e) has and enjoys, in the performance of his or her duties under this Act, the same protection as a Justice of the Peace acting in his or her criminal jurisdiction has and enjoys under [Part 7](../1957/87-summary-proceedings-act-1957.md#DLM313779) of the Summary Proceedings Act 1957.
+- (e) has and enjoys, in the performance of his or her duties under this Act, the same protection as a Justice of the Peace acting in his or her criminal jurisdiction has and enjoys under [sections 4A to 4F](../1957/89-justices-of-the-peace-act-1957.md#DLM5344702) of the Justices of the Peace Act 1957.
 
 1954 No 51 s 10
 
@@ -756,6 +756,7 @@ A hearing adjudicator has the following powers and functions:
 
 - Section 19(4)(f): repealed, on 4 June 2013, by [section 6](../2013/5-corrections-amendment-act-2013.md#DLM4035937) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 19(7)(c): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+- Section 19(7)(e): amended, on 1 July 2013, by [section 6](../2011/84-corrections-amendment-act-2011.md#DLM4057614) of the Corrections Amendment Act 2011 (2011 No 84).
 
 </details>
 
@@ -1116,6 +1117,27 @@ The chief executive must appoint as many suitable employees of the department as
 <details><summary>Amendment history</summary>
 
 - Section 34(1): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+
+</details>
+
+<a id="DLM5340700"></a>
+
+#### 34A Detention of child or young person serving sentence of imprisonment
+
+(1) Notwithstanding anything in this Act,—
+
+- (a) any young person who is serving a sentence of imprisonment may be detained under that sentence in any residence approved by the chief executive of the department for the time being responsible for the administration of the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) and the chief executive; and
+- (b) any child who is serving a sentence of imprisonment must be detained under that sentence in such a residence.
+
+(2) The provisions of this Act and of the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631), and regulations made under those Acts, continue to apply, with any necessary modifications, to a child or young person who is detained for the time being in a residence in accordance with subsection (1).
+
+(3) For the purposes of this section, the terms **child**, **young person**, and **residence** have the same meanings as they have in the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087).
+
+1985 No 120 [s 142A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 34A: inserted, on 1 July 2013, by [section 4](../2011/84-corrections-amendment-act-2011.md#DLM4057607) of the Corrections Amendment Act 2011 (2011 No 84).
 
 </details>
 
@@ -1801,7 +1823,7 @@ Any temporary removal from prison under [section 62](#DLM295478)—
 
 (1) A prisoner may be—
 
-- (a) brought up for trial, summary hearing, or sentence (or for any bail application, remand, adjournment, or other ancillary proceeding); and
+- (a) brought up for trial or sentence (or for any bail application, remand, adjournment, or other ancillary proceeding); and
 - (b) removed by or under the direction of the prison manager from one prison to another or from one place of confinement to another for any of these purposes or for the purpose of undergoing sentence.
 
 (2) Subsection (3) applies if—
@@ -1820,6 +1842,7 @@ Any temporary removal from prison under [section 62](#DLM295478)—
 
 <details><summary>Amendment history</summary>
 
+- Section 65(1)(a): amended, on 1 July 2013, by [section 6](../2011/84-corrections-amendment-act-2011.md#DLM4057614) of the Corrections Amendment Act 2011 (2011 No 84).
 - Section 65(2)(ab): inserted, on 7 July 2004, by [section 14(4)](67-parole-extended-supervision-amendment-act-2004.md#DLM304525) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 
 </details>
@@ -3737,12 +3760,12 @@ Any hearing or application under any of [sections 133 to 138](#DLM296508) may be
 
 (1A) Subsection (1)(g) does not apply to a prisoner.
 
-(1B) A person is liable on summary conviction to imprisonment for a term not exceeding 3 months, to a fine not exceeding $5,000, or to both, who—
+(1B) A person is liable on conviction to imprisonment for a term not exceeding 3 months, to a fine not exceeding $5,000, or to both, who—
 
 - (a) commits an offence against subsection (1)(a), (b), (c), or (g); or
 - (b) commits an offence against subsection (1)(h) by attempting to do any thing described in subsection (1)(a), (b), (c), or (g).
 
-(1C) A person is liable on summary conviction to imprisonment for a term not exceeding 3 months, to a fine not exceeding $2,000, or to both, who—
+(1C) A person is liable on conviction to imprisonment for a term not exceeding 3 months, to a fine not exceeding $2,000, or to both, who—
 
 - (a) commits an offence against any of subsection (1)(d) to (f); or
 - (b) commits an offence against subsection (1)(h) by attempting to do any thing described in any of subsection (1)(d) to (f).
@@ -3770,7 +3793,9 @@ Any hearing or application under any of [sections 133 to 138](#DLM296508) may be
 - Section 141(1)(h): added, on 3 April 2009, by [section 25(5)](../2009/3-corrections-amendment-act-2009.md#DLM1098345) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 141(1A): inserted, on 3 April 2009, by [section 25(6)](../2009/3-corrections-amendment-act-2009.md#DLM1098345) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 141(1B): inserted, on 3 April 2009, by [section 25(6)](../2009/3-corrections-amendment-act-2009.md#DLM1098345) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 141(1B): amended, on 1 July 2013, by [section 6](../2011/84-corrections-amendment-act-2011.md#DLM4057614) of the Corrections Amendment Act 2011 (2011 No 84).
 - Section 141(1C): inserted, on 3 April 2009, by [section 25(6)](../2009/3-corrections-amendment-act-2009.md#DLM1098345) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 141(1C): amended, on 1 July 2013, by [section 6](../2011/84-corrections-amendment-act-2011.md#DLM4057614) of the Corrections Amendment Act 2011 (2011 No 84).
 - Section 141(3): amended, on 3 April 2009, by [section 25(7)(a)](../2009/3-corrections-amendment-act-2009.md#DLM1098345) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 141(3): amended, on 3 April 2009, by [section 25(7)(b)](../2009/3-corrections-amendment-act-2009.md#DLM1098345) of the Corrections Amendment Act 2009 (2009 No 3).
 
@@ -3785,11 +3810,12 @@ Any hearing or application under any of [sections 133 to 138](#DLM296508) may be
 - (a) uses an electronic communication device knowing that he or she is not authorised to use it; or
 - (b) knowingly has an electronic communication device in his or her possession.
 
-(2) A prisoner who commits an offence against subsection (1) is liable on summary conviction to imprisonment for a term not exceeding 3 months, to a fine not exceeding $5,000, or to both.
+(2) A prisoner who commits an offence against subsection (1) is liable on conviction to imprisonment for a term not exceeding 3 months, to a fine not exceeding $5,000, or to both.
 
 <details><summary>Amendment history</summary>
 
 - Section 141A: inserted, on 3 April 2009, by [section 26](../2009/3-corrections-amendment-act-2009.md#DLM1098346) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 141A(2): amended, on 1 July 2013, by [section 6](../2011/84-corrections-amendment-act-2011.md#DLM4057614) of the Corrections Amendment Act 2011 (2011 No 84).
 
 </details>
 
@@ -3797,13 +3823,14 @@ Any hearing or application under any of [sections 133 to 138](#DLM296508) may be
 
 #### 142 Trespassing in, or loitering about, prison
 
-Every person commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 3 months, to a fine not exceeding $2,000, or to both who,—
+Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months, to a fine not exceeding $2,000, or to both who,—
 
 - (a) without reasonable excuse, deliberately trespasses on any land, knowing or having reasonable cause to believe that it is part of a prison; or
 - (b) loiters about a place where prisoners are detained or employed, and refuses or fails to leave after being warned by a constable or a staff member of the prison.
 
 <details><summary>Amendment history</summary>
 
+- Section 142: amended, on 1 July 2013, by [section 6](../2011/84-corrections-amendment-act-2011.md#DLM4057614) of the Corrections Amendment Act 2011 (2011 No 84).
 - Section 142(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -3819,9 +3846,9 @@ Every person commits an offence and is liable on summary conviction to imprisonm
 
 (2) Subsection (1)(a) does not apply to any thing done by an officer, staff member, or probation officer in the course of his or her duties.
 
-(2A) A person who commits an offence against subsection (1)(a) or (b) is liable on summary conviction to imprisonment for a term not exceeding 3 months, to a fine not exceeding $2,000, or to both.
+(2A) A person who commits an offence against subsection (1)(a) or (b) is liable on conviction to imprisonment for a term not exceeding 3 months, to a fine not exceeding $2,000, or to both.
 
-(2B) Despite subsection (2A), an officer, staff member, or probation officer who commits an offence against subsection (1)(b) is liable to imprisonment for a term not exceeding 12 months, to a fine not exceeding $5,000, or to both.
+(2B) Despite subsection (2A), an officer, staff member, or probation officer who commits an offence against subsection (1)(b) is liable on conviction to imprisonment for a term not exceeding 12 months, to a fine not exceeding $5,000, or to both.
 
 (3) In this section **restricted communication** means—
 
@@ -3834,7 +3861,9 @@ Every person commits an offence and is liable on summary conviction to imprisonm
 
 - Section 143(1): amended, on 3 April 2009, by [section 27(1)](../2009/3-corrections-amendment-act-2009.md#DLM1098348) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 143(2A): inserted, on 3 April 2009, by [section 27(2)](../2009/3-corrections-amendment-act-2009.md#DLM1098348) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 143(2A): amended, on 1 July 2013, by [section 6](../2011/84-corrections-amendment-act-2011.md#DLM4057614) of the Corrections Amendment Act 2011 (2011 No 84).
 - Section 143(2B): inserted, on 3 April 2009, by [section 27(2)](../2009/3-corrections-amendment-act-2009.md#DLM1098348) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 143(2B): amended, on 1 July 2013, by [section 6](../2011/84-corrections-amendment-act-2011.md#DLM4057614) of the Corrections Amendment Act 2011 (2011 No 84).
 - Section 143(3)(a): amended, on 3 April 2009, by [section 27(3)](../2009/3-corrections-amendment-act-2009.md#DLM1098348) of the Corrections Amendment Act 2009 (2009 No 3).
 
 </details>
@@ -3848,27 +3877,40 @@ Every person commits an offence and is liable on summary conviction to imprisonm
 - (a) pretends that he or she is an employee of the department with powers or functions under this Act or a security officer; or
 - (b) puts on or assumes the dress, name, designation, or description of an employee of the department with powers or functions under this Act or a security officer.
 
-(2) Every person who commits an offence against subsection (1) is liable on summary conviction to imprisonment for a term not exceeding 3 months, to a fine not exceeding $2,000, or to both.
+(2) Every person who commits an offence against subsection (1) is liable on conviction to imprisonment for a term not exceeding 3 months, to a fine not exceeding $2,000, or to both.
+
+<details><summary>Amendment history</summary>
+
+- Section 144(2): amended, on 1 July 2013, by [section 6](../2011/84-corrections-amendment-act-2011.md#DLM4057614) of the Corrections Amendment Act 2011 (2011 No 84).
+
+</details>
 
 <a id="DLM296523"></a>
 
 #### 145 Failure to comply with direction or requirement under section 101(2)
 
-Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who, without reasonable excuse, fails to comply with any direction or requirement given or made by an officer under [section 101(2)](#DLM296042).
+Every person commits an offence and is liable on conviction to a fine not exceeding $1,000 who, without reasonable excuse, fails to comply with any direction or requirement given or made by an officer under [section 101(2)](#DLM296042).
 
 1954 No 51 s 21M
+
+<details><summary>Amendment history</summary>
+
+- Section 145: amended, on 1 July 2013, by [section 6](../2011/84-corrections-amendment-act-2011.md#DLM4057614) of the Corrections Amendment Act 2011 (2011 No 84).
+
+</details>
 
 <a id="DLM296524"></a>
 
 #### 146 Contravention of section 110A or 118
 
-Every person who acts in contravention of [section 110A](#DLM1955267) or [118](#DLM296090) commits an offence and is liable on summary conviction to a fine not exceeding $2,000.
+Every person who acts in contravention of [section 110A](#DLM1955267) or [118](#DLM296090) commits an offence and is liable on conviction to a fine not exceeding $2,000.
 
 1954 s 21U(5)
 
 <details><summary>Amendment history</summary>
 
 - Section 146 heading: amended, on 3 April 2009, by [section 28(1)](../2009/3-corrections-amendment-act-2009.md#DLM1098349) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 146: amended, on 1 July 2013, by [section 6](../2011/84-corrections-amendment-act-2011.md#DLM4057614) of the Corrections Amendment Act 2011 (2011 No 84).
 - Section 146: amended, on 3 April 2009, by [section 28(2)](../2009/3-corrections-amendment-act-2009.md#DLM1098349) of the Corrections Amendment Act 2009 (2009 No 3).
 
 </details>
@@ -3877,10 +3919,16 @@ Every person who acts in contravention of [section 110A](#DLM1955267) or [118](#
 
 #### 147 Injuring, interfering with, or obstructing dog used for searching
 
-Every person commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $2,000 or to both who, without lawful excuse,—
+Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $2,000 or to both who, without lawful excuse,—
 
 - (a) injures a dog used or intended to be used for searching under [section 97](#DLM296037); or
 - (b) intentionally interferes with, or obstructs, such a dog.
+
+<details><summary>Amendment history</summary>
+
+- Section 147: amended, on 1 July 2013, by [section 6](../2011/84-corrections-amendment-act-2011.md#DLM4057614) of the Corrections Amendment Act 2011 (2011 No 84).
+
+</details>
 
 <a id="DLM296526"></a>
 
@@ -3895,12 +3943,18 @@ Every person commits an offence and is liable on summary conviction to imprisonm
 
 (3) It is a defence in any proceedings for an offence against subsection (1)(b) if the court is satisfied that the person had reasonable grounds for not providing assistance.
 
-(4) Every person who commits an offence against subsection (1) is liable on summary conviction,—
+(4) Every person who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 3 months, or to a fine not exceeding $5,000, or to both:
 - (b) in the case of a body corporate, to a fine not exceeding $50,000.
 
 2002 No 33 [ss 101](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), [104](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 148(4): amended, on 1 July 2013, by [section 6](../2011/84-corrections-amendment-act-2011.md#DLM4057614) of the Corrections Amendment Act 2011 (2011 No 84).
+
+</details>
 
 <a id="DLM296527"></a>
 
@@ -5263,6 +5317,25 @@ If a prison manager believes on reasonable grounds that an unauthorised electron
 - Section 190(3)(a)(i): amended, on 5 March 2013, by [section 41](../2013/5-corrections-amendment-act-2013.md#DLM4035982) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 190(3)(a)(i): amended, on 8 December 2009, by [section 8(1)](../2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888329) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
 - Section 190(3)(a)(ii): amended, on 8 December 2009, by [section 8(1)](../2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888329) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
+
+</details>
+
+<a id="DLM5340718"></a>
+
+#### 190A Minister may approve subsidies for voluntary groups
+
+(1) The Minister may from time to time, with the concurrence of the Minister of Finance, approve the payment, out of money appropriated by Parliament for the purpose, of contributions towards the expenses of—
+
+- (a) any medical, psychological, social, therapeutic, cultural, educational, employment-related, rehabilitative, or reintegrative programme involved with the care of persons detained in or released from prisons or subject to community-based sentences:
+- (b) any organisation, whether formed before or after the commencement of this Act, that has as its object or one of its objects the assistance of persons detained in or released from prisons or subject to community-based sentences.
+
+(2) In approving any contribution, the Minister may impose any conditions that the Minister thinks fit with respect to its expenditure and accounting for that expenditure.
+
+1985 No 120 [s 147](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 190A: inserted, on 1 July 2013, by [section 5](../2011/84-corrections-amendment-act-2011.md#DLM4057612) of the Corrections Amendment Act 2011 (2011 No 84).
 
 </details>
 
@@ -6852,7 +6925,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 ### 1 General
 
-This is a reprint of the Corrections Act 2004. The reprint incorporates all the amendments to the Act as at 4 June 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Corrections Act 2004. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -6896,6 +6969,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 [Corrections Amendment Act 2013](../2013/5-corrections-amendment-act-2013.md#DLM4035902) (2013 No 5)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 324](../2012/24-search-and-surveillance-act-2012.md#DLM2137118)
+
+[Corrections Amendment Act 2011](../2011/84-corrections-amendment-act-2011.md#DLM4057603) (2011 No 84)
 
 Student Loan Scheme Act 2011 (2011 No 62): [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446)
 
