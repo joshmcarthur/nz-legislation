@@ -9,9 +9,9 @@ assent: "2010-04-12"
 
 # Environment Canterbury (Temporary Commissioners and Improved Water Management) Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/12-environment-canterbury-temporary-commissioners-and-improved-water-management.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/12-environment-canterbury-temporary-commissioners-and-improved-water-management.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/12-environment-canterbury-temporary-commissioners-and-improved-water-management.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/12/en/2013-03-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/12-environment-canterbury-temporary-commissioners-and-improved-water-management.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/12-environment-canterbury-temporary-commissioners-and-improved-water-management.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/12-environment-canterbury-temporary-commissioners-and-improved-water-management.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/12/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 March 2013
+**Version as at:** 1 July 2013
 
 **Assent:** 12 April 2010
 
@@ -811,7 +811,13 @@ The Environment Court has no jurisdiction under this subpart and no person may m
 
 #### 55 Appeal to Court of Appeal
 
-[Section 144](../1957/87-summary-proceedings-act-1957.md#DLM313122) of the Summary Proceedings Act 1957 applies to a decision of the High Court on an appeal under [section 53](#DLM2850436) as if the decision had been made under [section 107](../1957/87-summary-proceedings-act-1957.md#DLM312658) of the Summary Proceedings Act 1957.
+[Subpart 8](../2011/81-criminal-procedure-act-2011.md#DLM3360482) of Part 6 of the Criminal Procedure Act 2011 applies as far as applicable with the necessary modifications to a decision of the High Court on an appeal under [section 53](#DLM2850436) as if the decision had been made under [section 294](../2011/81-criminal-procedure-act-2011.md#DLM3360480) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 55: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Making or declining to make WCO
 
@@ -1202,7 +1208,7 @@ The expiry and repeal of the provisions of [subpart 3](#DLM2850425) of Part 3 do
 
 ### 1 General
 
-This is a reprint of the Environment Canterbury (Temporary Commissioners and Improved Water Management) Act 2010. The reprint incorporates all the amendments to the Act as at 5 March 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Environment Canterbury (Temporary Commissioners and Improved Water Management) Act 2010. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1242,5 +1248,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Environment Canterbury (Temporary Commissioners and Improved Water Management) Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/6-environment-canterbury-temporary-commissioners-and-improved-water-management.md) (2013 No 6)
