@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2013-06-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 June 2013
+**Version as at:** 1 July 2013
 
 **Assent:** 26 June 1975
 
@@ -75,7 +75,7 @@ as the case may be.
 
 as the case may be.
 
-(5) For the purposes of [Part 2](#DLM431296) of Schedule 1, a sponsor performs a standing-down, suspension, exclusion, or expulsion function if the sponsor performs a function under any of [sections 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [16(1)(ba), and (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [17 to 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [17D(3A), and (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), 158R(1)(c), (4), and (6), and 158S(1) to (3) of the Education Act 1989 or under rules made under [section 18AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of that Act.
+(5) For the purposes of [Part 2](#DLM431296) of Schedule 1, a sponsor performs a standing-down, suspension, exclusion, or expulsion function if the sponsor performs a function under any of [sections 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [16(1)(ba), and (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [17 to 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [17D(3A), and (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [158R(1)(c), (4), and (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), and [158S(1) to (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 or under rules made under [section 18AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of that Act.
 
 <details><summary>Amendment history</summary>
 
@@ -487,7 +487,7 @@ for the purpose of determining whether the information, document, paper, or thin
 
 (7) No person shall be liable to prosecution for an offence against any enactment, other than this Act, by reason of his compliance with any requirement of an Ombudsman under this section.
 
-(8) Where any person is required by an Ombudsman to attend before him for the purposes of this section, the person shall be entitled to the same fees, allowances, and expenses as if he were a witness in a court, and the provisions of any regulations in that behalf made under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) and for the time being in force shall apply accordingly. For the purposes of this subsection an Ombudsman shall have the powers of a court under any such regulations to fix or disallow, in whole or in part, or increase the amounts payable thereunder.
+(8) Where any person is required by an Ombudsman to attend before him for the purposes of this section, the person shall be entitled to the same fees, allowances, and expenses as if he were a witness in a court, and the provisions of any regulations in that behalf made under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) and for the time being in force shall apply accordingly. For the purposes of this subsection an Ombudsman shall have the powers of a court under any such regulations to fix or disallow, in whole or in part, or increase the amounts payable thereunder.
 
 1962 No 10 s 16
 
@@ -500,6 +500,7 @@ for the purpose of determining whether the information, document, paper, or thin
 - Section 19(5A): amended, on 15 December 2005, by [section 3](../2005/109-ombudsmen-amendment-act-2005.md#DLM362245) of the Ombudsmen Amendment Act 2005 (2005 No 109).
 - Section 19(5B): inserted, on 17 September 1997, by [section 2](../1997/72-ombudsmen-amendment-act-1997.md#DLM412325) of the Ombudsmen Amendment Act 1997 (1997 No 72).
 - Section 19(7): amended, on 1 July 1983, by section 3(2) of the Ombudsmen Amendment Act (No 2) 1982 (1982 No 164).
+- Section 19(8): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -771,11 +772,12 @@ No proceeding of an Ombudsman shall be held bad for want of form, and, except on
 
 (1) No person, other than an Ombudsman appointed under this Act, may use the name “Ombudsman” in connection with any business, trade, or occupation or the provision of any service, whether for payment or otherwise, or hold himself, herself, or itself out to be an Ombudsman except pursuant to an Act or with the prior written consent of the Chief Ombudsman.
 
-(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who contravenes subsection (1).
+(2) Every person commits an offence and is liable on conviction to a fine not exceeding $1,000 who contravenes subsection (1).
 
 <details><summary>Amendment history</summary>
 
 - Section 28A: inserted, on 9 December 1991, by section 3 of the Ombudsmen Amendment Act 1991 (1991 No 121).
+- Section 28A(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -799,7 +801,7 @@ Without limiting the right of an Ombudsman to report at any other time, but subj
 
 #### 30 Offences
 
-Every person commits an offence against this Act and is liable on summary conviction to a fine not exceeding $200 who—
+Every person commits an offence against this Act and is liable on conviction to a fine not exceeding $200 who—
 
 - (a) without lawful justification or excuse, wilfully obstructs, hinders, or resists an Ombudsman or any other person in the exercise of his powers under this Act:
 - (b) without lawful justification or excuse, refuses or wilfully fails to comply with any lawful requirement of an Ombudsman or any other person under this Act:
@@ -807,6 +809,12 @@ Every person commits an offence against this Act and is liable on summary convic
 - (d) represents directly or indirectly that he holds any authority under this Act when he does not hold that authority.
 
 1962 No 10 s 26
+
+<details><summary>Amendment history</summary>
+
+- Section 30: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM431195"></a>
 
@@ -1910,7 +1918,7 @@ Wellington Regional Water Board
 
 ### 1 General
 
-This is a reprint of the Ombudsmen Act 1975. The reprint incorporates all the amendments to the Act as at 13 June 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Ombudsmen Act 1975. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1980,6 +1988,8 @@ New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41): [secti
 [Ombudsmen Act (Schedule 1––Crown Asset Management Limited) Order 2012](../../../secondary-legislation/pco-drafted/2012/14-ombudsmen-act-schedule-1crown-asset-management-limited-order-2012.md#DLM4295105) (SR 2012/14)
 
 National Animal Identification and Tracing Act 2012 (2012 No 2): [section 75](../2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430572)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Education Amendment Act 2011 (2011 No 66): [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md)
 
