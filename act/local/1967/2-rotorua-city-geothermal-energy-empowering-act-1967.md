@@ -9,9 +9,9 @@ assent: "1967-06-30"
 
 # Rotorua City Geothermal Energy Empowering Act 1967
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1967/2-rotorua-city-geothermal-energy-empowering-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1967/2-rotorua-city-geothermal-energy-empowering-act-1967.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1967/2-rotorua-city-geothermal-energy-empowering-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/local/1967/2/en/1982-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1967/2-rotorua-city-geothermal-energy-empowering-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1967/2-rotorua-city-geothermal-energy-empowering-act-1967.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1967/2-rotorua-city-geothermal-energy-empowering-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/local/1967/2/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 1982
+**Version as at:** 1 July 2013
 
 **Assent:** 30 June 1967
 
@@ -90,7 +90,13 @@ In this Act, unless the context otherwise requires,—
 
 (2) Any person acting under the authority of the Council may, for the purpose of ascertaining whether geothermal energy supplied from the geothermal works to any land or building is being wasted or misused, enter on such land at any hour of the day or night, or into such building at any time between the hours of 8 o'clock in the forenoon and 6 o'clock in the afternoon of any day; and if such person is refused admittance or obstructed in such examination, the Council may stop the supply of geothermal energy to any such land or building in any manner it thinks fit.
 
-(3) Any person may remove any pipe or other apparatus or appliance belonging to him connected with the geothermal works after giving to the Council 14 days' notice in writing of his intention so to do and of the time of such removal, but shall be liable for all damage done to any part of the geothermal works caused thereby, and if any person removes any such pipe or apparatus or appliance without giving such notice he commits an offence and shall be liable on summary conviction to a fine not exceeding 50 pounds, and to pay to the Council for all damage done to the geothermal works by such removal.
+(3) Any person may remove any pipe or other apparatus or appliance belonging to him connected with the geothermal works after giving to the Council 14 days' notice in writing of his intention so to do and of the time of such removal, but shall be liable for all damage done to any part of the geothermal works caused thereby, and if any person removes any such pipe or apparatus or appliance without giving such notice he commits an offence and shall be liable on conviction to a fine not exceeding $100, and to pay to the Council for all damage done to the geothermal works by such removal.
+
+<details><summary>Amendment history</summary>
+
+- Section 4(3): amended, on 1 July 2013, by [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM64652"></a>
 
@@ -125,7 +131,13 @@ The Council may contract, for any period not exceeding 21 years at one time, wit
 - (m) fails to perform, observe, or comply with any term, condition, or obligation contained in any authority or licence granted to him under this Act or with any requirement of the Council under this Act;
 - (n) removes, damages, destroys, or otherwise interferes with any survey pegs placed in the ground in connection with any survey lawfully carried on under this Act or any valve or instrument being used in connection with any such survey or any bore.
 
-(2) Every person who commits an offence against this section shall be liable on summary conviction to a fine not exceeding 50 pounds for each such offence and shall pay to the Council, whether any such fine be imposed or not, a sum equal to the cost incurred by the Council in repairing the injury done to any part of the geothermal works by any such act.
+(2) Every person who commits an offence against this section shall be liable on conviction to a fine not exceeding $100 for each such offence and shall pay to the Council, whether any such fine be imposed or not, a sum equal to the cost incurred by the Council in repairing the injury done to any part of the geothermal works by any such act.
+
+<details><summary>Amendment history</summary>
+
+- Section 7(2): amended, on 1 July 2013, by [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM64656"></a>
 
@@ -159,7 +171,7 @@ The Council may contract, for any period not exceeding 21 years at one time, wit
 - (n) generally regulating the making of bores:
 - (o) providing for the exemption of licensees and persons to whom authorities have been granted under this Act, either wholly or partially, and either absolutely or conditionally, from any of the requirements of their licences or authorities:
 - (p) prescribing the powers and duties of inspectors, and requiring compliance by all persons with any directions lawfully given by them:
-- (q) prescribing penalties not exceeding a fine of 50 pounds for the breach of any bylaw made under this section.
+- (q) prescribing penalties not exceeding a fine of $100 for the breach of any bylaw made under this section.
 
 <a id="DLM64658"></a>
 
@@ -258,7 +270,7 @@ In respect of any land which is within the city and in respect of geothermal ene
 
 ### 1 General
 
-This is a reprint of the Rotorua City Geothermal Energy Empowering Act 1967. The reprint incorporates all the amendments to the Act as at 1 February 1982, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Rotorua City Geothermal Energy Empowering Act 1967. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -298,6 +310,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Public Works Act 1981 (1981 No 35): [section 248(1)](../../public/1981/35-public-works-act-1981.md#DLM48604)
 
