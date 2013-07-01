@@ -9,17 +9,17 @@ assent: "2005-06-03"
 
 # Prisoners' and Victims' Claims Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/74/en/2012-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/74/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 3 June 2005
 
 **Commencement:** see section 2
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Justice.
 
@@ -50,14 +50,25 @@ This Act comes into force on the day after the date on which it receives the Roy
 - (a) establish, require payments into, and regulate the operation of, a victims’ claims trust bank account; and
 - (b) provide a procedure for the making and determination of victims’ claims.
 
+(2A) [Subpart 2](#DLM351434) of Part 2 must be read with the following related enactments:
+
+- (a) the [Legal Services Act 2011](../2011/4-legal-services-act-2011.md#DLM3142702), which facilitates the granting of legal aid in respect of victims’ claims proceedings under [subpart 2](#DLM351434) of Part 2 of this Act; and
+- (b) the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), which enables the Ministry of Justice to have access to Police records on offender identity and victim identity for the purpose of providing assistance to victims in accordance with this Act; and
+- (c) the [Victims’ Rights Act 2002](../2002/39-victims-rights-act-2002.md#DLM157812), which requires the Secretary for Justice to request, for the purposes of a notice under section 20 of this Act, the current address (including the full name) of a victim who has asked for notice of certain matters under that Act.
+
 (3) The purpose of [subpart 3](#DLM351701) of Part 2 is to suspend the running of limitation periods for certain claims by victims.
 
-(4) The purpose of [Part 3](#DLM351705) (amendments to other Acts) is to—
+(4) The purpose of [subpart 4](#DLM5359865) of Part 2 is to ensure that after 30 June 2013 generally only the following provisions apply or continue to apply to specified claims made before 1 July 2013, money to be paid as compensation in respect of claims of that kind, and victims' claims against money of that kind:
 
-- (a) amend the [Legal Services Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) to facilitate the granting of legal aid in respect of victims’ claims proceedings under [subpart 2](#DLM351434) of Part 2 of this Act; and
-- (b) amend the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) to enable the Ministry of Justice to have access to Police records on offender identity and victim identity for the purpose of providing assistance to victims in accordance with this Act; and
-- (c) amend the [Victims’ Rights Act 2002](../2002/39-victims-rights-act-2002.md#DLM157812) to require the Secretary for Justice to request, for the purposes of a notice under [section 20](#DLM351447) of this Act, the current address (including the full name) of a victim who has asked for notice of certain matters under that Act; and
-- (d) amend consequentially the [Human Rights Act 1993](../1993/82-human-rights-act-1993.md#DLM304211), the [Limitation Act 1950](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md), and the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+- (a) the provisions of this Act as in force immediately before 1 July 2013; and
+- (b) this subsection and [subpart 4](#DLM5359865) of Part 2 as inserted or substituted, but nothing else in this Act after it is amended, on 1 July 2013 by the [Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013](../2013/36-prisoners-and-victims-claims-continuation-and-reform-amendment-act-2013.md#DLM4913002).
+
+<details><summary>Amendment history</summary>
+
+- Section 3(2A): inserted, on 1 July 2013, by [section 5(1)](../2013/36-prisoners-and-victims-claims-continuation-and-reform-amendment-act-2013.md#DLM4913020) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
+- Section 3(4): replaced, on 1 July 2013, by [section 5(2)](../2013/36-prisoners-and-victims-claims-continuation-and-reform-amendment-act-2013.md#DLM4913020) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
+
+</details>
 
 <a id="DLM350828"></a>
 
@@ -146,7 +157,11 @@ In this Act, unless the context otherwise requires,—
   - (ii) under [section 80N](../2002/9-sentencing-act-2002.md#DLM136414) or [93](../2002/9-sentencing-act-2002.md#DLM136469) of the Sentencing Act 2002; or
   - (iii) of a similar kind under earlier corresponding enactments:
 - (f) a person who is arrested and detained under the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062) pending release or trial:
-- (g) a service detainee or a service prisoner
+- (g) a service detainee or a service prisoner:
+- (h) a person who is detained unlawfully—
+  - (i) immediately after, or because of recall or other return to custody after, ceasing to be a person to whom any of paragraphs (a) to (g) applied; and
+  - (ii) in the same manner as if he or she were a person to whom any of paragraphs (a) to (g) applies; and
+  - (iii) by or on behalf of the Crown (as defined in [section 6(2)](#DLM351403))
 
 **prison** has the same meaning as in [section 3(1)](../2004/50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004
 
@@ -210,6 +225,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **Court Martial**: inserted, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
 - Section 4 **home detention**: repealed, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 4 **person under control or supervision**: substituted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 4 **person under control or supervision** paragraph (h): inserted, on 1 July 2013, by [section 6](../2013/36-prisoners-and-victims-claims-continuation-and-reform-amendment-act-2013.md#DLM4913022) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
 - Section 4 **service detainee** paragraph (a): substituted, on 1 July 2009, by [section 81](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034362) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 4 **service prisoner** paragraph (a): amended, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
 
@@ -245,7 +261,7 @@ In this Act, unless the context otherwise requires,—
 
 - (a) an act or omission by or on behalf of the Crown (the **defendant**)—
   - (i) before or after the commencement of this Act; and
-  - (ii) affecting the person as a person under control or supervision; and
+  - (ii) affecting the person as (including, without limitation, by making the person) a person under control or supervision; and
 - (b) a breach of, or interference with, a specified right (the **right concerned**) or, if [subpart 2](#DLM351434) of Part 2 applies, the law relating to liabilities in tort.
 
 (2) In this section,—
@@ -260,6 +276,12 @@ In this Act, unless the context otherwise requires,—
 
 - (a) [section 3(1)](../2004/50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004; or
 - (b) section 2(1) of the Penal Institutions Act 1954.
+
+<details><summary>Amendment history</summary>
+
+- Section 6(1)(a)(ii): amended (with effect on 4 June 2005), on 1 July 2013, by [section 7](../2013/36-prisoners-and-victims-claims-continuation-and-reform-amendment-act-2013.md#DLM4913024) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
+
+</details>
 
 <a id="DLM351412"></a>
 
@@ -354,15 +376,22 @@ To help to achieve its purpose, when compensation is sought from a court or trib
 
 #### 12 Application
 
-(1) This subpart applies only to proceedings in or before a court or tribunal in which 1 or more specified claims are made and that—
+(1) This subpart applies only to proceedings—
 
-- (a) have been commenced, and not determined at first instance by the court or Tribunal, before the commencement of this Act; or
-- (b) are commenced after the commencement of this Act.
+- (a) in or before a court or tribunal; and
+- (b) in which 1 or more specified claims are made; and
+- (c) commenced on or after 1 July 2013.
 
 (2) If, under this section, this subpart applies to proceedings, this subpart applies to them both—
 
 - (a) at first instance; and
 - (b) on any appeal or rehearing.
+
+<details><summary>Amendment history</summary>
+
+- Section 12(1): replaced, on 1 July 2013, by [section 8](../2013/36-prisoners-and-victims-claims-continuation-and-reform-amendment-act-2013.md#DLM4913026) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
+
+</details>
 
 <a id="DLM351427"></a>
 
@@ -407,17 +436,13 @@ Nothing in this subpart prevents a person under control or supervision from comp
 
 #### 16 Expiry of subpart
 
-This subpart expires with the close of 30 June 2013.
-
-2013-07-01
-
-[Subpart 1 of Part 2](#DLM351424)
-
 <details><summary>Amendment history</summary>
 
-- Section 16: amended, on 30 June 2012, by [section 5](../2012/49-prisoners-and-victims-claims-2012-expiry-and-application-dates-amendment-act.md#DLM4383014) of the Prisoners' and Victims' Claims (2012 Expiry and Application Dates) Amendment Act 2012 (2012 No 49).
+- Section 16: repealed, on 1 July 2013, by [section 9](../2013/36-prisoners-and-victims-claims-continuation-and-reform-amendment-act-2013.md#DLM4913028) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM351434"></a>
 
@@ -432,11 +457,11 @@ This subpart expires with the close of 30 June 2013.
 (1) A person must pay to the Secretary, immediately, all money that, after the commencement of this Act, the person becomes liable to pay as compensation and—
 
 - (a) in satisfaction of a court's or tribunal's final judgment—
-  - (i) on a specified claim made before 1 July 2013; and
-  - (ii) given after the commencement, on 4 June 2005, of this Act, and either before, on, or after 1 July 2013; or
+  - (i) on a specified claim; and
+  - (ii) given after the commencement, on 4 June 2005, of this Act; or
 - (b) as, or as part of, an out-of-court final settlement—
-  - (i) of a specified claim made before 1 July 2013; and
-  - (ii) concluded after the commencement, on 4 June 2005, of this Act, and either before, on, or after 1 July 2013.
+  - (i) of a specified claim; and
+  - (ii) concluded after the commencement, on 4 June 2005, of this Act.
 
 (2) For the purposes of subsection (1)(a), a judgment of a court or tribunal (whether at first instance or on appeal) is final—
 
@@ -461,11 +486,11 @@ This subpart expires with the close of 30 June 2013.
 <details><summary>Amendment history</summary>
 
 - Section 17(1)(a): substituted, on 1 July 2010, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/44-prisoners-and-victims-claims-expiry-and-application-dates-amendment-act-2010.md) of the Prisoners' and Victims' Claims (Expiry and Application Dates) Amendment Act 2010 (2010 No 44).
-- Section 17(1)(a)(i): amended, on 30 June 2012, by [section 8](../2012/49-prisoners-and-victims-claims-2012-expiry-and-application-dates-amendment-act.md#DLM4383018) of the Prisoners' and Victims' Claims (2012 Expiry and Application Dates) Amendment Act 2012 (2012 No 49).
-- Section 17(1)(a)(ii): amended, on 30 June 2012, by [section 8](../2012/49-prisoners-and-victims-claims-2012-expiry-and-application-dates-amendment-act.md#DLM4383018) of the Prisoners' and Victims' Claims (2012 Expiry and Application Dates) Amendment Act 2012 (2012 No 49).
+- Section 17(1)(a)(i): amended, on 1 July 2013, by [section 10(1)](../2013/36-prisoners-and-victims-claims-continuation-and-reform-amendment-act-2013.md#DLM4913030) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
+- Section 17(1)(a)(ii): amended, on 1 July 2013, by [section 10(2)](../2013/36-prisoners-and-victims-claims-continuation-and-reform-amendment-act-2013.md#DLM4913030) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
 - Section 17(1)(b): substituted, on 1 July 2010, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/44-prisoners-and-victims-claims-expiry-and-application-dates-amendment-act-2010.md) of the Prisoners' and Victims' Claims (Expiry and Application Dates) Amendment Act 2010 (2010 No 44).
-- Section 17(1)(b)(i): amended, on 30 June 2012, by [section 8](../2012/49-prisoners-and-victims-claims-2012-expiry-and-application-dates-amendment-act.md#DLM4383018) of the Prisoners' and Victims' Claims (2012 Expiry and Application Dates) Amendment Act 2012 (2012 No 49).
-- Section 17(1)(b)(ii): amended, on 30 June 2012, by [section 8](../2012/49-prisoners-and-victims-claims-2012-expiry-and-application-dates-amendment-act.md#DLM4383018) of the Prisoners' and Victims' Claims (2012 Expiry and Application Dates) Amendment Act 2012 (2012 No 49).
+- Section 17(1)(b)(i): amended, on 1 July 2013, by [section 10(3)](../2013/36-prisoners-and-victims-claims-continuation-and-reform-amendment-act-2013.md#DLM4913030) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
+- Section 17(1)(b)(ii): amended, on 1 July 2013, by [section 10(4)](../2013/36-prisoners-and-victims-claims-continuation-and-reform-amendment-act-2013.md#DLM4913030) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
 - Section 17(5): amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 
 </details>
@@ -811,11 +836,11 @@ The Tribunal cannot determine a victim’s claim filed under [section 28](#DLM35
 
 (2) Those court documents or records include—
 
-- (a) criminal records kept under [section 71](../1957/87-summary-proceedings-act-1957.md#DLM311813) of the Summary Proceedings Act 1957, including—
+- (a) criminal records kept under [section 184](../2011/81-criminal-procedure-act-2011.md#DLM3360317) of the Criminal Procedure Act 2011, including—
   - (i) a reserved decision entered in those records; and
   - (ii) a minute or memorandum of criminal proceedings in a District Court appointed for the exercise of criminal jurisdiction; and
 - (b) documents referred to in the [Criminal Proceedings (Search of Court Records) Rules 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/58-criminal-proceedings-search-of-court-records-rules-1974.md), including—
-  - (i) the register of persons committed for trial and sentence, the register commonly known as the Return of Prisoners Tried and Sentenced, and the indexes to those registers; and
+  - (i) the register of persons to be tried or sentenced, the register commonly known as the Return of Prisoners Tried and Sentenced, and the indexes to those registers; and
   - (ii) a file, or part of a file, or document relating to a criminal proceeding; and
 - (c) records of Court Martial proceedings delivered to, and kept in accordance with the directions of, the Judge Advocate General, under [section 75](../2007/101-court-martial-act-2007.md#DLM1002030) of the Court Martial Act 2007; and
 - (d) any documents or records (for example, a charge report) created in connection with, and retained after, the summary trial or disposal of a charge by a disciplinary officer under the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062).
@@ -823,6 +848,8 @@ The Tribunal cannot determine a victim’s claim filed under [section 28](#DLM35
 <details><summary>Amendment history</summary>
 
 - Section 35(1)(a): substituted, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
+- Section 35(2)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 35(2)(b)(i): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 35(2)(c): amended, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
 - Section 35(2)(d): substituted, on 1 July 2009, by [section 81](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034362) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 
@@ -911,7 +938,13 @@ The Tribunal cannot determine a victim’s claim filed under [section 28](#DLM35
 - (a) the making available of information or documents sought by, or sought by questions asked under, a notice under subsection (1); or
 - (b) the manner in which information or documents of that kind may be made available.
 
-(5) Every person commits an offence against this section, and is liable on summary conviction to a fine not exceeding $1,000, who, without reasonable excuse, fails to comply with a notice under subsection (1), or fails to answer a question asked under the notice.
+(5) Every person commits an offence against this section, and is liable on conviction to a fine not exceeding $1,000, who, without reasonable excuse, fails to comply with a notice under subsection (1), or fails to answer a question asked under the notice.
+
+<details><summary>Amendment history</summary>
+
+- Section 39(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM351471"></a>
 
@@ -973,12 +1006,18 @@ For the purposes of dealing with the matters before it, a Tribunal has the power
 
 (1) Every person commits an offence who breaches an order or direction made or given under [section 41(1)(a) or (b) or (c) or (d)](#DLM351472) or evades or attempts to evade the order or direction.
 
-(2) Every person who commits an offence against subsection (1) is liable on summary conviction,—
+(2) Every person who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $1,000:
 - (b) in the case of a body corporate, to a fine not exceeding $5,000.
 
 1997 No 92 [s 41](../1997/92-harassment-act-1997.md#DLM417792)
+
+<details><summary>Amendment history</summary>
+
+- Section 43(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM351475"></a>
 
@@ -1252,35 +1291,43 @@ The Ministry of Justice must provide any secretarial, recording, and clerical se
 
 <a id="DLM351702"></a>
 
-#### 63 Application
+#### 63 Limitation periods to which section 64 applies
 
-(1) This subpart applies to every applicable limitation period for an action that is based on a claim—
+(1) [Section 64](#DLM351703) applies to every applicable limitation period for an action that is based on a claim—
 
 - (a) made by or on behalf of a victim; and
 - (b) made against an offender; and
-- (c) based on acts done or omitted to be done (whether before or after the commencement of this Act) by the offender in committing the offence.
+- (c) based on acts done or omitted to be done (whether before or after the commencement, on 4 June 2005, of this Act) by the offender in committing the offence.
 
-(2) This subpart applies whether or not the action was—
+(2) [Section 64](#DLM351703) applies whether or not the action was—
 
-- (a) commenced before the commencement of this Act; or
-- (b) one in respect of which a limitation defence (under the [Limitation Act 2010](../2010/110-limitation-act-2010.md#DLM2033100) or any other law of New Zealand) could, before the commencement of this Act, have been pleaded successfully.
+- (a) commenced before the commencement, on 4 June 2005, of this Act; or
+- (b) one in respect of which a limitation defence (under the [Limitation Act 2010](../2010/110-limitation-act-2010.md#DLM2033100) or any other law of New Zealand) could, before the commencement, on 4 June 2005, of this Act, have been pleaded successfully.
 
-(3) However, nothing in this subpart affects—
+(3) However, nothing in [section 64](#DLM351703) affects—
 
-- (a) an action or arbitration determined before the commencement of this Act; or
+- (a) an action or arbitration determined before the commencement, on 4 June 2005, of this Act; or
 - (b) the title to any property which is the subject of an action or arbitration of that kind.
 
 <details><summary>Amendment history</summary>
 
+- Section 63 heading: replaced, on 1 July 2013, by [section 11(1)](../2013/36-prisoners-and-victims-claims-continuation-and-reform-amendment-act-2013.md#DLM4913032) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
+- Section 63(1): amended, on 1 July 2013, by [section 11(2)](../2013/36-prisoners-and-victims-claims-continuation-and-reform-amendment-act-2013.md#DLM4913032) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
+- Section 63(1)(c): amended, on 1 July 2013, by [section 11(3)](../2013/36-prisoners-and-victims-claims-continuation-and-reform-amendment-act-2013.md#DLM4913032) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
+- Section 63(2): amended, on 1 July 2013, by [section 11(4)](../2013/36-prisoners-and-victims-claims-continuation-and-reform-amendment-act-2013.md#DLM4913032) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
+- Section 63(2)(a): amended, on 1 July 2013, by [section 11(5)](../2013/36-prisoners-and-victims-claims-continuation-and-reform-amendment-act-2013.md#DLM4913032) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
+- Section 63(2)(b): amended, on 1 July 2013, by [section 11(6)](../2013/36-prisoners-and-victims-claims-continuation-and-reform-amendment-act-2013.md#DLM4913032) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
 - Section 63(2)(b): amended, on 1 January 2011, by [section 58](../2010/110-limitation-act-2010.md#DLM2033287) of the Limitation Act 2010 (2010 No 110).
+- Section 63(3): amended, on 1 July 2013, by [section 11(7)](../2013/36-prisoners-and-victims-claims-continuation-and-reform-amendment-act-2013.md#DLM4913032) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
+- Section 63(3)(a): amended, on 1 July 2013, by [section 11(8)](../2013/36-prisoners-and-victims-claims-continuation-and-reform-amendment-act-2013.md#DLM4913032) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
 
 </details>
 
 <a id="DLM351703"></a>
 
-#### 64 Limitation periods suspended
+#### 64 Limitation periods suspended while offender serving sentence of imprisonment
 
-(1) The limitation periods to which this subpart applies cease to run while the offender is serving a sentence of imprisonment in a penal institution, prison, or service prison.
+(1) The limitation periods to which this section applies cease to run while the offender is serving a sentence of imprisonment in a penal institution, prison, or service prison.
 
 (2) In this section, **serving a sentence of imprisonment in a penal institution, prison, or service prison**—
 
@@ -1290,61 +1337,194 @@ The Ministry of Justice must provide any secretarial, recording, and clerical se
   - (iii) any later sentence that is directed to be served cumulatively on the sentence of imprisonment for the offence; and
 - (b) includes spending time in a penal institution or a prison following a related recall application (as defined in [section 59](../2002/10-parole-act-2002.md#DLM138879) of the Parole Act 2002), but only if a final recall order (as defined in [section 4(1)](../2002/10-parole-act-2002.md#DLM137641) of that Act) is made following the recall application.
 
+<details><summary>Amendment history</summary>
+
+- Section 64 heading: amended, on 1 July 2013, by [section 12(1)](../2013/36-prisoners-and-victims-claims-continuation-and-reform-amendment-act-2013.md#DLM4913033) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
+- Section 64(1): amended, on 1 July 2013, by [section 12(2)](../2013/36-prisoners-and-victims-claims-continuation-and-reform-amendment-act-2013.md#DLM4913033) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
+
+</details>
+
+<a id="DLM5359800"></a>
+
+#### 64A Limitation periods to which section 64B applies
+
+[Section 64B](#DLM5359801) applies to every applicable limitation period for an action based on a claim—
+
+- (a) made by or on behalf of a victim after the commencement, on 1 July 2013, of [section 64B](#DLM5359801); and
+- (b) made against an offender and against money received under [section 17](#DLM351436) that is compensation in respect of a specified claim of the offender made after 30 June 2013; and
+- (c) based on acts done or omitted to be done (whether before or after the commencement, on 1 July 2013, of [section 64B](#DLM5359801)) by the offender in committing the offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 64A: inserted, on 1 July 2013, by [section 13](../2013/36-prisoners-and-victims-claims-continuation-and-reform-amendment-act-2013.md#DLM4913034) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
+
+</details>
+
+<a id="DLM5359801"></a>
+
+#### 64B Limitation periods suspended until standard deadline for filing of victims' claims under this Act
+
+The limitation periods to which this section applies cease to run for the action against the offender and the money received under [section 17](#DLM351436) until the standard deadline (specified in [section 28(3)](#DLM351457)) for the filing of a victim's claim in the victims' claims process under [subpart 2](#DLM351434).
+
+<details><summary>Amendment history</summary>
+
+- Section 64B: inserted, on 1 July 2013, by [section 13](../2013/36-prisoners-and-victims-claims-continuation-and-reform-amendment-act-2013.md#DLM4913034) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
+
+</details>
+
+<a id="DLM5359865"></a>
+
+### Subpart 4 Specified claims made before 1 July 2013, related compensation, and related victims' claims
+
+<details><summary>Amendment history</summary>
+
+- Subpart 4: inserted, on 1 July 2013, by [section 15](../2013/36-prisoners-and-victims-claims-continuation-and-reform-amendment-act-2013.md#DLM4913041) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
+
+</details>
+
+<a id="DLM5359866"></a>
+
+#### 64C Pre-1 July 2013 Act generally continues to apply
+
+(1) After 30 June 2013, the following provisions apply or continue to apply to specified claims made before 1 July 2013, money to be paid as compensation in respect of claims of that kind, and victims' claims against money of that kind:
+
+- (a) the provisions of this Act as in force immediately before 1 July 2013; and
+- (b) [section 3(4)](#DLM350827) and this subpart as inserted or substituted, but nothing else in this Act after it is amended, on 1 July 2013 by the [Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013](../2013/36-prisoners-and-victims-claims-continuation-and-reform-amendment-act-2013.md#DLM4913002).
+
+(2) Despite subsection (1), the amendments made by [sections 6](../2013/36-prisoners-and-victims-claims-continuation-and-reform-amendment-act-2013.md#DLM4913022) and [7](../2013/36-prisoners-and-victims-claims-continuation-and-reform-amendment-act-2013.md#DLM4913024) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 have effect (subject to the saving in subsection (3)) as from this Act's commencement, on 4 June 2005.
+
+(3) The amendments made by [sections 6](../2013/36-prisoners-and-victims-claims-continuation-and-reform-amendment-act-2013.md#DLM4913022) and [7](../2013/36-prisoners-and-victims-claims-continuation-and-reform-amendment-act-2013.md#DLM4913024) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 do not apply to proceedings commenced before 3 December 2012 except insofar as those proceedings are on or after that date amended to challenge a matter—
+
+- (a) made clear by those amendments; and
+- (b) not challenged expressly in those proceedings before that date.
+
+<details><summary>Amendment history</summary>
+
+- Section 64C: inserted, on 1 July 2013, by [section 15](../2013/36-prisoners-and-victims-claims-continuation-and-reform-amendment-act-2013.md#DLM4913041) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
+
+</details>
+
 <a id="DLM351705"></a>
 
 ## Part 3 Amendments to other Acts
 
+<details><summary>Amendment history</summary>
+
+- Part 3: repealed, on 1 July 2013, by [section 16](../2013/36-prisoners-and-victims-claims-continuation-and-reform-amendment-act-2013.md#DLM4913045) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
+
+</details>
+
 ### Amendment to Human Rights Act 1993
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2013, by [section 16](../2013/36-prisoners-and-victims-claims-continuation-and-reform-amendment-act-2013.md#DLM4913045) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
+
+</details>
 
 <a id="DLM351707"></a>
 
 #### 65 Damages
 
-*Amendment(s) incorporated in the [Act(s)](../1993/82-human-rights-act-1993.md#DLM304948)*.
+<details><summary>Amendment history</summary>
+
+- Section 65: repealed, on 1 July 2013, by [section 16](../2013/36-prisoners-and-victims-claims-continuation-and-reform-amendment-act-2013.md#DLM4913045) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
+
+</details>
+
+*\[Repealed\]*
 
 ### Amendments to Legal Services Act 2000
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2013, by [section 16](../2013/36-prisoners-and-victims-claims-continuation-and-reform-amendment-act-2013.md#DLM4913045) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
+
+</details>
 
 <a id="DLM351709"></a>
 
 #### 66 Interpretation
 
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md)*.
+<details><summary>Amendment history</summary>
+
+- Section 66: repealed, on 1 July 2013, by [section 16](../2013/36-prisoners-and-victims-claims-continuation-and-reform-amendment-act-2013.md#DLM4913045) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM351712"></a>
 
 #### 67 Proceedings for which legal aid may be granted: civil matters
 
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md)*.
+<details><summary>Amendment history</summary>
+
+- Section 67: repealed, on 1 July 2013, by [section 16](../2013/36-prisoners-and-victims-claims-continuation-and-reform-amendment-act-2013.md#DLM4913045) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM351713"></a>
 
 #### 68 When legal aid may be granted: civil matters
 
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md)*.
+<details><summary>Amendment history</summary>
+
+- Section 68: repealed, on 1 July 2013, by [section 16](../2013/36-prisoners-and-victims-claims-continuation-and-reform-amendment-act-2013.md#DLM4913045) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM351714"></a>
 
 #### 69 Conditions on grant of legal aid
 
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md)*.
+<details><summary>Amendment history</summary>
+
+- Section 69: repealed, on 1 July 2013, by [section 16](../2013/36-prisoners-and-victims-claims-continuation-and-reform-amendment-act-2013.md#DLM4913045) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM351715"></a>
 
 #### 70 Maximum grant
 
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md)*.
+<details><summary>Amendment history</summary>
+
+- Section 70: repealed, on 1 July 2013, by [section 16](../2013/36-prisoners-and-victims-claims-continuation-and-reform-amendment-act-2013.md#DLM4913045) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM351716"></a>
 
 #### 71 Application for amendment to grant of legal aid
 
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md)*.
+<details><summary>Amendment history</summary>
+
+- Section 71: repealed, on 1 July 2013, by [section 16](../2013/36-prisoners-and-victims-claims-continuation-and-reform-amendment-act-2013.md#DLM4913045) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM351717"></a>
 
 #### 72 Regulations
 
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md)*.
+<details><summary>Amendment history</summary>
+
+- Section 72: repealed, on 1 July 2013, by [section 16](../2013/36-prisoners-and-victims-claims-continuation-and-reform-amendment-act-2013.md#DLM4913045) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
+
+</details>
+
+*\[Repealed\]*
 
 ### Amendment to Limitation Act 1950
 
@@ -1364,33 +1544,71 @@ The Ministry of Justice must provide any secretarial, recording, and clerical se
 
 </details>
 
+*\[Repealed\]*
+
 ### Amendments to Privacy Act 1993
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2013, by [section 16](../2013/36-prisoners-and-victims-claims-continuation-and-reform-amendment-act-2013.md#DLM4913045) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
+
+</details>
 
 <a id="DLM351721"></a>
 
 #### 74 Damages
 
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)*.
+<details><summary>Amendment history</summary>
+
+- Section 74: repealed, on 1 July 2013, by [section 16](../2013/36-prisoners-and-victims-claims-continuation-and-reform-amendment-act-2013.md#DLM4913045) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM351722"></a>
 
 #### 75 Schedule 5 amended
 
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)*.
+<details><summary>Amendment history</summary>
+
+- Section 75: repealed, on 1 July 2013, by [section 16](../2013/36-prisoners-and-victims-claims-continuation-and-reform-amendment-act-2013.md#DLM4913045) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
+
+</details>
+
+*\[Repealed\]*
 
 ### Amendments to Victims’ Rights Act 2002
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2013, by [section 16](../2013/36-prisoners-and-victims-claims-continuation-and-reform-amendment-act-2013.md#DLM4913045) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
+
+</details>
 
 <a id="DLM351724"></a>
 
 #### 76 Police to give information about right to ask for notice and appointment of representative
 
-*Amendment(s) incorporated in the [Act(s)](../2002/39-victims-rights-act-2002.md#DLM157899)*.
+<details><summary>Amendment history</summary>
+
+- Section 76: repealed, on 1 July 2013, by [section 16](../2013/36-prisoners-and-victims-claims-continuation-and-reform-amendment-act-2013.md#DLM4913045) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM351725"></a>
 
 #### 77 New section 33A inserted
 
-*Amendment(s) incorporated in the [Act(s)](../2002/39-victims-rights-act-2002.md#DLM157812)*.
+<details><summary>Amendment history</summary>
+
+- Section 77: repealed, on 1 July 2013, by [section 16](../2013/36-prisoners-and-victims-claims-continuation-and-reform-amendment-act-2013.md#DLM4913045) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
+
+</details>
+
+*\[Repealed\]*
 
 **Prisoners’ and Victims’ Claims Amendment Act 2007**
 
@@ -1416,52 +1634,25 @@ This Act is deemed to have come into force on 30 June 2007.
 
 Despite [section 16](#DLM351432) of the principal Act (as in force immediately before the commencement of this Act), [subpart 1](#DLM351424) of Part 2 of the principal Act is deemed to have continued in force after 30 June 2007.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Prisoners’ and Victims’ Claims Act 2005. The reprint incorporates all the amendments to the Act as at 30 June 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Prisoners' and Victims' Claims Act 2005 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+[Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013](../2013/36-prisoners-and-victims-claims-continuation-and-reform-amendment-act-2013.md#DLM4913002) (2013 No 36)
 
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
-
-[Prisoners' and Victims' Claims (2012 Expiry and Application Dates) Amendment Act 2012](../2012/49-prisoners-and-victims-claims-2012-expiry-and-application-dates-amendment-act.md#DLM4383001) (2012 No 49)
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Student Loan Scheme Act 2011 (2011 No 62): [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446)
 
