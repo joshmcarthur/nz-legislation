@@ -9,9 +9,9 @@ assent: "1996-05-02"
 
 # Dog Control Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/13-dog-control-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/13-dog-control-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/13-dog-control-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/13/en/2012-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/13-dog-control-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/13-dog-control-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/13-dog-control-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/13/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 December 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 2 May 1996
 
@@ -540,12 +540,13 @@ All money received and retained by a territorial authority under this Act shall 
 
 #### 18 Wilful obstruction of dog control officer or dog ranger
 
-Every person commits an offence and is liable on summary conviction to a fine not exceeding $3,000 who wilfully obstructs or hinders any dog control officer or dog ranger in the exercise of his or her powers.
+Every person commits an offence and is liable on conviction to a fine not exceeding $3,000 who wilfully obstructs or hinders any dog control officer or dog ranger in the exercise of his or her powers.
 
 1982 No 42 s 18(b)
 
 <details><summary>Amendment history</summary>
 
+- Section 18: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 18: amended, on 1 December 2003, by [section 8](../2003/119-dog-control-amendment-act-2003.md#DLM229342) of the Dog Control Amendment Act 2003 (2003 No 119).
 
 </details>
@@ -561,7 +562,7 @@ Every person commits an offence and is liable on summary conviction to a fine no
 
 (1A) If a person referred to in subsection (1)(a) or (b) claims not to be the owner of the dog, the person must state the name, address, and place of work of the owner of the dog (if known).
 
-(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $3,000 who, without reasonable excuse, fails or refuses to comply with a lawful request under subsection (1), or wilfully provides false information in response to a request to provide the information.
+(2) Every person commits an offence and is liable on conviction to a fine not exceeding $3,000 who, without reasonable excuse, fails or refuses to comply with a lawful request under subsection (1), or wilfully provides false information in response to a request to provide the information.
 
 (3) Any constable, dog control officer, or dog ranger who—
 
@@ -580,6 +581,7 @@ may seize and impound the dog and, in the case of a constable, may arrest that p
 - Section 19(1): substituted, on 1 December 2003, by [section 9(2)](../2003/119-dog-control-amendment-act-2003.md#DLM229343) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 19(1A): inserted, on 1 December 2003, by [section 9(2)](../2003/119-dog-control-amendment-act-2003.md#DLM229343) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 19(2): substituted, on 1 December 2003, by [section 9(2)](../2003/119-dog-control-amendment-act-2003.md#DLM229343) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 19(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -589,11 +591,12 @@ may seize and impound the dog and, in the case of a constable, may arrest that p
 
 (1) A constable, dog control officer, or dog ranger may, for the purposes of this Act, request the owner of a dog to state the name, gender, and a description of the dog.
 
-(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $3,000 who, without reasonable excuse, fails to comply with a lawful request under subsection (1), or wilfully provides false information in response to a request to provide the information.
+(2) Every person commits an offence and is liable on conviction to a fine not exceeding $3,000 who, without reasonable excuse, fails to comply with a lawful request under subsection (1), or wilfully provides false information in response to a request to provide the information.
 
 <details><summary>Amendment history</summary>
 
 - Section 19A: inserted, on 1 December 2003, by [section 10](../2003/119-dog-control-amendment-act-2003.md#DLM229344) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 19A(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -627,7 +630,7 @@ may seize and impound the dog and, in the case of a constable, may arrest that p
 
 (4) Bylaws authorised by this section shall be made in accordance with the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) and shall be deemed to have been made under that Act.
 
-(5) A person who commits a breach of any bylaw authorised by this section commits an offence and is liable on summary conviction to the penalty prescribed by [section 242(4)](../2002/84-local-government-act-2002.md#DLM174049) of the Local Government Act 2002.
+(5) A person who commits a breach of any bylaw authorised by this section commits an offence and is liable on conviction to the penalty prescribed by [section 242(4)](../2002/84-local-government-act-2002.md#DLM174049) of the Local Government Act 2002.
 
 (5A) An injunction preventing a person from committing a breach of any bylaw authorised by this section may be granted in accordance with [section 162](../2002/84-local-government-act-2002.md#DLM173422) of the Local Government Act 2002, which section applies accordingly with all necessary modifications.
 
@@ -640,6 +643,7 @@ may seize and impound the dog and, in the case of a constable, may arrest that p
 - Section 20(1): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 20(4): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 20(5): substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 20(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 20(5A): inserted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
 </details>
@@ -656,7 +660,7 @@ may seize and impound the dog and, in the case of a constable, may arrest that p
 
 (3) For the purposes of subsection (2), a person shall be deemed to have committed an infringement offence if—
 
-- (a) that person has been ordered to pay a fine and costs under [section 78A(1)](../1957/87-summary-proceedings-act-1957.md#DLM311856) of the Summary Proceedings Act 1957, or is deemed to have been so ordered under [section 21(5)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of that Act, in respect of that offence; or
+- (a) that person has been ordered to pay a fine and costs under [section 375](../2011/81-criminal-procedure-act-2011.md#DLM3360592) of the Criminal Procedure Act 2011, or is deemed to have been so ordered under [section 21(5)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957; or
 - (b) the infringement fee specified on an infringement notice in respect of that offence and issued to that person under [section 66](#DLM375433) has been paid.
 
 (4) Where any person is classified as a probationary owner under subsection (1), the territorial authority shall as soon as practicable give written notice in the prescribed form to that person of that decision.
@@ -667,6 +671,7 @@ may seize and impound the dog and, in the case of a constable, may arrest that p
 
 - Section 21(1): amended, on 1 January 2000, by [section 194](../1999/142-animal-welfare-act-1999.md#DLM51965) of the Animal Welfare Act 1999 (1999 No 142).
 - Section 21(2): amended, on 1 December 2003, by [section 11](../2003/119-dog-control-amendment-act-2003.md#DLM229346) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 21(3)(a): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 21(5): added, on 7 July 2004, by [section 4](../2004/61-dog-control-amendment-act-2004.md#DLM303121) of the Dog Control Amendment Act 2004 (2004 No 61).
 
 </details>
@@ -726,13 +731,14 @@ may seize and impound the dog and, in the case of a constable, may arrest that p
 
 (1) If a person is classified as a probationary owner under [section 21](#DLM374839), the territorial authority may require the person to undertake, at his or her own expense, a dog owner education programme or a dog obedience course (or both) approved by the territorial authority.
 
-(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $3,000 who, without reasonable excuse, fails to comply with a requirement under subsection (1).
+(2) Every person commits an offence and is liable on conviction to a fine not exceeding $3,000 who, without reasonable excuse, fails to comply with a requirement under subsection (1).
 
 <details><summary>Amendment history</summary>
 
 - Section 23A: inserted, on 1 December 2003, by [section 13](../2003/119-dog-control-amendment-act-2003.md#DLM229349) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 23A(1): amended, on 7 July 2004, by [section 5(1)](../2004/61-dog-control-amendment-act-2004.md#DLM303122) of the Dog Control Amendment Act 2004 (2004 No 61).
 - Section 23A(2): added, on 7 July 2004, by [section 5(2)](../2004/61-dog-control-amendment-act-2004.md#DLM303122) of the Dog Control Amendment Act 2004 (2004 No 61).
+- Section 23A(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -751,7 +757,7 @@ may seize and impound the dog and, in the case of a constable, may arrest that p
 - (a) it shall not be an offence against [section 42(1)](#DLM375173) for that person to keep that unregistered dog until the expiration of any period allowed by this section for the disposal by that person of that unregistered dog; and
 - (b) nothing in [section 42(2)](#DLM375173) authorises the seizure and impounding of that unregistered dog at any time while that dog is still being kept by that person and any period allowed by this section for the disposal by that person of that unregistered dog has not expired.
 
-(5) Every person commits an offence and is liable on summary conviction to a fine not exceeding $3,000 who—
+(5) Every person commits an offence and is liable on conviction to a fine not exceeding $3,000 who—
 
 - (a) fails to comply with subsection (1); or
 - (b) fails, in disposing of a dog under subsection (1), to comply with subsection (2); or
@@ -761,6 +767,7 @@ may seize and impound the dog and, in the case of a constable, may arrest that p
 <details><summary>Amendment history</summary>
 
 - Section 24(5): added, on 7 July 2004, by [section 6](../2004/61-dog-control-amendment-act-2004.md#DLM303123) of the Dog Control Amendment Act 2004 (2004 No 61).
+- Section 24(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -783,7 +790,7 @@ may seize and impound the dog and, in the case of a constable, may arrest that p
 
 (2) For the purposes of subsection (1)(a), a person must be treated as having committed an infringement offence if—
 
-- (a) the person has been ordered to pay a fine and costs under [section 78A(1)](../1957/87-summary-proceedings-act-1957.md#DLM311856) of the Summary Proceedings Act 1957, or is deemed to have been ordered to do so under [section 21(5)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of that Act, in respect of the offence; or
+- (a) that person has been ordered to pay a fine and costs under [section 375](../2011/81-criminal-procedure-act-2011.md#DLM3360592) of the Criminal Procedure Act 2011, or is deemed to have been so ordered under [section 21(5)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957; or
 - (b) the infringement fee specified on the infringement notice in respect of the offence issued to the person under [section 66](#DLM375433) has been paid.
 
 (3) A disqualification under subsection (1) continues in force for a period specified by the territorial authority not exceeding 5 years from the date of the third infringement offence or offences (as the case may be) in respect of which the person is disqualified.
@@ -795,6 +802,7 @@ may seize and impound the dog and, in the case of a constable, may arrest that p
 - Section 25: substituted, on 1 December 2003, by [section 14](../2003/119-dog-control-amendment-act-2003.md#DLM229351) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 25(1): amended, on 7 July 2004, by [section 7(1)](../2004/61-dog-control-amendment-act-2004.md#DLM303124) of the Dog Control Amendment Act 2004 (2004 No 61).
 - Section 25(1A): inserted, on 7 July 2004, by [section 7(2)](../2004/61-dog-control-amendment-act-2004.md#DLM303124) of the Dog Control Amendment Act 2004 (2004 No 61).
+- Section 25(2)(a): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -847,7 +855,7 @@ may seize and impound the dog and, in the case of a constable, may arrest that p
 
 (4) Where any person has, within 14 days after the date on which the notice under [section 26(4)](#DLM374858) is given to that person in respect of an objection to which subsection (3) of this section refers, lodged an appeal under [section 27](#DLM374859), subsection (1) of this section shall apply in relation to that person as if the reference in that subsection to the date on which the notice under [section 25(4)](#DLM374853) was given to that person were a reference to the date of the decision of a District Court on that appeal.
 
-(5) Every person commits an offence and is liable on summary conviction to a fine not exceeding $3,000 who—
+(5) Every person commits an offence and is liable on conviction to a fine not exceeding $3,000 who—
 
 - (a) fails to comply with subsection (1); or
 - (b) fails, in disposing of a dog under subsection (1), to comply with subsection (2); or
@@ -864,6 +872,7 @@ may seize and impound the dog and, in the case of a constable, may arrest that p
 - Section 28(2): amended, on 1 December 2003, by [section 15(2)](../2003/119-dog-control-amendment-act-2003.md#DLM229353) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 28(3): amended, on 1 December 2003, by [section 15(3)](../2003/119-dog-control-amendment-act-2003.md#DLM229353) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 28(4): amended, on 1 December 2003, by [section 15(4)](../2003/119-dog-control-amendment-act-2003.md#DLM229353) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 28(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 28(5): amended, on 1 December 2003, by [section 15(5)](../2003/119-dog-control-amendment-act-2003.md#DLM229353) of the Dog Control Amendment Act 2003 (2003 No 119).
 
 </details>
@@ -880,8 +889,8 @@ Every classification as a probationary owner and every disqualification under th
 
 (1) For the purposes of this section and of [sections 21](#DLM374839) to [29](#DLM374866), and only for those purposes, every territorial authority shall—
 
-- (a) maintain a record of every order made under [section 78A(1)](../1957/87-summary-proceedings-act-1957.md#DLM311856) of the Summary Proceedings Act 1957, and of every order deemed to have been made under [section 21(5)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of that Act, in respect of an infringement offence committed within the previous 30 months in respect of which—
-  - (i) an information was laid by the territorial authority pursuant to [section 65(2)(a)](#DLM375431); or
+- (a) maintain a record of every order made under [section 375](../2011/81-criminal-procedure-act-2011.md#DLM3360592) of the Criminal Procedure Act 2011, and of every order deemed to have been made under [section 21(5)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, in respect of an infringement offence committed within the previous 30 months in respect of which—
+  - (i) a charging document was filed in the name of the territorial authority pursuant to [section 65(2)(a)](#DLM375431); or
   - (ii) an infringement notice was issued by the territorial authority:
 - (b) maintain a record of every infringement notice issued by the territorial authority under this Act in respect of an offence committed within the previous 30 months (whether or not the infringement fee has been paid); and
 - (c) maintain a full record of,—
@@ -916,6 +925,8 @@ Every classification as a probationary owner and every disqualification under th
 
 <details><summary>Amendment history</summary>
 
+- Section 30(1)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 30(1)(a)(i): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 30(1)(b): amended, on 28 June 2006, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 30(1)(d)(i): amended, on 1 December 2003, by [section 16(1)](../2003/119-dog-control-amendment-act-2003.md#DLM229354) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 30(2): amended, on 7 July 2004, by [section 8(1)](../2004/61-dog-control-amendment-act-2004.md#DLM303125) of the Dog Control Amendment Act 2004 (2004 No 61).
@@ -966,7 +977,7 @@ Every classification as a probationary owner and every disqualification under th
   - (iii) before the arrival of the dog in New Zealand; and
 - (b) is to the effect that to the best of the veterinarian's knowledge and belief, the dog is not a dog listed in [Schedule 4](#DLM375498).
 
-(4) Every person who contravenes subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $3,000.
+(4) Every person who contravenes subsection (1) commits an offence and is liable on conviction to a fine not exceeding $3,000.
 
 (5) Subsection (1) does not apply in respect of—
 
@@ -989,6 +1000,7 @@ Every classification as a probationary owner and every disqualification under th
 <details><summary>Amendment history</summary>
 
 - Section 30A: inserted, on 1 December 2003, by [section 17](../2003/119-dog-control-amendment-act-2003.md#DLM229356) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 30A(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 30A(5)(a): substituted, on 28 June 2006, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
 
 </details>
@@ -1043,11 +1055,11 @@ and may uphold or rescind the classification.
 - (e) must, in respect of every registration year commencing after the date of receipt of the notice of classification, be liable for dog control fees for that dog at 150% of the level that would apply if the dog were not classified as a dangerous dog; and
 - (f) must not, without the written consent of the territorial authority in whose district the dog is to be kept, dispose of the dog to any other person.
 
-(2) Every person who fails to comply with subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $3,000.
+(2) Every person who fails to comply with subsection (1) commits an offence and is liable on conviction to a fine not exceeding $3,000.
 
 (3) If a court convicts a person of an offence against subsection (2), the court must also make an order for the destruction of the dog unless satisfied that the circumstances of the offence were exceptional and do not warrant destruction of the dog.
 
-(4) Every person who sells or otherwise transfers, or offers to sell or transfer, to any other person any dog known by that person to be classified as a dangerous dog without disclosing the fact of that classification to that other person commits an offence and is liable on summary conviction to a fine not exceeding $3,000.
+(4) Every person who sells or otherwise transfers, or offers to sell or transfer, to any other person any dog known by that person to be classified as a dangerous dog without disclosing the fact of that classification to that other person commits an offence and is liable on conviction to a fine not exceeding $3,000.
 
 (5) If a person fails to comply with subsection (1), a dog control officer or dog ranger may—
 
@@ -1062,6 +1074,8 @@ and may uphold or rescind the classification.
 - Section 32(1)(c): amended, on 28 June 2006, by [section 29(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 32(1)(d): amended, on 7 July 2004, by [section 9(1)](../2004/61-dog-control-amendment-act-2004.md#DLM303126) of the Dog Control Amendment Act 2004 (2004 No 61).
 - Section 32(1)(e): amended, on 7 July 2004, by [section 9(2)](../2004/61-dog-control-amendment-act-2004.md#DLM303126) of the Dog Control Amendment Act 2004 (2004 No 61).
+- Section 32(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 32(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1281,7 +1295,7 @@ No territorial authority shall give its consent under [section 32(1)(f)](#DLM374
 
 #### 33EC Offence to fail to comply with section 33E(1) or 33EB
 
-(1) Every person who fails to comply with [section 33E(1)](#DLM375112) or [33EB](#DLM375119) commits an offence and is liable on summary conviction to a fine not exceeding $3,000.
+(1) Every person who fails to comply with [section 33E(1)](#DLM375112) or [33EB](#DLM375119) commits an offence and is liable on conviction to a fine not exceeding $3,000.
 
 (2) If a person fails to comply with [section 33E(1)](#DLM375112) or [33EB](#DLM375119), a dog control officer or dog ranger may—
 
@@ -1293,6 +1307,7 @@ No territorial authority shall give its consent under [section 32(1)(f)](#DLM374
 <details><summary>Amendment history</summary>
 
 - Section 33EC: inserted, on 28 June 2006, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 33EC(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1335,11 +1350,12 @@ No territorial authority shall give its consent under [section 32(1)(f)](#DLM374
 
 (2) If the dog is in the possession of another person for a period not exceeding 72 hours, the owner must advise the person of the requirement to comply with [section 32(1)(b)](#DLM374889) or [section 33E(1)(a)](#DLM375112), as the case may be (which relate to the requirement to muzzle and leash the dog in public).
 
-(3) Every person who fails to comply with subsection (2) commits an offence and is liable on summary conviction to a fine not exceeding $500.
+(3) Every person who fails to comply with subsection (2) commits an offence and is liable on conviction to a fine not exceeding $500.
 
 <details><summary>Amendment history</summary>
 
 - Section 33F: inserted, on 1 December 2003, by [section 21](../2003/119-dog-control-amendment-act-2003.md#DLM229367) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 33F(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1422,7 +1438,7 @@ requests, for any lawful purpose, the name and address of the registered owner o
 
 (5) For the purposes of subsection (4), the purposes for which any person shall be entitled to be informed of the name and address of the registered owner of any specified dog shall be,—
 
-- (a) in relation to any information or complaint concerning an offence or alleged offence against the Animal Welfare Act 1999 or this Act or any regulations or bylaws made under this Act:
+- (a) in relation to any charge concerning an offence or alleged offence against the [Animal Welfare Act 1999](../1999/142-animal-welfare-act-1999.md#DLM49663) or this Act or any regulations or bylaws made under this Act:
 - (b) in relation to any request or claim for costs or compensation in respect of damage to property done or caused, or alleged to have been done or caused, by the dog:
 - (c) in order to return the dog to its owner under [section 52(4)](#DLM375194) or [section 59(2)](#DLM375417) or [section 60(2)](#DLM375418) where, in the opinion of the territorial authority, it is not desirable or not practicable for the dog to be delivered into the custody of a dog control officer or dog ranger:
 - (d) in order to advise the owner of the destruction of the dog under [section 59](#DLM375417) or [section 60](#DLM375418):
@@ -1439,6 +1455,7 @@ requests, for any lawful purpose, the name and address of the registered owner o
 - Section 35(2)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 35(2)(e): amended, on 1 January 2000, by [section 194](../1999/142-animal-welfare-act-1999.md#DLM51965) of the Animal Welfare Act 1999 (1999 No 142).
 - Section 35(2)(f): amended, on 28 June 2006, by [section 29(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 35(5)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 35(5)(a): amended, on 1 January 2000, pursuant to [section 198](../1999/142-animal-welfare-act-1999.md#DLM51970) of the Animal Welfare Act 1999 (1999 No 142).
 - Section 35(6): added, on 7 July 2004, by [section 14(2)](../2004/61-dog-control-amendment-act-2004.md#DLM303131) of the Dog Control Amendment Act 2004 (2004 No 61).
 
@@ -1594,7 +1611,7 @@ requests, for any lawful purpose, the name and address of the registered owner o
 - (a) as a requirement of this Act, the dog has been previously implanted with a functioning microchip transponder of the prescribed type and in the prescribed location; or
 - (b) in any other case, the territorial authority has verified that the dog has been implanted with a functioning microchip transponder of the prescribed type and in the prescribed location.
 
-(6) Every person commits an offence and is liable on summary conviction to a fine not exceeding $3,000 who fails to comply with subsection (2) or subsection (5).
+(6) Every person commits an offence and is liable on conviction to a fine not exceeding $3,000 who fails to comply with subsection (2) or subsection (5).
 
 (7) *\[Repealed\]*
 
@@ -1608,6 +1625,7 @@ requests, for any lawful purpose, the name and address of the registered owner o
 - Section 36A(4): amended (with effect on 1 July 2006), on 28 June 2006, by [section 18(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 36A(5): substituted (with effect on 1 July 2006), on 7 July 2004, by [section 17(2)](../2004/61-dog-control-amendment-act-2004.md#DLM303136) of the Dog Control Amendment Act 2004 (2004 No 61).
 - Section 36A(5A): inserted (with effect on 1 July 2006), on 7 July 2004, by [section 17(2)](../2004/61-dog-control-amendment-act-2004.md#DLM303136) of the Dog Control Amendment Act 2004 (2004 No 61).
+- Section 36A(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 36A(7): repealed (without coming into force), on 28 June 2006, by [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
 
 </details>
@@ -1696,12 +1714,13 @@ requests, for any lawful purpose, the name and address of the registered owner o
 
 #### 41 Penalty for false statement relating to application for registration
 
-Every person commits an offence and is liable on summary conviction to a fine not exceeding $3,000 who, in making an application for the registration of a dog, makes any written statement knowing that statement to be false.
+Every person commits an offence and is liable on conviction to a fine not exceeding $3,000 who, in making an application for the registration of a dog, makes any written statement knowing that statement to be false.
 
 1982 No 42 s 38
 
 <details><summary>Amendment history</summary>
 
+- Section 41: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 41: amended, on 1 December 2003, by [section 25](../2003/119-dog-control-amendment-act-2003.md#DLM229382) of the Dog Control Amendment Act 2003 (2003 No 119).
 
 </details>
@@ -1710,11 +1729,12 @@ Every person commits an offence and is liable on summary conviction to a fine no
 
 #### 41A Dead dogs
 
-Every person commits an offence and is liable on summary conviction to a fine not exceeding $3,000 who makes any written statement to a territorial authority to the effect that a dog is dead knowing that statement to be false.
+Every person commits an offence and is liable on conviction to a fine not exceeding $3,000 who makes any written statement to a territorial authority to the effect that a dog is dead knowing that statement to be false.
 
 <details><summary>Amendment history</summary>
 
 - Section 41A: inserted, on 28 June 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 41A: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1722,7 +1742,7 @@ Every person commits an offence and is liable on summary conviction to a fine no
 
 #### 42 Offence of failing to register dog
 
-(1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $3,000 who is the owner of a dog of a greater age than 3 months unless the dog is registered under this Act for the current registration year.
+(1) Every person commits an offence and is liable on conviction to a fine not exceeding $3,000 who is the owner of a dog of a greater age than 3 months unless the dog is registered under this Act for the current registration year.
 
 (2) If a territorial authority has reasonable grounds to believe that a person has failed to comply with subsection (1), a dog control officer or dog ranger may—
 
@@ -1747,6 +1767,7 @@ Every person commits an offence and is liable on summary conviction to a fine no
 <details><summary>Amendment history</summary>
 
 - Section 42: substituted, on 1 December 2003, by [section 26](../2003/119-dog-control-amendment-act-2003.md#DLM229383) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 42(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 42(1): amended, on 28 June 2006, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 42(3): substituted, on 7 July 2004, by [section 18](../2004/61-dog-control-amendment-act-2004.md#DLM303137) of the Dog Control Amendment Act 2004 (2004 No 61).
 - Section 42(4): added, on 7 July 2004, by [section 18](../2004/61-dog-control-amendment-act-2004.md#DLM303137) of the Dog Control Amendment Act 2004 (2004 No 61).
@@ -1791,12 +1812,13 @@ In any proceedings under this Act the proof that a dog was duly registered, or i
 
 (3) If the authority is satisfied that a current label or disc for any dog has been lost, stolen, damaged, or destroyed, it shall, on receipt of the appropriate fee, issue a replacement label or disc.
 
-(4) Every person commits an offence and is liable on summary conviction to a fine not exceeding $3,000 who procures or attempts to procure a replacement label or disc for any dog knowing that a current label or disc for that dog has not been lost or stolen.
+(4) Every person commits an offence and is liable on conviction to a fine not exceeding $3,000 who procures or attempts to procure a replacement label or disc for any dog knowing that a current label or disc for that dog has not been lost or stolen.
 
 1982 No 42 s 43
 
 <details><summary>Amendment history</summary>
 
+- Section 46(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 46(4): amended, on 1 December 2003, by [section 27](../2003/119-dog-control-amendment-act-2003.md#DLM229385) of the Dog Control Amendment Act 2003 (2003 No 119).
 
 </details>
@@ -1817,7 +1839,7 @@ Every registration made under this Act shall be in force throughout New Zealand.
 
 (2) Where the dog is registered, the territorial authority or territorial authorities concerned shall, without fee, record the changes in their registers and the territorial authority in whose district the dog is ordinarily to be kept shall, without fee, issue a new label or disc for the dog.
 
-(3) Every person commits an offence and is liable on summary conviction to a fine not exceeding $500 who fails to comply with the requirements of subsection (1).
+(3) Every person commits an offence and is liable on conviction to a fine not exceeding $500 who fails to comply with the requirements of subsection (1).
 
 (4) It shall be a defence to a charge of failing to comply with the requirements of subsection (1) if the defendant satisfies the court that the previous owner or the new owner, as the case may be, complied with the requirements of that subsection.
 
@@ -1826,6 +1848,7 @@ Every registration made under this Act shall be in force throughout New Zealand.
 <details><summary>Amendment history</summary>
 
 - Section 48 heading: amended, on 28 June 2006, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 48(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 48(3): amended, on 1 December 2003, by [section 28](../2003/119-dog-control-amendment-act-2003.md#DLM229386) of the Dog Control Amendment Act 2003 (2003 No 119).
 
 </details>
@@ -1840,12 +1863,13 @@ Every registration made under this Act shall be in force throughout New Zealand.
 
 (3) Where the dog is registered, the territorial authority or territorial authorities concerned shall, without fee, record the changes in its register or their registers, and the territorial authority in whose district the dog is ordinarily to be kept shall, without fee, issue a new label or disc for the dog.
 
-(4) Every person commits an offence and is liable on summary conviction to a fine not exceeding $500 who fails to comply with subsection (1) or subsection (2).
+(4) Every person commits an offence and is liable on conviction to a fine not exceeding $500 who fails to comply with subsection (1) or subsection (2).
 
 1982 No 42 s 46
 
 <details><summary>Amendment history</summary>
 
+- Section 49(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 49(4): amended, on 1 December 2003, by [section 29](../2003/119-dog-control-amendment-act-2003.md#DLM229387) of the Dog Control Amendment Act 2003 (2003 No 119).
 
 </details>
@@ -1869,7 +1893,7 @@ Every registration made under this Act shall be in force throughout New Zealand.
 
 #### 51 Offences relating to collars, labels, and discs
 
-(1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $3,000 who, with intent to deceive,—
+(1) Every person commits an offence and is liable on conviction to a fine not exceeding $3,000 who, with intent to deceive,—
 
 - (a) removes from a dog a collar bearing a label or disc issued under this Act; or
 - (b) removes any such label or disc attached to any collar worn by any dog; or
@@ -1882,6 +1906,7 @@ Every registration made under this Act shall be in force throughout New Zealand.
 
 <details><summary>Amendment history</summary>
 
+- Section 51(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 51(1): amended, on 1 December 2003, by [section 30](../2003/119-dog-control-amendment-act-2003.md#DLM229388) of the Dog Control Amendment Act 2003 (2003 No 119).
 
 </details>
@@ -1941,7 +1966,7 @@ a dog is likely to cause annoyance or distress to any person or animal or damage
 - (a) the dog is under the direct control of a person; or
 - (b) the dog is confined within the land or premises in such a manner that it cannot freely leave the land or premises.
 
-(3) Every person commits an offence and is liable on summary conviction to a fine not exceeding $3,000 who fails to comply with subsection (2).
+(3) Every person commits an offence and is liable on conviction to a fine not exceeding $3,000 who fails to comply with subsection (2).
 
 (4) If a person fails to comply with subsection (2), a dog control officer or dog ranger may—
 
@@ -1951,6 +1976,7 @@ a dog is likely to cause annoyance or distress to any person or animal or damage
 <details><summary>Amendment history</summary>
 
 - Section 52A: inserted, on 1 June 2004, by [section 32](../2003/119-dog-control-amendment-act-2003.md#DLM229390) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 52A(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1958,12 +1984,13 @@ a dog is likely to cause annoyance or distress to any person or animal or damage
 
 #### 53 Offence of failing to keep dog under control
 
-(1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $3,000 who, being the owner of a dog, fails to keep that dog under control.
+(1) Every person commits an offence and is liable on conviction to a fine not exceeding $3,000 who, being the owner of a dog, fails to keep that dog under control.
 
 (2) Notwithstanding [section 52(2)(b)](#DLM375194), an owner of a dog does not commit an offence against subsection (1) by reason only of the dog being found at large in a public place in contravention of any regulation or bylaw.
 
 <details><summary>Amendment history</summary>
 
+- Section 53(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 53(1): amended, on 1 December 2003, by [section 33](../2003/119-dog-control-amendment-act-2003.md#DLM229392) of the Dog Control Amendment Act 2003 (2003 No 119).
 
 </details>
@@ -1977,9 +2004,15 @@ a dog is likely to cause annoyance or distress to any person or animal or damage
 - (a) ensure that the dog receives proper care and attention and is supplied with proper and sufficient food, water, and shelter; and
 - (b) ensure that the dog receives adequate exercise.
 
-(2) Every person commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $5,000 who, being the owner of any dog, fails to comply with subsection (1).
+(2) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $5,000 who, being the owner of any dog, fails to comply with subsection (1).
 
 1982 No 42 s 53
+
+<details><summary>Amendment history</summary>
+
+- Section 54(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM375403"></a>
 
@@ -1990,7 +2023,7 @@ a dog is likely to cause annoyance or distress to any person or animal or damage
 - (a) the dog is with the owner; and
 - (b) the dog is not otherwise required to be controlled on a leash by or under this Act or any other enactment.
 
-(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $500 who, being the owner of a dog, fails to comply with subsection (1).
+(2) Every person commits an offence and is liable on conviction to a fine not exceeding $500 who, being the owner of a dog, fails to comply with subsection (1).
 
 (3) This section does not apply to the owner of a working dog in relation to the working dog.
 
@@ -1998,6 +2031,7 @@ a dog is likely to cause annoyance or distress to any person or animal or damage
 
 - Section 54A: inserted, on 1 December 2003, by [section 34](../2003/119-dog-control-amendment-act-2003.md#DLM229393) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 54A(1): substituted, on 7 July 2004, by [section 20(1)](../2004/61-dog-control-amendment-act-2004.md#DLM303139) of the Dog Control Amendment Act 2004 (2004 No 61).
+- Section 54A(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 54A(3): amended, on 7 July 2004, by [section 20(2)](../2004/61-dog-control-amendment-act-2004.md#DLM303139) of the Dog Control Amendment Act 2004 (2004 No 61).
 
 </details>
@@ -2021,12 +2055,18 @@ a dog is likely to cause annoyance or distress to any person or animal or damage
 
 (6) As from the lodging of an objection with the territorial authority, and pending the receipt of a further notice upon the determination of the objection, the notice setting out the requirements that are the subject of the objection shall be deemed to be suspended.
 
-(7) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,500 who, having been served with a notice under this section,—
+(7) Every person commits an offence and is liable on conviction to a fine not exceeding $1,500 who, having been served with a notice under this section,—
 
 - (a) fails or neglects to comply with that notice (not being a notice that as been suspended under subsection (6)) within 7 days of its receipt by that person:
 - (b) fails or neglects to comply with any notice as modified or confirmed by a territorial authority under subsection (3) within the time specified by the territorial authority.
 
 1982 No 42 s 54
+
+<details><summary>Amendment history</summary>
+
+- Section 55(7): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM375408"></a>
 
@@ -2071,7 +2111,7 @@ a dog is likely to cause annoyance or distress to any person or animal or damage
 - (a) the person is attacked by the dog; or
 - (b) the person witnesses the dog attacking any other person, or any stock, poultry, domestic animal, or protected wildlife.
 
-(2) The owner of a dog that makes an attack described in subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $3,000 in addition to any liability that he or she may incur for any damage caused by the attack.
+(2) The owner of a dog that makes an attack described in subsection (1) commits an offence and is liable on conviction to a fine not exceeding $3,000 in addition to any liability that he or she may incur for any damage caused by the attack.
 
 (3) If, in any proceedings under subsection (2), the court is satisfied that the dog has committed an attack described in subsection (1) and that the dog has not been destroyed, the court must make an order for the destruction of the dog unless it is satisfied that the circumstances of the offence were exceptional and do not warrant destruction of the dog.
 
@@ -2108,6 +2148,7 @@ a dog is likely to cause annoyance or distress to any person or animal or damage
 <details><summary>Amendment history</summary>
 
 - Section 57: substituted, on 1 December 2003, by [section 35](../2003/119-dog-control-amendment-act-2003.md#DLM229395) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 57(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 57(6)(b): amended, on 1 October 2012, by [section 233(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2136962) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 57(6A): inserted, on 1 October 2012, by [section 233(5)](../2012/24-search-and-surveillance-act-2012.md#DLM2136962) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 57(6B): inserted, on 1 October 2012, by [section 233(5)](../2012/24-search-and-surveillance-act-2012.md#DLM2136962) of the Search and Surveillance Act 2012 (2012 No 24).
@@ -2128,7 +2169,7 @@ a dog is likely to cause annoyance or distress to any person or animal or damage
 
 (2) If this section applies,—
 
-- (a) the owner of the dog commits an offence and is liable on summary conviction to a fine not exceeding $3,000 in addition to any liability that he or she may incur for any damage caused by the dog; and
+- (a) the owner of the dog commits an offence and is liable on conviction to a fine not exceeding $3,000 in addition to any liability that he or she may incur for any damage caused by the dog; and
 - (b) the court may make an order for the destruction of the dog.
 
 (3) A dog control officer or dog ranger who has reasonable grounds to believe that an offence has been committed under subsection (2)(a) may, at any time before a decision of the court under that subsection, seize or take custody of the dog and may enter any land or premises (except a dwellinghouse) to do so.
@@ -2136,6 +2177,7 @@ a dog is likely to cause annoyance or distress to any person or animal or damage
 <details><summary>Amendment history</summary>
 
 - Section 57A: inserted, on 1 December 2003, by [section 36](../2003/119-dog-control-amendment-act-2003.md#DLM229397) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 57A(2)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2186,9 +2228,15 @@ may forthwith either seize or destroy that dog.
 
 (1) Where complaint is made to a District Court by the owner of any stock or poultry, or the occupier of any land on which there is stock or poultry, that any dog has been seen at large among that stock or poultry, the court, if it is satisfied as to the grounds of the complaint, may order the owner to keep the dog under proper restraint or make an order for the destruction of the dog.
 
-(2) Every person who fails to comply with an order made under subsection (1) requiring that person to keep a dog under proper restraint commits an offence and is liable on summary conviction to a fine not exceeding $150 for every day during which the default has continued; and, in addition, the court may make an order for the destruction of the dog.
+(2) Every person who fails to comply with an order made under subsection (1) requiring that person to keep a dog under proper restraint commits an offence and is liable on conviction to a fine not exceeding $150 for every day during which the default has continued; and, in addition, the court may make an order for the destruction of the dog.
 
 1982 No 42 s 60
+
+<details><summary>Amendment history</summary>
+
+- Section 61(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM375420"></a>
 
@@ -2206,9 +2254,9 @@ may forthwith either seize or destroy that dog.
 
 (3) A person whose dog is in the possession of any other person for a period of less than 72 hours must advise that person of the requirement to comply with subsection (2).
 
-(4) Every person who contravenes subsection (2) commits an offence and is liable on summary conviction to a fine not exceeding $3,000, and the court may, on convicting the person, make an order for the destruction of the dog.
+(4) Every person who contravenes subsection (2) commits an offence and is liable on conviction to a fine not exceeding $3,000, and the court may, on convicting the person, make an order for the destruction of the dog.
 
-(5) Every person who contravenes subsection (3) commits an offence and is liable on summary conviction to a fine not exceeding $500.
+(5) Every person who contravenes subsection (3) commits an offence and is liable on conviction to a fine not exceeding $500.
 
 (6) This section does not apply in respect of a dog that—
 
@@ -2221,7 +2269,9 @@ may forthwith either seize or destroy that dog.
 
 - Section 62: substituted, on 1 December 2003, by [section 38](../2003/119-dog-control-amendment-act-2003.md#DLM230400) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 62(3): amended, on 7 July 2004, by [section 21(1)](../2004/61-dog-control-amendment-act-2004.md#DLM303140) of the Dog Control Amendment Act 2004 (2004 No 61).
+- Section 62(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 62(4): amended, on 7 July 2004, by [section 21(1)](../2004/61-dog-control-amendment-act-2004.md#DLM303140) of the Dog Control Amendment Act 2004 (2004 No 61).
+- Section 62(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 62(5): amended, on 7 July 2004, by [section 21(2)](../2004/61-dog-control-amendment-act-2004.md#DLM303140) of the Dog Control Amendment Act 2004 (2004 No 61).
 
 </details>
@@ -2263,7 +2313,7 @@ may forthwith either seize or destroy that dog.
 
 (5) Where any dog is destroyed by any dog control officer or dog ranger acting under the authority of this section, the reasonable costs of the collection, destruction, and disposal of the dog shall constitute a debt recoverable by the territorial authority from the owner of the dog.
 
-(6) A person who fails to comply with subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $3,000.
+(6) A person who fails to comply with subsection (1) commits an offence and is liable on conviction to a fine not exceeding $3,000.
 
 1982 No 42 s 62
 
@@ -2272,6 +2322,7 @@ may forthwith either seize or destroy that dog.
 - Section 64(1): substituted, on 1 December 2003, by [section 40(1)](../2003/119-dog-control-amendment-act-2003.md#DLM230403) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 64(1)(b): amended, on 28 June 2006, by [section 29(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 64(6): added, on 1 December 2003, by [section 40(2)](../2003/119-dog-control-amendment-act-2003.md#DLM230403) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 64(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2285,12 +2336,13 @@ may forthwith either seize or destroy that dog.
 
 (2) Where any person is alleged to have committed an infringement offence, that person may either—
 
-- (a) be proceeded against summarily for the offence; or
+- (a) be proceeded against by filing a charging document under [section 14](../2011/81-criminal-procedure-act-2011.md#DLM3360057) of the Criminal Procedure Act 2011; or
 - (b) be served with an infringement notice as provided in [section 66](#DLM375433).
 
 <details><summary>Amendment history</summary>
 
 - Section 65(1): amended, on 7 July 2004, by [section 22](../2004/61-dog-control-amendment-act-2004.md#DLM303141) of the Dog Control Amendment Act 2004 (2004 No 61).
+- Section 65(2)(a): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2306,7 +2358,7 @@ may forthwith either seize or destroy that dog.
 - (b) by sending it by post addressed to the person at the person's last known place of residence or business; or
 - (c) where the person is shown as the owner of a dog on a register, by sending it by post to the person at the address recorded on that register.
 
-(3) For the purposes of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), an infringement notice sent to a person by post pursuant to paragraph (b) or paragraph (c) of subsection (2) shall be deemed to have been served on the person when it was so posted.
+(3) An infringement notice sent to a person by post pursuant to paragraph (b) or paragraph (c) of subsection (2) shall be deemed to have been served on the person when it was so posted.
 
 (4) Every infringement notice shall be in the prescribed form, and shall contain the following particulars:
 
@@ -2328,6 +2380,7 @@ may forthwith either seize or destroy that dog.
 
 - Section 66(1): amended, on 1 December 2003, by [section 41(1)](../2003/119-dog-control-amendment-act-2003.md#DLM230404) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 66(2)(c): amended, on 28 June 2006, by [section 29(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 66(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 66(4)(b): amended, on 7 July 2004, by [section 23](../2004/61-dog-control-amendment-act-2004.md#DLM303142) of the Dog Control Amendment Act 2004 (2004 No 61).
 - Section 66(4)(h): amended, on 1 December 2003, by [section 41(2)](../2003/119-dog-control-amendment-act-2003.md#DLM230404) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 66(6): added, on 1 December 2003, by [section 41(3)](../2003/119-dog-control-amendment-act-2003.md#DLM230404) of the Dog Control Amendment Act 2003 (2003 No 119).
@@ -2585,11 +2638,12 @@ the territorial authority may dispose of the dog in the manner authorised by [se
   - (ii) any person who, under [section 67(b)](#DLM375440), has agreed with a territorial authority to provide proper custody, care, and exercise for dogs impounded, seized, or committed to the custody of the territorial authority; or
 - (b) is in possession of a dog that has been unlawfully released or uplifted from the custody of a person specified in paragraph (a).
 
-(2) Every person who commits an offence against subsection (1) is liable on summary conviction to a fine not exceeding $3,000.
+(2) Every person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding $3,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 72: substituted, on 1 December 2003, by [section 44](../2003/119-dog-control-amendment-act-2003.md#DLM230408) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 72(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2675,9 +2729,15 @@ No constable, dog control officer, dog ranger, territorial authority, or warrant
 
 #### 77 Application of fines
 
-Notwithstanding anything in [section 73](../1989/44-public-finance-act-1989.md#DLM163137) of the Public Finance Act 1989, the court before which any person is convicted of an offence against this Act may direct that part (not exceeding one-half) of any fine imposed shall be paid to the informant or to any person giving information that led to the conviction.
+Notwithstanding anything in [section 73](../1989/44-public-finance-act-1989.md#DLM163137) of the Public Finance Act 1989, the court before which any person is convicted of an offence against this Act may direct that part (not exceeding one-half) of any fine imposed shall be paid to the person who commenced the proceedings or to any person giving information that led to the conviction.
 
 1982 No 42 s 85; 1989 No 44 [s 86](../1989/44-public-finance-act-1989.md#DLM163175)
+
+<details><summary>Amendment history</summary>
+
+- Section 77: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM375473"></a>
 
@@ -2694,7 +2754,7 @@ Notwithstanding anything in [section 73](../1989/44-public-finance-act-1989.md#D
 
 (2) Regulations made under paragraph (c) of subsection (1) that relate to a particular breed or cross-breed of dog shall specify, with due particularity, the criteria that are to be used for the purpose of determining whether a dog is of a particular breed or cross-breed.
 
-(3) Every person commits an offence and is liable on summary conviction to a fine not exceeding $3,000 who keeps or has possession of any dog in contravention of any regulations made under paragraph (c) of subsection (1); and the court shall, on convicting any person of that offence, make an order for the destruction of the dog unless satisfied that the circumstances of the offence were exceptional and are unlikely to be repeated.
+(3) Every person commits an offence and is liable on conviction to a fine not exceeding $3,000 who keeps or has possession of any dog in contravention of any regulations made under paragraph (c) of subsection (1); and the court shall, on convicting any person of that offence, make an order for the destruction of the dog unless satisfied that the circumstances of the offence were exceptional and are unlikely to be repeated.
 
 (4) Nothing in subsection (3) makes it an offence for any person—
 
@@ -2709,6 +2769,7 @@ Notwithstanding anything in [section 73](../1989/44-public-finance-act-1989.md#D
 
 - Section 78(1)(ba): inserted, on 1 December 2003, by [section 45(1)](../2003/119-dog-control-amendment-act-2003.md#DLM230410) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 78(1)(bb): inserted, on 1 December 2003, by [section 45(1)](../2003/119-dog-control-amendment-act-2003.md#DLM230410) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 78(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 78(3): amended, on 1 December 2003, by [section 45(2)](../2003/119-dog-control-amendment-act-2003.md#DLM230410) of the Dog Control Amendment Act 2003 (2003 No 119).
 
 </details>
@@ -3051,7 +3112,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 ### 1 General
 
-This is a reprint of the Dog Control Act 1996. The reprint incorporates all the amendments to the Act as at 12 December 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Dog Control Act 1996. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3098,7 +3159,9 @@ Biosecurity Law Reform Act 2012 (2012 No 73): [section 93](../2012/73-biosecurit
 
 Search and Surveillance Act 2012 (2012 No 24): [sections 232](../2012/24-search-and-surveillance-act-2012.md#DLM2136961), [233](../2012/24-search-and-surveillance-act-2012.md#DLM2136962)
 
-Dog Control (Perro de Presa Canario) Order 2010 (SR 2010/369): [clause 3](../../../secondary-legislation/pco-drafted/2010/369-dog-control-perro-de-presa-canario-order-2010.md#DLM3282506)
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
+
+[Dog Control (Perro de Presa Canario) Order 2010](../../../secondary-legislation/pco-drafted/2010/369-dog-control-perro-de-presa-canario-order-2010.md#DLM3282500) (SR 2010/369)
 
 Private Security Personnel and Private Investigators Act 2010 (2010 No 115): [section 121(1)](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594656)
 
