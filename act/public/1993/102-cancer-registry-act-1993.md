@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Cancer Registry Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/102-cancer-registry-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/102-cancer-registry-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/102-cancer-registry-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/102/en/2004-09-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/102-cancer-registry-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/102-cancer-registry-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/102-cancer-registry-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/102/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 September 2004
+**Version as at:** 1 July 2013
 
 **Assent:** 28 September 1993
 
@@ -118,10 +118,16 @@ if the first-mentioned person has good reason to believe that the presence of th
 
 #### 8 Offences
 
-Every person commits an offence and is liable on summary conviction to a fine not exceeding $500 who—
+Every person commits an offence and is liable on conviction to a fine not exceeding $500 who—
 
 - (a) fails, without reasonable excuse, to comply with the requirements of [section 5](#DLM319502) or [section 6(2)](#DLM319503); or
 - (b) knowingly supplies information that is false or misleading in purported compliance with [section 5](#DLM319502) or [section 6(2)](#DLM319503).
+
+<details><summary>Amendment history</summary>
+
+- Section 8: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM319508"></a>
 
@@ -138,7 +144,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 ### 1 General
 
-This is a reprint of the Cancer Registry Act 1993. The reprint incorporates all the amendments to the Act as at 18 September 2004, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Cancer Registry Act 1993. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -178,5 +184,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Health Practitioners Competence Assurance Act 2003 (2003 No 48): [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009)
