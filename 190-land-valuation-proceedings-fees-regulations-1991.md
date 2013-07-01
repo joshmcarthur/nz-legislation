@@ -10,9 +10,9 @@ gazetted: "1991-09-05"
 
 # Land Valuation Proceedings Fees Regulations 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/190-land-valuation-proceedings-fees-regulations-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1991/190-land-valuation-proceedings-fees-regulations-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1991/190-land-valuation-proceedings-fees-regulations-1991.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1991/190/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/190-land-valuation-proceedings-fees-regulations-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1991/190-land-valuation-proceedings-fees-regulations-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1991/190-land-valuation-proceedings-fees-regulations-1991.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1991/190/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 1 July 2013
 
 Catherine A Tizard, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 These regulations are administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Land Valuation Proceedings Fees Regulations 1991: revoked, on 1 July 2013, by [clause 3](../2013/216-land-valuation-proceedings-fees-regulations-revocation-order-2013.md#DLM5173910) of the Land Valuation Proceedings Fees Regulations Revocation Order 2013 (SR 2013/216).
+
+</details>
 
 Pursuant to [section 40](../../../act/public/1948/50-land-valuation-court-act-1948.md#DLM249657) of the Land Valuation Proceedings Act 1948 (as amended by section 2 of the Land Valuation Proceedings Amendment Act 1978), Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -97,7 +103,7 @@ Date of notification in *Gazette*: 5 September 1991.
 
 ### 1 General
 
-This is a reprint of the Land Valuation Proceedings Fees Regulations 1991. The reprint incorporates all the amendments to the regulations as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Valuation Proceedings Fees Regulations 1991. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -137,5 +143,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Land Valuation Proceedings Fees Regulations Revocation Order 2013](../2013/216-land-valuation-proceedings-fees-regulations-revocation-order-2013.md#DLM5173904) (SR 2013/216)
 
 [Land Valuation Proceedings Fees Amendment Regulations 2011](../2011/164-land-valuation-proceedings-fees-amendment-regulations-2011.md#DLM3736888) (SR 2011/164)
