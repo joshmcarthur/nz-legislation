@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2013-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2013
+**Version as at:** 1 July 2013
 
 **Assent:** 20 December 1994
 
@@ -8183,7 +8183,7 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
 
 (4) Nothing in subsection (1), (1B) or (3) shall be deemed to prohibit the Commissioner from—
 
-- (a) communicating such information as is necessary for the purpose of any prosecution under any Act of the Parliament of New Zealand or under the law of any country or territory outside New Zealand, or such information as the Commissioner considers desirable for the purpose of any investigation into any suspected indictable or summary offence, being a prosecution or an investigation in relation to any misappropriation or attempted misappropriation by any person in respect of money payable by the department to another person or by any person in respect of money entrusted to that person by, for, or on behalf of, another person for payment to the department:
+- (a) communicating such information as is necessary for the purpose of any prosecution under any Act of the Parliament of New Zealand or under the law of any country or territory outside New Zealand, or such information as the Commissioner considers desirable for the purpose of any investigation into any suspected offence, being a prosecution or an investigation in relation to any misappropriation or attempted misappropriation by any person in respect of money payable by the department to another person or by any person in respect of money entrusted to that person by, for, or on behalf of, another person for payment to the department:
 
   provided that no communication under this paragraph shall be made in respect of any person to whom any such money was payable, or by, or for, or on behalf of, whom any such money was entrusted, unless that person or that person's legal personal representative, or, where that person is a company, the authorised officer of that company, consents to the communication:
 
@@ -8290,6 +8290,7 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
 - Section 81(3)(a)(ii): amended, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 81(3)(a)(ii): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
 - Section 81(4): amended, on 29 August 2011, by [section 162(4)(a)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389011) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 81(4)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 81(4)(b): amended, on 29 August 2011, by [section 162(4)(b)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389011) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 81(4)(c): amended, on 29 August 2011, by [section 162(4)(b)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389011) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 81(4)(c): amended, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
@@ -8769,7 +8770,7 @@ the Commissioner may take action under subsection (6).
 - (a) a fine within the meaning of [section 79](../1957/87-summary-proceedings-act-1957.md#DLM311866) of the Summary Proceedings Act 1957:
 - (b) a fine to which [section 19](../1961/43-crimes-act-1961.md#DLM328088) of the Crimes Act 1961 applies:
 - (c) a fine to which [section 43](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM24025) or [45](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM24040) of the Misuse of Drugs Amendment Act 1978 applies:
-- (d) a fine to which [section 28I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 applies:
+- (d) *\[Repealed\]*
 - (e) any amount payable under [section 138A(1)](../2002/9-sentencing-act-2002.md#DLM2602799) of the Sentencing Act 2002
 
 **fines defaulter information**—
@@ -8792,6 +8793,7 @@ the Commissioner may take action under subsection (6).
 - Section 85A(6) **authorised officer**: amended, on 23 July 2011, by [section 4(5)(b)](../2011/49-tax-administration-amendment-act-2011.md#DLM3558802) of the Tax Administration Amendment Act 2011 (2011 No 49).
 - Section 85A(6) **chief executive**: amended, on 23 July 2011, by [section 4(6)](../2011/49-tax-administration-amendment-act-2011.md#DLM3558802) of the Tax Administration Amendment Act 2011 (2011 No 49).
 - Section 85A(6) **fines defaulter**: replaced, on 13 February 2012, by [section 4(7)](../2011/49-tax-administration-amendment-act-2011.md#DLM3558802) of the Tax Administration Amendment Act 2011 (2011 No 49).
+- Section 85A(6) **fines defaulter** paragraph (d): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 85A(6) **fines defaulter information**: substituted, on 10 April 2006, by [section 4(2)](../2006/14-tax-administration-amendment-act-2006.md#DLM372716) of the Tax Administration Amendment Act 2006 (2006 No 14).
 
 </details>
@@ -17368,30 +17370,23 @@ A natural person who is resident in New Zealand commits an offence against this 
 
 #### 149B Proceedings for offences
 
-(1) The offences specified in—
+(1) A charging document for an offence against this Act may be filed only by the Commissioner.
 
-- (a) [sections 143A(1)(d)](#DLM356691) and [143B(1) and (2)](#DLM356698); and
-- (b) [sections 147(1)](#DLM356923) and [148(1)](#DLM356930), where the principal offence is triable on indictment,—
-
-are triable on indictment on the information of the Commissioner.
-
-(2) The other offences specified in this Act are triable summarily on the information of the Commissioner.
-
-(3) Nothing in subsection (1) or subsection (2) applies to offences against [section 143G](#DLM356909).
+(2) Nothing in subsection (1) applies to offences against [section 143G](#DLM356909).
 
 <details><summary>Amendment history</summary>
 
-- Section 149B: inserted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 149B: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
 <a id="DLM356940"></a>
 
-#### 150 Information may charge several offences
+#### 150 Charging document may charge several offences
 
-(1) An information may charge the defendant with any number of offences against this Act (other than offences against any of [sections 143A(1)(b)](#DLM356691), [143B(1)(b)](#DLM356698), [143C(1)](#DLM356901), [143D(1)](#DLM356903), [143E(1)](#DLM356905), [143F(1)](#DLM356907), [143H(1)](#DLM356911), and [147(1)](#DLM356923)), or against the provisions of any former Act, if those offences are founded on the same set of facts, or form or are part of a series of offences of the same or a similar character.
+(1) A charging document may charge the defendant with any number of offences against this Act (other than offences against any of [sections 143A(1)(b)](#DLM356691), [143B(1)(b)](#DLM356698), [143C(1)](#DLM356901), [143D(1)](#DLM356903), [143E(1)](#DLM356905), [143F(1)](#DLM356907), [143H(1)](#DLM356911), and [147(1)](#DLM356923)), or against the provisions of any former Act, if those offences are founded on the same set of facts, or form or are part of a series of offences of the same or a similar character.
 
-(2) If an information charges more than 1 offence, particulars of each offence charged shall be set out separately in the information.
+(2) If a charging document charges more than 1 offence, particulars of each offence charged shall be set out separately in the charging document.
 
 (3) All charges shall be heard together unless the court, either before or at any time during the hearing, considers it just that a charge should be heard separately and makes an order to that effect.
 
@@ -17405,25 +17400,30 @@ and references to [sections 143A(1)(b)](#DLM356691), [143H(1)](#DLM356911), and 
 <details><summary>Amendment history</summary>
 
 - Section 150: substituted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 150 heading: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 150(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 150(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
 <a id="DLM356942"></a>
 
-#### 150A Information may be laid within 10 years for income tax and GST offences
+#### 150A Charging document may be filed within 10 years for income tax and GST offences
 
-(1) An information for an offence against—
+(1) A charging document for an offence against—
 
 - (a) this Act (other than an offence against any of [sections 143A(1)(b)](#DLM356691), [143B(1)(b)](#DLM356698), [143C(1)](#DLM356901), [143D(1)](#DLM356903), [143E(1)](#DLM356905), [143F(1)](#DLM356907), [143H(1)](#DLM356911), and [147(1)](#DLM356923)); or
 - (b) any regulation made under [section 225](#DLM359308) of this Act or under the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) or the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034)—
 
-may be laid at any time within 10 years after the termination of the year in which the offence was committed.
+may be filed at any time within 10 years after the termination of the year in which the offence was committed.
 
 (2) Subsection (1) applies only where the offence against this Act relates to a tax law that is a provision of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) or the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034), or to an obligation that exists in relation to either of those Acts.
 
 <details><summary>Amendment history</summary>
 
 - Section 150A: inserted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 150A heading: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 150A(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 150A(1)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 150A(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
@@ -17431,20 +17431,22 @@ may be laid at any time within 10 years after the termination of the year in whi
 
 <a id="DLM356945"></a>
 
-#### 150B Information may be laid within 4 years for stamp duty and gaming duty offences
+#### 150B Charging document may be filed within 4 years for stamp duty and gaming duty offences
 
-(1) An information for an offence against—
+(1) A charging document for an offence against—
 
 - (a) this Act (other than an offence against any of [sections 143A(1)(b)](#DLM356691), [143B(1)(b)](#DLM356698), [143C(1)](#DLM356901), [143D(1)](#DLM356903), [143E(1)](#DLM356905), [143F(1)](#DLM356907), [143H(1)](#DLM356911), and [147(1)](#DLM356923)); or
 - (b) any regulation made under the [Gaming Duties Act 1971](../1971/34-gaming-duties-act-1971.md#DLM398477)—
 
-may be laid at any time within 4 years after the date on which the offence was committed.
+may be filed at any time within 4 years after the date on which the offence was committed.
 
 (2) Subsection (1) applies only if the offence against this Act relates to a tax law that is a provision of the [Gaming Duties Act 1971](../1971/34-gaming-duties-act-1971.md#DLM398477), or to an obligation that exists under that Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 150B: inserted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 150B heading: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 150B(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 150B(1)(b): amended, on 20 May 1999 (applying to instruments executed after 20 May 1999 and instruments executed between 20 May 1991 and 20 May 1999 (both dates inclusive) if the transactions to which the instruments relate are not completed or, in the case of leases are not carried into effect, on or before 20 May 1999), by [section 7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 - Section 150B(2): substituted, on 20 May 1999 (applying to instruments executed after 20 May 1999 and instruments executed between 20 May 1991 and 20 May 1999 (both dates inclusive) if the transactions to which the instruments relate are not completed or, in the case of leases are not carried into effect, on or before 20 May 1999), by [section 7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
@@ -17452,13 +17454,15 @@ may be laid at any time within 4 years after the date on which the offence was c
 
 <a id="DLM356949"></a>
 
-#### 150C Authority to lay information
+#### 150C Authority to file charging document
 
-The fact that an officer of the department authorised in that behalf by the Commissioner lays an information for an offence against this Act or any other tax law is conclusive evidence of the officer's authority to do so.
+The fact that an officer of the department authorised in that behalf by the Commissioner files a charging document for an offence against this Act or any other tax law is conclusive evidence of the officer's authority to do so.
 
 <details><summary>Amendment history</summary>
 
 - Section 150C: inserted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 150C heading: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 150C: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -17537,7 +17541,7 @@ In any proceedings against a person for refusing or failing to provide a tax ret
 
 (12) Where a notice is given by the Commissioner under subsection (11), the other party or parties, as the case may be, may at any time before the hearing apply to the court for an order that a record or copy or entry specified in the notice is not to be admitted in evidence upon the ground that it is or is likely to be false or fraudulent or that for any other reason it is inexpedient in the interests of justice that the record or copy or entry should be admitted, and if the court is satisfied as to the grounds of the application it shall order accordingly.
 
-(13) Subsections (9) and (10), and also subsection (8) where an affidavit has been filed, shall, with the necessary modifications, apply with respect to the hearing of an application under subsection (12) as if it were the hearing of the information for the offence and as if the record or copy or entry had been tendered in evidence.
+(13) Subsections (9) and (10), and also subsection (8) where an affidavit has been filed, shall, with the necessary modifications, apply with respect to the hearing of an application under subsection (12) as if it were the hearing of the charge for the offence and as if the record or copy or entry had been tendered in evidence.
 
 (14) Nothing in this section affects the provisions of section 5 of the Banking Act 1982, and that section shall apply to all specified proceedings.
 
@@ -17575,6 +17579,7 @@ In any proceedings against a person for refusing or failing to provide a tax ret
 
 - Section 152: substituted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 152(11): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 152(13): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -21570,6 +21575,8 @@ Taxation (Budget Measures) Act 2012 (2012 No 38): [Part 2](../2012/38-taxation-b
 Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34): [Part 2](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324213)
 
 Student Loan Scheme Amendment Act 2012 (2012 No 32): [section 58](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989083)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63): [sections 141–190](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388879)
 
