@@ -9,9 +9,9 @@ assent: "2008-06-25"
 
 # Summary Proceedings Amendment Act (No 2) 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/41-summary-proceedings-amendment-act-no-2-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/41-summary-proceedings-amendment-act-no-2-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/41-summary-proceedings-amendment-act-no-2-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/41/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/41-summary-proceedings-amendment-act-no-2-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/41-summary-proceedings-amendment-act-no-2-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/41-summary-proceedings-amendment-act-no-2-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/41/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2010
+**Version as at:** 1 July 2013
 
 **Assent:** 25 June 2008
 
@@ -1407,35 +1407,25 @@ OIC — SR 2009/128 2009-06-29
 
 #### 19 Review of new Part 5 of principal Act
 
-(1) The Solicitor-General, or any other person nominated by the Solicitor-General for the purpose, must as soon as practicable after the expiry of 2 years from the commencement of [Part 5](../1957/87-summary-proceedings-act-1957.md#DLM313128) of the principal Act (as inserted by [section 12](#DLM1379721) of this Act) conduct a review of the operation of Part 5.
+<details><summary>Amendment history</summary>
 
-(2) The Solicitor-General or other person conducting the review must—
+- Section 19: repealed, on 1 July 2013, by [section 9](../2011/94-summary-proceedings-amendment-act-no-2-2011.md#DLM4059020) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
 
-- (a) consult with—
-  - (i) the New Zealand Law Society:
-  - (ii) the Ministry of Justice:
-  - (iii) any other person or body he or she considers appropriate to consult with; and
-- (b) report on the outcome of that review to the Minister of Justice within 6 months of commencing it; and
-- (c) advise in that report whether [Part 5](../1957/87-summary-proceedings-act-1957.md#DLM313128) should be retained, amended, or replaced.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1380051"></a>
 
 #### 20 Transitional provision
 
-(1) If, before the commencement of [section 12](#DLM1379721) of this Act, an information has been laid indictably or a defendant has elected trial by jury under section 66, the preliminary hearing must proceed as if this Act had not been passed.
+<details><summary>Amendment history</summary>
 
-(2) Despite subsection (1), proceedings against a defendant who has elected trial by jury under section 66 or in respect of whom an information has been laid indictably, must be conducted in accordance with the principal Act as amended by [section 12](#DLM1379721) of this Act if,—
+- Section 20: repealed, on 1 July 2013, by [section 9](../2011/94-summary-proceedings-amendment-act-no-2-2011.md#DLM4059020) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
 
-- (a) before the preliminary hearing has begun, the defendant named in the information absconds and he or she is not located until more than 1 month after the commencement of this Act; or
-- (b) after the commencement of [section 12](#DLM1379721) of this Act,—
-  - (i) the information or one of the informations is withdrawn and another information is substituted; or
-  - (ii) an additional information, arising from the same transaction, or set of circumstances, or incident, or series of incidents, is laid; or
-  - (iii) an information is laid against another person, charging him or her with an offence arising from the same transaction, or set of circumstances, or incident, or series of incidents, specified in the first information, and the prosecutor wishes the charges against both defendants to be heard together.
+</details>
 
-(3) No hearing or other proceeding is invalid only because—
-
-- (a) it was conducted in accordance with subsection (1) when it ought to have been conducted in accordance with subsection (2); or
-- (b) it was conducted in accordance with subsection (2) when it ought to have been conducted in accordance with subsection (1).
+*\[Repealed\]*
 
 <a id="DLM1380052"></a>
 
@@ -1896,7 +1886,7 @@ Heading to regulation 13 and regulation 13: omit “preliminary” in both place
 
 ### 1 General
 
-This is a reprint of the Summary Proceedings Amendment Act (No 2) 2008. The reprint incorporates all the amendments to the Act as at 1 October 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Summary Proceedings Amendment Act (No 2) 2008. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1936,6 +1926,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94): [section 9](../2011/94-summary-proceedings-amendment-act-no-2-2011.md#DLM4059020)
 
 Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2): [section 16(2)(b)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1805201)
 
