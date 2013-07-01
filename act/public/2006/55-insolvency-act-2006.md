@@ -9,9 +9,9 @@ assent: "2006-11-07"
 
 # Insolvency Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2012-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 September 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 7 November 2006
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Economic Development.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 <a id="DLM385802"></a>
 
@@ -2341,9 +2341,15 @@ A creditor or his or her lawyer may at any reasonable time inspect the record of
 
 (2) On the Assignee's application, the court may permit publication of a report under the conditions that the court imposes.
 
-(3) A person who contravenes subsection (1) commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 12 months or a fine not exceeding $5,000 or both.
+(3) A person who contravenes subsection (1) commits an offence and is liable on conviction to imprisonment for a term not exceeding 12 months or a fine not exceeding $5,000 or both.
 
 1967 No 54 [s 68(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 169(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM386912"></a>
 
@@ -3476,9 +3482,15 @@ The Assignee may, but is not required to, carry out any duty or exercise any pow
 - (a) makes, or authorises the making of, a claim under [section 247(1)](#DLM387233) that is false or misleading in a material particular knowing that it is false or misleading; or
 - (b) omits, or authorises the omission of, any matter from a claim under [section 247(1)](#DLM387233) knowing that the omission makes the claim false or misleading.
 
-(2) A person who commits an offence under this section is liable on conviction on indictment to imprisonment for a term not exceeding 5 years or to a fine not exceeding $200,000 or both.
+(2) A person who commits an offence under this section is liable on conviction to imprisonment for a term not exceeding 5 years or to a fine not exceeding $200,000 or both.
 
 1993 No 105 [s 305(11)](../1993/105-companies-act-1993.md#DLM322329)
+
+<details><summary>Amendment history</summary>
+
+- Section 248(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM387235"></a>
 
@@ -5163,11 +5175,18 @@ A summary instalment order is not current if it has been discharged or all the i
 - (a) in a case to which subsection (1)(b)(i) applies, that before obtaining the credit of $1,000 A informed the person giving the credit that A was affected by a summary instalment order:
 - (b) in a case to which subsection (1)(b)(ii) applies, that before A incurred the liability of $1,000 the person giving the credit was informed that A was affected by a summary instalment order.
 
-(3) A person who commits an offence under this section is liable on summary conviction to imprisonment for a term not exceeding 1 year or a fine not exceeding $5,000 or both.
+(3) A person who commits an offence under this section is liable on conviction to imprisonment for a term not exceeding 1 year or a fine not exceeding $5,000 or both.
 
-(4) No matter what [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957 says, an information for an offence under this section may be laid at any time within 2 years after the time when the matter of the information arose.
+(4) *\[Repealed\]*
 
 1967 No 54 [s 151](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 360(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 360(4): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM387707"></a>
 
@@ -5303,11 +5322,18 @@ A debtor who has applied for entry to the no asset procedure must not obtain cre
 - (a) in a case to which subsection (1)(a) applies, that before obtaining the credit of $1,000 A informed the person giving the credit that A was admitted to the no asset procedure:
 - (b) in a case to which subsection (1)(b) applies, that before A incurred the liability of $1,000 the person giving the credit was informed that A was admitted to the no asset procedure.
 
-(3) A person who commits an offence under this section is liable on summary conviction to imprisonment for a term not exceeding 1 year or a fine not exceeding $5,000 or both.
+(3) A person who commits an offence under this section is liable on conviction to imprisonment for a term not exceeding 1 year or a fine not exceeding $5,000 or both.
 
-(4) Despite anything that [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957 says, an information for an offence under this section may be laid at any time within 2 years after the date of the offence.
+(4) *\[Repealed\]*
 
 1967 No 54 [s 151](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 371(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 371(4): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Termination and discharge
 
@@ -6041,8 +6067,6 @@ A notice of appeal does not halt proceedings under the decision under appeal unl
 
 ### Subpart 3 Offences by bankrupt
 
-### Indictable offences
-
 <a id="DLM387797"></a>
 
 #### 419 Offences in relation to debts
@@ -6163,9 +6187,19 @@ A bankrupt (**B**) commits an offence if, after an application for B's adjudicat
 
 <a id="DLM387820"></a>
 
-#### 428 Penalties for indictable offences by bankrupt
+#### 428 Penalties for offences under sections 419 to 426 by bankrupt
 
-A bankrupt who commits an offence under any of [sections 419 to 426](#DLM387797) is liable on conviction on indictment to imprisonment for a term not exceeding 3 years or to a fine not exceeding $10,000 or both.
+(1) A bankrupt who commits an offence under any of [sections 419 to 426](#DLM387797) is liable on conviction to imprisonment for a term not exceeding 3 years or to a fine not exceeding $10,000 or both.
+
+(2) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, a charging document may be filed at any time in respect of an offence against any of [sections 419 to 426](#DLM387797).
+
+<details><summary>Amendment history</summary>
+
+- Section 428 heading: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 428(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 428(2): inserted, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Offences in relation to record of transactions
 
@@ -6178,25 +6212,46 @@ A bankrupt who commits an offence under any of [sections 419 to 426](#DLM387797)
 - (a) B might reasonably be expected, because of B's occupation or transactions for the period, to keep a record of those transactions; and
 - (b) B failed to keep and preserve a proper record of the transactions.
 
-(2) Despite anything that the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) says, an information for an offence under this section may be laid against a bankrupt at any time within 2 years after the date of his or her adjudication.
+(2) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period for filing a charging document against a bankrupt in respect of an offence under this section ends on the date that is 2 years after the date of his or her adjudication.
 
 1967 No 54 [s 127(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 429(2): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM387824"></a>
 
 #### 430 Failure to keep proper records with intent to conceal
 
-A bankrupt (**B**) commits an offence if, with intent to conceal the true state of his or her affairs, B has failed to keep and preserve a proper record of B's transactions.
+(1) A bankrupt (**B**) commits an offence if, with intent to conceal the true state of his or her affairs, B has failed to keep and preserve a proper record of B's transactions.
+
+(2) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, a charging document may be filed at any time in respect of an offence against this section.
 
 1967 No 54 [s 127(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 430(2): inserted, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM387826"></a>
 
 #### 431 Penalties for offences relating to records
 
-(1) A person who commits an offence under [section 429](#DLM387822) is liable on summary conviction to imprisonment for a term not exceeding 12 months or to a fine not exceeding $5,000 or both.
+(1) A person who commits an offence under [section 429](#DLM387822) is liable on conviction to imprisonment for a term not exceeding 12 months or to a fine not exceeding $5,000 or both.
 
-(2) A person who commits an offence under [section 430](#DLM387824) is liable on conviction on indictment to imprisonment for a term not exceeding 3 years or to a fine not exceeding $10,000 or both.
+(2) A person who commits an offence under [section 430](#DLM387824) is liable on conviction to imprisonment for a term not exceeding 3 years or to a fine not exceeding $10,000 or both.
+
+<details><summary>Amendment history</summary>
+
+- Section 431(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 431(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM387827"></a>
 
@@ -6220,11 +6275,17 @@ A bankrupt (**B**) commits an offence if, with intent to conceal the true state 
 
 1967 No 54 [s 127(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
 
-### Summary offences
+### Offences in relation to Assignee
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM387831"></a>
 
-#### 433 Summary offences
+#### 433 Offences in relation to Assignee
 
 (1) A bankrupt (**B**) commits an offence if B—
 
@@ -6235,32 +6296,78 @@ A bankrupt (**B**) commits an offence if, with intent to conceal the true state 
 - (e) has within 2 years before B's adjudication, at a time when B was unable to pay B's debts as they became due, given, with intent to defraud B's creditors, any undue preference to any of B's creditors; or
 - (f) while a bankrupt and without having first obtained the consent of the Assignee,—
   - (i) leaves, or attempts to leave, New Zealand, temporarily or permanently; or
-  - (ii) makes preparations for leaving New Zealand, temporarily or permanently; or
-- (g) before B obtains a final order or discharge, or before a suspended order of discharge takes effect under this Act,—
-  - (i) alone, or jointly with another person, obtains credit of $1,000 or more; or
-  - (ii) incurs liability to any person of $1,000 or more for the purpose of obtaining credit for another person.
+  - (ii) makes preparations for leaving New Zealand, temporarily or permanently.
+- (g) *\[Repealed\]*
 
-(2) Despite anything that [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957 says, an information for any of the offences in subsection (1) may be laid against a bankrupt at any time within 2 years after the date of the offence.
+(2) *\[Repealed\]*
 
 1967 No 54 [s 128(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 433 heading: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 433(1)(f)(ii): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 433(1)(g): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 433(2): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
+<a id="DLM5381704"></a>
+
+#### 433A Offence in relation to obtaining credit
+
+A bankrupt (**B**) commits an offence if B, before B obtains a final order or discharge, or before a suspended order of discharge takes effect under this Act,—
+
+- (a) alone, or jointly with another person, obtains credit of $1,000 or more; or
+- (b) incurs liability to any person of $1,000 or more for the purpose of obtaining credit for another person.
+
+<details><summary>Amendment history</summary>
+
+- Section 433A: inserted, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM387833"></a>
 
-#### 434 Defences to summary offences of obtaining credit
+#### 434 Defences to offence of obtaining credit
 
-(1) A bankrupt (**B**) does not commit an offence under [section 433(1)(g)(i)](#DLM387831) if B proves that, before obtaining the credit of $1,000 or more, B informed the person giving the credit that B was an undischarged bankrupt.
+(1) A bankrupt (**B**) does not commit an offence under [section 433A(a)](#DLM5381704) if B proves that, before obtaining the credit of $1,000 or more, B informed the person giving the credit that B was an undischarged bankrupt.
 
-(2) A bankrupt (**B**) does not commit an offence under [section 433(1)(g)(ii)](#DLM387831) if B proves that, before incurring the liability of $1,000 or more, the person giving the credit was informed that the person incurring the liability was an undischarged bankrupt.
+(2) A bankrupt (**B**) does not commit an offence under [section 433A(b)](#DLM5381704) if B proves that, before incurring the liability of $1,000 or more, the person giving the credit was informed that the person incurring the liability was an undischarged bankrupt.
 
 1967 No 54 [s 128(1)(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 434 heading: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 434(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 434(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
+<a id="DLM5381708"></a>
+
+#### 434A Limitation period for offences against section 433 or 433A
+
+Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period for filing a charging document against a bankrupt in respect of an offence against [section 433](#DLM387831) or [433A](#DLM5381704) ends on the date that is 2 years after the date on which the offence was committed.
+
+<details><summary>Amendment history</summary>
+
+- Section 434A: inserted, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM387836"></a>
 
-#### 435 Penalty for summary offences by bankrupt
+#### 435 Penalty for offences under sections 433 and 433A
 
-A person who commits an offence under [section 433(1)](#DLM387831) is liable on summary conviction to imprisonment for a term not exceeding 12 months or a fine not exceeding $5,000 or both.
+A person who commits an offence under [section 433](#DLM387831) or [433A](#DLM5381704) is liable on conviction to imprisonment for a term not exceeding 12 months or a fine not exceeding $5,000, or both.
 
-1967 No 54 [s 128(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+<details><summary>Amendment history</summary>
+
+- Section 435: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Offences in relation to management of companies
 
@@ -6273,18 +6380,27 @@ A person who commits an offence under [section 433(1)](#DLM387831) is liable on 
 - (a) acts as a director of a company; or
 - (b) fails without reasonable excuse to comply with [section 149](#DLM386479).
 
-(2) Despite anything that [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957 says, an information in respect of an offence under subsection (1) may be laid at any time within 2 years after the date of the offence.
+(2) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence under subsection (1) ends on the date that is 2 years after the date on which the offence was committed.
 
 1967 No 54 [s 128A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 436(2): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM387839"></a>
 
 #### 437 Penalties for offence in relation to management of companies
 
-A person who commits an offence under [section 436](#DLM387838) is liable,—
+A person who commits an offence under [section 436](#DLM387838) is liable, on conviction, to imprisonment for a term not exceeding 2 years.
 
-- (a) on conviction on indictment, to imprisonment for a term not exceeding 2 years:
-- (b) on summary conviction, to imprisonment for a term not exceeding 12 months or to a fine not exceeding $5,000 or both.
+<details><summary>Amendment history</summary>
+
+- Section 437: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Assignee's discretion to prosecute
 
@@ -6294,9 +6410,15 @@ A person who commits an offence under [section 436](#DLM387838) is liable,—
 
 (1) If the Assignee has reason to suspect that a person (**X**) has committed an offence under this Act, the Assignee may refer the case to the appropriate Crown Solicitor.
 
-(2) The Assignee may lay an information against X if the Crown Solicitor certifies that there are reasonable grounds for prosecuting X.
+(2) The Assignee may file a charging document against X if the Crown Solicitor certifies that there are reasonable grounds for prosecuting X.
 
 1967 No 54 [s 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 438(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM387843"></a>
 
@@ -6320,9 +6442,15 @@ No action may be taken against the Assignee for malicious prosecution in relatio
 - (b) wilfully misleads, or attempts to mislead, any Assignee or person concerned in the administration of this Act; or
 - (c) without reasonable excuse, fails or refuses to answer any question put to him or her by the Assignee.
 
-(2) A person who commits an offence under this section is liable on summary conviction to imprisonment for a term not exceeding 12 months or to a fine not exceeding $5,000 or both.
+(2) A person who commits an offence under this section is liable on conviction to imprisonment for a term not exceeding 12 months or to a fine not exceeding $5,000 or both.
 
 1967 No 54 [s 164](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 440(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM387846"></a>
 
@@ -7334,7 +7462,7 @@ The principal Act applies to any debtor who is admitted to the no asset procedur
 
 ### 1 General
 
-This is a reprint of the Insolvency Act 2006. The reprint incorporates all the amendments to the Act as at 28 September 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Insolvency Act 2006. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -7376,6 +7504,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Insolvency (Maximum Priority Amount) Order 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/253-insolvency-maximum-priority-amount-order-2012.md) (SR 2012/253)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Student Loan Scheme Act 2011 (2011 No 62): [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446)
 
