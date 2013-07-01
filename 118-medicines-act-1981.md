@@ -9,9 +9,9 @@ assent: "1981-10-23"
 
 # Medicines Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/118-medicines-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/118-medicines-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/118-medicines-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/118/en/2011-09-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/118-medicines-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/118-medicines-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/118-medicines-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/118/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 September 2011
+**Version as at:** 1 July 2013
 
 **Assent:** 23 October 1981
 
@@ -686,7 +686,7 @@ The Minister shall provide every committee appointed under [section 8](#DLM55016
 
 otherwise than in accordance with a licence issued under [Part 3](#DLM55493).
 
-(2) Every person who contravenes subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $40,000.
+(2) Every person who contravenes subsection (1) commits an offence and is liable on conviction to a fine not exceeding $40,000.
 
 1960 No 97 ss 8, 12(1), 14(1); 1969 No 44 s 3; 1979 No 27 ss 19, 20; 1979 No 28 s 6(1)
 
@@ -696,6 +696,7 @@ otherwise than in accordance with a licence issued under [Part 3](#DLM55493).
 - Section 17(1)(c): substituted, on 18 September 2004, by [section 5(2)](../2003/50-medicines-amendment-act-2003.md#DLM207456) of the Medicines Amendment Act 2003 (2003 No 50).
 - Section 17(1)(d): added, on 18 September 2004, by [section 5(2)](../2003/50-medicines-amendment-act-2003.md#DLM207456) of the Medicines Amendment Act 2003 (2003 No 50).
 - Section 17(2): substituted, on 18 September 2004, by [section 5(3)](../2003/50-medicines-amendment-act-2003.md#DLM207456) of the Medicines Amendment Act 2003 (2003 No 50).
+- Section 17(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1499,7 +1500,7 @@ Notwithstanding [sections 17 to 24](#DLM55034)  or anything in any licence, but 
 - (b) the specifications and standards with respect to the manufacture of the medicine that were included in the terms of a consent can no longer be regarded as satisfactory; or
 - (c) the efficacy of the medicine can no longer be regarded as satisfactory.
 
-(2) Where a consent is suspended under this section, it shall be deemed for the purposes of subsections (2) and (4) of [section 20](#DLM55054)  not to have been granted.
+(2) Where a consent is suspended under this section, it shall be deemed for the purposes of subsections (2) and (4) of [section 20](#DLM55054) not to have been granted.
 
 Medicines Act 1968 s 28, Schedule 2 (UK)
 
@@ -1518,7 +1519,13 @@ Medicines Act 1968 s 28, Schedule 2 (UK)
 
 (4) The Minister may at any time, by a like notice, revoke any notice given under subsection (3), or vary, revoke, or add to any conditions imposed in any such notice.
 
-(5) Every person commits an offence and is liable to imprisonment for a term not exceeding 6 months or a fine not exceeding $5,000 who sells or supplies any medicine in contravention of a notice given under subsection (3), or of a condition imposed in any such notice or in a notice given under subsection (4).
+(5) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 6 months or a fine not exceeding $5,000 who sells or supplies any medicine in contravention of a notice given under subsection (3), or of a condition imposed in any such notice or in a notice given under subsection (4).
+
+<details><summary>Amendment history</summary>
+
+- Section 36(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM55445"></a>
 
@@ -1557,10 +1564,16 @@ Medicines Act 1968 s 28, Schedule 2 (UK)
 
 (7) In any proceedings for an offence against this section in which it is alleged that 2 or more medical devices are of the same kind, it shall be presumed that those medical devices are of the same kind until the contrary is proved.
 
-(8) Every person commits an offence and is liable to imprisonment for a term not exceeding 6 months or a fine not exceeding $5,000 who,—
+(8) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 6 months or a fine not exceeding $5,000 who,—
 
 - (a) having received a notice under subsection (2) and failed to comply with subsection (3), sells the medical device; or
 - (b) having received a notice under subsection (4), sells the medical device before he has been notified by the Director-General that he is satisfied of the safety of the medical device.
+
+<details><summary>Amendment history</summary>
+
+- Section 38(8): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM55448"></a>
 
@@ -1599,9 +1612,15 @@ Medicines Act 1968 s 63 (UK)
 
 (1) If at any time the importer or manufacturer in New Zealand of any medicine has reason to believe that any substantial untoward effects have arisen from the use of the medicine whether in New Zealand or elsewhere, the importer or manufacturer shall forthwith notify the Director-General of the nature of those effects and the circumstances in which they have arisen, so far as they are known to him.
 
-(2) Every person commits an offence against this Act and is liable to a fine not exceeding $1,000 who fails to comply with subsection (1).
+(2) Every person commits an offence against this Act and is liable on conviction to a fine not exceeding $1,000 who fails to comply with subsection (1).
 
 1969 No 7 ss 17, 39(5)
+
+<details><summary>Amendment history</summary>
+
+- Section 41(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM55451"></a>
 
@@ -2328,9 +2347,15 @@ In this Part, unless the context otherwise requires,—
 - (a) any medical advertisement that complies with any regulations made under this Act relating to the disclosure or otherwise of the name and address of the place of residence or business of the manufacturer or seller of the medicines of the description or medical devices of the kind advertised, or the agent of either of them; or
 - (b) any medical advertisement relating to any description of medicines or any kind of medical devices in respect of which an exemption granted under or by virtue of this Act from the material provisions of any such regulations is for the time being in force.
 
-(5) Every person commits an offence and is liable to a fine not exceeding $1,000 who contravenes subsection (1).
+(5) Every person commits an offence and is liable on conviction to a fine not exceeding $1,000 who contravenes subsection (1).
 
 1969 No 7 s 9
+
+<details><summary>Amendment history</summary>
+
+- Section 59(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM56048"></a>
 
@@ -2684,9 +2709,15 @@ shall, without proof of the signature of the licensing authority, be sufficient 
 - (b) utters, produces, or makes use of any such declaration or statement, or any document containing the same; or
 - (c) utters, produces, or makes use of any document that he knows is not genuine.
 
-(2) Every person who commits an offence against this section is liable to imprisonment for a term not exceeding 6 months or a fine not exceeding $1,000.
+(2) Every person who commits an offence against this section is liable on conviction to imprisonment for a term not exceeding 6 months or a fine not exceeding $1,000.
 
 1960 No 97 s 47; 1969 No 44 s 10; 1979 No 27 s 60
+
+<details><summary>Amendment history</summary>
+
+- Section 76(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM56075"></a>
 
@@ -2706,9 +2737,9 @@ Every pharmacist, person licensed to operate a pharmacy, or operator or manager 
 
 #### 77 Jurisdiction of District Courts
 
-(1) Every offence against this Act or against any regulations made under this Act shall be punishable on summary conviction.
+(1) *\[Repealed\]*
 
-(2) Notwithstanding anything in [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, any information in respect of any offence against this Act or against any regulations made under this Act may be laid at any time within 1 year after the time when the matter of the information arose.
+(2) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this Act or any regulations made under it ends on the date that is 12 months after the date on which the offence was committed.
 
 (3) The summons in any such proceedings shall not be made returnable in less than 14 days from the day on which it is served.
 
@@ -2716,13 +2747,26 @@ Every pharmacist, person licensed to operate a pharmacy, or operator or manager 
 
 1969 No 7 s 38; 1979 No 27 s 61
 
+<details><summary>Amendment history</summary>
+
+- Section 77(1): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 77(2): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM56078"></a>
 
 #### 78 General penalty
 
-Every person who commits any offence against this Act for which no penalty is provided elsewhere than in this section is liable to imprisonment for a term not exceeding 3 months or a fine not exceeding $500, and, if the offence is a continuing one, to a further fine not exceeding $50 for every day or part of a day during which the offence has continued.
+Every person who commits any offence against this Act for which no penalty is provided elsewhere than in this section is liable on conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $500, and, if the offence is a continuing one, to a further fine not exceeding $50 for every day or part of a day during which the offence has continued.
 
 1969 No 7 s 39; 1979 No 27 s 62
+
+<details><summary>Amendment history</summary>
+
+- Section 78: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM56079"></a>
 
@@ -2828,11 +2872,17 @@ shall, unless he proves the contrary, be deemed to have so manufactured, importe
 
 (5) Every person commits an offence against this Act who, without reasonable excuse, fails to produce any licence in accordance with subsection (4).
 
-(6) For the purposes of [Part 4](../1957/87-summary-proceedings-act-1957.md#DLM312656) of the Summary Proceedings Act 1957, the cancellation or endorsement of a licence, or a disqualification, under this section shall be deemed to be a sentence or part of a sentence, as the case may be.
+(6) For the purposes of [Part 6](../2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Criminal Procedure Act 2011, the cancellation or endorsement of a licence, or a disqualification, under this section shall be deemed to be a sentence or part of a sentence, as the case may be.
 
 (7) The particulars of any cancellation, disqualification, or endorsement under this section, and the particulars of the conviction relating thereto, shall be notified in writing to the Director-General by the Registrar of the court.
 
 1960 No 97 s 21; 1979 No 27 s 64
+
+<details><summary>Amendment history</summary>
+
+- Section 83(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM56084"></a>
 
@@ -3094,11 +3144,12 @@ In this Part, unless the context otherwise requires,—
 
 (2) Subsection (1) applies to a person who continues, after the commencement of this section, to conduct a specified biotechnical procedure that was begun before that commencement.
 
-(3) Every person commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 6 months or to a fine not exceeding $200,000 who contravenes subsection (1).
+(3) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 6 months or to a fine not exceeding $200,000 who contravenes subsection (1).
 
 <details><summary>Amendment history</summary>
 
 - Section 96B: inserted, on 28 May 2002, by section 6 of the Medicines (Restricted Biotechnical Procedures) Amendment Act 2002 (2002 No 14).
+- Section 96B(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3537,9 +3588,15 @@ The Governor-General may from time to time, by Order in Council, add to or omit 
 
 (3) The disclosure of any information pursuant to subsection (2) shall not prejudice any application subsequently made for a patent.
 
-(4) Every person commits an offence against this Act and is liable to a fine not exceeding $1,000 who fails to comply with any requirement under subsection (2).
+(4) Every person commits an offence against this Act and is liable on conviction to a fine not exceeding $1,000 who fails to comply with any requirement under subsection (2).
 
 1969 No 7 ss 39(5), 47
+
+<details><summary>Amendment history</summary>
+
+- Section 107(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM56585"></a>
 
@@ -3836,13 +3893,9 @@ Varicose veins
 
 see section 2
 
-<a id="DLM4002520"></a>
-
 #### 1 Title
 
 This Act is the [Human Assisted Reproductive Technology Act 2004](../2004/92-human-assisted-reproductive-technology-act-2004.md#DLM319240).
-
-<a id="DLM4002521"></a>
 
 #### 2 Commencement
 
@@ -3854,8 +3907,6 @@ This Act is the [Human Assisted Reproductive Technology Act 2004](../2004/92-hum
 
 ### Amendments to other enactments
 
-<a id="DLM4002532"></a>
-
 #### 86 Amendment to Medicines Act 1981
 
 (1), (2) *Amendment(s) incorporated in the Act(s)*.
@@ -3866,7 +3917,7 @@ This Act is the [Human Assisted Reproductive Technology Act 2004](../2004/92-hum
 
 ### 1 General
 
-This is a reprint of the Medicines Act 1981. The reprint incorporates all the amendments to the Act as at 22 September 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Medicines Act 1981. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3878,7 +3929,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -3907,6 +3958,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
+
 Medicines (Deferral of Expiry of Part 7A) Order 2011 (SR 2011/283): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/283-medicines-deferral-of-expiry-of-part-7a-order-2011.md)
 
 Environmental Protection Authority Act 2011 (2011 No 14): [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997)
@@ -3923,7 +3976,7 @@ Veterinarians Act 2005 (2005 No 126): [section 105](../2005/126-veterinarians-ac
 
 [Medicines Amendment Act 2005](../2005/60-medicines-amendment-act-2005.md#DLM348437) (2005 No 60)
 
-[Human Assisted Reproductive Technology Act 2004](../2004/92-human-assisted-reproductive-technology-act-2004.md#DLM319240) (2004 No 92): section 86(1), (2)
+Human Assisted Reproductive Technology Act 2004 (2004 No 92): [section 86(1), (2)](../2004/92-human-assisted-reproductive-technology-act-2004.md#DLM319827)
 
 Corrections Act 2004 (2004 No 50): [section 206](../2004/50-corrections-act-2004.md#DLM297136)
 
