@@ -9,9 +9,9 @@ assent: "1950-11-23"
 
 # Crown Proceedings Act 1950
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/54-crown-proceedings-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1950/54-crown-proceedings-act-1950.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1950/54-crown-proceedings-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/public/1950/54/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/54-crown-proceedings-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1950/54-crown-proceedings-act-1950.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1950/54-crown-proceedings-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/public/1950/54/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2011
+**Version as at:** 1 July 2013
 
 **Assent:** 23 November 1950
 
@@ -337,7 +337,7 @@ Crown Proceedings Act 1947 s 16 (UK)
 
 (1H) In any proceedings for the recovery of a debt or damages, being proceedings in which a certificate is so filed, the certificate shall, in the absence of proof to the contrary, be sufficient evidence of the matters therein stated regarding the appointment and the non-revocation of the warrant.
 
-(1I) Every person commits an offence and is liable on summary conviction to a fine not exceeding $100 who wilfully or negligently signs any such certificate if the certificate is false in a material respect.
+(1I) Every person commits an offence and is liable on conviction to a fine not exceeding $100 who wilfully or negligently signs any such certificate if the certificate is false in a material respect.
 
 (2) Every person so appointed to sue on behalf of the Crown shall sue in his own name with the addition of the words “suing on behalf of the Crown”, or words to the like effect.
 
@@ -361,6 +361,7 @@ Crown Proceedings Act 1947 s 16 (UK)
 - Section 15(1G): inserted, on 8 November 1974, by section 2(2) of the Crown Proceedings Amendment Act 1974 (1974 No 81).
 - Section 15(1H): inserted, on 8 November 1974, by section 2(2) of the Crown Proceedings Amendment Act 1974 (1974 No 81).
 - Section 15(1I): inserted, on 8 November 1974, by section 2(2) of the Crown Proceedings Amendment Act 1974 (1974 No 81).
+- Section 15(1I): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -976,7 +977,7 @@ Dated at: \[*place, date*\]<br>Signature:<br>(Registrar)
 
 ### 1 General
 
-This is a reprint of the Crown Proceedings Act 1950. The reprint incorporates all the amendments to the Act as at 1 January 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Crown Proceedings Act 1950. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1016,6 +1017,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033287)
 
