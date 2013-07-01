@@ -9,9 +9,9 @@ assent: "2011-05-09"
 
 # Land Transport (Road Safety and Other Matters) Amendment Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/13/en/2012-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/13/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 September 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 9 May 2011
 
@@ -705,18 +705,18 @@ The following section is inserted after [section 57](../1998/110-land-transport-
 
 > #### 57AA Contravention of specified breath or blood alcohol limit by holder of alcohol interlock licence or zero alcohol licence
 >
-> (1) A person who holds an alcohol interlock licence or a zero alcohol licence commits a summary offence if the person drives or attempts to drive a motor vehicle on a road while the person’s breath, as ascertained by an evidential breath test subsequently undergone by the person under section 69, contains alcohol but the proportion of alcohol does not exceed 400 micrograms of alcohol per litre of breath.
+> (1) A person who holds an alcohol interlock licence or a zero alcohol licence commits an offence if the person drives or attempts to drive a motor vehicle on a road while the person’s breath, as ascertained by an evidential breath test subsequently undergone by the person under section 69, contains alcohol but the proportion of alcohol does not exceed 400 micrograms of alcohol per litre of breath.
 >
-> (2) A person who holds an alcohol interlock licence or a zero alcohol licence commits a summary offence if the person drives or attempts to drive a motor vehicle on a road while the person’s blood, as ascertained from an analysis of a blood specimen subsequently taken from the person under section 72 or 73, contains alcohol but the proportion of alcohol does not exceed 80 milligrams of alcohol per 100 millilitres of blood.
+> (2) A person who holds an alcohol interlock licence or a zero alcohol licence commits an offence if the person drives or attempts to drive a motor vehicle on a road while the person’s blood, as ascertained from an analysis of a blood specimen subsequently taken from the person under section 72 or 73, contains alcohol but the proportion of alcohol does not exceed 80 milligrams of alcohol per 100 millilitres of blood.
 >
 > (3) If a person is convicted of an offence against subsection (1) or (2),—
 >
 > - (a) the maximum penalty is imprisonment for a term not exceeding 3 months or a fine not exceeding $2,250; and
 > - (b) the court must order the person to be disqualified from holding or obtaining a driver licence for 3 months or more.
 >
-> (4) A person who holds an alcohol interlock licence or a zero alcohol licence commits an indictable offence if the person drives or attempts to drive a motor vehicle on a road while the proportion of alcohol in the person’s breath, as ascertained by an evidential breath test subsequently undergone by the person under section 69, exceeds 400 micrograms of alcohol per litre of breath.
+> (4) A person who holds an alcohol interlock licence or a zero alcohol licence commits an offence if the person drives or attempts to drive a motor vehicle on a road while the proportion of alcohol in the person’s breath, as ascertained by an evidential breath test subsequently undergone by the person under section 69, exceeds 400 micrograms of alcohol per litre of breath.
 >
-> (5) A person who holds an alcohol interlock licence or a zero alcohol licence commits an indictable offence if the person drives or attempts to drive a motor vehicle on a road while the proportion of alcohol in the person’s blood, as ascertained from an analysis of a blood specimen subsequently taken from the person under section 72 or 73, exceeds 80 milligrams of alcohol per 100 millilitres of blood.
+> (5) A person who holds an alcohol interlock licence or a zero alcohol licence commits an offence if the person drives or attempts to drive a motor vehicle on a road while the proportion of alcohol in the person’s blood, as ascertained from an analysis of a blood specimen subsequently taken from the person under section 72 or 73, exceeds 80 milligrams of alcohol per 100 millilitres of blood.
 >
 > (6) If a person is convicted of an offence against subsection (4) or (5),—
 >
@@ -724,6 +724,12 @@ The following section is inserted after [section 57](../1998/110-land-transport-
 > - (b) the court must order the person to be disqualified from holding or obtaining a driver licence for 1 year or more.
 >
 > (7) The imposition of a mandatory disqualification under this section is subject to section 81.
+
+<details><summary>Amendment history</summary>
+
+- Section 26: amended, on 1 July 2013, by [section 413](81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM3231190"></a>
 
@@ -2932,7 +2938,7 @@ Paragraph (a) of the item relating to Class 6 in [clause 19](../../../secondary-
 
 ### 1 General
 
-This is a reprint of the Land Transport (Road Safety and Other Matters) Amendment Act 2011. The reprint incorporates all the amendments to the Act as at 10 September 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport (Road Safety and Other Matters) Amendment Act 2011. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2974,3 +2980,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Land Transport (Road Safety and Other Matters) Amendment Act 2011 Commencement Order 2012](../../../secondary-legislation/pco-drafted/2012/203-land-transport-road-safety-and-other-matters-amendment-act-2011-commencement.md#DLM4628600) (SR 2012/203)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](81-criminal-procedure-act-2011.md#DLM3360714)
