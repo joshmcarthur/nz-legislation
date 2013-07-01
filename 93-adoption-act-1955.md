@@ -9,9 +9,9 @@ assent: "1955-10-27"
 
 # Adoption Act 1955
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/93-adoption-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/93-adoption-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/93-adoption-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/93/en/2011-08-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/93-adoption-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/93-adoption-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/93-adoption-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/93/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 August 2011
+**Version as at:** 1 July 2013
 
 **Assent:** 27 October 1955
 
@@ -849,7 +849,7 @@ Adoption Act 1950 s 38 (UK)
 
 <a id="DLM293334"></a>
 
-#### 27 Summary offences
+#### 27 Offences
 
 (1) Every person commits an offence against this section who,—
 
@@ -860,13 +860,14 @@ Adoption Act 1950 s 38 (UK)
 - (e) publishes any advertisement in contravention of [section 26](#DLM293330):
 - (f) makes any false statement for the purpose of obtaining or opposing an interim order or adoption order or any variation or discharge of any such order.
 
-(2) Every person who commits an offence against this section shall be liable on summary conviction before a District Court Judge to imprisonment for a term not exceeding 3 months or to a fine not exceeding $15,000 or to both.
+(2) Every person who commits an offence against this section shall be liable on conviction before a District Court Judge to imprisonment for a term not exceeding 3 months or to a fine not exceeding $15,000 or to both.
 
 (3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Section 27 heading: amended, on 17 August 2011, by [section 5(1)](../2011/60-adoption-amendment-act-2011.md#DLM3314948) of the Adoption Amendment Act 2011 (2011 No 60).
+- Section 27 heading: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 27(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 27(2): amended, on 1 January 1999, by [section 28](../1997/109-adoption-intercountry-act-1997.md#DLM423063) of the Adoption (Intercountry) Act 1997 (1997 No 109).
 - Section 27(3): repealed, on 17 August 2011, by [section 5(2)](../2011/60-adoption-amendment-act-2011.md#DLM3314948) of the Adoption Amendment Act 2011 (2011 No 60).
 
@@ -878,11 +879,12 @@ Adoption Act 1950 s 38 (UK)
 
 (1) Every person commits an offence who induces another person, by fraud, duress, undue influence (by payment or otherwise), or other improper means, to consent to an adoption.
 
-(2) Every person who commits an offence under subsection (1) is liable on conviction on indictment to imprisonment for a term not exceeding 7 years.
+(2) Every person who commits an offence under subsection (1) is liable on conviction to imprisonment for a term not exceeding 7 years.
 
 <details><summary>Amendment history</summary>
 
 - Section 27A: inserted, on 17 August 2011, by [section 6](../2011/60-adoption-amendment-act-2011.md#DLM3314949) of the Adoption Amendment Act 2011 (2011 No 60).
+- Section 27A(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1102,7 +1104,7 @@ The enactments specified in [Schedule 1](#DLM293344) are hereby amended in the m
 
 ### 1 General
 
-This is a reprint of the Adoption Act 1955. The reprint incorporates all the amendments to the Act as at 17 August 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Adoption Act 1955. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1142,6 +1144,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Adoption Amendment Act 2011](../2011/60-adoption-amendment-act-2011.md#DLM3314942) (2011 No 60)
 
