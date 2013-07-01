@@ -10,9 +10,9 @@ gazetted: "2005-09-01"
 
 # Medicines (Designated Prescriber: Optometrists) Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/256-medicines-designated-prescriber-optometrists-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/256-medicines-designated-prescriber-optometrists-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/256-medicines-designated-prescriber-optometrists-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/256/en/2007-08-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/256-medicines-designated-prescriber-optometrists-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/256-medicines-designated-prescriber-optometrists-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/256-medicines-designated-prescriber-optometrists-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/256/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 August 2007
+**Version as at:** 1 July 2013
 
 Silvia Cartwright, Governor-General
 
@@ -126,7 +126,13 @@ To prescribe an optometric medicine, an optometrist must—
 
 (2) A person commits an offence if he or she contravenes or fails to comply with subclause (1).
 
-(3) The offence is punishable on summary conviction by a fine not more than $500.
+(3) The offence is punishable on conviction by a fine not more than $500.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(3): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM348621"></a>
 
@@ -177,7 +183,7 @@ Date of notification in *Gazette*: 1 September 2005.
 
 ### 1 General
 
-This is a reprint of the Medicines (Designated Prescriber: Optometrists) Regulations 2005. The reprint incorporates all the amendments to the regulations as at 2 August 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Medicines (Designated Prescriber: Optometrists) Regulations 2005. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -217,5 +223,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Medicines (Designated Prescriber: Optometrists) Amendment Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/183-medicines-designated-prescriber-optometrists-amendment-regulations-2007.md) (SR 2007/183)
