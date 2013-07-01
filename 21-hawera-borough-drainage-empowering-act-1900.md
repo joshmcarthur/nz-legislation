@@ -9,19 +9,23 @@ assent: "1900-10-20"
 
 # Hawera Borough Drainage Empowering Act 1900
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1900/21-hawera-borough-drainage-empowering-act-1900.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1900/21-hawera-borough-drainage-empowering-act-1900.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1900/21-hawera-borough-drainage-empowering-act-1900.md) · [Official version](https://www.legislation.govt.nz/act/local/1900/21/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1900/21-hawera-borough-drainage-empowering-act-1900.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1900/21-hawera-borough-drainage-empowering-act-1900.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1900/21-hawera-borough-drainage-empowering-act-1900.md) · [Official version](https://www.legislation.govt.nz/act/local/1900/21/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2013
 
 **Assent:** 20 October 1900
 
-An Act to confer Drainage-powers upon the Mayor, Councillors, and Burgesses of the Borough of Hawera.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+An Act to confer drainage-powers upon the Mayor, Councillors, and Burgesses of the Borough of Hawera.
 
 <a id="DLM27640"></a>
 
 #### 1 Short Title
 
-The Short Title of this Act is The Hawera Borough Drainage Empowering Act 1900.
+The Short Title of this Act is the Hawera Borough Drainage Empowering Act 1900.
 
 <a id="DLM27641"></a>
 
@@ -35,19 +39,19 @@ In this Act, if not inconsistent with the context,—
 
 **Corporation** means the Mayor, Councillors, and Burgesses of the Borough of Hawera
 
-**Public drain** means a public drain within the meaning of The Municipal Corporations Act 1886, now or hereafter to be vested in the Corporation within the meaning of that Act
+**public drain** means a public drain within the meaning of the Municipal Corporations Act 1886, now or hereafter to be vested in the Corporation within the meaning of that Act
 
-**Private drain** means any drain, not being a public drain, whereby any land or building, or lands or buildings, is or are drained into a public drain, covered or other watercourse, or street-channel
+**private drain** means any drain, not being a public drain, whereby any land or building, or lands or buildings, is or are drained into a public drain, covered or other watercourse, or street-channel
 
-**Sewage** means all sewage and drainage not being surface-water arising from any building
+**sewage** means all sewage and drainage not being surface-water arising from any building
 
-**Surface-water** includes rain-water from any roof
+**surface-water** includes rain-water from any roof
 
-**Owner** of any land or building means the person named in the valuation-roll for the time being in force in the district in which such land or building is situate
+**owner** of any land or building means the person named in the valuation-roll for the time being in force in the district in which such land or building is situate
 
-**Covered watercourse** means any stream or watercourse into which any sewage or surface-water is led, and that, for any portion of its length, is enclosed or partly enclosed by timberwork, brickwork, ironwork, or otherwise; but no portion of the length that is neither wholly nor partly enclosed shall be included in the term
+**covered watercourse** means any stream or watercourse into which any sewage or surface-water is led, and that, for any portion of its length, is enclosed or partly enclosed by timberwork, brickwork, ironwork, or otherwise; but no portion of the length that is neither wholly nor partly enclosed shall be included in the term
 
-**Public notice** has the meaning assigned to these words in The Municipal Corporations Act 1886
+**public notice** has the meaning assigned to these words in the Municipal Corporations Act 1886
 
 **Drainage Engineer** means the officer of the Council for the time being in charge of the main drainage-works of the borough.
 
@@ -77,7 +81,7 @@ The foregoing powers shall, among other things, enable the Council to require an
 
 #### 4 Power to Council where existing private drain passes through several separately owned premises
 
-In any case in which any such existing private drain passes through or serves several separately owned premises, or any such new private drain is to pass or serve, the Council shall notify the respective owners of such premises to execute, provide, and do such parts of the works, materials, and things under section [three](#DLM27664) hereof as the Council shall in and by the respective notices served on such owners direct; or the Council may in any such case elect to do the whole work, upon notifying such respective owners as aforesaid. The Council may by notice declare that any existing or new drain in question shall, as from the time to be mentioned in that behalf in the notice, become a public drain, and the same shall without any other proceeding become a public drain accordingly.
+In any case in which any such existing private drain passes through or serves several separately owned premises, or any such new private drain is to pass or serve, the Council shall notify the respective owners of such premises to execute, provide, and do such parts of the works, materials, and things under [section 3](#DLM27664) as the Council shall in and by the respective notices served on such owners direct; or the Council may in any such case elect to do the whole work, upon notifying such respective owners as aforesaid. The Council may by notice declare that any existing or new drain in question shall, as from the time to be mentioned in that behalf in the notice, become a public drain, and the same shall without any other proceeding become a public drain accordingly.
 
 <a id="DLM27666"></a>
 
@@ -89,19 +93,19 @@ The Council may enclose and cover in any stream or watercourse within the city w
 
 #### 6 Money due by owners of premises may be paid by instalments
 
-Every sum of money payable by an owner of any premises under or by virtue of any provision of this Act hereinbefore or hereinafter contained, for or in respect of any works, materials, or things executed, provided, or done by the Council in pursuance of this Act or of any by-law made hereunder, may be divided into instalments extending over ten years, with interest at the rate of four dollars fifty cents per centum per annum added, and each such instalment shall be recoverable in like manner in every respect as if it were a general rate of the borough duly made in respect of the premises in question under the statutory provisions under which the general rate of the borough should for the time being be made, subject nevertheless to the following conditions:—
+Every sum of money payable by an owner of any premises under or by virtue of any provision of this Act hereinbefore or hereinafter contained, for or in respect of any works, materials, or things executed, provided, or done by the Council in pursuance of this Act or of any by-law made hereunder, may be divided into instalments extending over 10 years, with interest at the rate of $4.50 per centum per annum added, and each such instalment shall be recoverable in like manner in every respect as if it were a general rate of the borough duly made in respect of the premises in question under the statutory provisions under which the general rate of the borough should for the time being be made, subject nevertheless to the following conditions:
 
 (1) The owner for the time being of the premises in question shall in all cases be deemed the person primarily liable for payment.
 
-(2) The first instalment shall become due on the first half-yearly day for payment of such general rate happening at least three calendar months after the date, to be certified in writing by the Drainage Engineer, of the completion of the work in respect whereof the payment is to be made. The remaining instalments shall respectively become due on the nineteen succeeding half-yearly days for payment of the general rates.
+(2) The first instalment shall become due on the first half-yearly day for payment of such general rate happening at least 3 calendar months after the date, to be certified in writing by the Drainage Engineer, of the completion of the work in respect whereof the payment is to be made. The remaining instalments shall respectively become due on the 19 succeeding half-yearly days for payment of the general rates.
 
 (3) A separate book shall be kept by the Collector of Rates to the Council in which particulars of all such instalments, and of the works in respect whereof they are payable, and the dates for payment thereof, and of the names of the persons paying the same, shall be entered, which book shall be *prima facie* evidence of the correctness of its contents.
 
-(4) The owner for the time being may at any time, on giving to the Council one calendar month's previous written notice, pay to the Corporation, and the Corporation may receive, the whole of the unpaid parts of such sum of money, and such owner shall be entitled to a rebate representing the future interest.
+(4) The owner for the time being may at any time, on giving to the Council 1 calendar month's previous written notice, pay to the Corporation, and the Corporation may receive, the whole of the unpaid parts of such sum of money, and such owner shall be entitled to a rebate representing the future interest.
 
 <details><summary>Amendment history</summary>
 
-- The words “four dollars fifty cents” were substituted, as from 10 July 1967, for the words “four pounds ten shillings” pursuant to section [7(2)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+- The words “four dollars fifty cents” were substituted, as from 10 July 1967, for the words “four pounds ten shillings” pursuant to [section 7(2)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
 
 </details>
 
@@ -109,7 +113,7 @@ Every sum of money payable by an owner of any premises under or by virtue of any
 
 #### 7 Power to make by-laws under preceding sections
 
-The Council may, in manner provided by [Local Government Act 1974](../../public/1974/66-local-government-act-1974.md#DLM415531), from time to time make, alter, and repeal, and bring into force, all such by-laws as it shall think proper and reasonable for the purpose of carrying out or giving further effect to the provisions of sections [three](#DLM27664), [four](#DLM27665), [five](#DLM27666), and [six](#DLM27667) hereof, and in particular, but not so as to limit the foregoing general power, the Council may by any such by-law,—
+The Council may, in manner provided by the [Local Government Act 1974](../../public/1974/66-local-government-act-1974.md#DLM415531), from time to time make, alter, and repeal, and bring into force, all such by-laws as it shall think proper and reasonable for the purpose of carrying out or giving further effect to the provisions of [sections 3](#DLM27664), [4](#DLM27665), [5](#DLM27666), and [6](#DLM27667) hereof, and in particular, but not so as to limit the foregoing general power, the Council may by any such by-law,—
 
 (1) Prescribe the forms of any notices, and direct by whom the same shall or may be signed, and the manner of service thereof;
 
@@ -123,7 +127,7 @@ The Council may, in manner provided by [Local Government Act 1974](../../public/
 
 <details><summary>Amendment history</summary>
 
-- A reference to the Municipal Corporations Act 1900 was substituted, as from 1 January 1901, for a reference to the Municipal Corporations Act 1886 pursuant to section 433 Municipal Corporations Act 1900 (1900 No 50). That reference was in turn substituted, as from 4 August 1908, by a reference to the Municipal Corporations Act 1908 pursuant to section 1(2) Municipal Corporations Act 1908 (1908 No 124). That reference was in turn substituted, as from 1 April 1921, by a reference to the Municipal Corporations Act 1920 pursuant to section 385(1) Municipal Corporations Act 1920 (1920 No 48). That reference was in turn substituted, as from 20 December 1933, by a reference to the Municipal Corporations Act 1933 pursuant to section 393(1) Municipal Corporations Act 1933 (1933 No 30). That reference was in turn substituted, as from 1 April 1955, by a reference to the Municipal Corporations Act 1954 pursuant to section 413 Municipal Corporations Act 1954 (1954 No 76). That reference was in turn substituted, as from 1 April 1980, by a reference to the Local Government Act 1974 pursuant to section [9(1)](../../public/1979/59-local-government-amendment-act-1979.md#DLM34673) Local Government Amendment Act 1979 (1979 No 59).
+- A reference to the Municipal Corporations Act 1900 was substituted, as from 1 January 1901, for a reference to the Municipal Corporations Act 1886 pursuant to section 433 Municipal Corporations Act 1900 (1900 No 50). That reference was in turn substituted, as from 4 August 1908, by a reference to the Municipal Corporations Act 1908 pursuant to section 1(2) Municipal Corporations Act 1908 (1908 No 124). That reference was in turn substituted, as from 1 April 1921, by a reference to the Municipal Corporations Act 1920 pursuant to section 385(1) Municipal Corporations Act 1920 (1920 No 48). That reference was in turn substituted, as from 20 December 1933, by a reference to the Municipal Corporations Act 1933 pursuant to section 393(1) Municipal Corporations Act 1933 (1933 No 30). That reference was in turn substituted, as from 1 April 1955, by a reference to the Municipal Corporations Act 1954 pursuant to section 413 Municipal Corporations Act 1954 (1954 No 76). That reference was in turn substituted, as from 1 April 1980, by a reference to the Local Government Act 1974 pursuant to [section 9(1)](../../public/1979/59-local-government-amendment-act-1979.md#DLM34673) Local Government Amendment Act 1979 (1979 No 59).
 
 </details>
 
@@ -131,7 +135,7 @@ The Council may, in manner provided by [Local Government Act 1974](../../public/
 
 #### 8 Power to make by-laws as to drainage and sanitation
 
-The Council may, in manner provided by [Local Government Act 1974](../../public/1974/66-local-government-act-1974.md#DLM415531), make, alter, repeal, and bring into force all such by-laws as they shall think proper and reasonable with respect to the subject of drainage and sanitation, and in particular, but without limiting the generality of this section, the Council may by any such by-law provide as to all or any of the following matters:—
+The Council may, in manner provided by the [Local Government Act 1974](../../public/1974/66-local-government-act-1974.md#DLM415531), make, alter, repeal, and bring into force all such by-laws as they shall think proper and reasonable with respect to the subject of drainage and sanitation, and in particular, but without limiting the generality of this section, the Council may by any such by-law provide as to all or any of the following matters:
 
 (1) For prescribing the size, materials, construction, grade, ventilation, and other particulars of all private drains laid or to be laid within the borough, and compelling the providing and laying of private drains by the owners or occupiers of private premises;
 
@@ -165,7 +169,7 @@ The Council may, in manner provided by [Local Government Act 1974](../../public/
 
 <details><summary>Amendment history</summary>
 
-- A reference to the Municipal Corporations Act 1900 was substituted, as from 1 January 1901, for a reference to the Municipal Corporations Act 1886 pursuant to section 433 Municipal Corporations Act 1900 (1900 No 50). That reference was in turn substituted, as from 4 August 1908, by a reference to the Municipal Corporations Act 1908 pursuant to section 1(2) Municipal Corporations Act 1908 (1908 No 124). That reference was in turn substituted, as from 1 April 1921, by a reference to the Municipal Corporations Act 1920 pursuant to section 385(1) Municipal Corporations Act 1920 (1920 No 48). That reference was in turn substituted, as from 20 December 1933, by a reference to the Municipal Corporations Act 1933 pursuant to section 393(1) Municipal Corporations Act 1933 (1933 No 30). That reference was in turn substituted, as from 1 April 1955, by a reference to the Municipal Corporations Act 1954 pursuant to section 413 Municipal Corporations Act 1954 (1954 No 76). That reference was in turn substituted, as from 1 April 1980, by a reference to the Local Government Act 1974 pursuant to section [9(1)](../../public/1979/59-local-government-amendment-act-1979.md#DLM34673) Local Government Amendment Act 1979 (1979 No 59).
+- A reference to the Municipal Corporations Act 1900 was substituted, as from 1 January 1901, for a reference to the Municipal Corporations Act 1886 pursuant to section 433 Municipal Corporations Act 1900 (1900 No 50). That reference was in turn substituted, as from 4 August 1908, by a reference to the Municipal Corporations Act 1908 pursuant to section 1(2) Municipal Corporations Act 1908 (1908 No 124). That reference was in turn substituted, as from 1 April 1921, by a reference to the Municipal Corporations Act 1920 pursuant to section 385(1) Municipal Corporations Act 1920 (1920 No 48). That reference was in turn substituted, as from 20 December 1933, by a reference to the Municipal Corporations Act 1933 pursuant to section 393(1) Municipal Corporations Act 1933 (1933 No 30). That reference was in turn substituted, as from 1 April 1955, by a reference to the Municipal Corporations Act 1954 pursuant to section 413 Municipal Corporations Act 1954 (1954 No 76). That reference was in turn substituted, as from 1 April 1980, by a reference to the Local Government Act 1974 pursuant to [section 9(1)](../../public/1979/59-local-government-amendment-act-1979.md#DLM34673) Local Government Amendment Act 1979 (1979 No 59).
 
 </details>
 
@@ -185,11 +189,11 @@ The production of any document purporting to be a copy of any by-law made in who
 
 #### 11 By laws, how made and enforced
 
-Subject to the special provisions of this Act, all the provisions of [Local Government Act 1974](../../public/1974/66-local-government-act-1974.md#DLM415531), relative to the making, bringing into force, and enforcing of by-laws, and providing penalties and continuing penalties for the breach thereof, and to application for an injunction to restrain the further continuing of such breach, shall so far as applicable extend and apply to the case of all by-laws made under the authority of this Act.
+Subject to the special provisions of this Act, all the provisions of the [Local Government Act 1974](../../public/1974/66-local-government-act-1974.md#DLM415531), relative to the making, bringing into force, and enforcing of by-laws, and providing penalties and continuing penalties for the breach thereof, and to application for an injunction to restrain the further continuing of such breach, shall so far as applicable extend and apply to the case of all by-laws made under the authority of this Act.
 
 <details><summary>Amendment history</summary>
 
-- A reference to the Municipal Corporations Act 1900 was substituted, as from 1 January 1901, for a reference to the Municipal Corporations Act 1886 pursuant to section 433 Municipal Corporations Act 1900 (1900 No 50). That reference was in turn substituted, as from 4 August 1908, by a reference to the Municipal Corporations Act 1908 pursuant to section 1(2) Municipal Corporations Act 1908 (1908 No 124). That reference was in turn substituted, as from 1 April 1921, by a reference to the Municipal Corporations Act 1920 pursuant to section 385(1) Municipal Corporations Act 1920 (1920 No 48). That reference was in turn substituted, as from 20 December 1933, by a reference to the Municipal Corporations Act 1933 pursuant to section 393(1) Municipal Corporations Act 1933 (1933 No 30). That reference was in turn substituted, as from 1 April 1955, by a reference to the Municipal Corporations Act 1954 pursuant to section 413 Municipal Corporations Act 1954 (1954 No 76). That reference was in turn substituted, as from 1 April 1980, by a reference to the Local Government Act 1974 pursuant to section [9(1)](../../public/1979/59-local-government-amendment-act-1979.md#DLM34673) Local Government Amendment Act 1979 (1979 No 59).
+- A reference to the Municipal Corporations Act 1900 was substituted, as from 1 January 1901, for a reference to the Municipal Corporations Act 1886 pursuant to section 433 Municipal Corporations Act 1900 (1900 No 50). That reference was in turn substituted, as from 4 August 1908, by a reference to the Municipal Corporations Act 1908 pursuant to section 1(2) Municipal Corporations Act 1908 (1908 No 124). That reference was in turn substituted, as from 1 April 1921, by a reference to the Municipal Corporations Act 1920 pursuant to section 385(1) Municipal Corporations Act 1920 (1920 No 48). That reference was in turn substituted, as from 20 December 1933, by a reference to the Municipal Corporations Act 1933 pursuant to section 393(1) Municipal Corporations Act 1933 (1933 No 30). That reference was in turn substituted, as from 1 April 1955, by a reference to the Municipal Corporations Act 1954 pursuant to section 413 Municipal Corporations Act 1954 (1954 No 76). That reference was in turn substituted, as from 1 April 1980, by a reference to the Local Government Act 1974 pursuant to [section 9(1)](../../public/1979/59-local-government-amendment-act-1979.md#DLM34673) Local Government Amendment Act 1979 (1979 No 59).
 
 </details>
 
@@ -197,7 +201,7 @@ Subject to the special provisions of this Act, all the provisions of [Local Gove
 
 #### 12 Percentages on instalments
 
-If any owner shall by direction of the Council execute any work under this Act, or under any by-law made in pursuance hereof, or shall pay any instalment under section [six](#DLM27667) hereof, and at the time (to be certified under the hand of the Drainage Engineer) of the completion of such work the premises whereon or for which such work has been executed shall be held by a tenant under him having a term of at least three years then unexpired, such owner may recover from such tenant, in the like manner as if the same were rent reserved under the tenancy, five per centum per annum during the unexpired term of such tenancy on the cost of the work so executed by him, or, as the case may be, on each such instalment paid by him, such percentage to be computed from the date of the payment of such cost or instalment, and to be payable at the end of each year during the residue of the said term. If the tenant paying such percentage shall at the time of such payment have a tenant under him with at least three years' unexpired tenancy, he may recover the amount so paid by him from such last-mentioned tenant.
+If any owner shall by direction of the Council execute any work under this Act, or under any by-law made in pursuance hereof, or shall pay any instalment under [section 6](#DLM27667), and at the time (to be certified under the hand of the Drainage Engineer) of the completion of such work the premises whereon or for which such work has been executed shall be held by a tenant under him having a term of at least 3 years then unexpired, such owner may recover from such tenant, in the like manner as if the same were rent reserved under the tenancy, 5 per centum per annum during the unexpired term of such tenancy on the cost of the work so executed by him, or, as the case may be, on each such instalment paid by him, such percentage to be computed from the date of the payment of such cost or instalment, and to be payable at the end of each year during the residue of the said term. If the tenant paying such percentage shall at the time of such payment have a tenant under him with at least 3 years' unexpired tenancy, he may recover the amount so paid by him from such last-mentioned tenant.
 
 <a id="DLM27678"></a>
 
@@ -207,19 +211,19 @@ The Council may also, without liability to compensation, erect any buildings, st
 
 <a id="DLM27679"></a>
 
-#### 14 Section 264 of The Municipal Corporations Act 1886, to apply to rights-of-way
+#### 14 Section 264 of the Municipal Corporations Act 1886, to apply to rights-of-way
 
-Section two hundred and sixty-four of The Municipal Corporations Act 1886, shall, so far as regards the Corporation and the Council and the borough, extend and apply to all rights-of-way, as defined in that Act, used or intended to be used as an access to three or more buildings. The Council, in exercising the powers conferred by the said section two hundred and sixty-four, may require any works that are to be done thereunder to be constructed at such levels and generally in such manner as to avoid interference, or possible interference, with any public or private drain, or any covered watercourse or street-channel.
+Section 264 of the Municipal Corporations Act 1886, shall, so far as regards the Corporation and the Council and the borough, extend and apply to all rights-of-way, as defined in that Act, used or intended to be used as an access to 3 or more buildings. The Council, in exercising the powers conferred by the said section 264, may require any works that are to be done thereunder to be constructed at such levels and generally in such manner as to avoid interference, or possible interference, with any public or private drain, or any covered watercourse or street-channel.
 
 <a id="DLM27680"></a>
 
 #### 15 Proceedings in case of default by owners to do works under this Act
 
-Whenever under this or any other Act, or any by-law of the borough, any owner or occupier of private premises in the borough shall be liable to execute, provide, or do any works, materials, or things on or in connection with such premises with respect to the drainage or sanitation thereof, and shall make default in commencing so to do for seven days after the expiration of the notice requiring him to do the work, or, if the work shall be certified in writing by any duly qualified medical practitioner, or any officer of the Council, to be of an urgent nature, and the contents of such certificate shall have been communicated to such owner or occupier, then if such default shall be made for twenty-four hours from the time of such communication, and if in either case such owner or occupier shall not thenceforth proceed with such work with all reasonable expedition, then the Council may, if it shall think fit, itself execute, provide, or do such works, materials, and things, and recover the cost thereof, to be conclusively certified in writing under the hand of the Drainage Engineer, with interest thereon at four dollars fifty cents per centum per annum, from such owner or occupier in any Court of competent jurisdiction. Such cost and interest shall until payment thereof be a charge upon the said premises. The Council may, if the work comes within sections [three to seven](#DLM27664) hereof, both inclusive, elect to recover such cost and interest under section [six](#DLM27667) hereof.
+Whenever under this or any other Act, or any by-law of the borough, any owner or occupier of private premises in the borough shall be liable to execute, provide, or do any works, materials, or things on or in connection with such premises with respect to the drainage or sanitation thereof, and shall make default in commencing so to do for 7 days after the expiration of the notice requiring him to do the work, or, if the work shall be certified in writing by any duly qualified medical practitioner, or any officer of the Council, to be of an urgent nature, and the contents of such certificate shall have been communicated to such owner or occupier, then if such default shall be made for 24 hours from the time of such communication, and if in either case such owner or occupier shall not thenceforth proceed with such work with all reasonable expedition, then the Council may, if it shall think fit, itself execute, provide, or do such works, materials, and things, and recover the cost thereof, to be conclusively certified in writing under the hand of the Drainage Engineer, with interest thereon at $4.50 per centum per annum, from such owner or occupier in any Court of competent jurisdiction. Such cost and interest shall until payment thereof be a charge upon the said premises. The Council may, if the work comes within [sections 3 to 7](#DLM27664), both inclusive, elect to recover such cost and interest under [section 6](#DLM27667).
 
 <details><summary>Amendment history</summary>
 
-- The words “four dollars fifty cents” were substituted, as from 10 July 1967, for the words “four pounds ten shillings” pursuant to section [7(2)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+- The words “four dollars fifty cents” were substituted, as from 10 July 1967, for the words “four pounds ten shillings” pursuant to [section 7(2)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
 
 </details>
 
@@ -227,7 +231,7 @@ Whenever under this or any other Act, or any by-law of the borough, any owner or
 
 #### 16 Council may carry out works
 
-It shall be lawful for the Council, if it shall think fit, by agreement with and at the expense of the owner or occupier of any premises within the borough, to execute in or in connection with such premises any works in connection with the drainage or sanitation thereof which such owner or occupier may be desirous of having executed, or may be liable under this or any other Act or under any by-law of the borough to execute, and in case of such an agreement with an owner the same may stipulate that the expense of the work shall come within the operation of section [six](#DLM27667) hereof.
+It shall be lawful for the Council, if it shall think fit, by agreement with and at the expense of the owner or occupier of any premises within the borough, to execute in or in connection with such premises any works in connection with the drainage or sanitation thereof which such owner or occupier may be desirous of having executed, or may be liable under this or any other Act or under any by-law of the borough to execute, and in case of such an agreement with an owner the same may stipulate that the expense of the work shall come within the operation of [section 6](#DLM27667).
 
 <a id="DLM27683"></a>
 
@@ -239,7 +243,7 @@ The Council may in its discretion require any person whose premises are or are i
 
 #### 18 Drain not to be polluted
 
-The Council may refuse to admit into any public drain or covered watercourse any solid or liquid matter (other than ordinary household sewage or drainage) which would, in the opinion of the Council, prejudicially affect the same, or which would, from its temperature or nature or otherwise, be in the like opinion injurious. For the purposes of this section the Council may direct any private drains to be disconnected or closed by the owner or occupier thereof without being liable to pay any compensation therefor. Every person who, after being notified in writing by the Council of its objection to receive any such matter as aforesaid into any public drain or watercourse, shall lead or cause or suffer any such matter to be led into the same shall for each offence be liable to a penalty not exceeding ten dollars, and to a further penalty not exceeding ten dollars for every day or part of a day during which such offence shall continue.
+The Council may refuse to admit into any public drain or covered watercourse any solid or liquid matter (other than ordinary household sewage or drainage) which would, in the opinion of the Council, prejudicially affect the same, or which would, from its temperature or nature or otherwise, be in the like opinion injurious. For the purposes of this section the Council may direct any private drains to be disconnected or closed by the owner or occupier thereof without being liable to pay any compensation therefor. Every person who, after being notified in writing by the Council of its objection to receive any such matter as aforesaid into any public drain or watercourse, shall lead or cause or suffer any such matter to be led into the same shall for each offence be liable to a penalty not exceeding $10, and to a further penalty not exceeding $10 for every day or part of a day during which such offence shall continue.
 
 <details><summary>Amendment history</summary>
 
@@ -257,11 +261,11 @@ The Council, without being liable to pay any compensation in respect of so doing
 
 #### 20 Penalty for damaging works
 
-If any person wilfully or negligently destroys or injures any public or private drains or covered watercourse, or any building, erection, structure, method of ventilation, machinery, dam, tank, reservoir, or other work or thing being part of or connected with any drainage-works vested in or under control of the Council, or, not having the written authority of the Council in that behalf, makes any private drain connected with a public or private drain or covered watercourse, or in any way stops or obstructs or otherwise interferes with the same, he shall be liable to a penalty of not more than forty dollars; and the Council may replace or repair the property so destroyed or injured, or remove or alter, as it thinks fit, any such private drain, and may recover from such person in any Court of competent jurisdiction the full cost of any such work, or of removing any stoppage or obstruction effected by him, and of all damage done or caused by such person, the amount of such cost and damage to be conclusively ascertained by writing under the hand of the Drainage Engineer.
+If any person wilfully or negligently destroys or injures any public or private drains or covered watercourse, or any building, erection, structure, method of ventilation, machinery, dam, tank, reservoir, or other work or thing being part of or connected with any drainage-works vested in or under control of the Council, or, not having the written authority of the Council in that behalf, makes any private drain connected with a public or private drain or covered watercourse, or in any way stops or obstructs or otherwise interferes with the same, he shall be liable to a penalty of not more than $40; and the Council may replace or repair the property so destroyed or injured, or remove or alter, as it thinks fit, any such private drain, and may recover from such person in any Court of competent jurisdiction the full cost of any such work, or of removing any stoppage or obstruction effected by him, and of all damage done or caused by such person, the amount of such cost and damage to be conclusively ascertained by writing under the hand of the Drainage Engineer.
 
 <details><summary>Amendment history</summary>
 
-- The words “forty dollars” were substituted, as from 10 July 1967, for the words “twenty pounds” pursuant to section [7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+- The words “forty dollars” were substituted, as from 10 July 1967, for the words “twenty pounds” pursuant to [section 7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
 
 </details>
 
@@ -275,11 +279,11 @@ The Council may lead any surface-water into any stream or watercourse, whether c
 
 #### 22 Penalty on breach of Act or by-law
 
-If the occupier of any premises shall refuse or neglect to allow the owner thereof to carry into effect with respect to such premises any of the provisions of this Act, or of any by-law made hereunder, he shall be liable to a penalty not exceeding ten dollars for every day during the continuance of such refusal or neglect; and if the occupier of any premises, when requested by any officer of the Council to state the name and address of the owner thereof, shall refuse or wilfully omit to disclose or wilfully misstate the same, he shall be liable to a penalty not exceeding ten dollars.
+If the occupier of any premises shall refuse or neglect to allow the owner thereof to carry into effect with respect to such premises any of the provisions of this Act, or of any by-law made hereunder, he shall be liable to a penalty not exceeding $10 for every day during the continuance of such refusal or neglect; and if the occupier of any premises, when requested by any officer of the Council to state the name and address of the owner thereof, shall refuse or wilfully omit to disclose or wilfully misstate the same, he shall be liable to a penalty not exceeding $10.
 
 <details><summary>Amendment history</summary>
 
-- The words “ten dollars” were substituted, as from 10 July 1967, for the words “five pounds” pursuant to section [7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+- The words “ten dollars” were substituted, as from 10 July 1967, for the words “five pounds” pursuant to [section 7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
 
 </details>
 
@@ -287,11 +291,11 @@ If the occupier of any premises shall refuse or neglect to allow the owner there
 
 #### 23 Council may add to cost of works
 
-Whenever the Council shall, under the authority of this or any other Act, or any by-law heretofore or hereafter to be made by such Council, execute any drainage- or sanitation-works by agreement with any person, or by reason of any default or offence by any person, there shall be added to the actual cost of such work, in respect of the supervision thereof by the Council or its officers, a sum equal to two dollars fifty cents per centum of such actual cost, such sum for all purposes of this Act to be deemed part of such cost, and to be recoverable accordingly.
+Whenever the Council shall, under the authority of this or any other Act, or any by-law heretofore or hereafter to be made by such Council, execute any drainage- or sanitation-works by agreement with any person, or by reason of any default or offence by any person, there shall be added to the actual cost of such work, in respect of the supervision thereof by the Council or its officers, a sum equal to $2.50 per centum of such actual cost, such sum for all purposes of this Act to be deemed part of such cost, and to be recoverable accordingly.
 
 <details><summary>Amendment history</summary>
 
-- The words “two dollars fifty cents” were substituted, as from 10 July 1967, for the words “two pounds ten shillings” pursuant to section [7(2)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+- The words “two dollars fifty cents” were substituted, as from 10 July 1967, for the words “two pounds ten shillings” pursuant to [section 7(2)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
 
 </details>
 
@@ -299,11 +303,11 @@ Whenever the Council shall, under the authority of this or any other Act, or any
 
 #### 24 Power to borrow money
 
-The Council, for the purpose of the immediate payment for work the cost whereof the owner or occupier is by this Act required to pay by instalments, may from time to time borrow any sums of money not exceeding in the whole ten thousand dollars, at such price as shall not produce to the lender a greater rate of interest than five dollars per centum per annum, and shall apply any moneys and interest payable to the Corporation by owners or occupiers under the provisions of this Act, or of any by-law made hereunder, to the repayment of the moneys so borrowed, and may execute and do such instruments and things for securing the sums so borrowed and the interest thereon as such Council shall think fit, and may by any such instrument covenant for the repayment thereof respectively. The resolution so to borrow shall be passed by way of special order within the meaning of The Municipal Corporations Act 1886, but the provisions of that Act shall not otherwise apply to such borrowing. No lender shall be concerned to inquire as to the purposes for which the money is raised, nor as to the proposed expenditure thereof; and the receipt by the Corporation for such money shall effectually discharge the lender therefrom and from being concerned to see to the application thereof.
+The Council, for the purpose of the immediate payment for work the cost whereof the owner or occupier is by this Act required to pay by instalments, may from time to time borrow any sums of money not exceeding in the whole $10,000, at such price as shall not produce to the lender a greater rate of interest than $5 per centum per annum, and shall apply any moneys and interest payable to the Corporation by owners or occupiers under the provisions of this Act, or of any by-law made hereunder, to the repayment of the moneys so borrowed, and may execute and do such instruments and things for securing the sums so borrowed and the interest thereon as such Council shall think fit, and may by any such instrument covenant for the repayment thereof respectively. The resolution so to borrow shall be passed by way of special order within the meaning of the Municipal Corporations Act 1886, but the provisions of that Act shall not otherwise apply to such borrowing. No lender shall be concerned to inquire as to the purposes for which the money is raised, nor as to the proposed expenditure thereof; and the receipt by the Corporation for such money shall effectually discharge the lender therefrom and from being concerned to see to the application thereof.
 
 <details><summary>Amendment history</summary>
 
-- The words “ten thousand dollars” and “five dollars” were substituted, as from 10 July 1967, for the words “five thousand pounds” and “five pounds” respectively pursuant to section [7(2)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+- The words “ten thousand dollars” and “five dollars” were substituted, as from 10 July 1967, for the words “five thousand pounds” and “five pounds” respectively pursuant to [section 7(2)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
 
 </details>
 
@@ -311,11 +315,12 @@ The Council, for the purpose of the immediate payment for work the cost whereof 
 
 #### 25 Fines and penalties, how recovered
 
-All the fines and penalties imposed by this Act or by any by-law made under the authority thereof may be recovered in a summary manner under the [Summary Proceedings Act 1957](../../public/1957/87-summary-proceedings-act-1957.md#DLM310742).
+All the fines and penalties imposed by this Act or by any by-law made under the authority thereof may be recovered on conviction in accordance with [Part 3](../../public/1957/87-summary-proceedings-act-1957.md#DLM311863) of the Summary Proceedings Act 1957.
 
 <details><summary>Amendment history</summary>
 
-- A reference to the Justices of the Peace Act 1908 was substituted, as from 4 August 1908, for a reference to the Justices of the Peace Act 1882 pursuant to section 1(2) Justices of the Peace Act 1908 (1908 No 91). That reference was in turn substituted, as from 1 January 1928, by a reference to the Justices of the Peace Act 1927 pursuant to section 390 Justices of the Peace Act 1927 (1927 No 37). That reference was in turn substituted, as from 1 April 1958, by a reference to the Summary Proceedings Act 1957 by section [214(1)](../../public/1957/87-summary-proceedings-act-1957.md#DLM314306) Summary Proceedings Act 1957 (1957 No 87).
+- Section 25: amended, on 1 July 2013, by [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- A reference to the Justices of the Peace Act 1908 was substituted, as from 4 August 1908, for a reference to the Justices of the Peace Act 1882 pursuant to section 1(2) Justices of the Peace Act 1908 (1908 No 91). That reference was in turn substituted, as from 1 January 1928, by a reference to the Justices of the Peace Act 1927 pursuant to section 390 Justices of the Peace Act 1927 (1927 No 37). That reference was in turn substituted, as from 1 April 1958, by a reference to the Summary Proceedings Act 1957 by [section 214(1)](../../public/1957/87-summary-proceedings-act-1957.md#DLM314306) Summary Proceedings Act 1957 (1957 No 87).
 
 </details>
 
@@ -323,16 +328,32 @@ All the fines and penalties imposed by this Act or by any by-law made under the 
 
 #### 26 Validation of existing by-laws
 
-All by-laws of the Council in force on the coming into operation of this Act, and which would have been valid if made under this Act, shall be and, as from the original coming into force thereof, be deemed to have been valid, and may be proved under section [ten](#DLM27674) hereof.
+All by-laws of the Council in force on the coming into operation of this Act, and which would have been valid if made under this Act, shall be and, as from the original coming into force thereof, be deemed to have been valid, and may be proved under [section 10](#DLM27674).
 
 <a id="DLM27699"></a>
 
-#### 27 Powers under The Municipal Corporations Act 1886, not affected
+#### 27 Powers under the Municipal Corporations Act 1886, not affected
 
-This Act shall not be construed to divert or deprive the Corporation or the Council, or any officer of the Council, of or to diminish any power, right, remedy, authority, or discretion vested in or given to it or him by The Municipal Corporations Act 1886, or any other Act, or under any by-law heretofore made by the Council under the same respectively. Unless otherwise provided, all notices under this Act, or any by-law made hereunder, may be served in manner provided by section seven of The Municipal Corporations Act 1886. The provisions of sections two hundred and twenty and two hundred and twenty-one of such Act shall apply to all contracts made under the authority of this Act. The provisions of sections two hundred and seventy-nine and two hundred and eighty-two of the said Act shall, as regards the Council, extend to authorise the construction of ventilating-shafts and other methods of ventilating, manholes, manhole and other entrances, light- and lamp-holes, and other appurtenances in, upon, or under any land or roads outside the borough.
+This Act shall not be construed to divert or deprive the Corporation or the Council, or any officer of the Council, of or to diminish any power, right, remedy, authority, or discretion vested in or given to it or him by the Municipal Corporations Act 1886, or any other Act, or under any by-law heretofore made by the Council under the same respectively. Unless otherwise provided, all notices under this Act, or any by-law made hereunder, may be served in manner provided by section 7 of the Municipal Corporations Act 1886. The provisions of sections 220 and 221 of such Act shall apply to all contracts made under the authority of this Act. The provisions of sections 279 and 282 of the said Act shall, as regards the Council, extend to authorise the construction of ventilating-shafts and other methods of ventilating, manholes, manhole and other entrances, light- and lamp-holes, and other appurtenances in, upon, or under any land or roads outside the borough.
 
 <a id="DLM28000"></a>
 
 #### 28 The Public Works Act 1894, applied
 
-The provisions of sections eighty-three, eighty-four, and eighty-five of The Public Works Act 1894, shall extend and apply to any case in which any compensation may become payable by the Corporation in respect of any land, situate within or without the borough, taken by it for any purpose in connection with drainage or sanitation, or in respect of any damage done by reason of the construction or use of any work, either within or without the city, constructed by it for any such purpose, the Corporation being deemed substituted for the Minister, the Governor, and the Government respectively, and the provisoes at the end of sections eighty-three and eighty-six being omitted.
+The provisions of sections 83, 84, and 85 of the Public Works Act 1894, shall extend and apply to any case in which any compensation may become payable by the Corporation in respect of any land, situate within or without the borough, taken by it for any purpose in connection with drainage or sanitation, or in respect of any damage done by reason of the construction or use of any work, either within or without the city, constructed by it for any such purpose, the Corporation being deemed substituted for the Minister, the Governor, and the Government respectively, and the provisoes at the end of sections 83 and 86 being omitted.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Hawera Borough Drainage Empowering Act 1900. The eprint incorporates all the amendments to the Act as at 1 July 2013. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
