@@ -9,9 +9,9 @@ assent: "1986-12-17"
 
 # Residential Tenancies Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2012-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 December 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 17 December 1986
 
@@ -1717,7 +1717,7 @@ Residential Tenancies Act 1978–1981 s 48 (SA)
 
 (5) Notwithstanding anything in subsection (2) or subsection (3) or subsection (4), the landlord shall not use force or the threat of force to enter or attempt to enter the premises while the tenant, or any other person with the permission of the tenant, is in the premises.
 
-(6) Every landlord who breaches subsection (5) commits an offence and is liable to imprisonment for a term not exceeding 3 months or a fine not exceeding $2,000.
+(6) Every landlord who breaches subsection (5) commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $2,000.
 
 (7) In this section **premises** does not include land or facilities.
 
@@ -1735,6 +1735,7 @@ Residential Tenancies Act 1978–1981 s 48 (SA)
 - Section 48(3): substituted, on 1 October 2010, by [section 30(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991317) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 48(3A): inserted, on 1 October 2010, by [section 30(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991317) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 48(4): substituted, on 1 May 1996, by [section 21(4)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373671) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 48(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 48(6): amended, on 1 October 2010, by [section 30(4)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991317) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 
 </details>
@@ -2337,12 +2338,13 @@ At any time within 1 year after the date of a sale under [section 62A(5)(b)(ii)]
 
 (1) No person shall enter into possession of any residential premises in the occupation of a tenant except with the consent of the tenant or pursuant to an order for possession made by the Tribunal and duly enforced in accordance with [section 106](#DLM95929).
 
-(2) Notwithstanding anything in [section 57](../1961/43-crimes-act-1961.md#DLM328287) of the Crimes Act 1961, every person who, otherwise than pursuant to a possession order duly enforced in accordance with [section 106](#DLM95929), enters onto any land or into any land, being residential premises to which this Act applies, for the purpose of taking possession of that land or building without the consent of the tenant commits an offence and is liable to a fine not exceeding $2,000.
+(2) Notwithstanding anything in [section 57](../1961/43-crimes-act-1961.md#DLM328287) of the Crimes Act 1961, every person who, otherwise than pursuant to a possession order duly enforced in accordance with [section 106](#DLM95929), enters onto any land or into any land, being residential premises to which this Act applies, for the purpose of taking possession of that land or building without the consent of the tenant commits an offence and is liable on conviction to a fine not exceeding $2,000.
 
 Residential Tenancies Act 1978–1981 s 80 (SA)
 
 <details><summary>Amendment history</summary>
 
+- Section 63(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 63(2): amended, on 1 October 2010, by [section 45](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991340) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 
 </details>
@@ -3194,7 +3196,13 @@ A boarding house tenancy terminates 48 hours after the death of a sole tenant un
 
 #### 70 Tenancy Adjudicators to be protected
 
-Every Tenancy Adjudicator, in the performance of the Tenancy Adjudicator's duties under this Act, shall have and enjoy the same protection as Justices of the Peace acting in their criminal jurisdiction have and enjoy under [Part 7](../1957/87-summary-proceedings-act-1957.md#DLM313779) of the Summary Proceedings Act 1957.
+Every Tenancy Adjudicator, in the performance of the Tenancy Adjudicator's duties under this Act, shall have and enjoy the same protection as Justices of the Peace acting in their criminal jurisdiction have and enjoy under [sections 4A to 4F](../1957/89-justices-of-the-peace-act-1957.md#DLM5344702) of the Justices of the Peace Act 1957.
+
+<details><summary>Amendment history</summary>
+
+- Section 70: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM95560"></a>
 
@@ -3645,7 +3653,7 @@ If a dispute or part of a dispute raises a question as to the landlord’s condu
 
 #### 90 Tenancy Mediator to observe confidentiality
 
-(1) Every Tenancy Mediator commits an offence and is liable to a fine not exceeding $1,000 who discloses to any other person any information or statement received by or made to the Tenancy Mediator in the course of, and for the purposes of or in connection with, the mediation of any dispute.
+(1) Every Tenancy Mediator commits an offence and is liable on conviction to a fine not exceeding $1,000 who discloses to any other person any information or statement received by or made to the Tenancy Mediator in the course of, and for the purposes of or in connection with, the mediation of any dispute.
 
 (2) Nothing in subsection (1) shall apply if—
 
@@ -3657,6 +3665,7 @@ If a dispute or part of a dispute raises a question as to the landlord’s condu
 
 <details><summary>Amendment history</summary>
 
+- Section 90(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 90(1): amended, on 1 October 2010, by [section 62](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991410) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 90(2)(d): amended, on 1 May 1996, by [section 35](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373685) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 90(2)(e): added, on 1 May 1996, by [section 35](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373685) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
@@ -4165,11 +4174,12 @@ it would be just to require the person against whom the order is sought to pay a
 
 (4) Every person commits an offence who, being subject to an order under this section, intentionally contravenes the order.
 
-(5) A person who commits an offence against subsection (4) is liable on summary conviction to a fine not exceeding $2,000.
+(5) A person who commits an offence against subsection (4) is liable on conviction to a fine not exceeding $2,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 109A: inserted, on 1 October 2010, by [section 72](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991423) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 109A(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -4177,7 +4187,7 @@ it would be just to require the person against whom the order is sought to pay a
 
 #### 110 Failing to answer witness summons
 
-(1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $2,000 who, having been summoned to attend to give evidence before the Tribunal or to produce to the Tribunal any document or thing, without reasonable cause,—
+(1) Every person commits an offence and is liable on conviction to a fine not exceeding $2,000 who, having been summoned to attend to give evidence before the Tribunal or to produce to the Tribunal any document or thing, without reasonable cause,—
 
 - (a) fails to attend in accordance with the summons; or
 - (b) refuses to promise to tell the truth, or refuses to give evidence, or refuses to answer any question that the person is lawfully required by the Tribunal to answer concerning the subject of the proceedings; or
@@ -4187,6 +4197,7 @@ it would be just to require the person against whom the order is sought to pay a
 
 <details><summary>Amendment history</summary>
 
+- Section 110(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 110(1): amended, on 1 October 2010, by [section 73](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991425) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 
 </details>
@@ -4195,13 +4206,19 @@ it would be just to require the person against whom the order is sought to pay a
 
 #### 111 Giving false evidence
 
-Every person commits an offence and is liable on indictment to imprisonment for a term not exceeding 3 years who, after promising to tell the truth pursuant to [section 97(2)](#DLM95912), makes any assertion as to a matter of fact, opinion, belief, or knowledge knowing that assertion to be false and intending thereby to mislead the Tribunal.
+Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 years who, after promising to tell the truth pursuant to [section 97(2)](#DLM95912), makes any assertion as to a matter of fact, opinion, belief, or knowledge knowing that assertion to be false and intending thereby to mislead the Tribunal.
+
+<details><summary>Amendment history</summary>
+
+- Section 111: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM95945"></a>
 
 #### 112 Contempt
 
-(1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $2,000 who—
+(1) Every person commits an offence and is liable on conviction to a fine not exceeding $2,000 who—
 
 - (a) wilfully assaults, insults, or obstructs a Tenancy Adjudicator, or any witness or any officer of the Tribunal during a sitting of the Tribunal or while a Tenancy Adjudicator, a witness, or an officer of the Tribunal is going to, or returning from, a sitting of the Tribunal; or
 - (b) wilfully assaults, insults, or obstructs any person in attendance at a sitting of the Tribunal; or
@@ -4217,6 +4234,7 @@ Every person commits an offence and is liable on indictment to imprisonment for 
 <details><summary>Amendment history</summary>
 
 - Section 112: substituted, on 1 May 1996, by [section 44](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373694) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 112(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 112(1): amended, on 1 October 2010, by [section 74](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991426) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 
 </details>
@@ -4407,12 +4425,13 @@ The chief executive must ensure that assistance is reasonably available from his
 - (a) on initial entry, produce evidence of his or her identity; and
 - (b) while subsequently on the premises, produce that evidence to any person who reasonably requests to see it.
 
-(7) Every person commits an offence and is liable to a fine not exceeding $2,000 who, without reasonable excuse, obstructs or hinders any Tenancy Mediator in the exercise of the power conferred by subsection (1).
+(7) Every person commits an offence and is liable on conviction to a fine not exceeding $2,000 who, without reasonable excuse, obstructs or hinders any Tenancy Mediator in the exercise of the power conferred by subsection (1).
 
 <details><summary>Amendment history</summary>
 
 - Section 114(2): amended, on 1 April 1990, pursuant to [section 105(2)](../1990/28-defence-act-1990.md#DLM206946) of the Defence Act 1990 (1990 No 28).
 - Section 114(6): substituted, on 1 October 2010, by [section 77(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991446) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 114(7): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 114(7): amended, on 1 October 2010, by [section 77(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991446) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 
 </details>
@@ -4818,12 +4837,13 @@ No money from time to time standing to the credit of the Residential Tenancies T
 
 (1) The Tribunal or the chief executive may, at any time during the currency of a tenancy agreement or within 12 months after its termination, by notice in writing, require the landlord to inform the Tribunal or the chief executive of the provisions of the agreement.
 
-(2) Every person who, without reasonable excuse, fails to comply with such a notice within 10 working days after receiving it commits an offence and is liable to a fine not exceeding $400.
+(2) Every person who, without reasonable excuse, fails to comply with such a notice within 10 working days after receiving it commits an offence and is liable on conviction to a fine not exceeding $400.
 
 <details><summary>Amendment history</summary>
 
 - Section 133 heading: amended, on 18 August 1992, pursuant to [section 19](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270390) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
 - Section 133(1): amended, on 18 August 1992, by [section 19](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270390) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
+- Section 133(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 133(2): amended, on 1 October 2010, by [section 83](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991452) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 
 </details>
@@ -4955,13 +4975,15 @@ Residential Tenancies Act 1978–1981 s 89(3) (SA)
 
 <a id="DLM96416"></a>
 
-#### 138 Offences triable summarily
+#### 138 Time for filing charging document
 
-(1) Every offence against any of the provisions of this Act, except [section 111](#DLM95944), or against any regulations made under this Act, shall be punishable on summary conviction.
+Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this Act or any regulations made under it ends on the date that is 12 months after the date on which the offence was committed.
 
-(2) Notwithstanding anything in [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, any information in respect of any offence against this Act, or against any regulations made under this Act, may be laid at any time within 1 year after the time when the matter of the information arose.
+<details><summary>Amendment history</summary>
 
-Residential Tenancies Act 1978–1981 s 94 (SA)
+- Section 138: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM96417"></a>
 
@@ -5424,7 +5446,7 @@ Whenever a question arises whether an act or omission constitutes an unlawful ac
 
 ### 1 General
 
-This is a reprint of the Residential Tenancies Act 1986. The reprint incorporates all the amendments to the Act as at 12 December 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Residential Tenancies Act 1986. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5466,6 +5488,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Residential Tenancies Amendment Act 2012](../2012/113-residential-tenancies-amendment-act-2012.md#DLM4991302) (2012 No 113)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Residential Tenancies Amendment Act 2010](../2010/95-residential-tenancies-amendment-act-2010.md#DLM2038600) (2010 No 95)
 
