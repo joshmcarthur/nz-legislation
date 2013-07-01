@@ -9,9 +9,9 @@ assent: "1964-11-18"
 
 # Burial and Cremation Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/75-burial-and-cremation-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/75-burial-and-cremation-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/75-burial-and-cremation-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/75/en/2009-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/75-burial-and-cremation-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/75-burial-and-cremation-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/75-burial-and-cremation-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/75/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 January 2009
+**Version as at:** 1 July 2013
 
 **Assent:** 18 November 1964
 
@@ -1212,11 +1212,12 @@ provided that the Minister may, if he thinks fit, in any case waive payment of t
 
 #### 54AA Offences concerning doctor's certificate or certificate relating to stillbirth
 
-A person who contravenes or fails to comply with [section 46AA](#DLM1806626) or [46A](#DLM355846) commits an offence and is liable, on summary conviction, to a fine not exceeding $1,000.
+A person who contravenes or fails to comply with [section 46AA](#DLM1806626) or [46A](#DLM355846) commits an offence and is liable, on conviction, to a fine not exceeding $1,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 54AA: inserted, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 54AA: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1230,12 +1231,13 @@ Any person who, contrary to any of the provisions of [sections 36](#DLM355496), 
 - (b) fails to give notice of the burial of a body to the nearest District Court Judge or Justice; or
 - (c) buries a body without obtaining the necessary sanction—
 
-commits an offence and shall be liable to a fine not exceeding 200 pounds.
+commits an offence and shall be liable on conviction to a fine not exceeding 200 pounds.
 
 1908 No 19 ss 75, 80(2), 81(2), 82(4)
 
 <details><summary>Amendment history</summary>
 
+- Section 54: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 54(b): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
 
 </details>
@@ -1244,16 +1246,17 @@ commits an offence and shall be liable to a fine not exceeding 200 pounds.
 
 #### 55 Unlawful exhumation
 
-Any person who disinters or removes a body or the remains of a body from a place where it is buried without a licence under [section 51](#DLM355861) or in breach of the conditions of any such licence commits an offence and shall be liable to a fine not exceeding 200 pounds or to imprisonment for a term not exceeding 3 months:
+(1) Any person who disinters or removes a body or the remains of a body from a place where it is buried without a licence under [section 51](#DLM355861) or in breach of the conditions of any such licence commits an offence and shall be liable on conviction to a fine not exceeding 200 pounds or to imprisonment for a term not exceeding 3 months.
 
-provided that no person shall be prosecuted for an offence against this section except upon an information laid by a constable, an officer of the Ministry of Health, an officer of the Ministry of Maori Development, a member or officer of a local authority, or a trustee, manager, or other person having control of the place where the body was buried before its disinterment or removal.
+(2) Proceedings for an offence against this section may only be commenced by a member of the Police, an officer of the Ministry of Health, an officer of the Ministry of Māori Development, a member or officer of a local authority, or a trustee, manager, or other person having control of the place where the body was buried before its disinterment or removal.
 
 1908 No 19 s 68
 
 <details><summary>Amendment history</summary>
 
-- Section 55 proviso: substituted, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Sector (Transfers) Act 1993 (1993 No 23).
-- Section 55 proviso: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 55(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 55(1) proviso: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 55(2): inserted, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1261,29 +1264,49 @@ provided that no person shall be prosecuted for an offence against this section 
 
 #### 56 Offences concerning cremation
 
-(1) Any person who commits a breach of any regulation made pursuant to [section 37](#DLM355498), or who knowingly carries out or procures or takes part in the burning of any body except in accordance with such regulations, commits an offence and shall be liable to a fine not exceeding 500 pounds, or to imprisonment for a term not exceeding 12 months.
+(1) Any person who commits a breach of any regulation made pursuant to [section 37](#DLM355498), or who knowingly carries out or procures or takes part in the burning of any body except in accordance with such regulations, commits an offence and shall be liable on conviction to a fine not exceeding 500 pounds, or to imprisonment for a term not exceeding 12 months.
 
-(2) Any person who wilfully signs or utters any false certificate with a view to procuring the cremation of any body commits an offence and shall be liable to imprisonment for a term not exceeding 2 years.
+(2) Any person who wilfully signs or utters any false certificate with a view to procuring the cremation of any body commits an offence and shall be liable on conviction to imprisonment for a term not exceeding 2 years.
 
-(3) Any person who with intent to conceal the commission of an offence, or to impede the prosecution of any person for an offence, procures or attempts to procure the cremation of any body, or with such intent makes any declaration or gives any certificate prescribed by regulations under [section 37](#DLM355498) commits an offence and shall be liable on conviction on indictment to imprisonment for a term not exceeding 5 years.
+(3) Any person who with intent to conceal the commission of an offence, or to impede the prosecution of any person for an offence, procures or attempts to procure the cremation of any body, or with such intent makes any declaration or gives any certificate prescribed by regulations under [section 37](#DLM355498) commits an offence and shall be liable on conviction to imprisonment for a term not exceeding 5 years.
 
 (4) *Amendment(s) incorporated in the [Act(s)](../1957/87-summary-proceedings-act-1957.md#DLM314307)*.
+
+<details><summary>Amendment history</summary>
+
+- Section 56(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 56(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 56(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM355879"></a>
 
 #### 57 Trespass by animals
 
-(1) Any person who permits any animal to enter any cemetery or burial ground or Maori burial ground contrary to any regulations or bylaws which may be made under this Act or otherwise than in accordance with any such regulations or bylaws, or, if there are no such regulations or bylaws applicable thereto, except with the permission of the local authority or trustees or managers or person or persons having the control and management of the Maori burial ground, as the case may be, commits an offence and shall be liable to a fine not exceeding 20 pounds and to a further fine not exceeding 5 pounds in respect of every animal so entering.
+(1) Any person who permits any animal to enter any cemetery or burial ground or Maori burial ground contrary to any regulations or bylaws which may be made under this Act or otherwise than in accordance with any such regulations or bylaws, or, if there are no such regulations or bylaws applicable thereto, except with the permission of the local authority or trustees or managers or person or persons having the control and management of the Maori burial ground, as the case may be, commits an offence and shall be liable on conviction to a fine not exceeding 20 pounds and to a further fine not exceeding 5 pounds in respect of every animal so entering.
 
 (2) The owner of any animal, and the person for the time being in charge of any animal, who fails to take reasonable precautions to prevent such animal from entering a cemetery, burial ground, or Maori burial ground contrary to subsection (1), shall be deemed to have permitted such entry.
 
 1908 No 19 s 89
 
+<details><summary>Amendment history</summary>
+
+- Section 57(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM355880"></a>
 
 #### 58 Offences punishable on summary conviction
 
-Except where this Act otherwise provides, every offence against this Act or against any regulations or bylaws made under this Act shall be punishable on summary conviction.
+<details><summary>Amendment history</summary>
+
+- Section 58: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM355881"></a>
 
@@ -1447,7 +1470,7 @@ provided that any money held pursuant to this subsection and any money obtained 
 
 ### 1 General
 
-This is a reprint of the Burial and Cremation Act 1964. The reprint incorporates all the amendments to the Act as at 24 January 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Burial and Cremation Act 1964. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1488,7 +1511,9 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-Policing Act 2008 (2008 No 72): [sections 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349), [130(2)](../2008/72-policing-act-2008.md#DLM1102383)
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
+
+Policing Act 2008 (2008 No 72): [130(2)](../2008/72-policing-act-2008.md#DLM1102383)
 
 Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
 
@@ -1509,8 +1534,6 @@ Public Audit Act 2001 (2001 No 10): [section 53](../2001/10-public-audit-act-200
 [Burial and Cremation Amendment Act 2000](../2000/55-burial-and-cremation-amendment-act-2000.md#DLM75759) (2000 No 55)
 
 Burial and Cremation Amendment Act 1997 (1997 No 36)
-
-Health Sector (Transfers) Act 1993 (1993 No 23): [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182)
 
 Building Act 1991 (1991 No 150): section 92(1)
 
