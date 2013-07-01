@@ -9,9 +9,9 @@ assent: "1997-12-01"
 
 # Harassment Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/92-harassment-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/92-harassment-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/92-harassment-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/92/en/2009-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/92-harassment-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/92-harassment-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/92-harassment-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/92/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2009
+**Version as at:** 1 July 2013
 
 **Assent:** 1 December 1997
 
@@ -199,7 +199,13 @@ This Act binds the Crown.
   - (i) that other person's safety; or
   - (ii) the safety of any person with whom that other person is in a family relationship.
 
-(2) Every person who commits an offence against this section is liable, on summary conviction, to imprisonment for a term not exceeding 2 years.
+(2) Every person who commits an offence against this section is liable, on conviction, to imprisonment for a term not exceeding 2 years.
+
+<details><summary>Amendment history</summary>
+
+- Section 8(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM417734"></a>
 
@@ -504,9 +510,9 @@ as they apply in relation to the making of an application for a restraining orde
 - (a) does any act in contravention of a restraining order; or
 - (b) fails to comply with any condition of a restraining order.
 
-(2) Subject to subsection (3), every person who commits an offence against subsection (1) is liable on summary conviction to imprisonment for a term not exceeding 6 months or to a fine not exceeding $5,000.
+(2) Subject to subsection (3), every person who commits an offence against subsection (1) is liable on conviction to imprisonment for a term not exceeding 6 months or to a fine not exceeding $5,000.
 
-(3) Every person who commits an offence against subsection (1) is liable on summary conviction to imprisonment for a term not exceeding 2 years where—
+(3) Every person who commits an offence against subsection (1) is liable on conviction to imprisonment for a term not exceeding 2 years where—
 
 - (a) that person has previously been convicted on at least 2 different occasions of a qualifying offence; and
 - (b) at least 2 of those qualifying offences were committed not earlier than 3 years before the commission of the offence being dealt with by the court.
@@ -517,6 +523,13 @@ as they apply in relation to the making of an application for a restraining orde
 - (b) restraining orders made for the benefit of the same person.
 
 1995 No 86 [s 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 25(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 25(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Power to require person to supply name and address
 
@@ -562,7 +575,7 @@ as they apply in relation to the making of an application for a restraining orde
 
 #### 27 Offence
 
-Every person commits an offence and is liable on summary conviction to a fine not exceeding $500 who, having been required by any constable to supply any particulars or evidence under [section 26](#DLM417767), without reasonable excuse,—
+Every person commits an offence and is liable on conviction to a fine not exceeding $500 who, having been required by any constable to supply any particulars or evidence under [section 26](#DLM417767), without reasonable excuse,—
 
 - (a) refuses or fails to supply the particulars or evidence; or
 - (b) supplies any particulars or evidence knowing that the particulars or evidence are false in a material respect.
@@ -571,6 +584,7 @@ Every person commits an offence and is liable on summary conviction to a fine no
 
 <details><summary>Amendment history</summary>
 
+- Section 27: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 27: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -805,7 +819,7 @@ Except where the court making the order appealed from otherwise directs,—
 
 (1) Every person commits an offence who breaches any order made under [section 39(1)(a)](#DLM417790) or section 39(1)(b) or evades or attempts to evade any such order.
 
-(2) Every person who commits an offence against subsection (1) is liable on summary conviction,—
+(2) Every person who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $1,000:
 - (b) in the case of a body corporate, to a fine not exceeding $5,000.
@@ -813,6 +827,12 @@ Except where the court making the order appealed from otherwise directs,—
 (3) The breach of any order made under [section 39(1)(c)](#DLM417790), or any evasion or attempted evasion of it, may be dealt with as contempt of court.
 
 1985 No 120 [s 138(7), (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 41(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Rules and regulations
 
@@ -890,7 +910,7 @@ Nothing in this Act limits or affects any right or remedy that exists or is avai
 
 ### 1 General
 
-This is a reprint of the Harassment Act 1997. The reprint incorporates all the amendments to the Act as at 1 November 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Harassment Act 1997. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -930,6 +950,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 District Court Rules 2009 (SR 2009/257): [rule 17.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
