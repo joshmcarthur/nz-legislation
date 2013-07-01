@@ -9,9 +9,9 @@ assent: "2009-12-17"
 
 # Cluster Munitions Prohibition Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/68-cluster-munitions-prohibition-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/68-cluster-munitions-prohibition-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/68-cluster-munitions-prohibition-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/68/en/2010-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/68-cluster-munitions-prohibition-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/68-cluster-munitions-prohibition-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/68-cluster-munitions-prohibition-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/68/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2010
+**Version as at:** 1 July 2013
 
 **Assent:** 17 December 2009
 
@@ -204,7 +204,7 @@ This Act binds the Crown.
 - (a) he or she is engaged in operations, exercises, or other military activities with the armed forces of a State that is not a party to the Convention; and
 - (b) the choice of munitions used is within the exclusive control of the Armed Forces.
 
-(4) A person who commits an offence against subsection (1), (2), or (3)  is liable on conviction on indictment to imprisonment for a term not exceeding 7 years or a fine not exceeding $500,000, or both.
+(4) A person who commits an offence against subsection (1), (2), or (3) is liable on conviction to imprisonment for a term not exceeding 7 years or a fine not exceeding $500,000, or both.
 
 (5) Subsection (1) is subject to [section 11](#DLM2171672).
 
@@ -213,6 +213,12 @@ This Act binds the Crown.
 - (a) the [Anti-Personnel Mines Prohibition Act 1998](../1998/111-anti-personnel-mines-prohibition-act-1998.md#DLM17800):
 - (b) the provisions of the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) relating to restricted weapons:
 - (c) the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221).
+
+<details><summary>Amendment history</summary>
+
+- Section 10(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2171672"></a>
 
@@ -322,9 +328,15 @@ The purpose of this subpart is to ensure—
 
 (3) A person commits an offence who, in any document prepared under subsection (1), makes a statement or omits any matter knowing that, or being reckless as to whether, the statement or omission makes the document false or misleading in a material particular.
 
-(4) A person who commits an offence against subsection (2) or (3) is liable on summary conviction to imprisonment for a term not exceeding 1 year or a fine not exceeding $100,000, or both.
+(4) A person who commits an offence against subsection (2) or (3) is liable on conviction to imprisonment for a term not exceeding 1 year or a fine not exceeding $100,000, or both.
 
 (5) Nothing in this section applies to a person whose conduct in relation to a cluster munition is, by reason of [section 11(5)](#DLM2171672), not an offence against this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 17(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2171680"></a>
 
@@ -348,7 +360,7 @@ The purpose of this subpart is to ensure—
 
 - (a) providing for any matter that is necessary or desirable for the purpose of implementing the Convention:
 - (b) prescribing offences in respect of the contravention of, or non-compliance with, any regulations made under this Act:
-- (c) prescribing penalties on summary conviction not exceeding $5,000 for offences against regulations made under this Act:
+- (c) prescribing penalties on conviction not exceeding $5,000 for offences against regulations made under this Act:
 - (d) providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
 (2) The Governor-General may from time to time, by Order in Council,—
@@ -357,6 +369,12 @@ The purpose of this subpart is to ensure—
 - (b) revoke the [Schedule](#DLM2171685) and substitute a new schedule setting out in an up-to-date form the text of the Convention.
 
 (3) An order made under subsection (2) is a regulation for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
+
+<details><summary>Amendment history</summary>
+
+- Section 19(1)(c): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2171682"></a>
 
@@ -727,7 +745,7 @@ The Arabic, Chinese, English, French, Russian and Spanish texts of this Conventi
 
 ### 1 General
 
-This is a reprint of the Cluster Munitions Prohibition Act 2009. The reprint incorporates all the amendments to the Act as at 1 August 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Cluster Munitions Prohibition Act 2009. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -767,5 +785,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Cluster Munitions Prohibition Act Commencement Order 2010](../../../secondary-legislation/pco-drafted/2010/157-cluster-munitions-prohibition-act-commencement-order-2010.md#DLM3004754) (SR 2010/157)
