@@ -9,9 +9,9 @@ assent: "1955-10-28"
 
 # Impounding Act 1955
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/108-impounding-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/108-impounding-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/108-impounding-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/108/en/2003-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/108-impounding-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/108-impounding-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/108-impounding-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/108/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2003
+**Version as at:** 1 July 2013
 
 **Assent:** 28 October 1955
 
@@ -504,11 +504,11 @@ The owner of impounded stock may give notice in writing to the local authority t
 
 (2) The occupier of any fenced land sown in grass or under cultivation may destroy any poultry or pigs or goats, other than branded Angora or Saanen or Toggenburg goats, found trespassing upon the land.
 
-(3) The occupier so destroying any such animal or bird shall within 24 hours send in writing a description of the animal or bird so destroyed, and of the place where it was destroyed, to the owner thereof if he is known, and, if he is unknown, then to the nearest police station, and if he makes default in so doing he is liable to a fine not exceeding 10 pounds:
+(3) The occupier so destroying any such animal or bird shall within 24 hours send in writing a description of the animal or bird so destroyed, and of the place where it was destroyed, to the owner thereof if he is known, and, if he is unknown, then to the nearest police station, and if he makes default in so doing he is liable on conviction to a fine not exceeding 10 pounds:
 
 provided that it shall not be necessary to send any description in the case of any wild animal or wild bird so destroyed.
 
-(4) If the carcass of any animal or bird so destroyed is not claimed and removed by its owner within 48 hours after being destroyed, the occupier shall bury or otherwise dispose of the carcass, and if he makes default in so doing he is liable to a fine not exceeding 10 pounds.
+(4) If the carcass of any animal or bird so destroyed is not claimed and removed by its owner within 48 hours after being destroyed, the occupier shall bury or otherwise dispose of the carcass, and if he makes default in so doing he is liable on conviction to a fine not exceeding 10 pounds.
 
 1908 No 79 s 14
 
@@ -516,6 +516,8 @@ provided that it shall not be necessary to send any description in the case of a
 
 - Section 31(1): amended, on 1 April 1981, by section 10(4) of the Impounding Amendment Act 1980 (1980 No 59).
 - Section 31(1): amended, on 1 April 1981, by section 10(5) of the Impounding Amendment Act 1980 (1980 No 59).
+- Section 31(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 31(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -545,7 +547,7 @@ provided that it shall not be necessary to send any description in the case of a
 
 #### 33 Stock straying or wandering on roads
 
-(1) Where at any time of the day or night any stock is found straying or wandering on any road, or tethered on any road in such a manner as to obstruct or be reasonably likely to obstruct the road, any person may seize the stock, and may either impound it or, where the owner thereof is known to him, return it to the owner; and in any such case the owner of the stock, in the case of entire animals, is liable to a fine not exceeding $100 for every head thereof and, in the case of other animals, to a fine not exceeding $50 for every head thereof, in addition to any other rates and charges payable under this Act.
+(1) Where at any time of the day or night any stock is found straying or wandering on any road, or tethered on any road in such a manner as to obstruct or be reasonably likely to obstruct the road, any person may seize the stock, and may either impound it or, where the owner thereof is known to him, return it to the owner; and in any such case the owner of the stock, in the case of entire animals, is liable on conviction to a fine not exceeding $100 for every head thereof and, in the case of other animals, to a fine not exceeding $50 for every head thereof, in addition to any other rates and charges payable under this Act.
 
 (2) Where any stock is found so straying or wandering or tethered between sunset and sunrise, any person may, with the consent of the owner of the yard or paddock, place it in any yard or fenced paddock for the night and shall, as soon as possible after sunrise, either return it to the owner or remove it or cause it to be removed to the nearest accessible pound.
 
@@ -557,6 +559,7 @@ provided that it shall not be necessary to send any description in the case of a
 
 <details><summary>Amendment history</summary>
 
+- Section 33(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 33(1): amended, on 1 April 1981, by section 9(c) of the Impounding Amendment Act 1980 (1980 No 59).
 - Section 33(3): amended, on 1 April 1981, by section 8 of the Impounding Amendment Act 1980 (1980 No 59).
 
@@ -861,13 +864,13 @@ If the proceeds of the sale of any stock sold under this Act are insufficient to
 
 #### 57 Offences by poundkeepers
 
-(1) Every poundkeeper is liable to a fine not exceeding $500 who—
+(1) Every poundkeeper is liable on conviction to a fine not exceeding $500 who—
 
 - (a) illegally impounds or assists or incites any person illegally to impound any stock; or
 - (b) purchases, in person or by his agent, unclaimed impounded stock caused to be sold by the local authority by which he is employed; or
 - (c) demands or receives any fees, charges, rates, or other sums of money knowing the same not to be authorized by or under this Act.
 
-(2) Every poundkeeper is liable to a fine not exceeding $100 who—
+(2) Every poundkeeper is liable on conviction to a fine not exceeding $100 who—
 
 - (a) loses any stock impounded through wilful and culpable negligence, or uses the same while so impounded in any manner not authorized by this Act; or
 - (b) omits or neglects to make entries in the Pound Book as required by this Act or wilfully makes any incorrect or untrue entry in that book; or
@@ -877,7 +880,9 @@ If the proceeds of the sale of any stock sold under this Act are insufficient to
 
 <details><summary>Amendment history</summary>
 
+- Section 57(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 57(1): amended, on 1 April 1981, by section 9(d) of the Impounding Amendment Act 1980 (1980 No 59).
+- Section 57(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 57(2): amended, on 1 April 1981, by section 9(e) of the Impounding Amendment Act 1980 (1980 No 59).
 - Section 57(2)(a): amended, on 23 October 1963, by section 2 of the Impounding Amendment Act 1963 (1963 No 91).
 
@@ -887,7 +892,7 @@ If the proceeds of the sale of any stock sold under this Act are insufficient to
 
 #### 58 Offences by other persons
 
-(1) Every person other than a poundkeeper is liable to a fine not exceeding $500 who—
+(1) Every person other than a poundkeeper is liable on conviction to a fine not exceeding $500 who—
 
 - (a) rescues or attempts to rescue or interferes with stock impounded or seized for the purpose of being impounded; or
 - (b) destroys or injures or attempts to destroy or injure any pound, or any lock or bolt belonging thereto, whether any stock is impounded therein or not; or
@@ -895,7 +900,7 @@ If the proceeds of the sale of any stock sold under this Act are insufficient to
 - (d) illegally removes stock from any one place to any other place for the purpose of impounding the stock from the last-mentioned place; or
 - (e) purchases, in person or by his agent, unclaimed impounded stock at a sale conducted by him on behalf of the local authority.
 
-(2) Every such person is liable to a fine not exceeding $100 who—
+(2) Every such person is liable on conviction to a fine not exceeding $100 who—
 
 - (a) refuses to disclose or states untruly the name and address of the owner of any stock of which he is in charge or assisting in driving, or the name of the agent or overseer of the owner, on demand by any constable or ranger or by or on behalf of any person upon whose land the stock is trespassing; or
 - (b) illegally drives stock from any land not in his occupation on to the land of any other person or on to any road; or
@@ -906,7 +911,9 @@ If the proceeds of the sale of any stock sold under this Act are insufficient to
 
 <details><summary>Amendment history</summary>
 
+- Section 58(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 58(1): amended, on 1 April 1981, by section 9(f) of the Impounding Amendment Act 1980 (1980 No 59).
+- Section 58(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 58(2): amended, on 1 April 1981, by section 9(g) of the Impounding Amendment Act 1980 (1980 No 59).
 
 </details>
@@ -931,15 +938,27 @@ If the proceeds of the sale of any stock sold under this Act are insufficient to
 
 #### 60 Person using stock without consent of owner
 
-Every poundkeeper and every other person who, without the authority or consent of the owner thereof, works or uses any horse, mare, gelding, ass, mule, bull, bullock, steer, or heifer while it is impounded is liable to a fine not exceeding 20 pounds, together with such sum as the convicting court considers reasonable and adjudges to be paid to the owner for his compensation and costs in that behalf.
+Every poundkeeper and every other person who, without the authority or consent of the owner thereof, works or uses any horse, mare, gelding, ass, mule, bull, bullock, steer, or heifer while it is impounded is liable on conviction to a fine not exceeding 20 pounds, together with such sum as the convicting court considers reasonable and adjudges to be paid to the owner for his compensation and costs in that behalf.
 
 1908 No 79 s 50
+
+<details><summary>Amendment history</summary>
+
+- Section 60: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM294238"></a>
 
 #### 61 Offences punishable on summary conviction
 
-Every offence against this Act shall be punishable on summary conviction.
+<details><summary>Amendment history</summary>
+
+- Section 61: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM294239"></a>
 
@@ -1123,7 +1142,7 @@ If within 1 year after any sale of impounded stock, or, where the owner of any s
 
 ### 1 General
 
-This is a reprint of the Impounding Act 1955. The reprint incorporates all the amendments to the Act as at 1 July 2003, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Impounding Act 1955. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1163,6 +1182,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
 
