@@ -9,9 +9,9 @@ assent: "2006-12-04"
 
 # Plumbers, Gasfitters, and Drainlayers Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/74/en/2012-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/74/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 4 December 2006
 
@@ -1497,7 +1497,13 @@ The Registrar must—
 
 (2) The Registrar must enter the new address in the register.
 
-(3) Every person who breaches subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $500.
+(3) Every person who breaches subsection (1) commits an offence and is liable on conviction to a fine not exceeding $500.
+
+<details><summary>Amendment history</summary>
+
+- Section 76(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM397170"></a>
 
@@ -1507,7 +1513,13 @@ The Registrar must—
 
 (2) If the Registrar is satisfied that a registered person, a provisional licence holder, or an employer licence holder has changed that person’s name, or that it is wrongly entered in the register, the Registrar must correct the entry in the register relating to that person.
 
-(3) Every person who breaches subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $500.
+(3) Every person who breaches subsection (1) commits an offence and is liable on conviction to a fine not exceeding $500.
+
+<details><summary>Amendment history</summary>
+
+- Section 77(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM397171"></a>
 
@@ -1741,10 +1753,16 @@ For the purposes of this subpart, a person to whom this subpart applies is guilt
 
 (2) A person who does not have a warrant supplied under this section must not represent himself or herself to be the holder of a warrant supplied under this section.
 
-(3) Every person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 who—
+(3) Every person commits an offence and is liable on conviction to a fine not exceeding $10,000 who—
 
 - (a) fails to comply with subsection (2); or
 - (b) impersonates or falsely pretends to be a person named in a warrant supplied under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 94(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM397193"></a>
 
@@ -1802,7 +1820,13 @@ Any notice given by an investigator under [section 93(1)(b)](#DLM397191) is suff
 - (a) without reasonable excuse, refuse or fail to comply with a notice under [section 93(1)(b)](#DLM397191); or
 - (b) in purported compliance with the notice, supply information, or supply a document, knowing it to be false or misleading.
 
-(2) Every person who breaches subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $10,000 in the case of an individual, or $50,000 in the case of a body corporate.
+(2) Every person who breaches subsection (1) commits an offence and is liable on conviction to a fine not exceeding $10,000 in the case of an individual, or $50,000 in the case of a body corporate.
+
+<details><summary>Amendment history</summary>
+
+- Section 99(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Consideration of complaint by Board
 
@@ -2019,7 +2043,13 @@ Every fine imposed under [section 106](#DLM397707), and any sum payable to the B
 
 (6) Unless reversed or modified in respect of its currency by a court on an appeal, an order made under subsection (3)(b) to (d) continues in force until the time that is specified in the order, or, if no time is specified, until the Board, in its discretion, revokes it on the application of any party to the proceedings in which the order was made.
 
-(7) Every person commits an offence and is liable on summary conviction to a fine not exceeding $5,000 who, without lawful excuse, breaches any order made by the Board under subsection (3)(b) to (d).
+(7) Every person commits an offence and is liable on conviction to a fine not exceeding $5,000 who, without lawful excuse, breaches any order made by the Board under subsection (3)(b) to (d).
+
+<details><summary>Amendment history</summary>
+
+- Section 113(7): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM397716"></a>
 
@@ -2117,7 +2147,7 @@ In all proceedings under this subpart, the Board may, subject to [section 112](#
 
 #### 121 False declarations and representations
 
-Every person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 who, for the purpose of obtaining any registration, licence, renewal of a licence, or certificate under this Act, either on the person’s own behalf or on behalf of any other person,—
+Every person commits an offence and is liable on conviction to a fine not exceeding $10,000 who, for the purpose of obtaining any registration, licence, renewal of a licence, or certificate under this Act, either on the person’s own behalf or on behalf of any other person,—
 
 - (a) either orally or in writing, makes any declaration or representation that, to the person’s knowledge, is false or misleading in any material particular; or
 - (b) provides to the Registrar, the Board, or the Electrical Workers Registration Board, any document knowing that the document—
@@ -2127,11 +2157,17 @@ Every person commits an offence and is liable on summary conviction to a fine no
   - (i) contains any declaration or representation that is false or misleading in any material particular; or
   - (ii) is not genuine.
 
+<details><summary>Amendment history</summary>
+
+- Section 121: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM397725"></a>
 
 #### 122 Unlicensed or unregistered person must not claim to be licensed or registered
 
-Every person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 who,—
+Every person commits an offence and is liable on conviction to a fine not exceeding $10,000 who,—
 
 - (a) not being registered or licensed under [Part 2](#DLM397105) in respect of a particular class of sanitary plumbing, gasfitting, or drainlaying work,—
   - (i) does any act that is intended to cause or may reasonably cause any other person to believe that the person is so registered or licensed; or
@@ -2141,48 +2177,78 @@ Every person commits an offence and is liable on summary conviction to a fine no
 - (c) with intent to deceive, makes use of any certificate of registration or licence issued to that person or any other person under [Part 2](#DLM397105); or
 - (d) allows a certificate of registration or a licence to be used by any other person for the purpose of enabling that other person to do any sanitary plumbing, gasfitting, or drainlaying in breach of [Part 1](#DLM396783).
 
+<details><summary>Amendment history</summary>
+
+- Section 122: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM397726"></a>
 
 #### 123 Offences to engage in work in breach of sections 8 to 10 and to employ person to do work in breach of those sections
 
-(1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 who does, or assists in doing, any—
+(1) Every person commits an offence and is liable on conviction to a fine not exceeding $10,000 who does, or assists in doing, any—
 
 - (a) sanitary plumbing in breach of [section 8](#DLM397079); or
 - (b) drainlaying in breach of [section 10](#DLM397081).
 
-(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $50,000 in the case of an individual, or $250,000 in the case of a body corporate, who does, or assists in doing, any gasfitting in breach of [section 9](#DLM397080).
+(2) Every person commits an offence and is liable on conviction to a fine not exceeding $50,000 in the case of an individual, or $250,000 in the case of a body corporate, who does, or assists in doing, any gasfitting in breach of [section 9](#DLM397080).
 
-(3) Every person who employs any person under a contract of service to do, or assist in doing, any sanitary plumbing or drainlaying in breach of [section 8](#DLM397079) or [10](#DLM397081) commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+(3) Every person who employs any person under a contract of service to do, or assist in doing, any sanitary plumbing or drainlaying in breach of [section 8](#DLM397079) or [10](#DLM397081) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
-(4) Every person who employs any person under a contract of service to do, or assist in doing, any gasfitting in breach of [section 9](#DLM397080) commits an offence and is liable on summary conviction to a fine not exceeding $10,000 in the case of an individual, or $25,000 in the case of a body corporate.
+(4) Every person who employs any person under a contract of service to do, or assist in doing, any gasfitting in breach of [section 9](#DLM397080) commits an offence and is liable on conviction to a fine not exceeding $10,000 in the case of an individual, or $25,000 in the case of a body corporate.
+
+<details><summary>Amendment history</summary>
+
+- Section 123(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 123(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 123(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 123(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM397727"></a>
 
 #### 124 Offence to fail to comply with condition of employer licence
 
-Every person who, being the holder of an employer licence, fails to comply with any condition of that licence commits an offence and is liable on summary conviction to a fine not exceeding $50,000 in the case of an individual, or $250,000 in the case of a body corporate.
+Every person who, being the holder of an employer licence, fails to comply with any condition of that licence commits an offence and is liable on conviction to a fine not exceeding $50,000 in the case of an individual, or $250,000 in the case of a body corporate.
+
+<details><summary>Amendment history</summary>
+
+- Section 124: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM397728"></a>
 
 #### 125 Other offences
 
-(1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 who—
+(1) Every person commits an offence and is liable on conviction to a fine not exceeding $10,000 who—
 
 - (a) intentionally or negligently does or causes or permits to be done any sanitary plumbing or drainlaying in a manner that is dangerous to life; or
 - (b) knowingly permits or pays any person to do any sanitary plumbing or drainlaying in breach of [section 8](#DLM397079) or [10](#DLM397081); or
 - (c) being a person registered or licensed or authorised in accordance with this Act, does any sanitary plumbing or drainlaying that the person is not entitled to do under this Act; or
 - (d) intentionally hinders or obstructs any authorised person in the exercise of any powers conferred by or under [section 93](#DLM397191) or any regulations in relation to any sanitary plumbing or drainlaying.
 
-(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $50,000 in the case of an individual, or $250,000 in the case of a body corporate, who—
+(2) Every person commits an offence and is liable on conviction to a fine not exceeding $50,000 in the case of an individual, or $250,000 in the case of a body corporate, who—
 
 - (a) intentionally or negligently does or causes or permits to be done any gasfitting in a manner that is dangerous to life; or
 - (b) knowingly employs, permits, or pays any person to do any gasfitting in breach of [section 9](#DLM397080); or
 - (c) being a person registered or licensed or authorised in accordance with this Act, does any gasfitting that the person is not entitled to do under this Act; or
 - (d) intentionally hinders or obstructs any authorised person in the exercise of any powers conferred by or under [section 69](#DLM397159) or [93](#DLM397191) or any regulations in relation to any gasfitting.
 
-(3) Every person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 who, being in possession of any limited certificate issued under [Part 1](#DLM396783) or any certificate of registration or licence issued under [Part 2](#DLM397105), fails or refuses to surrender it to the Board within 10 working days of a written demand to do so by the Registrar.
+(3) Every person commits an offence and is liable on conviction to a fine not exceeding $10,000 who, being in possession of any limited certificate issued under [Part 1](#DLM396783) or any certificate of registration or licence issued under [Part 2](#DLM397105), fails or refuses to surrender it to the Board within 10 working days of a written demand to do so by the Registrar.
 
-(4) An information must not be laid under subsection (1)(b) or (2)(b) by any person other than the Registrar or a person authorised in writing in that behalf by the Board.
+(4) A charging document must not be filed under subsection (1)(b) or (2)(b) by any person other than the Registrar or a person authorised in writing in that behalf by the Board.
+
+<details><summary>Amendment history</summary>
+
+- Section 125(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 125(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 125(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 125(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM397729"></a>
 
@@ -2199,9 +2265,15 @@ Every person who, being the holder of an employer licence, fails to comply with 
 
 <a id="DLM397730"></a>
 
-#### 127 Time for laying information
+#### 127 Time for filing charging document
 
-Despite [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, an information in respect of an offence under this Part may be laid at any time within 5 years after the time when the matter of the information arose.
+Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence under this Part ends on the date that is 5 years after the date on which the offence was committed.
+
+<details><summary>Amendment history</summary>
+
+- Section 127: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM397731"></a>
 
@@ -2209,10 +2281,17 @@ Despite [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of th
 
 (1) If a person is alleged to have committed an infringement offence, that person may either—
 
-- (a) be proceeded against summarily for the alleged offence under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742); or
+- (a) be proceeded against by filing a charging document under [section 14](../2011/81-criminal-procedure-act-2011.md#DLM3360057) of the Criminal Procedure Act 2011; or
 - (b) be served with an infringement notice as provided in [section 129](#DLM397732).
 
-(2) Despite [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, leave of a District Court Judge or Registrar to lay an information is not necessary where the Board or the Registrar proceeds with an infringement offence summarily.
+(2) Despite [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, leave of a District Court Judge or Registrar to file a charging document is not necessary if the Board or the Registrar commences proceedings for an infringement offence by filing a charging document under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902).
+
+<details><summary>Amendment history</summary>
+
+- Section 128(1)(a): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 128(2): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM397732"></a>
 
@@ -2230,9 +2309,16 @@ Despite [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of th
 (4) For the purposes of this section, **enforcement action** means,—
 
 - (a) in relation to the Registrar,—
-  - (i) the laying of an information under this Part; or
+  - (i) the filing of a charging document under this Part; or
   - (ii) the issuing of an infringement notice under this Part; and
-- (b) in relation to a person other than the Registrar, the laying of an information under this Part.
+- (b) in relation to a person other than the Registrar, the filing of a charging document under this Part.
+
+<details><summary>Amendment history</summary>
+
+- Section 129(4)(a)(i): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 129(4)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM397734"></a>
 
@@ -2245,7 +2331,7 @@ Despite [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of th
 - (a) by delivering it, or a copy of it, personally to the person who appears to have committed the infringement offence; or
 - (b) by sending it, or a copy of it, by post, addressed to the person at the person’s last known place of residence or business.
 
-(3) For the purposes of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), an infringement notice sent under subsection (2)(b) must be treated as having been served on the person on the date it was posted.
+(3) An infringement notice sent under subsection (2)(b) must be treated as having been served on the person on the date it was posted.
 
 (4) An infringement notice must be in the prescribed form and must contain—
 
@@ -2264,6 +2350,12 @@ Despite [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of th
 - (b) in all other respects, [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957 applies with all necessary modifications.
 
 (6) Reminder notices must contain the prescribed information.
+
+<details><summary>Amendment history</summary>
+
+- Section 130(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM397735"></a>
 
@@ -2789,7 +2881,13 @@ On any appeal under [section 162](#DLM397771), a District Court may make an orde
 
 (1) On any appeal under [section 162](#DLM397771), a District Court may, if in the court’s opinion it is proper to do so having regard to the interests of any person and to the public interest, make an order prohibiting the publication of the name or particulars of the affairs of any person.
 
-(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $5,000 who commits a breach of any order made under subsection (1) or evades or attempts to evade the order.
+(2) Every person commits an offence and is liable on conviction to a fine not exceeding $5,000 who commits a breach of any order made under subsection (1) or evades or attempts to evade the order.
+
+<details><summary>Amendment history</summary>
+
+- Section 167(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM397777"></a>
 
@@ -2801,11 +2899,18 @@ Subject to any order of the court, every decision, direction, or order of the Bo
 
 #### 169 Appeal on question of law
 
-(1) If, in respect of any appeal under [section 162](#DLM397771), the Board or the Registrar or the appellant is dissatisfied with any decision of the District Court as being erroneous in point of law, the Board or the Registrar or the appellant may appeal to the High Court by way of case stated for the opinion of that court on the question of law only.
+(1) If, in respect of any appeal under [section 162](#DLM397771), the Board or the Registrar or the appellant is dissatisfied with any decision of the District Court as being erroneous in point of law, the Board or the Registrar or the appellant may appeal to the High Court on the question of law only.
 
 (2) Every appeal under this section must be heard and determined in accordance with rules of court.
 
-(3) However, [Part 4](../1957/87-summary-proceedings-act-1957.md#DLM312656) of the Summary Proceedings Act 1957 (including the other provisions of that Act which are applied in that Part), so far as it relates to appeals by way of case stated on questions of law only, applies, so far as it is applicable and with all necessary modifications, to every appeal under this section.
+(3) [Subpart 8](../2011/81-criminal-procedure-act-2011.md#DLM3360482) of Part 6 of the Criminal Procedure Act 2011 applies as far as applicable with the necessary modifications to every appeal under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 169(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 169(3): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM397779"></a>
 
@@ -3450,7 +3555,7 @@ Definition of **infringement notice** in [section 2(1)](../1957/87-summary-proce
 
 ### 1 General
 
-This is a reprint of the Plumbers, Gasfitters, and Drainlayers Act 2006. The reprint incorporates all the amendments to the Act as at 5 December 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Plumbers, Gasfitters, and Drainlayers Act 2006. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3492,5 +3597,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Local Government Act 2002 Amendment Act 2012 (SR 2012 No 93): [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Plumbers, Gasfitters, and Drainlayers Act Commencement Order 2010](../../../secondary-legislation/pco-drafted/2010/46-plumbers-gasfitters-and-drainlayers-act-commencement-order-2010.md#DLM2755412) (SR 2010/46)
