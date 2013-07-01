@@ -9,9 +9,9 @@ assent: "1997-11-14"
 
 # Credit (Repossession) Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/85-credit-repossession-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/85-credit-repossession-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/85/en/2005-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/85-credit-repossession-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/85-credit-repossession-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/85/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2005
+**Version as at:** 1 July 2013
 
 **Assent:** 14 November 1997
 
@@ -376,7 +376,7 @@ A creditor or a creditor’s agent must not exercise a right to enter premises i
 - (b) any person on whom there has been imposed, at any time, a sentence of imprisonment for a term of 10 years or more or a sentence of imprisonment for life:
 - (c) any person who has been released from a prison within the preceding year.
 
-(2) Every disqualified person commits an offence, and is liable on summary conviction to a fine not exceeding $10,000, who, being a creditor or a creditor’s agent,—
+(2) Every disqualified person commits an offence, and is liable on conviction to a fine not exceeding $10,000, who, being a creditor or a creditor’s agent,—
 
 - (a) enters, or attempts to enter, any premises for the purpose of taking possession of any consumer goods or for any other purpose in connection with any consumer goods; or
 - (b) takes, or attempts to take, possession of any consumer goods.
@@ -387,6 +387,7 @@ A creditor or a creditor’s agent must not exercise a right to enter premises i
 
 - Section 16 heading: amended, on 1 May 2002, pursuant to [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/127-credit-repossession-amendment-act-1999.md) of the Credit (Repossession) Amendment Act 1999 (1999 No 127).
 - Section 16(1)(c): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 16(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 16(2)(a): amended, on 1 May 2002, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/127-credit-repossession-amendment-act-1999.md) of the Credit (Repossession) Amendment Act 1999 (1999 No 127).
 - Section 16(2)(b): amended, on 1 May 2002, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/127-credit-repossession-amendment-act-1999.md) of the Credit (Repossession) Amendment Act 1999 (1999 No 127).
 - Section 16(3): amended, on 1 May 2002, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/127-credit-repossession-amendment-act-1999.md) of the Credit (Repossession) Amendment Act 1999 (1999 No 127).
@@ -434,13 +435,14 @@ Every creditor or creditor’s agent who exercises a right of entry of premises 
 
 #### 19 Offence to obstruct taking possession of consumer goods
 
-Every person commits an offence against this Act, and is liable on summary conviction to a fine not exceeding $10,000 who wilfully and forcibly obstructs a creditor or a creditor’s agent who is lawfully exercising any power to take possession of consumer goods.
+Every person commits an offence against this Act, and is liable on conviction to a fine not exceeding $10,000 who wilfully and forcibly obstructs a creditor or a creditor’s agent who is lawfully exercising any power to take possession of consumer goods.
 
 1971 No 147 s 26(6)
 
 <details><summary>Amendment history</summary>
 
 - Section 19 heading: amended, on 1 May 2002, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/127-credit-repossession-amendment-act-1999.md) of the Credit (Repossession) Amendment Act 1999 (1999 No 127).
+- Section 19: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 19: amended, on 1 May 2002, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/127-credit-repossession-amendment-act-1999.md) of the Credit (Repossession) Amendment Act 1999 (1999 No 127).
 
 </details>
@@ -1181,13 +1183,15 @@ and an order of a Tribunal that exceeds any such restriction is entirely of no e
 
 <a id="DLM414539"></a>
 
-#### 41 Offences to be punishable on summary conviction
+#### 41 Time for filing charging document
 
-(1) Every offence against this Act is punishable on summary conviction.
+Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this Act ends on the date that is 2 years after the date on which the offence was committed.
 
-(2) Notwithstanding anything in [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, any information in respect of any offence against this Act may be laid at any time within 2 years after the time when the matter of the information arose.
+<details><summary>Amendment history</summary>
 
-1971 No 147 s 49
+- Section 41: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM414540"></a>
 
@@ -1452,7 +1456,7 @@ If you are in doubt about what you should do, you should seek advice at once.
 
 ### 1 General
 
-This is a reprint of the Credit (Repossession) Act 1997. The reprint incorporates all the amendments to the Act as at 1 June 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Credit (Repossession) Act 1997. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1492,6 +1496,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Corrections Act 2004 (2004 No 50): [section 206](../2004/50-corrections-act-2004.md#DLM297136)
 
