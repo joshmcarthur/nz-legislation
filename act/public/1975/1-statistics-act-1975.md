@@ -9,9 +9,9 @@ assent: "1975-04-24"
 
 # Statistics Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/1-statistics-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/1-statistics-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/1/en/2012-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/1-statistics-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/1-statistics-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/1/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 August 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 24 April 1975
 
@@ -1019,9 +1019,9 @@ Every person commits an offence who, not being an employee of the department, by
 
 #### 43 Neglect or refusal to supply particulars
 
-(1) Every person commits an offence who fails to produce any books of account, vouchers, documents, or other business records when lawfully required so to do, or who neglects or refuses to fill in and supply the particulars required in any schedule lawfully left with or sent to him, or who neglects or refuses to answer any question or inquiry lawfully addressed to him by the Statistician, or by an employee of the department authorised in writing by the Statistician, and is liable on summary conviction to a fine not exceeding $500 or, in the case of a body corporate, to a fine not exceeding $2,000.
+(1) Every person commits an offence who fails to produce any books of account, vouchers, documents, or other business records when lawfully required so to do, or who neglects or refuses to fill in and supply the particulars required in any schedule lawfully left with or sent to him, or who neglects or refuses to answer any question or inquiry lawfully addressed to him by the Statistician, or by an employee of the department authorised in writing by the Statistician, and is liable on conviction to a fine not exceeding $500 or, in the case of a body corporate, to a fine not exceeding $2,000.
 
-(2) The conviction of any person of an offence against subsection (1) or against this subsection in relation to his failure to produce any books of account, vouchers, documents, or other business records, or to his neglect or refusal to fill in and supply any particulars required in any such schedules or to answer any such question or inquiry, shall not relieve him of his obligation to supply such books of account, vouchers, documents, or other business records, or to fill in and supply the particulars or to answer the question or inquiry; and if, after the expiration of 14 days from the date of the conviction, he still has failed to produce the books of account, vouchers, documents, or other business records lawfully requested, or he continues to neglect or refuse to fill in and supply the particulars or to answer the question or inquiry, he commits a further offence and is liable on summary conviction in respect of each day after the expiration of those 14 days to a fine not exceeding $20 or, in the case of a body corporate, to a fine not exceeding $80.
+(2) The conviction of any person of an offence against subsection (1) or against this subsection in relation to his failure to produce any books of account, vouchers, documents, or other business records, or to his neglect or refusal to fill in and supply any particulars required in any such schedules or to answer any such question or inquiry, shall not relieve him of his obligation to supply such books of account, vouchers, documents, or other business records, or to fill in and supply the particulars or to answer the question or inquiry; and if, after the expiration of 14 days from the date of the conviction, he still has failed to produce the books of account, vouchers, documents, or other business records lawfully requested, or he continues to neglect or refuse to fill in and supply the particulars or to answer the question or inquiry, he commits a further offence and is liable on conviction in respect of each day after the expiration of those 14 days to a fine not exceeding $20 or, in the case of a body corporate, to a fine not exceeding $80.
 
 (2A) Any obligation imposed on any person to produce any books of account, vouchers, documents, or other business records when lawfully required to do so, or to fill in and supply the particulars required in any schedule lawfully left with or sent to him, or to answer any question or inquiry lawfully addressed to him by the Statistician, or by an employee of the department authorised in writing by the Statistician, being an obligation required to be performed at or within a specified or particular time, shall be deemed to be a continuing obligation to produce such books of account, vouchers, documents, or other business records, or to fill in and supply any particulars required in any such schedule, or to answer any such question or inquiry, notwithstanding that the obligation has not been performed at or within that time.
 
@@ -1033,8 +1033,10 @@ Every person commits an offence who, not being an employee of the department, by
 
 <details><summary>Amendment history</summary>
 
+- Section 43(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 43(1): amended, on 5 November 1982, by section 11(1)(a) of the Statistics Amendment Act 1982 (1982 No 38).
 - Section 43(1): amended, on 5 November 1982, by section 11(1)(b) of the Statistics Amendment Act 1982 (1982 No 38).
+- Section 43(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 43(2): amended, on 5 November 1982, by section 11(2)(a) of the Statistics Amendment Act 1982 (1982 No 38).
 - Section 43(2): amended, on 5 November 1982, by section 11(2)(b) of the Statistics Amendment Act 1982 (1982 No 38).
 - Section 43(2A): inserted, on 5 November 1982, by section 11(3) of the Statistics Amendment Act 1982 (1982 No 38).
@@ -1106,10 +1108,11 @@ shall, in the absence of proof to the contrary, be sufficient evidence that purs
 
 #### 47 General penalty
 
-Every person who commits an offence against this Act for which no penalty is prescribed elsewhere than in this section is liable on summary conviction to a fine not exceeding $500 or, in the case of a body corporate, not exceeding $2,000.
+Every person who commits an offence against this Act for which no penalty is prescribed elsewhere than in this section is liable on conviction to a fine not exceeding $500 or, in the case of a body corporate, not exceeding $2,000.
 
 <details><summary>Amendment history</summary>
 
+- Section 47: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 47: amended, on 5 November 1982, by section 13(a) of the Statistics Amendment Act 1982 (1982 No 38).
 - Section 47: amended, on 5 November 1982, by section 13(b) of the Statistics Amendment Act 1982 (1982 No 38).
 
@@ -1121,11 +1124,15 @@ Every person who commits an offence against this Act for which no penalty is pre
 
 <a id="DLM430978"></a>
 
-#### 48 Time within which information may be laid
+#### 48 Time for filing charging document
 
-Notwithstanding anything in the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), any information in respect of an offence against this Act may be laid at any time within 12 months from the time when the matter of the information arose.
+Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this Act ends on the date that is 12 months after the date on which the offence was committed.
 
-1955 No 45 s 35
+<details><summary>Amendment history</summary>
+
+- Section 48: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM430979"></a>
 
@@ -1167,7 +1174,7 @@ Notwithstanding anything in the [Summary Proceedings Act 1957](../1957/87-summar
 
 ### 1 General
 
-This is a reprint of the Statistics Act 1975. The reprint incorporates all the amendments to the Act as at 31 August 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Statistics Act 1975. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1209,6 +1216,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Statistics Amendment Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/67-statistics-amendment-act-2012.md) (2012 No 67)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Duties of Statutory Officers (Census and Other Remedial Provisions) Act 2011 (2011 No 64): [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/64-duties-of-statutory-officers-census-and-other-remedial-provisions-act-2011.md)
 
