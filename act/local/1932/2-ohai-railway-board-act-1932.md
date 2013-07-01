@@ -9,9 +9,9 @@ assent: "1932-11-19"
 
 # Ohai Railway Board Act 1932
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1932/2-ohai-railway-board-act-1932.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1932/2-ohai-railway-board-act-1932.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1932/2-ohai-railway-board-act-1932.md) · [Official version](https://www.legislation.govt.nz/act/local/1932/2/en/1975-10-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1932/2-ohai-railway-board-act-1932.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1932/2-ohai-railway-board-act-1932.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1932/2-ohai-railway-board-act-1932.md) · [Official version](https://www.legislation.govt.nz/act/local/1932/2/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 October 1975
+**Version as at:** 1 July 2013
 
 **Assent:** 19 November 1932
 
@@ -317,11 +317,12 @@ The Board shall on or before 28 February 1933 repay the loan raised by the Board
 - (d) subject in every case to the limitations contained in this section, the Board shall have the same liabilities, obligations, rights, and protection as a common carrier:
 - (e) nothing in this section shall be so construed as to subject the Board to any liability in respect of any goods which, pursuant to any bylaw, are left on the premises of the railway at the risk of the person leaving the same.
 
-(2) Every person who knowingly and wilfully makes a false statement as to the nature, quantity, or value of any goods delivered in any waybill or other document which, under this Act or any bylaw or regulation for the time being in force under the Local Railways Act 1914, he is required to deliver in respect of such goods, shall be liable on summary conviction to a fine not exceeding $100.
+(2) Every person who knowingly and wilfully makes a false statement as to the nature, quantity, or value of any goods delivered in any waybill or other document which, under this Act or any bylaw or regulation for the time being in force under the Local Railways Act 1914, he is required to deliver in respect of such goods, shall be liable on conviction to a fine not exceeding $100.
 
 <details><summary>Amendment history</summary>
 
 - Section 19A: inserted, on 12 November 1973, by section 3 of the Ohai Railway Board Amendment Act 1973 (1973 No 8 (L)).
+- Section 19A(2): amended, on 1 July 2013, by [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -395,7 +396,7 @@ provided that, with the consent of the Minister of Public Works, the total sum a
 
 ### 1 General
 
-This is a reprint of the Ohai Railway Board Act 1932. The reprint incorporates all the amendments to the Act as at 3 October 1975, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Ohai Railway Board Act 1932. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -435,6 +436,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Ohai Railway Board Amendment Act 1975 (1975 No 14 (L))
 
