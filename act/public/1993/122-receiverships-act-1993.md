@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Receiverships Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/122-receiverships-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/122-receiverships-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/122-receiverships-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/122/en/2012-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/122-receiverships-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/122-receiverships-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/122-receiverships-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/122/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 28 September 1993
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Economic Development.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 An Act to reform the law relating to receivers
 
@@ -216,7 +216,7 @@ whether or not the person appointed is empowered to sell any of the property in 
 
 (2) A body corporate must not be appointed or act as a receiver.
 
-(3) A person who contravenes subsection (1) or subsection (2) commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+(3) A person who contravenes subsection (1) or subsection (2) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 <details><summary>Amendment history</summary>
 
@@ -224,6 +224,7 @@ whether or not the person appointed is empowered to sell any of the property in 
 - Section 5(1)(j): repealed, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 - Section 5(1)(k): substituted, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 - Section 5(1)(l): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+- Section 5(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -268,7 +269,13 @@ unless the deed or agreement expressly provides otherwise.
 
 (3) If the grantor is a body corporate, the receiver must, within 7 days after being appointed, send a copy of the public notice to the Registrar.
 
-(4) Every receiver who contravenes this section commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+(4) Every receiver who contravenes this section commits an offence and is liable on conviction to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 8(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM327715"></a>
 
@@ -297,9 +304,15 @@ unless the deed or agreement expressly provides otherwise.
 - (a) contravenes subsection (1) or subsection (2); or
 - (b) knowingly or wilfully authorises or permits a contravention of subsection (1) or subsection (2)—
 
-commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
+commits an offence and is liable on conviction to a fine not exceeding $5,000.
 
 1955 No 63 s 346(2); 1980 No 43 s 40(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 10(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM327717"></a>
 
@@ -322,7 +335,13 @@ commits an offence and is liable on summary conviction to a fine not exceeding $
 
 (7) On the application of a person appointed to fill a vacancy in the office of receiver, the court may make any order that it considers necessary or desirable to facilitate the performance of the receiver's duties.
 
-(8) Every person who fails to comply with subsection (3) or subsection (4) commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
+(8) Every person who fails to comply with subsection (3) or subsection (4) commits an offence and is liable on conviction to a fine not exceeding $5,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 11(8): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM327718"></a>
 
@@ -482,7 +501,13 @@ A receiver must keep money relating to the property in receivership separate fro
 
 (3) A receiver may omit from the report details of any proposals for disposal of the property in receivership if he or she considers that their inclusion would materially prejudice the exercise of his or her functions.
 
-(4) A receiver who fails to comply with this section commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+(4) A receiver who fails to comply with this section commits an offence and is liable on conviction to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 23(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM327731"></a>
 
@@ -504,7 +529,13 @@ a receiver or a person who was a receiver at the end of the receivership, as the
 
 (3) A receiver may omit from the report required to be prepared in accordance with subsection (1)(a) details of any proposals for disposal of property in receivership if he or she considers that their inclusion would materially prejudice the exercise of his or her functions.
 
-(4) Every person who fails to comply with this section commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+(4) Every person who fails to comply with this section commits an offence and is liable on conviction to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 24(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM327732"></a>
 
@@ -536,7 +567,13 @@ and on payment of the reasonable costs of making and sending the copy, the perso
 
 (4) Within 7 days after preparing a report under [section 23](#DLM327730) or [section 24](#DLM327731) in relation to a grantor that is a body corporate, the person who prepared the report must send or deliver a copy of the report to the Registrar.
 
-(5) Every person who fails to comply with this section commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+(5) Every person who fails to comply with this section commits an offence and is liable on conviction to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 26(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM327734"></a>
 
@@ -561,7 +598,7 @@ must report that fact to the Registrar.
 
 (1A) A report made under subsection (1), and any communications between the receiver and Registrar relating to that report, are protected by absolute privilege.
 
-(2) A receiver who fails to comply with subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+(2) A receiver who fails to comply with subsection (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 <details><summary>Amendment history</summary>
 
@@ -569,6 +606,7 @@ must report that fact to the Registrar.
 - Section 28(1): amended, on 1 May 2002, by [section 4(1)](../2001/24-receiverships-amendment-act-2001.md#DLM91097) of the Receiverships Amendment Act 2001 (2001 No 24).
 - Section 28(1)(aa): inserted, on 1 May 2002, by [section 4(2)](../2001/24-receiverships-amendment-act-2001.md#DLM91097) of the Receiverships Amendment Act 2001 (2001 No 24).
 - Section 28(1A): inserted, on 1 May 2002, by [section 4(3)](../2001/24-receiverships-amendment-act-2001.md#DLM91097) of the Receiverships Amendment Act 2001 (2001 No 24).
+- Section 28(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -578,7 +616,13 @@ must report that fact to the Registrar.
 
 (1) Not later than 7 days after the receivership of a grantor that is a body corporate ceases, the person who held office as receiver at the end of the receivership must send or deliver to the Registrar notice in writing of the fact that the receivership has ceased.
 
-(2) Every person who fails to comply with subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+(2) Every person who fails to comply with subsection (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 29(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM327741"></a>
 
@@ -1342,7 +1386,7 @@ Copies of the documents required by [sections 8(3)](#DLM327714), [11(4)](#DLM327
 
 ### 1 General
 
-This is a reprint of the Receiverships Act 1993. The reprint incorporates all the amendments to the Act as at 5 December 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Receiverships Act 1993. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1384,6 +1428,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Local Government Act 2002 Amendment Act 2012 (2012 No 93): [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113)
 
