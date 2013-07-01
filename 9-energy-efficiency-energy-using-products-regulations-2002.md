@@ -10,9 +10,9 @@ gazetted: "2002-02-07"
 
 # Energy Efficiency (Energy Using Products) Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/9-energy-efficiency-energy-using-products-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/9-energy-efficiency-energy-using-products-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/9-energy-efficiency-energy-using-products-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/9/en/2013-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/9-energy-efficiency-energy-using-products-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/9-energy-efficiency-energy-using-products-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/9-energy-efficiency-energy-using-products-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/9/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2013
+**Version as at:** 1 July 2013
 
 Silvia Cartwright, Governor-General
 
@@ -232,7 +232,7 @@ If asked by the Authority in writing, a person who manufactures in New Zealand o
 
 #### 13 Offences
 
-(1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 who—
+(1) Every person commits an offence and is liable on conviction to a fine not exceeding $10,000 who—
 
 - (a) contravenes any of [regulations 4 to 7](#DLM108774), [8(2)(a)](#DLM108780), [9](#DLM108781), [10](#DLM108783) or [12(2)](#DLM108785); or
 - (b) prepares or signs a prescribed form or a form required under [regulation 12(1)(b)](#DLM108785) knowing that the information contained in it, or on which it is based, is false.
@@ -242,6 +242,12 @@ If asked by the Authority in writing, a person who manufactures in New Zealand o
 (3) In any prosecution for an offence arising out of the contravention of any of [regulations 4 to 7](#DLM108774) and [8(2)(a)](#DLM108780), it is not necessary to prove that the defendant intended to commit the offence.
 
 (4) Every person who contravenes [regulation 8(2)(b)](#DLM108780) commits an offence under the [Fair Trading Act 1986](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96438) and is liable in accordance with [section 40](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96990) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13(1): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM108788"></a>
 
@@ -270,8 +276,14 @@ If asked by the Authority in writing, a person who manufactures in New Zealand o
 
 (4) The defendant may not assert reasonable reliance on another person or laboratory unless—
 
-- (a) the defendant has, no later than 7 days before the proceedings, served on the informant a notice in writing that identifies that person; or
+- (a) the defendant has, no later than 7 days before the proceedings, served on the prosecutor a notice in writing that identifies that person; or
 - (b) the District Court gives leave.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14(4)(a): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Transitional provisions
 
@@ -510,7 +522,7 @@ Date of notification in *Gazette*: 2 September 2004.
 
 ### 1 General
 
-This is a reprint of the Energy Efficiency (Energy Using Products) Regulations 2002. The reprint incorporates all the amendments to the regulations as at 1 April 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Energy Efficiency (Energy Using Products) Regulations 2002. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -554,6 +566,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 [Energy Efficiency (Energy Using Products) Amendment Regulations 2013](../2013/28-energy-efficiency-energy-using-products-amendment-regulations-2013.md#DLM5029156) (SR 2013/28)
 
 [Energy Efficiency (Energy Using Products) Amendment Regulations 2012](../2012/249-energy-efficiency-energy-using-products-amendment-regulations-2012.md#DLM4667437) (SR 2012/249)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Energy Efficiency (Energy Using Products) Amendment Regulations 2011](../2011/129-energy-efficiency-energy-using-products-amendment-regulations-2011.md#DLM3702316) (SR 2011/129)
 
