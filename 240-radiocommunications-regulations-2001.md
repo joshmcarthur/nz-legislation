@@ -10,9 +10,9 @@ gazetted: "2001-09-13"
 
 # Radiocommunications Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/240-radiocommunications-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/240-radiocommunications-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/240-radiocommunications-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/240/en/2012-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/240-radiocommunications-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/240-radiocommunications-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/240-radiocommunications-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/240/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 August 2012
+**Version as at:** 1 July 2013
 
 Silvia Cartwright, Governor-General
 
@@ -991,11 +991,12 @@ The forms set out in [Schedule 7](#DLM72148) are the forms to be used for the ma
 - (a) a radio licence or authority issued for that radio transmitter by an International Telecommunication Union administration that New Zealand is required to recognise under the International Telecommunication Convention; and
 - (b) any instructions given to the operator of the radio transmitter by the chief executive.
 
-(2) Every person who operates any radio transmitter in contravention of subclause (1) commits an offence and is liable on summary conviction to a fine not exceeding $20,000.
+(2) Every person who operates any radio transmitter in contravention of subclause (1) commits an offence and is liable on conviction to a fine not exceeding $20,000.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 48(1)(a): amended, on 1 July 2003, by [regulation 12](../2003/145-radiocommunications-amendment-regulations-2003.md#DLM194056) of the Radiocommunications Amendment Regulations 2003 (SR 2003/145).
+- Regulation 48(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3068,7 +3069,7 @@ Date of notification in *Gazette*: 23 June 2005.
 
 ### 1 General
 
-This is a reprint of the Radiocommunications Regulations 2001. The reprint incorporates all the amendments to the regulations as at 31 August 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Radiocommunications Regulations 2001. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3110,6 +3111,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Radiocommunications Amendment Act 2012 (2012 No 65): [section 7](../../../act/public/2012/65-radiocommunications-amendment-act-2012.md#DLM4444410)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Radiocommunications Amendment Regulations 2007](../2007/366-radiocommunications-amendment-regulations-2007.md#DLM1213800) (SR 2007/366)
 
