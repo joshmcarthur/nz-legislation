@@ -9,9 +9,9 @@ assent: "1972-10-20"
 
 # Equal Pay Act 1972
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/118-equal-pay-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1972/118-equal-pay-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1972/118-equal-pay-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/public/1972/118/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/118-equal-pay-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1972/118-equal-pay-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1972/118-equal-pay-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/public/1972/118/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 July 2013
 
 **Assent:** 20 October 1972
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Department of Labour.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 An Act to make provision for the removal and prevention of discrimination, based on the sex of the employees, in the rates of remuneration of males and females in paid employment, and for matters incidental thereto
 
@@ -541,10 +541,16 @@ Where pursuant to this Act any increase in remuneration is granted by an employe
 - (e) subject to subsection (3) of [section 16](#DLM408301), refuses or fails to answer, to the best of his knowledge and belief, any question asked by an Inspector pursuant to paragraph (c) of subsection (2) of section 16; or
 - (f) knowingly gives any false or misleading answer to any question asked pursuant to the said paragraph (c).
 
-(2) Every person who commits an offence against this Act is liable on summary conviction—
+(2) Every person who commits an offence against this Act is liable on conviction—
 
 - (a) in the case of an offence committed by any person (not being a body corporate), to a fine not exceeding $400:
 - (b) in the case of an offence committed by a body corporate, to a fine not exceeding $1,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 18(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM408313"></a>
 
@@ -568,7 +574,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 ### 1 General
 
-This is a reprint of the Equal Pay Act 1972. The reprint incorporates all the amendments to the Act as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Equal Pay Act 1972. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -608,6 +614,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Policing Act 2008 (2008 No 72): section 130(1)
 
