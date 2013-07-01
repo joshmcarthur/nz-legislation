@@ -10,9 +10,9 @@ gazetted: "2004-08-12"
 
 # Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/238/en/2012-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/238/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2012
+**Version as at:** 1 July 2013
 
 Silvia Cartwright, Governor-General
 
@@ -28,7 +28,7 @@ A general outline of these changes is set out in the notes at the end of this re
 
 These regulations are administered by the Ministry of Transport.
 
-Pursuant to [section 45](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM227547) of the Land Transport Management Act 2003, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 45](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM227547) of the [Land Transport Management Act 2003](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM226229), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -141,15 +141,39 @@ These regulations come into force on 9 September 2004.
 
 Refunds of excise duty, excise-equivalent duty, and goods and services tax to which persons are entitled under [regulation 5](#DLM277702) are payable at the following rates:
 
-- (a) in respect of motor spirits, at the rate of 58.1026 cents per litre:
+- (a) in respect of motor spirits, at the rate of 61.5526 cents per litre:
 - (b) in respect of liquefied petroleum gas, at the rate of 11.96 cents per litre:
 - (c) in respect of compressed natural gas, at the rate of $3.65 per gigajoule.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 6(a): amended, on 1 August 2012, by [regulation 4](../2012/136-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM4493220) of the Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations 2012 (SR 2012/136).
+- Regulation 6(a): amended, on 1 July 2013, by [regulation 6A(2)](#DLM5434902).
 - Regulation 6(b): amended, on 1 October 2010, by [regulation 4(1)](../2010/286-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM3184707) of the Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations (No 2) 2010 (SR 2010/286).
 - Regulation 6(c): amended, on 1 October 2010, by [regulation 4(2)](../2010/286-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM3184707) of the Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations (No 2) 2010 (SR 2010/286).
+
+</details>
+
+<a id="DLM5434902"></a>
+
+#### 6A Rates of refunds in respect of motor spirits increased by 3.45 cents on 1 July in 2013, 2014, and 2015
+
+(1) A rate is amended by this regulation only if the rate is one that is—
+
+- (a) a rate of refunds of excise duty, excise-equivalent duty, and goods and services tax to which persons are entitled under [regulation 5](#DLM277702) in respect of motor spirits; and
+- (b) a rate that is specified in [regulation 6(a)](#DLM277705), and that is expressed in cents per litre; and
+- (c) in force immediately before 1 July in 2013, 2014, or 2015.
+
+(2) The rate is on that date replaced with a new rate calculated by adding to the rate the amount of 3.45 cents.
+
+2015-07-01
+
+[Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Regulations 2004](#DLM276771)
+
+Regulation 6A of the principal regulations (as inserted by subsection (1)) is revoked on 1 July 2015 (but without affecting any amendments it makes before or on that date).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6A: inserted, on 1 July 2013, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/24-customs-and-excise-budget-measuresmotor-spirits-amendment-act-2013.md) of the Customs and Excise (Budget Measures—Motor Spirits) Amendment Act 2013 (2013 No 24).
 
 </details>
 
@@ -167,7 +191,7 @@ The Transit New Zealand (Apportionment and Refund of Excise Duty) Regulations 19
 
 <a id="DLM1830701"></a>
 
-## Part Farm vehicles
+## Part 1 Farm vehicles
 
 <a id="DLM277713"></a>
 
@@ -229,7 +253,7 @@ A tractor owned and used by a person carrying on business as an agricultural con
 
 <a id="DLM1830702"></a>
 
-## Part Mobile machinery
+## Part 2 Mobile machinery
 
 <a id="DLM277720"></a>
 
@@ -253,7 +277,7 @@ A tractor owned and used by a person carrying on business as an agricultural con
 
 <a id="DLM1830703"></a>
 
-## Part Miscellaneous
+## Part 3 Miscellaneous
 
 <a id="DLM277723"></a>
 
@@ -322,7 +346,7 @@ Date of notification in *Gazette*: 12 August 2004.
 
 ### 1 General
 
-This is a reprint of the Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Regulations 2004. The reprint incorporates all the amendments to the regulations as at 1 August 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Regulations 2004. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -363,7 +387,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-[Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations 2012](../2012/136-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM4493213) (SR 2012/136)
+Customs and Excise (Budget Measures—Motor Spirits) Amendment Act 2013 (2013 No 24): [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/24-customs-and-excise-budget-measuresmotor-spirits-amendment-act-2013.md)
 
 Road User Charges Act 2012 (2012 No 1): [section 94](../../../act/public/2012/1-road-user-charges-act-2012.md#DLM3395080)
 
@@ -380,3 +404,5 @@ Land Transport Management Amendment Act 2008 (2008 No 47): [section 51(b)](../..
 [Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations 2007](../2007/36-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM427167) (SR 2007/36)
 
 [Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations 2005](../2005/40-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM314718) (SR 2005/40)
+
+Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Regulations 2004 (SR 2004/238): [regulation 6A(2)](#DLM5434902)
