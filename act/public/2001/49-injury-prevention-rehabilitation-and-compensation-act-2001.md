@@ -9,9 +9,9 @@ assent: "2001-09-19"
 
 # Accident Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2013-06-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 June 2013
+**Version as at:** 1 July 2013
 
 **Former title:** Injury Prevention, Rehabilitation, and Compensation Act 2001
 
@@ -5905,11 +5905,17 @@ SR 1999/196 r 24
 
 #### 242 Failure to provide statement
 
-(1) A person who is required to deliver any statement, document, or other information under [section 241](#DLM103102) and who intentionally fails to do so commits an offence against this Act, and is liable to the penalty specified in [section 315](#DLM103465).
+(1) A person who is required to deliver any statement, document, or other information under [section 241](#DLM103102) and who intentionally fails to do so commits an offence against this Act, and is liable on conviction to the penalty specified in [section 315](#DLM103465).
 
 (2) Subsection (1) does not apply where a statement, document, or other information is to be provided to the Commissioner as an agent of the Corporation.
 
 SR 1999/196 r 27
+
+<details><summary>Amendment history</summary>
+
+- Section 242(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360415) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM103104"></a>
 
@@ -7343,27 +7349,43 @@ To avoid doubt, goods and services tax under the [Goods and Services Tax Act 198
 
 <a id="DLM103461"></a>
 
-#### 313 Informations
+#### 313 Charges
 
-(1) Despite anything in [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957 or in any other Act, any information in respect of any offence against this Act, or against any regulations made under this Act, may be laid at any time within 5 years after the termination of the year in which the offence was committed.
+(1) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this Act, or any regulations made under it, ends on the date that is 5 years after the termination of the year in which the offence was committed.
 
-(2) An information may charge the defendant with any number of offences against this Act (whether arising under this section or otherwise) or against any regulations made under this Act.
+(2) A charging document may charge the defendant with any number of offences against this Act (whether arising under this section or otherwise) or against regulations made under this Act.
 
-(3) An information that charges more than 1 such offence must set out separately the particulars of each offence charged.
+(3) A charging document that charges more than 1 such offence must set out separately the particulars of each offence charged.
 
-(4) Multiple charges must be heard together unless the court, either before or at any time during the hearing, considers it just that any charge should be heard separately and makes an order to that effect.
+(4) Multiple charges must be heard together unless the court, either before or at any time during the trial, considers it just that any charge should be heard separately and makes an order to that effect.
 
 1998 No 114 s 379
 
+<details><summary>Amendment history</summary>
+
+- Section 313: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 ### Summary conviction
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM103463"></a>
 
 #### 314 Summary conviction
 
-An offence against this Act is punishable on summary conviction unless the contrary is specified.
+<details><summary>Amendment history</summary>
 
-1998 No 114 s 380
+- Section 314: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
+*\[Repealed\]*
 
 ### General fine
 
@@ -12717,7 +12739,7 @@ To avoid doubt, clause 49 of Schedule 1 of the principal Act (as amended by this
 
 ### 1 General
 
-This is a reprint of the Accident Compensation Act 2001. The reprint incorporates all the amendments to the Act as at 13 June 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Accident Compensation Act 2001. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -12763,6 +12785,8 @@ Education Amendment Act 2013 (2013 No 34): [section 42](https://github.com/joshm
 Student Loan Scheme Amendment Act 2013 (2013 No 10): [section 45](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683018)
 
 Minimum Wage (Starting-out Wage) Amendment Act 2013 (2013 No 8): [section 6](../2013/8-minimum-wage-starting-out-wage-amendment-act-2013.md#DLM4752325)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Student Loan Scheme Act 2011 (2011 No 62): [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446)
 
