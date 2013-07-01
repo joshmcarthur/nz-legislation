@@ -9,9 +9,9 @@ assent: "1964-12-04"
 
 # Social Security Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2013-04-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 April 2013
+**Version as at:** 1 July 2013
 
 **Assent:** 4 December 1964
 
@@ -1033,7 +1033,7 @@ within a period (being not less than 5 working days after the notice is given) a
 - (a) refuses or fails without reasonable excuse to comply with a notice under this section to the extent that the person is capable of complying with it; or
 - (b) in purported compliance with such a notice knowingly or recklessly furnishes information which is false or misleading in any material particular, or attempts to do so,—
 
-commits an offence and is liable on summary conviction to a fine not exceeding $2,000.
+commits an offence and is liable on conviction to a fine not exceeding $2,000.
 
 (4) Nothing in subsection (1) requires any person to provide any information or produce any document that would be privileged in a court of law, except as provided in subsection (5).
 
@@ -1073,6 +1073,7 @@ and is contained in, or comprises the whole or part of, any book, account, state
 - Section 11(2)(f): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 11(2)(f): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
 - Section 11(2)(f): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 11(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 11(3): amended, on 17 September 1997, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 11(4): replaced, on 17 September 1997, by [section 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 11(6): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
@@ -1655,11 +1656,12 @@ provided that the Authority may, in any case if it considers that the interests 
 
 (4) It shall not be lawful to publish any part of the proceedings before the Appeal Authority unless in any case the Authority orders otherwise.
 
-(5) Every person who acts in contravention of subsection (4) commits an offence and shall be liable on summary conviction to a fine not exceeding $100.
+(5) Every person who acts in contravention of subsection (4) commits an offence and shall be liable on conviction to a fine not exceeding $100.
 
 <details><summary>Amendment history</summary>
 
 - Section 12N: inserted, on 1 May 1974, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/34-social-security-amendment-act-1973.md) of the Social Security Amendment Act 1973 (1973 No 34).
+- Section 12N(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1746,12 +1748,11 @@ On the determination of any appeal, the Secretary shall send to the chief execut
 
 #### 12R Appeals to Court of Appeal
 
-The provisions of [section 144](../1957/87-summary-proceedings-act-1957.md#DLM313122) of the Summary Proceedings Act 1957 shall apply in respect of any determination of the High Court under [section 12Q](#DLM361031) of this Act as if the determination were made under [section 107](../1957/87-summary-proceedings-act-1957.md#DLM312658) of the Summary Proceedings Act 1957.
+[Subpart 8](../2011/81-criminal-procedure-act-2011.md#DLM3360482) of Part 6 of the Criminal Procedure Act 2011 applies as far as applicable with the necessary modifications to a determination of the High Court on an appeal under [section 12Q](#DLM361031) as if the determination had been made under [section 300](../2011/81-criminal-procedure-act-2011.md#DLM3360489) of that Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 12R: inserted, on 1 May 1974, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/34-social-security-amendment-act-1973.md) of the Social Security Amendment Act 1973 (1973 No 34).
-- Section 12R: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 12R: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2949,7 +2950,7 @@ The rate of a child disability allowance granted under [section 39A](#DLM361659)
 
 #### 39C Medical examination may be required
 
-(1) The chief executive may determine that an application for a child disability allowance be supported by the certificate of a medical practitioner certifying whether or not, in the opinion of the medical practitioner, the child in respect of whom the application is made is a child with a serious disability within the meaning of subsections (1) and (2) of section 39A.
+(1) The chief executive may determine that an application for a child disability allowance be supported by the certificate of a medical practitioner certifying whether or not, in the opinion of the medical practitioner, the child in respect of whom the application is made is a child with a serious disability within the meaning of subsections (1) and (2) of [section 39A](#DLM361659).
 
 (2) Before an application for a child disability allowance is granted, the chief executive may require the child in respect of whom the application is made to be examined by a medical practitioner nominated by the chief executive for the purpose.
 
@@ -5034,7 +5035,7 @@ and **owned** has a corresponding meaning
 - (a) payments, required to be made under a mortgage security to the Housing Corporation of New Zealand or the Crown in right of the Ministry of Maori Development, that in the chief executive's opinion are required to be made at a concessionary rate; or
 - (b) rent paid in respect of premises (whether owned by the Crown, the company, or any other person) let by or on behalf of the company for occupation by any person as a place of residence.
 
-(2A) In subsection [(2)](#DLM362856), **company** has the same meaning as in the [Housing Restructuring and Tenancy Matters Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427).
+(2A) In subsection (2), **company** has the same meaning as in the [Housing Restructuring and Tenancy Matters Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427).
 
 (3) Notwithstanding anything to the contrary in this Act, a beneficiary being paid New Zealand superannuation or a veteran's pension shall not be entitled to be paid an accommodation supplement under this section unless the income of that beneficiary or the combined income of that beneficiary and his or her spouse or partner, as the case may be, is less than the appropriate amount in [Part 2](#DLM367718) of Schedule 31.
 
@@ -7595,7 +7596,7 @@ and every instalment of the benefit may be paid by the chief executive into such
 
 (1) Subject to the provisions of the [Family Benefits (Home Ownership) Act 1964](32-family-benefits-home-ownership-act-1964.md#DLM351688) or the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150) or the [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903) and of [section 82](#DLM364441) or [179(5)](#DLM4686202) of this Act, no benefit shall be capable of being assigned or charged or of passing to any other person by operation of law.
 
-(2) Every person commits an offence, and is liable on summary conviction to a fine not exceeding $100, who demands or accepts from any beneficiary any benefit order or any acknowledgment or undertaking where that demand, acceptance, acknowledgment, or undertaking would constitute a legal or an equitable assignment of or a charge upon any benefit if the benefit were capable of being legally assigned or charged.
+(2) Every person commits an offence, and is liable on conviction to a fine not exceeding $100, who demands or accepts from any beneficiary any benefit order or any acknowledgment or undertaking where that demand, acceptance, acknowledgment, or undertaking would constitute a legal or an equitable assignment of or a charge upon any benefit if the benefit were capable of being legally assigned or charged.
 
 (3) *\[Repealed\]*
 
@@ -7609,6 +7610,7 @@ and every instalment of the benefit may be paid by the chief executive into such
 - Section 84(1): amended, on 1 April 1992, by[section 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992 (1992 No 141).
 - Section 84(1): amended, on 11 October 1978, by [section 24(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/58-social-security-amendment-act-1978.md) of the Social Security Amendment Act 1978 (1978 No 58).
 - Section 84(1) proviso: repealed, on 11 October 1978, by [section 24(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/58-social-security-amendment-act-1978.md) of the Social Security Amendment Act 1978 (1978 No 58).
+- Section 84(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 84(2): amended, on 7 June 1967, by section 3 of the Social Security Amendment Act 1967 (1967 No 4).
 - Section 84(3): repealed, on 1 April 1991, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/1-social-security-amendment-act-1991.md) of the Social Security Amendment Act 1991 (1991 No 1).
 
@@ -7914,7 +7916,7 @@ Any person who makes a deduction pursuant to a deduction notice shall be deemed 
 
 #### 86F Offences in relation to deduction notices
 
-Every person commits an offence and shall be liable on summary conviction to a fine not exceeding $2,000 who—
+Every person commits an offence and shall be liable on conviction to a fine not exceeding $2,000 who—
 
 - (a) fails to make any deduction required by a deduction notice; or
 - (b) fails, after making a deduction, to pay the amount deducted to the department within the time specified in the notice; or
@@ -7923,6 +7925,7 @@ Every person commits an offence and shall be liable on summary conviction to a f
 <details><summary>Amendment history</summary>
 
 - Section 86F: replaced, on 30 June 1993, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 86F: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -9963,7 +9966,7 @@ There shall from time to time be paid out of a Crown Bank Account out of money a
 - (a) a fine within the meaning of [section 79](../1957/87-summary-proceedings-act-1957.md#DLM311866) of the Summary Proceedings Act 1957:
 - (b) a fine to which [section 19](../1961/43-crimes-act-1961.md#DLM328088) of the Crimes Act 1961 applies:
 - (c) a fine to which [section 43](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM24025) or [45](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM24040) of the Misuse of Drugs Amendment Act 1978 applies:
-- (d) a fine to which [section 28I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 applies:
+- (d) *\[Repealed\]*
 - (e) any amount payable under [section 138A(1)](../2002/9-sentencing-act-2002.md#DLM2602799) of the Sentencing Act 2002.
 
 (2) The purpose of this section is to facilitate the disclosure of information by the department to the Ministry of Justice for the purpose of enabling the Ministry of Justice to locate any beneficiary who is in default in the payment of any fine.
@@ -9983,6 +9986,7 @@ There shall from time to time be paid out of a Crown Bank Account out of money a
 - Section 126A(1) **benefit** paragraph (b): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
 - Section 126A(1) **chief executive**: repealed, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 126A(1) **fine**: replaced, on 13 February 2012, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/48-social-security-amendment-act-2011.md) of the Social Security Amendment Act 2011 (2011 No 48).
+- Section 126A(1) **fine** paragraph (d): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 126A(2): replaced, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 126A(2): amended, on 23 July 2011, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/48-social-security-amendment-act-2011.md) of the Social Security Amendment Act 2011 (2011 No 48).
 - Section 126A(3): replaced, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
@@ -10055,11 +10059,12 @@ Every person who makes any statement knowing it to be false in any material part
 - (e) a more favourable means assessment under [section 69FA](#DLM363393) than he or she would otherwise have been entitled to; or
 - (f) a more favourable means assessment under [Part 4](#DLM366044) than he or she would otherwise have been entitled to—
 
-commits an offence and shall be liable on summary conviction to imprisonment for a term not exceeding 12 months or to a fine not exceeding $5,000, or to both imprisonment and fine.
+commits an offence and shall be liable on conviction to imprisonment for a term not exceeding 12 months or to a fine not exceeding $5,000, or to both imprisonment and fine.
 
 <details><summary>Amendment history</summary>
 
 - Section 127: replaced, on 20 October 1972, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/133-social-security-amendment-act-1972.md) of the Social Security Amendment Act 1972 (1972 No 133).
+- Section 127: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 127: amended, on 30 June 1993, by [section 29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 127: amended, on 23 December 1977, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/133-social-security-amendment-act-no-2-1977.md) of the Social Security Amendment Act (No 2) 1977 (1977 No 133).
 - Section 127(a): replaced, on 1 April 1994, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
@@ -10076,17 +10081,13 @@ commits an offence and shall be liable on summary conviction to imprisonment for
 
 <a id="DLM365864"></a>
 
-#### 128 Proceedings for offences
+#### 128 Time for filing charging document
 
-(1) Notwithstanding anything to the contrary in [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, an information for any offence against this Act may be laid at any time within 12 months after the facts alleged in the information have been brought to the knowledge of any officer concerned in the administration of this Act.
-
-(2) *\[Repealed\]*
-
-1938 No 7 s 137; 1957 No 93 s 5(3)
+Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this Act ends on the date that is 12 months after the date on which the facts alleged in the charging document are brought to the knowledge of any officer concerned in the administration of this Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 128(2): repealed, on 30 June 1993, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 128: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -10094,12 +10095,13 @@ commits an offence and shall be liable on summary conviction to imprisonment for
 
 #### 129 General penalty for offences
 
-Every person who commits an offence against this Act or any regulations made under this Act, for which no penalty is provided elsewhere than in this section, is liable on summary conviction to a fine not exceeding $1,000 and, if the offence is a continuing one, to a further fine not exceeding $50 for every day or part of a day during which the offence has continued.
+Every person who commits an offence against this Act or any regulations made under this Act, for which no penalty is provided elsewhere than in this section, is liable on conviction to a fine not exceeding $1,000 and, if the offence is a continuing one, to a further fine not exceeding $50 for every day or part of a day during which the offence has continued.
 
 1938 No 7 s 138
 
 <details><summary>Amendment history</summary>
 
+- Section 129: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 129: amended, on 30 June 1993, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 
 </details>
@@ -10430,7 +10432,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
   - (iii) prescribing conditions to be included in such arrangements:
   - (iv) prescribing methods that may be specified in such arrangements for payment to the chief executive, and receipt by the chief executive, of an amount equivalent to the amount of the overseas pension that the overseas pensioner receives, including (without limitation) direct deduction from the overseas pensioner's bank account:
   - (v) providing, in relation to any such arrangements that are in force when regulations under this section are made, that the regulations do not apply (in whole or in part) to those arrangements:
-  - (vi) providing for the chief executive to terminate an arrangement if the overseas pensioner fails to comply with any condition prescribed under subparagraph [(iii)](#DLM366020).
+  - (vi) providing for the chief executive to terminate an arrangement if the overseas pensioner fails to comply with any condition prescribed under subparagraph (iii).
 - (h) *\[Repealed\]*
 - (i) *\[Repealed\]*
 - (j) *\[Repealed\]*
@@ -13116,13 +13118,13 @@ In determining the base rate in relation to a person in respect of any period th
 
 (1) This clause specifies the applicable asset thresholds that apply annually for the year 1 July 2012 to 30 June 2013 and for all later years beginning on 1 July.
 
-(2) Threshold A is $213,297 and applies to every resident assessed as requiring care—
+(2) Threshold A is $215,132 and applies to every resident assessed as requiring care—
 
 - (a) who has no spouse or partner; or
 - (b) whose spouse or partner is also a resident assessed as requiring care; or
 - (c) whose spouse or partner is not a resident assessed as requiring care but who has elected, under [clause 2](#DLM367452), to have Threshold A apply to him or her rather than Threshold B.
 
-(3) Threshold B is $116,806 and applies to every resident assessed as requiring care—
+(3) Threshold B is $117,811 and applies to every resident assessed as requiring care—
 
 - (a) whose spouse or partner is not a resident assessed as requiring care; and
 - (b) who has not elected, under [clause 2](#DLM367452), to have Threshold A apply to him or her.
@@ -13130,6 +13132,8 @@ In determining the base rate in relation to a person in respect of any period th
 <details><summary>Amendment history</summary>
 
 - Schedule 27 Part 1 clause 1: replaced, on 1 July 2012 (applying in respect of residents assessed as requiring care before, on, or after that date), by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/40-social-security-long-term-residential-carebudget-measures-amendment-act-2012.md) of the Social Security (Long-term Residential Care—Budget Measures) Amendment Act 2012 (2012 No 40).
+- Schedule 27 Part 1 clause 1(2): amended, on 1 July 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/189-social-security-long-term-residential-care-amendment-regulations-no-2-2013.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2013 (SR 2013/189).
+- Schedule 27 Part 1 clause 1(3): amended, on 1 July 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/189-social-security-long-term-residential-care-amendment-regulations-no-2-2013.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2013 (SR 2013/189).
 
 </details>
 
@@ -13229,9 +13233,9 @@ but does not include the following:
 
 **income-from-assets exemption** means the amount of income derived from assets each year not exceeding the following (or such other amount or amounts as may be prescribed by regulations made under [section 155](#DLM366354)):
 
-- (a) $945, if the person is single; or
-- (b) $1,890, if the person's spouse or partner is a resident assessed as requiring care; or
-- (c) $2,835 if the person's spouse or partner is not a resident assessed as requiring care.
+- (a) $951, if the person is single; or
+- (b) $1,902, if the person's spouse or partner is a resident assessed as requiring care; or
+- (c) $2,852 if the person's spouse or partner is not a resident assessed as requiring care.
 
 <details><summary>Amendment history</summary>
 
@@ -13241,9 +13245,9 @@ but does not include the following:
 - Schedule 27 Part 3 clause 5 **income** paragraph (e): repealed, on 22 November 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 - Schedule 27 Part 3 clause 5 **income** paragraph (i): amended, on 22 November 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 - Schedule 27 Part 3 clause 5 **income-from-assets exemption**: replaced, on 22 November 2006, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
-- Schedule 27 Part 3 clause 5 **income-from-assets exemption** paragraph (a): amended, on 1 July 2012, by [regulation 3(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/88-social-security-long-term-residential-care-amendment-regulations-no-4-2012.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 4) 2012 (SR 2012/88).
-- Schedule 27 Part 3 clause 5 **income-from-assets exemption** paragraph (b): amended, on 1 July 2012, by [regulation 3(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/88-social-security-long-term-residential-care-amendment-regulations-no-4-2012.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 4) 2012 (SR 2012/88).
-- Schedule 27 Part 3 clause 5 **income-from-assets exemption** paragraph (c): amended, on 1 July 2012, by [regulation 3(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/88-social-security-long-term-residential-care-amendment-regulations-no-4-2012.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 4) 2012 (SR 2012/88).
+- Schedule 27 Part 3 clause 5 **income-from-assets exemption** paragraph (a): amended, on 1 July 2013, by [regulation 3(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/189-social-security-long-term-residential-care-amendment-regulations-no-2-2013.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2013 (SR 2013/189).
+- Schedule 27 Part 3 clause 5 **income-from-assets exemption** paragraph (b): amended, on 1 July 2013, by [regulation 3(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/189-social-security-long-term-residential-care-amendment-regulations-no-2-2013.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2013 (SR 2013/189).
+- Schedule 27 Part 3 clause 5 **income-from-assets exemption** paragraph (c): amended, on 1 July 2013, by [regulation 3(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/189-social-security-long-term-residential-care-amendment-regulations-no-2-2013.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2013 (SR 2013/189).
 - Schedule 27 Part 3 clause 5 **personal allowance**: repealed, on 22 November 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 
 </details>
@@ -13541,7 +13545,7 @@ The chief executive must convert an assessment made under [clauses 3 to 5](#DLM4
 
 #### 1 Short Title
 
-This Act may be cited as the Social Security Amendment Act 1972, and shall be read together with and deemed part of the Social Security Act 1964 (hereinafter referred to as “the principal Act”).
+This Act may be cited as the [Social Security Amendment Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/133-social-security-amendment-act-1972.md), and shall be read together with and deemed part of the Social Security Act 1964 (hereinafter referred to as “the principal Act”).
 
 ## Part 1 Monetary benefits
 
@@ -13561,7 +13565,7 @@ This Act may be cited as the Social Security Amendment Act 1972, and shall be re
 
 #### 1 Short Title
 
-This Act may be cited as the Social Security Amendment Act 1973, and shall be read together with and deemed part of the Social Security Act 1964 (hereinafter referred to as “the principal Act”).
+This Act may be cited as the [Social Security Amendment Act 1973](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/34-social-security-amendment-act-1973.md), and shall be read together with and deemed part of the Social Security Act 1964 (hereinafter referred to as “the principal Act”).
 
 ## Part 1 Monetary benefits
 
@@ -13573,8 +13577,8 @@ This Act may be cited as the Social Security Amendment Act 1973, and shall be re
 
 <details><summary>Amendment history</summary>
 
-- Section 6(2): amended, on 1 October 1998, pursuant to section 10(1)(a) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 6(2): amended, on 23 June 1987, pursuant to section 2(3)(d) of the Social Security Amendment Act 1987 (1987 No 106).
+- Section 6(2): amended, on 1 October 1998, pursuant to [section 10(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 6(2): amended, on 23 June 1987, pursuant to [section 2(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) of the Social Security Amendment Act 1987 (1987 No 106).
 
 </details>
 
@@ -13586,7 +13590,7 @@ This Act may be cited as the Social Security Amendment Act 1973, and shall be re
 
 #### 1 Short Title
 
-This Act may be cited as the Social Security Amendment Act 1975, and shall be read together with and deemed part of the Social Security Act 1964 (hereinafter referred to as “the principal Act”).
+This Act may be cited as the [Social Security Amendment Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/123-social-security-amendment-act-1975.md), and shall be read together with and deemed part of the Social Security Act 1964 (hereinafter referred to as “the principal Act”).
 
 ## Part 3 General provisions
 
@@ -13600,7 +13604,7 @@ This Act may be cited as the Social Security Amendment Act 1975, and shall be re
 
 <details><summary>Amendment history</summary>
 
-- Section 25(3): amended, on 1 October 1998, pursuant to section 10(1)(a) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 25(3): amended, on 1 October 1998, pursuant to [section 10(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
 </details>
 
@@ -13612,7 +13616,7 @@ This Act may be cited as the Social Security Amendment Act 1975, and shall be re
 
 #### 1 Short Title
 
-This Act may be cited as the Social Security Amendment Act (No 2) 1977, and shall be read together with and deemed part of the Social Security Act 1964 (hereinafter referred to as “the principal Act”).
+This Act may be cited as the [Social Security Amendment Act (No 2) 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/133-social-security-amendment-act-no-2-1977.md), and shall be read together with and deemed part of the Social Security Act 1964 (hereinafter referred to as “the principal Act”).
 
 ## Part 1 Monetary benefits
 
@@ -13626,8 +13630,8 @@ This Act may be cited as the Social Security Amendment Act (No 2) 1977, and shal
 
 <details><summary>Amendment history</summary>
 
-- Section 6(2): amended, on 1 October 1998, pursuant to section 10(1)(a) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 6(2): amended, on 23 June 1987, pursuant to section 2(3)(d) of the Social Security Amendment Act 1987 (1987 No 106).
+- Section 6(2): amended, on 1 October 1998, pursuant to [section 10(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 6(2): amended, on 23 June 1987, pursuant to [section 2(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) of the Social Security Amendment Act 1987 (1987 No 106).
 
 </details>
 
@@ -13639,7 +13643,7 @@ This Act may be cited as the Social Security Amendment Act (No 2) 1977, and shal
 
 #### 1 Short Title
 
-This Act may be cited as the Social Security Amendment Act 1978, and shall be read together with and deemed part of the Social Security Act 1964 (hereinafter referred to as “the principal Act”).
+This Act may be cited as the [Social Security Amendment Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/58-social-security-amendment-act-1978.md), and shall be read together with and deemed part of the Social Security Act 1964 (hereinafter referred to as “the principal Act”).
 
 #### 16 Additional benefit
 
@@ -13653,9 +13657,9 @@ This Act may be cited as the Social Security Amendment Act 1978, and shall be re
 
 <details><summary>Amendment history</summary>
 
-- Section 16(2): amended, on 1 October 1998, pursuant to section 10(1)(a) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 16(2): amended, on 1 April 1994, pursuant to section 2(1) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
-- Section 16(2): amended, on 23 June 1987, pursuant to section 2(3)(d) of the Social Security Amendment Act 1987 (1987 No 106).
+- Section 16(2): amended, on 1 October 1998, pursuant to [section 10(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 16(2): amended, on 1 April 1994, pursuant to [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
+- Section 16(2): amended, on 23 June 1987, pursuant to [section 2(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) of the Social Security Amendment Act 1987 (1987 No 106).
 
 </details>
 
@@ -13667,7 +13671,7 @@ see section 1(2)
 
 #### 1 Short Title and commencement
 
-(1) This Act may be cited as the Social Security Amendment Act 1983, and shall be read together with and deemed part of the Social Security Act 1964 (hereinafter referred to as “the principal Act”).
+(1) This Act may be cited as the [Social Security Amendment Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/138-social-security-amendment-act-1983.md), and shall be read together with and deemed part of the Social Security Act 1964 (hereinafter referred to as “the principal Act”).
 
 (2) Except as provided in sections 2(2), 3(3), 7(5), 8(6), 9(2), 11(2), 12(3), 13(5), and 14(5), this Act shall come into force on the day on which it receives the Governor-General's assent.
 
@@ -13687,9 +13691,9 @@ see section 1(2)
 
 <details><summary>Amendment history</summary>
 
-- Section 8(2): repealed, on 1 October 1986, by section 18(2) of the Social Security Amendment Act 1986 (1986 No 39).
-- Section 8(4): amended, on 1 October 1998, pursuant to section 10(1)(a) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 8(5): amended, on 1 October 1998, pursuant to section 10(1)(a) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 8(2): repealed, on 1 October 1986, by [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/39-social-security-amendment-act-1986.md) of the Social Security Amendment Act 1986 (1986 No 39).
+- Section 8(4): amended, on 1 October 1998, pursuant to [section 10(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 8(5): amended, on 1 October 1998, pursuant to [section 10(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
 </details>
 
@@ -13705,7 +13709,7 @@ see section 1
 
 #### 1 Short Title and commencement
 
-(1) This Act may be cited as the Social Security Amendment Act 1986, and shall be read together with and deemed part of the Social Security Act 1964 (hereinafter referred to as “the principal Act”).
+(1) This Act may be cited as the [Social Security Amendment Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/39-social-security-amendment-act-1986.md), and shall be read together with and deemed part of the Social Security Act 1964 (hereinafter referred to as “the principal Act”).
 
 (2) Except as provided in subsection (3) and in sections 3(2) and 22(3), this Act shall come into force on 1 October 1986.
 
@@ -13756,7 +13760,7 @@ see section 1
 - Section 14(2): repealed, on 25 July 1990, by section 5(2) of the Social Security Amendment Act (No 2) 1990 (1990 No 74).
 - Section 14(3): repealed, on 1 July 1992, by section 7(2)(g) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
 - Section 14(4): repealed, on 3 June 1998, by section 10(b) of the Social Security Amendment Act (No 2) 1998 (1998 No 60).
-- Section 14(7): amended, on 1 October 1998, pursuant to section 10(1)(a) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 14(7): amended, on 1 October 1998, pursuant to [section 10(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
 </details>
 
@@ -13768,7 +13772,7 @@ see section 1
 
 <details><summary>Amendment history</summary>
 
-- Section 17(2): amended, on 1 October 1998, pursuant to section 10(1)(a) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 17(2): amended, on 1 October 1998, pursuant to [section 10(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
 </details>
 
@@ -13780,7 +13784,7 @@ see section 1
 
 #### 1 Short Title
 
-This Act may be cited as the Social Security Amendment Act 1987, and shall be read together with and deemed part of the Social Security Act 1964 (hereinafter referred to as “the principal Act”).
+This Act may be cited as the [Social Security Amendment Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md), and shall be read together with and deemed part of the Social Security Act 1964 (hereinafter referred to as “the principal Act”).
 
 ## Part 1 Amendments to principal Act
 
@@ -13794,7 +13798,7 @@ This Act may be cited as the Social Security Amendment Act 1987, and shall be re
 
 <details><summary>Amendment history</summary>
 
-- Section 10(2): amended, on 1 October 1998, pursuant to section 10(1)(a) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 10(2): amended, on 1 October 1998, pursuant to [section 10(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
 </details>
 
@@ -13806,7 +13810,7 @@ see section 1(2)
 
 #### 1 Short Title and commencement
 
-(1) This Act may be cited as the Social Security Amendment Act (No 2) 1991, and shall be read together with and deemed part of the Social Security Act 1964 (hereinafter referred to as “the principal Act”).
+(1) This Act may be cited as the [Social Security Amendment Act (No 2) 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/78-social-security-amendment-act-no-2-1991.md), and shall be read together with and deemed part of the Social Security Act 1964 (hereinafter referred to as “the principal Act”).
 
 (2) Except as provided in sections 5(2), 18(3), and 23(2), this Act shall come into force on 1 August 1991.
 
@@ -13830,7 +13834,7 @@ see section 1
 
 #### 1 Short Title and commencement
 
-(1) This Act may be cited as the Child Support Act 1991.
+(1) This Act may be cited as the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150).
 
 (2) This Act is hereby declared to be one of the Inland Revenue Acts within the meaning of the Tax Administration Act 1994.
 
@@ -13871,7 +13875,7 @@ in respect of any liable parent contributions assessed under that Act which are 
 
 <details><summary>Amendment history</summary>
 
-- Section 256(1)(a): amended, on 17 September 1997, by section 2 of the Child Support Amendment Act (No 2) 1997  (1997 No 67).
+- Section 256(1)(a): amended, on 17 September 1997, by section 2 of the Child Support Amendment Act (No 2) 1997 (1997 No 67).
 - Section 256(2): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
 </details>
@@ -13884,7 +13888,7 @@ in respect of any liable parent contributions assessed under that Act which are 
 
 #### 1 Short Title
 
-This Act may be cited as the Social Security Amendment Act (No 3) 1993, and shall be read together with and deemed part of the Social Security Act 1964 (hereinafter referred to as “the principal Act”).
+This Act may be cited as the [Social Security Amendment Act (No 3) 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md), and shall be read together with and deemed part of the Social Security Act 1964 (hereinafter referred to as “the principal Act”).
 
 #### 5 Abolition of miners' benefits
 
@@ -13894,7 +13898,7 @@ This Act may be cited as the Social Security Amendment Act (No 3) 1993, and shal
 
 <details><summary>Amendment history</summary>
 
-- Section 5(6): amended, on 1 October 1998, pursuant to section 10(1)(a) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 5(6): amended, on 1 October 1998, pursuant to [section 10(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
 </details>
 
@@ -13918,7 +13922,7 @@ shall be deemed to remain in force and to be an agreement to repay any amount of
 <details><summary>Amendment history</summary>
 
 - Section 15(2): amended, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
-- Section 15(2): amended, on 1 October 1998, pursuant to section 10(1)(a) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 15(2): amended, on 1 October 1998, pursuant to [section 10(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
 </details>
 
@@ -13944,7 +13948,7 @@ see section 1(2)
 
 #### 1 Short Title and commencement
 
-(1) This Act may be cited as the Social Security Amendment Act 1994, and shall be read together with and deemed part of the Social Security Act 1964 (hereinafter referred to as “the principal Act”).
+(1) This Act may be cited as the [Social Security Amendment Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/86-social-security-amendment-act-1994.md), and shall be read together with and deemed part of the Social Security Act 1964 (hereinafter referred to as “the principal Act”).
 
 (2) This Act shall come into force on the day after the day on which it receives the Royal assent.
 
@@ -13976,11 +13980,11 @@ shall have the total rate of payment that is made to him or her under that accom
 
 <details><summary>Amendment history</summary>
 
-- Section 8(2)(a): amended, on 1 October 1998, pursuant to section 10(1)(a) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 8(2)(b): amended, on 1 October 1998, pursuant to section 10(1)(a) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 8(2)(c): amended, on 1 October 1998, pursuant to section 10(1)(a) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 8(2)(d): amended, on 1 October 1998, pursuant to section 10(1)(a) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 8(3): amended, on 1 October 1998, pursuant to section 10(1)(a) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 8(2)(a): amended, on 1 October 1998, pursuant to [section 10(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 8(2)(b): amended, on 1 October 1998, pursuant to [section 10(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 8(2)(c): amended, on 1 October 1998, pursuant to [section 10(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 8(2)(d): amended, on 1 October 1998, pursuant to [section 10(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 8(3): amended, on 1 October 1998, pursuant to [section 10(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
 </details>
 
@@ -13998,7 +14002,7 @@ shall have the total rate of payment that is made to him or her under that accom
 
 <details><summary>Amendment history</summary>
 
-- Section 9(1): amended, on 1 October 1998, pursuant to section 10(1)(a) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 9(1): amended, on 1 October 1998, pursuant to [section 10(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
 </details>
 
@@ -14079,7 +14083,7 @@ This Act may be cited as the Social Security Amendment Act (No 3) 1996, and shal
 
 <details><summary>Amendment history</summary>
 
-- Section 3(3)(b)(i): amended, on 1 October 1998, pursuant to section 10(1)(a) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 3(3)(b)(i): amended, on 1 October 1998, pursuant to [section 10(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
 </details>
 
@@ -14092,7 +14096,7 @@ Notwithstanding section 3, the chief executive may make an advance under section
 
 <details><summary>Amendment history</summary>
 
-- Section 4: amended, on 1 October 1998, pursuant to section 10(1)(a) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 4: amended, on 1 October 1998, pursuant to [section 10(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
 </details>
 
@@ -14812,7 +14816,7 @@ On the commencement of this Part of this Act, the following cease to have effect
 
 ### 1 General
 
-This is a reprint of the Social Security Act 1964. The reprint incorporates all the amendments to the Act as at 17 April 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Social Security Act 1964. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -14824,7 +14828,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -14853,6 +14857,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+[Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/189-social-security-long-term-residential-care-amendment-regulations-no-2-2013.md) (SR 2013/189)
+
 [Social Security (Benefit Categories and Work Focus) Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) (2013 No 13)
 
 [Social Security (Rates of Benefits and Allowances) Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/19-social-security-rates-of-benefits-and-allowances-order-2013.md) (SR 2013/19)
@@ -14865,11 +14871,11 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 [Social Security (Youth Support and Work Focus) Amendment Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) (2012 No 50)
 
-[Social Security (Long-term Residential Care) Amendment Regulations (No 4) 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/88-social-security-long-term-residential-care-amendment-regulations-no-4-2012.md) (SR 2012/88)
-
 [Social Security (Long-term Residential Care—Budget Measures) Amendment Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/40-social-security-long-term-residential-carebudget-measures-amendment-act-2012.md) (2012 No 40)
 
 [Social Security Amendment Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/18-social-security-amendment-act-2012.md) (2012 No 18)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Student Loan Scheme Act 2011 (2011 No 62): [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446)
 
