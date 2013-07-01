@@ -9,11 +9,17 @@ assent: "1878-11-01"
 
 # Ashburton High School Act 1878
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1878/49-ashburton-high-school-act-1878.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1878/49-ashburton-high-school-act-1878.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1878/49-ashburton-high-school-act-1878.md) · [Official version](https://www.legislation.govt.nz/act/local/1878/49/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1878/49-ashburton-high-school-act-1878.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1878/49-ashburton-high-school-act-1878.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1878/49-ashburton-high-school-act-1878.md) · [Official version](https://www.legislation.govt.nz/act/local/1878/49/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2013
 
 **Assent:** 1 November 1878
 
-An Act to provide for the Establishment and Management of the Ashburton High School.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+An Act to provide for the establishment and management of the Ashburton High School.
 
 <a id="DLM14516"></a>
 
@@ -21,37 +27,41 @@ An Act to provide for the Establishment and Management of the Ashburton High Sch
 
 <details><summary>Amendment history</summary>
 
-- The Preamble was repealed, as from 19 November 1907, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
+- The Preamble was repealed, as from 19 November 1907, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
 
 </details>
-
-BE IT THEREFORE ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
 
 <a id="DLM14520"></a>
 
 #### 1 Short Title
 
-The Short Title of this Act shall be The Ashburton High School Act 1878.
+The Short Title of this Act shall be the Ashburton High School Act 1878.
 
 <a id="DLM14521"></a>
 
 #### 2 Board of Governors to be appointed and incorporated
 
-The Board of Governors, to be composed and appointed as hereinafter provided, shall be and is hereby constituted a body corporate by the name of the Ashburton High School Board (hereinafter called **the said Board**), by which name such body corporate shall have a perpetual succession and a common seal, and may hold lands, and may sue and be sued, and may do and suffer all such things as corporate bodies may do and suffer.
+The Board of Governors, to be composed and appointed as hereinafter provided, shall be and is hereby constituted a body corporate by the name of the Ashburton High School Board (hereinafter called the **said Board**), by which name such body corporate shall have a perpetual succession and a common seal, and may hold lands, and may sue and be sued, and may do and suffer all such things as corporate bodies may do and suffer.
 
 <a id="DLM14522"></a>
 
 #### 3 Constitution of Board of Governors
 
-The said Board shall consist of seven persons, of whom one shall be the Mayor for the time being of the Borough of Ashburton, two shall be nominated from time to time by the County Council of Ashburton, two shall be nominated and appointed from time to time by the Governor, and two shall be elected annually by the Board of Education for North Canterbury; and no member shall hold office longer than a year, but a retiring member shall be eligible for election or nomination.
+The said Board shall consist of 7 persons, of whom 1 shall be the Mayor for the time being of the Borough of Ashburton, 2 shall be nominated from time to time by the County Council of Ashburton, 2 shall be nominated and appointed from time to time by the Governor, and 2 shall be elected annually by the Board of Education for North Canterbury; and no member shall hold office longer than a year, but a retiring member shall be eligible for election or nomination.
 
 <a id="DLM14523"></a>
 
 #### 4 Governors to vacate office in certain cases
 
-If any member of the said Board shall cease to reside within the Provincial District of Canterbury for a period of six months, or shall by writing under his hand resign his office, or become bankrupt, or be convicted of any indictable offence, he shall immediately thereupon cease to be a member of such Board.
+If any member of the said Board shall cease to reside within the Provincial District of Canterbury for a period of 6 months, or shall by writing under his hand resign his office, or become bankrupt, or be convicted of any offence punishable by 2 or more years' imprisonment, he shall immediately thereupon cease to be a member of such Board.
 
 In the event of any vacancy or vacancies occurring by reason of the death, resignation, or otherwise of the elected members of the said Board, such vacancy or vacancies may forthwith be filled up by the election of a new member or members by the said Education Board of the District of North Canterbury, or by the nomination of the Governor, or of the County Council of Ashburton, according as the vacancy shall have occurred in the case of a member who has been elected by the said Education Board, or nominated by the Governor, or by such County Council.
+
+<details><summary>Amendment history</summary>
+
+- Section 4: amended, on 1 July 2013, by [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM14524"></a>
 
@@ -59,7 +69,7 @@ In the event of any vacancy or vacancies occurring by reason of the death, resig
 
 <details><summary>Amendment history</summary>
 
-- Section 5 was repealed, as from 19 November 1907, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
+- Section 5 was repealed, as from 19 November 1907, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
 
 </details>
 
@@ -87,7 +97,7 @@ The Board shall keep full and accurate accounts of all their receipts, disbursem
 
 #### 9 Board to act only upon resolutions passed at meetings
 
-All things required by this Act to be done by the said Board shall be done in accordance with or in pursuance of a resolution passed at a meeting of the said Board, and no act of the said Board shall be invalid or liable to be questioned on the ground that one or more of the members of the said Board was or were incapacitated, or had ceased to hold office as members of the said Board.
+All things required by this Act to be done by the said Board shall be done in accordance with or in pursuance of a resolution passed at a meeting of the said Board, and no act of the said Board shall be invalid or liable to be questioned on the ground that 1 or more of the members of the said Board was or were incapacitated, or had ceased to hold office as members of the said Board.
 
 <a id="DLM14530"></a>
 
@@ -99,9 +109,9 @@ All real and personal estate which may be purchased by the Board or granted as a
 
 #### 11 Power to deal with and lease lands vested in the Board
 
-The said Board shall have power with respect to all lands that may be vested in them by virtue of this Act to manage the same as they may see fit, and from time to time to let the same or any part thereof for any term not exceeding twenty-one years from the time when such lease shall be made, at such rent and on such terms and conditions as they shall think fit:
+The said Board shall have power with respect to all lands that may be vested in them by virtue of this Act to manage the same as they may see fit, and from time to time to let the same or any part thereof for any term not exceeding 21 years from the time when such lease shall be made, at such rent and on such terms and conditions as they shall think fit:
 
-Provided that every such lease shall be put up to public competition by auction, of which one months' previous notice shall have been given by public advertisement within the district in which the land about to be leased shall be situated: And provided also that no fine, premium, or foregift shall be taken by the said Board in respect of any such lease.
+provided that every such lease shall be put up to public competition by auction, of which 1 months' previous notice shall have been given by public advertisement within the district in which the land about to be leased shall be situated: And provided also that no fine, premium, or foregift shall be taken by the said Board in respect of any such lease.
 
 <a id="DLM14532"></a>
 
@@ -109,7 +119,7 @@ Provided that every such lease shall be put up to public competition by auction,
 
 The rents, profits, and annual income of all real and personal estate which may be vested in the said Board, together with all funds which may from time to time be derived from fees or payments made in respect of scholars or students attending the said High School, shall be applied by them for the maintenance of the said High School at Ashburton, and the payment of all salaries and expenses connected therewith, and for prizes, exhibitions, and scholarships for the students therein:
 
-Provided that the said Board shall have power to set apart, if they shall see fit, out of the said rents, profits, and annual income, such part as they shall consider advisable, either as addition to the capital fund, which shall then be invested in manner as hereinafter mentioned and dealt with as part of such capital fund, or as a reserve fund to meet extraordinary expenses, which shall be invested and dealt with in such manner as the said Board shall direct.
+provided that the said Board shall have power to set apart, if they shall see fit, out of the said rents, profits, and annual income, such part as they shall consider advisable, either as addition to the capital fund, which shall then be invested in manner as hereinafter mentioned and dealt with as part of such capital fund, or as a reserve fund to meet extraordinary expenses, which shall be invested and dealt with in such manner as the said Board shall direct.
 
 <a id="DLM14533"></a>
 
@@ -121,11 +131,11 @@ With respect to any moneys bequeathed or given to the said Board for the said Hi
 
 #### 14 Application of moneys
 
-The said Board may, out of such moneys as shall come into their hands by virtue of this Act or otherwise for the benefit of the Ashburton High School, expend any sum or sums not exceeding on the whole twenty thousand dollars in erecting suitable buildings and premises for use as a High School.
+The said Board may, out of such moneys as shall come into their hands by virtue of this Act or otherwise for the benefit of the Ashburton High School, expend any sum or sums not exceeding on the whole $20,000 in erecting suitable buildings and premises for use as a High School.
 
 <details><summary>Amendment history</summary>
 
-- The expression “twenty thousand dollars” was substituted, as from 10 July 1967, for the expression “ten thousand pounds” pursuant to section [7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+- The expression “twenty thousand dollars” was substituted, as from 10 July 1967, for the expression “ten thousand pounds” pursuant to [section 7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
 
 </details>
 
@@ -141,7 +151,7 @@ There shall be vested in the Board the whole control and management of the Ashbu
 
 <details><summary>Amendment history</summary>
 
-- Section 16 was repealed, as from 19 November 1907, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
+- Section 16 was repealed, as from 19 November 1907, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
 
 </details>
 
@@ -152,3 +162,19 @@ There shall be vested in the Board the whole control and management of the Ashbu
 #### 17 Inspection
 
 The Ashburton High School shall be subject to inspection by an Inspector appointed by the Minister of Education.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Ashburton High School Act 1878. The eprint incorporates all the amendments to the Act as at 1 July 2013. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
