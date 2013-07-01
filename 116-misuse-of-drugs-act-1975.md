@@ -9,9 +9,9 @@ assent: "1975-10-10"
 
 # Misuse of Drugs Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 10 October 1975
 
@@ -481,19 +481,19 @@ For the purposes of this Act, the functions of the Minister include the provisio
 - (e) sell, or offer to sell, any Class C controlled drug to a person of or over 18 years of age; or
 - (f) have any controlled drug in his possession for any of the purposes set out in paragraphs (c), (d), or (e).
 
-(2) Every person who contravenes subsection (1) commits an offence against this Act and is liable on conviction on indictment to—
+(2) Every person who contravenes subsection (1) commits an offence against this Act and is liable on conviction to—
 
 - (a) imprisonment for life where a Class A controlled drug was the controlled drug or one of the controlled drugs in relation to which the offence was committed:
 - (b) imprisonment for a term not exceeding 14 years where paragraph (a) does not apply but a Class B controlled drug was the controlled drug or one of the controlled drugs in relation to which the offence was committed:
 - (c) imprisonment for a term not exceeding 8 years in any other case.
 
-(2A) Every person who conspires with any other person to commit an offence against subsection (1) commits an offence against this Act and is liable on conviction on indictment to imprisonment for a term—
+(2A) Every person who conspires with any other person to commit an offence against subsection (1) commits an offence against this Act and is liable on conviction to imprisonment for a term—
 
 - (a) not exceeding 14 years where a Class A controlled drug was the controlled drug or one of the controlled drugs in relation to which the offence was committed:
 - (b) not exceeding 10 years where paragraph (a) does not apply but a Class B controlled drug was the controlled drug or one of the controlled drugs in relation to which the offence was committed:
 - (c) not exceeding 7 years in any other case.
 
-(3) Notwithstanding anything in [section 7](../1957/87-summary-proceedings-act-1957.md#DLM311150) of the Summary Proceedings Act 1957, where any person is summarily convicted of an offence against this section relating to a Class C controlled drug, the District Court may sentence him to imprisonment for a term not exceeding 1 year or to a fine not exceeding $1,000.
+(3) *\[Repealed\]*
 
 (4) Notwithstanding anything in [Part 1](../2002/9-sentencing-act-2002.md#DLM135347) or [section 39](../2002/9-sentencing-act-2002.md#DLM136008) or [section 81](../2002/9-sentencing-act-2002.md#DLM136442) of the Sentencing Act 2002, where any person is convicted of an offence relating to a Class A controlled drug—
 
@@ -502,7 +502,7 @@ For the purposes of this Act, the functions of the Minister include the provisio
 
 the Judge or court shall impose a sentence of imprisonment (within the meaning of that Act) unless, having regard to the particular circumstances of the offence or of the offender, including the age of the offender if he is under 20 years of age, the Judge or court is of the opinion that the offender should not be so sentenced.
 
-(4A) Without limiting anything in subsections (3) and (4) or in [Part 1](../2002/9-sentencing-act-2002.md#DLM135347) or [section 39](../2002/9-sentencing-act-2002.md#DLM136008) or [section 81](../2002/9-sentencing-act-2002.md#DLM136442) of the Sentencing Act 2002, where any person is convicted of an offence relating to a Class A controlled drug or a Class B controlled drug against any of paragraphs (a), (b), (c), and (f) of subsection (1), the Judge or court, if he or it decides to impose a sentence of imprisonment, shall consider whether or not he or it should also impose a fine.
+(4A) Without limiting anything in subsection (4) or in [Part 1](../2002/9-sentencing-act-2002.md#DLM135347) or [section 39](../2002/9-sentencing-act-2002.md#DLM136008) or [section 81](../2002/9-sentencing-act-2002.md#DLM136442) of the Sentencing Act 2002, where any person is convicted of an offence relating to a Class A controlled drug or a Class B controlled drug against any of paragraphs (a), (b), (c), and (f) of subsection (1), the Judge or court, if he or it decides to impose a sentence of imprisonment, shall consider whether or not he or it should also impose a fine.
 
 (5) For the purposes of paragraph (e) of subsection (1), if it is proved that a person has supplied a controlled drug to another person he shall until the contrary is proved be deemed to have sold that controlled drug to that other person.
 
@@ -516,11 +516,14 @@ the Judge or court shall impose a sentence of imprisonment (within the meaning o
 
 - Section 6(1)(a): substituted, on 6 November 1986, by section 2 of the Misuse of Drugs Amendment Act 1986 (1986 No 102).
 - Section 6(2): substituted, on 16 October 1978, by [section 3(1)](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23077) of the Misuse of Drugs Amendment Act 1978 (1978 No 65).
+- Section 6(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 6(2A): inserted, on 16 October 1978, by [section 4(1)](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23079) of the Misuse of Drugs Amendment Act 1978 (1978 No 65).
-- Section 6(3): substituted, on 13 January 1983, by section 3(1) of the Misuse of Drugs Amendment Act 1982 (1982 No 151).
+- Section 6(2A): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 6(3): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 6(4): substituted, on 1 October 1985, by [section 150(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985 (1985 No 120).
 - Section 6(4): amended on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
 - Section 6(4A): substituted, on 1 October 1985, by [section 150(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985 (1985 No 120).
+- Section 6(4A): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 6(4A): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
 - Section 6(6): substituted, on 22 June 2005, by [section 8](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356235) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 6(7): repealed, on 22 June 2005, by [section 8](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356235) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
@@ -640,9 +643,9 @@ provided that, where any person is convicted of an offence against subsection (1
 
 (1) Except pursuant to a licence under this Act, or as otherwise permitted by regulations made under this Act, no person shall cultivate any prohibited plant.
 
-(2) Subject to subsection (4), every person who contravenes subsection (1) commits an offence against this Act and is liable on conviction on indictment to imprisonment for a term not exceeding 7 years.
+(2) Subject to subsection (4), every person who contravenes subsection (1) commits an offence against this Act and is liable on conviction to imprisonment for a term not exceeding 7 years.
 
-(3) Notwithstanding anything in [section 7](../1957/87-summary-proceedings-act-1957.md#DLM311150) of the Summary Proceedings Act 1957, where any person is summarily convicted of an offence against this section, the District Court may sentence him to imprisonment for a term not exceeding 2 years or to a fine not exceeding $2,000 or to both.
+(3) *\[Repealed\]*
 
 (4) It shall be a defence to a charge under subsection (1) if the person charged proves that the prohibited plant to which the charge relates was of the species *Papaver somniferum*, and that it was not intended to be a source of any controlled drug or that it was not being developed as a strain from which a controlled drug could be produced.
 
@@ -650,7 +653,8 @@ provided that, where any person is convicted of an offence against subsection (1
 
 <details><summary>Amendment history</summary>
 
-- Section 9(3): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 9(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 9(3): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -663,12 +667,12 @@ provided that, where any person is convicted of an offence against subsection (1
 - (a) is punishable under the provisions of any law corresponding to [section 6](#DLM436222), [9](#DLM436264), [12A](#DLM436279), or [12AB](#DLM436281) and in force in that place; or
 - (b) would if done or omitted in New Zealand constitute an offence against [section 6](#DLM436222), [9](#DLM436264), [12A](#DLM436279), or [12AB](#DLM436281).
 
-(2) Every person who commits an offence against this section is liable on conviction on indictment to imprisonment for a term—
+(2) Every person who commits an offence against this section is liable on conviction to imprisonment for a term—
 
 - (a) not exceeding 14 years where the relevant act or omission is punishable under the provisions of any law corresponding to [section 6](#DLM436222) or would if done or omitted in New Zealand constitute an offence against that section:
 - (b) not exceeding 7 years in any other case.
 
-(3) Notwithstanding anything in [section 7](../1957/87-summary-proceedings-act-1957.md#DLM311150) of the Summary Proceedings Act 1957, where any person is summarily convicted of an offence against this section, the District Court may sentence him to imprisonment for a term not exceeding 3 years or to a fine not exceeding $2,000 or to both.
+(3) *\[Repealed\]*
 
 (4) It is a defence to a charge under paragraph (b) of subsection (1) if the doing or omission of the act to which the charge relates was not an offence under the law of the place where it was, or was to be, done or omitted.
 
@@ -682,7 +686,8 @@ provided that, where any person is convicted of an offence against subsection (1
 
 - Section 10(1)(a): amended, on 22 June 2005, by [section 9](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356236) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 10(1)(b): amended, on 22 June 2005, by [section 9](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356236) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
-- Section 10(3): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 10(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 10(3): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 10(4): amended, on 12 May 1998, by [section 4](../1998/14-misuse-of-drugs-amendment-act-1998.md#DLM425320) of the Misuse of Drugs Amendment Act 1998 (1998 No 14).
 - Section 10(6): repealed, on 1 September 1999, by [section 111](../1999/55-extradition-act-1999.md#DLM27330) of the Extradition Act 1999 (1999 No 55).
 
@@ -692,22 +697,27 @@ provided that, where any person is convicted of an offence against subsection (1
 
 #### 11 Theft, etc, of controlled drugs
 
-(1) Every person commits an offence against this Act and is liable on conviction on indictment to imprisonment for a term not exceeding 7 years who—
+(1) Every person commits an offence against this Act and is liable on conviction to imprisonment for a term not exceeding 7 years who—
 
 - (a) steals a controlled drug; or
 - (b) with intent to defraud by any false pretence, either directly or through the medium of any contract obtained by the false pretence, obtains possession of or title to a controlled drug, or procures a controlled drug to be delivered to any person other than himself; or
-- (c) receives a controlled drug obtained by any crime, or by any act, wherever committed, that, if committed in New Zealand, would constitute a crime, knowing that the controlled drug had been dishonestly obtained or being reckless as to whether or not the controlled drug had been stolen or so obtained.
+- (c) receives a controlled drug obtained by any offence, or by any act, wherever committed, that, if committed in New Zealand, would constitute an offence, knowing that the controlled drug had been dishonestly obtained or being reckless as to whether or not the controlled drug had been stolen or so obtained.
 
 (2) [Section 246(2) to (5)](../1961/43-crimes-act-1961.md#DLM330408) of the Crimes Act 1961 shall apply in respect of any proceedings for an offence against paragraph (c) of subsection (1).
 
-(3) The definition of crime in [section 2](../1961/43-crimes-act-1961.md#DLM327394), and [sections 219](../1961/43-crimes-act-1961.md#DLM329897), [220](../1961/43-crimes-act-1961.md#DLM330201), [222](../1961/43-crimes-act-1961.md#DLM330205), [240](../1961/43-crimes-act-1961.md#DLM330275), and [246(2) to (5)](../1961/43-crimes-act-1961.md#DLM330408) of the Crimes Act 1961, shall apply, with such modifications as may be necessary, for the purpose of construing subsection (1).
+(3) Sections [219](../1961/43-crimes-act-1961.md#DLM329897), [220](../1961/43-crimes-act-1961.md#DLM330201), [222](../1961/43-crimes-act-1961.md#DLM330205), [240](../1961/43-crimes-act-1961.md#DLM330275), and [246(2) to (5)](../1961/43-crimes-act-1961.md#DLM330408) of the Crimes Act 1961 shall apply, with such modifications as may be necessary, for the purpose of construing subsection (1).
 
 1965 No 45 s 6A; 1970 No 27 s 4(1)
 
 <details><summary>Amendment history</summary>
 
+- Section 11(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 11(1)(c): substituted, on 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 11(1)(c): amended, on 1 July 2013, by [section 4(1)(a)](../2013/31-misuse-of-drugs-amendment-act-2013.md#DLM5189113) of the Misuse of Drugs Amendment Act 2013 (2013 No 31).
+- Section 11(1)(c): amended, on 1 July 2013, by [section 4(1)(b)](../2013/31-misuse-of-drugs-amendment-act-2013.md#DLM5189113) of the Misuse of Drugs Amendment Act 2013 (2013 No 31).
 - Section 11(2): amended, on 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 11(3): amended, on 1 July 2013, by [section 4(2)(a)](../2013/31-misuse-of-drugs-amendment-act-2013.md#DLM5189113) of the Misuse of Drugs Amendment Act 2013 (2013 No 31).
+- Section 11(3): amended, on 1 July 2013, by [section 4(2)(b)](../2013/31-misuse-of-drugs-amendment-act-2013.md#DLM5189113) of the Misuse of Drugs Amendment Act 2013 (2013 No 31).
 - Section 11(3): amended, on 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 11(3): amended, on 1 September 1995, by section 4(3) of the Crimes Amendment Act 1995 (1995 No 49).
 
@@ -719,17 +729,13 @@ provided that, where any person is convicted of an offence against subsection (1
 
 (1) Every person commits an offence against this Act who knowingly permits any premises or any vessel, aircraft, hovercraft, motor vehicle, or other mode of conveyance to be used for the purpose of the commission of an offence against this Act.
 
-(2) Every person who commits an offence against this section is liable on conviction on indictment to imprisonment for a term—
+(2) Every person who commits an offence against this section is liable on conviction to imprisonment for a term—
 
 - (a) not exceeding 10 years where a Class A controlled drug was the controlled drug or one of the controlled drugs in relation to which the offence was committed:
 - (b) not exceeding 7 years where paragraph (a) does not apply but a Class B controlled drug was the controlled drug or one of the controlled drugs in relation to which the offence was committed:
 - (c) not exceeding 3 years in any other case.
 
-(3) Notwithstanding anything in [section 7](../1957/87-summary-proceedings-act-1957.md#DLM311150) of the Summary Proceedings Act 1957, where any person is summarily convicted of an offence against this section the District Court may sentence him—
-
-- (a) to imprisonment for a term not exceeding 2 years or to a fine not exceeding $1,000 or to both where he could have been sentenced under paragraph (a) of subsection (2) if he had been convicted on indictment:
-- (b) to imprisonment for a term not exceeding 1 year or to a fine not exceeding $1,000 or to both where he could have been sentenced under paragraph (b) of subsection (2) if he had been convicted on indictment:
-- (c) to imprisonment for a term not exceeding 6 months or to a fine not exceeding $500 or to both in any other case.
+(3) *\[Repealed\]*
 
 1965 No 45 s 7(1)(a)
 
@@ -737,7 +743,8 @@ provided that, where any person is convicted of an offence against subsection (1
 
 - Section 12 heading: amended, on 16 October 1978, by[section 6](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23083) of the Misuse of Drugs Amendment Act 1978 (1978 No 65).
 - Section 12(1): amended, on 16 October 1978, by[section 6](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23083) of the Misuse of Drugs Amendment Act 1978 (1978 No 65).
-- Section 12(3): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 12(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 12(3): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -759,19 +766,18 @@ knowing that the equipment, material, or substance is to be used in, or for, the
 
 with the intention that the equipment, material, or substance is to be used in, or for, the commission of an offence against that provision.
 
-(3) Every person who commits an offence against this section is liable on conviction on indictment,—
+(3) Every person who commits an offence against this section is liable on conviction,—
 
 - (a) in the case of an offence against subsection (1), to imprisonment for a term not exceeding 7 years:
 - (b) in the case of an offence against subsection (2), to imprisonment for a term not exceeding 5 years.
 
-(4) If a person is summarily convicted of an offence against this section,—
-
-- (a) the court may sentence the person to imprisonment for a term not exceeding 1 year or to a fine not exceeding $1,000, or to both; and
-- (b) the sentencing limits contained in [section 7](../1957/87-summary-proceedings-act-1957.md#DLM311150) of the Summary Proceedings Act 1957 do not apply.
+(4) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 12A: inserted, on 12 May 1998, by [section 5](../1998/14-misuse-of-drugs-amendment-act-1998.md#DLM425321) of the Misuse of Drugs Amendment Act 1998 (1998 No 14).
+- Section 12A(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 12A(4): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -784,16 +790,15 @@ with the intention that the equipment, material, or substance is to be used in, 
 - (a) imports into New Zealand any precursor substance knowing that it will be used to commit an offence under [section 6(1)(b)](#DLM436222) (which is the offence of producing or manufacturing any controlled drug); or
 - (b) exports from New Zealand any precursor substance knowing that it will be used to commit an offence under a provision of the law of the country to which the precursor substance is being exported that corresponds to an offence under [section 6(1)(b)](#DLM436222).
 
-(2) A person who commits an offence under subsection (1) is liable on conviction on indictment to imprisonment for a term not exceeding 7 years.
+(2) A person who commits an offence under subsection (1) is liable on conviction to imprisonment for a term not exceeding 7 years.
 
-(3) If a person is summarily convicted of an offence under subsection (1),—
-
-- (a) a court may sentence the person to imprisonment for a term not exceeding 1 year or a fine not exceeding $1,000, or both; and
-- (b) the sentencing limits contained in [section 7](../1957/87-summary-proceedings-act-1957.md#DLM311150) of the Summary Proceedings Act 1957 do not apply.
+(3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 12AB: inserted, on 22 June 2005, by [section 10](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356237) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 12AB(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 12AB(3): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -812,15 +817,18 @@ with the intention that the equipment, material, or substance is to be used in, 
 - (b) the precursor substance that he or she is importing into, or exporting from, New Zealand has been lawfully supplied to that person for his or her own medical use; or
 - (c) he or she exports a precursor substance from New Zealand in order that the precursor substance be used for a purpose that is authorised or lawful under the law of the country to which it is being exported.
 
-(3) The requirements in [section 67(8)](../1957/87-summary-proceedings-act-1957.md#DLM311798) of the Summary Proceedings Act 1957 relating to proof of any exception, excuse, or qualification do not apply to an offence under subsection (1).
+(3) *\[Repealed\]*
 
-(4) By way of explanation, the effect of subsection (3) is that, in order for a prosecution to be successful, the prosecution must negate beyond a reasonable doubt any reasonable excuse in dispute (being any matter raised as a reasonable excuse by the defendant).
+(4) *\[Repealed\]*
 
-(5) A person who commits an offence under subsection (1) is liable on summary conviction to imprisonment for a term not exceeding 1 year or a fine not exceeding $1,000, or both.
+(5) A person who commits an offence under subsection (1) is liable on conviction to imprisonment for a term not exceeding 1 year or a fine not exceeding $1,000, or both.
 
 <details><summary>Amendment history</summary>
 
 - Section 12AC: inserted, on 22 June 2005, by [section 10](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356237) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 12AC(3): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 12AC(4): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 12AC(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -828,7 +836,7 @@ with the intention that the equipment, material, or substance is to be used in, 
 
 #### 12B Laundering proceeds of drug offences
 
-(1) In this section,—
+(1) In this section and [section 12BA](#DLM5348346),—
 
 **conceal**, in relation to property,—
 
@@ -865,9 +873,9 @@ with the intention that the equipment, material, or substance is to be used in, 
 - (a) means an offence against [section 6](#DLM436222) or [section 9](#DLM436264) or [section 12A](#DLM436279) or [section 12AB](#DLM436281); and
 - (b) includes any act, wherever committed, which if committed in New Zealand would constitute an offence against any of those sections.
 
-(2) Subject to subsections (6) to (8), every person commits an offence and is liable on conviction on indictment to imprisonment for a term not exceeding 7 years who, in respect of any property that is the proceeds of a specified drug offence, engages in a money laundering transaction, knowing or believing that all or part of the property is the proceeds of a specified drug offence, or being reckless as to whether or not the property is the proceeds of a specified drug offence.
+(2) Subject to subsections (6) to (8), every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 7 years who, in respect of any property that is the proceeds of a specified drug offence, engages in a money laundering transaction, knowing or believing that all or part of the property is the proceeds of a specified drug offence, or being reckless as to whether or not the property is the proceeds of a specified drug offence.
 
-(3) Subject to subsections (6) to (8), every person commits an offence and is liable on conviction on indictment to imprisonment for a term not exceeding 5 years who obtains or has in his or her possession any property (which property is the proceeds of a specified drug offence committed by another person)—
+(3) Subject to subsections (6) to (8), every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 5 years who obtains or has in his or her possession any property (which property is the proceeds of a specified drug offence committed by another person)—
 
 - (a) with intent to engage in a money laundering transaction concerning that property; and
 - (b) knowing or believing that all or part of the property is the proceeds of a specified drug offence, or being reckless as to whether or not the property is the proceeds of a specified drug offence.
@@ -884,8 +892,8 @@ for the purpose of—
 
 (5) In any prosecution for an offence against subsection (2) or subsection (3),—
 
-- (a) it is not necessary for the prosecution to prove that the accused knew or believed that the property was the proceeds of a particular specified drug offence or a particular class of specified drug offence:
-- (b) it is no defence that the accused believed any property to be the proceeds of a particular specified drug offence, when in fact the property was the proceeds of another specified drug offence.
+- (a) it is not necessary for the prosecution to prove that the defendant knew or believed that the property was the proceeds of a particular specified drug offence or a particular class of specified drug offence:
+- (b) it is no defence that the defendant believed any property to be the proceeds of a particular specified drug offence, when in fact the property was the proceeds of another specified drug offence.
 
 (6) It is a defence to a charge under this section if the act to which the charge relates was done by that person, in good faith, for the purpose of or in connection with—
 
@@ -907,12 +915,31 @@ for the purpose of—
 <details><summary>Amendment history</summary>
 
 - Section 12B: inserted, on 12 May 1998, by [section 5](../1998/14-misuse-of-drugs-amendment-act-1998.md#DLM425321) of the Misuse of Drugs Amendment Act 1998 (1998 No 14).
+- Section 12B(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 12B(1) **serious offence**: amended, on 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 12B(1) **specified drug offence** paragraph (a): amended, on 22 June 2005, by [section 11](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356240) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 12B(2): substituted, on 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 12B(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 12B(3): substituted, on 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 12B(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 12B(5)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 12B(5)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 12B(6)(b): amended, on 1 December 2009, by [section 212](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451464) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
 - Section 12B(6)(ba): inserted, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+
+</details>
+
+<a id="DLM5348346"></a>
+
+#### 12BA Charges for money laundering
+
+A person charged with an offence against [section 12B](#DLM436285) or [section 243(2) or (3)](../1961/43-crimes-act-1961.md#DLM330289) of the Crimes Act 1961 in respect of any property that is the proceeds of a serious offence may be charged whether or not the person who committed that serious offence has been charged or convicted or is amenable to justice.
+
+1961 No 43 [s 344AA](../1961/43-crimes-act-1961.md#DLM331435)
+
+<details><summary>Amendment history</summary>
+
+- Section 12BA: inserted, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -933,7 +960,7 @@ for the purpose of—
 - (a) the person to be charged is a New Zealand citizen; or
 - (b) the person to be charged is present in New Zealand.
 
-(3) Every person who commits an offence against this section is liable on conviction on indictment to the same penalty to which the person would have been liable had that person committed the offence in New Zealand.
+(3) Every person who commits an offence against this section is liable on conviction to the same penalty to which the person would have been liable had that person committed the offence in New Zealand.
 
 (4) Subsection (1) does not apply if the doing or omission of the act to which the charge relates was not an offence under the law of the place where the act was done or omitted.
 
@@ -945,6 +972,7 @@ for the purpose of—
 
 - Section 12C: inserted, on 12 May 1998, by [section 5](../1998/14-misuse-of-drugs-amendment-act-1998.md#DLM425321) of the Misuse of Drugs Amendment Act 1998 (1998 No 14).
 - Section 12C(1)(ca): inserted, on 22 June 2005, by [section 12](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356241) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 12C(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -966,7 +994,7 @@ for the purpose of—
 
 (2A) No pharmacist, pharmacy employee, approved medical practitioner, or authorised representative commits an offence by selling or supplying any needle or syringe in accordance with any regulations made under [section 37](#DLM436563) that regulate the sale, exchange, or supply of needles or syringes.
 
-(3) Every person who commits an offence against this section is liable to imprisonment for a term not exceeding 1 year or to a fine not exceeding $500 or to both.
+(3) Every person who commits an offence against this section is liable on conviction to imprisonment for a term not exceeding 1 year or to a fine not exceeding $500 or to both.
 
 (4) For the purposes of this section, unless the context otherwise requires,—
 
@@ -985,6 +1013,7 @@ for the purpose of—
 - Section 13(1)(a): substituted, on 13 January 1988, by section 3 of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
 - Section 13(1)(aa): substituted, on 22 June 2005, by [section 13(1)](#DLM436407) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 13(2A): inserted, on 22 June 2005, by [section 13(2)](#DLM436407) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 13(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 13(4): added, on 22 June 2005, by [section 13(3)](#DLM436407) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 
 </details>
@@ -1011,13 +1040,19 @@ for the purpose of—
 
 #### 15 False statements
 
-Every person commits an offence against this Act and is liable to imprisonment for a term not exceeding 1 year or to a fine not exceeding $1,000 or to both who, for the purpose of obtaining, whether for himself or any other person, the grant or renewal of any licence under this Act or for any other purpose in relation to this Act,—
+Every person commits an offence against this Act and is liable on conviction to imprisonment for a term not exceeding 1 year or to a fine not exceeding $1,000 or to both who, for the purpose of obtaining, whether for himself or any other person, the grant or renewal of any licence under this Act or for any other purpose in relation to this Act,—
 
 - (a) makes any declaration or statement which to his knowledge is false in any particular; or
 - (b) utters, produces, or makes use of any declaration or statement which to his knowledge is false in any particular; or
 - (c) knowingly utters, produces, or makes use of any document that is not genuine.
 
 1965 No 45 s 9
+
+<details><summary>Amendment history</summary>
+
+- Section 15: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM436424"></a>
 
@@ -1177,7 +1212,7 @@ contravenes or fails to comply with that notice.
 - (b) supplies, possesses for the purpose of sale or supply, or offers for sale a pipe, other utensil, or identifiable component of a pipe or other utensil otherwise than in accordance with any condition under which that pipe, other utensil, or identifiable component of a pipe or other utensil may, under a notice issued under subsection (1A), be supplied, possessed for the purpose of sale or supply, or offered for sale (as the case may be); or
 - (c) imports a pipe, other utensil, or identifiable component of a pipe or other utensil otherwise than in accordance with any condition under which that pipe, other utensil, or identifiable component of a pipe or other utensil may, under a notice issued under subsection (1A), be imported.
 
-(4) Subject to subsection (5), every person who commits an offence against subsection (3) is liable,—
+(4) Subject to subsection (5), every person who commits an offence against subsection (3) is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000, or to both; or
 - (b) in the case of a body corporate, to a fine not exceeding $5,000.
@@ -1187,7 +1222,7 @@ contravenes or fails to comply with that notice.
 - (a) a body corporate is convicted of an offence against subsection (3); and
 - (b) under [section 17(2)](#DLM436425), a person (being a director or person concerned in the management of that body corporate) is also guilty of that offence,—
 
-that person is liable to imprisonment for a term not exceeding 3 months or to a fine not exceeding $5,000, or to both.
+that person is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $5,000, or to both.
 
 (6) Every notice issued under subsection (1A) is a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md), but is not a regulation for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
@@ -1202,7 +1237,9 @@ that person is liable to imprisonment for a term not exceeding 3 months or to a 
 - Section 22(2): substituted, on 21 August 1997, by [section 2(1)](../1997/57-misuse-of-drugs-amendment-act-1997.md#DLM410756) of the Misuse of Drugs Amendment Act 1997 (1997 No 57).
 - Section 22(3): substituted, on 9 August 2011, by [section 6(2)](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM2827712) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 - Section 22(4): added, on 21 August 1997, by [section 2(1)](../1997/57-misuse-of-drugs-amendment-act-1997.md#DLM410756) of the Misuse of Drugs Amendment Act 1997 (1997 No 57).
+- Section 22(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 22(5): added, on 21 August 1997, by [section 2(1)](../1997/57-misuse-of-drugs-amendment-act-1997.md#DLM410756) of the Misuse of Drugs Amendment Act 1997 (1997 No 57).
+- Section 22(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 22(6): added, on 21 August 1997, by [section 2(1)](../1997/57-misuse-of-drugs-amendment-act-1997.md#DLM410756) of the Misuse of Drugs Amendment Act 1997 (1997 No 57).
 
 </details>
@@ -1234,12 +1271,12 @@ that person is liable to imprisonment for a term not exceeding 3 months or to a 
 
 (5A) Despite subsection (5), it is not necessary, unless the Council or Board so requires, for any other body to conduct an investigation or inquiry or to be represented at the inquiry conducted by the Council or Board.
 
-(6) Without prejudice to the liability of any person under any other provision of this Act, every medical practitioner, dentist, midwife, designated prescriber, or veterinarian who prescribes any controlled drug in contravention of a notice under subsection (1) commits an offence against this Act and is liable—
+(6) Without prejudice to the liability of any person under any other provision of this Act, every medical practitioner, dentist, midwife, designated prescriber, or veterinarian who prescribes any controlled drug in contravention of a notice under subsection (1) commits an offence against this Act and is liable on conviction—
 
 - (a) to imprisonment for a term not exceeding 6 months or to a fine not exceeding $1,000 or to both where a Class A controlled drug or a Class B controlled drug was the controlled drug or one of the controlled drugs in relation to which the offence was committed:
 - (b) to imprisonment for a term not exceeding 3 months or to a fine not exceeding $200 or to both, in any other case.
 
-(7) Without prejudice to the liability of any midwife under any other provision of this Act, every midwife who prescribes pethidine (as so described) in contravention of a notice under subsection (1) commits an offence against this Act and is liable to imprisonment for a term not exceeding 6 months or to a fine not exceeding $1,000, or to both.
+(7) Without prejudice to the liability of any midwife under any other provision of this Act, every midwife who prescribes pethidine (as so described) in contravention of a notice under subsection (1) commits an offence against this Act and is liable on conviction to imprisonment for a term not exceeding 6 months or to a fine not exceeding $1,000, or to both.
 
 SR 1966/82 rr 13(2), 21, 35
 
@@ -1258,10 +1295,12 @@ SR 1966/82 rr 13(2), 21, 35
 - Section 23(4): amended, on 15 October 1999, by [section 16](../1999/117-medicines-amendment-act-1999.md#DLM43992) of the Medicines Amendment Act 1999 (1999 No 117).
 - Section 23(5): substituted, on 15 October 1999, by [section 16](../1999/117-medicines-amendment-act-1999.md#DLM43992) of the Medicines Amendment Act 1999 (1999 No 117).
 - Section 23(5A): inserted, on 15 October 1999, by [section 16](../1999/117-medicines-amendment-act-1999.md#DLM43992) of the Medicines Amendment Act 1999 (1999 No 117).
+- Section 23(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 23(6): amended, on 22 December 2005, by [section 105](../2005/126-veterinarians-act-2005.md#DLM364675) of the Veterinarians Act 2005 (2005 No 126).
 - Section 23(6): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 23(6): amended, on 15 October 1999, by [section 16](../1999/117-medicines-amendment-act-1999.md#DLM43992) of the Medicines Amendment Act 1999 (1999 No 117).
 - Section 23(7): added, on 28 August 1990, by section 16(3) of the Nurses Amendment Act 1990 (1990 No 107).
+- Section 23(7): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 23(7): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 
 </details>
@@ -1361,27 +1400,28 @@ If any officer of Customs has reasonable cause to believe or suspect that any pe
 
 #### 27 General penalty
 
-Every person who commits an offence against this Act for which no penalty is provided elsewhere than in this section is liable to imprisonment for a term not exceeding 3 months or to a fine not exceeding $500 or to both.
+Every person who commits an offence against this Act for which no penalty is provided elsewhere than in this section is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $500 or to both.
 
 1965 No 45 s 15
 
+<details><summary>Amendment history</summary>
+
+- Section 27: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM436492"></a>
 
-#### 28 Legal proceedings
+#### 28 Time for filing charging document
 
-(1) Except where this Act otherwise provides, every offence against this Act or against any regulations made under this Act shall be punishable on summary conviction.
+Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011,—
 
-(2) Notwithstanding anything in [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, any information in respect of any offence against this Act or against any regulations made under this Act may be laid at any time within 4 years from the time when the matter of the information arose.
-
-(2A) Notwithstanding anything in [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957 or subsection (2), any information in respect of any offence against [section 6](#DLM436222) or [section 9](#DLM436264) or [section 10](#DLM436266) may be laid at any time.
-
-(3) *Amendment(s) incorporated in the [Act(s)](../1957/87-summary-proceedings-act-1957.md#DLM314314)*.
-
-1965 No 45 s 16
+- (a) a charging document in respect of an offence against [section 6](#DLM436222), [9](#DLM436264), or [10](#DLM436266) of this Act may be filed at any time; and
+- (b) the limitation period in respect of any other offence against this Act, or any regulations made under it, ends on the date that is 4 years after the date on which the offence was committed.
 
 <details><summary>Amendment history</summary>
 
-- Section 28(2A): inserted, on 7 January 1981, by section 2 of the Misuse of Drugs Amendment Act 1980 (1980 No 64).
+- Section 28: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1389,15 +1429,17 @@ Every person who commits an offence against this Act for which no penalty is pro
 
 #### 28A Consent of Attorney-General required in proceedings under section 12C
 
-(1) No information may be laid for an offence against [section 12C](#DLM436404) except with the consent of the Attorney-General.
+(1) No charging document may be filed for an offence against [section 12C](#DLM436404) except with the consent of the Attorney-General.
 
-(2) A person who is alleged to have committed an offence against [section 12C](#DLM436404) may be arrested, or a warrant for the arrest of the person may be issued and executed, and any such person may be remanded in custody or on bail, even if the Attorney-General’s consent to the laying of the information has not been obtained, but no further or other proceedings may be taken until that consent has been obtained.
+(2) A person who is alleged to have committed an offence against [section 12C](#DLM436404) may be arrested, or a warrant for the arrest of the person may be issued and executed, and any such person may be remanded in custody or on bail, even if the Attorney-General’s consent to the filing of the charging document has not been obtained, but no further or other proceedings may be taken until that consent has been obtained.
 
 (3) The Attorney-General may, before deciding whether or not to give his or her consent under subsection (1), make such inquiries as he or she thinks fit.
 
 <details><summary>Amendment history</summary>
 
 - Section 28A: inserted, on 12 May 1998, by [section 6](../1998/14-misuse-of-drugs-amendment-act-1998.md#DLM425322) of the Misuse of Drugs Amendment Act 1998 (1998 No 14).
+- Section 28A(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 28A(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1420,13 +1462,15 @@ Where, in any proceedings for an offence against any of the provisions of [secti
 
 #### 29A Issue of usable quantity
 
-(1) On the summary trial of any person charged with an offence against this Act in which it is alleged that the defendant had in his possession any controlled drug in contravention of this Act, it shall not be necessary for the prosecution to prove that the amount of the controlled drug in the defendant’s possession was of a usable quantity, unless the defendant puts the matter in issue.
+(1) On the Judge-alone trial of any person charged with an offence against this Act in which it is alleged that the defendant had in his possession any controlled drug in contravention of this Act, it shall not be necessary for the prosecution to prove that the amount of the controlled drug in the defendant’s possession was of a usable quantity, unless the defendant puts the matter in issue.
 
-(2) Where, in the course of a summary trial, the defendant puts in issue the question of whether or not the amount of any controlled drug alleged to have been in his possession was of a usable quantity, the District Court Judge shall, if requested to do so by the prosecutor, adjourn the hearing for such period as he considers sufficient to enable the prosecutor to arrange for the attendance in court of a witness or witnesses to adduce evidence that that amount was of a usable quantity; and, if the prosecutor has closed his case before the said question is put in issue, the District Court Judge shall also grant the prosecutor leave to re-open his case for the purpose of adducing evidence that the amount of the drug was of a usable quantity.
+(2) Where, in the course of a Judge-alone trial, the defendant puts in issue the question of whether or not the amount of any controlled drug alleged to have been in his possession was of a usable quantity, the District Court Judge shall, if requested to do so by the prosecutor, adjourn the hearing for such period as he considers sufficient to enable the prosecutor to arrange for the attendance in court of a witness or witnesses to adduce evidence that that amount was of a usable quantity; and, if the prosecutor has closed his case before the said question is put in issue, the District Court Judge shall also grant the prosecutor leave to re-open his case for the purpose of adducing evidence that the amount of the drug was of a usable quantity.
 
 <details><summary>Amendment history</summary>
 
 - Section 29A: inserted, on 16 October 1978, by [section 7](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23084) of the Misuse of Drugs Amendment Act 1978 (1978 No 65).
+- Section 29A(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 29A(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 29A(2): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 
 </details>
@@ -1469,9 +1513,15 @@ It shall be a defence to a charge relating to the possession of any controlled d
 
 #### 30 Burden of proof
 
-Without prejudice to subsection (8) of [section 67](../1957/87-summary-proceedings-act-1957.md#DLM311798) of the Summary Proceedings Act 1957, in any proceedings against any person in respect of any offence against this Act or against any regulations made under this Act in which it is proved that he had in his possession any controlled drug, or did any act in relation to a controlled drug which would have amounted to that offence if such act were not done pursuant to [section 8](#DLM436242) or to a licence under this Act or as otherwise permitted by regulations under this Act, the burden of proving that he had such controlled drug in his possession, or did such act, pursuant to the said section 8 or to any such licence or as so permitted shall lie on him.
+In any proceedings against any person in respect of any offence against this Act or against any regulations made under this Act in which it is proved that he had in his possession any controlled drug, or did any act in relation to a controlled drug which would have amounted to that offence if such act were not done pursuant to [section 8](#DLM436242) or to a licence under this Act or as otherwise permitted by regulations under this Act, the burden of proving that he had such controlled drug in his possession, or did such act, pursuant to the said section 8 or to any such licence or as so permitted shall lie on him.
 
 1965 No 45 s 17
+
+<details><summary>Amendment history</summary>
+
+- Section 30: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM436508"></a>
 
@@ -1509,7 +1559,7 @@ Without prejudice to subsection (8) of [section 67](../1957/87-summary-proceedin
 - (c) a member of the Senior Air Security Specialist trade, or of the Air Security Specialist trade, of the Royal New Zealand Air Force:
 - (d) an officer of the Air Security specialisation of the Operational Support Branch of the Royal New Zealand Air Force
 
-**served** means served in accordance with [sections 24 to 29](../1957/87-summary-proceedings-act-1957.md#DLM311378) of the Summary Proceedings Act 1957.
+**served** means served as if the certificate were a document required to be served in accordance with rules made under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902).
 
 (6) Any notice given by the Minister in the *Gazette* for the purposes of subsection (1) shall be deemed to be a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) and the [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md).
 
@@ -1526,6 +1576,7 @@ Without prejudice to subsection (8) of [section 67](../1957/87-summary-proceedin
 - Section 31(5) **member of the Police**: substituted, on 22 October 2003, by [section 5](../2003/86-misuse-of-drugs-amendment-act-2003.md#DLM218103) of the Misuse of Drugs Amendment Act 2003 (2003 No 86).
 - Section 31(5) **member of the Police** paragraph (c): substituted, on 27 March 2008, by [section 4](../2008/13-misuse-of-drugs-amendment-act-2008.md#DLM1209307) of the Misuse of Drugs Amendment Act 2008 (2008 No 13).
 - Section 31(5) **member of the Police** paragraph (d): substituted, on 27 March 2008, by [section 4](../2008/13-misuse-of-drugs-amendment-act-2008.md#DLM1209307) of the Misuse of Drugs Amendment Act 2008 (2008 No 13).
+- Section 31(5) **served**: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 31(6): added, on 1 July 1992, by [section 5(4)](../1992/49-misuse-of-drugs-amendment-act-1992.md#DLM266211) of the Misuse of Drugs Amendment Act 1992 (1992 No 49).
 - Section 31(6): amended, on 1 November 1999, pursuant to [section 38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999 (1999 No 85).
 
@@ -1543,14 +1594,14 @@ Without prejudice to subsection (8) of [section 67](../1957/87-summary-proceedin
 
 (4) If, on the conviction of any person for an offence against [section 6](#DLM436222), the court is satisfied that any motor vehicle, aircraft, or ship or boat or other vessel owned by the convicted person (whether solely or as joint tenant or tenant in common with any other person or persons) or in which he has any interest (whether pursuant to a hire purchase agreement, leasing agreement, or otherwise) at the time of his conviction was used by the convicted person in the commission of that offence (whether or not he was the driver or person in charge), the court shall, unless in the circumstances of the case the court considers that it would be unjust to do so, order, in addition to any other penalty imposed under this Act, that the motor vehicle, aircraft, or ship or boat or other vessel be forfeited to Her Majesty.
 
-(5) If the Court is considering whether to make an order for forfeiture under subsection (4), [sections 128(5)](../2002/9-sentencing-act-2002.md#DLM136850), [130](../2002/9-sentencing-act-2002.md#DLM136859), and [131](../2002/9-sentencing-act-2002.md#DLM136860) of the Sentencing Act 2002 apply to the extent that they are applicable and subject to any necessary modifications.
+(5) If the court is considering whether to make an order for forfeiture under subsection (4), [sections 128(5)](../2002/9-sentencing-act-2002.md#DLM136850), [130](../2002/9-sentencing-act-2002.md#DLM136859), and [131](../2002/9-sentencing-act-2002.md#DLM136860) of the Sentencing Act 2002 apply to the extent that they are applicable and subject to any necessary modifications.
 
 (6) If an order for forfeiture is made under subsection (4), the following provisions of the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341) apply to the extent that they are applicable and subject to any necessary modifications and the exception in paragraph (b):
 
 - (a) [sections 132](../2002/9-sentencing-act-2002.md#DLM136861) to 136:
 - (b) [section 137](../2002/9-sentencing-act-2002.md#DLM136866), except that section 137(3)(c) and (g) do not apply and, instead, any proceeds of sale remaining after payment in accordance with section 137(3)(a), (b), and (d) to (fb) must be paid into a Crown Bank Account:
 - (c) [sections 138](../2002/9-sentencing-act-2002.md#DLM136867), [138A](../2002/9-sentencing-act-2002.md#DLM2602799), and [140](../2002/9-sentencing-act-2002.md#DLM136869):
-- (d) section 140A (including section 140A(4), which applies despite [section 137(3)(c)](../2002/9-sentencing-act-2002.md#DLM136866) not otherwise being applicable):
+- (d) [section 140A](../2002/9-sentencing-act-2002.md#DLM4640204) (including section 140A(4), which applies despite [section 137(3)(c)](../2002/9-sentencing-act-2002.md#DLM136866) not otherwise being applicable):
 - (e) [sections 141A](../2002/9-sentencing-act-2002.md#DLM2603010) and [142](../2002/9-sentencing-act-2002.md#DLM136872).
 
 1965 No 45 s 18
@@ -3135,15 +3186,11 @@ Any controlled drug not specified in [clause 1](#DLM1269151) is presumed to be f
 
 16 October 1978
 
-<a id="DLM23074_BUG_651273"></a>
-
 #### 1 Short Title
 
 This Act may be cited as the [Misuse of Drugs Amendment Act 1978](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23069), and shall be read together with and deemed part of the Misuse of Drugs Act 1975 (hereinafter referred to as “the principal Act”).
 
 ## Part 2 Special provisions relating to detection, enforcement, and sentencing
-
-<a id="DLM23089_BUG_651273"></a>
 
 #### 10 Interpretation
 
@@ -3224,8 +3271,6 @@ in relation to a Class A controlled drug or a Class B controlled drug
 
 </details>
 
-<a id="DLM1996452"></a>
-
 #### 11 Application of Part
 
 This Part shall apply notwithstanding anything in the Postal Services Act 1998 or the Customs and Excise Act 1996.
@@ -3238,8 +3283,6 @@ This Part shall apply notwithstanding anything in the Postal Services Act 1998 o
 </details>
 
 ### Special powers of Police and Customs officers
-
-<a id="DLM1996463"></a>
 
 #### 12 Allowing delivery of unlawfully imported drugs or precursor substances for purpose of detection, etc
 
@@ -3274,44 +3317,6 @@ as the case may require.
 
 </details>
 
-<a id="DLM2012902"></a>
-
-#### 12A Searches relating to persons involved in delivery under section 12
-
-<details><summary>Amendment history</summary>
-
-- Section 12A: repealed, on 1 October 2012, by [section 334(6)](../2012/24-search-and-surveillance-act-2012.md#DLM2137137) of the Search and Surveillance Act 2012 (2012 No 24).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM2012904"></a>
-
-#### 12B Seizure of items found during search under section 12A
-
-<details><summary>Amendment history</summary>
-
-- Section 12B: repealed, on 1 October 2012, by [section 334(6)](../2012/24-search-and-surveillance-act-2012.md#DLM2137137) of the Search and Surveillance Act 2012 (2012 No 24).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM2012906"></a>
-
-#### 12C Obligations on constable or Customs officer conducting search under section 12A to identify self and power relied on
-
-<details><summary>Amendment history</summary>
-
-- Section 12C: repealed, on 1 October 2012, by [section 334(6)](../2012/24-search-and-surveillance-act-2012.md#DLM2137137) of the Search and Surveillance Act 2012 (2012 No 24).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM2012908"></a>
-
 #### 12D International controlled delivery and liability for offences
 
 (1) In this section, an **international controlled delivery** means allowing a controlled drug or precursor substance (or substance substituted in the place of a controlled drug or precursor substance) to pass through or into the territory of 1 or more countries—
@@ -3343,8 +3348,6 @@ as the case may require.
 
 </details>
 
-<a id="DLM2012962"></a>
-
 #### 13A Power to detain on belief of internal concealment
 
 (1) If any constable or officer of Customs has reasonable cause to believe that any person has any Class A controlled drug or Class B controlled drug secreted within that person’s body for any unlawful purpose, the constable or officer of Customs may cause that person to be detained under this section.
@@ -3363,8 +3366,6 @@ as the case may require.
 
 </details>
 
-<a id="DLM2012965"></a>
-
 #### 13B Duties of officer in ordering detention
 
 On causing any person to be detained under section 13A, a constable or an officer of Customs shall as soon as possible, unless the detention sooner ceases in accordance with paragraph (a) or paragraph (b) or paragraph (c) of section 13H,—
@@ -3381,8 +3382,6 @@ On causing any person to be detained under section 13A, a constable or an office
 - Section 13B(c): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 
 </details>
-
-<a id="DLM2012968"></a>
 
 #### 13C Internal examination of detained person
 
@@ -3414,8 +3413,6 @@ On causing any person to be detained under section 13A, a constable or an office
 
 </details>
 
-<a id="DLM2012971"></a>
-
 #### 13D Certificate by person conducting examination
 
 (1) The medical practitioner or other person who conducts an examination of any person detained under section 13A shall, on concluding the examination, certify the results of the examination in whichever of the following forms is appropriate:
@@ -3435,8 +3432,6 @@ On causing any person to be detained under section 13A, a constable or an office
 - Section 13D: inserted, on 1 October 1985, by section 2 of the Misuse of Drugs Amendment Act 1985 (1985 No 130).
 
 </details>
-
-<a id="DLM2012973"></a>
 
 #### 13E Detention warrant
 
@@ -3477,8 +3472,6 @@ the Judge may grant a detention warrant in the prescribed form authorising the c
 
 </details>
 
-<a id="DLM2012975"></a>
-
 #### 13EA Searches associated with detention warrant
 
 (1) If the circumstances in subsection (2) exist, a constable or a Customs officer may undertake any of the following in relation to a person (**person A**):
@@ -3511,8 +3504,6 @@ the Judge may grant a detention warrant in the prescribed form authorising the c
 
 </details>
 
-<a id="DLM2012978"></a>
-
 #### 13EB Definition of rub-down search
 
 (1) For the purposes of this section, section 13EA and sections 13ED to 13M, a **rub-down search** means a search of a clothed person in which the person conducting the search may do all or any of the following:
@@ -3544,8 +3535,6 @@ the Judge may grant a detention warrant in the prescribed form authorising the c
 
 </details>
 
-<a id="DLM2012981"></a>
-
 #### 13EC Definition of strip search
 
 (1) For the purposes of this section, section 13EA, and sections 13ED to 13M, a **strip search** means a search where the person conducting the search may require the person being searched to remove, raise, lower, or open all or any of that latter person’s clothing.
@@ -3572,8 +3561,6 @@ the Judge may grant a detention warrant in the prescribed form authorising the c
 
 </details>
 
-<a id="DLM2012984"></a>
-
 #### 13ED Restrictions on searches associated with detention warrant
 
 (1) A rub-down search or strip search, or both, may be carried out only by a person of the same sex as the person to be searched, and no strip search may be carried out in view of any person who is not of the same sex as the person to be searched.
@@ -3591,8 +3578,6 @@ the Judge may grant a detention warrant in the prescribed form authorising the c
 
 </details>
 
-<a id="DLM2012986"></a>
-
 #### 13EE Reporting search associated with detention warrant
 
 A constable or a Customs officer who undertakes a search under section 13EA must, within 3 working days of the search, give a written report of the search, the circumstances in which it was conducted, and the matters that gave rise to the reasonable cause to suspect required by section 13EA(2)(b) to,—
@@ -3607,8 +3592,6 @@ A constable or a Customs officer who undertakes a search under section 13EA must
 - Section 13EE(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
-
-<a id="DLM2012988"></a>
 
 #### 13F On grant of warrant, Judge to appoint barrister or solicitor and medical practitioner
 
@@ -3641,8 +3624,6 @@ and to report to the Judge if the medical practitioner is not so satisfied in an
 
 </details>
 
-<a id="DLM2012990"></a>
-
 #### 13G Rights of access to person in detention
 
 (1) The following persons shall at all times have the right of access to any person who is being detained under section 13A:
@@ -3668,8 +3649,6 @@ and to report to the Judge if the medical practitioner is not so satisfied in an
 
 </details>
 
-<a id="DLM2012992"></a>
-
 #### 13H Expiry of detention
 
 The detention of any person under section 13A shall cease in each of the following circumstances:
@@ -3686,8 +3665,6 @@ The detention of any person under section 13A shall cease in each of the followi
 - Section 13H(c): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
-
-<a id="DLM2012994"></a>
 
 #### 13I Renewal of warrants
 
@@ -3740,8 +3717,6 @@ provided that no detention under section 13A shall continue for longer than 21 d
 
 </details>
 
-<a id="DLM2012998"></a>
-
 #### 13J Powers of officers of Customs
 
 The powers conferred by sections 13A to 13I may be exercised by any officer of Customs only in respect of offences against the principal Act involving the importation into or the exportation from New Zealand of any Class A controlled drug or Class B controlled drug.
@@ -3751,8 +3726,6 @@ The powers conferred by sections 13A to 13I may be exercised by any officer of C
 - Section 13J: inserted, on 1 October 1985, by section 2 of the Misuse of Drugs Amendment Act 1985 (1985 No 130).
 
 </details>
-
-<a id="DLM2013000"></a>
 
 #### 13K Inadmissibility of certain confessions or admissions by detained person
 
@@ -3765,8 +3738,6 @@ The powers conferred by sections 13A to 13I may be exercised by any officer of C
 - Section 13K: inserted, on 1 October 1985, by section 2 of the Misuse of Drugs Amendment Act 1985 (1985 No 130).
 
 </details>
-
-<a id="DLM2013002"></a>
 
 #### 13L Appeal against grant or renewal of detention warrant, etc
 
@@ -3801,8 +3772,6 @@ The powers conferred by sections 13A to 13I may be exercised by any officer of C
 
 </details>
 
-<a id="DLM2013004"></a>
-
 #### 13M Commissioner of Police and Chief Executive of New Zealand Customs Service to report to Parliament
 
 The Commissioner of Police shall include in every annual report prepared by the Commissioner for the purposes of section 101 of the Policing Act 2008, and the Chief Executive of the New Zealand Customs Service shall include in every annual report prepared by the Chief Executive for submission to Parliament, the following information in respect of the period under review:
@@ -3827,508 +3796,11 @@ The Commissioner of Police shall include in every annual report prepared by the 
 
 </details>
 
-### Applications for interception warrants in relation to drug dealing offences
-
-<details><summary>Amendment history</summary>
-
-- Heading: substituted, on 1 February 1998, by [section 4](../1997/96-misuse-of-drugs-amendment-act-no-2-1997.md#DLM418051) of the Misuse of Drugs Amendment Act (No 2) 1997 (1997 No 96).
-
-</details>
-
-<a id="DLM2013162"></a>
-
-#### 14 Application by Police for warrant to intercept private communications
-
-(1) An application may be made in accordance with this section to a Judge of the High Court for a warrant for any constable to intercept a private communication by means of an interception device in any case where there are reasonable grounds for believing that—
-
-- (a) a person has committed, or is committing, or is about to commit, a drug dealing offence; and
-- (b) it is unlikely that the Police investigation of the case could be brought to a successful conclusion without the grant of such a warrant.
-
-(2) Every application under subsection (1) shall be made by a constable who is of or above the level of position of inspector, in writing, and on oath, and shall set out the following particulars:
-
-- (a) the facts relied upon to show that there are reasonable grounds for believing that a person has committed, or is committing, or is about to commit, a drug dealing offence; and
-- (b) a description of the manner in which it is proposed to intercept private communications; and
-- (c) the name and address, if known, of the suspect whose private communications there are reasonable grounds for believing will assist the Police investigation of the case or, if the name and address of the suspect are not known, a general description of the premises, place, thing, or type of facility in respect of which it is proposed to intercept private communications, being premises or a place, thing, or type of facility believed to be used for any purpose by any person involved in the drug dealing offence; and
-- (d) the period for which a warrant is requested; and
-- (e) whichever of the following is applicable:
-  - (i) the other investigative procedures and techniques that have been tried but have failed to facilitate the successful conclusion of the Police investigation of the case, and the reasons why they have failed in that respect; or
-  - (ii) the reasons why it appears that other investigative procedures and techniques are unlikely to facilitate the successful conclusion of the Police investigation of the case, or are likely to be too dangerous to adopt in the particular case; or
-  - (iii) the reasons why it is considered that the case is so urgent that it would be impractical to carry out the Police investigation using only investigative procedures and techniques other than the interception of private communications.
-
-<details><summary>Amendment history</summary>
-
-- Section 14(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 14(1): amended, on 1 October 2003, by [section 35](../2003/39-crimes-amendment-act-2003.md#DLM200438) of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 14(1): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 14(2): amended, on 1 October 2008, pursuant to [section 116(b)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 14(2)(c): substituted, on 1 October 2003, by [section 35](../2003/39-crimes-amendment-act-2003.md#DLM200438) of the Crimes Amendment Act 2003 (2003 No 39).
-
-</details>
-
-<a id="DLM2013166"></a>
-
-#### 15 Matters on which Judge must be satisfied in respect of applications
-
-(1) On an application made to him in accordance with section 14, the Judge may grant an interception warrant if he is satisfied that it would be in the best interests of the administration of justice to do so, and that—
-
-- (a) there are reasonable grounds for believing that a person has committed, or is committing, or is about to commit a drug dealing offence; and
-- (b) there are reasonable grounds for believing that evidence relevant to the investigation of the offence will be obtained through the use of an interception device to intercept private communications; and
-- (c) whichever of the following is applicable:
-  - (i) other investigative procedures and techniques have been tried but have failed to facilitate the successful conclusion of the Police investigation of the case; or
-  - (ii) other investigative procedures and techniques are unlikely to facilitate the successful conclusion of the Police investigation of the case, or are likely to be too dangerous to adopt in the particular case; or
-  - (iii) the case is so urgent that it would be impractical to carry out the Police investigation using only investigative procedures and techniques other than the interception of private communications; and
-- (d) the private communications to be intercepted are not likely to be privileged in proceedings in a court of law by virtue of any of the provisions of Part 3 of the Evidence Amendment Act (No 2) 1980 or of any rule of law that confers privilege on communications of a professional character between a barrister or solicitor and his client.
-
-(2) Without limiting subsection (1), in determining whether or not to issue an interception warrant under this section, the Judge must consider the extent to which the privacy of any person or persons would be likely to be interfered with by the interception, under the warrant, of private communications.
-
-<details><summary>Amendment history</summary>
-
-- Section 15(1)(b): amended, on 1 October 2003, by [section 35](../2003/39-crimes-amendment-act-2003.md#DLM200438) of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 15(1)(d): amended, on 1 February 1998, by [section 5(1)](../1997/96-misuse-of-drugs-amendment-act-no-2-1997.md#DLM418052) of the Misuse of Drugs Amendment Act (No 2) 1997 (1997 No 96).
-- Section 15(2): added, on 1 February 1998, by [section 5(2)](../1997/96-misuse-of-drugs-amendment-act-no-2-1997.md#DLM418052) of the Misuse of Drugs Amendment Act (No 2) 1997 (1997 No 96).
-
-</details>
-
-### Applications for interception warrants in relation to prescribed cannabis offences
-
-<details><summary>Amendment history</summary>
-
-- Heading: inserted, on 1 February 1998, by [section 6](../1997/96-misuse-of-drugs-amendment-act-no-2-1997.md#DLM418053) of the Misuse of Drugs Amendment Act (No 2) 1997 (1997 No 96).
-
-</details>
-
-<a id="DLM2013188"></a>
-
-#### 15A Application by Police for warrant to intercept private communications in relation to prescribed cannabis offences
-
-(1) An application may be made in accordance with this section to a Judge of the High Court for a warrant for any Police employee to intercept a private communication by means of an interception device in any case where there are reasonable grounds for believing that—
-
-- (a) any member of an organised criminal enterprise is planning, participating in, or committing, or has planned, participated in, or committed, a prescribed cannabis offence; and
-- (b) the prescribed cannabis offence involves dealing in cannabis on a substantial scale; and
-- (c) it is unlikely that the Police investigation of the case could be brought to a successful conclusion without the grant of such a warrant.
-
-(2) Every application under subsection (1) must be made by a constable who is of or above the level of position of inspector, in writing, and on oath, and must set out the following particulars:
-
-- (a) the facts relied upon to show that there are reasonable grounds for believing that—
-  - (i) there is an organised criminal enterprise; and
-  - (ii) any member of that enterprise is planning, participating in, or committing, or has planned, participated in, or committed, a prescribed cannabis offence; and
-  - (iii) the prescribed cannabis offence involves dealing in cannabis on a substantial scale; and
-- (b) a description of the manner in which it is proposed to intercept private communications; and
-- (c) the name and address, if known, of the suspect whose private communications there are reasonable grounds for believing will assist the Police investigation of the case or, if the name and address of the suspect are not known, a general description of the premises, place, thing, or type of facility in respect of which it is proposed to intercept private communications, being premises or a place, thing, or type of facility believed to be used for any purpose by any member of the organised criminal enterprise; and
-- (d) the period for which a warrant is requested; and
-- (e) whichever of the following is applicable:
-  - (i) the other investigative procedures and techniques that have been tried but have failed to facilitate the successful conclusion of the Police investigation of the case, and the reasons why they have failed in that respect; or
-  - (ii) the reasons why it appears that other investigative procedures and techniques are unlikely to facilitate the successful conclusion of the Police investigation of the case, or are likely to be too dangerous to adopt in the particular case; or
-  - (iii) the reasons why it is considered that the case is so urgent that it would be impractical to carry out the Police investigation using only investigative procedures and techniques other than the interception of private communications.
-
-<details><summary>Amendment history</summary>
-
-- Section 15A: inserted, on 1 February 1998, by [section 6](../1997/96-misuse-of-drugs-amendment-act-no-2-1997.md#DLM418053) of the Misuse of Drugs Amendment Act (No 2) 1997 (1997 No 96).
-- Section 15A(1): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
-- Section 15A(1): amended, on 1 October 2003, by [section 35](../2003/39-crimes-amendment-act-2003.md#DLM200438) of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 15A(2): amended, on 1 October 2008, pursuant to [section 116(b)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 15A(2)(c): substituted, on 1 October 2003, by [section 35](../2003/39-crimes-amendment-act-2003.md#DLM200438) of the Crimes Amendment Act 2003 (2003 No 39).
-
-</details>
-
-<a id="DLM2013193"></a>
-
-#### 15B Matters on which Judge must be satisfied in respect of applications relating to prescribed cannabis offences
-
-(1) On an application made in accordance with [section 15A](#DLM2013188), the Judge may grant an interception warrant if the Judge is satisfied that it would be in the best interests of the administration of justice to do so, and that—
-
-- (a) there are reasonable grounds for believing that—
-  - (i) there is an organised criminal enterprise; and
-  - (ii) any member of that enterprise is planning, participating in, or committing, or has planned, participated in, or committed, a prescribed cannabis offence; and
-  - (iii) the prescribed cannabis offence involves dealing in cannabis on a substantial scale; and
-- (b) there are reasonable grounds for believing that evidence relevant to the investigation of the case will be obtained through the use of an interception device to intercept private communications; and
-- (c) whichever of the following is applicable:
-  - (i) other investigative procedures and techniques have been tried but have failed to facilitate the successful conclusion of the Police investigation of the case; or
-  - (ii) other investigative procedures and techniques are unlikely to facilitate the successful conclusion of the Police investigation of the case or are likely to be too dangerous to adopt in the particular case; or
-  - (iii) the case is so urgent that it would be impractical to carry out the Police investigation using only investigative procedures and techniques other than the interception of private communications; and
-- (d) the private communications to be intercepted are not likely to be privileged in proceedings in a court of law by virtue of any of the provisions of Part 3 of the Evidence Amendment Act (No 2) 1980 or of any rule of law that confers privilege on communications of a professional character between a barrister or solicitor and a client.
-
-(2) Without limiting subsection (1), in determining whether or not to issue an interception warrant under this section, the Judge must consider the extent to which the privacy of any person or persons would be likely to be interfered with by the interception, under the warrant, of private communications.
-
-<details><summary>Amendment history</summary>
-
-- Section 15B: inserted, on 1 February 1998, by [section 6](../1997/96-misuse-of-drugs-amendment-act-no-2-1997.md#DLM418053) of the Misuse of Drugs Amendment Act (No 2) 1997 (1997 No 96).
-- Section 15B(1)(b): amended, on 1 October 2003, by [section 35](../2003/39-crimes-amendment-act-2003.md#DLM200438) of the Crimes Amendment Act 2003 (2003 No 39).
-
-</details>
-
-### General provisions relating to interception of private communications
-
-<details><summary>Amendment history</summary>
-
-- Heading: inserted, on 1 February 1998, by [section 7](../1997/96-misuse-of-drugs-amendment-act-no-2-1997.md#DLM418057) of the Misuse of Drugs Amendment Act (No 2) 1997 (1997 No 96).
-
-</details>
-
-<a id="DLM2014404"></a>
-
-#### 16 Contents and term of warrant
-
-(1) Every interception warrant shall be issued in the prescribed form, and shall—
-
-- (a) state the offence in respect of which the warrant is granted; and
-- (b) state,—
-  - (i) in the case of a warrant granted under section 15, the name and address of the suspect, if known, whose private communications may be intercepted or, if the suspect’s name and address are not known, the premises, place, thing, or type of facility in respect of which private communications may be intercepted, being premises or a place, thing, or type of facility believed to be used for any purpose by any person involved in the drug dealing offence; or
-  - (ii) in the case of a warrant granted under section 15B, the name and address of the suspect, if known, whose private communications may be intercepted or, if the suspect’s name and address are not known, the premises, place, thing, or type of facility in respect of which private communications may be intercepted, being premises or a place, thing, or type of facility believed to be used for any purpose by any member of the organised criminal enterprise; and
-- (c) specify the constable who is of or above the level of position of inspector who (with any other Police employee or officer of Customs for the time being assisting him) may intercept the private communications; and
-- (d) where the Judge considers it necessary, contain express authority to enter (with force, where necessary) any craft, carriage, vehicle, or premises for the purpose of placing, servicing, or retrieving an interception device; and
-- (e) contain such additional terms and conditions as the Judge considers advisable in the public interest.
-
-(2) Without limiting subsection (1), where it is proposed to place an interception device in the residential or business premises of a person who is a barrister or solicitor, or a clergyman, or a medical practitioner, the Judge shall prescribe such conditions (if any) as he considers desirable to avoid so far as practicable the interception of communications of a professional character to which the barrister or solicitor or clergyman or medical practitioner is a party.
-
-(3) Every interception warrant shall be valid for such period, not exceeding 30 days, as the Judge shall specify in the warrant.
-
-<details><summary>Amendment history</summary>
-
-- Section 16(1): amended, on 1 February 1998, by [section 8(1)](../1997/96-misuse-of-drugs-amendment-act-no-2-1997.md#DLM418058) of the Misuse of Drugs Amendment Act (No 2) 1997 (1997 No 96).
-- Section 16(1)(b): substituted, on 1 October 2003, by [section 35](../2003/39-crimes-amendment-act-2003.md#DLM200438) of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 16(1)(c): amended, on 1 October 2008, pursuant to [section 116(b)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 16(1)(c): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
-- Section 16(1)(c): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 16(1)(d): amended, on 1 October 2003, by [section 35](../2003/39-crimes-amendment-act-2003.md#DLM200438) of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 16(1)(d): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 16(2): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 16(2): amended, on 1 October 2003, by [section 35](../2003/39-crimes-amendment-act-2003.md#DLM200438) of the Crimes Amendment Act 2003 (2003 No 39).
-
-</details>
-
-<a id="DLM2014412"></a>
-
-#### 17 Effect of warrant
-
-Every interception warrant shall have effect, according to its terms, to authorise the interception of private communications by means of an interception device.
-
-<details><summary>Amendment history</summary>
-
-- Section 17: amended, on 1 October 2003, by [section 35](../2003/39-crimes-amendment-act-2003.md#DLM200438) of the Crimes Amendment Act 2003 (2003 No 39).
-
-</details>
-
-<a id="DLM2014414"></a>
-
-#### 18 Renewal of warrants
-
-(1) Any Judge of the High Court may from time to time grant a renewal of an interception warrant upon application made to him at any time before the warrant (or any current renewal thereof) has expired.
-
-(2) Every application for the renewal of an interception warrant shall be made in the manner provided by section 14 or, as the case requires, section 15A, and shall give—
-
-- (a) the reason and period for which the renewal is required; and
-- (b) full particulars, together with times and dates, of any interceptions made or attempted under the warrant, and an indication of the nature of the information that has been obtained by every such interception.
-
-(3) Every such application shall be supported by such other information as the Judge may require.
-
-(4) A renewal of an interception warrant may be granted under this section if the Judge is satisfied that the circumstances described in section 15 or, as the case requires, section 15B still obtain.
-
-(5) Every renewal of an interception warrant shall be valid for such period, not exceeding 30 days, as the Judge shall specify in the renewal.
-
-(6) A renewal of an interception warrant may be granted upon an application made within the time prescribed by subsection (1) notwithstanding that the warrant (or any renewal thereof) has expired before the application is determined.
-
-(7) Nothing in this section shall prevent a Judge from granting a second or subsequent renewal of an interception warrant upon an application duly made to him.
-
-<details><summary>Amendment history</summary>
-
-- Section 18(1): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 18(2): amended, on 1 February 1998, by [section 9(a)](../1997/96-misuse-of-drugs-amendment-act-no-2-1997.md#DLM418059) of the Misuse of Drugs Amendment Act (No 2) 1997 (1997 No 96).
-- Section 18(4): amended, on 1 February 1998, by [section 9(b)](../1997/96-misuse-of-drugs-amendment-act-no-2-1997.md#DLM418059) of the Misuse of Drugs Amendment Act (No 2) 1997 (1997 No 96).
-
-</details>
-
-<a id="DLM2014418"></a>
-
-#### 19 Emergency permits
-
-(1) In any case where a Judge is satisfied that circumstances exist that would justify the grant of an interception warrant under section 15 or, as the case requires, section 15B, but the urgency of the situation requires that the interception should begin before a warrant could with all practicable diligence be obtained, the Judge may, orally or in writing, grant an emergency permit for the interception of private communications in respect of particular premises or a particular place or a particular thing or a particular type of facility and in a particular manner.
-
-(2) *\[Repealed\]*
-
-(3) Any application for an emergency permit may be made orally, but otherwise every such application shall comply with the requirements of section 14 or, as the case requires, section 15A.
-
-(4) Where the Judge grants the application for an emergency permit, he shall forthwith make a note in writing of the particulars of the application. The note shall be filed in the High Court Registry nearest to where the application is made, and shall, for the purposes of section 20(1), be deemed to be a document relating to the application for the permit. The Judge shall also make a note of the terms of the permit.
-
-(5) The provisions of section 16, so far as they are applicable and with the necessary modifications, shall apply to emergency permits in the same manner as they apply to interception warrants.
-
-(6) Every emergency permit shall remain valid for 48 hours from the time when it is given, and shall then expire.
-
-(7) On filing the report required by section 28, the constable who applied for the emergency permit (or, if he is not the constable filing the report, then that constable) may apply to the Judge who granted the permit (or, if he is not the Judge receiving the report, then that Judge) for a certificate confirming the permit pursuant to subsection (9).
-
-(8) Where the Police, within the period of 48 hours during which the emergency permit is valid, apply for an interception warrant in place of the permit, the constable applying for the warrant may also apply for a certificate confirming the permit pursuant to subsection (9).
-
-(9) The Judge to whom an application is made pursuant to subsection (7) or subsection (8) shall issue a certificate confirming the permit if he is satisfied, having regard to the requirements of section 15 or, as the case requires, section 15B, that if the original application for the emergency permit had been an application for an interception warrant, he would have granted a warrant.
-
-(10) For the purposes of section 25, an interception of a private communication pursuant to an emergency permit shall be deemed to have been made unlawfully unless the Judge to whom an application is made in accordance with subsection (7) or subsection (8) issues a certificate confirming the permit pursuant to subsection (9).
-
-<details><summary>Amendment history</summary>
-
-- Section 19(1): amended, on 1 October 2003, by [section 35](../2003/39-crimes-amendment-act-2003.md#DLM200438) of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 19(1): amended, on 1 February 1998, by [section 10(a)](../1997/96-misuse-of-drugs-amendment-act-no-2-1997.md#DLM418060) of the Misuse of Drugs Amendment Act (No 2) 1997 (1997 No 96).
-- Section 19(2): repealed, on 1 February 1998, by [section 10(b)](../1997/96-misuse-of-drugs-amendment-act-no-2-1997.md#DLM418060) of the Misuse of Drugs Amendment Act (No 2) 1997 (1997 No 96).
-- Section 19(3): amended, on 1 February 1998, by [section 10(c)](../1997/96-misuse-of-drugs-amendment-act-no-2-1997.md#DLM418060) of the Misuse of Drugs Amendment Act (No 2) 1997 (1997 No 96).
-- Section 19(4): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 19(7): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 19(8): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 19(9): amended, on 1 February 1998, by [section 10(d)](../1997/96-misuse-of-drugs-amendment-act-no-2-1997.md#DLM418060) of the Misuse of Drugs Amendment Act (No 2) 1997 (1997 No 96).
-
-</details>
-
-<a id="DLM2014425"></a>
-
-#### 20 Security of applications
-
-(1) As soon as an application for an interception warrant or for a renewal of an interception warrant or for an emergency permit or for a certificate confirming an emergency permit has been determined by the Judge, the Registrar shall place all documents relating to the application (except the warrant or renewal or permit or certificate itself) in a packet, seal the packet, and thereafter keep it in safe custody, subject to the succeeding provisions of this section.
-
-(2) Notwithstanding any enactment or rule of law or rules of court entitling any party to any proceedings to demand the production of any documents, no such party shall be entitled to demand the production of any documents held in safe custody pursuant to subsection (1), except in accordance with the succeeding provisions of this section.
-
-(3) Every such party who requires the production of any document held in safe custody pursuant to subsection (1) shall, except in a case to which subsection (9) or subsection (10) applies, apply in writing to the Registrar, who shall forthwith notify the senior constable in the district.
-
-(4) If, within 3 days after notice is given to the senior constable in the district under subsection (3), that constable gives written notice to the Registrar that he intends to oppose the production of the documents, the Registrar shall refer the matter to a Judge.
-
-(5) Where the senior constable in the district does not give written notice to the Registrar as aforesaid, the Registrar shall produce the documents to the party applying for production.
-
-(6) Where a matter is referred to a Judge pursuant to subsection (4), both the person requesting production of the documents and the constable opposing production shall be given an opportunity to be heard.
-
-(7) If the Judge is satisfied that information in any document the production of which is in dispute identifies or is likely to lead to the identification of a person who gave information to the Police, or of any Police employee whose identity was concealed for the purpose of any relevant investigation and has not been subsequently revealed, he may, if he believes it in the public interest to do so, order that the whole or any specified part of the document be not produced.
-
-(8) Subject to the provisions of subsection (7), the Judge shall order the production of the documents to the party requesting it.
-
-(9) Where a request for the production of any document kept in safe custody pursuant to subsection (1) is made in the course of any proceedings presided over by a Judge and the request is opposed, the Judge shall adjudicate upon the matter as if it had been referred to him pursuant to subsection (4).
-
-(10) Where such a request is made in the course of any other proceedings, the presiding judicial officer shall forthwith refer the matter to a Judge for adjudication as aforesaid.
-
-(11) Notwithstanding anything in this section, every Judge or District Court Judge who is presiding over any proceedings in which the issue of an interception warrant or emergency permit is in issue shall be entitled to inspect any relevant document held under subsection (1).
-
-<details><summary>Amendment history</summary>
-
-- Section 20(3): amended, on 1 October 2008, pursuant to [section 116(a)(iv)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 20(4): amended, on 1 October 2008, pursuant to [section 116(a)(iv)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 20(5): amended, on 1 October 2008, pursuant to [section 116(a)(iv)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 20(6): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 20(7): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
-- Section 20(11): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-
-</details>
-
-<a id="DLM2014428"></a>
-
-#### 21 Destruction of irrelevant records made by use of interception device
-
-(1) Every person who intercepts a private communication in pursuance of an interception warrant or any emergency permit must, as soon as practicable after it has been made, destroy any record, whether written or otherwise, of the information obtained by that interception if none of the information directly or indirectly relates to—
-
-- (a) the commission of a drug dealing offence or a prescribed cannabis offence; or
-- (b) the commission of a specified offence or a serious violent offence (as those terms are defined in section 312A of the Crimes Act 1961), or a conspiracy to commit such an offence.
-
-(2) Every person who fails to comply with subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $500.
-
-<details><summary>Amendment history</summary>
-
-- Section 21 heading: amended, on 1 October 2003, by [section 35](../2003/39-crimes-amendment-act-2003.md#DLM200438) of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 21(1): substituted, on 1 February 1998, by [section 11](../1997/96-misuse-of-drugs-amendment-act-no-2-1997.md#DLM418061) of the Misuse of Drugs Amendment Act (No 2) 1997 (1997 No 96).
-
-</details>
-
-<a id="DLM2014431"></a>
-
-#### 22 Destruction of relevant records made by use of interception device
-
-(1) The Commissioner of Police must ensure that every record, whether written or otherwise, of the information obtained by the Police from the interception of a private communication in pursuance of an interception warrant or an emergency permit, being information that relates wholly or partly and directly or indirectly to—
-
-- (a) the commission of a drug dealing offence or a prescribed cannabis offence; or
-- (b) the commission of a specified offence or a serious violent offence (as those terms are defined in section 312A of the Crimes Act 1961), or a conspiracy to commit such an offence,—
-
-is destroyed as soon as it appears that no proceedings, or no further proceedings, will be taken in which the information would be likely to be required to be produced in evidence.
-
-(2) Nothing in subsection (1) shall apply to—
-
-- (a) any record of any information adduced in proceedings in any court, or (in any case where the defendant pleads guilty) of any record of any information that, in the opinion of the Judge to whom the report referred to in subsection (3) is made, would have been adduced had the matter come to trial:
-- (b) any record of any information contained in any transcript or written statement given to any person in accordance with section 24(a).
-
-(3) Every report made to a Judge in accordance with section 28 shall state whether or not subsection (1) has yet been complied with, and, if it has not, the Judge shall give such directions relating to the eventual destruction of the record as he thinks necessary to ensure compliance with that subsection, including a requirement that he be advised when the record has been destroyed.
-
-<details><summary>Amendment history</summary>
-
-- Section 22 heading: amended, on 1 October 2003, by [section 35](../2003/39-crimes-amendment-act-2003.md#DLM200438) of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 22(1): substituted, on 1 February 1998, by [section 12](../1997/96-misuse-of-drugs-amendment-act-no-2-1997.md#DLM418062) of the Misuse of Drugs Amendment Act (No 2) 1997 (1997 No 96).
-
-</details>
-
-<a id="DLM2014434"></a>
-
-#### 23 Prohibition on disclosure of private communications lawfully intercepted
-
-(1) No person who—
-
-- (a) intercepts or assists in the interception of a private communication in pursuance of an interception warrant or emergency permit; or
-- (b) acquires knowledge of a private communication as a direct or indirect result of that interception—
-
-shall knowingly disclose the substance, meaning, or purport of that communication, or any part of that communication, otherwise than in the performance of his duty.
-
-(2) Every person who acts in contravention of subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $500.
-
-<a id="DLM2014435"></a>
-
-#### 24 Notice to be given of intention to produce evidence of private communication
-
-Particulars of a private communication intercepted pursuant to an interception warrant or an emergency permit shall not be received in evidence by any court against any person unless the party intending to adduce it has given to that person reasonable notice of his intention to do so, together with—
-
-- (a) a transcript of the private communication where he intends to adduce it in the form of a recording, or a written statement setting forth the full particulars of the private communication where he intends to adduce oral evidence of it; and
-- (b) a statement of the time, place (if known), and date of the private communication, and of the names and addresses of the parties to the communication, if they are known.
-
-<details><summary>Amendment history</summary>
-
-- Section 24(b): amended, on 1 October 2003, by [section 35](../2003/39-crimes-amendment-act-2003.md#DLM200438) of the Crimes Amendment Act 2003 (2003 No 39).
-
-</details>
-
-<a id="DLM2014437"></a>
-
-#### 25 Inadmissibility of evidence of private communications unlawfully intercepted
-
-(1) Subject to subsections (2) to (4), where a private communication intercepted by means of an interception device otherwise than in pursuance of an interception warrant or emergency permit issued under this Act or of any authority conferred by or under any other enactment has come to the knowledge of a person as a direct or indirect result of that interception or its disclosure, no evidence so acquired of that communication, or of its substance, meaning, or purport, and no other evidence obtained as a direct or indirect result of the interception or disclosure of that communication, shall be given against any person, except in proceedings relating to the unlawful interception of a private communication by means of an interception device or the unlawful disclosure of a private communication unlawfully intercepted in that manner.
-
-(2) Even though certain evidence is inadmissible in criminal proceedings by virtue of subsection (1), a court may admit that evidence if the following conditions are satisfied:
-
-- (a) the proceedings are for—
-  - (i) a drug dealing offence; or
-  - (ii) a prescribed cannabis offence; and
-- (b) the evidence is relevant; and
-- (c) the evidence is inadmissible by virtue of subsection (1) merely because of a defect in form, or an irregularity in procedure, in—
-  - (i) the application for or the granting of the interception warrant or emergency permit; or
-  - (ii) the manner in which the evidence was obtained; and
-- (d) the defect in form or irregularity in procedure—
-  - (i) was not substantive; and
-  - (ii) was not the result of bad faith.
-
-(3) Subsection (1) shall not render inadmissible against any party to a private communication evidence of that communication that has, in the manner referred to in that subsection, come to the knowledge of the person called to give evidence, if all the parties to the communication consent to that person giving the evidence.
-
-(4) Subsection (1) shall not render inadmissible evidence of a private communication by any person who intercepted that communication by means of an interception device with the prior consent of any party to the communication.
-
-<details><summary>Amendment history</summary>
-
-- Section 25(1): amended, on 1 October 2003, by [section 35](../2003/39-crimes-amendment-act-2003.md#DLM200438) of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 25(1): amended, on 1 August 1987, by section 2(1) of the Misuse of Drugs Amendment Act 1987 (1987 No 170).
-- Section 25(1): amended, on 20 June 1979, by section 2(a) of the Misuse of Drugs Amendment Act 1979 (1979 No 2).
-- Section 25(1): amended, on 20 June 1979, by section 2(b) of the Misuse of Drugs Amendment Act 1979 (1979 No 2).
-- Section 25(2): substituted, on 1 February 1998, by [section 13](../1997/96-misuse-of-drugs-amendment-act-no-2-1997.md#DLM418063) of the Misuse of Drugs Amendment Act (No 2) 1997 (1997 No 96).
-- Section 25(4): added, on 1 August 1987, by section 2(2) of the Misuse of Drugs Amendment Act 1987 (1987 No 170).
-- Section 25(4): amended, on 1 October 2003, by [section 35](../2003/39-crimes-amendment-act-2003.md#DLM200438) of the Crimes Amendment Act 2003 (2003 No 39).
-
-</details>
-
-<a id="DLM2014444"></a>
-
-#### 26 Restriction on admissibility of evidence of private communications lawfully intercepted
-
-(1) Even if the communication was intercepted under an interception warrant or an emergency permit, evidence of a private communication intercepted by means of an interception device, or of its substance, meaning, or purport, may not be given in any court unless the evidence relates to—
-
-- (a) a specified offence; or
-- (b) a conspiracy to commit a specified offence; or
-- (c) a terrorist offence; or
-- (d) a conspiracy to commit a terrorist offence; or
-- (e) a serious violent offence; or
-- (f) a conspiracy to commit a serious violent offence; or
-- (g) a drug dealing offence; or
-- (h) a prescribed cannabis offence; or
-- (i) offences of 2 or more of those kinds.
-
-(2) In subsection (1), **serious violent offence**, **specified offence**, and **terrorist offence** have the meanings given to those terms by section 312A of the Crimes Act 1961.
-
-<details><summary>Amendment history</summary>
-
-- Section 26: substituted, on 31 October 2003, by [section 4](../2003/107-misuse-of-drugs-amendment-act-no-2-2003.md#DLM219988) of the Misuse of Drugs Amendment Act (No 2) 2003 (2003 No 107).
-
-</details>
-
-<a id="DLM2014453"></a>
-
-#### 27 Privileged evidence
-
-Where evidence obtained by the interception of a private communication would, but for the interception, have been privileged by virtue of—
-
-- (a) any of the provisions of Part 3 of the Evidence Amendment Act (No 2) 1980; or
-- (b) any rule of law that confers privilege on communications of a professional character between a barrister or solicitor and his client,—
-
-such evidence shall remain privileged and shall not be given in any court, except with the consent of the person entitled to waive that privilege.
-
-<details><summary>Amendment history</summary>
-
-- Section 27(a): substituted, on 1 February 1998, by [section 15](../1997/96-misuse-of-drugs-amendment-act-no-2-1997.md#DLM418065) of the Misuse of Drugs Amendment Act (No 2) 1997 (1997 No 96).
-
-</details>
-
-<a id="DLM2014455"></a>
-
-#### 28 Report to be made to Judge on use of warrant or permit
-
-(1) As soon as practicable after an interception warrant or an emergency permit has expired, the constable who applied for it, or (if he is unable to act) another constable who is of or above the level of position of inspector, shall make a written report to the Judge who granted the warrant or permit, or (if he is unable to act) to another Judge, on the manner in which the power conferred by the warrant or permit has been exercised and the results obtained by the exercise of that power.
-
-(2) Notwithstanding anything in section 20, the Judge who receives a report under subsection (1) shall be entitled to inspect any relevant document held under subsection (1) of that section.
-
-(3) Without limiting the generality of subsection (1), every report made for the purposes of that subsection shall contain the following information:
-
-- (a) where the interception device was placed:
-- (b) the number of interceptions made by means of the interception device:
-- (c) whether any relevant evidence was obtained by means of the interception device:
-- (d) whether any relevant evidence has been, or is intended to be, used in any criminal proceedings:
-- (e) whether any records of a private communication intercepted pursuant to the warrant or permit have been destroyed in accordance with section 21 or section 22, and, if not, why they have not been destroyed:
-- (f) whether the interception device has been retrieved, and, if not, why it has not been retrieved.
-
-(4) On receiving a report under this section, the Judge may require such further information relating to the matter as he thinks fit, and (in addition to any directions he gives for the purposes of section 22(3)) he may give such directions as he thinks desirable, whether relating to the retrieval of the interception device, or otherwise.
-
-<details><summary>Amendment history</summary>
-
-- Section 28(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 28(1): amended, on 1 October 2008, pursuant to [section 116(b)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 28(3)(a): amended, on 1 October 2003, by [section 35](../2003/39-crimes-amendment-act-2003.md#DLM200438) of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 28(3)(b): amended, on 1 October 2003, by [section 35](../2003/39-crimes-amendment-act-2003.md#DLM200438) of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 28(3)(c): amended, on 1 October 2003, by [section 35](../2003/39-crimes-amendment-act-2003.md#DLM200438) of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 28(3)(f): amended, on 1 October 2003, by [section 35](../2003/39-crimes-amendment-act-2003.md#DLM200438) of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 28(4): amended, on 1 October 2003, by [section 35](../2003/39-crimes-amendment-act-2003.md#DLM200438) of the Crimes Amendment Act 2003 (2003 No 39).
-
-</details>
-
-<a id="DLM2014457"></a>
-
-#### 29 Commissioner of Police to give information to Parliament
-
-The Commissioner of Police must include in every annual report prepared by the Commissioner for the purposes of section 101 of the Policing Act 2008 the following information in respect of the period under review:
-
-- (a) the number of applications for warrants made under section 14; and
-- (b) the number of applications for warrants made under section 15A; and
-- (c) the number of applications for renewals of warrants made under section 18; and
-- (d) the number of applications for emergency permits made under section 19; and
-- (e) the number of applications referred to in each of paragraphs (a) to (d) that were granted, and the number that were refused; and
-- (f) in relation to each of the types of warrant referred to in paragraphs (a) and (b) that were issued,—
-  - (i) the number of warrants that authorised the use of an interception device to intercept the private communications of a named individual:
-  - (ii) the number of warrants that authorised the use of an interception device to intercept private communications at specified premises or a specified place:
-  - (iii) the number of warrants that authorised entry onto private premises; and
-- (g) the number of occasions on which telephonic communications were intercepted under an emergency permit granted under section 19; and
-- (h) the average duration of warrants (including renewals); and
-- (i) the number of prosecutions that have been instituted in which evidence obtained directly or indirectly from an interception carried out pursuant to a warrant or permit has been adduced, and the result of those prosecutions; and
-- (j) the number of prosecutions that have been instituted against constables (including former constables where the prosecution relates to behaviour occurring while they were constables) for offences against section 23 (prohibition on disclosure of private communications lawfully intercepted).
-
-<details><summary>Amendment history</summary>
-
-- Section 29: substituted, on 1 February 1998, by [section 16](../1997/96-misuse-of-drugs-amendment-act-no-2-1997.md#DLM418066) of the Misuse of Drugs Amendment Act (No 2) 1997 (1997 No 96).
-- Section 29: amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
-- Section 29(f)(i): amended, on 1 October 2003, by [section 35](../2003/39-crimes-amendment-act-2003.md#DLM200438) of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 29(f)(ii): amended, on 1 October 2003, by [section 35](../2003/39-crimes-amendment-act-2003.md#DLM200438) of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 29(j): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-
-</details>
-
 ### Imposition of fines
-
-<a id="DLM2018804"></a>
 
 #### 38 Fine may reflect illicit gains
 
 In any case where any person is convicted of a drug dealing offence and the court by which he is convicted is satisfied on the balance of probabilities that any money or assets owned by the offender at the date of his trial has or have been acquired by him directly or indirectly from the offence, the court may, having regard to the amount of such money or the value of such assets, impose a fine greater than it would otherwise have imposed on the offender for the offence.
-
-<a id="DLM2018805"></a>
 
 #### 39 Court may impose greater fine having regard to previous dealings
 
@@ -4342,8 +3814,6 @@ the court may, having regard to the amount of such money or the value of such as
 (2) Where the prosecutor intends to seek leave to adduce evidence of the matters referred to in subsection (1), he shall give written notice of his intention and of the particulars of the evidence to be adduced to the court and to the defendant as soon as practicable after the conviction is entered, and in any event not later than 5 days before the date set for sentencing.
 
 (3) Notwithstanding anything in subsection (2), where the court is satisfied that the information on which such an application for the exercise of the court’s powers could be based has come into the prosecutor’s hands too late for him to give 5 days’ notice as required by that subsection, the court may allow the prosecutor to give such shorter notice as may be necessary in the circumstances, but shall, if requested to do so by the defendant, postpone sentencing to a date not earlier than 5 days after the prosecutor gives such notice.
-
-<a id="DLM2018806"></a>
 
 #### 40 Court’s power not to be exercised in certain cases
 
@@ -4360,15 +3830,11 @@ the court may, having regard to the amount of such money or the value of such as
 
 </details>
 
-<a id="DLM2018808"></a>
-
 #### 41 Inability of offender to explain source of money or assets may be evidence
 
 (1) Where, in any case to which section 38 applies, the offender fails to explain to the court’s satisfaction the source of any money or assets owned by him, the court may accept that as evidence that the money or assets was or were derived by the offender from the offence.
 
 (2) Where, on any application for the exercise of the court’s power under section 39, the court is satisfied in accordance with subsection (1)(a) of that section that the offender has committed any previous drug dealing offence, and the offender fails to explain to the court’s satisfaction the source of any money or assets owned by him, the court may accept that as evidence that the money or assets was or were derived by the offender from that previous drug dealing offence.
-
-<a id="DLM2018809"></a>
 
 #### 42 Court may treat alienated property as offender’s
 
@@ -4376,68 +3842,23 @@ Where, in any case to which section 38 or section 39 applies, it appears to the 
 
 ### Enforcement of fines
 
-<a id="DLM2018823"></a>
+#### 43 Enforcement of fines
 
-#### 43 Enforcement of fines imposed in High Court
+(1) If the court sentences an offender on conviction for a drug dealing offence to pay a fine to which section 38 or 39 applies, section 19 of the Crimes Act 1961 or Part 3 of the Summary Proceedings Act 1957 applies (whichever is applicable) to the enforcement of the fine, subject to any necessary modifications.
 
-(1) Where the court sentences an offender on conviction on indictment of a drug dealing offence to pay a fine and that fine is not paid within 14 days thereafter, or within such further time as may be allowed or fixed for the payment thereof, the following provisions shall apply:
+(2) The court or the Registrar may make any orders as are appropriate under any of the provisions specified in subsection (1) in respect of any money or assets that are treated as belonging to the offender under section 42 (which are deemed to be the offender's property for the purposes of this subsection).
 
-- (a) the Registrar shall inquire into the means of the offender, and shall—
-  - (i) where the offender is detained in a prison, issue a warrant to produce the offender; or
-  - (ii) issue a summons requiring the offender, unless he sooner pays the amount outstanding under the conviction, to appear at the time and place appointed in the summons; or
-  - (iii) if in the opinion of the Registrar a warrant is necessary to compel the attendance of the defendant, issue a warrant to arrest him and bring him before the court—
+(3) In subsection (2), **Registrar**—
 
-  to enable the offender to be orally examined as to his means:
-
-- (b) *\[Repealed\]*
-- (c) in addition to the powers conferred on the Registrar by this section, the Registrar may issue a warrant for the production of any prisoner (other than the offender) of a prison whom he believes may be able to furnish him with any relevant information:
-- (d) on completion of his inquiry, the Registrar shall make a report as to the offender’s means, so far as he has been able to ascertain them, to the Judge who imposed the fine or, if that Judge is unable to act, any other Judge:
-- (e) the Judge to whom a report is made under paragraph (d) shall consider the report, and may make such order as he thinks fit, including an order—
-  - (i) for the remission of either the whole or part of the fine; or
-  - (ii) for the issue of a writ of sale; or
-  - (iii) for the immediate imprisonment of the offender; or
-  - (iv) allowing time for payment or allowing payment by instalments:
-- (f) for the purposes of sections 19E and 19F of the Crimes Act 1961, any order made by a Judge under paragraph (e) shall be deemed to have been made under section 19D of that Act:
-- (g) any money or assets treated as the offender’s pursuant to section 42 shall be deemed to be property of the offender and amenable as such to any order of the Judge under paragraph (e).
-
-(2) In this section and section 46, **Registrar**—
-
-- (a) means any Registrar of the High Court or of the District Court; and
+- (a) means any Registrar of the High Court or a District Court; and
 - (b) includes any Deputy Registrar.
 
 <details><summary>Amendment history</summary>
 
-- Section 43 heading: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 43(1)(a)(i): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
-- Section 43(1)(a)(ii): amended, on 1 March 1996, by [section 2(a)](../1995/67-misuse-of-drugs-amendment-act-1995.md#DLM371224) of the Misuse of Drugs Amendment Act 1995 (1995 No 67).
-- Section 43(1)(b): repealed, on 1 March 1996, by [section 2(b)](../1995/67-misuse-of-drugs-amendment-act-1995.md#DLM371224) of the Misuse of Drugs Amendment Act 1995 (1995 No 67).
-- Section 43(1)(c): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
-- Section 43(1)(c): amended, on 1 March 1996, by [section 2(c)](../1995/67-misuse-of-drugs-amendment-act-1995.md#DLM371224) of the Misuse of Drugs Amendment Act 1995 (1995 No 67).
-- Section 43(2): added, on 10 April 2006, by [section 4](../2006/10-misuse-of-drugs-amendment-act-2006.md#DLM372213) of the Misuse of Drugs Amendment Act 2006 (2006 No 10).
+- Section 43: replaced, on 13 February 2012, by [section 4](../2011/41-misuse-of-drugs-amendment-act-1978-amendment-act-2011.md#DLM3557703) of the Misuse of Drugs Amendment Act 1978 Amendment Act 2011 (2011 No 41).
+- Section 43(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
-
-<a id="DLM2018832"></a>
-
-#### 44 Enforcement of fines imposed in District Court
-
-Where any District Court sentences an offender on conviction of a drug dealing offence to pay a fine the following provisions shall apply:
-
-- (a) Part 3 of the Summary Proceedings Act 1957 (with any necessary modifications):
-- (b) in addition to the powers conferred on the Registrar by Part 3 of the Summary Proceedings Act 1957, the Registrar may issue a warrant for the production of any prisoner (other than the offender) of a prison whom he believes may be able to furnish him with any relevant information:
-- (c) any money or assets treated as the offender’s pursuant to section 42 shall be deemed to be the property of the offender and amenable as such to any order of the court or the Registrar under any of the provisions of Part 3 of the Summary Proceedings Act 1957.
-
-<details><summary>Amendment history</summary>
-
-- Section 44 heading: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 44: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 44(a): substituted, on 1 March 1996, by [section 3(1)](../1995/67-misuse-of-drugs-amendment-act-1995.md#DLM371225) of the Misuse of Drugs Amendment Act 1995 (1995 No 67).
-- Section 44(b): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
-- Section 44(b): amended, on 1 March 1996, by [section 3(2)](../1995/67-misuse-of-drugs-amendment-act-1995.md#DLM371225) of the Misuse of Drugs Amendment Act 1995 (1995 No 67).
-
-</details>
-
-<a id="DLM2018838"></a>
 
 #### 45 Fine imposed in District Court may be enforced in High Court
 
@@ -4452,26 +3873,7 @@ Where any District Court sentences an offender on conviction of a drug dealing o
 
 </details>
 
-<a id="DLM2018840"></a>
-
-#### 46 Garnishee proceedings
-
-(1) For the purpose of enforcing the payment of any fine imposed by any court on conviction of an offender of a drug dealing offence, a sum that stands to the credit of the offender with any person (including a bank or savings bank) and that is on deposit with that person or is held by him in a current or other account (including a deposit account) shall be deemed to be a sum due or accruing to the Registrar enforcing the fine and shall be attachable accordingly, notwithstanding that any of the following conditions applicable to the deposit or account, that is to say—
-
-- (a) any condition that notice is required before any money is withdrawn:
-- (b) any condition that a demand for payment must be made:
-- (c) any condition that a personal application must be made before any money is withdrawn:
-- (d) any other condition (other than a condition that a deposit book, receipt for money deposited, or other like document must be produced before any money is withdrawn)—
-
-has not been satisfied.
-
-(2) In exercising his powers under section 43 or sections 19 to 19E of the Crimes Act 1961 or, as the case may require, under Part 3 of the Summary Proceedings Act 1957, the Registrar may require any person who has in his possession or knows the whereabouts of any deposit book, receipt for money deposited, or other like document relating to the deposit or account of the offender to deliver that book, receipt, or document to the court or to disclose its whereabouts to the court, as the case may require; and for that purpose the Registrar may summon any such person to appear before him at such time and place as he may specify, or issue a warrant for the arrest of that person so that he may be brought before the Registrar.
-
-(3) In this section the term **savings bank** includes the Post Office Savings Bank, a trustee savings bank established under the Trustee Savings Banks Act 1948, and a private savings bank established under the Private Savings Banks Act 1964.
-
 ### Administration of Part
-
-<a id="DLM2019308"></a>
 
 #### 48 Part to be administered by Ministry of Justice
 
@@ -4483,8 +3885,6 @@ This Part shall be administered by the Ministry of Justice.
 - Section 48: amended, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 
 </details>
-
-<a id="DLM2019313"></a>
 
 ## Schedule 2 Statement of rights
 
@@ -4500,8 +3900,6 @@ You have been detained under section 13A of the Misuse of Drugs Amendment Act 19
 
 ##### **Read this notice carefully. It tells you what rights you have while the detention continues.**
 
-<a id="DLM2019315"></a>
-
 ###### Medical examinations:
 
 You will be asked if you wish to undergo certain types of medical examination that may help to determine whether or not you have any Class A controlled drugs or Class B controlled drugs secreted within your body.
@@ -4516,21 +3914,15 @@ If you refuse your consent, you may change your mind later. Just tell one of the
 
 If you decide not to have an examination, that fact, and any reasons you give for it, may be put before the Judge in any further proceedings.
 
-<a id="DLM2019316"></a>
-
 ###### Detention warrant:
 
 As soon as possible after detaining you, the officer must apply to a District Court Judge for a warrant to authorise your continued detention.
 
 If the Judge grants the warrant, you may be detained for up to 7 days, or such shorter period as the Judge may order. However, a warrant may be renewed by a Judge for further periods of up to 7 days each, if the Judge is satisfied that there are still reasonable grounds for believing that you have any Class A controlled drugs or Class B controlled drugs secreted within your body. You may not be detained for longer than 21 days.
 
-<a id="DLM2019317"></a>
-
 ###### Searches:
 
 If a detention warrant is issued there are certain circumstances in which a constable or a Customs officer may undertake a rub-down search or strip search, or both.
-
-<a id="DLM2019319"></a>
 
 ###### Supervising lawyer and doctor:
 
@@ -4538,19 +3930,13 @@ If the Judge issues a detention warrant, he or she must appoint a lawyer and a d
 
 However, you are also entitled to arrange for your own lawyer or doctor to visit and advise you.
 
-<a id="DLM2019320"></a>
-
 ###### Right of appeal:
 
 You may appeal to the High Court against the issue or renewal of a detention warrant, or against any condition of detention imposed by the District Court Judge. If you wish to appeal, consult the court lawyer or your own lawyer.
 
-<a id="DLM2019321"></a>
-
 ###### Visiting rights:
 
 While you are detained, the court lawyer and the court doctor may visit you at any time. Your own lawyer, your own doctor, and any other person you may reasonably wish to see may call on you at any reasonable time.
-
-<a id="DLM2019322"></a>
 
 ###### End of detention:
 
@@ -4560,13 +3946,9 @@ You must also be released if a medical examination shows that you do not have an
 
 If you are arrested, your detention under section 13A of the Misuse of Drugs Amendment Act 1978 will cease, and you will then be detained under arrest. From then on, you will have all the rights of an arrested person.
 
-<a id="DLM2019323"></a>
-
 ###### Court access:
 
 You will not be entitled to appear in court while you are in detention. However, the court lawyer and your own lawyer will be entitled to address the court on appeal against a detention warrant or a condition of detention, or where an application is made for a renewal of the warrant.
-
-<a id="DLM2019324"></a>
 
 ###### Further advice:
 
@@ -4585,15 +3967,11 @@ This is only a brief summary of your rights. If there is anything you do not und
 
 see section 1(2)
 
-<a id="DLM2019330"></a>
-
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the [Misuse of Drugs Amendment Act 1992](../1992/49-misuse-of-drugs-amendment-act-1992.md#DLM266202), and shall be read together with and deemed part of the Misuse of Drugs Act 1975 (hereinafter referred to as “the principal Act”).
 
 (2) This Act shall come into force on 1 July 1992.
-
-<a id="DLM2019332"></a>
 
 #### 6 Transitional provisions
 
@@ -4637,8 +4015,6 @@ section 31 of the principal Act shall apply in all respects as if that substance
 
 see section 2
 
-<a id="DLM2019387"></a>
-
 #### 1 Title
 
 (1) This Act is the [Misuse of Drugs Amendment Act 2005](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356223).
@@ -4647,25 +4023,17 @@ see section 2
 
 (3) In this Act, the Misuse of Drugs Amendment Act 1978 is called “the amendment Act”.
 
-<a id="DLM2019388"></a>
-
 #### 2 Commencement
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
 
 ## Part 2 Amendments to Misuse of Drugs Amendment Act 1978
 
-<a id="DLM2019393"></a>
-
 #### 30 Transitional provision relating to person detained under amendment Act on commencement of this Act
 
 If a person is detained under section 13A of the amendment Act when this Act comes into force, the detained person may not be searched under section 13EA of the amendment Act during the course of that detention.
 
-<a id="DLM2019396"></a>
-
 ## Part 3 Restricted substances
-
-<a id="DLM2019397"></a>
 
 #### 31 Interpretation
 
@@ -4682,7 +4050,7 @@ In this Part, unless the context otherwise requires,—
 
 **enforcement officer** means an officer appointed under section 55
 
-**manufacturer** includes any company with which a manufacturer is associated within the meaning of subpart YB of the Income Tax Act 2007 (to the extent to which those rules apply for the whole of that Act excluding the 1973, 1988, and 1990 version provisions)
+**manufacturer** includes any company with which a manufacturer is associated within the meaning of subpart YB of the Income Tax Act 2007
 
 **restricted substance** means a substance specified or described in Schedule 4 that is not in a preparation, concentration, form, or use exempted from being a restricted substance by regulations made under this Part
 
@@ -4703,22 +4071,23 @@ In this Part, unless the context otherwise requires,—
   - (ii) controlled drug, controlled drug analogue, or precursor substance (as defined in section 2(1) of the principal Act):
   - (iii) dietary supplement (as defined in regulation 2(1) of the Dietary Supplements Regulations 1985 (SR 1985/208)):
   - (iv) food (as defined in section 2 of the Food Act 1981):
-  - (v) hazardous substance (as defined in section 2(1) of the Hazardous Substances and New Organisms Act 1996):
+  - (v) *\[Repealed\]*
   - (vi) herbal remedy (as defined in section 2(1) of the Medicines Act 1981), medicine (as defined in section 3 of that Act), or related product (as defined in section 94 of that Act):
   - (vii) liquor (as defined in section 2 of the Sale of Liquor Act 1989):
-  - (viii) tobacco product or herbal smoking product (as defined in section 2(1) of the Smoke-free Environments Act 1990)
+  - (viii) *\[Repealed\]*
 
 **supply** means distribute or give, but does not include sell.
 
 <details><summary>Amendment history</summary>
 
+- Section 31 **manufacturer**: amended, on 1 April 2010, by [section 861](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401902) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 31 **manufacturer**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 31 **substance** paragraph (b)(v): repealed, on 9 August 2011, by [section 15](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM3924308) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
+- Section 31 **substance** paragraph (b)(viii): repealed, on 9 August 2011, by [section 15](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM3924308) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 
 </details>
 
 ### Functions of Expert Advisory Committee on Drugs under this Part
-
-<a id="DLM2019820"></a>
 
 #### 32 Functions of Expert Advisory Committee on Drugs under this Part
 
@@ -4730,11 +4099,9 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
   - (ii) if in its view a substance should be a restricted substance, the kind of prescribed restrictions or requirements (if any) that it may be appropriate to attach to the substance; and
 - (c) to increase public awareness of the Committee’s work in relation to restricted substances, by (for instance) the timely release of papers, reports, and recommendations.
 
-1975 No 116 [s 5AA(2)](#DLM436213)
+1975 No 116 s 5AA(2)
 
 ### Scheduling restricted substances
-
-<a id="DLM2019822"></a>
 
 #### 33 Amendment to Schedule 4
 
@@ -4752,9 +4119,7 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 - (a) amend the name or description of any restricted substance named or described in Schedule 4, if the amendment is necessary for the purpose of making that name or description consistent with international scientific usage:
 - (b) update Schedule 4, if the update is necessary for the purpose of clarifying content or correcting drafting errors.
 
-1975 No 116 [s 4](#DLM436192)
-
-<a id="DLM2019823"></a>
+1975 No 116 s 4
 
 #### 34 Procedure for bringing Order in Council into force
 
@@ -4772,9 +4137,7 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 - (a) a motion to approve the Order in Council is defeated; or
 - (b) no motion to approve the Order in Council is agreed to within 1 year of its date of making.
 
-1975 No 116 [s 4A](#DLM436201)
-
-<a id="DLM2019824"></a>
+1975 No 116 s 4A
 
 #### 35 Matters to which Minister must have regard before recommending Order in Council under section 33(1)
 
@@ -4796,21 +4159,23 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 (3) For the purposes of subsection (2), section 4B(2) of the principal Act applies as if every reference to “drug” were a reference to a “substance” (as defined in this Part).
 
-1975 No 116 [s 4B](#DLM436206)
+1975 No 116 s 4B
 
 ### Sale and supply restrictions
-
-<a id="DLM2019826"></a>
 
 #### 36 Restriction on selling restricted substances to persons under 18 years
 
 (1) No person may sell a restricted substance to a person who is under the age of 18 years.
 
-(2) Every person who contravenes subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $2,000.
+(2) Every person who contravenes subsection (1) commits an offence and is liable on conviction to a fine not exceeding $2,000.
 
-1990 No 108 [s 30(1)](../1990/108-smoke-free-environments-act-1990.md#DLM224315)
+1990 No 108 s 30(1)
 
-<a id="DLM2019827"></a>
+<details><summary>Amendment history</summary>
+
+- Section 36(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 #### 37 Defence to charge of selling restricted substance to person under 18 years
 
@@ -4833,17 +4198,19 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 - (a) that the person to whom the restricted substance was sold was buying it for or on behalf of, or as agent for, a person of or over the age of 18 years; or
 - (b) that the person charged believed on reasonable grounds that the person to whom the restricted substance concerned was sold was buying it for or on behalf of, or as agent for, a person of or over the age of 18 years.
 
-1990 No 108 [s 30(2)–(3)](../1990/108-smoke-free-environments-act-1990.md#DLM224315)
-
-<a id="DLM2019828"></a>
+1990 No 108 s 30(2)–(3)
 
 #### 38 Restriction on persons under 18 years selling restricted substances
 
 (1) No person may sell a restricted substance unless that person is of or over the age of 18 years.
 
-(2) Every person who contravenes subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $2,000.
+(2) Every person who contravenes subsection (1) commits an offence and is liable on conviction to a fine not exceeding $2,000.
 
-<a id="DLM2019829"></a>
+<details><summary>Amendment history</summary>
+
+- Section 38(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 #### 39 Restriction on supplying restricted substances to persons under 18 years
 
@@ -4852,15 +4219,19 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 - (a) who is under the age of 18 years; or
 - (b) with the intention that it be supplied (directly or indirectly) to a person who is under the age of 18 years.
 
-(2) Every person who contravenes subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $2,000.
+(2) Every person who contravenes subsection (1) commits an offence and is liable on conviction to a fine not exceeding $2,000.
 
 (3) Nothing in subsections (1) or (2) applies to a person who is acting in pursuance of a duty, function, or power under this Part or any other enactment.
 
 (4) Subsection (1) applies irrespective of any liability that may attach to a person who has sold the restricted substance concerned to any other person.
 
-1990 No 108 [s 30AA(1), (5)](../1990/108-smoke-free-environments-act-1990.md#DLM224318)
+1990 No 108 s 30AA(1), (5)
 
-<a id="DLM2019830"></a>
+<details><summary>Amendment history</summary>
+
+- Section 39(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 #### 40 Defence to charge of supplying restricted substance to person under 18 years
 
@@ -4880,17 +4251,19 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 - (a) that the person being supplied was acquiring the restricted substance concerned for or on behalf of, or as agent for, a person of or over the age of 18 years; or
 - (b) that the person charged believed on reasonable grounds that the person being supplied was acquiring the restricted substance concerned for or on behalf of, or as agent for, a person of or over the age of 18 years.
 
-1990 No 108 [s 30AA(2)–(4)](../1990/108-smoke-free-environments-act-1990.md#DLM224318)
-
-<a id="DLM2019831"></a>
+1990 No 108 s 30AA(2)–(4)
 
 #### 41 Restriction on place of sale or supply of restricted substances
 
 (1) No person may sell or supply a restricted substance to which a prescribed restriction relating to place of sale or supply applies from a place or premises that do not comply with that restriction.
 
-(2) Every person who contravenes subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $2,000.
+(2) Every person who contravenes subsection (1) commits an offence and is liable on conviction to a fine not exceeding $2,000.
 
-<a id="DLM2019832"></a>
+<details><summary>Amendment history</summary>
+
+- Section 41(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 #### 42 Restriction on free of charge distribution and rewards of restricted substances
 
@@ -4913,16 +4286,20 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 - (a) with the authority of the Director-General of Health, the Commissioner of Police, or some other person authorised for the purpose by the Director-General or the Commissioner; and
 - (b) for the purpose of monitoring compliance with the provisions of this Part.
 
-(4) Every person who contravenes subsection (1) or (2) commits an offence and is liable on summary conviction,—
+(4) Every person who contravenes subsection (1) or (2) commits an offence and is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000; and
 - (b) in the case of a body corporate, to a fine not exceeding $10,000.
 
-1990 No 108 [s 28](../1990/108-smoke-free-environments-act-1990.md#DLM224305)
+1990 No 108 s 28
+
+<details><summary>Amendment history</summary>
+
+- Section 42(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Advertising restrictions and requirements
-
-<a id="DLM2019834"></a>
 
 #### 43 Restrictions and requirements relating to advertising restricted substances
 
@@ -4937,14 +4314,18 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 (3) Every person who advertises a restricted substance to which a prescribed requirement relating to advertising applies must advertise the restricted substance in a way that complies with that requirement.
 
-(4) Every person who contravenes subsection (1), (2), or (3) commits an offence and is liable on summary conviction,—
+(4) Every person who contravenes subsection (1), (2), or (3) commits an offence and is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000; and
 - (b) in the case of a body corporate, to a fine not exceeding $10,000.
 
-### Labelling restrictions and requirements
+<details><summary>Amendment history</summary>
 
-<a id="DLM2019836"></a>
+- Section 43(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
+### Labelling restrictions and requirements
 
 #### 44 Restrictions and requirements relating to labelling restricted substances
 
@@ -4952,16 +4333,20 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 (2) Every person who sells or supplies a restricted substance to which a prescribed requirement relating to labelling applies must sell or supply the restricted substance with a label that complies with that requirement.
 
-(3) Every person who contravenes subsection (1) or (2) commits an offence and is liable on summary conviction,—
+(3) Every person who contravenes subsection (1) or (2) commits an offence and is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000; and
 - (b) in the case of a body corporate, to a fine not exceeding $10,000.
 
-1990 No 108 [s 32(1)](../1990/108-smoke-free-environments-act-1990.md#DLM224335)
+1990 No 108 s 32(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 44(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Packaging restrictions and requirements
-
-<a id="DLM2019838"></a>
 
 #### 45 Restrictions and requirements relating to packaging restricted substances
 
@@ -4969,37 +4354,49 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 (2) Every person who sells or supplies a restricted substance to which a prescribed requirement relating to packaging applies must sell or supply the restricted substance in a package that complies with that requirement.
 
-(3) Every person who contravenes subsection (1) or (2) commits an offence and is liable on summary conviction,—
+(3) Every person who contravenes subsection (1) or (2) commits an offence and is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000; and
 - (b) in the case of a body corporate, to a fine not exceeding $10,000.
 
-### Health warning requirements
+<details><summary>Amendment history</summary>
 
-<a id="DLM2019840"></a>
+- Section 45(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
+### Health warning requirements
 
 #### 46 Requirement relating to health warning
 
 (1) Every person who sells or supplies a restricted substance to which a prescribed requirement relating to a health warning applies must sell or supply the restricted substance with the necessary health warning required to comply with that requirement.
 
-(2) Every person who contravenes subsection (1) commits an offence and is liable on summary conviction,—
+(2) Every person who contravenes subsection (1) commits an offence and is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000; and
 - (b) in the case of a body corporate, to a fine not exceeding $10,000.
 
-### Signage requirements
+<details><summary>Amendment history</summary>
 
-<a id="DLM2019842"></a>
+- Section 46(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
+### Signage requirements
 
 #### 47 Requirement to display signage
 
 (1) Every person who sells a restricted substance to which a prescribed requirement relating to signage applies must display the signage required to comply with that requirement.
 
-(2) Every person who contravenes subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $2,000.
+(2) Every person who contravenes subsection (1) commits an offence and is liable on conviction to a fine not exceeding $2,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 47(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Quantity, dosage, form, and serving restrictions and requirements
-
-<a id="DLM2019844"></a>
 
 #### 48 Restrictions and requirements relating to quantity, dosage, form, or serving of restricted substances
 
@@ -5007,14 +4404,18 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 (2) Every person who sells or supplies a restricted substance in relation to which a prescribed requirement relating to quantity, dosage, form, or serving applies must sell or supply the restricted substance in a quantity, dose, form, or serving that complies with that requirement.
 
-(3) Every person who contravenes subsection (1) or (2) commits an offence and is liable on summary conviction,—
+(3) Every person who contravenes subsection (1) or (2) commits an offence and is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000; and
 - (b) in the case of a body corporate, to a fine not exceeding $10,000.
 
-### Storage and display restrictions and requirements
+<details><summary>Amendment history</summary>
 
-<a id="DLM2019846"></a>
+- Section 48(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
+### Storage and display restrictions and requirements
 
 #### 49 Restrictions and requirements relating to storage and display of restricted substances
 
@@ -5022,38 +4423,50 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 (2) Every person who sells or supplies a restricted substance to which a prescribed requirement relating to storage or display applies must store or display the restricted substance in a way that complies with that requirement.
 
-(3) Every person who contravenes subsection (1) or (2) commits an offence and is liable on summary conviction,—
+(3) Every person who contravenes subsection (1) or (2) commits an offence and is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000; and
 - (b) in the case of a body corporate, to a fine not exceeding $10,000.
 
-### Manufacturing requirement
+<details><summary>Amendment history</summary>
 
-<a id="DLM2019848"></a>
+- Section 49(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
+### Manufacturing requirement
 
 #### 50 Requirement to manufacture restricted substances in accordance with code of practice
 
 (1) Every person who manufactures a restricted substance to which a code of manufacturing practice applies must manufacture the restricted substance in accordance with that code.
 
-(2) Every person who contravenes subsection (1) commits an offence and is liable on summary conviction,—
+(2) Every person who contravenes subsection (1) commits an offence and is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000; and
 - (b) in the case of a body corporate, to a fine not exceeding $10,000.
 
-<a id="DLM2019849"></a>
+<details><summary>Amendment history</summary>
+
+- Section 50(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 #### 51 Restriction on import of restricted substances
 
 (1) No person may import into New Zealand a restricted substance to which a code of manufacturing practice applies unless the restricted substance meets or exceeds the minimum standards established by the code.
 
-(2) Every person who contravenes subsection (1) commits an offence and is liable on summary conviction,—
+(2) Every person who contravenes subsection (1) commits an offence and is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000; and
 - (b) in the case of a body corporate, to a fine not exceeding $10,000.
 
-### Recall
+<details><summary>Amendment history</summary>
 
-<a id="DLM2019851"></a>
+- Section 51(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
+### Recall
 
 #### 52 Recall of restricted substances in certain circumstances
 
@@ -5070,16 +4483,20 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 - (a) on receipt of a recall order, advise the Minister of the details of the manner in which that person proposes to comply with the order; and
 - (b) when the recall order has been complied with, give written notice of that fact to the Minister.
 
-(4) Every person who fails to comply, in any respect, with any of the provisions of this section or any order issued under this section commits an offence and is liable on summary conviction,—
+(4) Every person who fails to comply, in any respect, with any of the provisions of this section or any order issued under this section commits an offence and is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $10,000.
 
-1981 No 45 [s 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md)
+1981 No 45 s 40
+
+<details><summary>Amendment history</summary>
+
+- Section 52(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Record-keeping requirement
-
-<a id="DLM2019854"></a>
 
 #### 53 Requirement to keep records relating to restricted substances
 
@@ -5088,16 +4505,20 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 - (a) keep, in some place of security at that person’s place of business, any records required to be kept by that person by any regulations made under this Part; and
 - (b) retain those records for the period of time prescribed in the regulations.
 
-(2) Every person who fails to comply with subsection (1) commits an offence and is liable on summary conviction,—
+(2) Every person who fails to comply with subsection (1) commits an offence and is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $10,000.
 
-1981 No 45 [s 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md)
+1981 No 45 s 41
+
+<details><summary>Amendment history</summary>
+
+- Section 53(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Certain persons prohibited from selling or manufacturing restricted substances
-
-<a id="DLM2019856"></a>
 
 #### 54 Certain persons prohibited from selling or manufacturing restricted substances
 
@@ -5128,13 +4549,17 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 (4) Every person who contravenes an order made under subsection (2) commits an offence.
 
-(5) Every person who commits an offence under subsection (4) is liable on summary conviction to a fine not exceeding $2,000.
+(5) Every person who commits an offence under subsection (4) is liable on conviction to a fine not exceeding $2,000.
 
-1990 No 108 [s 30AB](../1990/108-smoke-free-environments-act-1990.md#DLM224320)
+1990 No 108 s 30AB
+
+<details><summary>Amendment history</summary>
+
+- Section 54(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Enforcement officers
-
-<a id="DLM2019858"></a>
 
 #### 55 Enforcement officers
 
@@ -5169,11 +4594,9 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
   - (iii) all enforcement powers other than certain stated powers; and
 - (c) all limitations and restrictions (if any) imposed under subsection (5)(c) on his or her exercise of enforcement powers.
 
-1990 No 108 [s 14](../1990/108-smoke-free-environments-act-1990.md#DLM223954)
+1990 No 108 s 14
 
 ### Enforcement powers
-
-<a id="DLM2019860"></a>
 
 #### 56 Entry and inspection for purposes of ensuring compliance with this Part
 
@@ -5204,7 +4627,7 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 - (b) in the case of an enforcement officer who is asked by a person in charge to do so, produce to the person evidence of identity, his or her instrument of appointment as an enforcement officer, or both; and
 - (c) explain to that person that the authority to enter is under this section.
 
-1990 No 108 [s 41A](../1990/108-smoke-free-environments-act-1990.md#DLM224718)
+1990 No 108 s 41A
 
 <details><summary>Amendment history</summary>
 
@@ -5215,8 +4638,6 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 - Section 56(5)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
-
-<a id="DLM2019861"></a>
 
 #### 57 Powers of entry and inspection if reasonable grounds to believe offence committed under this Part
 
@@ -5264,8 +4685,6 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 </details>
 
-<a id="DLM2019862"></a>
-
 #### 58 Requirement to give identifying information
 
 (1) Subsection (2) applies to an enforcement officer or a constable who at any time believes on reasonable grounds that within the previous 14 days a restricted substance was sold to a person under the age of 18 years in a place.
@@ -5284,7 +4703,7 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 (5) The powers given by this section must be used only for, and only to the extent necessary for, finding out the name and address of (or, if the address is not within the knowledge of the person asked, the name and any other identifying information within the person’s knowledge relating to) a person the enforcement officer or constable concerned believes to have sold a restricted substance to a person under the age of 18 years.
 
-1990 No 108 [ss 41B](../1990/108-smoke-free-environments-act-1990.md#DLM224720), [41C(2)](../1990/108-smoke-free-environments-act-1990.md#DLM224722)
+1990 No 108 ss 41B, 41C(2)
 
 <details><summary>Amendment history</summary>
 
@@ -5298,34 +4717,31 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 </details>
 
-<a id="DLM2019863"></a>
+#### 59 Time for filing charging document under this Part
 
-#### 59 Information laid under this Part
+Despite anything to the contrary in section 25 of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this Part ends on the date that is 12 months after the date on which the offence was committed.
 
-(1) An information in respect of an offence against this Part may be laid at any time within 1 year after the time the matter it relates to arose.
+<details><summary>Amendment history</summary>
 
-(2) Subsection (1) overrides section 14 of the Summary Proceedings Act 1957.
+- Section 59: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
-1990 No 108 [s 41F(2), (3)](../1990/108-smoke-free-environments-act-1990.md#DLM224728)
+</details>
 
 ### Offences relating to enforcement
-
-<a id="DLM2019865"></a>
 
 #### 60 Offence to obstruct enforcement officer or constable under this Part
 
 (1) A person who obstructs an enforcement officer or a constable in the execution of any power or duty under this Part commits an offence.
 
-(2) Every person who commits an offence under subsection (1) is liable on summary conviction to a fine not exceeding $1,000.
+(2) Every person who commits an offence under subsection (1) is liable on conviction to a fine not exceeding $1,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 60 heading: amended, on 1 October 2008, pursuant to [section 116(a)(i)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 60(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 60(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
-
-<a id="DLM2019866"></a>
 
 #### 61 Offence to make false statement to enforcement officer or constable under this Part
 
@@ -5334,20 +4750,19 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 - (a) he or she makes a declaration or statement to an enforcement officer or a constable executing any power or fulfilling any duty under this Part; and
 - (b) he or she knows that the declaration or statement is false.
 
-(2) Every person who commits an offence under subsection (1) is liable on summary conviction to a fine not exceeding $1,000.
+(2) Every person who commits an offence under subsection (1) is liable on conviction to a fine not exceeding $1,000.
 
-1975 No 116 [s 15](#DLM436423)
+1975 No 116 s 15
 
 <details><summary>Amendment history</summary>
 
 - Section 61 heading: amended, on 1 October 2008, pursuant to [section 116(a)(i)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 61(1)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 61(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
 ### Regulations
-
-<a id="DLM2019868"></a>
 
 #### 62 Regulations
 
@@ -5423,8 +4838,6 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 ### Code of manufacturing practice
 
-<a id="DLM2019870"></a>
-
 #### 63 Code of manufacturing practice
 
 (1) The Director-General of Health may from time to time issue, approve, amend, or revoke a code of practice for the manufacturing of restricted substances.
@@ -5445,11 +4858,9 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 (7) A code of practice, or an amendment or revocation of a code of practice, does not have any force or effect under this Part until notified in the *Gazette*.
 
-1997 No 87 [s 28](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415097)
+1997 No 87 s 28
 
 ### Relationship of this Part to other specified enactments
-
-<a id="DLM2019872"></a>
 
 #### 64 Relationship of this Part to specified enactments
 
@@ -5464,8 +4875,6 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 - (c) Imports and Exports (Restrictions) Act 1988:
 - (d) Ozone Layer Protection Act 1996.
 
-<a id="DLM2019873"></a>
-
 #### 65 Sections of principal Act that do not apply to restricted substances
 
 The following enactments in the principal Act do not apply to restricted substances:
@@ -5478,8 +4887,6 @@ The following enactments in the principal Act do not apply to restricted substan
 - (f) sections 27 and 28:
 - (g) sections 32 and 33.
 
-<a id="DLM2019874"></a>
-
 #### 66 Application of section 31 of principal Act to this Part
 
 For the purposes of this Part, section 31(2) of the principal Act applies as if there were inserted,—
@@ -5487,15 +4894,13 @@ For the purposes of this Part, section 31(2) of the principal Act applies as if 
 - (a) after the words “officer of Customs”, the words “or enforcement officer”; and
 - (b) after the words “precursor substance”, the words “or restricted substance”.
 
-<a id="DLM2019875"></a>
-
 #### 67 Administration of this Part
 
 This Part is administered by the Ministry of Health.
 
 ## Schedule 4 Restricted substances
 
-[ss 31](#DLM2019397), [33(1)](#DLM2019822)
+ss 31, 33(1)
 
 <details><summary>Amendment history</summary>
 
@@ -5503,125 +4908,11 @@ This Part is administered by the Ministry of Health.
 
 </details>
 
-**Misuse of Drugs (Classification of BZP) Amendment Act 2008**
-
-2008-03-14
-
-see section 2
-
-<a id="DLM2028202"></a>
-
-#### 1 Title
-
-This Act is the [Misuse of Drugs (Classification of BZP) Amendment Act 2008](../2008/5-misuse-of-drugs-classification-of-bzp-amendment-act-2008.md#DLM1152215).
-
-<a id="DLM1152225_BUG_651273"></a>
-
-#### 2 Commencement
-
-This Act comes into force on 1 April 2008.
-
-<a id="DLM2028203"></a>
-
-## Part 1 Amendments to principal Act and amnesty provision
-
-### Amnesty provision
-
-<a id="DLM2028208"></a>
-
-#### 6 Amnesty in relation to use and possession for personal use of BZP
-
-(1) Despite section 4 of this Act and section 7 of the principal Act, it is not an offence for a person, in relation to any of the controlled drugs added by section 4 of this Act to Part 1 of Schedule 3 of the principal Act, to do either or both of the following before 1 October 2008:
-
-- (a) to possess for his or her own use an amount of that controlled drug that is less than the amount, level, or quantity at and over which that controlled drug is presumed to be for supply, as specified in Schedule 5 of the principal Act (as amended by section 5 of this Act):
-- (b) to use that controlled drug.
-
-(2) This section is subject to section 6 of the principal Act and to section 5 of this Act.
-
-(3) This section expires at the close of 30 September 2008.
-
-**Search and Surveillance Act 2012**
-
-2012-04-05
-
-see section 2
-
-<a id="DLM4844200"></a>
-
-#### 1 Title
-
-This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
-
-<a id="DLM4844201"></a>
-
-#### 2 Commencement
-
-(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
-
-(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
-
-(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
-
-(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
-
-<details><summary>Amendment history</summary>
-
-- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
-
-</details>
-
-<a id="DLM4844204"></a>
-
-## Part 1 General provisions
-
-<a id="DLM4844205"></a>
-
-#### 5 Purpose
-
-The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
-
-- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
-- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
-- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
-
-<a id="DLM4844206"></a>
-
-## Part 5 Amendments, repeals, and miscellaneous provisions
-
-<a id="DLM4844207"></a>
-
-### Subpart 4 Regulation-making powers, transitional provisions, and review provision
-
-### Transitional provisions
-
-<a id="DLM4844209"></a>
-
-#### 351 Transitional provision relating to provisions brought into force under section 2
-
-(1) Despite any amendment in Part 5 of this Act,—
-
-- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
-
-(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
-
-(3) In this section,—
-
-**authorising Act** means an Act amended by Part 5
-
-**continuing warrant** means a warrant or other authority issued under an authorising Act—
-
-- (a) before the relevant commencement; or
-- (b) on or after that date on an application made before that date
-
-**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
-
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Misuse of Drugs Act 1975. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Misuse of Drugs Act 1975. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5633,7 +4924,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -5662,7 +4953,11 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+[Misuse of Drugs Amendment Act 2013](../2013/31-misuse-of-drugs-amendment-act-2013.md#DLM5189106) (2013 No 31)
+
 Search and Surveillance Act 2012 (2012 No 24): [sections 332](../2012/24-search-and-surveillance-act-2012.md#DLM2137133), [333](../2012/24-search-and-surveillance-act-2012.md#DLM2137135)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3359902)
 
 Misuse of Drugs (Classification of Tapentadol) Order 2011 (SR 2011/247): [clause 3](../../../secondary-legislation/pco-drafted/2011/247-misuse-of-drugs-classification-of-tapentadol-order-2011.md#DLM3832914)
 
