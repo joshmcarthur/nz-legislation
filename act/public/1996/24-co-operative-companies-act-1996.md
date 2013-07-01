@@ -9,9 +9,9 @@ assent: "1996-06-04"
 
 # Co-operative Companies Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/24-co-operative-companies-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/24-co-operative-companies-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/24-co-operative-companies-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/24/en/2008-09-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/24-co-operative-companies-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/24-co-operative-companies-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/24-co-operative-companies-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/24/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 September 2008
+**Version as at:** 1 July 2013
 
 **Assent:** 4 June 1996
 
@@ -263,15 +263,22 @@ whichever is the earlier, resolve whether or not, in the opinion of the board, t
 
 (7) Subsections (2) and (3) apply in relation to a resolution referred to in subsection (6)(a).
 
-(8) Every director who, without reasonable excuse, fails to comply with subsection (3) commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
+(8) Every director who, without reasonable excuse, fails to comply with subsection (3) commits an offence and is liable on conviction to a fine not exceeding $5,000.
 
-(9) If the board of a company fails to comply with subsection (6), every director of the company commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+(9) If the board of a company fails to comply with subsection (6), every director of the company commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 (10) It is a defence to a director charged with an offence under subsection (9) if the director proves that—
 
 - (a) the board took all reasonable and proper steps to ensure that the requirements of subsection (6) would be complied with; or
 - (b) he or she took all reasonable and proper steps to ensure that the board complied with the requirements of that subsection; or
 - (c) in the circumstances he or she could not reasonably have been expected to take steps to ensure that the board complied with the requirements of that subsection.
+
+<details><summary>Amendment history</summary>
+
+- Section 10(8): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 10(9): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM376838"></a>
 
@@ -399,7 +406,13 @@ unless the board of the company has resolved that the company will, immediately 
 
 (5) If, after the passing of the resolution and before the shares are surrendered, the board ceases to be satisfied on reasonable grounds that the company will, immediately after the surrender, satisfy the solvency test, any surrender of the shares is to be treated as a distribution that is deemed not to have been authorised and the provisions of subsections (3) and (5) of [section 56](../1993/105-companies-act-1993.md#DLM320176) of the Companies Act 1993 shall apply with such modifications as may be necessary.
 
-(6) Every director who fails to comply with subsection (4) commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
+(6) Every director who fails to comply with subsection (4) commits an offence and is liable on conviction to a fine not exceeding $5,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 18(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM376848"></a>
 
@@ -452,9 +465,15 @@ the shareholder may, by notice in writing, require the company to accept the sur
 
 (6) The surrender of shares under this section takes effect at the expiration of a month after notice in writing requiring the surrender is given to the shareholder.
 
-(7) Every director who fails to comply with subsection (3) commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
+(7) Every director who fails to comply with subsection (3) commits an offence and is liable on conviction to a fine not exceeding $5,000.
 
 1956 No 18 s 8
+
+<details><summary>Amendment history</summary>
+
+- Section 21(7): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM376851"></a>
 
@@ -1210,7 +1229,7 @@ This Act is the [Dairy Industry Restructuring Act 2001](../2001/51-dairy-industr
 
 ### 1 General
 
-This is a reprint of the Co-operative Companies Act 1996. The reprint incorporates all the amendments to the Act as at 17 September 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Co-operative Companies Act 1996. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1250,6 +1269,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Companies (Minority Buy-out Rights) Amendment Act 2008 (2008 No 69): [section 12](../2008/69-companies-minority-buy-out-rights-amendment-act-2008.md#DLM1036538)
 
