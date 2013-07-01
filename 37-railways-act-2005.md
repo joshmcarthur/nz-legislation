@@ -9,9 +9,9 @@ assent: "2005-04-20"
 
 # Railways Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/37-railways-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/37-railways-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/37-railways-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/37/en/2011-07-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/37-railways-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/37-railways-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/37-railways-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/37/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 July 2011
+**Version as at:** 1 July 2013
 
 **Assent:** 20 April 2005
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Transport
+This Act is administered by the Ministry of Transport.
 
 <a id="DLM341571"></a>
 
@@ -1691,7 +1691,7 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 #### 61 Failure to comply with safety duties
 
-(1) A person who contravenes or fails to comply with [section 7](#DLM342268) or [section 11](#DLM342273) or [section 12](#DLM342274) commits an offence and is liable on summary conviction to,—
+(1) A person who contravenes or fails to comply with [section 7](#DLM342268) or [section 11](#DLM342273) or [section 12](#DLM342274) commits an offence and is liable on conviction to,—
 
 - (a) in the case of an individual,—
   - (i) imprisonment for a term not exceeding 6 months; or
@@ -1699,45 +1699,72 @@ The Governor-General may, by Order in Council, make regulations for all or any o
   - (iii) both:
 - (b) in the case of a body corporate, a fine not exceeding $500,000.
 
-(2) A person who contravenes or fails to comply with [section 9](#DLM342271) commits an offence and is liable on summary conviction to—
+(2) A person who contravenes or fails to comply with [section 9](#DLM342271) commits an offence and is liable on conviction to—
 
 - (a) imprisonment for a term not exceeding 6 months; or
 - (b) a fine not exceeding $50,000; or
 - (c) both.
 
+<details><summary>Amendment history</summary>
+
+- Section 61(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 61(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM342643"></a>
 
 #### 62 Failure to hold licence
 
-(1) A person who carries out any rail activities for which a licence is required by [section 15](#DLM342278) and who does not hold a licence to carry on those rail activities commits an offence and is liable on summary conviction to,—
+(1) A person who carries out any rail activities for which a licence is required by [section 15](#DLM342278) and who does not hold a licence to carry on those rail activities commits an offence and is liable on conviction to,—
 
 - (a) in the case of an individual, a fine not exceeding $50,000:
 - (b) in the case of a body corporate, a fine not exceeding $500,000.
 
-(2) A person who contravenes or fails to comply with [section 10](#DLM342272) commits an offence and is liable on summary conviction to,—
+(2) A person who contravenes or fails to comply with [section 10](#DLM342272) commits an offence and is liable on conviction to,—
 
 - (a) in the case of an individual, a fine not exceeding $50,000:
 - (b) in the case of a body corporate, a fine not exceeding $500,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 62(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 62(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM342644"></a>
 
 #### 63 Failure to report accident or incident
 
-(1) A rail operator, access provider, or railway premises owner who contravenes or fails to comply with [section 13](#DLM342275) commits an offence and is liable on summary conviction to,—
+(1) A rail operator, access provider, or railway premises owner who contravenes or fails to comply with [section 13](#DLM342275) commits an offence and is liable on conviction to,—
 
 - (a) in the case of an individual, a fine not exceeding $5,000:
 - (b) in the case of a body corporate, a fine not exceeding $30,000.
 
-(2) Any rail personnel who contravenes or fails to comply with [section 13(1)](#DLM342275) commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
+(2) Any rail personnel who contravenes or fails to comply with [section 13(1)](#DLM342275) commits an offence and is liable on conviction to a fine not exceeding $5,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 63(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 63(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM342645"></a>
 
 #### 64 Obstructing safety assessor
 
-A person who obstructs a safety assessor or fails to comply with a lawful requirement of a safety assessor commits an offence and is liable on summary conviction to,—
+A person who obstructs a safety assessor or fails to comply with a lawful requirement of a safety assessor commits an offence and is liable on conviction to,—
 
 - (a) in the case of an individual, a fine not exceeding $25,000:
 - (b) in the case of a body corporate, a fine not exceeding $250,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 64: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM342646"></a>
 
@@ -2243,13 +2270,20 @@ Except to the extent that a deed or agreement provides otherwise, no person has 
 
 #### 90 Appeals on questions of law
 
-(1) If a party to an appeal under [section 89](#DLM342682) is dissatisfied with the decision of the District Court as being erroneous in point of law, that party may appeal to the High Court by way of case stated for the opinion of the High Court on the question of law only.
+(1) If a party to an appeal under [section 89](#DLM342682) is dissatisfied with the decision of the District Court as being erroneous in point of law, that party may appeal to the High Court on the question of law only.
 
 (2) The [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) and [sections 74 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of that Act.
 
-(3) The provisions of [Part 4](../1957/87-summary-proceedings-act-1957.md#DLM312656) of the Summary Proceedings Act 1957 (including the other provisions of that Act that are applied in that Part), so far as they refer to appeals by way of case stated on questions of law only, apply, so far as they are applicable and with all necessary modifications, to an appeal under this section.
+(3) [Subpart 8](../2011/81-criminal-procedure-act-2011.md#DLM3360482) of Part 6 of the Criminal Procedure Act 2011 applies as far as applicable with the necessary modifications to every appeal under this section.
 
 1992 No 111 s 22
+
+<details><summary>Amendment history</summary>
+
+- Section 90(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 90(3): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM342684"></a>
 
@@ -2282,10 +2316,17 @@ Except to the extent that a deed or agreement provides otherwise, no person has 
 
 (1) A person who—
 
-- (a) fails to comply with [section 73](#DLM342657) commits an offence and is liable on summary conviction to a fine not exceeding $10,000:
-- (b) fails to comply with any of [sections 82](#DLM342672), [83](#DLM342674), [84](#DLM342675), [87](#DLM342680), or [88](#DLM342681) commits an offence and is liable on summary conviction to a fine not exceeding $100,000.
+- (a) fails to comply with [section 73](#DLM342657) commits an offence and is liable on conviction to a fine not exceeding $10,000:
+- (b) fails to comply with any of [sections 82](#DLM342672), [83](#DLM342674), [84](#DLM342675), [87](#DLM342680), or [88](#DLM342681) commits an offence and is liable on conviction to a fine not exceeding $100,000.
 
 (2) In addition to a fine imposed under subsection (1), the court may make any order relating to compensation that it thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Section 92(1)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 92(1)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM342688"></a>
 
@@ -2323,15 +2364,13 @@ Except to the extent that a deed or agreement provides otherwise, no person has 
 
 <a id="DLM342691"></a>
 
-#### 95 Information for offences
+#### 95 Who may file charging document for offence
 
-An information for an offence against this Act may be laid only by the Agency or an enforcement officer.
-
-1989 No 74 [s 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+A charging document for an offence against this Act may be filed only by the Agency or an enforcement officer.
 
 <details><summary>Amendment history</summary>
 
-- Section 95: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 95: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2371,12 +2410,18 @@ All fees and other money (not being fines, infringement fees, or other penalties
 
 #### 98 Infringement offences
 
-(1) If a person is alleged to have committed an infringement offence, that person may either—
+(1) If a person is alleged to have committed an infringement offence, the person may either—
 
-- (a) be proceeded against summarily for the alleged offence; or
+- (a) be proceeded against by filing a charging document under [section 14](../2011/81-criminal-procedure-act-2011.md#DLM3360057) of the Criminal Procedure Act 2011; or
 - (b) be served with an infringement notice as provided in [section 99](#DLM342696).
 
-(2) Despite anything in [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, leave of a District Court Judge or Registrar to lay an information is not necessary if the enforcement authority proceeds with an infringement offence summarily.
+(2) Despite [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, leave of a District Court Judge or Registrar to file a charging document is not necessary if the enforcement authority commences proceedings for an infringement offence by filing a charging document under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902).
+
+<details><summary>Amendment history</summary>
+
+- Section 98: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM342696"></a>
 
@@ -2390,7 +2435,7 @@ All fees and other money (not being fines, infringement fees, or other penalties
 - (b) by sending it, or a copy of it, by post addressed to that person at that person's last known place of residence or business or postal address; or
 - (c) if that person is a holder of a rail document, by serving it, or a copy of it, by post on that person at that person's last address for service provided with respect to that rail document.
 
-(3) For the purposes of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), an infringement notice sent to a person by post under subsection (2)(b) or (c) is to be treated as having been served on the person 7 days after the date on which it was posted.
+(3) An infringement notice sent to a person by post under subsection (2)(b) or (c) is to be treated as having been served on the person 7 days after the date on which it was posted.
 
 (4) *\[Repealed\]*
 
@@ -2400,6 +2445,7 @@ All fees and other money (not being fines, infringement fees, or other penalties
 
 <details><summary>Amendment history</summary>
 
+- Section 99(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 99(4): repealed, on 23 July 2011, by [section 4](../2011/45-railways-amendment-act-2011.md#DLM3558009) of the Railways Amendment Act 2011 (2011 No 45).
 - Section 99(5): repealed, on 23 July 2011, by [section 4](../2011/45-railways-amendment-act-2011.md#DLM3558009) of the Railways Amendment Act 2011 (2011 No 45).
 
@@ -2792,7 +2838,7 @@ To avoid doubt, the amendments made by this Act are intended to apply prospectiv
 
 ### 1 General
 
-This is a reprint of the Railways Act 2005. The reprint incorporates all the amendments to the Act as at 23 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Railways Act 2005. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2832,6 +2878,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Railways Amendment Act 2011](../2011/45-railways-amendment-act-2011.md#DLM3558004) (2011 No 45)
 
