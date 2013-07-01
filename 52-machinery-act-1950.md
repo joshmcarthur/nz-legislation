@@ -9,9 +9,9 @@ assent: "1950-11-23"
 
 # Machinery Act 1950
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/52-machinery-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1950/52-machinery-act-1950.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1950/52-machinery-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/public/1950/52/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/52-machinery-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1950/52-machinery-act-1950.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1950/52-machinery-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/public/1950/52/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2011
+**Version as at:** 1 July 2013
 
 **Assent:** 23 November 1950
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Department of Labour.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 An Act to make provision for the inspection of certain kinds of machinery and for the safety of persons working with machinery to which the Act applies
 
@@ -99,7 +99,7 @@ In this Act, unless the context otherwise requires,—
 - (f) *\[Repealed\]*
 - (g) any machinery that is declared by the Governor-General by Order in Council not to be subject to the provisions of this Act.
 
-(2) Any Order in Council under paragraph (g)  of subsection (1) may from time to time be amended or revoked and may apply generally to any particular class of machinery irrespective of the purpose for which it is used, or to any such machinery only while used exclusively for any specified purpose or purposes.
+(2) Any Order in Council under paragraph (g) of subsection (1) may from time to time be amended or revoked and may apply generally to any particular class of machinery irrespective of the purpose for which it is used, or to any such machinery only while used exclusively for any specified purpose or purposes.
 
 (3) With the exception of [sections 15 to 21](#DLM261236), nothing in this Act shall apply to the use or maintenance of any machinery used exclusively for farming purposes the motive power of which does not exceed 4.5 kw.
 
@@ -594,7 +594,7 @@ the local authority shall issue a permit in the prescribed form.
 
 (2) The District Court Judge, together with the said person, shall have power to hold the inquiry at such times and places as the Minister appoints, and shall report on the cause of the accident to the Minister.
 
-(3) With respect to the summoning and attendance of witnesses at or upon any such inquiry, and the examination of witnesses upon oath, every such District Court Judge shall have all the powers which he would have or might exercise in any case within his ordinary jurisdiction under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
+(3) With respect to the summoning and attendance of witnesses at or upon any such inquiry, and the examination of witnesses upon oath, every such District Court Judge shall have all the powers which he would have or might exercise in any case within his ordinary jurisdiction under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902).
 
 (4) For the purposes of this section and of [section 22](#DLM261298) the expression **serious bodily injury** means an injury which is likely to incapacitate the sufferer for work for at least 48 hours.
 
@@ -602,8 +602,8 @@ the local authority shall issue a permit in the prescribed form.
 
 - Section 23(1): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 23(2): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 23(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 23(3): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 23(3): amended, on 1 April 1958, pursuant to [section 214(1)](../1957/87-summary-proceedings-act-1957.md#DLM314306) of the Summary Proceedings Act 1957 (1957 No 87).
 
 </details>
 
@@ -743,7 +743,7 @@ Without affecting any other method of proof, the production in any proceedings o
 
 #### 29 Penalties
 
-(1) Every person who commits an offence against this Act shall be liable on summary conviction—
+(1) Every person who commits an offence against this Act shall be liable on conviction—
 
 - (a) in the case of an offence against [section 11](#DLM261219), to imprisonment for a term not exceeding 6 months:
 - (b) in the case of an offence against [section 18](#DLM261254), to a fine not exceeding $2,500:
@@ -755,13 +755,15 @@ Without affecting any other method of proof, the production in any proceedings o
 - (f) in the case of an offence against [section 32](#DLM261443), to a fine not exceeding $5,000 or to imprisonment for a term not exceeding 3 months:
 - (g) in the case of an offence against a provision of this Act not specified in paragraphs (a) to (f), for which no specific penalty is elsewhere provided, to a fine not exceeding $5,000 and, if the offence is a continuing one, to a further fine not exceeding $250 for every day or part of a day during which the offence has continued.
 
-(2) Every person who commits an offence against any regulation made under this Act for which no specified penalty is elsewhere provided, shall be liable on summary conviction to a fine not exceeding $5,000 and, if the offence is a continuing one, to a further fine not exceeding $250 for every day or part of a day during which the offence has continued.
+(2) Every person who commits an offence against any regulation made under this Act for which no specified penalty is elsewhere provided, shall be liable on conviction to a fine not exceeding $5,000 and, if the offence is a continuing one, to a further fine not exceeding $250 for every day or part of a day during which the offence has continued.
 
 (3) A fine imposed in respect of an offence against [section 31(3)](#DLM261440) shall be irrespective of any fine to which the defendant is liable in respect of the original offence concerned.
 
 <details><summary>Amendment history</summary>
 
 - Section 29: replaced, on 6 June 1986, by section 8 of the Machinery Amendment Act 1986 (1986 No 15).
+- Section 29(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 29(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -811,7 +813,7 @@ Every person commits an offence against this Act who—
 
 #### 33 Owner may have actual offender charged
 
-(1) Where an owner is charged with an offence under this Act he shall be entitled, upon information duly laid by him, to have any other person whom he alleges to be the actual offender brought before the District Court Judge on the same charge; and to enable both charges to be heard together the charges against the owner may be adjourned for such time as the District Court Judge thinks reasonable.
+(1) An owner who is charged with an offence under this Act may commence proceedings against any other person whom the owner alleges to be the actual offender, and have that person brought before the District Court Judge on the same charge; and to enable both charges to be heard together the charges against the owner may be adjourned for such time as the District Court Judge thinks reasonable.
 
 (2) In any such case, if the charges are heard together and the offence is proved but the District Court Judge finds that—
 
@@ -824,6 +826,7 @@ that other person shall be convicted of the offence, and the owner shall not be 
 
 <details><summary>Amendment history</summary>
 
+- Section 33(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 33(1): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 33(2): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 
@@ -833,14 +836,15 @@ that other person shall be convicted of the offence, and the owner shall not be 
 
 #### 34 Proceedings to be before District Court Judge alone
 
-(1) All proceedings in respect of offences or matters of complaint under this Act shall be taken in a summary manner and shall be heard before a District Court Judge alone.
+(1) *\[Repealed\]*
 
-(2) Except as provided in [section 33](#DLM261445), all such proceedings as aforesaid shall be taken only on the information or complaint of an Inspector.
+(2) Except as provided in [section 33](#DLM261445), only an Inspector may file a charging document in respect of an offence under this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 34 heading: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 34(1): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 34(1): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 34(2): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -848,28 +852,33 @@ that other person shall be convicted of the offence, and the owner shall not be 
 
 #### 35 Provisions as to procedure
 
-(1) An Inspector who lays an information or makes a complaint in respect of any offence or matter under this Act shall not be called on to prove that he is an Inspector. Any such information or complaint may be proceeded with and conducted by the same or any other Inspector or by any person permitted by the District Court Judge to conduct the same.
+(1) An Inspector who files a charging document in respect of any offence or matter under this Act shall not be called on to prove that he is an Inspector. Any such charge may be proceeded with and conducted by the same or any other Inspector or by any person permitted by the District Court Judge to conduct the same.
 
-(2) In any proceedings under this Act it shall be sufficient in the information or complaint to state the name of the ostensible owner, or the style or title under which the owner is usually known or carries on business. Any information or complaint may from time to time be amended by the District Court Judge as to the actual name of the defendant.
+(2) In any proceedings under this Act it shall be sufficient in the charge to state the name of the ostensible owner, or the style or title under which the owner is usually known or carries on business. Any charge may from time to time be amended by the District Court Judge as to the actual name of the defendant.
 
-(3) In any proceedings under this Act it shall lie upon the defendant to bring himself under any exemption, proviso, excuse, or qualification; and it shall not be necessary for the same to be negatived in the information or complaint.
+(3) In any proceedings under this Act it shall lie upon the defendant to bring himself under any exemption, proviso, excuse, or qualification; and it shall not be necessary for the same to be negatived in the charge.
 
 (4) A defendant may, except in proceedings under [section 32](#DLM261443), be called by the Inspector, and shall be compellable to give evidence as a defendant in a civil action is compellable.
 
-(5) Several charges or complaints against the same person, or several charges pursuant to [section 33](#DLM261445), may be heard together if the District Court Judge thinks fit so to hear them, and charges or complaints against several persons may be so heard with the consent of the parties if the District Court Judge so orders; and in all such cases a witness sworn to give evidence respecting one charge or complaint shall for all purposes be deemed a witness in respect of each charge or complaint.
+(5) Several charges against the same person, or several charges pursuant to [section 33](#DLM261445), may be heard together if the District Court Judge thinks fit so to hear them, and charges against several persons may be so heard with the consent of the parties if the District Court Judge so orders; and in all such cases a witness sworn to give evidence respecting one charge shall for all purposes be deemed a witness in respect of each charge.
 
-(6) In any proceedings on an information any order which the District Court Judge is empowered to make may be made without a complaint being made, notwithstanding anything to the contrary in the foregoing provisions of this Act.
+(6) *\[Repealed\]*
 
 (7) In any proceedings under this Act 10 days' notice of the day fixed for the hearing shall be given; and if the defendant intends to bring forward any person skilled in the construction of the machinery as a witness at the hearing of the case he shall give notice of that intention to the Inspector at least 48 hours before the hearing of the case.
 
-(8) A summary conviction or adjudication under this Act, or an adjudication made on appeal therefrom, shall not be quashed for want of form or be removed into the High Court by certiorari or otherwise.
+(8) A conviction or adjudication under this Act, or an adjudication made on appeal therefrom, shall not be quashed for want of form or be removed into the High Court by certiorari or otherwise.
 
 <details><summary>Amendment history</summary>
 
+- Section 35(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 35(1): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 35(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 35(2): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 35(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 35(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 35(5): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 35(6): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 35(6): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 35(8): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 35(8): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
@@ -948,7 +957,7 @@ This Act shall bind the Crown.
 
 ### 1 General
 
-This is a reprint of the Machinery Act 1950. The reprint incorporates all the amendments to the Act as at 1 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Machinery Act 1950. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -960,7 +969,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -988,6 +997,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Land Transport Amendment Act 2009 (2009 No 17): [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063)
 
@@ -1022,8 +1033,6 @@ Machinery Amendment Act 1969 (1969 No 33)
 Machinery Amendment Act 1963 (1963 No 14)
 
 Machinery Amendment Act 1961 (1961 No 69)
-
-Summary Proceedings Act 1957 (1957 No 87): [section 214(1)](../1957/87-summary-proceedings-act-1957.md#DLM314306)
 
 Machinery Amendment Act 1956 (1956 No 17)
 
