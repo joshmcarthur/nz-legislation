@@ -9,9 +9,9 @@ assent: "1987-03-16"
 
 # Weights and Measures Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/15-weights-and-measures-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/15-weights-and-measures-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/15-weights-and-measures-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/15/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/15-weights-and-measures-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/15-weights-and-measures-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/15-weights-and-measures-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/15/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 16 March 1987
 
@@ -430,7 +430,7 @@ Nothing in [section 10](#DLM102555) applies to the use by any person of any unit
 
 (5) A person charged with an offence against this section in respect of a lot of packages containing desiccating goods also has a defence if the person proves that, at any time after the close of the required period, a sample taken from the lot contained no inadequate packages.
 
-(6) [Section 67(8)](../1957/87-summary-proceedings-act-1957.md#DLM311798) of the Summary Proceedings Act 1957 does not apply to subsection (3).
+(6) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
@@ -441,6 +441,7 @@ Nothing in [section 10](#DLM102555) applies to the use by any person of any unit
 - Section 16A(4)(b): amended, on 15 December 2005, by [section 5(2)(c)](../2005/118-weights-and-measures-amendment-act-2005.md#DLM362674) of the Weights and Measures Amendment Act 2005 (2005 No 118).
 - Section 16A(4)(c): amended, on 15 December 2005, by [section 5(2)(d)](../2005/118-weights-and-measures-amendment-act-2005.md#DLM362674) of the Weights and Measures Amendment Act 2005 (2005 No 118).
 - Section 16A(5): amended, on 15 December 2005, by [section 5(3)](../2005/118-weights-and-measures-amendment-act-2005.md#DLM362674) of the Weights and Measures Amendment Act 2005 (2005 No 118).
+- Section 16A(6): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1033,7 +1034,7 @@ Every person commits an offence who—
 
 (1) Where an Inspector has reason to believe that a person has committed an infringement offence,—
 
-- (a) that person may be proceeded against for the alleged offence under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742); or
+- (a) that person may be proceeded against by filing a charging document under [section 14](../2011/81-criminal-procedure-act-2011.md#DLM3360057) of the Criminal Procedure Act 2011; or
 - (b) the Inspector may issue an infringement notice in respect of the alleged offence.
 
 (2) Any Inspector (not necessarily the Inspector who issued the infringement notice) may do any 1 or more of the following things:
@@ -1042,14 +1043,16 @@ Every person commits an offence who—
 - (b) deliver an infringement notice, or a copy of an infringement notice, personally to a person:
 - (c) send an infringement notice, or a copy of an infringement notice, to a person by post addressed to the person at the person's last known place of residence or business.
 
-(3) For the purposes of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742)—
+(3) If an infringement notice, or a copy of an infringement notice, is—
 
-- (a) where an infringement notice, or a copy of an infringement notice, is attached to the weight, measure, weighing or measuring instrument, or goods to which the notice relates pursuant to subsection (2)(a), the notice or copy shall be deemed to have been served on every person liable in respect of the alleged offence and to have been served when the notice or copy was attached to the weight, measure, weighing or measuring instrument, or goods:
-- (b) where an infringement notice, or a copy of an infringement notice, is sent to a person by post addressed to the person at the person's last known place of residence or business pursuant to subsection (2)(c), the notice or copy shall be deemed to have been served on the person when it was so posted.
+- (a) attached to the weight, measure, weighing or measuring instrument, or goods to which the notice relates pursuant to subsection (2)(a), the notice or copy is deemed to have been served on every person liable in respect of the alleged offence and to have been served when the notice or copy was attached to the weight, measure, weighing or measuring instrument, or goods:
+- (b) sent to a person by post addressed to the person at the person's last known place of residence or business pursuant to subsection (2)(c), the notice or copy is deemed to have been served on the person when it was so posted.
 
 <details><summary>Amendment history</summary>
 
 - Section 32A: inserted, on 1 July 1991, by section 15 of the Weights and Measures Amendment Act 1991 (1991 No 9).
+- Section 32A(1)(a): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 32A(3): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1093,7 +1096,7 @@ All infringement fees shall be payable to the Secretary, and all such fees recei
 
 #### 33 Penalties
 
-(1) Every person who commits an offence against this Act shall be liable on summary conviction,—
+(1) Every person who commits an offence against this Act shall be liable on conviction,—
 
 - (a) in the case of an offence against [section 32(a)](#DLM102939), to imprisonment for a term not exceeding 3 months or to a fine not exceeding $10,000:
 - (b) in the case of an offence against any of the provisions of paragraphs (aa), (b), (c), (e), (f), (fa), (g), (h), (i), (j), (k), and (l) of [section 32](#DLM102939), to a fine not exceeding $10,000, and, in the case of a continuing offence, to a further fine not exceeding $250 for every day or part of a day on which the offence has continued:
@@ -1104,6 +1107,7 @@ All infringement fees shall be payable to the Secretary, and all such fees recei
 <details><summary>Amendment history</summary>
 
 - Section 33: substituted, on 1 July 1991, by section 16 of the Weights and Measures Amendment Act 1991 (1991 No 9).
+- Section 33(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1166,12 +1170,19 @@ Where any person is convicted of any offence against [section 16](#DLM102562) or
 
 (1) Proceedings for an offence against this Act—
 
-- (a) shall be taken only on the information of an Inspector; and
+- (a) must be commenced by an Inspector; and
 - (b) may be conducted by any barrister or solicitor or Inspector, or, with the leave of a District Court Judge, by any other person.
 
-(2) In any proceedings for an offence against this Act an Inspector who lays an information in respect of any offence shall not be called on to prove that the person is an Inspector.
+(2) In any proceedings for an offence against this Act an Inspector who files a charging document in respect of any offence shall not be called on to prove that the person is an Inspector.
 
 1925 No 26 s 34(2)
+
+<details><summary>Amendment history</summary>
+
+- Section 36(1)(a): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 36(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM102960"></a>
 
@@ -1613,88 +1624,11 @@ The Governor-General may, from time to time, by Order in Council, make regulatio
 
 #### Weights and Measures Metric Equivalents Order 1972, Amendment No 1 (SR 1976/259)
 
-**Search and Surveillance Act 2012**
-
-2012-04-05
-
-see section 2
-
-<a id="DLM4851501"></a>
-
-#### 1 Title
-
-This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
-
-<a id="DLM4851502"></a>
-
-#### 2 Commencement
-
-(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
-
-(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
-
-(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
-
-(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
-
-<details><summary>Amendment history</summary>
-
-- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
-
-</details>
-
-<a id="DLM4851505"></a>
-
-## Part 1 General provisions
-
-<a id="DLM4851506"></a>
-
-#### 5 Purpose
-
-The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
-
-- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
-- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
-- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
-
-<a id="DLM4851507"></a>
-
-## Part 5 Amendments, repeals, and miscellaneous provisions
-
-<a id="DLM4851508"></a>
-
-### Subpart 4 Regulation-making powers, transitional provisions, and review provision
-
-### Transitional provisions
-
-<a id="DLM4851510"></a>
-
-#### 351 Transitional provision relating to provisions brought into force under section 2
-
-(1) Despite any amendment in Part 5 of this Act,—
-
-- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
-
-(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
-
-(3) In this section,—
-
-**authorising Act** means an Act amended by Part 5
-
-**continuing warrant** means a warrant or other authority issued under an authorising Act—
-
-- (a) before the relevant commencement; or
-- (b) on or after that date on an application made before that date
-
-**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
-
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Weights and Measures Act 1987. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Weights and Measures Act 1987. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1736,6 +1670,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 322](../2012/24-search-and-surveillance-act-2012.md#DLM2137113)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Weights and Measures Amendment Act 2010](../2010/21-weights-and-measures-amendment-act-2010.md#DLM2853602) (2010 No 21)
 
