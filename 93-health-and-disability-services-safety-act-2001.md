@@ -9,9 +9,9 @@ assent: "2001-11-30"
 
 # Health and Disability Services (Safety) Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/93-health-and-disability-services-safety-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/93-health-and-disability-services-safety-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/93-health-and-disability-services-safety-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/93/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/93-health-and-disability-services-safety-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/93-health-and-disability-services-safety-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/93-health-and-disability-services-safety-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/93/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 July 2013
 
 **Assent:** 30 November 2001
 
@@ -987,17 +987,24 @@ The Director-General may revoke a cessation order or a closing order if satisfie
 
 #### 54 Offences
 
-(1) Every person commits an offence, and is liable on summary conviction to a fine not exceeding $50,000, who—
+(1) Every person commits an offence, and is liable on conviction to a fine not exceeding $50,000, who—
 
 - (a) provides health care services otherwise than in compliance with [section 9](#DLM120538); or
 - (b) provides health care services of any kind, or controls the provision of health care services of any kind, while a cessation order relating to the provision of health care services of that kind by that person or under that person's control is in effect; or
 - (c) provides health care services in any premises, or controls the provision of health care services in any premises, while a closing order relating to the premises is in effect.
 
-(2) Every person commits an offence, and is liable on summary conviction to a fine not exceeding $1,000, who—
+(2) Every person commits an offence, and is liable on conviction to a fine not exceeding $1,000, who—
 
 - (a) intentionally obstructs, hinders, or resists an authorised person exercising or attempting to exercise powers under any of [sections 41 to 43](#DLM120578); or
 - (b) intentionally fails to answer a question (other than a question whose answer may tend to incriminate the person) asked by an authorised person under [section 43](#DLM120580); or
 - (c) when asked a question by an authorised person under section 43, gives an answer the person knows to be false or misleading.
+
+<details><summary>Amendment history</summary>
+
+- Section 54(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 54(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM120599"></a>
 
@@ -1630,7 +1637,7 @@ Conditions (if any) subject to which warrant issued:
 
 ### 1 General
 
-This is a reprint of the Health and Disability Services (Safety) Act 2001. The reprint incorporates all the amendments to the Act as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Health and Disability Services (Safety) Act 2001. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -1670,6 +1677,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
 
