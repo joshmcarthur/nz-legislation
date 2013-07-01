@@ -9,9 +9,9 @@ assent: "2003-05-05"
 
 # National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/19-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/19-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/19-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/19/en/2011-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/19-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/19-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/19-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/19/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2011
+**Version as at:** 1 July 2013
 
 **Assent:** 5 May 2003
 
@@ -711,7 +711,13 @@ Except as otherwise expressly provided in a requirement, copies of a public docu
 
 #### 40 Offence and penalty
 
-A publisher or printer who, without reasonable excuse, fails to comply with [section 39](#DLM192265) commits an offence and, on summary conviction, is liable to a fine not exceeding $5,000.
+A publisher or printer who, without reasonable excuse, fails to comply with [section 39](#DLM192265) commits an offence and, on conviction, is liable to a fine not exceeding $5,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 40: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM192267"></a>
 
@@ -885,7 +891,7 @@ This Act comes into force on 1 February 2011.
 
 ### 1 General
 
-This is a reprint of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Act 2003. The reprint incorporates all the amendments to the Act as at 1 February 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Act 2003. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -925,6 +931,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010](../2010/132-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-amendment-act-2010.md#DLM3430002) (2010 No 132)
 
