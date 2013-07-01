@@ -9,9 +9,9 @@ assent: "1994-07-01"
 
 # Insurance Intermediaries Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/41-insurance-intermediaries-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/41-insurance-intermediaries-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/41-insurance-intermediaries-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/41/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/41-insurance-intermediaries-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/41-insurance-intermediaries-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/41-insurance-intermediaries-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/41/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 December 2007
+**Version as at:** 1 July 2013
 
 **Assent:** 1 July 1994
 
@@ -134,12 +134,18 @@ Insurance (Agents and Brokers) Act 1984 s 14(4), (5) (Aust)
 - (b) an insurer from authorising a broker in writing to pay on behalf of the insurer, out of the money received by the broker as a premium in respect of a contract of insurance arranged with the insurer, any charges required by law to be paid by the insurer in respect of the contract:
 - (c) a broker from exercising any legal right available to the broker to deduct from any money payable by the broker to the insurer any remuneration payable by the insurer to the broker in relation to a contract of insurance.
 
-(4) Every broker commits an offence who, without reasonable excuse, fails to comply with this section and is liable on summary conviction,—
+(4) Every broker commits an offence who, without reasonable excuse, fails to comply with this section and is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000:
 - (b) in the case of a body corporate, to a fine not exceeding $10,000.
 
 Insurance (Agents and Brokers) Act 1984 s 27(1), (2), (4), (6), (12) (Aust)
+
+<details><summary>Amendment history</summary>
+
+- Section 8(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM331864"></a>
 
@@ -211,12 +217,18 @@ Insurance Act 1973 s 3(1) (Aust); Insurance (Agents and Brokers) Act 1984 s 27(1
 - (a) an insured from making a contract or arrangement with a broker providing for the broker to pay an amount to or on behalf of the insured before being required to do so by that subsection; or
 - (b) a broker from exercising any legal right available to the broker to deduct from any money payable by the broker to the insured any money payable by the insured to the broker in connection with a contract of insurance.
 
-(4) Every broker commits an offence who, without reasonable excuse, fails to comply with this section and is liable on summary conviction,—
+(4) Every broker commits an offence who, without reasonable excuse, fails to comply with this section and is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000:
 - (b) in the case of a body corporate, to a fine not exceeding $10,000.
 
 Insurance (Agents and Brokers) Act 1984 s 27(10), (11), (12) (Aust)
+
+<details><summary>Amendment history</summary>
+
+- Section 13(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Insurance broking client accounts
 
@@ -244,12 +256,18 @@ Insurance (Agents and Brokers) Act 1984 s 27(10), (11), (12) (Aust)
 - (c) for withdrawing money paid into the account in error; or
 - (d) otherwise in accordance with regulations made under this Act.
 
-(6) Every broker commits an offence who, without reasonable excuse, fails to comply with this section and is liable on summary conviction,—
+(6) Every broker commits an offence who, without reasonable excuse, fails to comply with this section and is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $10,000:
 - (b) in the case of a body corporate, to a fine not exceeding $20,000.
 
 Insurance (Agents and Brokers) Act 1984 s 26(1) (Aust)
+
+<details><summary>Amendment history</summary>
+
+- Section 14(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM331876"></a>
 
@@ -267,12 +285,18 @@ Insurance (Agents and Brokers) Act 1984 s 26(1) (Aust)
 
 (6) Interest or other income received by a broker from an insurance broking client account may be retained by the broker for his or her own benefit and need not be paid into an insurance broking client account.
 
-(7) Every broker commits an offence who, without reasonable excuse, fails to comply with this section and is liable on summary conviction,—
+(7) Every broker commits an offence who, without reasonable excuse, fails to comply with this section and is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $10,000:
 - (b) in the case of a body corporate, to a fine not exceeding $20,000.
 
 Insurance (Agents and Brokers) Act 1984 s 26(4)–(8) (Aust)
+
+<details><summary>Amendment history</summary>
+
+- Section 15(7): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM331877"></a>
 
@@ -354,7 +378,7 @@ Nothing in [section 10](../1977/14-insurance-law-reform-act-1977.md#DLM442556) o
 
 ### 1 General
 
-This is a reprint of the Insurance Intermediaries Act 1994. The reprint incorporates all the amendments to the Act as at 3 December 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Insurance Intermediaries Act 1994. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -394,5 +418,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
