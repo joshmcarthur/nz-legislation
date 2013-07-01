@@ -9,9 +9,9 @@ assent: "2003-05-05"
 
 # Masterton Trust Lands Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2003/1-masterton-trust-lands-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2003/1-masterton-trust-lands-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2003/1-masterton-trust-lands-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/local/2003/1/en/2003-05-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2003/1-masterton-trust-lands-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2003/1-masterton-trust-lands-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2003/1-masterton-trust-lands-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/local/2003/1/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 May 2003
+**Version as at:** 1 July 2013
 
 **Assent:** 5 May 2003
 
@@ -412,9 +412,15 @@ Every person who is a parliamentary elector in respect of any electorate (whethe
 - (a) the disqualification does not take effect until the expiration of the time for appealing against conviction and, in the event of an appeal against conviction, until the appeal is determined; and
 - (b) the member concerned is deemed to have been granted leave of absence until the expiration of that time, and is not capable of acting as a member during the period of that leave of absence.
 
-(3) If any person does any act as a member after the person’s office has become vacant under this section (other than under subsection (1)(c) or subsection (1)(d)) or while on leave of absence under subsection (2), the person commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
+(3) If any person does any act as a member after the person’s office has become vacant under this section (other than under subsection (1)(c) or subsection (1)(d)) or while on leave of absence under subsection (2), the person commits an offence and is liable on conviction to a fine not exceeding $5,000.
 
 1966 No 27 (L) s 11; 1986 No 21 [s 12](../../public/1986/21-local-government-amendment-act-1986.md#DLM92851)
+
+<details><summary>Amendment history</summary>
+
+- Section 26(3): amended, on 1 July 2013, by [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM86693"></a>
 
@@ -451,9 +457,15 @@ Every person who is a parliamentary elector in respect of any electorate (whethe
 - (a) the decision does not take effect until the expiration of the time for appealing against the decision and, in the event of an appeal against the decision, until the appeal is determined; and
 - (b) the person holding the office of member is deemed to have been granted leave of absence until the expiration of that time, and is not capable of acting as a member during the period of that leave of absence.
 
-(6) If any person does any act as a member while on leave of absence pursuant to subsection (5), that person commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
+(6) If any person does any act as a member while on leave of absence pursuant to subsection (5), that person commits an offence and is liable on conviction to a fine not exceeding $5,000.
 
 1966 No 27 (L) s 13(1)–(4)
+
+<details><summary>Amendment history</summary>
+
+- Section 28(6): amended, on 1 July 2013, by [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Chairperson and Deputy Chairperson
 
@@ -923,7 +935,7 @@ No act or proceeding of the Trust, or of any person acting as a member of the Tr
 
 ### 1 General
 
-This is a reprint of the Masterton Trust Lands Act 2003. The reprint incorporates all the amendments to the Act as at 6 May 2003, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Masterton Trust Lands Act 2003. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -963,3 +975,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
