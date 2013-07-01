@@ -9,9 +9,9 @@ assent: "1981-10-23"
 
 # Summary Offences Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/113-summary-offences-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/113-summary-offences-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/113-summary-offences-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/113/en/2012-03-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/113-summary-offences-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/113-summary-offences-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/113-summary-offences-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/113/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 March 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 23 October 1981
 
@@ -47,19 +47,17 @@ An Act to reform and restate the law relating to summary offences, and to replac
 
 **constable** has the meaning given in [section 4](../2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008
 
-**crime** means an offence for which the offender may be proceeded against by indictment
-
-**crime involving dishonesty** means any crime described in [Part 10](../1961/43-crimes-act-1961.md#DLM329883) of the Crimes Act 1961, except the crimes described in [sections 267 to 272](../1961/43-crimes-act-1961.md#DLM330497).
-
-**crime involving violence** means an offence against any of the provisions listed in [Schedule 3](#DLM53763)
+**crime involving dishonesty** has the meaning given to it in [section 2(1)](../1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961
 
 **intoxicating liquor** means any spirits, wine, ale, beer, porter, stout, cider, or perry, or any other fermented, distilled, or spirituous liquor, which on analysis is found to contain more than 2 parts percent of proof spirit
 
-**is liable** means is liable on summary conviction
+**is liable** means is liable on conviction
 
 **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine.
 
 **newspaper** means any paper containing public news or observations on public news which is printed for sale or distribution and is published in New Zealand periodically at intervals not exceeding 40 days; but does not include any paper containing only matter wholly of a commercial nature
+
+**offence involving violence** means an offence against any of the provisions listed in [Schedule 3](#DLM53763)
 
 **Police dog** has the meaning given in [section 4](../2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008
 
@@ -97,9 +95,12 @@ An Act to reform and restate the law relating to summary offences, and to replac
 - Section 2(1) **claim of right**: inserted, on 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 2(1) **colour of right**: repealed, on 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 2(1) **constable**: substituted, on 1 October 2008, by [section 127(2)](../2008/72-policing-act-2008.md#DLM1102368) of the Policing Act 2008 (2008 No 72).
-- Section 2(1) **crime involving dishonesty**: substituted, on 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 2(1) **crime involving violence**: inserted, on 1 January 1998, by [section 2](../1997/97-summary-offences-amendment-act-1997.md#DLM418075) of the Summary Offences Amendment Act 1997 (1997 No 97).
+- Section 2(1) **crime**: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 2(1) **crime involving dishonesty**: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 2(1) **crime involving violence**: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 2(1) **is liable**: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 2(1) **medical practitioner**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) **offence involving violence**: inserted, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 2(1) **Police dog**: inserted, on 1 October 2008, by [section 127(1)](../2008/72-policing-act-2008.md#DLM1102368) of the Policing Act 2008 (2008 No 72).
 - Section 2(1) **Police dog handler**: inserted, on 1 October 2008, by [section 127(1)](../2008/72-policing-act-2008.md#DLM1102368) of the Policing Act 2008 (2008 No 72).
 - Section 2(1) **prison officer**: substituted, on 1 March 1995, by section 28(1) of the Penal Institutions Amendment Act 1994 (1994 No 120).
@@ -210,7 +211,7 @@ in that vicinity.
 
 (1) Every person is liable to imprisonment for a term not exceeding 3 months or a fine not exceeding $2,000 who habitually associates with a convicted thief in circumstances from which it can reasonably be inferred that the association is likely to lead to the commission of a crime involving dishonesty by that person or any such thief.
 
-(2) No information for an offence against this section shall be laid unless the defendant has been warned by any constable on at least 3 separate occasions that his continued association with the convicted thief may lead to a charge being brought against him under this section.
+(2) No charging document for an offence against this section may be filed unless the defendant has been warned by any constable on at least 3 separate occasions that his or her continued association with the convicted thief may lead to a charge being brought against him or her under this section.
 
 (2A) To avoid any doubt, if a person who is a convicted thief habitually associates with another convicted thief in the circumstances specified in subsection (1), this section does not prevent one or both of those persons from being charged with an offence under this section.
 
@@ -221,6 +222,7 @@ in that vicinity.
 <details><summary>Amendment history</summary>
 
 - Section 6(1): amended, on 1 January 1998, by [section 7](../1997/97-summary-offences-amendment-act-1997.md#DLM418080) of the Summary Offences Amendment Act 1997 (1997 No 97).
+- Section 6(2): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 6(2A): inserted, on 1 January 1998, by [section 3](../1997/97-summary-offences-amendment-act-1997.md#DLM418076) of the Summary Offences Amendment Act 1997 (1997 No 97).
 
 </details>
@@ -229,29 +231,34 @@ in that vicinity.
 
 #### 6A Associating with violent offenders
 
-(1) Every person commits an offence against this section who habitually associates with a violent offender in circumstances from which it can reasonably be inferred that the association will lead to the commission of a crime involving violence by that person or any such offender.
+(1) Every person commits an offence against this section who habitually associates with a violent offender in circumstances from which it can reasonably be inferred that the association will lead to the commission of an offence involving violence by that person or any such offender.
 
-(2) No information for an offence against this section may be laid unless—
+(2) No charging document for an offence against this section may be filed unless—
 
 - (a) the defendant has been warned by any constable on at least 3 separate occasions that his or her continued association with the violent offender may lead to a charge being brought against him or her under this section; and
-- (b) every warning under paragraph (a) in respect of an association with a violent offender is given not more than 7 years after the date of that violent offender's last conviction for a crime involving violence.
+- (b) every warning under paragraph (a) in respect of an association with a violent offender is given not more than 7 years after the date of that violent offender's last conviction for an offence involving violence.
 
 (3) This section does not apply in respect of any habitual association between 2 persons in either of the following circumstances:
 
 - (a) where a protection order is in force under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), and that order is for the benefit of one of those 2 persons and applies against the other of those 2 persons:
 - (b) where—
   - (i) both persons are, or have been, in a domestic relationship (as defined by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of that Act) with each other; and
-  - (ii) the crimes involving violence, the commission of which can reasonably be inferred from that association, are crimes that will be committed by one of those persons against the other person, or by one of those persons against a third person who is in a domestic relationship (as so defined) with the other person.
+  - (ii) the offences involving violence, the commission of which can reasonably be inferred from that association, are offences that will be committed by one of those persons against the other person, or by one of those persons against a third person who is in a domestic relationship (as so defined) with the other person.
 
 (4) To avoid any doubt, if a person who is a violent offender habitually associates with another violent offender in the circumstances specified in subsection (1), this section does not prevent one or both of those persons from being charged with an offence under this section.
 
 (5) Every person who commits an offence against this section is liable to imprisonment for a term not exceeding 3 months or a fine not exceeding $2,000.
 
-(6) In this section **violent offender** means a person who has been convicted on at least 2 separate occasions of a crime involving violence.
+(6) In this section **violent offender** means a person who has been convicted on at least 2 separate occasions of an offence involving violence.
 
 <details><summary>Amendment history</summary>
 
 - Section 6A: inserted, on 1 January 1998, by [section 4](../1997/97-summary-offences-amendment-act-1997.md#DLM418077) of the Summary Offences Amendment Act 1997 (1997 No 97).
+- Section 6A(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 6A(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 6A(2)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 6A(3)(b)(ii): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 6A(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -268,7 +275,7 @@ in that vicinity.
 
 unless the serious drug offence involved dealing with a substantial amount of that drug or cultivation of that drug on a substantial scale, as the case may be.
 
-(3) No information for an offence against this section may be laid unless—
+(3) No charging document for an offence against this section may be filed unless—
 
 - (a) the defendant has been warned by any constable on at least 3 separate occasions that his or her continued association with the serious drug offender may lead to a charge being brought against him or her under this section; and
 - (b) every warning under paragraph (a) in respect of an association with a serious drug offender is given not more than 7 years after the date of that serious drug offender's last conviction for a serious drug offence.
@@ -282,6 +289,7 @@ unless the serious drug offence involved dealing with a substantial amount of th
 <details><summary>Amendment history</summary>
 
 - Section 6B: inserted, on 1 January 1998, by [section 4](../1997/97-summary-offences-amendment-act-1997.md#DLM418077) of the Summary Offences Amendment Act 1997 (1997 No 97).
+- Section 6B(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -719,7 +727,7 @@ Every person is liable to imprisonment for a term not exceeding 3 months or a fi
   - (v) the borrowing of money by the Government of New Zealand:
   - (vi) the entering into of overseas trade agreements.
 
-(2) No information shall be laid against any person for—
+(2) No charging document may be filed against any person for—
 
 - (a) an offence against this section; or
 - (b) the offence of conspiring to commit an offence against this section; or
@@ -727,7 +735,7 @@ Every person is liable to imprisonment for a term not exceeding 3 months or a fi
 
 except with the consent of the Attorney-General:
 
-provided that a person alleged to have committed any offence mentioned in this subsection may be arrested, or a warrant for his arrest may be issued and executed, and any such person may be remanded in custody or on bail, notwithstanding that the consent of the Attorney-General to the laying of an information for the offence has not been obtained, but no further or other proceedings shall be taken until that consent has been obtained.
+provided that a person alleged to have committed any offence mentioned in this subsection may be arrested, or a warrant for his arrest may be issued and executed, and any such person may be remanded in custody or on bail, notwithstanding that the consent of the Attorney-General to the filing of a charging document for the offence has not been obtained, but no further or other proceedings shall be taken until that consent has been obtained.
 
 (3) The Attorney-General may, before deciding whether or not to give his consent under subsection (2), make such inquiries as he thinks fit.
 
@@ -736,6 +744,8 @@ provided that a person alleged to have committed any offence mentioned in this s
 - Section 20A: inserted, on 1 July 1983, by section 2 of the Summary Offences Amendment Act (No 2) 1982 (1982 No 159).
 - Section 20A(1)(a): substituted, on 1 April 1987, by [section 25(1)](../1987/8-official-information-amendment-act-1987.md#DLM101353) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 20A(1)(f): substituted, on 1 April 1987, by [section 25(1)](../1987/8-official-information-amendment-act-1987.md#DLM101353) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 20A(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 20A(2) proviso: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -880,23 +890,26 @@ Every person is liable to a fine not exceeding $200 who—
 
 <a id="DLM53590"></a>
 
-#### 28 Being found in public place preparing to commit crime
+#### 28 Being found in public place preparing to commit offence
 
-(1) Every person commits an offence who is found in any public place behaving in a manner from which it can reasonably be inferred that he is preparing to commit a crime.
+(1) Every person commits an offence who is found in any public place behaving in a manner from which it can reasonably be inferred that he is preparing to commit an imprisonable offence.
 
 (2) Every person who commits an offence against this section is liable—
 
 - (a) to a fine not exceeding $2,000; or
 - (b) for a second or subsequent offence within a period of 12 months, to imprisonment for a term not exceeding 3 months or a fine not exceeding $2,000.
 
-(3) In determining for the purposes of a prosecution under this section whether it can reasonably be inferred from anything proved to have been done by the defendant at the material time that he was preparing to commit a crime, the court may have regard to his previous convictions of a similar nature (if any), and for that purpose evidence of any such conviction shall be admissible accordingly.
+(3) In determining for the purposes of a prosecution under this section whether it can reasonably be inferred from anything proved to have been done by the defendant at the material time that he was preparing to commit an imprisonable offence, the court may have regard to his previous convictions of a similar nature (if any), and for that purpose evidence of any such conviction shall be admissible accordingly.
 
 1927 No 35 ss 52(i), (j), 81; 1954 No 50 s 40(1); 1967 154 s 2(1)
 
 <details><summary>Amendment history</summary>
 
+- Section 28 heading: amended, on 1 July 2013, by [section 4(1)](../2013/33-summary-offences-amendment-act-2013.md#DLM5189136) of the Summary Offences Amendment Act 2013 (2013 No 33).
+- Section 28(1): amended, on 1 July 2013, by [section 4(2)](../2013/33-summary-offences-amendment-act-2013.md#DLM5189136) of the Summary Offences Amendment Act 2013 (2013 No 33).
 - Section 28(2)(a): amended, on 1 January 1998, by [section 7](../1997/97-summary-offences-amendment-act-1997.md#DLM418080) of the Summary Offences Amendment Act 1997 (1997 No 97).
 - Section 28(2)(b): amended, on 1 January 1998, by [section 7](../1997/97-summary-offences-amendment-act-1997.md#DLM418080) of the Summary Offences Amendment Act 1997 (1997 No 97).
+- Section 28(3): amended, on 1 July 2013, by [section 4(3)](../2013/33-summary-offences-amendment-act-2013.md#DLM5189136) of the Summary Offences Amendment Act 2013 (2013 No 33).
 
 </details>
 
@@ -1103,7 +1116,7 @@ In [section 38B to 38E](#DLM53721),—
 
 (1) Where any person is alleged to have committed an infringement offence, that person may either—
 
-- (a) be proceeded against for the alleged offence under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742); or
+- (a) be proceeded against by filing a charging document under [section 14](../2011/81-criminal-procedure-act-2011.md#DLM3360057) of the Criminal Procedure Act 2011; or
 - (b) be served with an infringement notice under [section 38C](#DLM53723).
 
 (2) No person arrested under [section 39](#DLM53730) may be served with an infringement notice under [section 38C](#DLM53723).
@@ -1111,6 +1124,7 @@ In [section 38B to 38E](#DLM53721),—
 <details><summary>Amendment history</summary>
 
 - Section 38B: inserted, on 1 September 1999, by [section 126](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 38B(1)(a): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1120,7 +1134,7 @@ In [section 38B to 38E](#DLM53721),—
 
 (1) Where a constable observes a person committing an infringement offence, or has reasonable cause to believe such an offence is being or has been committed by that person, an infringement notice in respect of that offence may be served on that person.
 
-(2) Any constable (not necessarily the constable who issued the notice) may deliver the infringement notice (or a copy of it) to the person alleged to have committed an infringement offence personally or by post addressed to that person's last known place of residence; and, in that case, for the purposes of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), it (or the copy) is to be treated as having been served on that person when it was posted.
+(2) Any constable (not necessarily the constable who issued the notice) may deliver the infringement notice (or a copy of it) to the person alleged to have committed an infringement offence personally or by post addressed to that person's last known place of residence; and, in that case,  it (or the copy) is to be treated as having been served on that person when it was posted.
 
 (3) Every infringement notice must be in the prescribed form and must contain the following particulars:
 
@@ -1139,6 +1153,7 @@ In [section 38B to 38E](#DLM53721),—
 
 - Section 38C: inserted, on 1 September 1999, by [section 126](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 38C(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 38C(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 38C(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -1192,49 +1207,72 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 #### 40 Jurisdiction
 
-(1) Every offence against this Act shall be punishable on summary conviction by a District Court presided over by a Judge.
+(1) Every offence against this Act shall be punishable on  conviction by a District Court presided over by a Judge.
 
 (2) Notwithstanding subsection (1), a District Court presided over by 2 or more Justices or 1 or more Community Magistrates shall have jurisdiction in respect of offences against [sections 4](#DLM53500), [7](#DLM53522), [17 to 20](#DLM53554), [22](#DLM53571), [25](#DLM53582), [26](#DLM53585), and [30 to 38](#DLM53594).
 
-(3) Nothing in [section 20A](../1957/87-summary-proceedings-act-1957.md#DLM311328) of the Summary Proceedings Act 1957 (which prescribes a special summary procedure for certain minor offences) shall apply in respect of any offence against this Act for which the defendant has been arrested.
+(3) *\[Repealed\]*
 
 1927 No 35 s 79; 1957 No 87 [s 213](../1957/87-summary-proceedings-act-1957.md#DLM314305); 1960 No 7 s 8
 
 <details><summary>Amendment history</summary>
 
+- Section 40(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 40(2): amended, on 30 June 1998, by [section 3](../1998/80-summary-offences-amendment-act-1998.md#DLM428135) of the Summary Offences Amendment Act 1998 (1998 No 80).
+- Section 40(3): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
 <a id="DLM53734"></a>
 
-#### 41 Information alleging imitation of court documents
+#### 41 Charge alleging imitation of court documents
 
-In any information for an offence against [section 18](#DLM53558), it shall be sufficient to allege that the defendant sent, delivered, printed, sold, or offered for sale (as the case may require) a document in imitation of judicial process.
+In any charge for an offence against [section 18](#DLM53558), it shall be sufficient to allege that the defendant sent, delivered, printed, sold, or offered for sale (as the case may require) a document in imitation of judicial process.
 
 1927 No 35 s 20(4)
 
+<details><summary>Amendment history</summary>
+
+- Section 41 heading: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 41: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM53735"></a>
 
-#### 42 Information alleging false claim of qualifications
+#### 42 Charge alleging false claim of qualifications
 
-No information for an offence against [section 20](#DLM53562) shall be laid without the consent of the Attorney-General.
+No charging document for an offence against [section 20](#DLM53562) may be filed without the consent of the Attorney-General.
 
-1927 No 35 s 22(5)
+<details><summary>Amendment history</summary>
+
+- Section 42: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM53736"></a>
 
 #### 43 No jury trial for offence of assault
 
-[Section 66](../1957/87-summary-proceedings-act-1957.md#DLM311786) of the Summary Proceedings Act 1957 (which relates to the right of a defendant to elect trial by jury) shall not apply with respect to any offence against [section 9](#DLM53528) or [section 10](#DLM53530).
+<details><summary>Amendment history</summary>
 
-1927 No 35 s 77A(2); 1952 No 43 s 4(3); 1970 No 138 s 2(2); 1974 No 134 s 2(1)
+- Section 43: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM53737"></a>
 
 #### 44 Defendant may be convicted of lesser charge of disorderly behaviour
 
-Where the commission of an offence against [section 3](#DLM53398) is not proved, but the evidence proves an offence against [section 4](#DLM53500), the defendant may be convicted of an offence against that latter section notwithstanding that the information alleges an offence against section 3 only.
+Where the commission of an offence against [section 3](#DLM53398) is not proved, but the evidence proves an offence against [section 4](#DLM53500), the defendant may be convicted of an offence against that latter section notwithstanding that the charge alleges an offence against section 3 only.
+
+<details><summary>Amendment history</summary>
+
+- Section 44: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM53738"></a>
 
@@ -1494,13 +1532,14 @@ An employer who defaults in complying with an attachment order made in the High 
 
 <a id="DLM53763"></a>
 
-## Schedule 3 Crimes involving violence
+## Schedule 3 Offences involving violence
 
 [s 2(1)](#DLM53353)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 3: added, on 1 January 1998, by [section 6](../1997/97-summary-offences-amendment-act-1997.md#DLM418079) of the Summary Offences Amendment Act 1997 (1997 No 97).
+- Schedule 3 heading: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1602,7 +1641,7 @@ This Act amends the Crimes Act 1961.
 
 ### 1 General
 
-This is a reprint of the Summary Offences Act 1981. The reprint incorporates all the amendments to the Act as at 19 March 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Summary Offences Act 1981. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1642,6 +1681,10 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Summary Offences Amendment Act 2013](../2013/33-summary-offences-amendment-act-2013.md#DLM5189129) (2013 No 33)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Crimes Amendment Act (No 3) 2011 (2011 No 79): [section 10](../2011/79-crimes-amendment-act-no-3-2011.md#DLM3650033)
 
