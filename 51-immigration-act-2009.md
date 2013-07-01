@@ -9,9 +9,9 @@ assent: "2009-11-16"
 
 # Immigration Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2013-06-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 June 2013
+**Version as at:** 1 July 2013
 
 **Assent:** 16 November 2009
 
@@ -6090,7 +6090,7 @@ An immigration officer may, in carrying out the immigration officer’s function
 - (a) a fine within the meaning of [section 79](../1957/87-summary-proceedings-act-1957.md#DLM311866) of the Summary Proceedings Act 1957:
 - (b) a fine to which [section 19](../1961/43-crimes-act-1961.md#DLM328088) of the Crimes Act 1961 applies:
 - (c) a fine to which [section 43](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM24025) or [45](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM24040) of the Misuse of Drugs Amendment Act 1978 applies:
-- (d) a fine to which [section 28I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 applies:
+- (d) *\[Repealed\]*
 - (e) any amount payable under [section 138A(1)](../2002/9-sentencing-act-2002.md#DLM2602799) of the Sentencing Act 2002
 
 **fines enforcement action** includes the execution of a warrant to arrest a person in respect of the non-payment of the whole or any part of any fine
@@ -6111,6 +6111,7 @@ An immigration officer may, in carrying out the immigration officer’s function
 
 - Section 295(4) **amount of reparation**: inserted, on 13 February 2012, by [section 4(3)](../2011/39-immigration-amendment-act-2011.md#DLM3556900) of the Immigration Amendment Act 2011 (2011 No 39).
 - Section 295(4) **fine**: replaced, on 13 February 2012, by [section 4(1)](../2011/39-immigration-amendment-act-2011.md#DLM3556900) of the Immigration Amendment Act 2011 (2011 No 39).
+- Section 295(4) **fine** paragraph (d): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 295(4) **reparation**: repealed, on 13 February 2012, by [section 4(2)](../2011/39-immigration-amendment-act-2011.md#DLM3556900) of the Immigration Amendment Act 2011 (2011 No 39).
 
 </details>
@@ -7841,13 +7842,19 @@ Every person commits an offence against this Act who, not being an immigration o
 
 (4) Except as provided in subsection (3), it is not a defence to a charge under subsection (1)(b) that the employer did not know that the person was not entitled under this Act to do that work.
 
-(5) An information alleging an offence against this section may specify any day on which it is alleged the person was working for the employer, and need not state the day on which that work is alleged to have commenced.
+(5) A charge alleging an offence against this section may specify any day on which it is alleged the person was working for the employer, and need not state the day on which that work is alleged to have commenced.
 
 (6) For the purposes of this section, an employer is treated as knowing that an employee is not entitled under this Act to do any particular work if, at any time in the preceding 12 months (whether before or after the commencement of this section), the employer has been informed of that fact in writing by an immigration officer.
 
 (7) No employer is liable for an offence against this section in respect of any period during which the employer continues to allow any person to work in the employer's service in compliance with the minimum requirements of any employment agreement (within the meaning of the Employment Relations Act 2000) relating to the giving of notice on termination of employment.
 
 1987 No 74 [s 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 350(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1441158"></a>
 
@@ -7895,13 +7902,19 @@ Every person commits an offence against this Act who, not being an immigration o
 
 (5) Subsection (4) does not limit subsection (1)(b).
 
-(6) An information alleging an offence against subsection (1) may specify any day on which it is alleged the person was working for the employer, and need not state the day on which that work is alleged to have commenced.
+(6) A charge alleging an offence against subsection (1) may specify any day on which it is alleged the person was working for the employer, and need not state the day on which that work is alleged to have commenced.
 
 (7) For the purposes of this section, an employer is treated as knowing that an employee is not entitled under this Act to do any particular work if, at any time in the preceding 12 months (whether before or after the commencement of this section), the employer has been informed of that fact in writing by an immigration officer.
 
 (8) In this section, **unlawful employee**, in relation to an employer, means a person who the employer knows is not entitled under this Act to work in the employer’s service.
 
 1987 No 74 [s 39A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 351(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1441160"></a>
 
@@ -7923,13 +7936,19 @@ Every person commits an offence against this Act who, not being an immigration o
 
 (5) Except as provided in subsection (4), it is not a defence to a charge under subsection (1)(b) that the education provider did not know that the person was not entitled under this Act to undertake that course of study.
 
-(6) An information alleging an offence against this section may specify any day on which it is alleged the person was undertaking the course of study, and need not state the day on which it is alleged that the person commenced the course.
+(6) A charge alleging an offence against this section may specify any day on which it is alleged the person was undertaking the course of study, and need not state the day on which it is alleged that the person commenced the course.
 
 (7) For the purposes of this section, allowing a person to undertake a course of study includes accepting the person for enrolment in the course.
 
 (8) For the purposes of this section, a person is treated as knowing that another person is not entitled under this Act to study in New Zealand if, at any time in the preceding 12 months (whether before or after the commencement of this section), the person has been informed of that fact in writing by an immigration officer.
 
 1987 No 74 [s 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 352(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1441161"></a>
 
@@ -8039,10 +8058,16 @@ In this Act, **infringement offence** means—
 
 #### 360 Proceedings for infringement offences
 
-If a person who is a carrier, or a person in charge, of any craft is alleged to have committed an infringement offence, that person may be either—
+If a person who is a carrier, or a person in charge, of any craft is alleged to have committed an infringement offence, the person may either—
 
-- (a) proceeded against under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742); or
-- (b) served with an infringement notice under [section 362](#DLM1441172).
+- (a) be proceeded against by filing a charging document under [section 14](../2011/81-criminal-procedure-act-2011.md#DLM3360057) of the Criminal Procedure Act 2011; or
+- (b) be served with an infringement notice as provided in [section 362](#DLM1441172).
+
+<details><summary>Amendment history</summary>
+
+- Section 360: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1441171"></a>
 
@@ -8078,9 +8103,15 @@ When considering whether to issue an infringement notice, an immigration officer
 - (a) by personal delivery to the carrier, or person in charge, of the craft who appears to have committed the infringement offence; or
 - (b) by sending it by post to the last known place of residence or business of the carrier, or person in charge, of the craft.
 
-(4) For the purposes of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), an infringement notice sent by post is deemed to have been served on the carrier, or the person in charge, of the craft on the date it was posted.
+(4) An infringement notice sent by post is deemed to have been served on the carrier, or the person in charge, of the craft on the date it was posted.
 
 (5) If an infringement notice has been issued, proceedings in respect of the infringement offence to which the notice relates may be commenced in accordance with [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957 and, in that case, the provisions of that section apply with all necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 362(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1441173"></a>
 
@@ -8209,13 +8240,21 @@ Every person signing a certificate under [section 366](#DLM1441177) or [367](#DL
 
 #### 370 Procedural provisions relating to offences
 
-(1) An offence against [section 342(1)(b)](#DLM1441146), [343(1)(a), (b), or (c)(i)](#DLM1441147), [345](#DLM2391042), [348](#DLM1441155), or [351](#DLM1441158) is punishable on indictment.
+(1) *\[Repealed\]*
 
-(2) All other offences against this Act or any regulations made under it are punishable on summary conviction.
+(2) *\[Repealed\]*
 
-(3) A prosecution for an offence against this Act or any regulations made under it cannot be commenced except on the information of an immigration officer, a constable, or some other person authorised for that purpose by the Minister.
+(3) Only an immigration officer, a constable, or some other person authorised for the purpose by the Minister, may commence a proceeding for an offence against this Act or any regulations made under it.
 
 1987 No 74[s 145(1)–(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 370(1): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 370(2): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 370(3): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1441183"></a>
 
@@ -8224,20 +8263,30 @@ Every person signing a certificate under [section 366](#DLM1441177) or [367](#DL
 For the purposes of [section 370(3)](#DLM1441182), or any other proceedings under this Act, it is unnecessary to prove that—
 
 - (a) a person is an immigration officer, a constable, or any other authorised person; or
-- (b) an information was laid by an immigration officer, a constable, or any other authorised person.
+- (b) proceedings were commenced by an immigration officer, a constable, or any other authorised person.
+
+<details><summary>Amendment history</summary>
+
+- Section 371(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1441184"></a>
 
-#### 372 Time for laying information
+#### 372 Time for filing charging document
 
-(1) Despite [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, an information for an offence against this Act punishable on summary conviction may be laid at any time within 2 years after the earlier of—
+(1) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this Act ends on the date that is 2 years after the earlier of—
 
 - (a) the date when the incident, situation, or set of circumstances to which the offence relates first became known to an immigration officer; or
 - (b) the date when the incident, situation, or set of circumstances to which the offence relates should reasonably have become known to an immigration officer.
 
-(2) To avoid doubt, [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957 and subsection (1) of this section do not apply to an offence referred to in [section 370(1)](#DLM1441182), whether the information for that offence is laid indictably or summarily.
+(2) Subsection (1) does not apply to the offences set out in [sections 342(1)(b)](#DLM1441146), [343(1)(a), (b), or (c)(i)](#DLM1441147), [345](#DLM2391042), [348](#DLM1441155), and [351](#DLM1441158).
 
-1987 No 74 [s 145(4), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+<details><summary>Amendment history</summary>
+
+- Section 372: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1441185"></a>
 
@@ -10785,9 +10834,15 @@ Any document relating to proceedings before the Tribunal may be served outside N
 
 #### 16 Witnesses’ fees, allowances, and expenses
 
-(1) A witness appearing before the Tribunal under a summons is entitled to be paid witnesses’ fees, allowances, and expenses in accordance with the scales prescribed by regulations under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
+(1) A witness appearing before the Tribunal under a summons is entitled to be paid witnesses’ fees, allowances, and expenses in accordance with the scales prescribed by regulations under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902).
 
 (2) The person requiring attendance of the witness must pay or tender to the witness the fees, allowances, and expenses at the time the summons is served, or at some other reasonable time before the hearing.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 16(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1441531"></a>
 
@@ -12139,7 +12194,7 @@ Clause 3(a) of Schedule 1: revoke and substitute:
 
 ### 1 General
 
-This is a reprint of the Immigration Act 2009. The reprint incorporates all the amendments to the Act as at 19 June 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Immigration Act 2009. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -12187,6 +12242,8 @@ Education Amendment Act 2013 (2013 No 34): [section 45](https://github.com/joshm
 [Immigration Act 2009 Commencement Order 2012](../../../secondary-legislation/pco-drafted/2012/197-immigration-act-2009-commencement-order-2012.md#DLM4613920) (SR 2012/197)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 259](../2012/24-search-and-surveillance-act-2012.md#DLM4356315)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Immigration Amendment Act 2011](../2011/39-immigration-amendment-act-2011.md#DLM3556906) (2011 No 39)
 
