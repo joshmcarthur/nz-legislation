@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # Judicature Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2013-06-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 June 2013
+**Version as at:** 1 July 2013
 
 **Assent:** 4 August 1908
 
@@ -1869,7 +1869,7 @@ Every oath, affidavit, or affirmation taken or made before any such Commissioner
 
 #### 51B Rules Committee
 
-(1) For the purposes of this Act and the District Courts Act 1947, there is a Rules Committee consisting of—
+(1) For the purposes of this Act and the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) and the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902), there is a Rules Committee consisting of—
 
 - (a) the Chief Justice:
 - (ab) the Chief High Court Judge:
@@ -1896,6 +1896,7 @@ Every oath, affidavit, or affirmation taken or made before any such Commissioner
 <details><summary>Amendment history</summary>
 
 - Section 51B: substituted, on 31 August 1999, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/88-judicature-rules-committee-and-technical-advisers-amendment-act-1999.md) of the Judicature (Rules Committee and Technical Advisers) Amendment Act 1999 (1999 No 88).
+- Section 51B(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 51B(1)(ab): inserted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 51B(1)(g): amended, on 1 October 2003, pursuant to [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 
@@ -2152,7 +2153,7 @@ provided that such powers shall be exercised by the said Registrar only in the a
 
 (2) The court may impose on any such witness who fails without just excuse (the proof of which excuse shall be on him) to attend as aforesaid a fine not exceeding $500.
 
-(3) No witness shall be compellable to attend at the hearing of any civil proceeding in the High Court unless at the time of the service of the order of subpoena, or at some other reasonable time before the hearing, a sum in respect of his allowances and travelling expenses in accordance with the scale prescribed for the time being by regulations made under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) is tendered or paid to him.
+(3) No witness shall be compellable to attend at the hearing of any civil proceeding in the High Court unless at the time of the service of the order of subpoena, or at some other reasonable time before the hearing, a sum in respect of his allowances and travelling expenses in accordance with the scale prescribed for the time being by regulations made under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) is tendered or paid to him.
 
 <details><summary>Amendment history</summary>
 
@@ -2160,6 +2161,7 @@ provided that such powers shall be exercised by the said Registrar only in the a
 - Section 56A(1): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 56A(2): amended, on 1 March 1978, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) of the Judicature Amendment Act 1977 (1977 No 32).
 - Section 56A(3): added, on 29 September 1961, by section 10 of the Judicature Amendment Act 1961 (1961 No 11).
+- Section 56A(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 56A(3): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 56A(3): amended, on 1 March 1978, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) of the Judicature Amendment Act 1977 (1977 No 32).
 
@@ -2272,7 +2274,7 @@ whether or not any other matter arises for determination; and includes an interl
 
 **New Zealand proceeding** means a proceeding in which a matter for determination arises under—
 
-- (a) any of [sections 36A](../1986/5-commerce-act-1986.md#DLM88284), [98H](../1986/5-commerce-act-1986.md#DLM89934), or [99A](../1986/5-commerce-act-1986.md#DLM89941) of the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622); or
+- (a) any of [sections 36A](../1986/5-commerce-act-1986.md#DLM88284), [98H](../1986/5-commerce-act-1986.md#DLM89934), or [99A](../1986/5-commerce-act-1986.md#DLM89941) of the Commerce Act 1986; or
 - (b) a provision of [Part 6](../1986/5-commerce-act-1986.md#DLM89401) or [Part 7](../1986/5-commerce-act-1986.md#DLM89916) of the Commerce Act 1986 in so far as it relates to any of [sections 36A](../1986/5-commerce-act-1986.md#DLM88284), [98H](../1986/5-commerce-act-1986.md#DLM89934), or [99A](../1986/5-commerce-act-1986.md#DLM89941) of that Act,—
 
 whether or not any other matter arises for determination; and includes an interlocutory proceeding related to such a proceeding and an application for the issue of execution or enforcement of a judgment or order or injunction given or made or granted in such a proceeding.
@@ -2500,11 +2502,12 @@ No application for review under [Part 1](https://github.com/joshmcarthur/nz-legi
 - (b) wilfully interrupts or obstructs the proceedings; or
 - (c) wilfully and without lawful excuse disobeys any order or direction of the court in the course of the proceedings.
 
-(2) Every person who commits an offence against this section is liable on conviction on indictment to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000.
+(2) Every person who commits an offence against this section is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 56O: inserted, on 1 July 1990, by section 3 of the Judicature Amendment Act 1990 (1990 No 44).
+- Section 56O(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2752,15 +2755,13 @@ for the consideration of a full court of the Court of Appeal, and in that case a
 - (a) in respect of a specified case or specified cases; or
 - (b) in respect of every case to be heard by the Court of Appeal during a specified period not exceeding 3 months.
 
-(4) For the purposes of this section, the term **criminal proceeding** means—
-
-- (a) any appeal or application to the Court of Appeal under the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) (other than under [section 406](../1961/43-crimes-act-1961.md#DLM332183) of that Act) or under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742):
-- (b) any case stated for the opinion of the Court of Appeal under the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381).
+(4) For the purposes of this section, **criminal proceeding** means an appeal or application to the Court of Appeal under [Part 6](../2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Criminal Procedure Act 2011.
 
 <details><summary>Amendment history</summary>
 
 - Section 58A: substituted, on 1 August 1998, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) of the Judicature Amendment Act 1998 (1998 No 52).
 - Section 58A(2): amended, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 58A(4): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3896,8 +3897,6 @@ Except section 4.
 <a id="DLM147653"></a>
 
 ## Schedule 2 High Court Rules
-
-High Court Rules substituted by section 8(1) of 2008 No 90. Section 8(2) of that act provides for Part 15 and forms 83 to 88 of Schedule 1 of the old High Court Rules to stay in force until revoked by rules made under section 51C of Judicature Act 1908. Discussed with Juliet Price and decided that Part 15 and forms 83 to 88 should remain in situ. The old part 15 is located before the new part 15, and the old forms are located at the end of Schedule 1 to this Schedule as the new numbering makes it difficult to place them anywhere else. \[CW\]
 
 <details><summary>Amendment history</summary>
 
@@ -7582,9 +7581,9 @@ Except when the court otherwise orders, a defendant who has been served out of N
   - (iii) a date and arrangements for any further case management, issues, or pre-trial conference; and
 - (e) other appropriate matters that have already been discussed by the parties.
 
-(4) The parties must either file a joint memorandum addressing the [Schedule 5](#DLM1817949) matters no later than 10 days before the conference, or file separate memoranda addressing those matters in accordance with subclause (5).
+(4) The parties must either file a joint memorandum addressing the [Schedule 5](#DLM1817949) matters no later than 10 working days before the conference, or file separate memoranda addressing those matters in accordance with subclause (5).
 
-(5) If separate memoranda are filed, the plaintiff or applicant must file the first memorandum stating that party's position on the matters in [Schedule 5](#DLM1817949). That memorandum must be filed 10 days before the conference, followed no later than 5 days before the conference by memoranda from the other parties, each memorandum stating the party's agreement or disagreement with memoranda already filed, and, in the case of disagreement, the reasons for disagreement and the different position contended for.
+(5) If separate memoranda are filed, the plaintiff or applicant must file the first memorandum stating that party's position on the matters in [Schedule 5](#DLM1817949). That memorandum must be filed 10 working days before the conference, followed no later than 5 working days before the conference by memoranda from the other parties, each memorandum stating the party's agreement or disagreement with memoranda already filed, and, in the case of disagreement, the reasons for disagreement and the different position contended for.
 
 (6) Memoranda filed under subclause (4) or (5) may also address matters that fall within subclause (3)(e).
 
@@ -7597,6 +7596,9 @@ Except when the court otherwise orders, a defendant who has been served out of N
 <details><summary>Amendment history</summary>
 
 - Schedule 2 rule 7.3: replaced, on 4 February 2013, by [rule 10](../../../secondary-legislation/pco-drafted/2012/409-high-court-amendment-rules-no-2-2012.md#DLM4894893) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
+- Schedule 2 rule 7.3(4): amended, on 1 July 2013, by [rule 4(1)](../../../secondary-legislation/pco-drafted/2013/214-high-court-amendment-rules-no-2-2013.md#DLM5192051) of the High Court Amendment Rules (No 2) 2013 (SR 2013/214).
+- Schedule 2 rule 7.3(5): amended, on 1 July 2013, by [rule 4(2)](../../../secondary-legislation/pco-drafted/2013/214-high-court-amendment-rules-no-2-2013.md#DLM5192051) of the High Court Amendment Rules (No 2) 2013 (SR 2013/214).
+- Schedule 2 rule 7.3(5): amended, on 1 July 2013, by [rule 4(3)](../../../secondary-legislation/pco-drafted/2013/214-high-court-amendment-rules-no-2-2013.md#DLM5192051) of the High Court Amendment Rules (No 2) 2013 (SR 2013/214).
 
 </details>
 
@@ -8303,13 +8305,19 @@ A Judge may make an interlocutory order subject to any just terms or conditions,
 
 - (a) the party must file an original order together with sufficient copies so that the party and the other parties who have given an address for service can each receive a duplicate sealed order:
 - (b) the order must be in [form G 34](#DLM1817644):
-- (c) the order must specify both the date on which it was made and the date on which it was sealed:
+- (c) the order must specify the date on which it was made:
 - (d) the Registrar, when satisfied with the form of the order, must sign and seal the original and every copy:
 - (e) the Registrar must mark every copy with the word “duplicate”:
 - (f) the Registrar must retain the original on the file:
 - (g) the party who submitted the order for sealing must promptly serve a sealed copy on every other party who has given an address for service and on any person affected by the order.
 
 1908 No 89 Schedule 2 r 257
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 7.47(3)(c): amended, on 1 July 2013, by [rule 5](../../../secondary-legislation/pco-drafted/2013/214-high-court-amendment-rules-no-2-2013.md#DLM5192052) of the High Court Amendment Rules (No 2) 2013 (SR 2013/214).
+
+</details>
 
 <a id="DLM1818908"></a>
 
@@ -12973,9 +12981,15 @@ Any judgment obtained by default under [rule 15.7](#DLM1819268) or [15.8](#DLM18
 
 (6) Upon an application under subclause (5), the court may direct that a proceeding be brought to determine whether judgment was wrongfully entered.
 
-(7) This rule does not affect [rule 8.15](#DLM1818972).
+(7) This rule does not affect [rule 8.48](#DLM4266216).
 
 1908 No 89 Schedule 2 rr 471, 473
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 15.16(7): amended, on 1 July 2013, by [rule 6](../../../secondary-legislation/pco-drafted/2013/214-high-court-amendment-rules-no-2-2013.md#DLM5192053) of the High Court Amendment Rules (No 2) 2013 (SR 2013/214).
+
+</details>
 
 <a id="DLM1819279"></a>
 
@@ -12987,9 +13001,15 @@ Any judgment obtained by default under [rule 15.7](#DLM1819268) or [15.8](#DLM18
 
 (3) Subject to subclause (2), a party on whom an admission has been served under subclause (1) may at any time afterwards seal judgment upon the cause of action to which the admission relates.
 
-(4) This rule does not affect [rule 8.15](#DLM1818972).
+(4) This rule does not affect [rule 8.48](#DLM4266216).
 
 1908 No 89 Schedule 2 rr 472, 473
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 15.17(4): amended, on 1 July 2013, by [rule 7](../../../secondary-legislation/pco-drafted/2013/214-high-court-amendment-rules-no-2-2013.md#DLM5192054) of the High Court Amendment Rules (No 2) 2013 (SR 2013/214).
+
+</details>
 
 <a id="DLM1819280"></a>
 
@@ -15196,6 +15216,7 @@ Applications to the court under the following enactments must be made by origina
 - (c) [sections 228(1)(d)](../1993/105-companies-act-1993.md#DLM321171), [233(1)(c)](../1993/105-companies-act-1993.md#DLM321176), 233(2)(c), [236](../1993/105-companies-act-1993.md#DLM321187), [290](../1993/105-companies-act-1993.md#DLM321971), [294(5)](../1993/105-companies-act-1993.md#DLM322302), [295](../1993/105-companies-act-1993.md#DLM322303), [299](../1993/105-companies-act-1993.md#DLM322321), and [Part 15A](../1993/105-companies-act-1993.md#DLM321191) of the Companies Act 1993:
 - (d) [sections 34](../2006/38-coroners-act-2006.md#DLM377556), [41](../2006/38-coroners-act-2006.md#DLM377574), [95](../2006/38-coroners-act-2006.md#DLM377840), [97](../2006/38-coroners-act-2006.md#DLM377842), and [126](../2006/38-coroners-act-2006.md#DLM377880) of the Coroners Act 2006:
 - (e) [sections 58](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144994) and [59](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144995) of the Corporations (Investigation and Management) Act 1989:
+- (ea) [sections 32](../2012/118-cultural-property-protection-in-armed-conflict-act-2012.md#DLM1559905) and [33](../2012/118-cultural-property-protection-in-armed-conflict-act-2012.md#DLM1559907) of the Cultural Property (Protection in Armed Conflict) Act 2012:
 - (f) [section 166E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996:
 - (g) [section 43(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947:
 - (h) the [Habeas Corpus Act 2001](../2001/31-habeas-corpus-act-2001.md#DLM91754):
@@ -15226,6 +15247,7 @@ Applications to the court under the following enactments must be made by origina
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 19.2(ea): inserted, on 1 July 2013, by [rule 4](../../../secondary-legislation/pco-drafted/2013/196-high-court-cultural-property-protection-in-armed-conflict-act-2012-amendment.md#DLM5193613) of the High Court (Cultural Property (Protection in Armed Conflict) Act 2012) Amendment Rules 2013 (SR 2013/196).
 - Schedule 2 rule 19.2(na): inserted, on 3 November 2011, by [rule 4](../../../secondary-legislation/pco-drafted/2011/350-high-court-amendment-rules-2011.md#DLM4048018) of the High Court Amendment Rules 2011 (SR 2011/350).
 - Schedule 2 rule 19.2(r): substituted, on 1 December 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/313-high-court-criminal-proceeds-recovery-act-2009-amendment-rules-2009.md#DLM2439513) of the High Court (Criminal Proceeds (Recovery) Act 2009) Amendment Rules 2009 (SR 2009/313).
 - Schedule 2 rule 19.2(za): added, on 20 June 2011, by [rule 20](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329045) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
@@ -15429,16 +15451,23 @@ Despite [rules 7.20](#DLM1818878) and [7.25](#DLM1818884) (as applied by [rule 1
 
 (1) This Part applies to appeals to the court under any enactment other than—
 
-- (a) the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742):
+- (a) the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902):
 - (b) the [Arbitration Act 1996](../1996/99-arbitration-act-1996.md#DLM403276):
 - (c) the [Bail Act 2000](../2000/38-bail-act-2000.md#DLM68379):
 - (d) appeals by way of case stated under [Part 21](#DLM1819551) of these rules.
 
-(2) For the purposes of subclause (1)(a), appeals under an enactment that incorporates provisions (whether modified or not) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) are not appeals under the Summary Proceedings Act 1957.
+(2) For the purposes of subclause (1)(a), appeals under an enactment that incorporates provisions (whether modified or not) of the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) are not appeals under the Criminal Procedure Act 2011.
 
 (3) This Part applies subject to any express provision in the enactment under which the appeal is brought or sought to be brought.
 
 1908 No 89 Schedule 2 r 701
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 20.1(1)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Schedule 2 rule 20.1(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1819508"></a>
 
@@ -15682,7 +15711,7 @@ Despite [rule 20.6(1)(c)](#DLM1819525), the court may dispense with service on a
 
 #### 20.13 Security for appeal
 
-(1) This rule applies to an appeal other than an appeal for which the appellant has been granted legal aid under the [Legal Services Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md).
+(1) This rule applies to an appeal other than an appeal for which the appellant has been granted legal aid under the [Legal Services Act 2011](../2011/4-legal-services-act-2011.md#DLM3142702).
 
 (2) The Judge must fix security for costs at the case management conference relating to the appeal, unless the Judge considers that in the interests of justice no security is required.
 
@@ -15705,10 +15734,17 @@ where—
 
 (6) The Judge must defer the fixing of security until the application for legal aid has been determined if—
 
-- (a) an appellant has applied for legal aid under the [Legal Services Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md); and
+- (a) an appellant has applied for legal aid under the [Legal Services Act 2011](../2011/4-legal-services-act-2011.md#DLM3142702); and
 - (b) at the time of the case management conference, the application has not been determined.
 
 1908 No 89 Schedule 2 r 713
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 20.13(1): amended, on 1 July 2013, pursuant to [rule 8](../../../secondary-legislation/pco-drafted/2013/214-high-court-amendment-rules-no-2-2013.md#DLM5192055) of the High Court Amendment Rules (No 2) 2013 (SR 2013/214).
+- Schedule 2 rule 20.13(6)(a): amended, on 1 July 2013, pursuant to [rule 8](../../../secondary-legislation/pco-drafted/2013/214-high-court-amendment-rules-no-2-2013.md#DLM5192055) of the High Court Amendment Rules (No 2) 2013 (SR 2013/214).
+
+</details>
 
 <a id="DLM1819537"></a>
 
@@ -17126,7 +17162,7 @@ When a judgment, order, or injunction to which this subpart applies is registere
 
 #### 24.2 Application of Part
 
-This Part applies to matters arising under the [Act](../2006/55-insolvency-act-2006.md#DLM385298) or [Part 4](../1969/52-administration-act-1969.md#DLM393338) of the Administration Act 1969, and to proceedings relating to them in the court, whenever commenced.
+This Part applies to matters arising under the Act or [Part 4](../1969/52-administration-act-1969.md#DLM393338) of the Administration Act 1969, and to proceedings relating to them in the court, whenever commenced.
 
 1908 No 89 Schedule 2 r 820
 
@@ -17165,7 +17201,7 @@ The other Parts of these rules and the general practice of the court apply when 
 Every document filed must—
 
 - (a) comply with the rules in [subpart 3](#DLM1818715) of Part 5 so far as they are applicable and with any necessary modifications; and
-- (b) be headed by the words “In the matter of the [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298), and in the matter of the bankruptcy (or proposal, as the case may be) of”.
+- (b) be headed by the words “In the matter of the Insolvency Act 2006, and in the matter of the bankruptcy (or proposal, as the case may be) of”.
 
 1908 No 89 Schedule 2 r 823
 
@@ -17173,7 +17209,7 @@ Every document filed must—
 
 #### 24.6 Advertising of notices or proceedings
 
-An advertisement of a notice or proceeding that is published in a newspaper circulating in the area in which the proceeding is pending must comply with the advertising requirements of the [Act](../2006/55-insolvency-act-2006.md#DLM385298) or this Part.
+An advertisement of a notice or proceeding that is published in a newspaper circulating in the area in which the proceeding is pending must comply with the advertising requirements of the Act or this Part.
 
 1908 No 89 Schedule 2 r 824
 
@@ -17200,7 +17236,7 @@ Unless otherwise provided in this Part, the court may, in any proceeding, take a
 - (a) the request is founded on a judgment or order of a court; and
 - (b) the Registrar has no knowledge that payment of the debt has occurred.
 
-(3) A bankruptcy notice must be in form B 2 and a certified copy of the judgment or order on which the bankruptcy notice is based must be attached to it.
+(3) A bankruptcy notice must be in [form B 2](#DLM1817918) and a certified copy of the judgment or order on which the bankruptcy notice is based must be attached to it.
 
 (4) The bankruptcy notice must state the amount of any costs claimed.
 
@@ -17659,7 +17695,7 @@ The court may, on an appointee’s application, direct that an account be made, 
 
 #### 24.49 Administration election
 
-A certificate by Public Trust or the Māori Trustee recording an election to administer an insolvent estate under Part 6 of the Act must be in [form B 13](#DLM1817929).
+A certificate by Public Trust or the Māori Trustee recording an election to administer an insolvent estate under [Part 6](../2006/55-insolvency-act-2006.md#DLM387732) of the Act must be in [form B 13](#DLM1817929).
 
 1908 No 89 Schedule 2 r 867
 
@@ -21762,7 +21798,7 @@ Date:
 
 ###### Legal aid
 
-- (2) If you cannot afford to meet the cost of the proceeding, you may be entitled to assistance under the [Legal Services Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) and regulations made under that Act.
+- (2) If you cannot afford to meet the cost of the proceeding, you may be entitled to assistance under the [Legal Services Act 2011](../2011/4-legal-services-act-2011.md#DLM3142702) and regulations made under that Act.
 - (3) *For this paragraph select the statement that applies.*
 
 **Statement A**
@@ -21806,6 +21842,12 @@ Signature:
 | --- |
 | \*Select one. |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 1 form G 3: amended, on 1 July 2013, by [rule 8](../../../secondary-legislation/pco-drafted/2013/214-high-court-amendment-rules-no-2-2013.md#DLM5192055) of the High Court Amendment Rules (No 2) 2013 (SR 2013/214).
+
+</details>
+
 <a id="DLM1817614"></a>
 
 ### G 4 Memorandum to be endorsed on form G 2 in proceeding under Declaratory Judgments Act 1908
@@ -21820,7 +21862,7 @@ Signature:
 
 ###### Legal aid
 
-- (2) If you cannot afford to meet the cost of the proceeding, you may be entitled to assistance under the [Legal Services Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) and regulations made under that Act.
+- (2) If you cannot afford to meet the cost of the proceeding, you may be entitled to assistance under the [Legal Services Act 2011](../2011/4-legal-services-act-2011.md#DLM3142702) and regulations made under that Act.
 - (3) *For this paragraph select the statement that applies.*
 
 **Statement A**
@@ -21877,6 +21919,12 @@ Signature:
 | --- |
 | \*Select one. |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 1 form G 4: amended, on 1 July 2013, pursuant to [rule 8](../../../secondary-legislation/pco-drafted/2013/214-high-court-amendment-rules-no-2-2013.md#DLM5192055) of the High Court Amendment Rules (No 2) 2013 (SR 2013/214).
+
+</details>
+
 <a id="DLM1817615"></a>
 
 ### G 5 Memorandum to be endorsed on form G 2 in proceeding under Family Protection Act 1955
@@ -21891,7 +21939,7 @@ Signature:
 
 ###### Legal aid
 
-- (2) If you cannot afford to meet the cost of the proceeding, you may be entitled to assistance under the [Legal Services Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) and regulations made under that Act.
+- (2) If you cannot afford to meet the cost of the proceeding, you may be entitled to assistance under the [Legal Services Act 2011](../2011/4-legal-services-act-2011.md#DLM3142702) and regulations made under that Act.
 - (3) *For this paragraph select the statement that applies.*
 
 **Statement A**
@@ -21955,6 +22003,12 @@ Signature:
 |  |
 | --- |
 | \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 1 form G 5: amended, on 1 July 2013, pursuant to [rule 8](../../../secondary-legislation/pco-drafted/2013/214-high-court-amendment-rules-no-2-2013.md#DLM5192055) of the High Court Amendment Rules (No 2) 2013 (SR 2013/214).
+
+</details>
 
 <a id="DLM1817616"></a>
 
@@ -22282,7 +22336,7 @@ Signature:
 
 ###### Legal aid
 
-- (2) If you cannot afford to meet the cost of the proceeding, you may be entitled to assistance under the [Legal Services Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) and regulations made under that Act.
+- (2) If you cannot afford to meet the cost of the proceeding, you may be entitled to assistance under the [Legal Services Act 2011](../2011/4-legal-services-act-2011.md#DLM3142702) and regulations made under that Act.
 - (3) *For this paragraph select the statement that applies.*
 
 **Statement A**
@@ -22350,6 +22404,12 @@ Signature:
 | --- |
 | \*Select one. |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 1 form G 13: amended, on 1 July 2013, pursuant to [rule 8](../../../secondary-legislation/pco-drafted/2013/214-high-court-amendment-rules-no-2-2013.md#DLM5192055) of the High Court Amendment Rules (No 2) 2013 (SR 2013/214).
+
+</details>
+
 <a id="DLM1817624"></a>
 
 ### G 14 Third party notice
@@ -22378,7 +22438,7 @@ Signature:
 
 ###### Can I dispute the claims made against the defendant and me?
 
-- (3) Yes. If you want to dispute the plaintiff’s claim against the defendant or the defendant’s claim against you, you must, within 22 working days after the day on which you are served with this notice,—
+- (3) Yes. If you want to dispute the plaintiff’s claim against the defendant or the defendant’s claim against you, you must, within 25 working days after the day on which you are served with this notice,—
   - (a) file in the registry of this court at \[*place*\] a statement of your defence to the plaintiff’s claim or the defendant’s claim, or both, as the case may be; and
   - (b) serve a copy of that statement of defence on the plaintiff and the defendant and on the other parties to the proceeding.
 
@@ -22409,6 +22469,12 @@ Signature:
 | --- |
 | \*Select one. |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 1 form G 14: amended, on 1 July 2013, by [rule 9](../../../secondary-legislation/pco-drafted/2013/214-high-court-amendment-rules-no-2-2013.md#DLM5192056) of the High Court Amendment Rules (No 2) 2013 (SR 2013/214).
+
+</details>
+
 <a id="DLM1817625"></a>
 
 ### G 15 Notice to other defendant
@@ -22425,7 +22491,7 @@ Signature:
 
 ###### Your right to dispute claim
 
-- (2) If you dispute the claim, you must, within 8 working days after the day on which you are served with this notice,—
+- (2) If you dispute the claim, you must, within 10 working days after the day on which you are served with this notice,—
   - (a) file in this registry of the court a statement of your defence to the claim; and
   - (b) serve a copy of that statement of defence on—
     - (i) the claiming defendant, \[*full name*\]; and
@@ -22441,6 +22507,12 @@ Signature:
 |  |
 | --- |
 | \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 1 form G 15: amended, on 1 July 2013, by [rule 10](../../../secondary-legislation/pco-drafted/2013/214-high-court-amendment-rules-no-2-2013.md#DLM5192057) of the High Court Amendment Rules (No 2) 2013 (SR 2013/214).
+
+</details>
 
 <a id="DLM1817626"></a>
 
@@ -22671,7 +22743,11 @@ Fax:
 | --- |
 | \*Select one. |
 
-Sealed: \[*date*\]
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 1 form G 20: amended, on 1 July 2013, by [rule 11](../../../secondary-legislation/pco-drafted/2013/214-high-court-amendment-rules-no-2-2013.md#DLM5192058) of the High Court Amendment Rules (No 2) 2013 (SR 2013/214).
+
+</details>
 
 <a id="DLM1817631"></a>
 
@@ -22717,7 +22793,11 @@ Fax:
 | --- |
 | \*Select one. |
 
-Sealed: \[*date*\]
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 1 form G 21: amended, on 1 July 2013, by [rule 12](../../../secondary-legislation/pco-drafted/2013/214-high-court-amendment-rules-no-2-2013.md#DLM5192059) of the High Court Amendment Rules (No 2) 2013 (SR 2013/214).
+
+</details>
 
 <a id="DLM1817632"></a>
 
@@ -22853,8 +22933,6 @@ Signature:
 | --- |
 | \*Select one. |
 
-Sealed: \[*date*\]
-
 ###### Notes
 
 ###### Allowances and travelling expenses
@@ -22869,6 +22947,7 @@ Sealed: \[*date*\]
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Schedule 1 form G 25: amended, on 1 July 2013, by [rule 13](../../../secondary-legislation/pco-drafted/2013/214-high-court-amendment-rules-no-2-2013.md#DLM5192060) of the High Court Amendment Rules (No 2) 2013 (SR 2013/214).
 - Schedule 2 Schedule 1 form G 25: amended, on 1 December 2009, by [rule 9](../../../secondary-legislation/pco-drafted/2009/334-high-court-amendment-rules-no-2-2009.md#DLM2486519) of the High Court Amendment Rules (No 2) 2009 (SR 2009/334).
 
 </details>
@@ -22906,7 +22985,11 @@ Fax:
 | --- |
 | \*Select one. |
 
-Sealed: \[*date*\]
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 1 form G 26: amended, on 1 July 2013, by [rule 14](../../../secondary-legislation/pco-drafted/2013/214-high-court-amendment-rules-no-2-2013.md#DLM5192061) of the High Court Amendment Rules (No 2) 2013 (SR 2013/214).
+
+</details>
 
 <a id="DLM1817637"></a>
 
@@ -22944,7 +23027,11 @@ Fax:
 | --- |
 | \*Select one. |
 
-Sealed: \[*date*\]
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 1 form G 27: amended, on 1 July 2013, by [rule 15](../../../secondary-legislation/pco-drafted/2013/214-high-court-amendment-rules-no-2-2013.md#DLM5192062) of the High Court Amendment Rules (No 2) 2013 (SR 2013/214).
+
+</details>
 
 <a id="DLM1817638"></a>
 
@@ -23858,6 +23945,12 @@ Signature:
 
 [r 17.40(2)](#DLM1819406)
 
+\*Before the Honourable Justice \[*name, date*\]
+
+|  |
+| --- |
+| \*Omit if order is issued as of right. |
+
 **To** \[*name of liable party*\]
 
 This court orders that your estate, right, title, or interest in possession, remainder, reversion, or expectancy (whether vested or contingent) in \[*land description*\] is charged with payment of the amount for which the entitled party, \[*name*\], may obtain/has obtained\* judgment. The amount charged is $\[*amount*\]†.
@@ -23865,6 +23958,9 @@ This court orders that your estate, right, title, or interest in possession, rem
 |  |
 | --- |
 | \*Select one. |
+
+|  |
+| --- |
 | †If this order seeks less than the full amount for which judgment was sealed, add the following words: “(less than the full amount of the judgment debt)”. |
 
 Date:
@@ -23876,6 +23972,12 @@ Signature:
 |  |
 | --- |
 | \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 1 form E 4: replaced, on 1 July 2013, by [rule 16](../../../secondary-legislation/pco-drafted/2013/214-high-court-amendment-rules-no-2-2013.md#DLM5192025) of the High Court Amendment Rules (No 2) 2013 (SR 2013/214).
+
+</details>
 
 <a id="DLM1817658"></a>
 
@@ -23918,21 +24020,25 @@ Signature:
 
 [r 17.40(2)](#DLM1819406)
 
+Before the Honourable Justice \[*name, date*\]
+
 **To** \[*name of liable party*\]
 
 This court orders that your estate, right, title, or interest in \[*property description*\] be charged with payment of the amount for which the entitled party, \[*name*\], has obtained judgment and $\[*amount*\], being the costs and disbursements incurred in obtaining this order. The total amount charged is $\[*amount*\]\*.
 
 |  |
 | --- |
-| \*If this order seeks less than the full amount for which judgment was sealed, add the following words: “(Less than the full amount of the judgment debt is being charged by this order.)” |
+| \*If this order seeks less than the full amount for which judgment was sealed, add the following words: “(less than the full amount of the judgment debt is being charged by this order)”. |
 
 Date:
 
-Deputy Registrar
+Signature:
+
+(Deputy Registrar)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Schedule 1 form E 6: substituted, on 1 January 2011, by [rule 22](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329003) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+- Schedule 2 Schedule 1 form E 6: replaced, on 1 July 2013, by [rule 17](../../../secondary-legislation/pco-drafted/2013/214-high-court-amendment-rules-no-2-2013.md#DLM5192027) of the High Court Amendment Rules (No 2) 2013 (SR 2013/214).
 
 </details>
 
@@ -25841,7 +25947,7 @@ In the estate of \[*full name, place, occupation*\] (deceased)
 
 **Statement A**
 
-- The probate is on record in the registry of that Registry.
+- The probate is on record in the office of that Registry.
 
 **Statement B**
 
@@ -25871,7 +25977,12 @@ Signature:
 | --- |
 | \*Select one. |
 
-Sealed: \[*date*\]
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 1 form PR 11: amended, on 1 July 2013, by [rule 20(1)](../../../secondary-legislation/pco-drafted/2013/214-high-court-amendment-rules-no-2-2013.md#DLM5192063) of the High Court Amendment Rules (No 2) 2013 (SR 2013/214).
+- Schedule 2 Schedule 1 form PR 11: amended, on 1 July 2013, by [rule 20(2)](../../../secondary-legislation/pco-drafted/2013/214-high-court-amendment-rules-no-2-2013.md#DLM5192063) of the High Court Amendment Rules (No 2) 2013 (SR 2013/214).
+
+</details>
 
 <a id="DLM1817680"></a>
 
@@ -27226,7 +27337,7 @@ Signature:
 
 |  |  |  |  |
 | --- | --- | --- | --- |
-| **Name of** <br>**company** | **Registered**<br> **office** | **Plaintiff's**<br>**solicitor** | **Date of filing of statement of claim** |
+| **Name of**<br>**company** | **Registered**<br>**office** | **Plaintiff's**<br>**solicitor** | **Date of filing of statement of claim** |
 
 Date:
 
@@ -27256,7 +27367,7 @@ The Honourable Justice/Associate Judge\* \[*name*\] today appointed \[*name of t
 
 |  |  |  |  |
 | --- | --- | --- | --- |
-| **Name of** <br>**company** | **Registered**<br> **office** | **Plaintiff's**<br>**solicitor** | **Date of filing of statement of claim** |
+| **Name of**<br>**company** | **Registered**<br>**office** | **Plaintiff's**<br>**solicitor** | **Date of filing of statement of claim** |
 
 Date:
 
@@ -27524,7 +27635,9 @@ Signature:
   - (c) you must satisfy the High Court that you have a counterclaim, set-off, or cross-demand against the judgment creditor—
     - (i) that equals or exceeds the amount claimed by the judgment creditor; and
     - (ii) that you could not put forward in the action or proceeding in which the judgment or order was obtained.
-- (2) The judgment creditor also claims costs against you of $\[*amount*\], which includes a fee of $150 for serving this notice.
+- (2) The judgment creditor also claims costs against you of $\[*amount*\], which includes—
+  - (a) a fee of $\[*amount*\] for filing this notice; and
+  - (b) a fee of $150 for serving this notice.
 - (3) A certified copy of the judgment or order on which this bankruptcy notice is based is attached.
 
 Date:
@@ -27566,7 +27679,7 @@ This notice is issued by \[*name and address of judgment creditor*\] in person b
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Schedule 1 form B 2: amended, on 1 January 2011, by [rule 35(1)](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329059) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+- Schedule 2 Schedule 1 form B 2: amended, on 1 July 2013, by [rule 21](../../../secondary-legislation/pco-drafted/2013/214-high-court-amendment-rules-no-2-2013.md#DLM5192033) of the High Court Amendment Rules (No 2) 2013 (SR 2013/214).
 - Schedule 2 Schedule 1 form B 2: amended, on 1 January 2011, by [rule 35(2)](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329059) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
 - Schedule 2 Schedule 1 form B 2: amended, on 1 January 2011, by [rule 35(3)](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329059) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
 
@@ -28474,11 +28587,12 @@ Deputy Registrar
 
 ## Schedule 7 Standard directions for appeals by way of case stated and references under Part 21
 
-[r 7.5(8)](#DLM1818862)
+[r 7.25(2)](#DLM1818884)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2 Schedule 7: substituted, on 1 February 2009, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md) of the Judicature (High Court Rules) Amendment Act 2008 (2008 No 90).
+- Schedule 2 Schedule 7 heading: amended, on 1 July 2013, by [rule 22](../../../secondary-legislation/pco-drafted/2013/214-high-court-amendment-rules-no-2-2013.md#DLM5192064) of the High Court Amendment Rules (No 2) 2013 (SR 2013/214).
 
 </details>
 
@@ -29143,7 +29257,7 @@ Anand Satyanand, Governor-General
 
 At Wellington this 15th day of October 2007
 
-Present:<br> His Excellency the Governor-General in Council
+Present:<br>His Excellency the Governor-General in Council
 
 Pursuant to section 51C of the Judicature Act 1908, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Right Honourable the Chief Justice and 2 other members of the Rules Committee (of whom at least 1 was a Judge of the High Court), makes the following rules.
 
@@ -29429,7 +29543,7 @@ Date of notification in *Gazette*: 4 November 2010.
 
 ### 1 General
 
-This is a reprint of the Judicature Act 1908. The reprint incorporates all the amendments to the Act as at 4 June 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Judicature Act 1908. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -29470,6 +29584,10 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+[High Court Amendment Rules (No 2) 2013](../../../secondary-legislation/pco-drafted/2013/214-high-court-amendment-rules-no-2-2013.md#DLM5192044) (SR 2013/214)
+
+[High Court (Cultural Property (Protection in Armed Conflict) Act 2012) Amendment Rules 2013](../../../secondary-legislation/pco-drafted/2013/196-high-court-cultural-property-protection-in-armed-conflict-act-2012-amendment.md#DLM5193605) (SR 2013/196)
+
 [High Court Amendment Rules 2013](../../../secondary-legislation/pco-drafted/2013/128-high-court-amendment-rules-2013.md#DLM5049400) (SR 2013/128)
 
 [High Court Amendment Rules (No 2) 2012](../../../secondary-legislation/pco-drafted/2012/409-high-court-amendment-rules-no-2-2012.md#DLM4894877) (SR 2012/409)
@@ -29477,6 +29595,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 [High Court Amendment Rules 2012](../../../secondary-legislation/pco-drafted/2012/93-high-court-amendment-rules-2012.md#DLM4448200) (SR 2012/93)
 
 [Judicature Amendment Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/11-judicature-amendment-act-2012.md) (2012 No 11)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [High Court Amendment Rules (No 2) 2011](../../../secondary-legislation/pco-drafted/2011/351-high-court-amendment-rules-no-2-2011.md#DLM4047940) (SR 2011/351)
 
