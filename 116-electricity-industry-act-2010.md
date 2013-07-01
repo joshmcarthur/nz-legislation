@@ -9,9 +9,9 @@ assent: "2010-10-05"
 
 # Electricity Industry Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/116-electricity-industry-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/116-electricity-industry-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/116-electricity-industry-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/116/en/2012-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/116-electricity-industry-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/116-electricity-industry-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/116-electricity-industry-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/116/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 December 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 5 October 2010
 
@@ -635,9 +635,16 @@ SR 2003/374 [r 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 31 Offences relating to registration
 
-(1) An industry participant that fails, without reasonable excuse, to register as an industry participant commits an offence and is liable on summary conviction to a fine not exceeding $20,000.
+(1) An industry participant that fails, without reasonable excuse, to register as an industry participant commits an offence and is liable on conviction to a fine not exceeding $20,000.
 
-(2) A registered industry participant commits an offence, and is liable on summary conviction to a fine not exceeding $20,000, if it knows or ought to know that the information recorded for it on the register is wrong or incomplete and it fails to supply updated information as required by [section 29(2)](#DLM2634359).
+(2) A registered industry participant commits an offence, and is liable on conviction to a fine not exceeding $20,000, if it knows or ought to know that the information recorded for it on the register is wrong or incomplete and it fails to supply updated information as required by [section 29(2)](#DLM2634359).
+
+<details><summary>Amendment history</summary>
+
+- Section 31(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 31(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2634362"></a>
 
@@ -1097,9 +1104,15 @@ SR 2003/374 [r 109](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 57 Offence to breach certain orders of Rulings Panel
 
-An industry participant that breaches a compliance order made under [section 54(1)(f)](#DLM2634394), or an order made under section 54(1)(c), commits an offence and is liable on summary conviction to a fine not exceeding $20,000.
+An industry participant that breaches a compliance order made under [section 54(1)(f)](#DLM2634394), or an order made under section 54(1)(c), commits an offence and is liable on conviction to a fine not exceeding $20,000.
 
 SR 2003/374 [r 108](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 57: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2634398"></a>
 
@@ -1128,12 +1141,18 @@ SR 2003/374 [rr 138(1)](https://github.com/joshmcarthur/nz-legislation/blob/guid
 
 #### 60 Offences relating to suspension and termination orders
 
-An industry participant commits an offence, and is liable on summary conviction to a fine not exceeding $20,000, if it fails to comply with—
+An industry participant commits an offence, and is liable on conviction to a fine not exceeding $20,000, if it fails to comply with—
 
 - (a) a suspension order or a termination order; or
 - (b) any direction or arrangement made by the Rulings Panel under the regulations in relation to a suspension order or a termination order.
 
 SR 2003/374 [r 139](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 60: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM3120000"></a>
 
@@ -1441,9 +1460,15 @@ In this Part and [Schedules 2](#DLM2510077) and [3](#DLM2634653), unless the con
 - (a) refuses or knowingly fails to comply with this section; or
 - (b) allows a use-of-systems agreement or a certificate to be publicised or provided to the Authority knowing that it is false or misleading in a material particular.
 
-(6) Every director who commits an offence under subsection (5) is liable on summary conviction to a fine not exceeding $200,000.
+(6) Every director who commits an offence under subsection (5) is liable on conviction to a fine not exceeding $200,000.
 
 1998 No 88 [s 17F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 77(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2634470"></a>
 
@@ -1464,7 +1489,13 @@ In this Part and [Schedules 2](#DLM2510077) and [3](#DLM2634653), unless the con
 - (a) any agreement to acquire the assets or voting securities of another retailer (regardless of whether any, or only nominal, consideration is attributed to customers) as a result of which there is a transfer of responsibility for retailing electricity to customers; and
 - (b) any consideration that is directly or indirectly or in whole or in part in respect of the transfer of any of another retailer's customers or customer accounts.
 
-(5) Every person commits an offence who knowingly fails to comply with this section and is liable on summary conviction to a fine not exceeding $500,000.
+(5) Every person commits an offence who knowingly fails to comply with this section and is liable on conviction to a fine not exceeding $500,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 78(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2634471"></a>
 
@@ -1485,7 +1516,13 @@ In this Part and [Schedules 2](#DLM2510077) and [3](#DLM2634653), unless the con
 
 (4) In this section, **connected retailer** has the same meaning as in section 77.
 
-(5) Every director and trustee commits an offence who knowingly fails to comply with this section and is liable on summary conviction to a fine not exceeding $200,000.
+(5) Every director and trustee commits an offence who knowingly fails to comply with this section and is liable on conviction to a fine not exceeding $200,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 79(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2634472"></a>
 
@@ -1622,9 +1659,15 @@ This Part extends to persons outside New Zealand who are involved in a distribut
 - (a) refuses or knowingly fails to comply with this section; or
 - (b) provides the statement to the Authority knowing that it is false or misleading in a material particular.
 
-(6) Every director who commits an offence under subsection (5) is liable on summary conviction to a fine not exceeding $200,000.
+(6) Every director who commits an offence under subsection (5) is liable on conviction to a fine not exceeding $200,000.
 
 1998 No 88 [s 70A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 88(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2634485"></a>
 
@@ -1639,9 +1682,15 @@ This Part extends to persons outside New Zealand who are involved in a distribut
 - (a) refuses or knowingly fails to comply with this section; or
 - (b) provides the statement to the Authority knowing that it is false or misleading in a material particular.
 
-(4) Every person who commits an offence under subsection (3) is liable on summary conviction to a fine not exceeding $200,000.
+(4) Every person who commits an offence under subsection (3) is liable on conviction to a fine not exceeding $200,000.
 
 1998 No 88 [s 70B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 89(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Exemptions
 
@@ -1740,7 +1789,7 @@ Any question under this Part or [Schedule 2](#DLM2510077) or [3](#DLM2634653) is
 
 (1) Transpower (other than in its capacity as system operator), and every distributor and retailer, must be a member of the dispute resolution scheme, unless exempt under subsection (3).
 
-(2) A person commits an offence and is liable on summary conviction to a fine not exceeding $100,000 if the person knowingly refuses or fails to become a member of the dispute resolution scheme.
+(2) A person commits an offence and is liable on conviction to a fine not exceeding $100,000 if the person knowingly refuses or fails to become a member of the dispute resolution scheme.
 
 (3) A person need not be a member of a dispute resolution scheme if—
 
@@ -1759,6 +1808,12 @@ Any question under this Part or [Schedule 2](#DLM2510077) or [3](#DLM2634653) is
 (6) To avoid doubt, an individual exemption notice issued under subsection (3)(b) is not a regulation for any purpose.
 
 (7) The Ministry must publicise a list of all current class and individual exemptions.
+
+<details><summary>Amendment history</summary>
+
+- Section 96(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2634498"></a>
 
@@ -1781,9 +1836,15 @@ Any question under this Part or [Schedule 2](#DLM2510077) or [3](#DLM2634653) is
 
 #### 98 Offence to fail to comply with District Court order
 
-(1) A member or former member of the dispute resolution scheme who, knowing that the member or former member is subject to an order made under [section 97](#DLM2634498), fails to comply with the order, or fails to comply with the order within the time or in the manner required by the order, commits an offence and is liable on summary conviction to a fine not exceeding $100,000.
+(1) A member or former member of the dispute resolution scheme who, knowing that the member or former member is subject to an order made under [section 97](#DLM2634498), fails to comply with the order, or fails to comply with the order within the time or in the manner required by the order, commits an offence and is liable on conviction to a fine not exceeding $100,000.
 
 (2) Nothing in this section applies to an order or part of an order of a District Court referred to in [section 97(4)](#DLM2634498).
+
+<details><summary>Amendment history</summary>
+
+- Section 98(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2634500"></a>
 
@@ -1866,13 +1927,19 @@ The trustees of a customer trust and the trustees of a community trust must, wit
 
 (1) The trustees of a customer trust and the trustees of a community trust must comply with [sections 99 to 103](#DLM2634501), rather than [section 46A](../1992/56-energy-companies-act-1992.md#DLM267781) of the Energy Companies Act 1992.
 
-(2) Every trustee commits an offence and is liable on summary conviction to a fine not exceeding $200,000 who, without lawful justification or excuse, knowingly acts in breach of, or fails to comply in any respect with, any provision of [sections 99 to 103](#DLM2634501).
+(2) Every trustee commits an offence and is liable on conviction to a fine not exceeding $200,000 who, without lawful justification or excuse, knowingly acts in breach of, or fails to comply in any respect with, any provision of [sections 99 to 103](#DLM2634501).
 
 (3) Except as provided in subsection (1), nothing in [sections 99 to 103](#DLM2634501) limits any other enactment or rule of law concerning the maintenance and auditing of the financial statements of a trust.
 
 (4) For the purpose of enforcing [sections 99 to 103](#DLM2634501) and any regulations made under [section 114](#DLM2634530), the Authority's monitoring, investigation, and enforcement powers in [Part 2](#DLM2634327) apply to trustees of customer trusts and trustees of consumer trusts as if those trustees were industry participants.
 
 1992 No 122 [s 158F](../1992/122-electricity-act-1992.md#DLM283329)
+
+<details><summary>Amendment history</summary>
+
+- Section 104(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2634507"></a>
 
@@ -1894,7 +1961,7 @@ The trustees of a customer trust and the trustees of a community trust must, wit
 
 (3) The obligation in subsection (2) is subject to anything to the contrary in the [Electricity Act 1992](../1992/122-electricity-act-1992.md#DLM281857), any regulations made under [section 169](../1992/122-electricity-act-1992.md#DLM283361) of that Act, or any written agreement, entered into before this section comes into force, between the distributor and a landowner who is, or would be but for the agreement, affected by the obligation.
 
-(4) A distributor who is obliged under subsection (2) to supply line function services or electricity from an alternative source to a place commits an offence, and is liable on summary conviction to a fine not exceeding $10,000 and to a further fine not exceeding $1,000 for every day or part of a day during which the offence continues, if the distributor,—
+(4) A distributor who is obliged under subsection (2) to supply line function services or electricity from an alternative source to a place commits an offence, and is liable on conviction to a fine not exceeding $10,000 and to a further fine not exceeding $1,000 for every day or part of a day during which the offence continues, if the distributor,—
 
 - (a) having been made aware that supply to the place has ceased in the circumstances described in [section 106(2)(a)](#DLM2634513), fails to resume supply as soon as is reasonable in the circumstances; or
 - (b) knowingly ceases to supply line function services or electricity (as the case may be) to the place, other than in the circumstances described in [section 106(2)(b) or (c)](#DLM2634513).
@@ -1906,6 +1973,12 @@ The trustees of a customer trust and the trustees of a community trust must, wit
 **supplying electricity from an alternative source** means supplying a place with electricity from a source other than a distributor's network, and includes, if necessary, supplying the associated line function services to deliver that electricity.
 
 1992 No 122 [s 62](../1992/122-electricity-act-1992.md#DLM282833)
+
+<details><summary>Amendment history</summary>
+
+- Section 105(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2634513"></a>
 
@@ -2021,7 +2094,7 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 - (h) prescribing determinations, orders, or directions, or imposing limits on any determinations, orders, or directions, that the Rulings Panel may make in relation to specific kinds of appeals and disputes (whether those appeals and disputes are identified in the regulations or the Code), and providing for any associated rights of appeal:
 - (i) restricting or limiting the amount of liability of, or the amount of any penalty that may be imposed upon, an industry participant or class of industry participant:
 - (j) identifying regulations the breach of which are to be treated as a breach of the Code:
-- (k) providing for offences, punishable on summary conviction by a fine not exceeding $20,000, for breaching any regulation made under this section or breaching any order made by the Rulings Panel under the regulations.
+- (k) providing for offences, punishable on conviction by a fine not exceeding $20,000, for breaching any regulation made under this section or breaching any order made by the Rulings Panel under the regulations.
 
 (2) The requirement in subsection (1) to consult with the Authority does not apply to the first regulations made under this section if—
 
@@ -2029,6 +2102,12 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 - (b) the Minister or the Electricity Commission has consulted with interested parties on any material changes.
 
 1992 No 122 [ss 172D](../1992/122-electricity-act-1992.md#DLM283728), [172K(a)](../1992/122-electricity-act-1992.md#DLM283754)
+
+<details><summary>Amendment history</summary>
+
+- Section 112(1)(k): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2634528"></a>
 
@@ -2048,7 +2127,7 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 - (d) regulate distributors’ and retailers’ dealings with domestic consumers and small businesses, including requiring distributors and retailers to comply with any policies, practices, procedures, guidelines, or model contracts or clauses in contracts, that are set out or referred to in the regulations:
 - (e) regulate the rate of change in the prices charged by distributors to rural consumers on a network as compared with the rate of change in the prices charged to comparable non-rural consumers on the same network:
 - (f) regulate the rate of change in the prices charged to consumers supplied with electricity from an alternative source under section 105:
-- (g) provide for offences, punishable on summary conviction by a fine prescribed by the regulations but not exceeding $100,000, for breaching any regulation made under this section.
+- (g) provide for offences, punishable on conviction by a fine prescribed by the regulations but not exceeding $100,000, for breaching any regulation made under this section.
 
 (3) Regulations made under this section may include any other provisions necessary or desirable for monitoring and enforcing compliance with the regulations.
 
@@ -2068,6 +2147,12 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 (7) The [Electricity (Low Fixed Charge Tariff Option for Domestic Consumers) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/272-electricity-low-fixed-charge-tariff-option-for-domestic-consumers-regulations.md#DLM283613) are deemed to have been made under this section.
 
 1992 No 122 [ss 172B](../1992/122-electricity-act-1992.md#DLM283703), [172D](../1992/122-electricity-act-1992.md#DLM283728)
+
+<details><summary>Amendment history</summary>
+
+- Section 113(2)(g): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2634530"></a>
 
@@ -4120,7 +4205,7 @@ Revoke.
 
 ### 1 General
 
-This is a reprint of the Electricity Industry Act 2010. The reprint incorporates all the amendments to the Act as at 12 December 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Electricity Industry Act 2010. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -4164,3 +4249,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 [Electricity Industry Amendment Act 2012](../2012/102-electricity-industry-amendment-act-2012.md#DLM4989903) (2012 No 102)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 239](../2012/24-search-and-surveillance-act-2012.md#DLM4356303)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
