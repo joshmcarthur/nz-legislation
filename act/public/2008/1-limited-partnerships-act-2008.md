@@ -9,9 +9,9 @@ assent: "2008-03-13"
 
 # Limited Partnerships Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/1-limited-partnerships-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/1-limited-partnerships-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/1-limited-partnerships-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/1/en/2012-02-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/1-limited-partnerships-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/1-limited-partnerships-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/1-limited-partnerships-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/1/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 February 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 13 March 2008
 
@@ -421,10 +421,18 @@ In any case where this Act requires something to be done by the general partner 
 
 (6) If a limited partnership fails to comply with subsection (3) or (5),—
 
-- (a) the limited partnership commits an offence and is liable on summary conviction to a fine not exceeding $5,000; and
-- (b) every general partner of the limited partnership commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
+- (a) the limited partnership commits an offence and is liable on conviction to a fine not exceeding $5,000; and
+- (b) every general partner of the limited partnership commits an offence and is liable on conviction to a fine not exceeding $5,000.
 
-(7) A person who contravenes subsection (2) commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
+(7) A person who contravenes subsection (2) commits an offence and is liable on conviction to a fine not exceeding $5,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 32(6)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 32(6)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 32(7): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1139180"></a>
 
@@ -541,7 +549,13 @@ A distribution must be authorised in writing by each general partner.
 
 (3) Each general partner who authorises a distribution must sign a certificate stating that, in that person’s opinion, the limited partnership will, immediately after the distribution, be solvent and the grounds for that opinion.
 
-(4) A general partner who fails to comply with subsection (3) commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
+(4) A general partner who fails to comply with subsection (3) commits an offence and is liable on conviction to a fine not exceeding $5,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 41(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1139191"></a>
 
@@ -750,7 +764,13 @@ The Registrar must update the information contained in a register as soon as pra
 
 (2) The change must be notified within 10 working days.
 
-(3) If the general partners fail to comply with this section, each general partner commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+(3) If the general partners fail to comply with this section, each general partner commits an offence and is liable on conviction to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 59(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1139215"></a>
 
@@ -762,7 +782,13 @@ The Registrar must update the information contained in a register as soon as pra
 
 (3) The consent must be in the prescribed form.
 
-(4) If the general partners fail to comply with this section, each general partner commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+(4) If the general partners fail to comply with this section, each general partner commits an offence and is liable on conviction to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 60(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1139217"></a>
 
@@ -906,9 +932,15 @@ A person who searches a register for personal information for a purpose that is 
 - (a) by the date stated in the notice; or
 - (b) if it appeals to the Court and the appeal is dismissed, within 5 working days after the decision of the Court.
 
-(6) If a limited partnership fails to comply with this section, every general partner of the limited partnership commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
+(6) If a limited partnership fails to comply with this section, every general partner of the limited partnership commits an offence and is liable on conviction to a fine not exceeding $5,000.
 
 1993 No 105 [s 188](../1993/105-companies-act-1993.md#DLM320860)
+
+<details><summary>Amendment history</summary>
+
+- Section 69(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1139227"></a>
 
@@ -980,8 +1012,15 @@ Any document may be served on a limited partnership by—
 
 (4) If the limited partnership fails to comply with the requirements of this section,—
 
-- (a) the limited partnership commits an offence and is liable on summary conviction to a fine not exceeding $10,000; and
-- (b) each general partner commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+- (a) the limited partnership commits an offence and is liable on conviction to a fine not exceeding $10,000; and
+- (b) each general partner commits an offence and is liable on conviction to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 74(4)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 74(4)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1139233"></a>
 
@@ -999,7 +1038,7 @@ Any document may be served on a limited partnership by—
 - (a) an entity or a reporting entity were a reference to a limited partnership:
 - (b) the directors were a reference to the general partners.
 
-(4) Where financial statements in relation to a limited partnership are not completed and signed within the time specified in subsection (1), every general partner of the limited partnership commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+(4) Where financial statements in relation to a limited partnership are not completed and signed within the time specified in subsection (1), every general partner of the limited partnership commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 (5) It is a defence to a general partner of a limited partnership charged with an offence under subsection (4) if the general partner proves that—
 
@@ -1007,7 +1046,14 @@ Any document may be served on a limited partnership by—
 - (b) the general partner took all reasonable and proper steps to ensure that financial statements in relation to the limited partnership were completed and signed within the time specified in subsection (1); or
 - (c) in the circumstances the general partner could not reasonably have been expected to take steps to ensure that financial statements in relation to the limited partnership were completed and signed within the time specified in subsection (1).
 
-(6) Notwithstanding anything to the contrary in the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), an information for an offence under subsection (4) may be laid at any time within 3 years after the date of the offence.
+(6) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence under subsection (4) ends on the date that is 3 years after the date on which the offence was committed.
+
+<details><summary>Amendment history</summary>
+
+- Section 75(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 75(6): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1139235"></a>
 
@@ -1039,9 +1085,15 @@ Any document may be served on a limited partnership by—
 
 (8) For the purposes of this section, **prescribed** means prescribed by regulations made under this Act or by the Registrar by notice in the *Gazette*.
 
-(9) If the general partners of a limited partnership fail to comply with subsection (1) or (2), every general partner of the limited partnership commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+(9) If the general partners of a limited partnership fail to comply with subsection (1) or (2), every general partner of the limited partnership commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 1993 No 105 [s 214](../1993/105-companies-act-1993.md#DLM321131)
+
+<details><summary>Amendment history</summary>
+
+- Section 76(9): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1139237"></a>
 
@@ -1079,7 +1131,7 @@ Any document may be served on a limited partnership by—
 
 (4) A person must not obstruct or hinder the Registrar or a person authorised by the Registrar while exercising a power conferred by subsection (1).
 
-(5) Any person who fails to comply with a requirement under subsection (2) or acts in contravention of subsection (4) commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+(5) Any person who fails to comply with a requirement under subsection (2) or acts in contravention of subsection (4) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 (6) In this section, **relevant document**, in relation to a limited partnership, means a document that contains information relating to—
 
@@ -1087,6 +1139,12 @@ Any document may be served on a limited partnership by—
 - (b) money or other property that is, or has been, managed, supervised, controlled, or held in trust by or for the limited partnership.
 
 1993 No 105 [s 365](../1993/105-companies-act-1993.md#DLM323213)
+
+<details><summary>Amendment history</summary>
+
+- Section 78(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1139240"></a>
 
@@ -1109,13 +1167,14 @@ Any document may be served on a limited partnership by—
 - (d) to the extent that the information, or information contained in the document or report, is available under any Act or in a public document; or
 - (e) subject to the approval of the Registrar, to a liquidator for the purposes of the liquidation of a limited partnership.
 
-(4) A person who fails to comply with this section commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+(4) A person who fails to comply with this section commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 1993 No 105 [s 366](../1993/105-companies-act-1993.md#DLM323220)
 
 <details><summary>Amendment history</summary>
 
 - Section 79(2): amended, on 25 February 2012, by [section 5](../2012/12-limited-partnerships-amendment-act-2012.md#DLM4014412) of the Limited Partnerships Amendment Act 2012 (2012 No 12).
+- Section 79(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1464,10 +1523,17 @@ On notification of the completion of the liquidation of a limited partnership, t
 
 (4) If an overseas limited partnership fails to comply with this section,—
 
-- (a) the overseas limited partnership commits an offence and is liable on summary conviction to a fine not exceeding $10,000; and
-- (b) every general partner of the overseas limited partnership commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+- (a) the overseas limited partnership commits an offence and is liable on conviction to a fine not exceeding $10,000; and
+- (b) every general partner of the overseas limited partnership commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 1993 No 105 [s 334](../1993/105-companies-act-1993.md#DLM322866)
+
+<details><summary>Amendment history</summary>
+
+- Section 104(4)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 104(4)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1139275"></a>
 
@@ -1551,10 +1617,17 @@ A failure by an overseas limited partnership to comply with [section 104](#DLM11
 
 (2) If an overseas limited partnership fails to comply with subsection (1),—
 
-- (a) the overseas limited partnership commits an offence and is liable on summary conviction to a fine not exceeding $10,000; and
-- (b) every general partner of the overseas limited partnership commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+- (a) the overseas limited partnership commits an offence and is liable on conviction to a fine not exceeding $10,000; and
+- (b) every general partner of the overseas limited partnership commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 1993 No 105 [s 339](../1993/105-companies-act-1993.md#DLM322872)
+
+<details><summary>Amendment history</summary>
+
+- Section 110(2)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 110(2)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1139281"></a>
 
@@ -1582,10 +1655,17 @@ A failure by an overseas limited partnership to comply with [section 104](#DLM11
 
 (6) If an overseas limited partnership fails to comply with subsection (1) or (2),—
 
-- (a) the overseas limited partnership commits an offence and is liable on summary conviction to a fine not exceeding $10,000; and
-- (b) every general partner of the overseas limited partnership commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+- (a) the overseas limited partnership commits an offence and is liable on conviction to a fine not exceeding $10,000; and
+- (b) every general partner of the overseas limited partnership commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 1993 No 105 [s 340](../1993/105-companies-act-1993.md#DLM322876)
+
+<details><summary>Amendment history</summary>
+
+- Section 112(6)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 112(6)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1139283"></a>
 
@@ -1803,7 +1883,7 @@ The following is the list of activities that do not constitute taking part in th
 
 ### 1 General
 
-This is a reprint of the Limited Partnerships Act 2008. The reprint incorporates all the amendments to the Act as at 25 February 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Limited Partnerships Act 2008. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1845,6 +1925,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Limited Partnerships Amendment Act 2012](../2012/12-limited-partnerships-amendment-act-2012.md#DLM4014400) (2012 No 12)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Financial Markets Authority Act 2011 (2011 No 5): [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793)
 
