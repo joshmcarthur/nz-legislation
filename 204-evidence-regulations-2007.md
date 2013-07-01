@@ -10,9 +10,9 @@ gazetted: "2007-07-26"
 
 # Evidence Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/204/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/204/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 July 2013
 
 Anand Satyanand, Governor-General
 
@@ -95,11 +95,12 @@ In these regulations, unless the context otherwise requires,—
 This subpart applies to the video recording of the evidence of a witness if—
 
 - (a) it is intended that the video record may be offered later by the prosecution in a criminal proceeding as evidence in the proceeding; and
-- (b) the informant in the proceeding is a constable.
+- (b) the prosecutor in the proceeding is a constable.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 4: substituted, on 12 September 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/297-evidence-amendment-regulations-2008.md) of the Evidence Amendment Regulations 2008 (SR 2008/297).
+- Regulation 4(b): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Regulation 4(b): amended, on 1 October 2008, pursuant to [section 116(a)(i)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -369,8 +370,8 @@ The Police may only show a working copy for the following purposes:
   - (ii) any care or protection proceeding ought to be instituted:
 - (b) to allow any of the following persons to know the case against them:
   - (i) a person suspected of having committed an offence to which the video record relates:
-  - (ii) a defendant to any charge laid in relation to which the video record may be used in evidence:
-  - (iii) an accused against whom an indictment has been filed in relation to which the video record may be used in evidence:
+  - (ii) a defendant to any charge filed in relation to which the video record may be used in evidence:
+  - (iii) *\[Revoked\]*
 - (c) to allow any lawyer representing any person referred to in paragraph (b) to view it:
 - (d) to allow the witness to view it:
 - (e) for the purpose of making a transcript:
@@ -385,6 +386,8 @@ SR 1990/164 r 10
 
 <details><summary>Amendment history</summary>
 
+- Regulation 20(b)(ii): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Regulation 20(b)(iii): revoked, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Regulation 20(d): amended, on 12 September 2008, by [regulation 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/297-evidence-amendment-regulations-2008.md) of the Evidence Amendment Regulations 2008 (SR 2008/297).
 - Regulation 20(f): amended, on 12 September 2008, by [regulation 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/297-evidence-amendment-regulations-2008.md) of the Evidence Amendment Regulations 2008 (SR 2008/297).
 
@@ -396,7 +399,7 @@ SR 1990/164 r 10
 
 #### 21 Responsible department may request video record of certain complainants
 
-(1) The responsible department may ask the Police for a copy of a video record of a child complainant or any other complainant of the kind described in [section 185CA(1)(a)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313749) of the Summary Proceedings Act 1957 for the following purposes:
+(1) The responsible department may ask the Police for a copy of a video record of a child complainant for the following purposes:
 
 - (a) allowing the complainant to view the video record:
 - (b) enabling the Director-General of the responsible department, or any social worker employed by the responsible department, to discharge his or her duties under an enactment.
@@ -414,11 +417,17 @@ SR 1990/164 r 10
 
 SR 1990/164 r 11A
 
+<details><summary>Amendment history</summary>
+
+- Regulation 21(1): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM443426"></a>
 
 #### 22 Family Court Judge may request video record of certain complainants
 
-(1) A Family Court Judge may ask the Police for a copy of a video record of a child complainant or any other complainant of the kind described in [section 185CA(1)(a)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313749) of the Summary Proceedings Act 1957 (the **child**) for the Family Court for any of the following purposes:
+(1) A Family Court Judge may ask the Police for a copy of a video record of a child complainant (the **child**) for the Family Court for any of the following purposes:
 
 - (a) allowing parties to a proceeding under the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232) or the lawyer for any of those parties to view the video record:
 - (b) assisting a person that the Family Court Judge considers qualified to prepare a cultural, medical, psychiatric, or psychological report on the child under [section 133](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317963) of the Care of Children Act 2004:
@@ -447,6 +456,12 @@ SR 1990/164 r 11A
 (7) This regulation does not affect whether or not a video record is admissible as evidence in any proceeding.
 
 SR 1990/164 r 11B
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22(1): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM443428"></a>
 
@@ -562,18 +577,22 @@ SR 1990/164 r 13C
 
 <a id="DLM443435"></a>
 
-#### 28 Prosecutor to give transcript to defence before preliminary hearing or defended summary hearing
+#### 28 Prosecutor to give transcript to defence after defendant pleads not guilty
 
-(1) The prosecutor must ensure a typed transcript of a working copy is given to the defendant or the defendant's lawyer,—
-
-- (a) if there is to be a preliminary hearing, at least 7 days before the date on which a video record is given in evidence at a preliminary hearing:
-- (b) if the defendant is to be tried summarily, as soon as is reasonably practicable after the defendant has pleaded not guilty.
+(1) The prosecutor must ensure a typed transcript of a working copy is given to the defendant or the defendant's lawyer as soon as practicable after the defendant has pleaded not guilty.
 
 (2) The typed transcript is to be prepared by the Police.
 
 (3) The court may adjourn the hearing to allow further time for the defendant to consider the transcript if satisfied that subclause (1) has not been complied with.
 
 SR 1990/164 r 13
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28 heading: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Regulation 28(1): replaced, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM443436"></a>
 
@@ -939,7 +958,7 @@ Date of notification in *Gazette*: 26 July 2007.
 
 ### 1 General
 
-This is a reprint of the *\[name of principal Act/Regulations reprinted\]*. The reprint incorporates all the amendments to the *\[type of legislation\]* as at *\[date of reprint\]*, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Evidence Regulations 2007. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -979,6 +998,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Policing Act 2008 (2008 No 72): [sections 116(a)(i)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349), [130(3)](../../../act/public/2008/72-policing-act-2008.md#DLM1102383)
 
