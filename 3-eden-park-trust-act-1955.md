@@ -9,9 +9,9 @@ assent: "1955-09-30"
 
 # Eden Park Trust Act 1955
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1955/3-eden-park-trust-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1955/3-eden-park-trust-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1955/3-eden-park-trust-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/private/1955/3/en/2009-09-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1955/3-eden-park-trust-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1955/3-eden-park-trust-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1955/3-eden-park-trust-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/private/1955/3/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 September 2009
+**Version as at:** 1 July 2013
 
 **Assent:** 30 September 1955
 
@@ -283,10 +283,11 @@ The Trust Board must hold and manage the trust property upon trust subject to th
 
 #### 19 Penalty for breach of by-law
 
-Every person who commits any breach of any by-law under this Act is liable to a fine not exceeding $500, and shall also be liable to pay damages in respect of any injury done by such person. All such fines and damages may be recovered in a summary way, and when so recovered shall be paid without deduction to the Trust Board.
+Every person who commits any breach of any by-law under this Act is liable on conviction to a fine not exceeding $500, and shall also be liable to pay damages in respect of any injury done by such person. All such fines and damages may be recovered in accordance with [Part 3](../../public/1957/87-summary-proceedings-act-1957.md#DLM311863) of the Summary Proceedings Act 1957, and when so recovered shall be paid without deduction to the Trust Board.
 
 <details><summary>Amendment history</summary>
 
+- Section 19: amended, on 1 July 2013, by [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 19: amended, on 21 September 2009, by [section 10](../2009/1-eden-park-trust-amendment-act-2009.md#DLM1919739) of the Eden Park Trust Amendment Act 2009 (2009 No 1 (P)).
 
 </details>
@@ -825,6 +826,8 @@ except losses or liabilities arising from their own dishonesty, willful default 
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM102307"></a>
 
 ## Schedule 3
@@ -834,6 +837,8 @@ except losses or liabilities arising from their own dishonesty, willful default 
 - Schedule 3: repealed, on 21 September 2009, by [section 11](../2009/1-eden-park-trust-amendment-act-2009.md#DLM1919740) of the Eden Park Trust Amendment Act 2009 (2009 No 1 (P)).
 
 </details>
+
+*\[Repealed\]*
 
 **Eden Park Trust Amendment Act 2009**
 
@@ -869,9 +874,15 @@ This Act comes into force on the 30th day after the date on which it receives th
 
 **former trustees** means any person who held office as a trustee under the principal Act before the commencement of this Act
 
-**offence** means any act or omission for which anyone can be punished under the Crimes Act 1961 or under any other enactment, whether on conviction on indictment or on summary conviction
+**offence** means any act or omission for which anyone can be punished on conviction under the Crimes Act 1961 or any other enactment
 
 **Trust Board** has the same meaning as in section 2(1) of the principal Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 12(4) **offence**: replaced, on 1 July 2013, by [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 #### 13 Trust terms
 
@@ -886,7 +897,7 @@ This Act comes into force on the 30th day after the date on which it receives th
 
 ### 1 General
 
-This is a reprint of the Eden Park Trust Act 1955. The reprint incorporates all the amendments to the Act as at 21 September 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Eden Park Trust Act 1955. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -926,6 +937,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Eden Park Trust Amendment Act 2009](../2009/1-eden-park-trust-amendment-act-2009.md#DLM1919700) (2009 No 1 (P))
 
