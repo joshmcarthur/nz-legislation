@@ -9,9 +9,9 @@ assent: "1993-08-10"
 
 # Earthquake Commission Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/84-earthquake-commission-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/84-earthquake-commission-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/84/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/84-earthquake-commission-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/84-earthquake-commission-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/84/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 1 July 2013
 
 **Assent:** 10 August 1993
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Earthquake Commission.
+This Act is administered by the Treasury.
 
 An Act to make provision with respect to the insurance of residential property against damage caused by certain natural disasters
 
@@ -671,19 +671,26 @@ under this section as witnesses have in courts of law.
 
 #### 35 Offences
 
-(1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $2,000 who—
+(1) Every person commits an offence and is liable on conviction to a fine not exceeding $2,000 who—
 
 - (a) intentionally makes any statement that is both incorrect and material in any information or particulars furnished (whether in writing or not) under [section 32](#DLM306778) or under any regulations in force under this Act; or
 - (b) intentionally makes any material omission from any information or particulars so furnished; or
 - (c) intentionally destroys or mutilates or renders illegible any entry in any record, book, or account required to be kept under or for the purposes of this Act or any regulations in force under this Act, or wilfully makes a false or fraudulent entry in or omission from any such record, book, or account.
 
-(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 and, if the offence is a continuing one, to a further fine not exceeding $100 for every day or part of a day during which the offence has continued who—
+(2) Every person commits an offence and is liable on conviction to a fine not exceeding $1,000 and, if the offence is a continuing one, to a further fine not exceeding $100 for every day or part of a day during which the offence has continued who—
 
 - (a) resists, obstructs, deceives, or attempts to deceive, any person who is exercising or attempting to exercise any power or function under [section 32](#DLM306778) or [section 34](#DLM306780); or
 - (b) without lawful excuse, fails to comply in any respect with any requirement under [section 32](#DLM306778); or
 - (c) without lawful excuse, acts in contravention of or fails to comply with either of [sections 25](#DLM306769) and [26](#DLM306770).
 
 (3) Any offence against this section committed by any employee or agent in the course of employment or agency shall be deemed to have been also committed by his or her employer or principal if it is proved that the act or omission constituting the offence occurred with the employer's or principal's authority, permission, or consent.
+
+<details><summary>Amendment history</summary>
+
+- Section 35(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 35(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM306783"></a>
 
@@ -1427,7 +1434,7 @@ Every direction given, or deemed to be given, under section 12 of the principal 
 
 ### 1 General
 
-This is a reprint of the Earthquake Commission Act 1993. The reprint incorporates all the amendments to the Act as at 1 April 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Earthquake Commission Act 1993. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1467,6 +1474,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
 
