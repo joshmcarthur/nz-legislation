@@ -9,9 +9,9 @@ assent: "1934-10-23"
 
 # Native Plants Protection Act 1934
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1934/15-native-plants-protection-act-1934.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1934/15-native-plants-protection-act-1934.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1934/15-native-plants-protection-act-1934.md) · [Official version](https://www.legislation.govt.nz/act/public/1934/15/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1934/15-native-plants-protection-act-1934.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1934/15-native-plants-protection-act-1934.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1934/15-native-plants-protection-act-1934.md) · [Official version](https://www.legislation.govt.nz/act/public/1934/15/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 July 2013
 
 **Assent:** 23 October 1934
 
@@ -118,7 +118,13 @@ Every person commits an offence against this Act who, being reasonably suspected
 
 #### 8 Penalties
 
-Every person who commits an offence against this Act is liable on summary conviction for the first offence to a fine of 5 pounds, for the second offence to a fine of 10 pounds, and for every subsequent offence to a fine of 20 pounds.
+Every person who commits an offence against this Act is liable on conviction for the first offence to a fine of 5 pounds, for the second offence to a fine of 10 pounds, and for every subsequent offence to a fine of 20 pounds.
+
+<details><summary>Amendment history</summary>
+
+- Section 8: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM216765"></a>
 
@@ -139,7 +145,7 @@ Nothing in this Act shall be construed to limit the provisions of the Scenery Pr
 
 ### 1 General
 
-This is a reprint of the Native Plants Protection Act 1934. The reprint incorporates all the amendments to the Act as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Native Plants Protection Act 1934. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -179,6 +185,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
 
