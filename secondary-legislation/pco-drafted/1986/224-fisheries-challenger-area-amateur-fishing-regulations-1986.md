@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (Challenger Area Amateur Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/224/en/2013-01-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/224/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 January 2013
+**Version as at:** 1 July 2013
 
 Paul Reeves, Governor-General
 
@@ -681,9 +681,9 @@ Notwithstanding anything in [regulation 19(1)](https://github.com/joshmcarthur/n
 
 #### 5 Offences and penalties
 
-(1) A person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 if the person contravenes, or fails to comply with, any of [regulations 2B(8)](#DLM115545), [2D](#DLM115561), [3A(1A) and (2)](#DLM115565), [3B](#DLM115570), [3C](#DLM2421409), [4](#DLM115573), [4A](#DLM115574), [4AC](#DLM1657433), [4AAC](#DLM4972012), [4B](#DLM115578), and [4E](#DLM115586).
+(1) A person commits an offence and is liable on conviction to a fine not exceeding $10,000 if the person contravenes, or fails to comply with, any of [regulations 2B(8)](#DLM115545), [2D](#DLM115561), [3A(1A) and (2)](#DLM115565), [3B](#DLM115570), [3C](#DLM2421409), [4](#DLM115573), [4A](#DLM115574), [4AC](#DLM1657433), [4AAC](#DLM4972012), [4B](#DLM115578), and [4E](#DLM115586).
 
-(2) A person commits a serious non-commercial offence and is liable on summary conviction to a fine not exceeding $20,000 if the person contravenes, or fails to comply with, any of [regulations 2B(3) and (9)](#DLM115545), [2C](#DLM115558), [2E](#DLM1657423), [2F](#DLM3655530), [3A(1B)](#DLM115565), [4AA](#DLM3663108), [4AB](#DLM1657432), and [4AD](#DLM1657435).
+(2) A person commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000 if the person contravenes, or fails to comply with, any of [regulations 2B(3) and (9)](#DLM115545), [2C](#DLM115558), [2E](#DLM1657423), [2F](#DLM3655530), [3A(1B)](#DLM115565), [4AA](#DLM3663108), [4AB](#DLM1657432), and [4AD](#DLM1657435).
 
 (3) It is a defence to a charge of possessing more than the specified maximum daily number of any fish in contravention of these regulations if the defendant satisfies the court that the number of fish possessed in excess of the relevant specified daily number were not taken in breach of the regulations.
 
@@ -702,8 +702,10 @@ Notwithstanding anything in [regulation 19(1)](https://github.com/joshmcarthur/n
 <details><summary>Amendment history</summary>
 
 - Regulation 5: substituted, on 1 October 2001, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/267-fisheries-challenger-area-amateur-fishing-amendment-regulations-2001.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2001 (SR 2001/267).
+- Regulation 5(1): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Regulation 5(1): amended, on 3 January 2013, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/350-fisheries-challenger-area-amateur-fishing-amendment-regulations-no-2-2012.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations (No 2) 2012 (SR 2012/350).
 - Regulation 5(1): amended, on 1 April 2011, by [regulation 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/23-fisheries-challenger-area-amateur-fishing-amendment-regulations-2011.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2011 (SR 2011/23).
+- Regulation 5(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Regulation 5(2): amended, on 1 April 2011, by [regulation 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/23-fisheries-challenger-area-amateur-fishing-amendment-regulations-2011.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2011 (SR 2011/23).
 - Regulation 5(2): amended, on 1 October 2008, by [regulation 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/270-fisheries-challenger-area-amateur-fishing-amendment-regulations-2008.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2008 (SR 2008/270).
 - Regulation 5(4): added, on 1 April 2011, by [regulation 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/23-fisheries-challenger-area-amateur-fishing-amendment-regulations-2011.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2011 (SR 2011/23).
@@ -731,7 +733,7 @@ Date of notification in *Gazette*: 4 September 1986.
 
 ### 1 General
 
-This is a reprint of the Fisheries (Challenger Area Amateur Fishing) Regulations 1986. The reprint incorporates all the amendments to the regulations as at 3 January 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (Challenger Area Amateur Fishing) Regulations 1986. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -775,6 +777,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 [Fisheries (Challenger Area Amateur Fishing) Amendment Regulations (No 2) 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/350-fisheries-challenger-area-amateur-fishing-amendment-regulations-no-2-2012.md) (SR 2012/350)
 
 [Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/48-fisheries-challenger-area-amateur-fishing-amendment-regulations-2012.md) (SR 2012/48)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Fisheries Regulations Revocation Order 2011 (SR 2011/96): [clause 3](../2011/96-fisheries-regulations-revocation-order-2011.md#DLM3643203)
 
