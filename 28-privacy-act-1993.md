@@ -9,9 +9,9 @@ assent: "1993-05-17"
 
 # Privacy Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2013-06-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 June 2013
+**Version as at:** 1 July 2013
 
 **Assent:** 17 May 1993
 
@@ -1662,9 +1662,15 @@ Where any investigation is made following a complaint, the Commissioner shall co
 
 (3) Where a person fails to comply with a request under subsection (1) to attend a conference, the Commissioner may issue a summons requiring the person to attend a conference at a time and place to be specified in the summons.
 
-(4) Subsections (1), (2), (3), and (5) of [section 20](../1957/87-summary-proceedings-act-1957.md#DLM311316) of the Summary Proceedings Act 1957 shall apply to a summons under this section as if it were a witness summons issued under that section.
+(4) [Section 159](../2011/81-criminal-procedure-act-2011.md#DLM3360276) of the Criminal Procedure Act 2011 applies to a summons under this section as if it were a witness summons issued under that section.
 
 1988 No 4 [ss 67](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127094), [71](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127098)
+
+<details><summary>Amendment history</summary>
+
+- Section 76(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM297459"></a>
 
@@ -1997,10 +2003,16 @@ Where, by any provision of the information privacy principles or of this Act or 
 
 (5) Where the attendance of any person is required by the Commissioner under this section, the person shall be entitled to the same fees, allowances, and expenses as if the person were a witness in a court and, for the purpose,—
 
-- (a) the provisions of any regulations in that behalf under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) shall apply accordingly; and
+- (a) the provisions of any regulations in that behalf under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) shall apply accordingly; and
 - (b) the Commissioner shall have the powers of a court under any such regulations to fix or disallow, in whole or in part, or to increase, any amounts payable under the regulations.
 
 1977 No 49 s 73(1), (2), (7); 1991 No 126 ss 24, 26(5)
+
+<details><summary>Amendment history</summary>
+
+- Section 91(5)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM297905"></a>
 
@@ -3117,7 +3129,7 @@ and the other adverse action must not be taken until expiration of those 5 worki
 - (a) a fine within the meaning of [section 79](../1957/87-summary-proceedings-act-1957.md#DLM311866) of the Summary Proceedings Act 1957:
 - (b) a fine to which [section 19](../1961/43-crimes-act-1961.md#DLM328088) of the Crimes Act 1961 applies:
 - (c) a fine to which [section 43](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM24025) or [45](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM24040) of the Misuse of Drugs Amendment Act 1978 applies:
-- (d) a fine to which [section 28I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 applies:
+- (d) *\[Repealed\]*
 - (e) any amount payable under [section 138A(1)](../2002/9-sentencing-act-2002.md#DLM2602799) of the Sentencing Act 2002
 
 1991 No 126 s 18; Data-matching Program (Assistance and Tax) Act 1990 s 11 (Aust); 5 USC 552a(p)(3), (4)
@@ -3141,6 +3153,7 @@ and the other adverse action must not be taken until expiration of those 5 worki
 - Section 103(5): added, on 10 April 2006, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/11-privacy-amendment-act-2006.md) of the Privacy Amendment Act 2006 (2006 No 11).
 - Section 103(5) **amount of reparation**: inserted, on 13 February 2012, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/44-privacy-amendment-act-2011.md) of the Privacy Amendment Act 2011 (2011 No 44).
 - Section 103(5) **fine**: replaced, on 13 February 2012, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/44-privacy-amendment-act-2011.md) of the Privacy Amendment Act 2011 (2011 No 44).
+- Section 103(5) **fine** paragraph (d): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 103(5) **reparation**: repealed, on 13 February 2012, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/44-privacy-amendment-act-2011.md) of the Privacy Amendment Act 2011 (2011 No 44).
 
 </details>
@@ -3439,11 +3452,12 @@ Data Protection Act 1998 s 41 (UK)
 
 #### 114F Offence in relation to transfer prohibition notice
 
-Every person who, without reasonable excuse, fails or refuses to comply with a transfer prohibition notice commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+Every person who, without reasonable excuse, fails or refuses to comply with a transfer prohibition notice commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 114F: inserted, on 8 September 2010, by [section 8](../2010/113-privacy-cross-border-information-amendment-act-2010.md#DLM1362819) of the Privacy (Cross-border Information) Amendment Act 2010 (2010 No 113).
+- Section 114F: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3733,7 +3747,7 @@ The Commissioner shall not, in any report or statement made pursuant to this Act
 
 #### 127 Offences
 
-Every person commits an offence against this Act and is liable on summary conviction to a fine not exceeding $2,000 who,—
+Every person commits an offence against this Act and is liable on conviction to a fine not exceeding $2,000 who,—
 
 - (a) without reasonable excuse, obstructs, hinders, or resists the Commissioner or any other person in the exercise of their powers under this Act:
 - (b) without reasonable excuse, refuses or fails to comply with any lawful requirement of the Commissioner or any other person under this Act:
@@ -3741,6 +3755,12 @@ Every person commits an offence against this Act and is liable on summary convic
 - (d) represents directly or indirectly that he or she holds any authority under this Act when he or she does not hold that authority.
 
 1975 No 9 [s 30](../1975/9-ombudsmen-act-1975.md#DLM431194); 1991 No 126 s 35
+
+<details><summary>Amendment history</summary>
+
+- Section 127: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Regulations
 
@@ -4333,10 +4353,10 @@ that information shall be destroyed by that agency as soon as practicable after 
 
 | *Ministry of Justice records*<br>**Subject** | **Description** | **Access available to** |
 | --- | --- | --- |
-| Court document processing | Particulars of proceedings in respect of which informations are to be laid; the acceptance of data for and the preparations of associated documents | Police<br>Serious Fraud Office<br>Department of Corrections<br>Legal Services Commissioner, limited only to finding out whether or not an applicant for criminal legal aid has any charges currently pending determination by the courts |
-| Details of hearings | Details of hearings of proceedings in respect of which an information has been laid, including convictions, sentences, and all other matters ancillary and subsequent to a determination | Police (access is limited so as to exclude details relating to young persons, being persons over 14 years but under 17 years, where the offence did not carry a liability to imprisonment)<br>New Zealand Transport Agency (access is limited to traffic cases only)<br>Serious Fraud Office (access is limited so as to exclude details relating to young persons, being persons over 14 years but under 17 years, where the offence did not carry a liability to imprisonment)<br>Department of Corrections<br>Legal Services Commissioner, for the purpose of determining an application for a grant of legal aid (access is limited so as to exclude details relating to young persons, being persons over 14 years but under 17 years, where the offence did not carry a liability to imprisonment) |
-| Enforcement of fines and other orders | Particulars of writs, warrants, or orders in force and issued or made on default in the payment of fines or other monetary sums ordered in proceedings commenced by indictment or information; particulars of the persons to whom the writs, warrants, or orders relate; and particulars of fines, sentences, or orders imposed or made against those persons, including the amounts remaining payable thereunder and the arrangements for payment | Police<br>Department of Corrections<br>Legal Services Commissioner, for the purpose of determining an application for a grant of legal aid in relation to a criminal matter |
-| Non-performance of bail conditions | Records relating to failure to comply with bail conditions entered under section [38(3)](../2000/38-bail-act-2000.md#DLM68962) or section [63(3)](../2000/38-bail-act-2000.md#DLM69610) of the [Bail Act 2000](../2000/38-bail-act-2000.md#DLM68379) | Police |
+| Court document processing | Particulars of proceedings in respect of which informations are to be laid or charging documents filed; the acceptance of data for and the preparations of associated documents | Police<br>Serious Fraud Office<br>Department of Corrections<br>Legal Services Commissioner, limited only to finding out whether or not an applicant for criminal legal aid has any charges currently pending determination by the courts |
+| Details of hearings | Details of hearings of proceedings in respect of which an information has been laid or charging documents filed, including convictions, sentences, and all other matters ancillary and subsequent to a determination | Police (access is limited so as to exclude details relating to young persons, being persons over 14 years but under 17 years, where the offence did not carry a liability to imprisonment)<br>New Zealand Transport Agency (access is limited to traffic cases only)<br>Serious Fraud Office (access is limited so as to exclude details relating to young persons, being persons over 14 years but under 17 years, where the offence did not carry a liability to imprisonment)<br>Department of Corrections<br>Legal Services Commissioner, for the purpose of determining an application for a grant of legal aid (access is limited so as to exclude details relating to young persons, being persons over 14 years but under 17 years, where the offence did not carry a liability to imprisonment) |
+| Enforcement of fines and other orders | Particulars of writs, warrants, or orders in force and issued or made on default in the payment of fines or other monetary sums ordered in proceedings commenced by indictment or information or filing a charging document; particulars of the persons to whom the writs, warrants, or orders relate; and particulars of fines, sentences, or orders imposed or made against those persons, including the amounts remaining payable thereunder and the arrangements for payment | Police<br>Department of Corrections<br>Legal Services Commissioner, for the purpose of determining an application for a grant of legal aid in relation to a criminal matter |
+| Non-performance of bail conditions | Records relating to failure to comply with bail conditions entered under [section 39(3)](../2000/38-bail-act-2000.md#DLM68964) of the [Bail Act 2000](../2000/38-bail-act-2000.md#DLM68379) | Police |
 
 | *Police records*<br>**Subject** | **Description** | **Access available to** |
 | --- | --- | --- |
@@ -4378,6 +4398,7 @@ that information shall be destroyed by that agency as soon as practicable after 
 
 <details><summary>Amendment history</summary>
 
+- Schedule 5: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Schedule 5: amended, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Schedule 5: amended, on 1 August 2012, by [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
 - Schedule 5: amended, on 1 July 2011, by [section 144](../2011/4-legal-services-act-2011.md#DLM3143015) of the Legal Services Act 2011 (2011 No 4).
@@ -4673,7 +4694,7 @@ A data controller should be accountable for complying with measures which give e
 
 ### 1 General
 
-This is a reprint of the Privacy Act 1993. The reprint incorporates all the amendments to the Act as at 13 June 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Privacy Act 1993. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -4729,6 +4750,8 @@ Animal Products Amendment Act 2012 (2012 No 59): [section 19](../2012/59-animal-
 Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58): [section 21](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415087)
 
 Road User Charges Act 2012 (2012 No 1): [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Student Loan Scheme Act 2011 (2011 No 62): [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446)
 
