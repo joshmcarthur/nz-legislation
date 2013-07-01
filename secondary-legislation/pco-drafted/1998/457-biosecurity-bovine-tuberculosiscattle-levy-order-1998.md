@@ -10,9 +10,9 @@ gazetted: "1998-12-22"
 
 # Biosecurity (Bovine Tuberculosis—Cattle Levy) Order 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/457-biosecurity-bovine-tuberculosiscattle-levy-order-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/457-biosecurity-bovine-tuberculosiscattle-levy-order-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/457-biosecurity-bovine-tuberculosiscattle-levy-order-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/457/en/2012-09-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/457-biosecurity-bovine-tuberculosiscattle-levy-order-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/457-biosecurity-bovine-tuberculosiscattle-levy-order-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/457-biosecurity-bovine-tuberculosiscattle-levy-order-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/457/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 September 2012
+**Version as at:** 1 July 2013
 
 Michael Hardie Boys, Governor-General
 
@@ -56,8 +56,6 @@ Pursuant to [section 90](../../../act/public/1993/95-biosecurity-act-1993.md#DLM
 
 **adult cattle** means a cattle beast that is or exceeds 40 kg dressed weight
 
-**Board** means the Animal Health Board (Incorporated)
-
 **cattle** means any animal of the Bovidae family
 
 **licensed premises** means—
@@ -67,15 +65,18 @@ Pursuant to [section 90](../../../act/public/1993/95-biosecurity-act-1993.md#DLM
 
 **licensee**, in relation to premises of a kind referred to in paragraph (b) of the definition of licensed premises, means the operator of the animal product business concerned
 
-**President of the relevant District Law Society** means the President of the District Law Society of the district where the person who is in dispute with the Board resides.
+**TBfree New Zealand** means TBfree New Zealand Limited.
 
 (2) Any term or expression that is not defined in this order, but that is defined in the Act, has the meaning given to it by the Act.
 
 <details><summary>Amendment history</summary>
 
 - Clause 2(1) **adult cattle**: substituted, on 2 September 2004, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/266-biosecurity-bovine-tuberculosis-cattle-levy-amendment-order-2004.md) of the Biosecurity (Bovine Tuberculosis—Cattle Levy) Amendment Order 2004 (SR 2004/266).
+- Clause 2(1) **Board**: revoked, on 1 July 2013, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/200-biosecurity-bovine-tuberculosiscattle-levy-amendment-order-2013.md) of the Biosecurity (Bovine Tuberculosis—Cattle Levy) Amendment Order 2013 (SR 2013/200).
 - Clause 2(1) **licensed premises**: substituted, on 1 November 1999, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
 - Clause 2(1) **licensee**: inserted, on 1 November 1999, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
+- Clause 2(1) **President of the relevant District Law Society**: revoked, on 1 July 2013, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/200-biosecurity-bovine-tuberculosiscattle-levy-amendment-order-2013.md) of the Biosecurity (Bovine Tuberculosis—Cattle Levy) Amendment Order 2013 (SR 2013/200).
+- Clause 2(1) **TBfree New Zealand**: inserted, on 1 July 2013, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/200-biosecurity-bovine-tuberculosiscattle-levy-amendment-order-2013.md) of the Biosecurity (Bovine Tuberculosis—Cattle Levy) Amendment Order 2013 (SR 2013/200).
 
 </details>
 
@@ -83,10 +84,11 @@ Pursuant to [section 90](../../../act/public/1993/95-biosecurity-act-1993.md#DLM
 
 #### 3 Levy imposed
 
-There is imposed on all adult cattle slaughtered in licensed premises a levy payable to the Board for the purposes of partially funding the implementation of the National Bovine Tuberculosis Pest Management Plan.
+There is imposed on all adult cattle slaughtered in licensed premises a levy payable to TBfree New Zealand for the purposes of partially funding the implementation of the National Bovine Tuberculosis Pest Management Plan.
 
 <details><summary>Amendment history</summary>
 
+- Clause 3: amended, on 1 July 2013, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/200-biosecurity-bovine-tuberculosiscattle-levy-amendment-order-2013.md) of the Biosecurity (Bovine Tuberculosis—Cattle Levy) Amendment Order 2013 (SR 2013/200).
 - Clause 3: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
@@ -113,9 +115,16 @@ A licensee of licensed premises where adult cattle are slaughtered must collect 
 
 <a id="DLM271418"></a>
 
-#### 7 Director-General to account to Board for all levy money
+#### 7 Director-General to account to TBfree New Zealand for all levy money
 
-Except as provided in [section 17](../../../act/public/1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418634) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997, all levy money received by the Director-General must be accounted for in full to the Board.
+Except as provided in [section 17](../../../act/public/1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418634) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997, all levy money received by the Director-General must be accounted for in full to TBfree New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Clause 7 heading: amended, on 1 July 2013, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/200-biosecurity-bovine-tuberculosiscattle-levy-amendment-order-2013.md) of the Biosecurity (Bovine Tuberculosis—Cattle Levy) Amendment Order 2013 (SR 2013/200).
+- Clause 7: amended, on 1 July 2013, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/200-biosecurity-bovine-tuberculosiscattle-levy-amendment-order-2013.md) of the Biosecurity (Bovine Tuberculosis—Cattle Levy) Amendment Order 2013 (SR 2013/200).
+
+</details>
 
 <a id="DLM271419"></a>
 
@@ -143,24 +152,39 @@ The maximum rate of the levy is $15 per head of adult cattle (exclusive of GST).
 
 <a id="DLM271423"></a>
 
-#### 11 Board to fix actual rate of levy
+#### 11 TBfree New Zealand to fix actual rate of levy
 
-(1) The actual rate of the levy is to be fixed by the Board, after consultation with members of the Board, at any meeting of the directors of the Board.
+(1) The actual rate of the levy is to be fixed by TBfree New Zealand at any meeting of the directors of TBfree New Zealand.
 
-(2) In fixing the rate of levy, the Board must have regard to—
+(2) In fixing the rate of levy, TBfree New Zealand must have regard to—
 
 - (a) the expected total costs of implementing the strategy for the current financial year; and
-- (b) the share of costs to be funded from the levy as established by the funding formula set out in Chapter 12.5 of the Board’s proposal for a national pest management strategy for bovine tuberculosis notified in the *Gazette* on 16 November 1995; and
+- (b) the share of costs to be funded from the levy as established by the funding formula set out in Chapter 12.5 of the Animal Health Board (Incorporated)'s proposal for a national pest management strategy for bovine tuberculosis notified in the *Gazette* on 16 November 1995; and
 - (c) the expected number of adult cattle that will be slaughtered in licenced premises in that year.
+
+<details><summary>Amendment history</summary>
+
+- Clause 11 heading: amended, on 1 July 2013, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/200-biosecurity-bovine-tuberculosiscattle-levy-amendment-order-2013.md) of the Biosecurity (Bovine Tuberculosis—Cattle Levy) Amendment Order 2013 (SR 2013/200).
+- Clause 11(1): replaced, on 1 July 2013, by [clause 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/200-biosecurity-bovine-tuberculosiscattle-levy-amendment-order-2013.md) of the Biosecurity (Bovine Tuberculosis—Cattle Levy) Amendment Order 2013 (SR 2013/200).
+- Clause 11(2): amended, on 1 July 2013, by [clause 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/200-biosecurity-bovine-tuberculosiscattle-levy-amendment-order-2013.md) of the Biosecurity (Bovine Tuberculosis—Cattle Levy) Amendment Order 2013 (SR 2013/200).
+- Clause 11(2)(b): amended, on 1 July 2013, by [clause 7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/200-biosecurity-bovine-tuberculosiscattle-levy-amendment-order-2013.md) of the Biosecurity (Bovine Tuberculosis—Cattle Levy) Amendment Order 2013 (SR 2013/200).
+
+</details>
 
 <a id="DLM271424"></a>
 
 #### 12 Notification of rate of levy
 
-As soon as practicable after fixing a rate of levy, the Board must notify the rate of the levy—
+As soon as practicable after fixing a rate of levy, TBfree New Zealand must notify the rate of the levy—
 
 - (a) by notice in the *Gazette*; and
 - (b) by notice in the publication *Straight Furrow* or, where that publication has ceased to be published, a publication for the time being specified for the purposes of this order by the Director-General by notice in the *Gazette*.
+
+<details><summary>Amendment history</summary>
+
+- Clause 12: amended, on 1 July 2013, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/200-biosecurity-bovine-tuberculosiscattle-levy-amendment-order-2013.md) of the Biosecurity (Bovine Tuberculosis—Cattle Levy) Amendment Order 2013 (SR 2013/200).
+
+</details>
 
 <a id="DLM271425"></a>
 
@@ -170,10 +194,16 @@ As soon as practicable after fixing a rate of levy, the Board must notify the ra
 
 (2) The levy return—
 
-- (a) must be in the form determined by the Director-General after consulting the Board; and
+- (a) must be in the form determined by the Director-General after consulting TBfree New Zealand (or, if the consultation occurred before 1 July 2013, the Animal Health Board (Incorporated)); and
 - (b) must be made to the Director-General within 10 days after the end of the period to which the return relates; and
 - (c) in the case of a rural slaughterhouse, must be made in respect of quarterly periods ending with the last day of March, June, September, and December; and
 - (d) in all other cases, must be made in respect of weekly periods.
+
+<details><summary>Amendment history</summary>
+
+- Clause 13(2)(a): amended, on 1 July 2013, by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/200-biosecurity-bovine-tuberculosiscattle-levy-amendment-order-2013.md) of the Biosecurity (Bovine Tuberculosis—Cattle Levy) Amendment Order 2013 (SR 2013/200).
+
+</details>
 
 <a id="DLM271426"></a>
 
@@ -181,7 +211,7 @@ As soon as practicable after fixing a rate of levy, the Board must notify the ra
 
 (1) The Director-General must make to licensees of licensed premises a written demand of any levy money payable.
 
-(2) The Board may, if a levy return is not made to the Director-General within the time specified in [clause 13(2)(b)](#DLM271425), or if the Board is not satisfied that the information contained in a levy return is complete and correct,—
+(2) TBfree New Zealand may, if a levy return is not made to the Director-General within the time specified in [clause 13(2)(b)](#DLM271425), or if TBfree New Zealand is not satisfied that the information contained in a levy return is complete and correct,—
 
 - (a) estimate the levy money payable; and
 - (b) make a written demand or authorise the Director-General to make a written demand for the levy money estimated under paragraph (a).
@@ -201,35 +231,52 @@ As soon as practicable after fixing a rate of levy, the Board must notify the ra
 - (a) if the licensee has not earlier under [clause 15](#DLM271427) disputed the validity of the estimate concerned, within 18 days after the making of the demand; or
 - (b) if the estimate concerned has been confirmed or substituted under [clause 15(3)(c)](#DLM271427), within 18 days after the giving of the notice confirming it or substituting it for another.
 
+<details><summary>Amendment history</summary>
+
+- Clause 14(2): amended, on 1 July 2013, by [clause 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/200-biosecurity-bovine-tuberculosiscattle-levy-amendment-order-2013.md) of the Biosecurity (Bovine Tuberculosis—Cattle Levy) Amendment Order 2013 (SR 2013/200).
+- Clause 14(2): amended, on 1 July 2013, by [clause 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/200-biosecurity-bovine-tuberculosiscattle-levy-amendment-order-2013.md) of the Biosecurity (Bovine Tuberculosis—Cattle Levy) Amendment Order 2013 (SR 2013/200).
+
+</details>
+
 <a id="DLM271427"></a>
 
 #### 15 Licensee may dispute estimate
 
-(1) Within 10 days after the making of a demand under [clause 14(2)](#DLM271426) to the licensee of any licensed premises (other than a demand substituted for another under subclause (3)(c)(i) of this clause), the licensee may dispute the estimated amount demanded by written notice to the Board—
+(1) Within 10 days after the making of a demand under [clause 14(2)](#DLM271426) to the licensee of any licensed premises (other than a demand substituted for another under subclause (3)(c)(i) of this clause), the licensee may dispute the estimated amount demanded by written notice to TBfree New Zealand—
 
-- (a) containing or accompanied by any written evidence or argument the licensee wishes to bring to the Board’s attention; and
+- (a) containing or accompanied by any written evidence or argument the licensee wishes to bring to TBfree New Zealand's attention; and
 - (b) accompanied by a copy of the demand.
 
 (2) If the demand was made by the Director-General, the licensee must give the Director-General a copy of the notice and the material accompanying it.
 
-(3) Within 15 days of receiving a notice of dispute, the Board must—
+(3) Within 15 days of receiving a notice of dispute, TBfree New Zealand must—
 
 - (a) consider the matters raised in it; and
-- (b) undertake any audit of the licensee’s operations the Board thinks appropriate and the licensee allows; and
+- (b) undertake any audit of the licensee’s operations TBfree New Zealand thinks appropriate and the licensee allows; and
 - (c) by written notice to the licensee,—
   - (i) withdraw the demand, and substitute another for it; or
   - (ii) withdraw the demand, and indicate that no other will be substituted for it; or
   - (iii) confirm the demand; and
 - (d) give the Director-General a copy of the notice.
 
+<details><summary>Amendment history</summary>
+
+- Clause 15(1): amended, on 1 July 2013, by [clause 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/200-biosecurity-bovine-tuberculosiscattle-levy-amendment-order-2013.md) of the Biosecurity (Bovine Tuberculosis—Cattle Levy) Amendment Order 2013 (SR 2013/200).
+- Clause 15(1)(a): amended, on 1 July 2013, by [clause 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/200-biosecurity-bovine-tuberculosiscattle-levy-amendment-order-2013.md) of the Biosecurity (Bovine Tuberculosis—Cattle Levy) Amendment Order 2013 (SR 2013/200).
+- Clause 15(3): amended, on 1 July 2013, by [clause 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/200-biosecurity-bovine-tuberculosiscattle-levy-amendment-order-2013.md) of the Biosecurity (Bovine Tuberculosis—Cattle Levy) Amendment Order 2013 (SR 2013/200).
+- Clause 15(3)(b): amended, on 1 July 2013, by [clause 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/200-biosecurity-bovine-tuberculosiscattle-levy-amendment-order-2013.md) of the Biosecurity (Bovine Tuberculosis—Cattle Levy) Amendment Order 2013 (SR 2013/200).
+
+</details>
+
 <a id="DLM271428"></a>
 
 #### 16 Purpose for which levy money to be spent
 
-The only purposes for which the Board may spend levy money are disease control relating to cattle, vector control, and the payment of common costs (as these terms are defined in the [Biosecurity (National Bovine Tuberculosis Pest Management Plan) Order 1998](179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md#DLM251983) (SR 1998/179)).
+The only purposes for which TBfree New Zealand may spend levy money are disease control relating to cattle, vector control, and the payment of common costs (as these terms are defined in the [Biosecurity (National Bovine Tuberculosis Pest Management Plan) Order 1998](179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md#DLM251983) (SR 1998/179)).
 
 <details><summary>Amendment history</summary>
 
+- Clause 16: amended, on 1 July 2013, by [clause 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/200-biosecurity-bovine-tuberculosiscattle-levy-amendment-order-2013.md) of the Biosecurity (Bovine Tuberculosis—Cattle Levy) Amendment Order 2013 (SR 2013/200).
 - Clause 16: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
@@ -238,15 +285,18 @@ The only purposes for which the Board may spend levy money are disease control r
 
 #### 17 Consultation on how levy money to be spent
 
-Before the commencement of a financial year, the Board must consult with the following organisations (which are members of the Board) on how levy money is to be spent in that financial year:
+Before the commencement of a financial year, TBfree New Zealand must consult with the following organisations on how levy money is to be spent in that financial year:
 
 - (a) such organisation as is recognised by the responsible Minister as an appropriate representative of the dairy industry:
-- (b) the New Zealand Meat Board:
+- (b) such organisation as is recognised by the responsible Minister as an appropriate representative of the beef industry:
 - (c) the Federated Farmers of New Zealand (Inc.).
 
 <details><summary>Amendment history</summary>
 
+- Clause 17: amended, on 1 July 2013, by [clause 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/200-biosecurity-bovine-tuberculosiscattle-levy-amendment-order-2013.md) of the Biosecurity (Bovine Tuberculosis—Cattle Levy) Amendment Order 2013 (SR 2013/200).
+- Clause 17: amended, on 1 July 2013, by [clause 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/200-biosecurity-bovine-tuberculosiscattle-levy-amendment-order-2013.md) of the Biosecurity (Bovine Tuberculosis—Cattle Levy) Amendment Order 2013 (SR 2013/200).
 - Clause 17(a): substituted, on 16 October 2001, by [section 165(5)](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md#DLM110110) of the Dairy Industry Restructuring Act 2001 (2001 No 51).
+- Clause 17(b): replaced, on 1 July 2013, by [clause 13(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/200-biosecurity-bovine-tuberculosiscattle-levy-amendment-order-2013.md) of the Biosecurity (Bovine Tuberculosis—Cattle Levy) Amendment Order 2013 (SR 2013/200).
 
 </details>
 
@@ -272,10 +322,12 @@ Before the commencement of a financial year, the Board must consult with the fol
 
 #### 20 Remuneration of persons conducting compliance audit
 
-A person appointed as an auditor under [section 100P](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4758118) of the Act must be remunerated by the Board at a rate determined by the Minister after consultation with the Board.
+A person appointed as an auditor under [section 100P](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4758118) of the Act must be remunerated by TBfree New Zealand at a rate determined by the Minister after consultation with TBfree New Zealand (or, if the consultation occurred before 1 July 2013, the Animal Health Board (Incorporated)).
 
 <details><summary>Amendment history</summary>
 
+- Clause 20: amended, on 1 July 2013, by [clause 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/200-biosecurity-bovine-tuberculosiscattle-levy-amendment-order-2013.md) of the Biosecurity (Bovine Tuberculosis—Cattle Levy) Amendment Order 2013 (SR 2013/200).
+- Clause 20: amended, on 1 July 2013, by [clause 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/200-biosecurity-bovine-tuberculosiscattle-levy-amendment-order-2013.md) of the Biosecurity (Bovine Tuberculosis—Cattle Levy) Amendment Order 2013 (SR 2013/200).
 - Clause 20: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
@@ -336,7 +388,7 @@ Date of notification in *Gazette*: 22 December 1998.
 
 ### 1 General
 
-This is a reprint of the Biosecurity (Bovine Tuberculosis—Cattle Levy) Order 1998. The reprint incorporates all the amendments to the order as at 18 September 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Biosecurity (Bovine Tuberculosis—Cattle Levy) Order 1998. The reprint incorporates all the amendments to the order as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -376,6 +428,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Biosecurity (Bovine Tuberculosis—Cattle Levy) Amendment Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/200-biosecurity-bovine-tuberculosiscattle-levy-amendment-order-2013.md) (SR 2013/200)
 
 Biosecurity Law Reform Act 2012 (2012 No 73): [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552)
 
