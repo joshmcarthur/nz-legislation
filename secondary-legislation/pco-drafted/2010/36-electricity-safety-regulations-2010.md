@@ -10,9 +10,9 @@ gazetted: "2010-03-04"
 
 # Electricity (Safety) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2011-11-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 November 2011
+**Version as at:** 1 July 2013
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry of Economic Development.
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [sections 169](../../../act/public/1992/122-electricity-act-1992.md#DLM283361), [169A](../../../act/public/1992/122-electricity-act-1992.md#DLM283367), and [169B](../../../act/public/1992/122-electricity-act-1992.md#DLM283370) of the Electricity Act 1992, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -95,7 +95,9 @@ SR 1997/60 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 **CCC marks** means marks required by the Conformity Cooperation Agreement to be put on fittings and appliances
 
-**certificate of compliance** means a certificate issued in respect of an installation on which prescribed electrical work has been done (*see* [regulation 67](#DLM2763699))
+**certificate of compliance** means a certificate, issued under [regulation 65](#DLM2763697), regarding the lawfulness and safety of prescribed electrical work done on an installation or part installation
+
+**certified design** means a design for an installation that has been certified in accordance with [regulation 58](#DLM2763689)
 
 **conductor** means a wire, cable, bar, or tube, used or placed in position for the conveyance of electricity; but does not include the wire of an electric fence
 
@@ -108,12 +110,6 @@ SR 1997/60 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 **DC** means direct current
 
-**declaration of conformity** means, depending on the context,—
-
-- (a) a declaration of conformity relating to the design of a low voltage installation (*see* [regulation 58](#DLM2763689)); or
-- (b) a declaration of conformity relating to a revenue meter (*see* [regulation 58(3)](#DLM2763689)); or
-- (c) a supplier declaration of conformity made by the supplier of a medium risk article (*see* [regulation 83](#DLM2763722))
-
 **earthed** means effectively connected to the general mass of earth
 
 **electric line** means all conductors (including fittings supporting, or connected to, those conductors), whether above or below ground, that are used or intended to be used in, or in connection with, the supply of electricity from the outgoing terminals of a generating station, a building, enclosure, or other structure to—
@@ -123,27 +119,33 @@ SR 1997/60 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 **electrical medical device** means a medical device (as defined in [section 2(1)](../../../act/public/1981/118-medicines-act-1981.md#DLM53795) of the Medicines Act 1981), other than an implant, that is supplied with electricity
 
+**electrical safety certificate** means a certificate, issued under [regulation 74A](#DLM5341136), regarding the electrical safety of an installation or part installation that is connected to a power supply
+
 **electrically safe** and **electrically unsafe** have the meanings set out in [regulation 5](#DLM2763615)
 
 **extra-low voltage** means any voltage normally not exceeding 50 volts AC or 120 volts ripple-free DC
 
+**general prescribed electrical work** has the meaning set out in [regulation 6A(3)](#DLM5343674)
+
 **generating station** means those parts of works that are used principally for the generation of electricity
 
-**grade A offence** has the meaning set out in [regulation 10(1)](#DLM2763628)
-
-**grade B offence** has the meaning set out in [regulation 10(2)](#DLM2763628)
-
 **hazardous area** means an area in which an explosive atmosphere is present, in quantities that require special precautions for the construction, installation, and use of electrical equipment
+
+**high-risk prescribed electrical work** has the meaning set out in [regulation 6A(2)](#DLM5343674)
 
 **high voltage** means voltage exceeding 1 000 volts AC or 1 500 volts ripple-free DC
 
 **IEC shock current standard** means the shock current standards set out in [regulation 8](#DLM2763624)
 
-**install**, in relation to an installation, includes to construct, alter, or add to the whole or any part of the installation
+**install**, in relation to an installation, includes to construct, alter, relocate, or add to the whole or any part of the installation
 
-**installation** means an electrical installation as defined in [section 2(1)](../../../act/public/1992/122-electricity-act-1992.md#DLM281866) of the Act
+**installation** means an electrical installation as defined in [section 2(1)](../../../act/public/1992/122-electricity-act-1992.md#DLM281866) of the Act, and **part installation** means any part of an installation
 
 **insulated**, in relation to conductors and other fittings, means that the conductors or fittings are covered with insulation in such a manner that a person may safely handle them when they are live
+
+**level 1 penalty** has the meaning set out in [regulation 10(1)](#DLM2763628)
+
+**level 2 penalty** has the meaning set out in [regulation 10(2)](#DLM2763628)
 
 **live** means charged with electricity so that a difference in voltage exists to earth or between conductors
 
@@ -152,12 +154,16 @@ SR 1997/60 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 - (a) charged with electricity so that a difference in voltage exists to earth or between conductors; or
 - (b) a neutral conductor
 
+**location**, for the purpose of identifying on a certified design, certificate of compliance, or electrical safety certificate the location of an installation or part installation, has the meaning set out in [regulation 74I](#DLM5341150)
+
+**low-risk prescribed electrical work** has the meaning set out in [regulation 6A(1)](#DLM5343674)
+
 **low voltage** means any voltage exceeding 50 volts AC or 120 volts ripple-free DC but not exceeding 1 000 volts AC or 1 500 volts ripple-free DC
 
 **main earthing system** means an earthing system of an installation that—
 
 - (a) operates at standard low voltage; and
-- (b) incorporates an earth electrode, an earthing conductor that is connected at that earth electrode, and a removable link within a MEN switchboard
+- (b) comprises an earth electrode, an earthing conductor that is connected between that earth electrode and a MEN switchboard, and a removable link between the neutral and earth conductors within that MEN switchboard
 
 **main switchboard**, in relation to an installation, means the switchboard that is used by the consumer to provide the greatest degree of control of the supply of electricity to that installation
 
@@ -176,7 +182,10 @@ SR 1997/60 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
   - (iii) work on the connection between earth and neutral made by the removable link within the MEN switchboard closest to the point of supply; but
 - (b) does not include—
   - (i) work on fittings that are used or intended for use by any person in, or in connection with, the generation of electricity for that person's use and not for supply to any other person; or
-  - (ii) work that is limited to removing or replacing the removable link within a MEN switchboard for the purposes of testing
+  - (ii) work that is limited to removing or replacing the removable link within a MEN switchboard for the purposes of testing; or
+  - (iii) the installation of a revenue meter, but only if the work cannot affect the integrity of the neutral or result in the transposition of the neutral and any active conductor
+
+**maintenance** includes repair
 
 **medical location** means a patient treatment area or other place labelled or specifically set aside to be used to undertake patient treatment
 
@@ -200,14 +209,14 @@ SR 1997/60 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 **revenue meter** includes all associated fittings, such as load control fittings
 
-**safety management system** means a system that is implemented by a safety management system operator for the purpose of ensuring that all practicable steps are taken to prevent an electricity supply system (as defined in section 61A(2) of the Act) or other works from presenting a significant risk of—
+**safety management system** means a system that is implemented by a safety management system operator for the purpose of ensuring that all practicable steps are taken to prevent an electricity supply system (as defined in [section 61A(2)](../../../act/public/1992/122-electricity-act-1992.md#DLM2858170) of the Act) or other works from presenting a significant risk of—
 
 - (a) serious harm to any member of the public; or
 - (b) significant damage to property owned by a person other than the safety management system operator
 
 **safety management system operator** means—
 
-- (a) an electricity generator or electricity distributor that is required, by section 61A(1) of the Act, to implement and maintain a safety management system; or
+- (a) an electricity generator or electricity distributor that is required, by [section 61A(1)](../../../act/public/1992/122-electricity-act-1992.md#DLM2858170) of the Act, to implement and maintain a safety management system; or
 - (b) an owner of any other works who chooses to implement and maintain a safety management system
 
 **shock current** means an electrical current that passes through the body of a person or animal, and that has characteristics that are likely to cause disorders of physiological processes of the body
@@ -228,9 +237,9 @@ SR 1997/60 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 **telecommunications network voltage**, in relation to telecommunications lines or equipment, means a voltage that is not greater than the limits specified in AS/NZS 60950.
 
-(2) A term used in connection with a particular standard has the meaning used in that standard, unless the term is defined in the [Act](../../../act/public/1992/122-electricity-act-1992.md#DLM281857) or these regulations, in which case it has that meaning.
+(2) A term used in connection with a particular standard has the meaning used in that standard, unless the term is defined in the Act or these regulations, in which case it has that meaning.
 
-(3) A term used in these regulations and not defined in the [Act](../../../act/public/1992/122-electricity-act-1992.md#DLM281857) or these regulations, and to which subclause (2) does not apply, has the meaning given (if any),—
+(3) A term used in these regulations and not defined in the Act or these regulations, and to which subclause (2) does not apply, has the meaning given (if any),—
 
 - (a) in the case of installations, in AS/NZS 3000; and
 - (b) in all other cases, in IEC 60050.
@@ -241,12 +250,28 @@ SR 1997/60 [r 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 <details><summary>Amendment history</summary>
 
-- Regulation 4(1)  **accredited auditor**: substituted, on 10 November 2011, by [regulation 4(1)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070400) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
-- Regulation 4(1)  **declaration of conformity** paragraph (b): substituted, on 10 November 2011, by [regulation 4(2)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070400) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
-- Regulation 4(1)  **main earthing system** paragraph (b): substituted, on 10 November 2011, by [regulation 4(3)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070400) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
-- Regulation 4(1)  **mains work**: substituted, on 10 November 2011, by [regulation 4(4)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070400) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
-- Regulation 4(1)  **supplier declaration of conformity**: amended, on 10 November 2011, by [regulation 4(5)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070400) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
-- Regulation 4(1)  **SWER system**: inserted, on 10 November 2011, by [regulation 4(6)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070400) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 4(1) **accredited auditor**: substituted, on 10 November 2011, by [regulation 4(1)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070400) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 4(1) **certificate of compliance**: replaced, on 1 July 2013, by [regulation 4(3)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747009) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 4(1) **certified design**: inserted, on 1 July 2013, by [regulation 4(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747009) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 4(1) **declaration of conformity**: revoked, on 1 July 2013, by [regulation 4(2)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747009) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 4(1) **electrical safety certificate**: inserted, on 1 July 2013, by [regulation 4(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747009) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 4(1) **general prescribed electrical work**: inserted, on 1 July 2013, by [regulation 4(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747009) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 4(1) **grade A offence**: revoked, on 1 July 2013, by [regulation 4(2)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747009) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 4(1) **grade B offence**: revoked, on 1 July 2013, by [regulation 4(2)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747009) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 4(1) **high-risk prescribed electrical work**: inserted, on 1 July 2013, by [regulation 4(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747009) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 4(1) **install**: amended, on 1 July 2013, by [regulation 4(4)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747009) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 4(1) **installation**: amended, on 1 July 2013, by [regulation 4(5)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747009) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 4(1) **level 1 penalty**: inserted, on 1 July 2013, by [regulation 4(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747009) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 4(1) **level 2 penalty**: inserted, on 1 July 2013, by [regulation 4(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747009) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 4(1) **location**: inserted, on 1 July 2013, by [regulation 4(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747009) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 4(1) **low-risk prescribed electrical work**: inserted, on 1 July 2013, by [regulation 4(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747009) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 4(1) **main earthing system** paragraph (b): replaced, on 1 July 2013, by [regulation 4(6)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747009) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 4(1) **mains work**: substituted, on 10 November 2011, by [regulation 4(4)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070400) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 4(1) **mains work** paragraph (b)(ii): amended, on 1 July 2013, by [regulation 4(7)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747009) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 4(1) **mains work** paragraph (b)(iii): inserted, on 1 July 2013, by [regulation 4(8)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747009) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 4(1) **maintenance**: inserted, on 1 July 2013, by [regulation 4(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747009) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 4(1) **supplier declaration of conformity**: amended, on 10 November 2011, by [regulation 4(5)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070400) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 4(1) **SWER system**: inserted, on 10 November 2011, by [regulation 4(6)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070400) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
 
 </details>
 
@@ -264,8 +289,8 @@ SR 1997/60 [r 69(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 <details><summary>Amendment history</summary>
 
-- Regulation 5  **electrically safe**: amended, on 10 November 2011, by [regulation 5(1)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070419) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
-- Regulation 5  **electrically unsafe**: amended, on 10 November 2011, by [regulation 5(2)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070419) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 5 **electrically safe**: amended, on 10 November 2011, by [regulation 5(1)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070419) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 5 **electrically unsafe**: amended, on 10 November 2011, by [regulation 5(2)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070419) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
 
 </details>
 
@@ -274,6 +299,35 @@ SR 1997/60 [r 69(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 #### 6 Prescribed electrical work
 
 For the purpose of the definition of prescribed electrical work in [section 2(1)](../../../act/public/1992/122-electricity-act-1992.md#DLM281866) of the Act, **prescribed electrical work** is electrical work of a type described in [clause 1](#DLM2763780) of Schedule 1 that is not work of a type described in [clause 2](#DLM2763781) of that schedule.
+
+<a id="DLM5343674"></a>
+
+#### 6A Meaning of low-risk, high-risk, and general prescribed electrical work
+
+(1) In these regulations, **low-risk prescribed electrical work** means prescribed electrical work that comprises the maintenance or replacement of a fitting in an existing installation.
+
+(2) In these regulations, **high-risk prescribed electrical work** means prescribed electrical work (not being low-risk prescribed electrical work) on an installation that—
+
+- (a) comprises or includes the installation of any of the following:
+  - (i) an extra-low or low voltage installation that does not, or will not, comply with Part 2 of AS/NZS 3000:
+  - (ii) an installation that operates, or will operate, at high voltage (other than high voltage discharge lighting):
+  - (iii) a mains parallel generation system:
+  - (iv) a photovoltaic system:
+  - (v) an installation that is, or will be, located in a hazardous area:
+  - (vi) an installation located in a mine (as defined in [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/220-health-and-safety-in-employment-mining-administration-regulations-1996.md) of the Health and Safety in Employment (Mining Administration) Regulations 1996):
+  - (vii) an installation that is, or is intended, for use with electrical medical devices; or
+- (b) is mains work; or
+- (c) is work on animal stunning appliances or meat conditioning appliances.
+
+(3) In these regulations, **general prescribed electrical work** means any prescribed electrical work on an installation that is neither low-risk prescribed electrical work nor high-risk prescribed electrical work.
+
+(4) To avoid doubt, work done on an installation by a person acting under the exemption in [section 79](../../../act/public/1992/122-electricity-act-1992.md#DLM282872) of the Act (exemption for domestic electrical wiring work) is not categorised as low-risk, high-risk, or general prescribed electrical work, unless, in order to comply with [regulation 57](#DLM2763688), the work is required to be certified, in which case the work is categorised in accordance with subclauses (1) to (3).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6A: inserted, on 1 July 2013, by [regulation 5](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747040) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
 
 <a id="DLM2763622"></a>
 
@@ -313,21 +367,33 @@ In New Zealand, the ambient temperature is deemed to be—
 - (a) 30° Celsius for the purpose of designing, constructing, testing, and inspecting works and installations; and
 - (b) 25° Celsius for the purpose of manufacturing and testing fittings and appliances for compliance with AS/NZS 3820.
 
-### Offence types
+### Penalty levels
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 1 July 2013, by [regulation 6](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747045) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
 
 <a id="DLM2763628"></a>
 
-#### 10 Grade A and grade B offences
+#### 10 Level 1 and level 2 penalties defined
 
-(1) A **grade A offence** is an offence for which the defendant, on summary conviction, is liable,—
+(1) A **level 1** penalty is,—
 
-- (a) for an individual, to a fine not exceeding $10,000; or
-- (b) for a body corporate, to a fine not exceeding $50,000.
+- (a) in the case of an individual, a fine not exceeding $2,000; and
+- (b) in any other case, a fine not exceeding $10,000.
 
-(2) A **grade B offence** is an offence for which the defendant, on summary conviction, is liable,—
+(2) A **level 2** penalty is,—
 
-- (a) for an individual, to a fine not exceeding $2,000; or
-- (b) for a body corporate, to a fine not exceeding $10,000.
+- (a) in the case of an individual, a fine not exceeding $10,000; and
+- (b) in any other case, a fine not exceeding $50,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10: replaced, on 1 July 2013, by [regulation 6](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747045) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
 
 <a id="DLM2763631"></a>
 
@@ -360,21 +426,29 @@ In New Zealand, the ambient temperature is deemed to be—
 - (c) [section 162](../../../act/public/1992/122-electricity-act-1992.md#DLM283341) of the Act (doing prescribed electrical work in breach of [section 74](../../../act/public/1992/122-electricity-act-1992.md#DLM282867) of the Act):
 - (d) [section 163](../../../act/public/1992/122-electricity-act-1992.md#DLM283342) of the Act (employing someone to do prescribed electrical work in breach of [section 74](../../../act/public/1992/122-electricity-act-1992.md#DLM282867) of the Act).
 
-(2) The infringement fee for a grade A offence is,—
+(2) The infringement fee for an offence punishable by a level 2 penalty is,—
 
 - (a) for an individual, $1,000; and
 - (b) for a body corporate, $3,000.
 
-(3) The infringement fee for a grade B offence is,—
+(3) The infringement fee for an offence punishable by a level 1 penalty is,—
 
 - (a) for an individual, $500; and
 - (b) for a body corporate, $1,000.
 
-(4) The infringement fee for an offence against any of [sections 20(d)](../../../act/public/1992/122-electricity-act-1992.md#DLM282449), [162](../../../act/public/1992/122-electricity-act-1992.md#DLM283341), and [163](../../../act/public/1992/122-electricity-act-1992.md#DLM283342) of the Act is the infringement fee set for a grade A offence.
+(4) The infringement fee for an offence against any of [sections 20(d)](../../../act/public/1992/122-electricity-act-1992.md#DLM282449), [162](../../../act/public/1992/122-electricity-act-1992.md#DLM283341), and [163](../../../act/public/1992/122-electricity-act-1992.md#DLM283342) of the Act is the infringement fee set for an offence punishable by a level 2 penalty.
 
 (5) The prescribed form for infringement notices is form 1 as set out in [Schedule 3](#DLM2763787).
 
 (6) Reminder notices for infringement offences must be as set out in form 2 of [Schedule 3](#DLM2763787).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12(2): amended, on 1 July 2013, by [regulation 8(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747051) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 12(3): amended, on 1 July 2013, by [regulation 8(2)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747051) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 12(4): amended, on 1 July 2013, by [regulation 8(3)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747051) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
 
 <a id="DLM2763633"></a>
 
@@ -402,7 +476,7 @@ In New Zealand, the ambient temperature is deemed to be—
 - (c) maintaining:
 - (d) testing, certifying, or inspecting.
 
-(5) A person commits a grade A offence if he or she—
+(5) A person commits an offence and is liable on summary conviction to a level 2 penalty if he or she—
 
 - (a) does work on any works or installation and fails to comply with subclause (1); or
 - (b) does work on any fittings or appliances and fails to comply with subclause (2); or
@@ -410,15 +484,51 @@ In New Zealand, the ambient temperature is deemed to be—
 
 SR 1997/60 [r 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 13(5): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
+
 <a id="DLM2763637"></a>
 
 #### 14 Designing works, installations, fittings, and appliances
 
 (1) A person who designs, or supervises the design of, works, installations, fittings, or appliances must ensure that, if the finished design were constructed, installed, or manufactured as designed, the finished works, installations, fittings, or appliances would be electrically safe.
 
-(2) A person who designs, or supervises the design of, works, installations, fittings, or appliances commits a grade A offence if he or she fails to comply with subclause (1).
+(2) A person who designs, or supervises the design of, works, installations, fittings, or appliances commits an offence and is liable on summary conviction to a level 2 penalty if he or she fails to comply with subclause (1).
 
 SR 1997/60 [r 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14(2): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
+
+<a id="DLM5345443"></a>
+
+#### 14A Manufacturer's instructions
+
+(1) This regulation applies if a manufacturer or importer supplies a fitting or appliance with manufacturer's instructions that—
+
+- (a) expressly apply in New Zealand; or
+- (b) are silent as to where they apply.
+
+(2) The manufacturer's instructions must be such that, if the fitting or appliance to which they apply is installed, tested, maintained, or connected in accordance with those instructions, the resulting fitting or appliance will—
+
+- (a) comply with these regulations; and
+- (b) be electrically safe.
+
+(3) A person who does any prescribed electrical work involving a fitting or appliance to which manufacturer's instructions apply is entitled (if acting in good faith) to rely on the manufacturer's instructions as complying with subclause (2).
+
+(4) A manufacturer or importer who supplies a fitting or appliance to which manufacturer's instructions apply commits an offence and is liable on summary conviction to a level 2 penalty if the manufacturer's instructions do not comply with subclause (2).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14A: inserted, on 1 July 2013, by [regulation 9](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747053) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
 
 <a id="DLM2763638"></a>
 
@@ -428,11 +538,18 @@ SR 1997/60 [r 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 (2) A person who uses, or supervises the use of, associated equipment must ensure that the associated equipment is not used in a manner that renders the associated equipment a danger to persons or property.
 
-(3) A person who owns or operates works, installations, fittings, or appliances commits a grade A offence if he or she uses, or allows another person to use, the works, installations, fittings, or appliances, knowing that, or being reckless as to whether, the works, installations, fittings, or appliances are electrically unsafe.
+(3) A person who owns or operates works, installations, fittings, or appliances commits an offence and is liable on summary conviction to a level 2 penalty if he or she uses, or allows another person to use, the works, installations, fittings, or appliances, knowing that, or being reckless as to whether, the works, installations, fittings, or appliances are electrically unsafe.
 
-(4) A person who uses, or supervises the use of, associated equipment commits a grade A offence if he or she fails to comply with subclause (2).
+(4) A person who uses, or supervises the use of, associated equipment commits an offence and is liable on summary conviction to a level 2 penalty if he or she fails to comply with subclause (2).
 
 SR 1997/60 [rr 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), [100(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15(3): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 15(4): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
 
 <a id="DLM2763639"></a>
 
@@ -443,9 +560,15 @@ SR 1997/60 [rr 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 - (a) any live exposed conductive parts of the works, installations, fittings, appliances, or associated equipment; and
 - (b) any person or animal, or any thing being worn or carried by a person or animal.
 
-(2) A person to whom subclause (1) applies commits a grade A offence if he or she fails to comply with that subclause.
+(2) A person to whom subclause (1) applies commits an offence and is liable on summary conviction to a level 2 penalty if he or she fails to comply with that subclause.
 
 SR 1997/60 [r 94(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16(2): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
 
 <a id="DLM2763640"></a>
 
@@ -467,19 +590,21 @@ SR 1997/60 [r 94(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
   - (iv) in the case of a fibre optic cable erected on poles or other supports, the design and installation of the fibre optic cable is in accordance with AS/NZS 7000; and
 - (b) a person who carries out work upgrading or altering an electric line that was in existence immediately before 1 April 2010 must comply with ECP 34 only in relation to those parts of the line that are being upgraded or altered.
 
-(3) Each of the following persons commits a grade A offence if safe distances are not maintained as required by subclause (1):
+(3) Each of the following persons commits an offence and is liable on summary conviction to a level 2 penalty if safe distances are not maintained as required by subclause (1):
 
 - (a) a person who carries out the work described in subclause (1):
 - (b) a person who controls the work described in subclause (1):
 - (c) a person who owns or controls any line, works, fittings, building, structures, equipment, or machinery that is the subject of, or involved in, the work described in subclause (1).
 
-(4) A person commits a grade A offence if the person places thermal insulating material on or around fittings in an installation in such a way that the safety of the installation is compromised.
+(4) A person commits an offence and is liable on summary conviction to a level 2 penalty if the person places thermal insulating material on or around fittings in an installation in such a way that the safety of the installation is compromised.
 
 SR 1997/60 [r 93](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
 <details><summary>Amendment history</summary>
 
 - Regulation 17: substituted, on 10 November 2011, by [regulation 7](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070424) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 17(3): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 17(4): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
 
@@ -492,9 +617,31 @@ SR 1997/60 [r 93](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (a) all premises where electricity is, or is to be, used at high voltage; and
 - (b) all premises where electricity is generated, or from which it is transmitted, at high voltage.
 
-(2) A person who owns premises referred to in subclause (1) commits a grade B offence if he or she fails to ensure that the notices required by that subclause are installed and maintained as required.
+(2) A person who owns premises referred to in subclause (1) commits an offence and is liable on summary conviction to a level 1 penalty if he or she fails to ensure that the notices required by that subclause are installed and maintained as required.
 
 SR 1997/60 [r 34(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18(2): amended, on 1 July 2013, by [regulation 7(2)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
+
+<a id="DLM5345451"></a>
+
+#### 18A Signs when carrying out prescribed electrical work
+
+(1) While a person is carrying out prescribed electrical work on an installation, the person must, if there is a reasonable risk associated with the work of injury to any person from electric shock, erect or affix the sign referred to in subclause (2) at each access point to the area in which the work is carried out.
+
+(2) The Secretary must give notice in the *Gazette* of the sign that is required for the purposes of subclause (1).
+
+(3) A person who carries out prescribed electrical work on an installation commits an offence and is liable on summary conviction to a level 1 penalty if he or she fails to comply with subclause (1).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18A: inserted, on 1 July 2013, by [regulation 10](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747055) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
 
 <a id="DLM2763642"></a>
 
@@ -511,9 +658,15 @@ SR 1997/60 [r 34(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 - (a) the owner or occupier of the property where the danger exists:
 - (b) the Secretary.
 
-(3) A person commits a grade A offence if a person to whom this regulation applies has reasonable grounds to believe that any works, installation, fitting, or appliance presents an immediate danger to life or property and fails to comply with subclause (2).
+(3) A person commits an offence and is liable on summary conviction to a level 2 penalty if a person to whom this regulation applies has reasonable grounds to believe that any works, installation, fitting, or appliance presents an immediate danger to life or property and fails to comply with subclause (2).
 
 SR 1997/60 [r 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19(3): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
 
 ### Things deemed electrically safe or electrically unsafe
 
@@ -660,13 +813,13 @@ SR 1997/60 [r 64](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 Despite anything in these regulations, the following installations, fittings, and appliances are deemed to be electrically safe if they comply with the standards indicated and are used in accordance with those standards:
 
-- (a) installations, fittings, and appliances in medical locations: all of AS/NZS 2500, AS/NZS 3003, AS/NZS 3551,  and NZS 6115:
+- (a) installations, fittings, and appliances in medical locations: all of AS/NZS 2500, AS/NZS 3003, AS/NZS 3551, and NZS 6115:
 - (b) electric fences: AS/NZS 3014:
 - (c) electric security fences: AS/NZS 3016:
 - (d) construction sites: AS/NZS 3012:
 - (e) film and television sites: AS/NZS 4249.
 
-SR 1997/60 [r 69B(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), (d), (e)
+SR 1997/60 [r 69B(a), (d), (e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
 <details><summary>Amendment history</summary>
 
@@ -718,9 +871,15 @@ SR 1997/60 [r 76](../../../act/public/1997/60-trans-tasman-mutual-recognition-ac
 - (a) the installation must have at least 1 MEN switchboard; and
 - (b) the switchboard located electrically closest to the point of supply must be a MEN switchboard.
 
-(5) A person commits a grade A offence if he or she connects an installation to a supply of electricity otherwise than in accordance with this regulation.
+(5) A person commits an offence and is liable on summary conviction to a level 2 penalty if he or she connects an installation to a supply of electricity otherwise than in accordance with this regulation.
 
-SR 1997/60 [rr 52(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), (2), (4), [67(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+SR 1997/60 [rr 52(1), (2), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), [67(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 27(5): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
 
 <a id="DLM2763653"></a>
 
@@ -736,9 +895,15 @@ SR 1997/60 [rr 52(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 - (a) must be at a voltage agreed between the electricity retailer and the customer; and
 - (b) unless otherwise agreed between the electricity retailer and the customer, and except for momentary fluctuations, must be maintained within 6% of the agreed supply voltage.
 
-(3) A person who supplies electricity commits a grade A offence if he or she supplies electricity to an installation in breach of this regulation.
+(3) A person who supplies electricity commits an offence and is liable on summary conviction to a level 2 penalty if he or she supplies electricity to an installation in breach of this regulation.
 
-SR 1997/60 [rr 53(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), (2), [67(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+SR 1997/60 [rr 53(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), [67(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28(3): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
 
 <a id="DLM2763654"></a>
 
@@ -748,13 +913,14 @@ SR 1997/60 [rr 53(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 (2) The requirement in subclause (1) may be varied for supplies at other than standard low voltage if the supplier and the person receiving the supply agree.
 
-(3) A person who supplies electricity commits a grade A offence if he or she supplies it otherwise than in accordance with this regulation.
+(3) A person who supplies electricity commits an offence and is liable on summary conviction to a level 2 penalty if he or she supplies it otherwise than in accordance with this regulation.
 
 SR 1997/60 [rr 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), [67(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
 <details><summary>Amendment history</summary>
 
 - Regulation 29(2): substituted, on 10 November 2011, by [regulation 14](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070434) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 29(3): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
 
@@ -767,12 +933,18 @@ SR 1997/60 [rr 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (a) the electrical characteristics of the supply system must not be altered in a way that may cause danger to persons or property; and
 - (b) reasonable steps must be taken to ensure that the maximum prospective fault currents on the supply system are limited to reasonable levels.
 
-(2) A person who supplies electricity or line function services commits a grade A offence if he or she—
+(2) A person who supplies electricity or line function services commits an offence and is liable on summary conviction to a level 2 penalty if he or she—
 
 - (a) alters the electrical characteristics of the supply system in breach of subclause (1)(a); or
 - (b) fails to take reasonable steps to ensure that the maximum prospective fault currents on the supply system are limited to reasonable levels.
 
 SR 1997/60 [r 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 30(2): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
 
 <a id="DLM2763656"></a>
 
@@ -793,7 +965,7 @@ SR 1997/60 [r 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (b) IEC/TS 61000–3–5:
 - (c) IEC 61000–3–11.
 
-(4) A person commits a grade B offence if the person, knowingly or recklessly,—
+(4) A person commits an offence and is liable on summary conviction to a level 1 penalty if the person, knowingly or recklessly,—
 
 - (a) uses a fitting or appliance that breaches, or results in the breach of, subclause (1); or
 - (b) sells or offers to sell a fitting or appliance that breaches, or results in the breach of, subclause (1).
@@ -803,6 +975,7 @@ SR 1997/60 [r 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 <details><summary>Amendment history</summary>
 
 - Regulation 31(4): substituted, on 10 November 2011, by [regulation 15](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070435) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 31(4): amended, on 1 July 2013, by [regulation 7(2)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
 
@@ -812,9 +985,15 @@ SR 1997/60 [r 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (1) A person who supplies line function services to a consumer must, in respect of that consumer, provide a service protective fitting (being a fitting that can interrupt the supply of electricity to an installation) of appropriate rating for protection against short-circuits or earth faults on mains.
 
-(2) A person who supplies line function services commits a grade A offence if he or she fails to comply with subclause (1).
+(2) A person who supplies line function services commits an offence and is liable on summary conviction to a level 2 penalty if he or she fails to comply with subclause (1).
 
 SR 1997/60 [rr 62(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), [67(h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 32(2): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
 
 <a id="DLM2763658"></a>
 
@@ -846,9 +1025,9 @@ SR 1997/60 [rr 62(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 (5) *\[Revoked\]*
 
-(6) In this regulation, **telecommunications equipment**  means any telecommunications line (as defined in the Act), structure, device, or thing designed or intended for use for telecommunications purposes.
+(6) In this regulation, **telecommunications equipment** means any telecommunications line (as defined in the Act), structure, device, or thing designed or intended for use for telecommunications purposes.
 
-(7) A person commits a grade A offence if he or she—
+(7) A person commits an offence and is liable on summary conviction to a level 2 penalty if he or she—
 
 - (a) constructs telecommunications equipment in the vicinity of works or installations and fails to comply with subclause (1); or
 - (b) constructs works or installations in the vicinity of telecommunications equipment and fails to comply with subclause (2).
@@ -858,6 +1037,7 @@ SR 1997/60 [r 58](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 <details><summary>Amendment history</summary>
 
 - Regulation 33(5): revoked, on 10 November 2011, by [regulation 16](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070436) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 33(7): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
 
@@ -919,11 +1099,18 @@ where—
 
 (3) The owner or operator of works that contain fittings referred to in subclause (2) must ensure that the fittings are set to achieve the maximum practicable sensitivity and minimum practicable operating times, within the limits necessary to achieve discrimination, in relation to the characteristics of the circuits or other fittings that those fittings protect.
 
-(4) A person who owns works commits a grade A offence if he or she fails to comply with subclause (1) or (2).
+(4) A person who owns works commits an offence and is liable on summary conviction to a level 2 penalty if he or she fails to comply with subclause (1) or (2).
 
-(5) A person who owns or operates works commits a grade A offence if he or she fails to comply with subclause (3).
+(5) A person who owns or operates works commits an offence and is liable on summary conviction to a level 2 penalty if he or she fails to comply with subclause (3).
 
 SR 1997/60 [rr 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), [61](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), [62(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 34(4): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 34(5): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
 
 <a id="DLM2763663"></a>
 
@@ -935,9 +1122,15 @@ SR 1997/60 [rr 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (b) the person is authorised by an enactment; or
 - (c) an emergency requires it.
 
-(2) A person commits a grade B offence if he or she breaches subclause (1).
+(2) A person commits an offence and is liable on summary conviction to a level 1 penalty if he or she breaches subclause (1).
 
 SR 1997/60 [r 93A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 35(2): amended, on 1 July 2013, by [regulation 7(2)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
 
 <a id="DLM2763664"></a>
 
@@ -945,9 +1138,15 @@ SR 1997/60 [r 93A](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1) All electricity generating facilities of works and installations, and all substations, must be secured against access by unauthorised persons.
 
-(2) An owner or operator of a generating facility or substation commits a grade B offence if he or she fails to secure the facility or substation against access by unauthorised persons.
+(2) An owner or operator of a generating facility or substation commits an offence and is liable on summary conviction to a level 1 penalty if he or she fails to secure the facility or substation against access by unauthorised persons.
 
 SR 1997/60 [r 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 36(2): amended, on 1 July 2013, by [regulation 7(2)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
 
 <a id="DLM2763665"></a>
 
@@ -991,9 +1190,15 @@ If works are constructed that comply with the requirements of a low voltage inst
 
 (3) If the person who connects the works to a power supply has not done the testing referred to in subclause (2) personally, he or she must sight documentation, signed by the person who did the testing, that sets out what tests were carried out and what the results were.
 
-(4) A person who connects works to a power supply commits a grade A offence if he or she fails to comply with subclause (1), (2), or (3).
+(4) A person who connects works to a power supply commits an offence and is liable on summary conviction to a level 2 penalty if he or she fails to comply with subclause (1), (2), or (3).
 
 SR 1997/60 [r 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 38(4): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
 
 ### Works not covered by audited safety management systems
 
@@ -1001,7 +1206,7 @@ SR 1997/60 [r 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 #### 39 Regulations 40 to 46 do not apply to works covered by audited safety management systems
 
-[Regulations 40](#DLM2763669) to 46 do not apply to works covered by an audited safety management system; [regulations 47](#DLM2763677) to 56 deal with those works instead.
+[Regulations 40 to 46](#DLM2763669) do not apply to works covered by an audited safety management system; [regulations 47 to 56](#DLM2763677) deal with those works instead.
 
 <a id="DLM2763669"></a>
 
@@ -1011,25 +1216,27 @@ SR 1997/60 [r 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 (2) The safety checking system must—
 
-- (a) require that the works are checked for compliance with all the requirements of [regulations 41](#DLM2763670) to 46; and
+- (a) require that the works are checked for compliance with all the requirements of [regulations 41 to 46](#DLM2763670); and
 - (b) provide for periodic checking of the works—
   - (i) at reasonable intervals; and
   - (ii) by a person who is suitably qualified and has the necessary competencies and experience to carry out the check; and
 - (c) require records to be kept of the results of every periodic check.
 
-(3) A person who owns works commits a grade A offence if he or she—
+(3) A person who owns works commits an offence and is liable on summary conviction to a level 2 penalty if he or she—
 
 - (a) fails to comply with subclause (1); or
 - (b) fails to carry out the checks required by a system established and implemented in accordance with this regulation.
 
-(4) A person who operates works commits a grade A offence if the works have not been checked as required by a system established for the purposes of this regulation, and the person knows that the works have not been checked, or is reckless as to whether the works have been checked.
+(4) A person who operates works commits an offence and is liable on summary conviction to a level 2 penalty if the works have not been checked as required by a system established for the purposes of this regulation, and the person knows that the works have not been checked, or is reckless as to whether the works have been checked.
 
-SR 1997/60 [rr 60(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), [66(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), [67(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), (j)
+SR 1997/60 [rr 60(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), [66(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), [67(f), (j)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
 <details><summary>Amendment history</summary>
 
 - Regulation 40(1): amended, on 10 November 2011, by [regulation 19(1)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070452) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
 - Regulation 40(2)(b): substituted, on 10 November 2011, by [regulation 19(2)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070452) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 40(3): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 40(4): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
 
@@ -1054,12 +1261,18 @@ SR 1997/60 [rr 60(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 - (a) mark them; and
 - (b) repair or replace them not later than 3 months after the finding of the risk of failure.
 
-(5) A person who owns works commits a grade A offence if the person—
+(5) A person who owns works commits an offence and is liable on summary conviction to a level 2 penalty if the person—
 
 - (a) constructs or maintains works, or requires works to be designed, in such a way that the works are inconsistent with the requirements set out in subclause (1); or
 - (b) fails to comply with any of the obligations in subclauses (2) to (4).
 
 SR 1997/60 [r 66(1)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 41(5): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
 
 <a id="DLM2763671"></a>
 
@@ -1073,9 +1286,15 @@ SR 1997/60 [r 66(1)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 (2) An earthing system is deemed to comply with subclause (1)(c) if it complies with ECP 35 or, in the case of a railway electrification system, IEC 62128–1.
 
-(3) A person who owns works commits a grade A offence if the person fails to comply with subclause (1).
+(3) A person who owns works commits an offence and is liable on summary conviction to a level 2 penalty if the person fails to comply with subclause (1).
 
 SR 1997/60 [rr 60(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), [67(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 42(3): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
 
 <a id="DLM2763672"></a>
 
@@ -1085,13 +1304,14 @@ SR 1997/60 [rr 60(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 (2) If the works comprise separate parts, the owner must also ensure that each part has an isolation fitting to isolate that part from its supply of electricity.
 
-(3) A person who owns works commits a grade A offence if he or she fails to comply with subclause (1) or (2).
+(3) A person who owns works commits an offence and is liable on summary conviction to a level 2 penalty if he or she fails to comply with subclause (1) or (2).
 
 SR 1997/60 [r 65](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
 <details><summary>Amendment history</summary>
 
 - Regulation 43(2): amended, on 10 November 2011, by [regulation 20](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070453) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 43(3): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
 
@@ -1103,12 +1323,18 @@ SR 1997/60 [r 65](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (2) Short-circuit and earth fault protective fittings of the auto-closing type must operate for not more than 3 consecutive closures during a period not longer than 60 seconds, and must not be capable of further reclosures unless manually reset.
 
-(3) A person who owns works commits a grade A offence if he or she—
+(3) A person who owns works commits an offence and is liable on summary conviction to a level 2 penalty if he or she—
 
 - (a) fails to comply with subclause (1); or
 - (b) owns works that do not comply with subclause (2).
 
-SR 1997/60 [r 62(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), (6)
+SR 1997/60 [r 62(5), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 44(3): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
 
 <a id="DLM2763674"></a>
 
@@ -1116,9 +1342,15 @@ SR 1997/60 [r 62(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 (1) The owner of works must ensure that conspicuous and durable notices reading “Danger Live Wires”, or some equivalent warning, are affixed, and maintained in a legible condition, on all poles or other supports that carry uninsulated conductors and that may be climbed without the use of equipment.
 
-(2) A person who owns works commits a grade A offence if the person fails to comply with subclause (1).
+(2) A person who owns works commits an offence and is liable on summary conviction to a level 2 penalty if the person fails to comply with subclause (1).
 
 SR 1997/60 [rr 66(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), [67(j)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 45(2): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
 
 <a id="DLM2763675"></a>
 
@@ -1126,9 +1358,15 @@ SR 1997/60 [rr 66(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 (1) The owner of works must keep such records and plans of those works as will enable the owner, if required, to readily locate any fittings of the works.
 
-(2) A person who owns works commits a grade B offence if the person fails to comply with subclause (1).
+(2) A person who owns works commits an offence and is liable on summary conviction to a level 1 penalty if the person fails to comply with subclause (1).
 
 SR 1997/60 [r 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 46(2): amended, on 1 July 2013, by [regulation 7(2)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
 
 ### Works covered by audited safety management systems
 
@@ -1136,7 +1374,7 @@ SR 1997/60 [r 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 47 Overview
 
-Under section 61A of the Act, electricity generators and electricity distributors that own or operate an electricity supply system (as defined in that section) must implement and maintain safety management systems. Owners or operators of other works may choose to implement and maintain safety management systems as an alternative to complying with [regulations 40](#DLM2763669) to 46. [Regulations 48](#DLM2763678) to 56 set out requirements and other matters relating to safety management systems.
+Under section 61A of the Act, electricity generators and electricity distributors that own or operate an electricity supply system (as defined in that section) must implement and maintain safety management systems. Owners or operators of other works may choose to implement and maintain safety management systems as an alternative to complying with [regulations 40 to 46](#DLM2763669). [Regulations 48 to 56](#DLM2763678) set out requirements and other matters relating to safety management systems.
 
 <a id="DLM2763678"></a>
 
@@ -1170,7 +1408,7 @@ Every safety management system must provide for the following:
 (1) Every safety management system must be fully documented, and the documentation must include, at a minimum, a description of the following:
 
 - (a) the works (including its components) to which the safety management system relates:
-- (b) all the matters referred to in regulation 49.
+- (b) all the matters referred to in [regulation 49](#DLM2763679).
 
 (2) The documentation of the safety management system must be in a format and style that enables anyone auditing it to read it easily.
 
@@ -1194,7 +1432,7 @@ Every safety management system must provide for the following:
 
 #### 52 Audit certificate for safety management systems
 
-(1) If an accredited auditor is satisfied of the matters in [regulation 51(1)(a)](#DLM2763681) to (c), the auditor may issue an audit certificate for the safety management system.
+(1) If an accredited auditor is satisfied of the matters in [regulation 51(1)(a) to (c)](#DLM2763681), the auditor may issue an audit certificate for the safety management system.
 
 (2) The audit certificate must specify the period for which it is issued, which may be up to 5 years.
 
@@ -1214,7 +1452,7 @@ Every safety management system must provide for the following:
 
 (1) An accredited auditor must cancel an audit certificate if—
 
-- (a) the auditor, having conducted an audit, is not satisfied about 1 or more of the matters in [regulation 51(1)(a)](#DLM2763681) to (c); or
+- (a) the auditor, having conducted an audit, is not satisfied about 1 or more of the matters in [regulation 51(1)(a) to (c)](#DLM2763681); or
 - (b) the Secretary requires the accredited auditor to cancel the certificate on the grounds that the Secretary is satisfied that the audited safety management system is not being implemented.
 
 (2) On cancelling an audit certificate, the accredited auditor must issue a notice of cancellation to the safety management system operator and give a copy of the notice of cancellation to the Secretary.
@@ -1229,25 +1467,26 @@ Every safety management system must provide for the following:
 
 #### 55 Certification and declaration deemed to be compliance with section 61A of Act
 
-(1) For the purpose of section 61A of the Act, a person is deemed to be implementing and maintaining a safety management system if—
+(1) For the purpose of [section 61A](../../../act/public/1992/122-electricity-act-1992.md#DLM2858170) of the Act, a person is deemed to be implementing and maintaining a safety management system if—
 
 - (a) the person holds a current audit certificate in respect of an audited safety management system; and
 - (b) the Secretary has received the statutory declaration required by [regulation 53](#DLM2763683) within the time required by that regulation.
 
-(2) However, until the date that is 2 years after the date on which these regulations come into force, an electricity generator or electricity distributor is deemed to comply with section 61A of the Act if it complies with all of [regulations 34](#DLM2763662) to 46.
+(2) However, until the date that is 2 years after the date on which these regulations come into force, an electricity generator or electricity distributor is deemed to comply with [section 61A](../../../act/public/1992/122-electricity-act-1992.md#DLM2858170) of the Act if it complies with all of [regulations 34 to 46](#DLM2763662).
 
 <a id="DLM2763686"></a>
 
 #### 56 Offences by accredited auditors
 
-An accredited auditor commits a grade A offence if that auditor—
+An accredited auditor commits an offence and is liable on summary conviction to a level 2 penalty if that auditor—
 
-- (a) issues an audit certificate under [regulation 52](#DLM2763682) without being satisfied of the matters in [regulation 51(1)(a)](#DLM2763681) to (c); or
+- (a) issues an audit certificate under [regulation 52](#DLM2763682) without being satisfied of the matters in [regulation 51(1)(a) to (c)](#DLM2763681); or
 - (b) fails to cancel an audit certificate in the circumstances in [regulation 54(1)](#DLM2763684); or
 - (c) fails to issue a notice of cancellation, or give a copy of the notice, as required by [regulation 54(2)](#DLM2763684).
 
 <details><summary>Amendment history</summary>
 
+- Regulation 56: amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 - Regulation 56: amended, on 10 November 2011, by [regulation 22](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070455) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
 
 </details>
@@ -1256,107 +1495,142 @@ An accredited auditor commits a grade A offence if that auditor—
 
 ## Part 5 Safety of installations
 
-<a id="DLM2763688"></a>
-
-#### 57 Low voltage and extra-low voltage installations to comply with AS/NZS 3000
-
-(1) Every installation that operates at low voltage or extra-low voltage must comply with either Part 1 or Part 2 of AS/NZS 3000.
-
-(2) A person who installs any part of a low voltage installation must—
-
-- (a) before starting the installation, hold a declaration of conformity that complies with [regulation 58](#DLM2763689) for that part of the installation; and
-- (b) ensure that the installation complies with the relevant Part of AS/NZS 3000 identified in the declaration of conformity; and
-- (c) in the case of an installation designed under Part 1 of AS/NZS 3000, ensure that the installation is installed in accordance with the design identified in the declaration of conformity.
-
-(3) The installer must retain a copy of each declaration of conformity for an installation for at least 3 years, and make a copy of it available to the Secretary on request.
-
-(4) A person who installs a low voltage installation commits a grade A offence if he or she fails to comply with subclause (2) or (3).
-
-SR 1997/60 [r 69A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+### Domestic wiring exemption
 
 <details><summary>Amendment history</summary>
 
-- Regulation 57(3): amended, on 10 November 2011, by [regulation 23](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070456) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Heading: inserted, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
+
+<a id="DLM2763688"></a>
+
+#### 57 Exemption for domestic electrical wiring work
+
+(1) A person who carries out prescribed electrical work in reliance on the exemption in [section 79](../../../act/public/1992/122-electricity-act-1992.md#DLM282872) of the Act (exemption for domestic electrical wiring work) must carry it out, and test the work, in accordance with ECP 51.
+
+(2) For the purposes of [section 79(1)(a)](../../../act/public/1992/122-electricity-act-1992.md#DLM282872) of the Act, the domestic electrical wiring work that an owner of premises may do is work of any type described in subclause (3) on a domestic installation that has a maximum demand at or below—
+
+- (a) 80 amperes per phase if single-phase; or
+- (b) 50 amperes per phase if multi-phase.
+
+(3) The work to which subclause (2) relates is any of the following:
+
+- (a) removing and replacing fuse links:
+- (b) connecting and disconnecting fixed-wired appliances:
+- (c) relocating existing switches, socket-outlets, and lighting outlets that are supplied with electricity by tough plastic-sheathed cables:
+- (d) removing and replacing any of the following kinds of fittings (but only if the work does not involve work on a switchboard):
+  - (i) switches, socket-outlets, and light fittings:
+  - (ii) permanent connection units, ceiling roses, cord-grip lampholders, and flexible cords connected to any of them:
+  - (iii) batten holders:
+  - (iv) water heater switches:
+  - (v) thermostats:
+  - (vi) elements:
+- (e) installing, extending, and altering subcircuits (including submains), but only if—
+  - (i) the person does not enter (whether directly, or by holding any material or equipment, or otherwise) any enclosure where live conductors are likely to be present; and
+  - (ii) the work is tested and certified in accordance with Part 2 of AS/NZS 3000, before being connected to a power supply, by a person authorised to inspect mains work.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 57: replaced, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
+
+### Certified designs for installations
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
 
 <a id="DLM2763689"></a>
 
-#### 58 Declarations of conformity for low voltage installations
+#### 58 Certified designs
 
-(1) A declaration of conformity for a low voltage installation must—
+(1) A design for an installation or part installation is a **certified design** if—
 
-- (a) identify the design; and
-- (b) confirm, in the case of an installation under Part 1 of AS/NZS 3000, that the design complies with [regulation 59](#DLM2763690); and
-- (c) identify the supply system with which the installation is compatible; and
-- (d) be signed by the designer of the installation (who may be the installer); and
-- (e) comply with ISO/IEC 17050-1.
+- (a) it identifies the location or proposed location of the installation or part installation; and
+- (b) it identifies the standards (if any) with which the installation or proposed installation, or part installation or proposed part installation, complies or is intended to comply; and
+- (c) the person who prepared the design signs and dates it.
 
-(2) Despite subclause (1), a declaration of conformity for a revenue meter may be made under subclause (3), instead of subclause (1), if the installation of the revenue meter involves work that—
+(2) A certified design for an installation or part installation must be such that, if it is installed, tested, inspected, and connected in accordance with the design, the resulting installation or part installation will—
 
-- (a) does not affect the integrity of the neutral; and
-- (b) cannot result in a transposition involving the neutral.
+- (a) comply with these regulations; and
+- (b) be electrically safe, as required by regulation 14.
 
-(3) A declaration of conformity for a revenue meter, if made under this subclause, must—
+(3) A person who installs, tests, inspects, or connects an installation or part installation to which a certified design relates is entitled (if acting in good faith) to rely on the design as ensuring that, if the installation or part installation is installed, tested, inspected, and connected in accordance with the design, the resulting installation or part installation will comply with subclause (2).
 
-- (a) identify the method of installation to be used; and
-- (b) confirm that the method complies with Part 1 of AS/NZS 3000; and
-- (c) identify the supply system with which the installation is compatible; and
-- (d) be signed by the designer of the method (who may be the installer); and
-- (e) comply with ISO/IEC 17050-1; and
-- (f) confirm that the work of installing the revenue meter—
-  - (i) does not affect the integrity of the neutral; and
-  - (ii) cannot result in a transposition involving the neutral.
+(4) A person commits an offence and is liable on summary conviction to a level 2 penalty if the person—
 
-(4) A declaration of conformity signed by a person other than the installer may be treated by the installer as evidence that the design complies with Part 1 or 2 (as appropriate) of AS/NZS 3000.
-
-(5) A person commits a grade A offence if he or she signs a declaration of conformity that is wrong in a material respect.
+- (a) falsely certifies a design for an installation or part installation; or
+- (b) certifies a design that does not comply with subclause (2).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 58: substituted, on 10 November 2011, by [regulation 24](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070457) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 58: replaced, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
+
+### Rules for low and extra-low voltage installations
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
 
 <a id="DLM2763690"></a>
 
-#### 59 Specific safety rules for installations under Part 1 of AS/NZS 3000
+#### 59 Low and extra-low voltage installations to comply with AS/NZS 3000
 
-(1) This regulation applies to an installation, or part of any installation, that is being installed in accordance with Part 1 of AS/NZS 3000, despite anything in that Part.
+(1) Every low or extra-low voltage domestic installation, or part of a domestic installation, must be installed, tested, inspected, and connected so as to comply with Part 2 of AS/NZS 3000 if it has a maximum demand at or below—
 
-(2) If the installation or part of the installation is a 2-wire or a 4-wire installation in which no conductor is earthed, switches and circuit breakers must be fitted in all conductors used in the installation or part, and all poles must operate substantially together.
+- (a) 80 amperes per phase if single-phase; or
+- (b) 50 amperes per phase if multi-phase.
 
-(3) Switches, fuse links, or circuit breakers must not be inserted into an earthing conductor or into any earthing connection.
+(2) Every other low or extra-low voltage installation or part installation must be installed, tested, inspected, or connected so as to comply with either—
 
-(4) The installation or part of the installation must be designed so that the voltage drop is not more than 5% under maximum load conditions between the point of supply and—
+- (a) Part 2 of AS/NZS 3000; or
+- (b) a certified design prepared in accordance with Part 1 of AS/NZS 3000.
 
-- (a) any socket-outlet within an installation operating at standard low voltage; or
-- (b) the supply terminals of any fixed-wired appliance connected to an installation operating at standard low voltage.
+(3) A low voltage or extra-low voltage installation or part installation may be maintained or replaced in all or any of the following ways:
 
-(5) A person who installs an installation that does not comply with this regulation commits a grade A offence.
+- (a) in such a way that the installation or part installation complies with Part 1 or Part 2 of AS/NZS 3000:
+- (b) in such a way that the installation or part installation is restored to, or maintained in, its original condition:
+- (c) by complying with all manufacturer's instructions relating to the fittings used in, or affected by, the maintenance or replacement.
 
-SR 1997/60 [rr 53(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), [72](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+(4) Despite this regulation, low voltage AC railway signalling equipment—
+
+- (a) must be tested in accordance with ECP 60, and not in accordance with AS/NZS 3000; and
+- (b) if high-risk prescribed electrical work has been done on it, need not be inspected if the installation has been tested in accordance with ECP 60 and the work has been carried out in accordance with AS/NZS 3000.
+
+(5) This regulation is subject to [regulations 60 to 61A](#DLM2763691).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 59: replaced, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
 
 <a id="DLM2763691"></a>
 
 #### 60 Certain installations must comply with Part 2 of AS/NZS 3000
 
-(1) A person who installs a domestic installation that has a maximum demand at or below 80 amperes single phase or 50 amperes per phase in multi-phase must ensure that the installation complies with Part 2 of AS/NZS 3000.
+(1) The following installations or part installations must be installed, tested, inspected, and connected so as to comply with Part 2 of AS/NZS 3000 and also with the standard indicated:
 
-(2) A person who installs any of the following must ensure that the installation complies with Part 2 of AS/NZS 3000 and also with the standard indicated:
+- (a) an installation or part installation intended for use with electrical medical devices: AS/NZS 3003:
+- (b) an installation or part installation in a hazardous area: AS/NZS 60079.14:
+- (c) a connectable installation or part of a connectable installation in a mobile medical facility: NZS 6115:
+- (d) a connectable installation or part of a connectable installation in a pleasure vessel: AS/NZS 3004.2:
+- (e) all other connectable installations or parts of connectable installations: AS/NZS 3001:
+- (f) a site installation or part of a site installation that—
+  - (i) is in a marina: AS/NZS 3004.1; or
+  - (ii) is in a show or carnival: AS/NZS 3002; or
+  - (iii) is intended to supply connectable installations in mobile medical facilities: NZS 6115; or
+  - (iv) is intended to supply any other connectable installation: AS/NZS 3001.
 
-- (a) an installation intended for use with electrical medical devices: AS/NZS 3003:
-- (b) an installation in a hazardous area: AS/NZS 60079.14:
-- (c) a connectable installation in a mobile medical facility: NZS 6115:
-- (d) a connectable installation in a pleasure vessel: AS/NZS 3004.2:
-- (e) all other connectable installations: AS/NZS 3001:
-- (f) a site installation that is—
-  - (i) in a marina: AS/NZS 3004.1; or
-  - (ii) in a show or carnival: AS/NZS 3002; or
-  - (iii) intended to supply connectable installations in mobile medical facilities: NZS 6115; or
-  - (iv) intended to supply any other connectable installation: AS/NZS 3001.
-
-(3) If a person installs any of the following so that it complies with Part 2 of AS/NZS 3000, the person must also ensure that the installation complies with the standards indicated:
+(2) If any of the following are installed so as to comply with Part 2 of AS/NZS 3000, they must also comply with the standards indicated:
 
 - (a) a refrigeration system (but not a refrigeration appliance): AS/NZS 1677.2:
 - (b) an animal stunning or meat conditioning system: NZS 6116:
@@ -1365,362 +1639,642 @@ SR 1997/60 [rr 53(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 - (e) an emergency power supply in a hospital: AS/NZS 3009:
 - (f) a low voltage mains parallel generation system that is connected to the national grid: AS/NZS 3010 and AS 4777.1.
 
-(4) A person who installs an installation to which this regulation applies commits a grade A offence if he or she fails to comply with any of subclauses (1) to (3).
+<details><summary>Amendment history</summary>
 
-SR 1997/60 [r 69B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+- Regulation 60: replaced, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
 
 <a id="DLM2763692"></a>
 
-#### 61 Socket-outlets for operation at standard low voltage
+#### 61 Specific rules for installations under Part 1 of AS/NZS 3000
 
-(1) Every 3-pin flat-pin socket-outlet that has the dimensions specified in AS/NZS 3112 and that is installed in, or in connection with, any works, installation, or appliance must be installed in such a way that it may only be supplied with electricity at standard low voltage.
+(1) This regulation applies to any low or extra-low voltage installation that is being, or is to be, installed in accordance with a certified design prepared in accordance with Part 1 of AS/NZS 3000, despite anything in that part of AS/NZS 3000.
 
-(2) If a 3-pin flat-pin socket-outlet is connected, it must be connected so that—
+(2) If the installation is a 2-wire or a 4-wire installation in which no conductor is earthed,—
 
-- (a) the earth-continuity conductor is connected to the slot on the radial line; and
-- (b) the order of connection, in a clockwise direction when the socket-outlet is viewed from the front, is—
+- (a) switches and circuit breakers must be fitted in all conductors used in the installation; and
+- (b) all poles must operate substantially together.
+
+(3) Switches, fuse links, or circuit breakers must not be inserted into an earthing conductor or into any earthing connection.
+
+(4) The voltage drop must not be more than 5% under maximum load conditions between the point of supply and—
+
+- (a) any socket-outlet within an installation operating at standard low voltage; or
+- (b) the supply terminals of any fixed-wired appliance connected to an installation operating at standard low voltage.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 61: replaced, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
+
+<a id="DLM5345484"></a>
+
+#### 61A Rule about 3-pin flat-pin socket-outlets in low voltage installations
+
+(1) If a 3-pin flat-pin socket-outlet that has the dimensions specified in AS/NZS 3112 is, or is to be, installed in a low voltage installation, it must be installed in such a way that—
+
+- (a) the socket-outlet may be supplied with electricity only at standard low voltage; and
+- (b) the earth-continuity conductor is connected to the slot on the radial line; and
+- (c) the order of connection, in a clockwise direction when the socket-outlet is viewed from the front, is—
   - (i) earth-continuity conductor:
   - (ii) active conductor:
   - (iii) neutral (or other) conductor.
 
-(3) A person commits a grade A offence if the person—
+(2) This regulation applies despite anything in Part 1 or Part 2 of AS/NZS 3000 or in these regulations.
 
-- (a) installs an installation in breach of subclause (1); or
-- (b) connects a 3-pin flat-pin socket-outlet in breach of subclause (2).
-
-SR 1997/60 [r 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
-
-<a id="DLM2763693"></a>
-
-#### 62 High voltage installations
-
-Without limiting the application of this Part to high voltage installations, [regulations 34](#DLM2763662) and [39](#DLM2763668) to 46 also apply to high voltage installations, as if references in those regulations to works were references to high voltage installations.
-
-<a id="DLM2763694"></a>
-
-#### 63 Signs when carrying out work on installations
-
-(1) While a person is carrying out prescribed electrical work on an installation, the person must, if there is a reasonable risk associated with the work of injury to any person from electric shock, erect or affix the sign referred to in subclause (2) at each access point to the area in which the work is carried out.
-
-(2) The Secretary must give notice in the *Gazette* of the sign that is required for the purposes of subclause (1).
-
-(3) A person who carries out prescribed electrical work on an installation commits a grade B offence if he or she fails to comply with subclause (1).
-
-SR 1997/60 [r 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+(3) A person who installs a socket-outlet referred to in subclause (1) otherwise than in accordance with that subclause commits an offence and is liable on summary conviction to a level 2 penalty.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 63(1): substituted, on 10 November 2011, by [regulation 25](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070459) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 61A: inserted, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
+
+### Rules for high voltage installations
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
+
+<a id="DLM2763693"></a>
+
+#### 62 High voltage installations treated as if works
+
+(1) All installation, testing, inspection, and connection done on a high voltage installation must be done in accordance with a certified design prepared for the installation.
+
+(2) Without otherwise limiting the application of this Part to high voltage installations, [regulations 34](#DLM2763662) and [39 to 46](#DLM2763668) apply to high voltage installations as if references in those regulations to works were references to high voltage installations.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 62: replaced, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
+
+### Testing prescribed electrical work
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
+
+<a id="DLM2763694"></a>
+
+#### 63 Testing prescribed electrical work on low and extra-low voltage installations
+
+(1) All prescribed electrical work done on a low or extra-low voltage installation or part installation must be tested—
+
+- (a) for operational safety; and
+- (b) to ensure that the installation or part installation is not electrically unsafe; and
+- (c) as required by [regulation 59](#DLM2763690) or [60](#DLM2763691), as the case requires; and
+- (d) in the case of an installation or part installation that does not comply with Part 2 of AS/NZS 3000, in accordance with the verification or testing process set out in the certified design for the installation or part installation.
+
+(2) However, subclause (1) does not apply if the prescribed electrical work is done by a person acting under the exemption in [section 79](../../../act/public/1992/122-electricity-act-1992.md#DLM282872) of the Act (exemption for domestic electrical wiring work) unless, in order to comply with [regulation 57](#DLM2763688), the work is required to be tested.
+
+(3) A person who fails to test prescribed electrical work as required by this regulation commits an offence and is liable on summary conviction to a level 2 penalty.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 63: replaced, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
 
 <a id="DLM2763695"></a>
 
-#### 64 Exemption for domestic electrical wiring work
+#### 64 Testing prescribed electrical work on high voltage installations
 
-(1) A person who carries out prescribed electrical work in reliance on the exemption in [section 79](../../../act/public/1992/122-electricity-act-1992.md#DLM282872) of the Act (exemption for domestic electrical wiring) must carry it out, and test the work, in accordance with ECP 51.
+(1) Prescribed electrical work done on a high voltage installation must be tested in accordance with [regulation 38](#DLM2763666) as if—
 
-(2) For the purposes of [section 79(1)(a)](../../../act/public/1992/122-electricity-act-1992.md#DLM282872) of the Act, the domestic electrical wiring work that an owner of premises may do is as follows:
+- (a) references in that regulation to works were references to the installation; and
+- (b) the reference to documentation were a reference to a certificate of compliance, record of inspection, and any other documentation recording tests and test results.
 
-- (a) work on a domestic installation that has a maximum demand at or below 80 amperes single phase, or 50 amperes per phase in multi-phase, and is within the work described in any of paragraphs (b) to (f):
-- (b) installing, extending, and altering subcircuits (including submains), but only if—
-  - (i) the person does not enter (whether directly, or by holding any material or equipment, or otherwise) any enclosure where live conductors are likely to be present; and
-  - (ii) the work is tested and certified in accordance with Part 2 of AS/NZS 3000, before being connected to a power supply, by a person authorised to inspect mains work:
-- (c) removing and replacing any of the following kinds of fittings, but only if the work does not involve work on any switchboard:
-  - (i) switches, socket-outlets, and light fittings:
-  - (ii) permanent connection units, ceiling roses, cord-grip lampholders, and flexible cords connected to any of them:
-  - (iii) batten holders:
-  - (iv) water heater switches:
-  - (v) thermostats:
-  - (vi) elements:
-- (d) removing and replacing fuse links:
-- (e) connecting and disconnecting fixed-wired appliances:
-- (f) relocating existing switches, socket-outlets, and lighting outlets that are supplied with electricity by tough plastic-sheathed cables.
-
-SR 1997/60 [r 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
-
-### Testing and certification
-
-<a id="DLM2763697"></a>
-
-#### 65 Testing prescribed electrical work on low voltage installations
-
-(1) Every low voltage installation on which prescribed electrical work is done must be tested in accordance with AS/NZS 3000.
-
-(2) However, subclause (1) does not apply to an installation on which prescribed electrical work has been done by a person acting under the exemption in [section 79](../../../act/public/1992/122-electricity-act-1992.md#DLM282872) of the Act (exemption for domestic electrical wiring) unless, in order to comply with [regulation 64](#DLM2763695), the work is required to be tested.
-
-(3) Despite subclause (1), prescribed electrical work done on low voltage AC railway signalling equipment must be tested in accordance with ECP 60, and not in accordance with AS/NZS 3000.
-
-(4) A person who does prescribed electrical work on an installation commits a grade B offence if he or she fails to ensure that the installation is tested as required by this regulation.
-
-SR 1997/60 [rr 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), [39](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
-
-<a id="DLM2763698"></a>
-
-#### 66 Certification following prescribed electrical work
-
-(1) This regulation applies to any low voltage or high voltage installation if prescribed electrical work has been done on any part of it and—
-
-- (a) the prescribed electrical work involved placing, replacing, or repositioning conductors or fittings attached to conductors; and
-- (b) the work was not any of the work described in subclause (3).
-
-(2) The installation or part of the installation must be certified in accordance with [regulation 67](#DLM2763699).
-
-(3) This regulation does not apply to any of the following:
-
-- (a) work done on an installation by a person acting under the exemption in [section 79](../../../act/public/1992/122-electricity-act-1992.md#DLM282872) of the Act (exemption for domestic electrical wiring), unless [regulation 64](#DLM2763695) requires the work to be certified:
-- (b) the repair or replacement of a faulty or damaged conductor:
-- (c) the replacement of a fuse carrier with a circuit breaker appropriate to the rating of the electrical circuit in which the replacement is being made:
-- (d) the replacement of any fitting with a fitting of an appropriate size, type, and rating for the electrical circuit:
-- (e) the installation or relocation of a revenue meter for which there is a declaration of conformity that complies with [regulation 58(3)](#DLM2763689).
-
-(4) Animal stunning appliances and meat conditioning appliances must be treated as if they were installations for the purposes of this regulation.
-
-(5) A person commits a grade B offence if he or she fails to comply with subclause (2).
-
-SR 1997/60 [r 39(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+(2) A person who fails to test prescribed electrical work on a high voltage installation as required by this regulation commits an offence and is liable on summary conviction to a level 2 penalty.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 66(1): amended, on 10 November 2011, by [regulation 26(1)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070460) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
-- Regulation 66(3)(e): substituted, on 10 November 2011, by [regulation 26(2)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070460) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 64: replaced, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
+
+### Certifying prescribed electrical work
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
+
+<a id="DLM2763697"></a>
+
+#### 65 Requirement for certificate of compliance
+
+(1) A certificate of compliance must be issued in accordance with these regulations for all general and high-risk prescribed electrical work done on an installation or part installation that comprises—
+
+- (a) the installation or maintenance of conductors used in the installation or part installation; or
+- (b) the installation or maintenance of fittings where the fittings are connected, or intended to be connected, to conductors used in the installation or part installation.
+
+(2) A person who does low-risk prescribed electrical work may, but is not obliged by these regulations to, issue a certificate of compliance for that work.
+
+(3) No general prescribed electrical work may be treated as complete until a certificate of compliance is issued for it.
+
+(4) No high-risk prescribed electrical work may be treated as complete until a certificate of compliance, along with any record of inspection required for the prescribed electrical work, is issued for it.
+
+(5) For the purposes of issuing a certificate of compliance for prescribed electrical work done on an installation or part installation, or for issuing an electrical safety certificate for an installation or part installation, the person issuing the certificate is entitled (if acting in good faith) to rely on the veracity of any certificates of compliance issued in respect of prescribed electrical work done on the installation or any part of the installation, and on the veracity of any equivalent certificate issued under these regulations before 1 July 2013.
+
+(6) Despite anything in this regulation, and although the certification, inspection, and supervision of prescribed electrical work is itself prescribed electrical work (by virtue of clause (1)(f) to (h) of [Schedule 1](#DLM2763779)), nothing in this clause requires a certificate of compliance to be issued for those kinds of prescribed electrical work.
+
+(7) Subclauses (1), (3), and (4) do not apply in relation to general or high-risk prescribed electrical work done on an installation or part installation if—
+
+- (a) the owner or operator of the installation has a maintenance management system in place for the installation; and
+- (b) the maintenance management system ensures that the information required by [regulation 67](#DLM2763699) to be on a certificate of compliance for the work is recorded in relation to all general and high-risk prescribed electrical work done on the installation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 65: replaced, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
+
+<a id="DLM2763698"></a>
+
+#### 66 Content of certificate of compliance
+
+(1) Every certificate of compliance for prescribed electrical work must—
+
+- (a) contain a statement confirming that the person issuing the certificate is satisfied that—
+  - (i) the prescribed electrical work has been done lawfully and safely; and
+  - (ii) the information in the certificate is correct; and
+- (b) provide the information required by [regulation 67(1) and (2)](#DLM2763699); and
+- (c) include in or on it the authentication mark, as specified in [regulation 111B](#DLM5343644); and
+- (d) have attached to it a copy of any manufacturer's instructions, supplier declarations of conformity, and certified designs used in the course of the prescribed electrical work.
+
+(2) For the purposes of a certificate of compliance, prescribed electrical work on an installation or part installation has been done **lawfully and safely** if—
+
+- (a) the work has been done as required by these regulations; and
+- (b) the testing required by these regulations has been satisfactorily completed; and
+- (c) the installation or part installation on which the work was done is electrically safe; and
+- (d) the work has not adversely affected the safety of—
+  - (i) the installation on which the work was done, or any part of that installation; or
+  - (ii) any fittings that form part of the installation on which the work was done.
+
+(3) If it is impractical to attach a copy of a particular manufacturer's instructions, or of any certified design or supplier declarations of conformity, to a certificate of compliance, the certificate must instead contain a reference to where the documents can be found, in a readily accessible format, through electronic means.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 66: replaced, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
 
 <a id="DLM2763699"></a>
 
-#### 67 Certificate of compliance
+#### 67 Information recorded on certificate of compliance
 
-(1) A person may certify prescribed electrical work only if the person is satisfied on reasonable grounds that—
+(1) Every certificate of compliance must record the following:
 
-- (a) the installation, or part of the installation, on which the work was done is electrically safe; and
-- (b) the work was done in accordance with the Act and these regulations.
+- (a) if the work is high-risk work on a low or extra-low voltage installation or part installation, whether the work has been done in accordance with Part 1 of AS/NZS 3000 or in accordance with Part 2 of AS/NZS 3000:
+- (b) whether the work has been done in accordance with the certified design for the installation or part installation:
+- (c) if the work was required to comply with standards other than, or in addition to, Part 1 or Part 2 of AS/NZS 3000, which standards were complied with:
+- (d) whether the work done relied on any manufacturer's instructions:
+- (e) the type of supply system that the installation or part installation is safe to connect to:
+- (f) which parts of the installation, if any, are safe to connect to a power supply.
 
-(2) The following matters may also be confirmed in a certificate of compliance:
+(2) Every certificate of compliance must also—
 
-- (a) in relation to a completed new low voltage installation, that—
-  - (i) the installation has been installed in accordance with a design prepared in accordance with Part 1 of AS/NZS 3000 or in accordance with Part 2 of AS/NZS 3000; and
-  - (ii) that the person signing the certificate of compliance has given or sighted a declaration of conformity for the installation:
-- (b) that particular tests have been satisfactorily completed:
-- (c) that the rating of the earthing system for the installation is correct:
-- (d) that particular fittings on which work has been done are safe to connect to a power supply:
-- (e) that the installation or particular parts of the installation are safe to connect to a power supply.
+- (a) identify the location of the installation or part installation on which prescribed electrical work was done; and
+- (b) describe the work done; and
+- (c) give the name of the person issuing the certificate, along with the name of any person who, acting under the supervision of that person, performed any of the prescribed electrical work referred to in the certificate; and
+- (d) give the registration number (if any) of every person referred to in paragraph (c) or, if the person issuing the certificate is acting under an employer licence, the employer's licence number; and
+- (e) give the date or dates on which the work was done, or the period within which it was done; and
+- (f) be signed and dated by the person issuing the certificate.
 
-(3) A certificate of compliance may be signed only by a person who is authorised to certify the work, or part of the work, to which the certificate relates.
-
-(4) The certification of prescribed electrical work must be done—
-
-- (a) in the case of completed work, as soon as practicable after it is completed, but in any case no later than 3 working days after completion; and
-- (b) in any other case, no later than the end of the day after the day on which the contract for the work terminates.
-
-(5) For the purpose of certification, a supplier declaration of conformity for a fitting is sufficient evidence that the fitting is electrically safe.
-
-(6) A person commits a grade B offence if he or she—
-
-- (a) purports to certify prescribed electrical work when not satisfied as required by subclause (1); or
-- (b) falsely confirms any matter referred to in subclause (2); or
-- (c) signs a certificate of compliance in relation to particular work when not authorised to certify that work; or
-- (d) fails to certify work within the time specified in subclause (4).
+(3) The person issuing a certificate of compliance may include any additional information (such as testing results) on the certificate.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 67(5): amended, on 10 November 2011, by [regulation 27](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070461) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 67: replaced, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
 
 <a id="DLM2763700"></a>
 
-#### 68 What happens to certificate of compliance
+#### 68 Who may issue certificate of compliance
 
-(1) Every certificate of compliance must be given, within 20 working days after its completion, to—
+A person may issue a certificate of compliance only if—
 
-- (a) the person who commissioned the work; or
-- (b) the occupier of the premises where that work was carried out.
-
-(2) A copy of the certificate must be retained for 3 years—
-
-- (a) by the person certifying the work and, if the work has been inspected, the person inspecting the work; or
-- (b) if the person certifying the work, or the person inspecting the work, is acting under an employer licence, by the person's employer.
-
-(3) If, in accordance with subclause (2)(a), the person certifying or inspecting the work retains a copy of the certificate, the person must, within 20 working days after a written request from the Board, supply a copy of the certificate to the Board.
-
-(4) A person who certifies or inspects prescribed electrical work done on an installation commits a grade B offence if he or she—
-
-- (a) fails to ensure compliance with subclause (1) or (2); or
-- (b) fails to comply with a request under subclause (3).
-
-SR 1997/60 [rr 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)–(6), [42](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
-
-<a id="DLM2763701"></a>
-
-#### 69 Forms for certificates of compliance
-
-(1) Every certificate of compliance must be on—
-
-- (a) the appropriate form supplied by the Board; or
-- (b) a form approved by the Board.
-
-(2) Each form must have a unique identifier.
-
-(3) A fee is payable to the Board for each certificate of compliance, whether it is supplied by the Board or in a form approved by the Board, and different fees may be payable for different kinds of certificates.
-
-(4) The fees for certificates of compliance are as set out in [Schedule 6](#DLM2763794).
-
-SR 1997/60 [rr 40(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), [43](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
-
-### Inspection
-
-<a id="DLM2763703"></a>
-
-#### 70 What work must be inspected
-
-(1) Prescribed electrical work that must be certified must also be inspected if it is any of the following:
-
-- (a) work carried out in accordance with Part 1 of AS/NZS 3000:
-- (b) work on installations that operate at high voltages (other than high voltage discharge lighting, where that lighting was installed in accordance with AS/NZS 3832):
-- (c) mains work:
-- (d) work on the installation of mains parallel generation systems:
-- (e) work in hazardous areas:
-- (f) work on installations intended for use with electrical medical devices:
-- (g) work on animal stunning appliances or meat conditioning appliances.
-
-(2) However, prescribed electrical work on low voltage railway signalling installations need not be inspected if they have been tested to ECP 60 and the prescribed electrical work was carried out in accordance with AS/NZS 3000.
-
-SR 1997/60 [r 41(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
-
-<a id="DLM2763704"></a>
-
-#### 71 Inspection of prescribed electrical work
-
-(1) An inspection of prescribed electrical work is for the purpose of ensuring that—
-
-- (a) the thing on which the work has been done is, and will be when enlivened, electrically safe; and
-- (b) the work has been done in accordance with the Act and these regulations.
-
-(2) If the person who inspects the work is satisfied on reasonable grounds of the matters in subclause (1)(a) and (b), and has carried out the inspection in accordance with the requirements of these regulations, the person may record those facts on the certificate of compliance for the work and sign the certificate.
-
-(3) A person may not inspect prescribed electrical work if the person has—
-
-- (a) personally carried out the work; or
-- (b) supervised someone else carrying out the work; or
-- (c) certified the work.
-
-(4) The person who inspects a new installation must ensure that he or she is given a copy of any declaration of conformity relating to the work, and must retain the declaration for 3 years.
-
-(5) A person who inspects prescribed electrical work commits a grade A offence if he or she—
-
-- (a) signs a certificate of compliance for the work when not satisfied as required by subclause (2); or
-- (b) signs the certificate in breach of subclause (3); or
-- (c) fails to comply with subclause (4).
-
-SR 1997/60 [r 41(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), (5), (6)
+- (a) the person is authorised to certify the prescribed electrical work to which the certificate relates; or
+- (b) in the case of prescribed electrical work carried out under an employer licence, the person is authorised to certify the work under the system of operation used by the employer.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 71(1)(a): amended, on 10 November 2011, by [regulation 28](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070462) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 68: replaced, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
+
+<a id="DLM2763701"></a>
+
+#### 69 Offences relating to certificates of compliance
+
+A person commits an offence and is liable on summary conviction to a level 2 penalty if he or she—
+
+- (a) falsely certifies any prescribed electrical work; or
+- (b) purports to certify prescribed electrical work when the certificate of compliance does not comply with the requirements of [regulation 66(1)](#DLM2763698); or
+- (c) issues a certificate of compliance that contains incorrect information; or
+- (d) issues a certificate of compliance in relation to particular prescribed electrical work when not authorised to certify that work.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 69: replaced, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
+
+### Inspecting prescribed electrical work
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
+
+<a id="DLM2763703"></a>
+
+#### 70 High-risk prescribed electrical work to be inspected
+
+(1) All high-risk prescribed electrical work done on a low or extra-low voltage installation or part installation must be inspected as required by [regulation 59](#DLM2763690) or [60](#DLM2763691), as the case requires.
+
+(2) All high-risk prescribed electrical work done on a high voltage installation must be inspected so as to verify that the installation complies with—
+
+- (a) ECP 34; and
+- (b) [regulations 34](#DLM2763662), [41(1)](#DLM2763670), [42(1)](#DLM2763671), [43(1)](#DLM2763672), and [44(1)](#DLM2763673), as if references in those regulations to works were references to high voltage installations.
+
+(3) A person inspecting high-risk prescribed electrical work must undertake whatever tests, visual inspection, or other actions are necessary to satisfy the person that—
+
+- (a) the work has been done in accordance with these regulations; and
+- (b) the installation or part installation on which the work has been done is, and will be when enlivened, electrically safe.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 70: replaced, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
+
+<a id="DLM2763704"></a>
+
+#### 71 Who may carry out inspection
+
+(1) A person may inspect high-risk prescribed electrical work only if—
+
+- (a) the person is authorised to inspect high-risk prescribed electrical work; or
+- (b) in the case of high-risk prescribed electrical work carried out under an employer licence, the person is authorised to inspect the work under the system of operation used by the employer.
+
+(2) However, a person may not inspect prescribed electrical work if the person has—
+
+- (a) personally carried out the work; or
+- (b) supervised someone else carrying out the work; or
+- (c) issued the certificate of compliance for the work.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 71: replaced, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
 
 <a id="DLM2763705"></a>
 
-#### 72 Inspection of specific kinds of prescribed electrical work
+#### 72 Record of inspection
 
-(1) A person who inspects prescribed electrical work done on an installation that complies with Part 1 of AS/NZS 3000 must carry out the inspection in accordance with that standard and in accordance with the verification process described in the declaration of conformity for the installation.
+(1) A person who carries out an inspection of high-risk prescribed electrical work must prepare a written record of the inspection.
 
-(2) A person who inspects the following kinds of prescribed electrical work must do so in accordance with AS/NZS 3000 and also the standard indicated:
+(2) The record of inspection must identify what was inspected and be signed and dated by the person carrying out the inspection.
 
-- (a) work on mains parallel generation systems: AS 4771.1 and AS/NZS 3010:
-- (b) work on installations in hazardous areas: AS/NZS 60079.17:
-- (c) work on installations intended for use with electrical medical devices situated in mobile medical facilities: NZS 6115:
-- (d) work on installations intended for use with electrical medical devices situated in any other medical location: AS/NZS 3003:
-- (e) work on animal stunning appliances or meat conditioning appliances: NZS 6116.
+(3) The record of inspection must be included in, or attached to, the certificate of compliance for the work.
 
-(3) A person who inspects a high voltage installation must verify that the installation complies with ECP 34 and also with [regulations 34](#DLM2763662), [41(1)](#DLM2763670), [42(1)](#DLM2763671), [43(1)](#DLM2763672), and [44(1)](#DLM2763673), as if references in those regulations to works were references to high voltage installations.
+(4) If the inspection relates to work covered by more than 1 certificate of compliance, the record of inspection must—
 
-(4) A person who inspects anything referred to in this regulation commits a grade B offence if he or she fails to inspect the thing as required by this regulation.
-
-SR 1997/60 [r 41(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), (3)
-
-### Connecting installations
-
-<a id="DLM2763707"></a>
-
-#### 73 Verifying safety before connecting installations
-
-(1) This regulation applies when a person intends to connect an installation, or any part of it, to a power supply and the installation is not—
-
-- (a) a connectable installation; or
-- (b) a low voltage installation to which [regulation 74](#DLM2763708) applies.
-
-(2) Before a person connects a low voltage installation to a power supply, the person must—
-
-- (a) do all of the following:
-  - (i) ensure that the polarity and phase rotation of the supply are correct:
-  - (ii) ensure that the protection of the supply is correctly rated:
-  - (iii) ensure that the installation is compatible with the supply system:
-  - (iv) if the supply is from a MEN system, verify that there is a main earthing system:
-  - (v) if there is a revenue meter,—
-    - (A) confirm there is a declaration of conformity for it that complies with [regulation 58](#DLM2763689); or
-    - (B) verify its electrical safety by checking and testing it; and
-- (b) if prescribed electrical work has been done on the installation, either certify it or sight a certificate of compliance given by another person that—
-  - (i) certifies the matters listed in [regulation 67(1)](#DLM2763699) as well as all the matters listed in regulation 67(2); and
-  - (ii) is dated not earlier than 6 months before the installation is connected; and
-- (c) if prescribed electrical work that is required, by [regulation 70](#DLM2763703), to be inspected has been done on the installation, either give or sight a signed certificate of compliance that—
-  - (i) is evidence that the installation has been inspected as required; and
-  - (ii) is dated not earlier than 6 months before the installation is connected.
-
-(3) Before a person connects an extra-low voltage installation to a power supply, the person must test the installation for operational safety and be satisfied that the installation is not electrically unsafe.
-
-(4) Before a person connects a high voltage installation to a power supply, the person must comply with the requirements of [regulation 38](#DLM2763666) as if—
-
-- (a) references in that regulation to works were references to the installation; and
-- (b) references to documentation were references to a certificate of compliance.
-
-(5) If the person who connects an installation has not done the testing referred to in subclause (2)(a) or (3) personally, the person must sight documentation, signed by the person who did the tests, that sets out what tests were carried out and what the results were.
-
-(6) A person who connects an installation to a power supply commits a grade A offence if he or she fails to comply with any of subclauses (2) to (5).
-
-SR 1997/60 [r 43A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+- (a) identify the certificates of compliance to which it relates; and
+- (b) be included in, or attached to, each or all of those certificates.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 73(1): amended, on 10 November 2011, by [regulation 29(1)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070463) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
-- Regulation 73(2): amended, on 10 November 2011, by [regulation 29(2)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070463) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
-- Regulation 73(2)(a)(v)(A): amended, on 10 November 2011, by [regulation 29(3)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070463) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
-- Regulation 73(2)(b)(ii): amended, on 10 November 2011, by [regulation 29(4)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070463) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
-- Regulation 73(2)(c)(ii): amended, on 10 November 2011, by [regulation 29(5)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070463) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
-- Regulation 73(3): substituted, on 10 November 2011, by [regulation 29(6)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070463) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
-- Regulation 73(4): amended, on 10 November 2011, by [regulation 29(7)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070463) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
-- Regulation 73(5): amended, on 10 November 2011, by [regulation 29(8)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070463) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 72: replaced, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
+
+<a id="DLM2763707"></a>
+
+#### 73 Offences relating to inspection
+
+A person who inspects prescribed electrical work commits an offence and is liable on summary conviction to a level 2 penalty if he or she—
+
+- (a) fails to inspect the work sufficiently to be satisfied of the matters in [regulation 70(3)](#DLM2763703); or
+- (b) gives a written record of inspection that is false in a material respect.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 73: replaced, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
+
+### Connection to power supply after prescribed electrical work
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
+
+<a id="DLM5344613"></a>
+
+#### 73A Before connecting installations to power supply
+
+(1) Before connecting to a power supply a low or extra-low voltage installation or part installation on which prescribed electrical work has been done, the person doing the connection must—
+
+- (a) be satisfied that the installation or part installation is safe to connect; and
+- (b) be satisfied that the testing required by these regulations has been done; and
+- (c) if a certificate of compliance is required for the work, either issue or sight a certificate of compliance issued no earlier than 6 months before the installation or part installation is connected; and
+- (d) if the work is required to be inspected, either inspect the work and complete a record of inspection or sight a record of inspection given by another person no earlier than 6 months before the installation or part installation is connected; and
+- (e) in the case of a low voltage installation or part installation, do all of the following:
+  - (i) ensure that the polarity and phase rotation of the supply are correct:
+  - (ii) ensure that the protection of the supply is correctly rated:
+  - (iii) ensure that the installation or part installation to be connected is compatible with the supply system:
+  - (iv) if the supply is from a MEN system, verify that there is a main earthing system.
+
+(2) Before a person connects a high voltage installation or part installation to a power supply, the person must comply with the requirements of [regulation 38(2)](#DLM2763666) as if references in that regulation to works were references to the installation or part installation.
+
+(3) If the person who connects an installation or part installation has not done the testing required by these regulations personally, the person must sight documentation, signed by the person who did the tests, that sets out what tests were carried out and what the results were.
+
+(4) A person who undertakes the connection of an installation or part installation is entitled (if acting in good faith) to rely on the veracity of any certificates of compliance relating to prescribed electrical work done on the installation or part installation, and on the veracity of any equivalent certificate issued under these regulations before 1 July 2013.
+
+(5) To avoid doubt, in this regulation **connection** refers to the prescribed electrical work that is the final step that will allow electricity to flow in the installation or part installation on which other prescribed electrical work has been done.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 73A: inserted, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
+
+<a id="DLM5341130"></a>
+
+#### 73B Offence relating to connection
+
+A person who connects an installation or part installation to a power supply in breach of any requirement of [regulation 73A](#DLM5344613) commits an offence and is liable on summary conviction to a level 2 penalty.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 73B: inserted, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
+
+### Reconnection when no general or high-risk prescribed electrical work done
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
 
 <a id="DLM2763708"></a>
 
-#### 74 Reconnecting or restoring supply to certain low voltage installations
+#### 74 Reconnecting or restoring power supply to certain low voltage installations
 
-(1) This regulation applies to a low voltage installation—
+(1) This regulation applies to a low voltage installation or part installation—
 
 - (a) that has been disconnected or isolated from a power supply; and
-- (b) on which no prescribed electrical work has been done since the last disconnection or isolation.
+- (b) on which no general or high-risk prescribed electrical work has been done since the last disconnection or isolation.
 
-(2) If the period since the last disconnection or isolation is 6 months or less, [regulation 73](#DLM2763707) does not apply and a person may reconnect or restore supply to the installation without doing the things referred to in regulation 73(2) or (5).
-
-(3) If the period since the last disconnection or isolation is more than 6 months, [regulation 73](#DLM2763707) does not apply, but the person proposing to reconnect or restore supply must, before doing so, give or sight a certificate issued in accordance with section 3 of AS/NZS 3019 that—
+(2) If the period since the last disconnection or isolation of the installation or part installation is more than 6 months, the person proposing to reconnect or restore supply must, before doing so, give or sight a certificate issued in accordance with section 3 of AS/NZS 3019 that—
 
 - (a) was issued no earlier than 6 months before the date of reconnection or restoration of supply; and
-- (b) certifies that the installation is suitable for continued use; and
+- (b) certifies that the installation or part installation is suitable for continued use; and
 - (c) is given by a person authorised to certify mains work.
 
-(4) For the purposes of subclause (1)(b), a person doing a reconnection or restoration of supply is entitled (if acting in good faith) to rely on a written confirmation by the owner of the installation that no prescribed electrical work has been done on the installation since it was last disconnected or isolated.
+(3) A person reconnecting or restoring supply to an installation or part installation is entitled (if acting in good faith) to rely on a written confirmation by the owner of the installation or part installation that no general or high-risk prescribed electrical work has been done on it since it was last disconnected or isolated.
 
-(5) A person who reconnects or restores supply to an installation to which this regulation applies commits a grade A offence if he or she fails to comply with subclause (3).
-
-SR 1997/60 [r 43A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+(4) A person who reconnects or restores supply to an installation or part installation commits an offence and is liable on summary conviction to a level 2 penalty if he or she fails to comply with subclause (2).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 74: substituted, on 10 November 2011, by [regulation 30](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070464) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 74: replaced, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
+
+### Certifying installations
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
+
+<a id="DLM5341136"></a>
+
+#### 74A Electrical safety certification
+
+(1) After prescribed electrical work on an installation or part installation is complete, the person who completed the work must issue an electrical safety certificate for the installation or part installation if the person is satisfied that—
+
+- (a) the installation or part installation is safe to use, on the grounds that it is electrically safe and complies with these regulations; and
+- (b) where the prescribed electrical work comprised the maintenance or alteration of, or the addition to, the installation or part installation, the work has not adversely affected any other part of the installation.
+
+(2) For the purposes of subclause (1), if an installation or part installation was disconnected from a power supply while the prescribed electrical work was done, the work is complete only once the installation or part installation is connected or reconnected to a power supply.
+
+(3) An electrical safety certificate must—
+
+- (a) include a statement that the person issuing it is satisfied that the installation or part installation is connected to a power supply and is safe to use; and
+- (b) clearly state whether the electrical safety certificate relates to the whole of the installation or just to specified parts of it; and
+- (c) identify the location of the installation or part installation to which it relates; and
+- (d) include or have on it the authentication mark, as specified in [regulation 111B](#DLM5343644); and
+- (e) give the date on which the connection was done; and
+- (f) be signed and dated by the person who did the connection; and
+- (g) give the name and registration number of the person who did the connection or, if that person was acting under an employer licence, the employer's licence number.
+
+(4) If prescribed electrical work is done without disconnecting the power supply, references in subclause (3)(e) to (g) to connection must be taken to be references to the completion of the work.
+
+(5) An electrical safety certificate issued for an installation or part installation is, for the purposes of [section 19(1)(e)](../../../act/public/2004/72-building-act-2004.md#DLM306341) of the Building Act 2004, a certificate that confirms that any prescribed electrical work done on the installation or part installation complies with the building code.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 74A: inserted, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
+
+<a id="DLM5341137"></a>
+
+#### 74B Exception for operators with maintenance management systems
+
+If low-risk prescribed electrical work is done on an installation, then despite [regulation 74A](#DLM5341136), an electrical safety certificate does not need to be issued for the installation if—
+
+- (a) the owner or operator of the installation has a maintenance management system in place for the installation; and
+- (b) the maintenance management system ensures that information equivalent to the information required by [regulation 74A(3)](#DLM5341136) is recorded and kept.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 74B: inserted, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
+
+<a id="DLM5341138"></a>
+
+#### 74C Time when electrical safety certificate to be issued
+
+A person who issues an electrical safety certificate for an installation or part installation on which prescribed electrical work has been done (other than referred to in [regulation 74B](#DLM5341137)) must do so as soon as practicable after the installation or part installation is connected to a power supply, but in any case no later than 20 working days after connection.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 74C: inserted, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
+
+<a id="DLM5341139"></a>
+
+#### 74D Offences relating to electrical safety certificates
+
+A person commits an offence and is liable on summary conviction to a level 2 penalty if he or she—
+
+- (a) issues an electrical safety certificate when not satisfied as required by [regulation 74A(1)](#DLM5341136); or
+- (b) issues an electrical safety certificate that does not comply with [regulation 74A(3)](#DLM5341136); or
+- (c) fails to issue an electrical safety certificate, if required to, within the time required by [regulation 74C](#DLM5341138).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 74D: inserted, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
+
+### Record-keeping
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
+
+<a id="DLM5341141"></a>
+
+#### 74E What happens to certificates of compliance
+
+(1) In this regulation,—
+
+**certificate of compliance** includes any record of inspection included in, or attached to, a certificate of compliance issued under [regulation 66](#DLM2763698)
+
+**responsible person**, in relation to a certificate of compliance, means—
+
+- (a) the person who issued it; or
+- (b) if the person who issued the certificate of compliance was acting under an employer licence, the holder of the employer licence; or
+- (c) if a record of inspection is included in, or attached to, the certificate of compliance, the person who inspected the work and provided the record of inspection.
+
+(2) The responsible person must provide a copy of the certificate of compliance for prescribed electrical work to the person who contracted for the work or, if that person is not readily available, to the occupier or owner of the place or thing in which the installation or part installation is located.
+
+(3) The responsible person must retain a copy, whether in hard copy or electronically, of every certificate of compliance for at least 7 years.
+
+(4) A responsible person must, on request by any of the following, provide a copy of the certificate to the requester within 10 working days after the request:
+
+- (a) the Secretary:
+- (b) the Board:
+- (c) the Registrar:
+- (d) the territorial authority of the place where the prescribed electrical work was done:
+- (e) the person who contracted for the work:
+- (f) the owner or occupier of the place or thing in which the installation or part installation is located.
+
+(5) The owner or occupier of an installation to which [regulation 65(7)](#DLM2763697) applies must, on request by any of the following, provide a copy of that information, or specified parts of that information, to the requester within 10 working days after the request:
+
+- (a) the Secretary:
+- (b) the Board:
+- (c) the Registrar:
+- (d) the territorial authority of the place where the installation is located.
+
+(6) Nothing in this regulation prevents a person who issues a certificate of compliance from retaining a copy of the certificate, even if he or she is not the responsible person.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 74E: inserted, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
+
+<a id="DLM5341146"></a>
+
+#### 74F Details of certificates of compliance for high-risk work to be lodged on database
+
+(1) The details of a certificate of compliance provided in respect of high-risk prescribed electrical work must be lodged on the database referred to in [regulation 112A](#DLM5343650)—
+
+- (a) by the person who inspected the work; and
+- (b) within 20 working days after the date of the record of inspection.
+
+(2) The particular details to be lodged, and the manner in which they must be lodged, are as determined by the Secretary.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 74F: inserted, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
+
+<a id="DLM5341147"></a>
+
+#### 74G What happens to electrical safety certificates
+
+(1) A person who issues an electrical safety certificate must—
+
+- (a) provide a copy of it, within 20 working days after it is issued, to the person who contracted for the prescribed electrical work or, if that person is not readily available, to the owner or occupier of the place or thing in which the installation or part installation is located; and
+- (b) retain a copy, whether in hard copy or electronically, for at least 7 years.
+
+(2) A person who issues an electrical safety certificate must, on request by any of the following, provide a copy of the certificate to the requester within 7 working days after the request:
+
+- (a) the Secretary:
+- (b) the Board:
+- (c) the Registrar:
+- (d) the territorial authority of the place where the installation is located:
+- (e) the person who contracted for the work:
+- (f) the owner or occupier of the place or thing in which the installation or part installation is located.
+
+(3) The owner or occupier of an installation to which [regulation 74B](#DLM5341137) applies must, on request by any of the following, provide a copy of that information, or specified parts of that information, to the requester within 7 working days after the request:
+
+- (a) the Secretary:
+- (b) the Board:
+- (c) the Registrar:
+- (d) the territorial authority of the place where the installation is located.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 74G: inserted, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
+
+<a id="DLM5341148"></a>
+
+#### 74H Offences relating to record-keeping
+
+A person commits an offence and is liable on summary conviction to a level 2 penalty if he or she fails to comply with any of the requirements of [regulations 74E to 74G](#DLM5341141).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 74H: inserted, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
+
+### Miscellaneous
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
+
+<a id="DLM5341150"></a>
+
+#### 74I Location of installations
+
+For the purpose of identifying on a certified design, certificate of compliance, or electrical safety certificate the location of an installation or part installation, **location** means,—
+
+- (a) for an installation or part installation in a permanent location,—
+  - (i) if the location has a street address, the street address and, if applicable, the place at that street address where the installation or part installation is located; and
+  - (ii) if the location does not have a street address, a description of the place along with some form of specific identification of the location (such as its GPS co-ordinates); or
+- (b) for a connectable installation or part installation, a unique identifier for the connectable installation (such as a chassis number); or
+- (c) for an installation or part installation in a thing that will be, but is not yet, in a permanent location, a unique identifier fixed to the thing for the purpose of identifying the location of the installation or part installation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 74I: inserted, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
 
@@ -1751,15 +2305,15 @@ SR 1997/60 [r 43A](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (b) give the record of the inspection to the person requesting the inspection; and
 - (c) keep a copy of that record for at least 3 years, or send a copy to the Secretary.
 
-(5) A person who owns and retains in service an installation that is required by this regulation to be periodically inspected commits a grade B offence if the installation is not inspected in accordance with subclause (1).
+(5) A person who owns and retains in service an installation that is required by this regulation to be periodically inspected commits an offence and is liable on summary conviction to a level 1 penalty if the installation is not inspected in accordance with subclause (1).
 
-(6) A person who does an inspection under this regulation commits a grade A offence if he or she,—
+(6) A person who does an inspection under this regulation commits an offence and is liable on summary conviction to a level 2 penalty if he or she,—
 
 - (a) in the case of an inspection referred to in subclause (1)(a) to (c), is not authorised to inspect that kind of installation in that location; or
 - (b) in the case of an inspection referred to in subclause (1)(d) to (f), does not have the appropriate competencies; or
 - (c) fails to comply with subclause (4).
 
-(7) A person commits a grade A offence if he or she uses an installation that is required by this regulation to be periodically inspected knowing that subclause (6) applies to the person who did the inspection.
+(7) A person commits an offence and is liable on summary conviction to a level 2 penalty if he or she uses an installation that is required by this regulation to be periodically inspected knowing that subclause (6) applies to the person who did the inspection.
 
 SR 1997/60 [r 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
@@ -1767,6 +2321,9 @@ SR 1997/60 [r 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 - Regulation 75(1)(e): amended, on 10 November 2011, by [regulation 31(1)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070466) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
 - Regulation 75(1)(f)(ii): amended, on 10 November 2011, by [regulation 31(2)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070466) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 75(5): amended, on 1 July 2013, by [regulation 7(2)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 75(6): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 75(7): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
 
@@ -1778,9 +2335,15 @@ SR 1997/60 [r 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (1) Before permitting or authorising a connection for the supply of electricity to a connectable installation in a vehicle, relocatable building, or pleasure vessel, the person supplying electricity must verify that the connectable installation has a current warrant of electrical fitness.
 
-(2) A person who supplies electricity commits a grade B offence if he or she fails to comply with subclause (1).
+(2) A person who supplies electricity commits an offence and is liable on summary conviction to a level 1 penalty if he or she fails to comply with subclause (1).
 
 SR 1997/60 [r 98(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 76(2): amended, on 1 July 2013, by [regulation 7(2)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
 
 <a id="DLM2763713"></a>
 
@@ -1788,9 +2351,15 @@ SR 1997/60 [r 98(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 (1) A person must not hire or lease out, or offer to hire or lease out, a vehicle, relocatable building, or pleasure vessel that contains a connectable installation unless the connectable installation has a current warrant of electrical fitness.
 
-(2) A person who hires or leases out, or offers to hire or lease out, a vehicle, relocatable building, or pleasure vessel commits a grade B offence if he or she fails to comply with subclause (1).
+(2) A person who hires or leases out, or offers to hire or lease out, a vehicle, relocatable building, or pleasure vessel commits an offence and is liable on summary conviction to a level 1 penalty if he or she fails to comply with subclause (1).
 
 SR 1997/60 [r 97(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 77(2): amended, on 1 July 2013, by [regulation 7(2)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
 
 <a id="DLM2763714"></a>
 
@@ -1800,7 +2369,7 @@ SR 1997/60 [r 97(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 - (a) a person who is authorised to inspect mains work:
 - (b) a person who, immediately before these regulations come into force, is authorised by the Secretary to issue warrants of electrical fitness, but only in respect of the same class of connectable installations that the authorisation relates to:
-- (c) in relation to a connectable installation that has been certified under regulation 66, the person who did the certification (and, to avoid doubt, the warrant may be issued at the same time that the certification is done).
+- (c) in relation to a connectable installation that has been certified under [regulation 66](#DLM2763698), the person who did the certification (and, to avoid doubt, the warrant may be issued at the same time that the certification is done).
 
 (2) Every warrant of electrical fitness for a connectable installation must be issued in accordance with AS/NZS 3001, except that a warrant of electrical fitness for a connectable installation—
 
@@ -1827,18 +2396,19 @@ SR 1997/60 [r 97(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 (6) If the Secretary charges a fee to supply forms of warrants of electrical fitness, the fee must be the fee set out in [Schedule 5](#DLM2763792).
 
-(7) A person commits a Grade B offence if he or she—
+(7) A person commits an offence and is liable on summary conviction to a level 1 penalty if he or she—
 
 - (a) issues a warrant of electrical fitness otherwise than in accordance with this regulation; or
 - (b) issues a warrant of electrical fitness for a connectable installation that is electrically unsafe; or
 - (c) is not authorised to issue a warrant of electrical fitness.
 
-SR 1997/60 [r 97(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), (5)–(7)
+SR 1997/60 [r 97(3), (5)–(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
 <details><summary>Amendment history</summary>
 
 - Regulation 78(2)(b): amended, on 10 November 2011, by [regulation 32](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070467) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
 - Regulation 78(2)(c): added, on 10 November 2011, by [regulation 32](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070467) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 78(7): amended, on 1 July 2013, by [regulation 7(2)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
 
@@ -1850,7 +2420,7 @@ SR 1997/60 [r 97(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 #### 79 Maintenance of domestic appliances
 
-(1) A person who carries out prescribed electrical work in reliance on the exemption in [section 80](#DLM2763717) of the Act (exemption for maintenance of domestic appliances) must carry it out in accordance with ECP 50.
+(1) A person who carries out prescribed electrical work in reliance on the exemption in [section 80](../../../act/public/1992/122-electricity-act-1992.md#DLM282873) of the Act (exemption for maintenance of domestic appliances) must carry it out in accordance with ECP 50.
 
 (2) For the purposes of [section 80(1)(c)](../../../act/public/1992/122-electricity-act-1992.md#DLM282873) of the Act, the prescribed electrical work that the owner of any appliance may do or assist in doing is work on appliances that operate at low voltage.
 
@@ -1875,9 +2445,15 @@ SR 1997/60 [r 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (b) it has been disabled and marked in accordance with AS/NZS 4701; or
 - (c) in the case of a used electrical medical device, it is tested and marked in accordance with AS/NZ 3551.
 
-(4) A person who sells or offers for sale a new or used fitting or appliance, knowing that, or being reckless as to whether, the fitting or appliance is electrically unsafe, commits a grade A offence.
+(4) A person who sells or offers for sale a new or used fitting or appliance, knowing that, or being reckless as to whether, the fitting or appliance is electrically unsafe, commits an offence and is liable on summary conviction to a level 2 penalty.
 
 1197/60 [r 76](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 80(4): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
 
 <a id="DLM2763718"></a>
 
@@ -1908,14 +2484,21 @@ SR 1997/60 [r 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 82 Offences relating to false or incorrect marking
 
-(1) A person commits a grade A offence if he or she tags or marks a fitting or appliance with a false or incorrect tag or marking relating to electrical safety.
+(1) A person commits an offence and is liable on summary conviction to a level 2 penalty if he or she tags or marks a fitting or appliance with a false or incorrect tag or marking relating to electrical safety.
 
-(2) A person commits a grade A offence if he or she sells or offers for sale a fitting or appliance that bears CCC marks, but the marks—
+(2) A person commits an offence and is liable on summary conviction to a level 2 penalty if he or she sells or offers for sale a fitting or appliance that bears CCC marks, but the marks—
 
 - (a) were applied otherwise than in accordance with the Conformity Cooperation Agreement; or
 - (b) do not comply with that Agreement.
 
 1997/60 [r 100(ab)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 82(1): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 82(2): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
 
 <a id="DLM2763722"></a>
 
@@ -1935,7 +2518,9 @@ SR 1997/60 [r 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (c) *\[Revoked\]*
 - (d) be in the form that is prescribed by the Secretary or, if no form is prescribed, comply with ISO/IEC 17050–1.
 
-(4) A person who sells or offers for sale a declared medium risk article commits a grade A offence—
+(3A) For the purposes of issuing a certificate of compliance for prescribed electrical work done on an installation or part installation, or for issuing an electrical safety certificate for an installation or part installation, the person issuing the certificate is entitled (if acting in good faith) to rely on the veracity of any supplier declaration of conformity relating to any articles used in or incorporated into the installation.
+
+(4) A person who sells or offers for sale a declared medium risk article commits an offence and is liable on summary conviction to a level 2 penalty—
 
 - (a) if, at the time of sale or offer to sell, a supplier declaration of conformity for the article has not been made; or
 - (b) if, within 10 days after being asked by the Secretary to provide a test report or other document that shows how the article complies with the relevant standard, the person fails to provide a copy of that report or document; or
@@ -1947,7 +2532,9 @@ SR 1997/60 [r 101A](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 - Regulation 83(1): amended, on 10 November 2011, by [regulation 34(1)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070469) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
 - Regulation 83(3)(c): revoked, on 10 November 2011, by [regulation 34(2)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070469) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 83(3A): inserted, on 1 July 2013, by [regulation 12](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747110) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 - Regulation 83(4): substituted, on 10 November 2011, by [regulation 34(3)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070469) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 83(4): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
 
@@ -1962,16 +2549,17 @@ SR 1997/60 [r 101A](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (a) it is approved for sale by the Secretary under [regulation 85](#DLM2763726) and all conditions of the approval are complied with; or
 - (b) it is deemed, under [regulation 86](#DLM2763727), to be approved by the Secretary, and all relevant terms and conditions of the deemed approval are complied with.
 
-(3) A person who sells or offers for sale a declared high risk article commits a grade A offence if—
+(3) A person who sells or offers for sale a declared high risk article commits an offence and is liable on summary conviction to a level 2 penalty if—
 
 - (a) the article is not approved for sale under [regulation 85](#DLM2763726); or
 - (b) the article is approved for sale under [regulation 85](#DLM2763726), or deemed to be approved under [regulation 86](#DLM2763727), but all relevant terms and conditions of the approval or deemed approval are not complied with.
 
-SR 1997/60 [r 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), (9)
+SR 1997/60 [r 101(1), (9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
 <details><summary>Amendment history</summary>
 
 - Regulation 84(1): amended, on 10 November 2011, by [regulation 35](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070470) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 84(3): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
 
@@ -2012,7 +2600,7 @@ SR 1997/60 [r 101(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 (5) A notice given under subclause (4) takes effect on the seventh day after the date of notification.
 
-1997/60 [r 101(6)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), (7)(b), (8), (9), (10)
+1997/60 [r 101(6)(b), (7)(b), (8), (9), (10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
 <a id="DLM2763728"></a>
 
@@ -2035,9 +2623,15 @@ SR 1997/60 [r 101(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 (5) A prohibition made under this regulation may be varied or revoked in the same way that it may be made.
 
-(6) A person commits a grade A offence if he or she manufactures, imports, sells (including offering to sell), or uses (including installs) any fitting or appliance contrary to a prohibition made under this regulation.
+(6) A person commits an offence and is liable on summary conviction to a level 2 penalty if he or she manufactures, imports, sells (including offering to sell), or uses (including installs) any fitting or appliance contrary to a prohibition made under this regulation.
 
 SR 1997/60 [r 102](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 87(6): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
 
 <a id="DLM2763729"></a>
 
@@ -2051,9 +2645,15 @@ SR 1997/60 [r 102](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (2) The voltage of electricity supplied to a hand-held appliance must not exceed 250 AC volts to earth.
 
-(3) A person commits a grade A offence if he or she installs or uses a hand-held appliance when either subclause (1) or (2) is not complied with.
+(3) A person commits an offence and is liable on summary conviction to a level 2 penalty if he or she installs or uses a hand-held appliance when either subclause (1) or (2) is not complied with.
 
-SR 1997/60 [rr 77(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), (2)
+SR 1997/60 [rr 77(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 88(3): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
 
 <a id="DLM2763730"></a>
 
@@ -2075,19 +2675,20 @@ SR 1997/60 [rr 77(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 - (f) supplied with electricity from a source isolated from earth with a voltage between conductors not exceeding 250 AC volts; or
 - (g) double-insulated.
 
-(3) A person commits a grade A offence if the person—
+(3) A person commits an offence and is liable on summary conviction to a level 2 penalty if the person—
 
 - (a) uses a hand-held appliance in breach of subclause (1) or (2); or
 - (b) allows another person to use a hand-held appliance in a manner that breaches subclause (1) or (2); or
 - (c) supervises the use of a hand-held appliance and that use breaches the requirements of subclause (1) or (2).
 
-SR 1997/60 [r 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), (4)
+SR 1997/60 [r 77(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
 <details><summary>Amendment history</summary>
 
 - Regulation 89(2)(c): amended, on 10 November 2011, by [regulation 36(1)(a)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070471) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
 - Regulation 89(2)(c): amended, on 10 November 2011, by [regulation 36(1)(b)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070471) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
 - Regulation 89(3): substituted, on 10 November 2011, by [regulation 36(2)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070471) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 89(3): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
 
@@ -2112,13 +2713,14 @@ SR 1997/60 [r 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 (3) A person is deemed to comply with subclause (2)(b) if he or she disables and marks the appliance in accordance with AS/NZS 4701.
 
-(4) A person who fails to comply with subclause (2) commits a grade A offence.
+(4) A person who fails to comply with subclause (2) commits an offence and is liable on summary conviction to a level 2 penalty.
 
 SR 1997/60 [r 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
 <details><summary>Amendment history</summary>
 
 - Regulation 90(2)(a): amended, on 10 November 2011, by [regulation 37](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070472) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 90(4): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
 
@@ -2137,11 +2739,18 @@ SR 1997/60 [r 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (a) give the record of the inspection to the person requesting the inspection; and
 - (b) keep a copy of it for at least 3 years, or send a copy to the Secretary.
 
-(4) A person who owns an electrical medical device commits a grade B offence if the device is not inspected in accordance with subclause (1).
+(4) A person who owns an electrical medical device commits an offence and is liable on summary conviction to a level 1 penalty if the device is not inspected in accordance with subclause (1).
 
-(5) A person who owns or operates an electrical medical device commits a grade B offence if the person uses, or allows another person to use, the electrical medical device knowing that it has not been inspected as required by this regulation, unless, because of an emergency, use of the device is justified in the circumstances.
+(5) A person who owns or operates an electrical medical device commits an offence and is liable on summary conviction to a level 1 penalty if the person uses, or allows another person to use, the electrical medical device knowing that it has not been inspected as required by this regulation, unless, because of an emergency, use of the device is justified in the circumstances.
 
-SR 1997/60 [r 46(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), (d), (3), (4)
+SR 1997/60 [r 46(2)(c), (d), (3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 91(4): amended, on 1 July 2013, by [regulation 7(2)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 91(5): amended, on 1 July 2013, by [regulation 7(2)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
 
 <a id="DLM2763735"></a>
 
@@ -2214,7 +2823,7 @@ SR 1997/60 [r 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 (1) For the purposes of [section 116(3)](../../../act/public/1992/122-electricity-act-1992.md#DLM283118) of the Act, the class of persons designated as approved persons is the class of persons whose names appear on a list, maintained by the Board, of persons who—
 
 - (a) are accredited auditors; and
-- (b) satisfy the Board that they are capable of certifying whether a system of operation complies with [section 115(1)(a)](../../../act/public/1992/122-electricity-act-1992.md#DLM283117) and (b) of the Act.
+- (b) satisfy the Board that they are capable of certifying whether a system of operation complies with [section 115(1)(a) and (b)](../../../act/public/1992/122-electricity-act-1992.md#DLM283117) of the Act.
 
 (2) The Board may remove from the list the name of any person who the Board is satisfied does not meet the requirements of subclause (1) and must give written notice to the person concerned.
 
@@ -2261,9 +2870,16 @@ Every complaint made to the Board under [section 144](../../../act/public/1992/1
 - (a) the application is for a practising licence that is issued for a period of less than 1 year:
 - (b) a fee is overpaid or paid in error:
 - (c) a person paying a fee for a particular type of application has, within the previous 12 months, paid a fee for the same type of application:
-- (d) in the case of an applicant for a practising licence, the cost of carrying out the Board’s obligations under [section 149(k)](../../../act/public/1992/122-electricity-act-1992.md#DLM283199) of the Act in respect of the class of work (or category of the class of work) for which the applicant is registered does not justify charging the full fee for the application.
+- (d) in the case of an applicant for a practising licence, the cost of carrying out the Board’s obligations under [section 149(k)](../../../act/public/1992/122-electricity-act-1992.md#DLM283199) of the Act in respect of the class of work (or category of the class of work) for which the applicant is registered does not justify charging the full fee for the application:
+- (e) a certificate of compliance is sought within 3 months before the [Electricity (Safety) Amendment Regulations 2012](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747000) come into force.
 
 SR 1997/60 [r 109](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 99(3)(e): inserted, on 1 July 2013, by [regulation 13](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747112) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
 
 <a id="DLM2763748"></a>
 
@@ -2273,7 +2889,7 @@ SR 1997/60 [r 109](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 100 Safety responsibilities of person who carries out work
 
-(1) A person who carries out any prescribed electrical work, or any work referred to in [clause (2)(e)](#DLM2763781) to (h) of Schedule 1, must take all practicable steps,—
+(1) A person who carries out any prescribed electrical work, or any work referred to in clause (2)(e) to (h) of [Schedule 1](#DLM2763779), must take all practicable steps,—
 
 - (a) before beginning the work, to check that any associated equipment and personal protective equipment to be used by that person is in good order and condition, and is safe for its intended use; and
 - (b) to follow the procedures approved by the employer (if any) for the work to be carried out; and
@@ -2287,7 +2903,7 @@ SR 1997/60 [r 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 101 Responsibility of employers for safety of employees
 
-(1) An employer who employs a person to carry out any prescribed electrical work, or any work referred to in [clause (2)(e)](#DLM2763781) to (h) of Schedule 1, must take all practicable steps to ensure the safety of the employee while carrying out the work, and must take the steps described in subclauses (2) and (3) in particular.
+(1) An employer who employs a person to carry out any prescribed electrical work, or any work referred to in clause (2)(e) to (h) of [Schedule 1](#DLM2763779), must take all practicable steps to ensure the safety of the employee while carrying out the work, and must take the steps described in subclauses (2) and (3) in particular.
 
 (2) The employer must take all practicable steps to—
 
@@ -2401,9 +3017,15 @@ SR 1997/60 [r 34(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 #### 107 Offences relating to Part 8
 
-A person commits a grade A offence if he or she fails to take all practicable steps to comply with the requirements of any of [regulations 100](#DLM2763749) to 106.
+A person commits an offence and is liable on summary conviction to a level 2 penalty if he or she fails to take all practicable steps to comply with the requirements of any of [regulations 100 to 106](#DLM2763749).
 
 SR 1997/60 [r 51(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 107: amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
 
 <a id="DLM2763757"></a>
 
@@ -2428,7 +3050,7 @@ SR 1997/60 [r 51(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 - (a) in [Part 2](#DLM2763633), [regulation 21](#DLM2763645):
 - (b) in [Part 3](#DLM2763651), [regulations 27(2)](#DLM2763652), [28](#DLM2763653), [29](#DLM2763654), [31](#DLM2763656), and [33](#DLM2763658):
 - (c) in [Part 4](#DLM2763660), [regulation 44](#DLM2763673):
-- (d) in [Part 5](#DLM2763687), [regulations 57](#DLM2763688), [58](#DLM2763689), [64](#DLM2763695), and [68](#DLM2763700):
+- (d) in [Part 5](#DLM2763687), [regulations 57](#DLM2763688), [59](#DLM2763690), [60](#DLM2763691), [74](#DLM2763708), [74E](#DLM5341141), and [74G](#DLM5341147):
 - (e) in [Part 6](#DLM2763715), [regulations 88](#DLM2763729), [89](#DLM2763730), and [91](#DLM2763734).
 
 (2) An application for exemption must—
@@ -2459,6 +3081,7 @@ SR 1997/60 [r 103](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <details><summary>Amendment history</summary>
 
+- Regulation 109(1)(d): replaced, on 1 July 2013, by [regulation 14](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747114) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 - Regulation 109(2)(b): amended, on 10 November 2011, by [regulation 42](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070479) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
 
 </details>
@@ -2478,9 +3101,15 @@ SR 1997/60 [r 103](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (4) The Secretary may amend or revoke any instruction, order, or requirement in the same way in which it was originally issued.
 
-(5) A person who fails to comply with an instruction, order, or requirement issued under this regulation commits a grade A offence.
+(5) A person who fails to comply with an instruction, order, or requirement issued under this regulation commits an offence and is liable on summary conviction to a level 2 penalty.
 
 1997/60 [r 105](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 110(5): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
 
 ### Miscellaneous
 
@@ -2492,6 +3121,56 @@ The Secretary must ensure that a copy of every notice that is published or given
 
 - (a) is published at the same time as, or as soon as practicable after, it is published in the *Gazette* on an Internet site maintained by or on behalf of the Secretary; and
 - (b) contains a statement that identifies the Internet site on which a copy of the notice may be found.
+
+<a id="DLM5343643"></a>
+
+#### 111A Consolidation of certificates
+
+(1) The following certificates relating to an installation may be consolidated in a single document:
+
+- (a) any certificates of compliance (including any associated records of inspection) for prescribed electrical work done on all or any part of the installation:
+- (b) any electrical safety certificates for the whole or any part of the installation.
+
+(2) Where certificates are consolidated—
+
+- (a) if any of the information required by these regulations for each certificate is the same, that information need not be repeated in the consolidated document; and
+- (b) the authentication mark needs to be included in or on the document only once.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 111A: inserted, on 1 July 2013, by [regulation 15](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747115) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
+
+<a id="DLM5343644"></a>
+
+#### 111B Authentication mark
+
+The authentication mark required by [regulations 66](#DLM2763698) and [74A](#DLM5341136) to be included in or on a certificate of compliance and an electrical safety certificate must—
+
+- (a) be in the form illustrated in [Schedule 7](#DLM5343667); and
+- (b) be of a size, and be placed, so that it is easily visible on the front, or near the top, of the certificate.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 111B: inserted, on 1 July 2013, by [regulation 15](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747115) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
+
+<a id="DLM5343645"></a>
+
+#### 111C Offences relating to application of authentication mark
+
+A person commits an offence and is liable on summary conviction to a level 2 penalty if he or she includes in or on a document a mark in the form illustrated in [Schedule 7](#DLM5343667) and the document—
+
+- (a) is not, but could reasonably be mistaken for being, a certificate of compliance or an electrical safety certificate; or
+- (b) is, or could reasonably be mistaken for being, advertising material.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 111C: inserted, on 1 July 2013, by [regulation 15](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747115) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
 
 <a id="DLM2763764"></a>
 
@@ -2515,6 +3194,45 @@ The Secretary must ensure that a copy of every notice that is published or given
 (3) The full written report may be sent to the Secretary by post, fax, email, or any other electronic means.
 
 1997/60 [r 106](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+### Recording certificate details
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2013, by [regulation 16](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747119) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
+
+<a id="DLM5343650"></a>
+
+#### 112A Database for recording certificate details on Internet site
+
+The Secretary must ensure that there is included on an Internet site, maintained by or on behalf of the Secretary, a database that records details of the following, in a manner that enables the information to be accessible in accordance with [regulation 112B](#DLM5343651):
+
+- (a) all certificates of compliance (including records of inspection) given for high-risk prescribed electrical work:
+- (b) any other certificates as determined by the Secretary.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 112A: inserted, on 1 July 2013, by [regulation 16](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747119) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
+
+<a id="DLM5343651"></a>
+
+#### 112B Access to database
+
+(1) The Secretary must ensure that the database referred to in [regulation 112A](#DLM5343650) is accessible to members of the public at all reasonable times.
+
+(2) The database must be able to be searched by members of the public only by reference to the location (as defined in [regulation 74I](#DLM5341150)) of the relevant installation.
+
+(3) However, the Secretary must ensure that the Secretary and the Board are able to search the database by reference to whatever search criteria the Secretary determines will best enable the Secretary and the Board to fulfil their functions under the Act and these regulations.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 112B: inserted, on 1 July 2013, by [regulation 16](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747119) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
 
 ### Transitional provisions
 
@@ -2561,7 +3279,7 @@ SR 1997/60 [r 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 115 Specified fittings and appliances under previous regulations
 
-(1) Every fitting or appliance that, immediately before these regulations come into force, is the subject of a specification by the Secretary under [regulation 101A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md) of the Electricity Regulations 1997 (a **specified fitting or appliance**) is a declared medium risk article for the purpose of regulation 83 of these regulations, and regulation 83 applies accordingly.
+(1) Every fitting or appliance that, immediately before these regulations come into force, is the subject of a specification by the Secretary under [regulation 101A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md) of the Electricity Regulations 1997 (a **specified fitting or appliance**) is a declared medium risk article for the purpose of [regulation 83](#DLM2763722) of these regulations, and regulation 83 applies accordingly.
 
 (2) Every declaration that is made before these regulations come into force in respect of a specified fitting or appliance, and that complies with [regulation 101A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md) of the Electricity Regulations 1997, is to be treated as if it is a supplier declaration of conformity that complies with [regulation 83](#DLM2763722) of these regulations.
 
@@ -2595,7 +3313,7 @@ The revocation of the [Electricity Regulations 1997](https://github.com/joshmcar
 
 #### 118A Transitional provision relating to Electricity (Safety) Amendment Regulations 2011
 
-(1) In this regulation, **amendment date** means 10 November 2011 (which is the date on which the Electricity (Safety) Amendment Regulations 2011 come into force).
+(1) In this regulation, **amendment date** means 10 November 2011 (which is the date on which the [Electricity (Safety) Amendment Regulations 2011](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070400) come into force).
 
 **Existing works, installations, fittings, and appliances**
 
@@ -2616,13 +3334,13 @@ The revocation of the [Electricity Regulations 1997](https://github.com/joshmcar
 (4) Subclause (5) applies to a declaration of conformity that—
 
 - (a) is made before the amendment date; and
-- (b) complies with regulation 83 as in force immediately before the amendment date.
+- (b) complies with [regulation 83](#DLM2763722) as in force immediately before the amendment date.
 
-(5) The declaration of conformity must be treated as if it complies with regulation 83 as amended by the Electricity (Safety) Amendment Regulations 2011.
+(5) The declaration of conformity must be treated as if it complies with regulation 83 as amended by the [Electricity (Safety) Amendment Regulations 2011](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070400).
 
 **Six-month transition period for compliance with Amendment A of AS/NZS 3000**
 
-(6) Despite regulation 4(4), until the close of the date that is 6 months after the amendment date, any reference in these regulations to AS/NZS 3000 must be treated as if it is a reference to—
+(6) Despite [regulation 4(4)](#DLM2763510), until the close of the date that is 6 months after the amendment date, any reference in these regulations to AS/NZS 3000 must be treated as if it is a reference to—
 
 - (a) AS/NZS 3000:2007: Electrical installations (known as the Australian/New Zealand Wiring Rules): including Amendment 1; or
 - (b) AS/NZS 3000:2007: Electrical installations (known as the Australian/New Zealand Wiring Rules): including Amendment 1 and Amendment A.
@@ -2884,7 +3602,7 @@ The following work is not prescribed electrical work:
 | AS/NZS 60079.14 | AS/NZS 60079.14:2009: Explosive atmospheres—Part 14: Electrical installations design, selection and erection: including Amendment 1 |
 | AS/NZS 60079.17 | AS/NZS 60079.17:2009: Explosive atmospheres—Part 17: Electrical installations inspection and maintenance: including Amendment 1 |
 | AS/NZS 60950.1 | AS/NZS 60950.1:2011: Information technology equipment—Safety—Part 1: General requirements |
-| AS/NZS 61000.3.2 | AS/NZS 61000.3.2:2007: Electromagnetic compatibility (EMC)—Part 3.2: Limits—Limits for harmonic current emissions (equipment input current ≤16A per phase): including Amendment 1 |
+| AS/NZS 61000.3.2 | AS/NZS 61000.3.2:2007: Electromagnetic compatibility (EMC)—Part 3.2: Limits—Limits for harmonic current emissions (equipment input current ≤16 A per phase): including Amendment 1 |
 | BS EN 50119 | BS EN 50119:2009: Railway applications—Fixed installations—Electric traction overhead contact lines |
 | IEC 60050 | IEC 60050-826 Ed 2: International electrotechnical vocabulary—Part 826: Electrical installations |
 | IEC/TS 60479-1 | IEC/TS 60479-1 Ed 4.0:2005: Effects of current on human beings and livestock—Part 1: General aspects |
@@ -2911,11 +3629,11 @@ The following work is not prescribed electrical work:
 
 ### 1 Infringement notice
 
-Section 165B, Electricity Act 1992
+[Section 165B](../../../act/public/1992/122-electricity-act-1992.md#DLM2864910), Electricity Act 1992
 
 ###### Infringement notice number:
 
-This infringement notice is sent under section 165B of the Electricity Act 1992—
+This infringement notice is sent under [section 165B](../../../act/public/1992/122-electricity-act-1992.md#DLM2864910) of the Electricity Act 1992—
 
 - to you (*see* details below):
 - in respect of an alleged infringement offence (the offence—*see* details below):
@@ -3019,17 +3737,23 @@ If you do not pay the infringement fee on or before that final due date, and you
 
 ###### Further information
 
-Further information about infringement offences and fees is contained in [sections 21](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) and [78A](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311856) of the Summary Proceedings Act 1957. If there is anything in this notice that you do not understand, contact a lawyer.
+Further information about infringement offences and fees is contained in [section 21](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957 and [section 375](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360592) of the Criminal Procedure Act 2011. If there is anything in this notice that you do not understand, contact a lawyer.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 form 1: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2763789"></a>
 
 ### 2 Infringement reminder notice
 
-Section 165B, Electricity Act 1992
+[Section 165B](../../../act/public/1992/122-electricity-act-1992.md#DLM2864910), Electricity Act 1992
 
 ###### Infringement notice number:
 
-An infringement notice was sent under section 165B of the Electricity Act 1992—
+An infringement notice was sent under [section 165B](../../../act/public/1992/122-electricity-act-1992.md#DLM2864910) of the Electricity Act 1992—
 
 - to you (*see* details below):
 - in respect of an alleged infringement offence (the offence—*see* details below):
@@ -3061,7 +3785,7 @@ Where it occurred:
 
 When it occurred:
 
-Offence against \[*specify provision of Electricity Act 1992 or Electricity (Safety) Regulations 2010*\]
+Offence against \[*specify provision of [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md#DLM281857) or Electricity (Safety) Regulations 2010*\]
 
 ###### Details of informant
 
@@ -3141,7 +3865,13 @@ If you do not pay the infringement fee on or before the final due date, and you 
 
 ###### Further information
 
-Further information about infringement offences and fees is contained in [sections 21](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) and [78A](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311856) of the Summary Proceedings Act 1957. If there is anything in this notice that you do not understand, contact a lawyer.
+Further information about infringement offences and fees is contained in [section 21](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957 and [section 375](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360592) of the Criminal Procedure Act 2011. If there is anything in this notice that you do not understand, contact a lawyer.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 form 2: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2763790"></a>
 
@@ -3173,7 +3903,7 @@ Further information about infringement offences and fees is contained in [sectio
 
 | **Household and similar electrical appliances** | **Applicable standard** |
 | --- | --- |
-| Air-cleaning appliances | Standard A, or standard B, in conjunction with IEC 60335-2-65 Ed 2.1 <br>**or**<br>Until 23/06/2013, standard D in conjunction with AS/NZS 3350.2.65:1997, including Amendments 1 to 3 |
+| Air-cleaning appliances | Standard A, or standard B, in conjunction with IEC 60335-2-65 Ed 2.1<br>**or**<br>Until 23/06/2013, standard D in conjunction with AS/NZS 3350.2.65:1997, including Amendments 1 to 3 |
 | Amusement machines and personal service machines | Standard A, or standard B, in conjunction with IEC 60335-2-82 Ed 2.1 as modified by Annex ZZ of AS/NZS 60335.2.82:2006, including Amendment 1<br>**or**<br>Until 20/10/2013, standard D in conjunction with AS/NZS 3350.2.82:2000, including Amendments 1 and 2 |
 | Appliances for heating liquids | Standard A, or standard B, in conjunction with IEC 60335-2-15 Ed 5.2 as modified by Annex ZZ of AS/NZS 60335.2.15:2002, including Amendments 1 to 4 |
 | Appliances for skin exposure to ultraviolet and infrared radiation | Standard A, or standard B, in conjunction with IEC 60335-2-27 Ed 5.0 as modified by AS/NZS 60335.2.27:2010<br>**or**<br>Until 29/10/2013, standard C in conjunction with IEC 60335-2-27 Ed 4.2 |
@@ -3317,9 +4047,6 @@ Standards apply to low voltage electrical apparatus as set out in the following 
 | Portable electrical control or conditioning devices | AS/NZS 3197:2005, including Amendment 1 |
 | Sewing machine couplers | AS/NZS 60320.2.1:2004<br>**or**<br>IEC 60320-2-1 Ed 2.0 |
 | Socket-outlet adaptors | AS/NZS 3122:2005 |
-
-|  |  |
-| --- | --- |
 | Temperature sensing controls | IEC 60730-2-9 Ed 3.1 |
 
 <a id="DLM4162040"></a>
@@ -3458,8 +4185,8 @@ Standards apply to information technology equipment as set out in the following 
 | --- | --- |
 | Alarm systems in medical electrical equipment and medical electrical systems | Standard G in conjunction with IEC 60601-1-8 Ed 2.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.1.8:2005 |
 | Ambulatory electrocardiographic systems | Standard G in conjunction with IEC 60601-2-47 Ed 1.0 |
-| Anaesthetic systems | Standard G in conjunction with IEC 60601-2-13 Ed 3.1 <br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.13:2005 |
-| Associated equipment of X-ray equipment | Standard G in conjunction with IEC 60601-2-32 Ed 1.0 <br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.32:1994 |
+| Anaesthetic systems | Standard G in conjunction with IEC 60601-2-13 Ed 3.1<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.13:2005 |
+| Associated equipment of X-ray equipment | Standard G in conjunction with IEC 60601-2-32 Ed 1.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.32:1994 |
 | Automatic cycling non-invasive blood pressure monitoring equipment | Standard G in conjunction with IEC 60601-2-30 Ed 2.0 as modified by AS/NZS 3200.2.30:2001<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.30:2001 |
 | Blankets, pads, and mattresses intended for heating in medical use | Standard G in conjunction with IEC 60601-2-35 Ed 2.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.35:1999 |
 | Capacitor discharge X-ray generators | Standard H in conjunction with AS/NZS 3200.2.15:1994 |
@@ -3476,11 +4203,11 @@ Standards apply to information technology equipment as set out in the following 
 | Electroencephalographs | Standard G in conjunction with IEC 60601-2-26 Ed 2.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.26:2005 |
 | Electromyographs and evoked response equipment | Standard G in conjunction with IEC 60601-2-40 Ed 1.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.40:1999 |
 | Electron accelerators in the range of 1 MeV to 50 MeV | Standard G in conjunction with IEC 60601-2-1 Ed 2.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.1:1999 |
-| Endoscopic equipment | Standard G in conjunction with IEC 60601-2-18 Ed 3.0 <br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.18:1997 |
+| Endoscopic equipment | Standard G in conjunction with IEC 60601-2-18 Ed 3.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.18:1997 |
 | External cardiac pacemakers with internal power source | Standard G in conjunction with IEC 60601-2-31 Ed 2.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.31:1996, including Amendment 1 |
 | Extracorporeally induced lithotripsy | Standard G in conjunction with IEC 60601-2-36 Ed 1.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.36:1998 |
 | Gamma beam therapy equipment | Standard G in conjunction with IEC 60601-2-11 Ed 2.0, including Amendment 1<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.11:1999 |
-| Haemodialysis, haemodiafiltration, and haemofiltration equipment | Standard G in conjunction with IEC 60601-2-16 Ed 3.0 <br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.16:1999 |
+| Haemodialysis, haemodiafiltration, and haemofiltration equipment | Standard G in conjunction with IEC 60601-2-16 Ed 3.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.16:1999 |
 | High frequency surgical equipment | Standard G in conjunction with IEC 60601-2-2 Ed 3.0 as modified by AS/NZS 3200.2.2:1999<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.2:1999 |
 | High voltage generators of diagnostic X-ray generators | Standard G in conjunction with IEC 60601-2-7 Ed 2.0 as modified by AS/NZS 3200.2.7:1999<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.7:1999 |
 | Infant apnoea monitors for domestic use | Standard G in conjunction with AS/NZS 3200.2.202:1996 |
@@ -3488,10 +4215,10 @@ Standards apply to information technology equipment as set out in the following 
 | Infant phototherapy equipment | Standard G in conjunction with IEC 60601-2-50 Ed 2.0 |
 | Infant radiant warmers | Standard G in conjunction with IEC 60601-2-21 Ed 2.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.21:1994, including Amendment 1 |
 | Infant transport incubators | Standard G in conjunction with IEC 60601-2-20 Ed 2.0 |
-| Infusion pumps and controllers | Standard G in conjunction with IEC 60601-2-24 Ed 1.0 <br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.24:1999 |
+| Infusion pumps and controllers | Standard G in conjunction with IEC 60601-2-24 Ed 1.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.24:1999 |
 | Lens removal devices and vitrectomy devices for ophthalmic surgery | Standard G in conjunction with IEC 80601-2-58 Ed 1.0 |
 | Magnetic resonance equipment for medical diagnosis | Standard G in conjunction with IEC 60601-2-33 Ed 3.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.33:2005 |
-| Mammographic X-ray equipment and mammographic stereotactic devices | Standard G in conjunction with IEC 60601-2-45 Ed 3.0 <br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.45:1999 |
+| Mammographic X-ray equipment and mammographic stereotactic devices | Standard G in conjunction with IEC 60601-2-45 Ed 3.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.45:1999 |
 | Medical beds | Standard G in conjunction with IEC 60601-2-52 Ed 1.0 |
 | Medical electrical equipment and medical electrical systems used in the home healthcare environment | Standard G in conjunction with IEC 60601-1-11 Ed 1.0 |
 | Medical electrical systems | Standard G in conjunction with IEC 60601-1-1 Ed 1.0, including Amendment 1, as modified by AS/NZS 3200.1.1:1995<br>**or**<br>Standard H in conjunction with AS/NZS 3200.1.1:1995 |
@@ -3499,23 +4226,23 @@ Standards apply to information technology equipment as set out in the following 
 | Multifunction patient monitoring equipment | Standard G in conjunction with IEC 60601-2-49 Ed 2.0 |
 | Nerve and muscle stimulators | Standard G in conjunction with IEC 60601-2-10 Ed 1.0, including Amendment 1 |
 | Non-laser light source equipment intended for therapeutic, diagnostic, monitoring and cosmetic/aesthetic use | Standard G in conjunction with IEC 60601-2-57 Ed 1.0 |
-| Operating tables | Standard G in conjunction with IEC 60601-2-46 Ed 2.0 <br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.46:2003 |
+| Operating tables | Standard G in conjunction with IEC 60601-2-46 Ed 2.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.46:2003 |
 | Oxygen concentrators for individual patient use | Standard H in conjunction with AS/NZS 3200.2.200:2005<br>**or**<br>ISO 8359:1996 |
 | Patient contact dosemeters used in radiotherapy with electrically connected detectors | Standard H in conjunction with AS/NZS 3200.2.9:1997 |
 | Peritoneal dialysis equipment | Standard G in conjunction with IEC 60601-2-39 Ed 2.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.39:2001 |
 | Physiologic closed-loop controllers | Standard G in conjunction with IEC 60601-1-10 Ed 1.0 |
 | Programmable electrical medical systems | Standard G in conjunction with IEC 60601-1-4 Ed 1.1<br>**or**<br>Standard H in conjunction with AS/NZS 3200.1.4:1997 |
-| Radiotherapy simulators | Standard G in conjunction with IEC 60601-2-29 Ed 2.0 <br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.29:2000 |
+| Radiotherapy simulators | Standard G in conjunction with IEC 60601-2-29 Ed 2.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.29:2000 |
 | Radiation protection in diagnostic X-ray equipment | Standard G in conjunction with IEC 60601-1-3 Ed 1.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.1.3:1996 |
 | Recording and analysing single channel and multichannel electrocardiographs | Standard G in conjunction with IEC 60601-2-51 Ed 1.0 |
-| Remote-controlled automatically driven gamma-ray afterloading equipment | Standard G in conjunction with IEC 60601-2-17 Ed 2.0 <br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.17:1994, including Amendment 1 |
+| Remote-controlled automatically driven gamma-ray afterloading equipment | Standard G in conjunction with IEC 60601-2-17 Ed 2.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.17:1994, including Amendment 1 |
 | Requirements and tests for electromagnetic compatibility | Standard G in conjunction with IEC 60601-1-2 Ed 3.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.1.2:2005 |
 | Screening thermographs for human febrile temperature screening | Standard G in conjunction with IEC 80601-2-59 Ed 1.0 |
 | Short-wave therapy equipment | Standard G in conjunction with IEC 60601-2-3 Ed 2.0, including Amendment 1 |
 | Surgical luminaires and luminaires for diagnosis | Standard G in conjunction with IEC 60601-2-41 Ed 1.0 as modified by AS/NZS 3200.2.41:2002<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.41:2002 |
 | Therapeutic X-ray generators | Standard G in conjunction with IEC 60601-2-8 Ed 1.1<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.8:1994, including Amendment 1 |
-| Transcutaneous oxygen and carbon dioxide partial pressure monitoring equipment | Standard G in conjunction with IEC 60601-3-1 Ed 1.0 <br>**or**<br>Standard H in conjunction with AS/NZS 3200.3.1:1998 |
-| Transcutaneous partial pressure monitoring equipment | Standard G in conjunction with IEC 60601-2-23 Ed 2.0 <br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.23:2001 |
+| Transcutaneous oxygen and carbon dioxide partial pressure monitoring equipment | Standard G in conjunction with IEC 60601-3-1 Ed 1.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.3.1:1998 |
+| Transcutaneous partial pressure monitoring equipment | Standard G in conjunction with IEC 60601-2-23 Ed 2.0<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.23:2001 |
 | Ultrasonic medical diagnostic and monitoring equipment | Standard G in conjunction with IEC 60601-2-37 Ed 2.0 |
 | Ultrasonic physiotherapy equipment | Standard G in conjunction with IEC 60601-2-5 Ed 2.0 as modified by AS/NZS 3200.2.5:2002<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.5:2002 |
 | X-ray equipment for interventional procedures | Standard G in conjunction with IEC 60601-2-43 Ed 1.0 as modified by 3200.2.43:2002<br>**or**<br>Standard H in conjunction with AS/NZS 3200.2.43:2002 |
@@ -3557,7 +4284,7 @@ Standards apply to information technology equipment as set out in the following 
 | Photo and film luminaires (non-professional) | Standard J in conjunction with IEC 60598-2-9 Ed 2.0, including Amendment 1<br>**or**<br>Standard K in conjunction with AS/NZS 60598.2.9:2006 |
 | Portable general purpose luminaires | Standard J in conjunction with IEC 60598-2-4 Ed 2.0 as modified by AS/NZS 60598.2.4:2005, including Amendment 1<br>**or**<br>Standard K in conjunction with AS/NZS 60598.2.4:2005, including Amendment 1 |
 | Portable luminaires for children | Standard J in conjunction with IEC 60598-2-10 Ed 2.0 as modified by Annex ZZ of AS/NZS 60598.2.10:1998 |
-| Portable luminaires for garden use | Standard J in conjunction with IEC 60598-2-7 Ed 1.0, including Amendments 1 and 2 <br>**or**<br>Standard K in conjunction with AS/NZS 60598.2.7:2005 |
+| Portable luminaires for garden use | Standard J in conjunction with IEC 60598-2-7 Ed 1.0, including Amendments 1 and 2<br>**or**<br>Standard K in conjunction with AS/NZS 60598.2.7:2005 |
 | Recessed luminaires | Standard J in conjunction with IEC 60598-2-2 Ed 2.1 as modified by AS/NZS 60598.2.2:2001, including Amendment A<br>**or**<br>Until 28/07/2012, standard K in conjunction with AS/NZS 60598.2.2:2001 |
 
 <a id="DLM4162068"></a>
@@ -3580,10 +4307,10 @@ Standards apply to information technology equipment as set out in the following 
 | DC or AC supplied electronic ballasts for discharge lamps (excluding fluorescent lamps) | Standard M in conjunction with IEC 61347-2-12 Ed 1.1 |
 | DC or AC supplied electronic controlgear for LED modules | Standard L in conjunction with IEC 61347-2-13 Ed 1.0 |
 | DC or AC supplied electronic step-down convertors for filament lamps | Standard L in conjunction with AS/NZS 61347.2.2:2007<br>**or**<br>Standard M in conjunction with IEC 61347-2-2 Ed 1.2 as modified by AS/NZS 61347.2.2:2007 |
-| DC supplied electronic ballasts for aircraft lighting | Standard L in conjunction with AS/NZS 61347.2.6:2002<br>**or**<br>Standard M in conjunction with IEC 61347-2-6 Ed 1.0 <br>**or**<br>IEC 61347-2-3 Ed 2.0 |
+| DC supplied electronic ballasts for aircraft lighting | Standard L in conjunction with AS/NZS 61347.2.6:2002<br>**or**<br>Standard M in conjunction with IEC 61347-2-6 Ed 1.0<br>**or**<br>IEC 61347-2-3 Ed 2.0 |
 | DC supplied electronic ballasts for emergency lighting | Standard M in conjunction with IEC 61347-2-7 Ed 2.0 |
 | DC supplied electronic ballasts for general lighting | Standard L in conjunction with AS/NZS 61347.2.4:2002<br>**or**<br>Standard M in conjunction with IEC 61347-2-4 Ed 1.0<br>**or**<br>IEC 61347-2-3 Ed 2.0 |
-| DC supplied electronic ballasts for public transport | Standard L in conjunction with AS/NZS 61347.2.5:2002<br>**or**<br>Standard M in conjunction with IEC 61347-2-5 Ed 1.0 <br>**or**<br>IEC 61347-2-3 Ed 2.0 |
+| DC supplied electronic ballasts for public transport | Standard L in conjunction with AS/NZS 61347.2.5:2002<br>**or**<br>Standard M in conjunction with IEC 61347-2-5 Ed 1.0<br>**or**<br>IEC 61347-2-3 Ed 2.0 |
 | Electronic inverters and convertors for high-frequency operation of cold start tubular discharge lamps (neon tubes) | Standard L in conjunction with AS/NZS 61347.2.10:2004<br>**or**<br>Standard M in conjunction with IEC 61347-2-10 Ed 1.1 |
 | Glow-starters for fluorescent lamps | AS/NZS 60155:2000, including Amendments 1 and 2<br>**or**<br>IEC 60155 Ed 4.0, including Amendments 1 and 2, as modified by AS/NZS 60155:2000, including Amendments 1 and 2 |
 | Miscellaneous electronic circuits used with luminaires | Standard L in conjunction with AS/NZS 61347.2.11:2003<br>**or**<br>Standard M in conjunction with IEC 61347-2-11 Ed 1.0 |
@@ -3647,35 +4374,53 @@ Standards apply to lamps as set out in the following table:
 | Application for approval under regulation 85 to sell declared high risk electrical article | 400 |
 | Application under regulation 109 for exemption from requirements | 400 |
 
-The fee for arbitration (as referred to in regulation 119) is $80 per hour.
+The fee for arbitration (as referred to in [regulation 119](#DLM2763774)) is $80 per hour.
 
 <a id="DLM2763794"></a>
 
 ## Schedule 6 Prescribed fees payable to Board
 
-[rr 69](#DLM2763701), [99](#DLM2763747)
+[r 99](#DLM2763747)
 
-| **Matter in respect of which fees payable** | **Fee ($)**<br>**(GST incl)** |
+<details><summary>Amendment history</summary>
+
+- Schedule 6: replaced, on 1 July 2013, by [regulation 18](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747130) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
+
+|  |  |
 | --- | --- |
-| Certificates of compliance for— |  |
-| - (a) domestic work and commercial or industrial work | 6 |
-| - (b) ongoing commercial or industrial work | 50 |
-| Application for registration under subpart 1 of Part 10 of the Act | 69 |
-| Application for registration certificate | 34 |
-| Application for provisional licence | 34 |
-| Application for written examination (electrical service technician, electrical appliance serviceperson) | 60 |
-| Application for written examination (electrician, line mechanic, electrical inspector, cable jointer) | 85 |
-| Application for practical assessment | 25 |
-| Application for practical examination | 220 |
-| Application for late examination | 68 |
-| Application for special written examination | 149 |
-| Application for re-marking of examination paper | 25 |
-| Application for return of examination answer script | 25 |
-| Application for certified copy of entry in register | 25 |
-| Application for practising licence | 117 |
-| Application for replacement certificate or licence | 30 |
-| Application for employer licence | 400 |
-| Application for restoration of name to register | 34 |
+| **Function** | **Proposed fee**<br>**($) (GST inclusive)** |
+| Application for registration | 175 |
+| Application for registration (overseas-trained) | 350 |
+| Application for provisional licence | 91 |
+| Application for limited certificate | 91 |
+| Registration certificate | 57 |
+| Replacement certificate or licence | 57 |
+| Certified copy of entry in register | 57 |
+| Restoration of name to register | 114 |
+| Application for employer licence | 2,470 |
+| Application for written examination entry | 85 |
+| Application for remarking examination | 85 |
+| Return of examination script | 85 |
+| Application for late examination | 85 |
+| Application for practice assessment | 85 |
+| Annual practising licence applied for electronically | 60 |
+| Annual practising licence applied for manually | 95 |
+
+<a id="DLM5343667"></a>
+
+## Schedule 7 Authentication mark
+
+[r 111B](#DLM5343644)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7: inserted, on 1 July 2013, by [regulation 19](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747131) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+
+</details>
+
+![Image](36-electricity-safety-regulations-2010/esarsch7.jpg)
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
@@ -3683,11 +4428,60 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in *Gazette*: 4 March 2010.
 
+**Electricity (Safety) Amendment Regulations 2012**
+
+Jerry Mateparae, Governor-General
+
+**Order in Council**
+
+At Wellington this 24th day of September 2012
+
+Present:<br>The Right Hon John Key presiding in Council
+
+Pursuant to section 169 of the Electricity Act 1992, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+
+**Regulations**
+
+#### 1 Title
+
+These regulations are the [Electricity (Safety) Amendment Regulations 2012](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747000).
+
+#### 2 Commencement
+
+These regulations come into force on 1 July 2013.
+
+#### 3 Principal regulations
+
+These regulations amend the Electricity (Safety) Regulations 2010 (the **principal regulations**).
+
+### Transitional provisions
+
+#### 17 Application of amendments made by these regulations
+
+(1) In this regulation,—
+
+**new regulations** means the principal regulations as amended by these regulations
+
+**old regulations** means the principal regulations as they were immediately before these regulations came into force.
+
+(2) The new regulations apply to all prescribed electrical work that is started on or after these regulations come into force.
+
+(3) Prescribed electrical work on an installation or part installation that is in progress when these regulations come into force may, after these regulations come into force, be continued and completed under either the old regulations or the new regulations, but,—
+
+- (a) if the new regulations are applied, they must continue to be applied to all stages of the work (such as testing, inspection, connection, and certification) until the work is finished, and an electrical safety certificate must be issued for the installation or part installation after it is connected to a power supply; and
+- (b) if the old regulations continue to be applied,—
+  - (i) an electrical safety certificate may, but need not, be issued; and
+  - (ii) if the work is high-risk prescribed electrical work, details of the work may, but need not, be recorded in the certification database.
+
+Rebecca Kitteridge,<br>Clerk of the Executive Council.
+
+Date of notification in *Gazette*: 27 September 2012.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Electricity (Safety) Regulations 2010. The reprint incorporates all the amendments to the regulations as at 10 November 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Electricity (Safety) Regulations 2010. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3699,7 +4493,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -3727,5 +4521,9 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Electricity (Safety) Amendment Regulations 2012](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747000) (SR 2012/279)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Electricity (Safety) Amendment Regulations 2011](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070400) (SR 2011/370)
