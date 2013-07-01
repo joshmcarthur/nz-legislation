@@ -9,9 +9,9 @@ assent: "2008-09-16"
 
 # Policing Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/72-policing-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/72-policing-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/72-policing-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/72/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/72-policing-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/72-policing-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/72-policing-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/72/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 16 September 2008
 
@@ -551,7 +551,7 @@ SR 1992/14 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 (4) A person who, after being cautioned, fails to comply with a direction of a constable exercising his or her powers under this section—
 
 - (a) commits an offence; and
-- (b) is liable to imprisonment for a term not exceeding 6 months, to a fine not exceeding $5,000, or to both.
+- (b) is liable on conviction to imprisonment for a term not exceeding 6 months, to a fine not exceeding $5,000, or to both.
 
 (5) In this section and [section 33](#DLM1351206),—
 
@@ -564,6 +564,12 @@ SR 1992/14 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 **place** includes any land, building, premises, or vehicle.
 
 1958 No 109 [s 57(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 32(4)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1351206"></a>
 
@@ -584,9 +590,15 @@ SR 1992/14 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 (4) A person who, after being cautioned, fails to comply with a direction of a constable exercising his or her powers under this section—
 
 - (a) commits an offence; and
-- (b) is liable to imprisonment for a term not exceeding 6 months, to a fine not exceeding $5,000, or to both.
+- (b) is liable on conviction to imprisonment for a term not exceeding 6 months, to a fine not exceeding $5,000, or to both.
 
 1958 No 109 [s 44E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 33(4)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1351207"></a>
 
@@ -603,8 +615,8 @@ SR 1992/14 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 **criminal prosecution proceedings** against a person in respect of the offence for which particulars were taken, means proceedings—
 
-- (a) commenced against the person in respect of that offence or offences including that offence under the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381), or under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) (alone or, if the person is a child or a young person as defined in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989, in conjunction with that Act); and
-- (b) some or all of which (for example, any committal process proceedings) are heard or determined, at first instance, in a District Court, the High Court, a Youth Court, or a combination of those courts
+- (a) commenced against the person in respect of that offence or offences including that offence under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) (alone or, if the person is a child or a young person as defined in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989, in conjunction with that Act); and
+- (b) some or all of which (for example, any pre-trial proceedings) are heard or determined, at first instance, in a District Court, the High Court, a Youth Court, or a combination of those courts
 
 **the offence for which the particulars were taken** includes (without limitation) an offence that arose from the same event or series of events as, and that replaces, that offence.
 
@@ -613,6 +625,8 @@ SR 1992/14 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 <details><summary>Amendment history</summary>
 
 - Section 34: substituted, on 30 August 2011 (applying at all times from 1 October 2008), by [section 6](../2011/65-policing-storage-of-youth-identifying-particulars-amendment-act-2011.md#DLM3937722) of the Policing (Storage of Youth Identifying Particulars) Amendment Act 2011 (2011 No 65).
+- Section 34(3)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 34(3)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -643,7 +657,7 @@ The outcomes mentioned in [section 34(2)(b)](#DLM1351207) are as follows:
 
 - (a) public disorder exists or is imminent at or near that place; or
 - (b) danger to a member of the public exists or may reasonably be expected at or near that place; or
-- (c) an indictable offence not triable summarily under [section 6](../1957/87-summary-proceedings-act-1957.md#DLM311147) of the Summary Proceedings Act 1957 has been committed or discovered at or near that place.
+- (c) an offence punishable by 10 or more years' imprisonment has been committed or discovered at or near that place.
 
 (2) In this section,—
 
@@ -658,6 +672,12 @@ The outcomes mentioned in [section 34(2)(b)](#DLM1351207) are as follows:
 **traffic** means all or any specified type of traffic (including pedestrian traffic).
 
 1974 No 66 [s 342A](../1974/66-local-government-act-1974.md#DLM420611)
+
+<details><summary>Amendment history</summary>
+
+- Section 35(1)(c): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1102233"></a>
 
@@ -871,9 +891,15 @@ Despite any other enactment or rule of law,—
 
 (1) A person commits an offence who, for the purpose of gaining employment with the Police, intentionally submits false or forged documents or makes false representations when applying for employment.
 
-(2) A person who commits an offence against this section is liable to imprisonment for a term not exceeding 6 months, to a fine not exceeding $5,000, or to both.
+(2) A person who commits an offence against this section is liable on conviction to imprisonment for a term not exceeding 6 months, to a fine not exceeding $5,000, or to both.
 
 1958 No 109[s 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 47(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1102251"></a>
 
@@ -891,9 +917,15 @@ Despite any other enactment or rule of law,—
 
 (3) A person commits an offence who, without reasonable excuse, represents any vehicle, craft, or other conveyance as being in the service of the Police in circumstances likely to lead a person to believe the vehicle, craft, or conveyance is in the service of the Police.
 
-(4) A person who commits an offence against this section is liable to imprisonment for a term not exceeding 12 months, to a fine not exceeding $15,000, or to both.
+(4) A person who commits an offence against this section is liable on conviction to imprisonment for a term not exceeding 12 months, to a fine not exceeding $15,000, or to both.
 
 1958 No 109, [ss 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md), [51A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 48(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1102252"></a>
 
@@ -901,10 +933,16 @@ Despite any other enactment or rule of law,—
 
 (1) A person commits an offence who, without reasonable excuse, carries on an activity under an operating name that includes the word “Police” or the words “New Zealand Police”, in a manner likely to lead a person to believe that the activity is endorsed or authorised by the Police or any part of the Police.
 
-(2) A person who commits an offence against this section is liable,—
+(2) A person who commits an offence against this section is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 6 months or to a fine not exceeding $5,000:
 - (b) in the case of a body corporate, to a fine not exceeding $20,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 49(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1102253"></a>
 
@@ -912,9 +950,15 @@ Despite any other enactment or rule of law,—
 
 (1) A person commits an offence who, without lawful authority or reasonable excuse, has in his or her possession any Police property.
 
-(2) A person who commits an offence against this section is liable to imprisonment for a term not exceeding 3 months, to a fine not exceeding $2,000, or to both.
+(2) A person who commits an offence against this section is liable on conviction to imprisonment for a term not exceeding 3 months, to a fine not exceeding $2,000, or to both.
 
 1958 No 109, [ss 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md), [61A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 50(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1102254"></a>
 
@@ -925,9 +969,15 @@ Despite any other enactment or rule of law,—
 - (a) apprehend or secure a person:
 - (b) convey a person in the employee’s charge to a Police station or other place.
 
-(2) A person who fails to give help, when so asked, commits an offence and is liable to a fine not exceeding $2,000.
+(2) A person who fails to give help, when so asked, commits an offence and is liable on conviction to a fine not exceeding $2,000.
 
 1958 No 109 [s 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 51(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1102255"></a>
 
@@ -938,7 +988,7 @@ Despite any other enactment or rule of law,—
 - (a) holds any restricted communication with a prisoner in the custody or charge of a Police employee; or
 - (b) delivers any thing, or causes it to be delivered, to that prisoner.
 
-(2) A person who commits an offence against this section is liable to imprisonment for a term not exceeding 3 months, to a fine not exceeding $2,000 or to both.
+(2) A person who commits an offence against this section is liable on conviction to imprisonment for a term not exceeding 3 months, to a fine not exceeding $2,000 or to both.
 
 (3) In this section, **restricted communication**  means—
 
@@ -947,21 +997,39 @@ Despite any other enactment or rule of law,—
 
 1958 No 109 [s 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md); 2004 No 50 [s 143(3)](../2004/50-corrections-act-2004.md#DLM296520)
 
+<details><summary>Amendment history</summary>
+
+- Section 52(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM1102256"></a>
 
 #### 53 Killing or injuring Police dogs
 
 (1) A person who intentionally kills, maims, wounds, or otherwise injures a Police dog without lawful authority or reasonable excuse commits an offence.
 
-(2) A person who commits an offence against this section is liable to imprisonment for a term not exceeding 24 months, to a fine not exceeding $15,000, or to both.
+(2) A person who commits an offence against this section is liable on conviction to imprisonment for a term not exceeding 24 months, to a fine not exceeding $15,000, or to both.
 
 1958 No 109 [s 44C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 53(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1564701"></a>
 
 #### 54 Offences triable summarily
 
-Every offence against this Act is punishable on summary conviction.
+<details><summary>Amendment history</summary>
+
+- Section 54: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1102257"></a>
 
@@ -1437,28 +1505,41 @@ In [sections 87 to 90](#DLM1102317), unless the context otherwise requires,—
   - (i) are not subject to any obligation to cede jurisdiction to the New Zealand authorities in respect of that act or omission; and
   - (ii) bring criminal proceedings against the person in that place.
 
-(3) No information may be laid against any person over whom jurisdiction is claimed by virtue of subsection (2) without the consent of the Attorney-General.
+(3) No charging document may be filed against any person over whom jurisdiction is claimed by virtue of subsection (2) without the consent of the Attorney-General.
 
 2004 No 17 [s 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/17-crimes-and-misconduct-overseas-operations-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 87(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1102318"></a>
 
 #### 88 Powers of arrest and detention
 
-(1) Subsection (2) applies to any offence in respect of which the laying of an information requires the consent of the Attorney-General under [section 87(3)](#DLM1102317).
+(1) Subsection (2) applies to any offence in respect of which the filing of a charging document requires the consent of the Attorney-General under [section 87(3)](#DLM1102317).
 
 (2) If any person is alleged to have committed an offence to which this subsection applies,—
 
 - (a) the person may be arrested without warrant within or outside New Zealand; or
 - (b) a warrant for the person’s arrest may be issued in New Zealand and executed within or outside New Zealand,—
 
-and the person may be detained in custody within or outside New Zealand or, if the person is in, or has been taken to, New Zealand, remanded in custody or on bail, even though the consent of the Attorney-General has not been obtained to the laying of an information in respect of that offence; but no further proceedings may be taken until that consent has been obtained.
+and the person may be detained in custody within or outside New Zealand or, if the person is in, or has been taken to, New Zealand, remanded in custody or on bail, even though the consent of the Attorney-General has not been obtained to the filing of a charging document in respect of that offence; but no further proceedings may be taken until that consent has been obtained.
 
 (3) The provisions of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) relating to arrest apply in respect of the arrest of a person referred to in subsection (2) for an act or omission to which [section 87](#DLM1102317) applies, in all respects as if the act or omission had occurred in New Zealand.
 
 (4) Any person arrested outside New Zealand may be detained in custody outside New Zealand for as long as is reasonably necessary to enable the person to be taken to New Zealand.
 
 2004 No 17 [s 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/17-crimes-and-misconduct-overseas-operations-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 88(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 88(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1102319"></a>
 
@@ -3086,88 +3167,11 @@ Definition of **police officer** in regulation 2: omit “rank,” and substitut
 
 #### [Police (United Nations) Regulations 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1964/124-police-united-nations-regulations-1964.md) (SR 1964/124)
 
-**Search and Surveillance Act 2012**
-
-2012-04-05
-
-see section 2
-
-<a id="DLM4852007"></a>
-
-#### 1 Title
-
-This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
-
-<a id="DLM4852008"></a>
-
-#### 2 Commencement
-
-(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
-
-(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
-
-(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
-
-(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
-
-<details><summary>Amendment history</summary>
-
-- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
-
-</details>
-
-<a id="DLM4852011"></a>
-
-## Part 1 General provisions
-
-<a id="DLM4852012"></a>
-
-#### 5 Purpose
-
-The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
-
-- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
-- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
-- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
-
-<a id="DLM4852013"></a>
-
-## Part 5 Amendments, repeals, and miscellaneous provisions
-
-<a id="DLM4852014"></a>
-
-### Subpart 4 Regulation-making powers, transitional provisions, and review provision
-
-### Transitional provisions
-
-<a id="DLM4852016"></a>
-
-#### 351 Transitional provision relating to provisions brought into force under section 2
-
-(1) Despite any amendment in Part 5 of this Act,—
-
-- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
-
-(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
-
-(3) In this section,—
-
-**authorising Act** means an Act amended by Part 5
-
-**continuing warrant** means a warrant or other authority issued under an authorising Act—
-
-- (a) before the relevant commencement; or
-- (b) on or after that date on an application made before that date
-
-**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
-
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Policing Act 2008. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Policing Act 2008. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3209,6 +3213,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 336](../2012/24-search-and-surveillance-act-2012.md#DLM2137147)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Summary Proceedings Amendment Act 2011 (2011 No 32): [section 26](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556289)
 
