@@ -10,9 +10,9 @@ gazetted: "2005-06-09"
 
 # Forest and Rural Fires Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/153-forest-and-rural-fires-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/153-forest-and-rural-fires-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/153-forest-and-rural-fires-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/153/en/2008-11-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/153-forest-and-rural-fires-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/153-forest-and-rural-fires-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/153-forest-and-rural-fires-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/153/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 November 2008
+**Version as at:** 1 July 2013
 
 Silvia Cartwright, Governor-General
 
@@ -913,10 +913,16 @@ A Fire Authority must consult with the NRFA if—
 
 #### 60 Penalties
 
-Every person who commits an offence under these regulations is liable on summary conviction,—
+Every person who commits an offence under these regulations is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $2,000; and
 - (b) in the case of a corporation, to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 60: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM333406"></a>
 
@@ -1229,7 +1235,7 @@ Full details of these and other offences relating to lighting fires in the open 
 
 <details><summary>Amendment history</summary>
 
-- Schedule form 6: amended, on 1 October 2008, by [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Schedule form 6: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -1316,7 +1322,7 @@ Full details of these and other offences relating to lighting fires in the open 
 
 <details><summary>Amendment history</summary>
 
-- Schedule form 6: amended, on 1 October 2008, by [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Schedule form 6: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -1330,9 +1336,9 @@ Date of notification in *Gazette*: 9 June 2005.
 
 ### 1 General
 
-This is a reprint of the Forest and Rural Fires Regulations 2005. The reprint incorporates all the amendments to the regulations as at 6 November 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Forest and Rural Fires Regulations 2005. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -1342,7 +1348,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1370,6 +1376,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Forest and Rural Fires Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/381-forest-and-rural-fires-amendment-regulations-2008.md) (SR 2008/381)
 
