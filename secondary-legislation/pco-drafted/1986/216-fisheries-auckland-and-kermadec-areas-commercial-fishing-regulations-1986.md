@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/216-fisheries-auckland-and-kermadec-areas-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/216-fisheries-auckland-and-kermadec-areas-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/216-fisheries-auckland-and-kermadec-areas-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/216/en/2011-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/216-fisheries-auckland-and-kermadec-areas-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/216-fisheries-auckland-and-kermadec-areas-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/216-fisheries-auckland-and-kermadec-areas-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/216/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2011
+**Version as at:** 1 July 2013
 
 Paul Reeves, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry of Fisheries.
+These regulations are administered by the Ministry for Primary Industries.
 
 Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -64,7 +64,7 @@ Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/gui
 - (d) *Xiphias gladius* (commonly known as the broadbill swordfish):
 - (e) *Tetrapturus augustirostris* (commonly known as the shortbill spearfish):
 - (f) *Istiophorus platypterus* (commonly known as the sailfish):
-- (g) Any other billfish by whatever name it may be locally known
+- (g) any other billfish by whatever name it may be locally known
 
 **black anglefish** means a fish of the species *Parma alboscapularis*
 
@@ -385,7 +385,7 @@ No commercial fisher shall use any New Zealand fishing vessel over 46 m in overa
 - Regulation 2A: inserted, on 1 October 1986, by regulation 3 of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986, Amendment No 1 (SR 1986/251).
 - Regulation 2A heading: amended, on 5 November 1998, by [regulation 2](../1998/297-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM261598) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 2) 1998 (SR 1998/297).
 - Regulation 2A: amended, on 1 October 2001, by [regulation 4](../2001/264-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM82177) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/264).
-- Regulation 2A: amended, on 5 November 1998, by [regulation 2](../1998/297-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM261598) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations 1998 (SR 1998/297).
+- Regulation 2A: amended, on 5 November 1998, by [regulation 2](../1998/297-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM261598) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 2) 1998 (SR 1998/297).
 - Regulation 2A(a): amended, on 26 September 1991, by regulation 3(a) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986, Amendment No 5 (SR 1991/161).
 - Regulation 2A(b): amended, on 26 September 1991, by regulation 3(b) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986, Amendment No 5 (SR 1991/161).
 - Regulation 2A(b): amended, on 26 September 1991, by regulation 3(c) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986, Amendment No 5 (SR 1991/161).
@@ -1457,17 +1457,19 @@ No commercial fisher may take any kina from the waters of SUR1A, SUR1B, or SUR9,
 
 #### 24 Offences
 
-(1) A person commits an offence and is liable on summary conviction to a fine not exceeding $20,000 if the person acts in contravention of, or fails to comply with, any of [regulations 4A to 4E](#DLM105626), [4G](#DLM105656), [5A to 5C](#DLM105664), [7](#DLM105694), [9](#DLM105698), [10](#DLM105900), [18](#DLM105940),  or [22C](#DLM106507).
+(1) A person commits an offence and is liable on conviction to a fine not exceeding $20,000 if the person acts in contravention of, or fails to comply with, any of [regulations 4A to 4E](#DLM105626), [4G](#DLM105656), [5A to 5C](#DLM105664), [7](#DLM105694), [9](#DLM105698), [10](#DLM105900), [18](#DLM105940),  or [22C](#DLM106507).
 
-(2) A person commits an offence and is liable on summary conviction to a fine not exceeding $100,000 if the person acts in contravention of, or fails to comply with, any of [regulations 2A to 4](#DLM105607), [4F](#DLM105653), [5](#DLM105658), [5F](#DLM105688), [6](#DLM105692), [8](#DLM105696), [10A to 10C](#DLM105902), [11](#DLM105905) to [13](#DLM105916), [15](#DLM105921), [15A](#DLM105923), [16](#DLM105936), [17](#DLM105938), [18A](#DLM105943) to [20B](#DLM105961), [20E](#DLM105979), [21](#DLM105982), [22](#DLM105984), [22B](#DLM106503), or [23](#DLM106509).
+(2) A person commits an offence and is liable on conviction to a fine not exceeding $100,000 if the person acts in contravention of, or fails to comply with, any of [regulations 2A to 4](#DLM105607), [4F](#DLM105653), [5](#DLM105658), [5F](#DLM105688), [6](#DLM105692), [8](#DLM105696), [10A to 10C](#DLM105902), [11](#DLM105905) to [13](#DLM105916), [15](#DLM105921), [15A](#DLM105923), [16](#DLM105936), [17](#DLM105938), [18A](#DLM105943) to [20B](#DLM105961), [20E](#DLM105979), [21](#DLM105982), [22](#DLM105984), [22B](#DLM106503), or [23](#DLM106509).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 24: substituted, on 1 October 2001, by [regulation 8](../2001/264-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM82181) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/264).
+- Regulation 24(1): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Regulation 24(1): amended, on 1 June 2009, by [regulation 6](../2009/98-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM1949309) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/98).
 - Regulation 24(1): amended, on 5 January 2006, by [regulation 6](../2005/313-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM360032) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 2) 2005 (SR 2005/313).
 - Regulation 24(1): amended, on 1 October 2004, by [regulation 6](../2004/280-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM284631) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations 2004 (SR 2004/280).
 - Regulation 24(1): amended, on 2 October 2003, by [regulation 6](../2003/223-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM208834) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations 2003 (SR 2003/223).
+- Regulation 24(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Regulation 24(2): amended, on 1 October 2008, by [regulation 9](../2008/267-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM1563616) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/267).
 
 </details>
@@ -1594,7 +1596,7 @@ Date of notification in *Gazette*: 4 September 1986.
 
 ### 1 General
 
-This is a reprint of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986. The reprint incorporates all the amendments to the regulations as at 1 Octobery 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1634,6 +1636,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations 2011](../2011/290-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM3942407) (SR 2011/290)
 
