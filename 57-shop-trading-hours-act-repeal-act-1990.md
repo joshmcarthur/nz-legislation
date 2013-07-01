@@ -9,9 +9,9 @@ assent: "1990-07-03"
 
 # Shop Trading Hours Act Repeal Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/57-shop-trading-hours-act-repeal-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/57-shop-trading-hours-act-repeal-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/57-shop-trading-hours-act-repeal-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/57/en/2001-04-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/57-shop-trading-hours-act-repeal-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/57-shop-trading-hours-act-repeal-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/57-shop-trading-hours-act-repeal-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/57/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 April 2001
+**Version as at:** 1 July 2013
 
 **Assent:** 3 July 1990
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Department of Labour.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 An Act to repeal the Shop Trading Hours Act 1977, and for incidental matters
 
@@ -113,7 +113,7 @@ In this Act, unless the context otherwise requires,—
 
 #### 5 Offence
 
-(1) The occupier of a shop that is not closed in accordance with [section 3](#DLM212363) commits an offence against this Act, and is liable, on summary conviction, to a fine not exceeding $1,000.
+(1) The occupier of a shop that is not closed in accordance with [section 3](#DLM212363) commits an offence against this Act, and is liable, on conviction, to a fine not exceeding $1,000.
 
 (2) For the purposes of subsection (1),—
 
@@ -129,8 +129,16 @@ In this Act, unless the context otherwise requires,—
 
 (3) In any proceedings for an offence against this Act,—
 
-- (a) it is sufficient to allege in the information that a place is a shop and to state in the information the name of its ostensible occupier, or a style or title under which its occupier is usually known or carries on business; and
-- (b) the information may from time to time be amended as to the actual name of the occupier of the place.
+- (a) it is sufficient to allege in the charging document that a place is a shop and to state in the charging document the name of its ostensible occupier, or a style or title under which its occupier is usually known or carries on business; and
+- (b) the charge may from time to time be amended as to the actual name of the occupier of the place.
+
+<details><summary>Amendment history</summary>
+
+- Section 5(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 5(3)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 5(3)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM212369"></a>
 
@@ -324,7 +332,7 @@ unless the shop was, on 31 July 1990, entitled to be open at that time by virtue
 
 ### 1 General
 
-This is a reprint of the Shop Trading Hours Act Repeal Act 1990. The reprint incorporates all the amendments to the Act as at 11 April 2001, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Shop Trading Hours Act Repeal Act 1990. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -364,5 +372,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Shop Trading Hours Act Repeal Amendment Act 2001](../2001/16-shop-trading-hours-act-repeal-amendment-act-2001.md#DLM90152) (2001 No 16)
