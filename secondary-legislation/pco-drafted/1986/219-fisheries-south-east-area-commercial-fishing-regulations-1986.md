@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (South-East Area Commercial Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/219/en/2012-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/219/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2012
+**Version as at:** 1 July 2013
 
 Paul Reeves, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry of Fisheries.
+These regulations are administered by the Ministry for Primary Industries.
 
 Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -717,7 +717,7 @@ No commercial fisher shall use any New Zealand fishing vessel over 46 m in overa
 
 (4) No commercial fisher shall use a set net in the following waters:
 
-- (a) *upper Otago Harbour*: all those waters of the upper harbour which lie to the north and west of a line from Burns Point (at 45°53.20′S and 170°31.60′E) to a point on the low tide training wall (at 45°52.62′S and 170°31.70′E); then generally in a north-easterly direction along the low tide training wall to a point (at 45°50.18′S and 170°36.08′E); then to Kilgour Point (at 45°49.96′S and 170°36.15′E):
+- (a) *Upper Otago Harbour*: all those waters of the upper harbour which lie to the north and west of a line from Burns Point (at 45°53.20′S and 170°31.60′E) to a point on the low tide training wall (at 45°52.62′S and 170°31.70′E); then generally in a north-easterly direction along the low tide training wall to a point (at 45°50.18′S and 170°36.08′E); then to Kilgour Point (at 45°49.96′S and 170°36.15′E):
 - (b) *Port Chalmers*: all those waters in the lower harbour in the vicinity of Port Chalmers which lie to the west of a line from Back Beach Point (at 45°49.21′S and 170°37.67′E), to a beacon (at 45°49.26′S and 170°37.92′E); then to the shore at Rocky Point (at 45°48.35′S and 170°37.70′E):
 - (c) *\[Revoked\]*
 - (d) *\[Revoked\]*
@@ -733,6 +733,7 @@ No commercial fisher shall use any New Zealand fishing vessel over 46 m in overa
 - Regulation 5(2): revoked, on 1 October 2008, by [regulation 9(3)](../2008/277-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1563916) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/277).
 - Regulation 5(3): revoked, on 1 October 2008, by [regulation 9(3)](../2008/277-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1563916) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/277).
 - Regulation 5(4): added, on 30 September 1993, by regulation 7 of the Fisheries (South-East Area Commercial Fishing) Regulations 1986, Amendment No 14 (SR 1993/282).
+- Regulation 5(4): amended, on 1 October 2001, by [regulation 4](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84032) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273).
 - Regulation 5(4)(c): revoked, on 1 October 2008, by [regulation 9(4)](../2008/277-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1563916) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/277).
 - Regulation 5(4)(d): revoked, on 1 October 2008, by [regulation 9(4)](../2008/277-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1563916) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/277).
 
@@ -1750,17 +1751,19 @@ No commercial fisher may—
 
 #### 12 Offences
 
-(1) A person commits an offence and is liable on summary conviction to a fine not exceeding $20,000 if the person acts in contravention of, or fails to comply with, any of [regulations 3(3)](#DLM110319), [3E](#DLM110338), [3F,](#DLM1092701) [4B(4)](#DLM110348), [7(e)](#DLM110384), [10AA](#DLM110714), [11G](#DLM110775), [11K](#DLM111008), or [11P(1)](#DLM111040).
+(1) A person commits an offence and is liable on conviction to a fine not exceeding $20,000 if the person acts in contravention of, or fails to comply with, any of [regulations 3(3)](#DLM110319), [3E](#DLM110338), [3F,](#DLM1092701) [4B(4)](#DLM110348), [7(e)](#DLM110384), [10AA](#DLM110714), [11G](#DLM110775), [11K](#DLM111008), or [11P(1)](#DLM111040).
 
-(2) A person commits an offence and is liable on summary conviction to a fine not exceeding $100,000 if the person acts in contravention of, or fails to comply with, any of [regulations 2A](#DLM110305), [2B](#DLM110310), [2C](#DLM110316), [3(1)](#DLM110319), [(2)](#DLM110319), or [(4)](#DLM110319), [3A](#DLM110324), [3D](#DLM110335), [4](#DLM110341), [4A](#DLM110344), [4B(1)](#DLM110348), [4C](#DLM110355), [5](#DLM110358), [5AAA](#DLM1659915), [5AAC](#DLM1659917), [5A](#DLM110365), [5B](#DLM110368), [6](#DLM110372), [6A](#DLM110380), [7(a) to (d)](#DLM110384), [7A](#DLM110391), [8](#DLM110394) to [8B](#DLM110700), [10](#DLM110705), [10A](#DLM110707), [10B](#DLM110720), [10BA](#DLM3296139), [10E](#DLM3296142), [11A](#DLM110737), [11D to 11F](#DLM110763), [11H(2)](#DLM110779) and [(3)](#DLM110779), [11J](#DLM110790), [11L to 11O](#DLM111016), [11P(2)](#DLM111040), or [11Q](#DLM111046).
+(2) A person commits an offence and is liable on conviction to a fine not exceeding $100,000 if the person acts in contravention of, or fails to comply with, any of [regulations 2A](#DLM110305), [2B](#DLM110310), [2C](#DLM110316), [3(1)](#DLM110319), [(2)](#DLM110319), or [(4)](#DLM110319), [3A](#DLM110324), [3D](#DLM110335), [4](#DLM110341), [4A](#DLM110344), [4B(1)](#DLM110348), [4C](#DLM110355), [5](#DLM110358), [5AAA](#DLM1659915), [5AAC](#DLM1659917), [5A](#DLM110365), [5B](#DLM110368), [6](#DLM110372), [6A](#DLM110380), [7(a) to (d)](#DLM110384), [7A](#DLM110391), [8](#DLM110394) to [8B](#DLM110700), [10](#DLM110705), [10A](#DLM110707), [10B](#DLM110720), [10BA](#DLM3296139), [10E](#DLM3296142), [11A](#DLM110737), [11D to 11F](#DLM110763), [11H(2)](#DLM110779) and [(3)](#DLM110779), [11J](#DLM110790), [11L to 11O](#DLM111016), [11P(2)](#DLM111040), or [11Q](#DLM111046).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 12: substituted, on 1 October 2001, by [regulation 11](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84040) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273).
+- Regulation 12(1): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Regulation 12(1): amended, on 1 June 2009, by [regulation 9(1)(a)](../2009/103-fisheries-south-east-area-commercial-fishing-amendment-regulations-2009.md#DLM1947212) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2009 (SR 2009/103).
 - Regulation 12(1): amended, on 1 June 2009, by [regulation 9(1)(b)](../2009/103-fisheries-south-east-area-commercial-fishing-amendment-regulations-2009.md#DLM1947212) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2009 (SR 2009/103).
 - Regulation 12(1): amended, on 20 November 2008, by [regulation 7](../2008/407-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2008.md#DLM1689212) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2008 (SR 2008/407).
 - Regulation 12(1): amended, on 1 October 2007, by [regulation 6](../2007/249-fisheries-south-east-area-commercial-fishing-amendment-regulations-2007.md#DLM972127) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2007 (SR 2007/249).
+- Regulation 12(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Regulation 12(2): amended, on 1 October 2010, by [regulation 8](../2010/298-fisheries-south-east-area-commercial-fishing-amendment-regulations-2010.md#DLM3188620) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2010 (SR 2010/298).
 - Regulation 12(2): amended, on 1 June 2009, by [regulation 9(2)](../2009/103-fisheries-south-east-area-commercial-fishing-amendment-regulations-2009.md#DLM1947212) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2009 (SR 2009/103).
 - Regulation 12(2): amended, on 1 October 2008, by [regulation 11(2)](../2008/277-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1563922) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/277).
@@ -1793,7 +1796,7 @@ Date of notification in *Gazette*: 4 September 1986.
 
 ### 1 General
 
-This is a reprint of the Fisheries (South-East Area Commercial Fishing) Regulations 1986. The reprint incorporates all the amendments to the regulations as at 1 May 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (South-East Area Commercial Fishing) Regulations 1986. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1835,6 +1838,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2012](../2012/50-fisheries-south-east-area-commercial-fishing-amendment-regulations-2012.md#DLM4362193) (SR 2012/50)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Fisheries Regulations Revocation Order 2011 (SR 2011/96): [clause 3](../2011/96-fisheries-regulations-revocation-order-2011.md#DLM3643203)
 
