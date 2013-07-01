@@ -9,9 +9,9 @@ assent: "1939-09-08"
 
 # New Plymouth Borough Land Exchange and Empowering Act 1939
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1939/6-new-plymouth-borough-land-exchange-and-empowering-act-1939.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1939/6-new-plymouth-borough-land-exchange-and-empowering-act-1939.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1939/6-new-plymouth-borough-land-exchange-and-empowering-act-1939.md) · [Official version](https://www.legislation.govt.nz/act/local/1939/6/en/1980-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1939/6-new-plymouth-borough-land-exchange-and-empowering-act-1939.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1939/6-new-plymouth-borough-land-exchange-and-empowering-act-1939.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1939/6-new-plymouth-borough-land-exchange-and-empowering-act-1939.md) · [Official version](https://www.legislation.govt.nz/act/local/1939/6/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 1980
+**Version as at:** 1 July 2013
 
 **Assent:** 8 September 1939
 
@@ -129,7 +129,7 @@ The Council may from time to time set aside moneys out of the proceeds of any ca
   - (iv) the employment by the licensee of persons under any specified age:
 - (g) requiring the deposit with the Council of a prescribed sum of money by way of security for compliance by the licensee with the terms and conditions of the licence, and for the forfeiture of such deposit upon breach of such terms and conditions.
 
-(2) Any person to whom a licence has been refused or whose licence is revoked, or whose deposit is forfeited, may, within 14 days from the date of the giving of the decision with which he feels aggrieved, by complaint under the [Summary Proceedings Act 1957](../../public/1957/87-summary-proceedings-act-1957.md#DLM310742) (the provisions whereof shall, with the necessary modifications, apply), appeal to a District Court Judge for redress.
+(2) Any person to whom a licence has been refused or whose licence is revoked, or whose deposit is forfeited, may, within 14 days from the date of the giving of the decision with which he feels aggrieved, appeal to a District Court Judge for redress.
 
 (3) On the hearing of the proceedings the District Court Judge shall have power to confirm, reverse, or modify the decision appealed against, and such determination shall be final and conclusive.
 
@@ -137,8 +137,8 @@ The Council may from time to time set aside moneys out of the proceeds of any ca
 
 <details><summary>Amendment history</summary>
 
+- Section 9(2): amended, on 1 July 2013, by [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 9(2): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 9(2): amended, on 1 April 1958, pursuant to [section 214(1)](../../public/1957/87-summary-proceedings-act-1957.md#DLM314306) of the Summary Proceedings Act 1957 (1957 No 87).
 - Section 9(3): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 9(4): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 
@@ -154,12 +154,19 @@ A copy of every bylaw made by the Council under this Act shall, within 14 days f
 
 #### 11 Offences and penalties
 
-(1) Every person who commits a breach of any bylaw made under the authority of this Act or who, being the holder of a licence issued under the authority of any such bylaw, commits a breach of any condition contained in such licence, may be removed from any premises to which such bylaw relates by any member, officer, agent, or servant of the Council, or by any constable, and is liable on summary conviction to a fine of $40.
+(1) Every person who commits a breach of any bylaw made under the authority of this Act or who, being the holder of a licence issued under the authority of any such bylaw, commits a breach of any condition contained in such licence, may be removed from any premises to which such bylaw relates by any member, officer, agent, or servant of the Council, or by any constable, and is liable on conviction to a fine of $40.
 
-(2) Every person commits an offence and is liable on summary conviction to a fine of $40 who, in relation to any licence granted under bylaws made under this Act, or in relation to an application for or in respect of any such licence, does any of the following things, namely:
+(2) Every person commits an offence and is liable on conviction to a fine of $40 who, in relation to any licence granted under bylaws made under this Act, or in relation to an application for or in respect of any such licence, does any of the following things, namely:
 
 - (a) gives a false name or address of himself or any other person; or
 - (b) makes any false representation as to the identity of himself or any other person.
+
+<details><summary>Amendment history</summary>
+
+- Section 11(1): amended, on 1 July 2013, by [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 11(2): amended, on 1 July 2013, by [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM50916"></a>
 
@@ -197,7 +204,7 @@ Secondly, all those pieces of land containing together one rood twelve decimal f
 
 ### 1 General
 
-This is a reprint of the New Plymouth Borough Land Exchange and Empowering Act 1939. The reprint incorporates all the amendments to the Act as at 1 April 1980, as specified in the list of amendments at the end of these notes.
+This is a reprint of the New Plymouth Borough Land Exchange and Empowering Act 1939. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -238,10 +245,10 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
+
 District Courts Amendment Act 1979 (1979 No 125): [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md)
 
 Reserves Act 1977 (1977 No 66): [section 125(1)](../../public/1977/66-reserves-act-1977.md#DLM445092)
-
-Summary Proceedings Act 1957 (1957 No 87): [section 214(1)](../../public/1957/87-summary-proceedings-act-1957.md#DLM314306)
 
 National Parks Act 1952 (1952 No 54): section 64(2)
