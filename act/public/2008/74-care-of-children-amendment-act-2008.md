@@ -9,9 +9,9 @@ assent: "2008-09-16"
 
 # Care of Children Amendment Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/74-care-of-children-amendment-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/74-care-of-children-amendment-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/74-care-of-children-amendment-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/74/en/2009-05-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/74-care-of-children-amendment-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/74-care-of-children-amendment-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/74-care-of-children-amendment-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/74/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 May 2009
+**Version as at:** 1 July 2013
 
 **Assent:** 16 September 2008
 
@@ -63,7 +63,7 @@ OIC
 
 #### 4 Lawyer to act for child
 
-(1) [Section 7(1)](../2004/90-care-of-children-act-2004.md#DLM317243) is amended by inserting “, or direct the Registrar of the Court to appoint,” after “appoint”.
+(1) [Section 7(1)](../2004/90-care-of-children-act-2004.md#DLM317243) is amended by inserting “, or direct the Registrar of the court to appoint,” after “appoint”.
 
 (2) [Section 7(2)](../2004/90-care-of-children-act-2004.md#DLM317243) is amended by inserting “or a direction” after “appointment” in the second place where it appears.
 
@@ -118,7 +118,7 @@ The following sections and heading are inserted after [section 46B](../2004/90-c
 
 > #### 46C Certain children may seek review of parent's or guardian's decision or refusal to give consent
 >
-> (1) A child of or over the age of 16 years who is affected by a decision or by a refusal of consent by a parent or guardian in an important matter may (unless the child is under the guardianship of the Court) apply to a Family Court Judge who may, if he or she thinks it reasonable in all the circumstances to do so, review the decision or refusal and make any order in respect of it that he or she thinks fit.
+> (1) A child of or over the age of 16 years who is affected by a decision or by a refusal of consent by a parent or guardian in an important matter may (unless the child is under the guardianship of the court) apply to a Family Court Judge who may, if he or she thinks it reasonable in all the circumstances to do so, review the decision or refusal and make any order in respect of it that he or she thinks fit.
 >
 > (2) A consent given by a Family Court Judge under this section has the same effect as if it had been given by the parent or guardian.
 >
@@ -133,11 +133,11 @@ The following sections and heading are inserted after [section 46B](../2004/90-c
 > - (a) ensure that the spouse, civil union partner, or de facto partner for whom the lawyer is acting is aware of the facilities that exist for promoting reconciliation and conciliation; and
 > - (b) take such further steps as in the opinion of the lawyer may assist in promoting reconciliation or, if reconciliation is not possible, conciliation.
 >
-> (2) Every lawyer who is acting for a spouse, civil union partner, or de facto partner, and who applies to the Court to have set down for hearing any matter in issue between the spouses, civil union partners, or de facto partners under this Act, must certify on the application that he or she has carried out his or her responsibilities under subsection (1).
+> (2) Every lawyer who is acting for a spouse, civil union partner, or de facto partner, and who applies to the court to have set down for hearing any matter in issue between the spouses, civil union partners, or de facto partners under this Act, must certify on the application that he or she has carried out his or her responsibilities under subsection (1).
 >
-> #### 46E Duty of Courts as to reconciliation and conciliation
+> #### 46E Duty of courts as to reconciliation and conciliation
 >
-> In all proceedings under this Act between spouses, civil union partners, or de facto partners for a parenting order, the Court must—
+> In all proceedings under this Act between spouses, civil union partners, or de facto partners for a parenting order, the court must—
 >
 > - (a) consider the possibility of a reconciliation between the spouses, civil union partners, or de facto partners, or of conciliation between them on any matter in issue; and
 > - (b) take such further steps as in its opinion may assist in promoting reconciliation or, if reconciliation is not possible, conciliation.
@@ -148,7 +148,7 @@ The following sections and heading are inserted after [section 46B](../2004/90-c
 >
 > - (a) request a Registrar of a Family Court to arrange counselling in respect of their dispute; or
 > - (b) request a Registrar of a Family Court to arrange mediation in respect of their dispute; or
-> - (c) apply to a Court for its direction.
+> - (c) apply to a court for its direction.
 >
 > (2) Where a request has been made to a Registrar under subsection (1)(a), the Registrar must, on the completion of the prescribed form by the person making the request, arrange for the matter to be referred to a counsellor.
 >
@@ -161,7 +161,7 @@ The following sections and heading are inserted after [section 46B](../2004/90-c
 > - (a) under an order of the High Court, 2 or more persons are guardians of, or have the role of providing day-to-day care for, a child, and that order has not been removed into a Family Court under section 127:
 > - (b) the child is under the guardianship of the High Court.
 >
-> (6) On an application under subsection (1)(c), the Court may make any order relating to the matter it thinks proper.
+> (6) On an application under subsection (1)(c), the court may make any order relating to the matter it thinks proper.
 >
 > #### 46G Request for counselling by party to agreement or person proposing to enter agreement
 >
@@ -183,40 +183,40 @@ The following sections and heading are inserted after [section 46B](../2004/90-c
 >
 > (1) This section applies on the filing of—
 >
-> - (a) an application under section 46F(1)(c) for a direction of the Court on a guardianship matter:
+> - (a) an application under section 46F(1)(c) for a direction of the court on a guardianship matter:
 > - (b) an application under section 48 for a parenting order.
 >
 > (2) A Family Court Judge may, if he or she thinks it expedient to do so, direct the Registrar to arrange for the matter to be referred to a counsellor.
 >
 > (3) On receipt of a direction under subsection (2), the Registrar must arrange for the matter to be referred accordingly.
 >
-> (4) If, not less than 28 days after the date on which the Registrar has arranged for the matter to be referred to a counsellor under subsection (3), either party requests that the application proceed, the proceedings must be continued unless the Court otherwise directs.
+> (4) If, not less than 28 days after the date on which the Registrar has arranged for the matter to be referred to a counsellor under subsection (3), either party requests that the application proceed, the proceedings must be continued unless the court otherwise directs.
 >
-> (5) Nothing in subsection (4) prevents the continuation of the proceedings before the expiry of 28 days if the Court, upon application to it, so directs.
+> (5) Nothing in subsection (4) prevents the continuation of the proceedings before the expiry of 28 days if the court, upon application to it, so directs.
 >
 > #### 46J Mediation where proceedings commenced
 >
 > (1) This section applies on the filing of—
 >
-> - (a) an application under section 46F(1)(c) for a direction of the Court on a guardianship matter:
+> - (a) an application under section 46F(1)(c) for a direction of the court on a guardianship matter:
 > - (b) an application under section 48 for a parenting order.
 >
 > (2) A Family Court Judge may, if he or she thinks it expedient to do so, direct the Registrar to arrange for the matter to be referred to a mediator.
 >
 > (3) On receipt of a direction under subsection (2), the Registrar must arrange for the matter to be referred accordingly.
 >
-> (4) If, not less than 42 days after the date on which the Registrar has arranged for the matter to be referred to a mediator under subsection (3), either party requests that the application proceed, the proceedings must be continued unless the Court otherwise directs.
+> (4) If, not less than 42 days after the date on which the Registrar has arranged for the matter to be referred to a mediator under subsection (3), either party requests that the application proceed, the proceedings must be continued unless the court otherwise directs.
 >
-> (5) Nothing in subsection (4) prevents the continuation of the proceedings before the expiry of 42 days if the Court, upon application to it, so directs.
+> (5) Nothing in subsection (4) prevents the continuation of the proceedings before the expiry of 42 days if the court, upon application to it, so directs.
 >
 > #### 46K Mediation conference
 >
 > (1) This section applies where—
 >
-> - (a) an application is made under section 46F(1)(c) for a direction of the Court on a guardianship matter:
+> - (a) an application is made under section 46F(1)(c) for a direction of the court on a guardianship matter:
 > - (b) an application is made under section 48 for a parenting order.
 >
-> (2) Any party to the proceedings, or a Family Court Judge, may request the Registrar of the Court to arrange for a mediation conference to be convened.
+> (2) Any party to the proceedings, or a Family Court Judge, may request the Registrar of the court to arrange for a mediation conference to be convened.
 >
 > (3) On receiving a request under subsection (2), the Registrar must—
 >
@@ -276,12 +276,12 @@ The following sections and heading are inserted after [section 46B](../2004/90-c
 >
 > #### 46P Counselling for child on making of parenting order or order relating to guardianship matter
 >
-> (1) The Court may direct a child to attend counselling if the circumstances in subsection (2) exist.
+> (1) The court may direct a child to attend counselling if the circumstances in subsection (2) exist.
 >
 > (2) The circumstances are that—
 >
-> - (a) the Court is making an order under section 46F(6) or 48(1); and
-> - (b) the Court considers that the child is in exceptional need of assistance in accepting the terms of the order or in adjusting to any changes resulting from the terms of the order.
+> - (a) the court is making an order under section 46F(6) or 48(1); and
+> - (b) the court considers that the child is in exceptional need of assistance in accepting the terms of the order or in adjusting to any changes resulting from the terms of the order.
 >
 > (3) Where a direction is made under this section, the Registrar must arrange for the matter to be referred to a counsellor.
 >
@@ -345,11 +345,11 @@ The following sections and heading are inserted after [section 46B](../2004/90-c
 >
 > (4) The Registrar must give a copy of the counsellor's report to each party or to each party's lawyer.
 >
-> (5) A recommendation made by a counsellor under subsection (3)(c) is not binding on the parties or on the Court.
+> (5) A recommendation made by a counsellor under subsection (3)(c) is not binding on the parties or on the court.
 >
 > #### 46V Number of sessions of counselling
 >
-> The number of sessions of counselling to be carried out in respect of a referral under section 46F(2), 46G(3), 46I(3), 46P(3), 46Q(2), or 46ZA(4) must be determined in accordance with such regulations as may be made under this Act, or if no regulations apply, by the Registrar of the Court.
+> The number of sessions of counselling to be carried out in respect of a referral under section 46F(2), 46G(3), 46I(3), 46P(3), 46Q(2), or 46ZA(4) must be determined in accordance with such regulations as may be made under this Act, or if no regulations apply, by the Registrar of the court.
 >
 > #### 46W Counselling fees and expenses
 >
@@ -399,7 +399,7 @@ The following sections and heading are inserted after [section 46B](../2004/90-c
 >
 > (4) The Registrar must give a copy of the mediator's report to each party or to each party's lawyer.
 >
-> (5) A recommendation made by a mediator under subsection (3)(c) is not binding on the parties or on the Court.
+> (5) A recommendation made by a mediator under subsection (3)(c) is not binding on the parties or on the court.
 >
 > #### 46Z Mediation must be held in private
 >
@@ -427,7 +427,7 @@ The following sections and heading are inserted after [section 46B](../2004/90-c
 >
 > #### 46ZC Duration of mediation
 >
-> The duration of mediation to be carried out under section 46F(3), 46H(3), 46J(3), or 46R(2) must be determined in accordance with such regulations as may be made under this Act or, if no regulations apply, by the Registrar of the Court.
+> The duration of mediation to be carried out under section 46F(3), 46H(3), 46J(3), or 46R(2) must be determined in accordance with such regulations as may be made under this Act or, if no regulations apply, by the Registrar of the court.
 >
 > #### 46ZD Mediation fees and expenses
 >
@@ -445,9 +445,9 @@ The following sections and heading are inserted after [section 46B](../2004/90-c
 > - (c) a request under section 46K(3)(b) to attend a mediation conference; or
 > - (d) a request under section 68(4)(b) to attend the hearing of an application under section 68.
 >
-> (2) On an application for the purpose or on its own initiative, the Court may issue a summons requiring the person to attend before the counsellor or the mediator, or to attend a mediation conference, at a time and place to be specified in the summons.
+> (2) On an application for the purpose or on its own initiative, the court may issue a summons requiring the person to attend before the counsellor or the mediator, or to attend a mediation conference, at a time and place to be specified in the summons.
 >
-> (3) Section 20(1) to (3) and (5) of the Summary Proceedings Act 1957 apply to a summons under this section as if it were a witness summons issued under that section.
+> (3) Section 159 of the Criminal Procedure Act 2011 apply to a summons under this section as if it were a witness summons issued under that section.
 >
 > #### 46ZF Privilege
 >
@@ -463,7 +463,13 @@ The following sections and heading are inserted after [section 46B](../2004/90-c
 > - (c) a record of the matters in issue at the conference made by a Chairperson under section 46L(4); or
 > - (d) a consent order made under section 46N(1), or to any proceedings for the review of such an order.
 >
-> (3) Except to the extent that it is necessary for a counsellor or mediator to do so in the proper discharge of his or her functions, every counsellor and every mediator commits an offence and is liable on summary conviction to a fine not exceeding $500 who discloses to any other person any information, statement, or admission received by or made to him or her in the exercise of his or her functions under this Part.
+> (3) Except to the extent that it is necessary for a counsellor or mediator to do so in the proper discharge of his or her functions, every counsellor and every mediator commits an offence and is liable on conviction to a fine not exceeding $500 who discloses to any other person any information, statement, or admission received by or made to him or her in the exercise of his or her functions under this Part.
+
+<details><summary>Amendment history</summary>
+
+- Section 8: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1301649"></a>
 
@@ -476,8 +482,8 @@ The following sections and heading are inserted after [section 46B](../2004/90-c
 > - (a) approved—
 >   - (i) by the chief executive as a Community Service under section 403 of the Children, Young Persons, and Their Families Act 1989; or
 >   - (ii) by the Secretary; or
->   - (iii) by an officer of the Court appointed under section 8(2) of the Family Courts Act 1980; and
-> - (b) nominated by the Court or Registrar for the particular case.
+>   - (iii) by an officer of the court appointed under section 8(2) of the Family Courts Act 1980; and
+> - (b) nominated by the court or Registrar for the particular case.
 
 <a id="DLM1301653"></a>
 
@@ -511,9 +517,9 @@ The following sections and heading are inserted after [section 46B](../2004/90-c
 
 <a id="DLM1301657"></a>
 
-#### 14 Counsel to assist Court
+#### 14 Counsel to assist court
 
-[Section 130(1)](../2004/90-care-of-children-act-2004.md#DLM317960) is amended by inserting “, or direct the Registrar of the Court to appoint,” after “appoint”.
+[Section 130(1)](../2004/90-care-of-children-act-2004.md#DLM317960) is amended by inserting “, or direct the Registrar of the court to appoint,” after “appoint”.
 
 <a id="DLM1301658"></a>
 
@@ -521,12 +527,12 @@ The following sections and heading are inserted after [section 46B](../2004/90-c
 
 (1) [Section 133](../2004/90-care-of-children-act-2004.md#DLM317963) is amended by repealing subsection (2) and substituting the following subsection:
 
-> (2) If satisfied that it is necessary for the proper disposition of an application, the Court may—
+> (2) If satisfied that it is necessary for the proper disposition of an application, the court may—
 >
-> - (a) request a person whom the Court considers qualified for the purpose to prepare a written cultural, medical, psychiatric, or psychological report on the child who is the subject of the application; or
-> - (b) direct the Registrar of the Court to request a person whom the Registrar considers qualified for the purpose to prepare a written cultural, medical, psychiatric, or psychological report on the child who is the subject of the application.
+> - (a) request a person whom the court considers qualified for the purpose to prepare a written cultural, medical, psychiatric, or psychological report on the child who is the subject of the application; or
+> - (b) direct the Registrar of the court to request a person whom the Registrar considers qualified for the purpose to prepare a written cultural, medical, psychiatric, or psychological report on the child who is the subject of the application.
 
-(2) [Section 133(4)](../2004/90-care-of-children-act-2004.md#DLM317963) is amended by omitting “the report” and substituting “a report or to direct the Registrar of the Court to request a report”.
+(2) [Section 133(4)](../2004/90-care-of-children-act-2004.md#DLM317963) is amended by omitting “the report” and substituting “a report or to direct the Registrar of the court to request a report”.
 
 <a id="DLM1301659"></a>
 
@@ -549,7 +555,7 @@ The following sections and heading are inserted after [section 46B](../2004/90-c
 > Sections 11B to 11D of the Family Courts Act 1980 apply to the publication of a report of any proceedings under this Act (other than criminal proceedings)—
 >
 > - (a) in a Family Court:
-> - (b) in any other court, in which case references in those sections to the Family Court or Court must be read as references to that other court.
+> - (b) in any other court, in which case references in those sections to the Family Court or court must be read as references to that other court.
 
 <a id="DLM1301662"></a>
 
@@ -591,9 +597,9 @@ The following sections and heading are inserted after [section 46B](../2004/90-c
 
 ### 1 General
 
-This is a reprint of the Care of Children Amendment Act 2008. The reprint incorporates all the amendments to the Act as at 18 May 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Care of Children Amendment Act 2008. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -603,7 +609,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -631,5 +637,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Care of Children Amendment Act 2008 Commencement Order 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/77-care-of-children-amendment-act-2008-commencement-order-2009.md) (SR 2009/77)
