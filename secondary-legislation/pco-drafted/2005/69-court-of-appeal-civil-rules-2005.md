@@ -10,9 +10,9 @@ gazetted: "2005-03-24"
 
 # Court of Appeal (Civil) Rules 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/69/en/2013-02-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/69/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 February 2013
+**Version as at:** 1 July 2013
 
 Silvia Cartwright, Governor-General
 
@@ -942,7 +942,7 @@ SR 2004/199 [r 34](../2004/199-supreme-court-rules-2004.md#DLM270872)
 (2) The case on appeal must be filed on the earlier of—
 
 - (a) a date not later than 30 working days before the date allocated for the hearing of the appeal; or
-- (b) a date that is within 6 months after the appeal is brought.
+- (b) a date that is within 3 months after the appeal is brought.
 
 (3) The pages contained in a case on appeal must be A4 in size and every page must be numbered consecutively from volume to volume.
 
@@ -967,9 +967,13 @@ SR 2004/199 [r 34](../2004/199-supreme-court-rules-2004.md#DLM270872)
 - (e) any separate reasons for the decisions described in paragraph (d):
 - (f) all relevant orders made in the proceeding.
 
+(6) If the period commencing on 25 December in one year and ending on 15 January in the next year includes any days in the 3-month period calculated in accordance with subclause (2)(b), that 3-month period is extended by the number of those days.
+
 <details><summary>Amendment history</summary>
 
 - Rule 40: substituted, on 1 April 2008, by [rule 7](../2008/17-court-of-appeal-civil-amendment-rules-2008.md#DLM1157210) of the Court of Appeal (Civil) Amendment Rules 2008 (SR 2008/17).
+- Rule 40(2)(b): amended, on 1 July 2013, by [rule 4(1)](../2013/209-court-of-appeal-civil-amendment-rules-2013.md#DLM5191914) of the Court of Appeal (Civil) Amendment Rules 2013 (SR 2013/209).
+- Rule 40(6): inserted, on 1 July 2013, by [rule 4(2)](../2013/209-court-of-appeal-civil-amendment-rules-2013.md#DLM5191914) of the Court of Appeal (Civil) Amendment Rules 2013 (SR 2013/209).
 
 </details>
 
@@ -1657,7 +1661,9 @@ The Court of Appeal (Civil) Rules 1997 are revoked.
 
 I, \[*full name*\], the applicant, give notice that I am applying for \[*special*\] leave to appeal to the Court against \[*state particulars of the decision against which you wish to appeal, including the date on which, and the court where, it was given*\].
 
-I am seeking to appeal against \[*state whether you wish to appeal against all or part of the decision; if just part, identify that part*\].I am making my application for \[*special*\] leave under section \[*number*\] of the \[*name*\] Act \[*year*\].
+I am seeking to appeal against \[*state whether you wish to appeal against all or part of the decision; if just part, identify that part*\].
+
+I am making my application for \[*special*\] leave under section \[*number*\] of the \[*name*\] Act \[*year*\].
 
 \*I applied for leave to appeal to the Court of Appeal in the \[*name*\] Court, but that application was declined on \[*date*\].
 
@@ -1808,29 +1814,23 @@ At Wellington this 26th day of May 2008
 
 Present:<br>His Excellency the Governor-General in Council
 
-Pursuant to [section 51C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Right Honourable the Chief Justice and at least 2 other members of the Rules Committee (of whom at least 1 was a Judge of the High Court), makes the following rules.
+Pursuant to section 51C of the Judicature Act 1908, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Right Honourable the Chief Justice and at least 2 other members of the Rules Committee (of whom at least 1 was a Judge of the High Court), makes the following rules.
 
-### **Rules**
-
-<a id="DLM1411332"></a>
+**Rules**
 
 #### 1 Title
 
-These rules are the Court of Appeal (Civil) Amendment Rules (No 2) 2008.
-
-<a id="DLM1411333"></a>
+These rules are the [Court of Appeal (Civil) Amendment Rules (No 2) 2008](../2008/141-court-of-appeal-civil-amendment-rules-no-2-2008.md#DLM1341100).
 
 #### 2 Commencement
 
 These rules come into force on 1 July 2008.
 
-<a id="DLM1411334"></a>
-
 #### 9 Transitional provision
 
-(1) [Rules 53 to 53J](#DLM320348) of the principal rules as substituted by [rule 8](../2008/141-court-of-appeal-civil-amendment-rules-no-2-2008.md#DLM1341112) of these rules apply to any costs determination made after the commencement of these rules, regardless of whether the step in respect of which costs are determined occurred before that commencement.
+(1) Rules 53 to 53J of the principal rules as substituted by rule 8 of these rules apply to any costs determination made after the commencement of these rules, regardless of whether the step in respect of which costs are determined occurred before that commencement.
 
-(2) Despite subclause (1), if after the commencement of these rules the Court makes an order as to costs in respect of an appeal wholly heard before that commencement, the order must be made as if [rule 8](../2008/141-court-of-appeal-civil-amendment-rules-no-2-2008.md#DLM1341112) had not been made.
+(2) Despite subclause (1), if after the commencement of these rules the Court makes an order as to costs in respect of an appeal wholly heard before that commencement, the order must be made as if rule 8 had not been made.
 
 Martin Bell,<br>for Clerk of the Executive Council.
 
@@ -1840,7 +1840,7 @@ Date of notification in *Gazette*: 29 May 2008.
 
 ### 1 General
 
-This is a reprint of the Court of Appeal (Civil) Rules 2005. The reprint incorporates all the amendments to the rules as at 4 February 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Court of Appeal (Civil) Rules 2005. The reprint incorporates all the amendments to the rules as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1852,7 +1852,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1880,6 +1880,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Court of Appeal (Civil) Amendment Rules 2013](../2013/209-court-of-appeal-civil-amendment-rules-2013.md#DLM5191907) (SR 2013/209)
 
 [Court of Appeal (Civil) Amendment Rules 2012](../2012/404-court-of-appeal-civil-amendment-rules-2012.md#DLM4894407) (SR 2012/404)
 
