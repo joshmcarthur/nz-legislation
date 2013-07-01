@@ -9,9 +9,9 @@ assent: "1977-12-21"
 
 # Queen Elizabeth the Second National Trust Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/102-queen-elizabeth-the-second-national-trust-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/102-queen-elizabeth-the-second-national-trust-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/102-queen-elizabeth-the-second-national-trust-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/102/en/2005-01-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/102-queen-elizabeth-the-second-national-trust-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/102-queen-elizabeth-the-second-national-trust-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/102-queen-elizabeth-the-second-national-trust-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/102/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 January 2005
+**Version as at:** 1 July 2013
 
 **Assent:** 21 December 1977
 
@@ -774,10 +774,11 @@ without the consent of the owner of that land, commits an offence against this A
 
 (4) Any person convicted of an offence under this section may, if the court thinks fit, be ordered to pay, in addition to any penalty for which he is liable for the offence, a sum not exceeding the full market value of any property or thing removed from the land, or the cost of the damage done to the property or thing damaged, as assessed by the court. The full market value shall be deemed to be the amount which the Trust or the owner of the property, or thing, as the case requires, would have received by way of purchase price for the property or thing removed if the same had been offered for sale by the Trust or the owner on reasonable conditions in the condition in which it was before its severance and removal from the land.
 
-(5) Any person who commits an offence against this Act for which no other penalty is provided is liable on summary conviction to a fine not exceeding $3,000.
+(5) Any person who commits an offence against this Act for which no other penalty is provided is liable on conviction to a fine not exceeding $3,000.
 
 <details><summary>Amendment history</summary>
 
+- Section 34(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 34(5): amended, on 12 June 1991, by [section 15](../1991/37-queen-elizabeth-the-second-national-trust-amendment-act-1991.md#DLM229595) of the Queen Elizabeth the Second National Trust Amendment Act 1991 (1991 No 37).
 
 </details>
@@ -786,7 +787,7 @@ without the consent of the owner of that land, commits an offence against this A
 
 ### 1 General
 
-This is a reprint of the Queen Elizabeth the Second National Trust Act 1977. The reprint incorporates all the amendments to the Act as at 25 January 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Queen Elizabeth the Second National Trust Act 1977. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -826,6 +827,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Public Finance Amendment Act 2004 (2004 No 113): [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867)
 
