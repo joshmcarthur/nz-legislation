@@ -9,9 +9,9 @@ assent: "1989-09-29"
 
 # Education Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2013-06-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 June 2013
+**Version as at:** 1 July 2013
 
 **Assent:** 29 September 1989
 
@@ -574,7 +574,7 @@ unless there have been paid to the board the fees (if any) prescribed by the boa
 
 (2) Notwithstanding anything in this Act that relates to enrolment schemes, or in the enrolment scheme of any school, but subject to the rest of [Part 2](#DLM177480) (which relates to the suspension, expulsion, and exclusion of students), where there has been an agreement or direction under subsection (1), the person concerned shall be allowed to enrol at the State school, special school, special class, or special clinic, concerned or (as the case requires) to have education or help from the special service concerned.
 
-(3) Subject to [section 10(4)](#DLM177475), where a direction has been given under subsection (1) in respect of a person, a parent who, more than 1 month after it was given, fails or refuses to comply with it commits an offence, and is liable on summary conviction to the penalty prescribed for failing to comply with [section 20(1)](#DLM178225) (which relates to enrolling children at school).
+(3) Subject to [section 10(4)](#DLM177475), where a direction has been given under subsection (1) in respect of a person, a parent who, more than 1 month after it was given, fails or refuses to comply with it commits an offence, and is liable on conviction to the penalty prescribed for failing to comply with [section 20(1)](#DLM178225) (which relates to enrolling children at school).
 
 (4) No person shall be or continue to be enrolled at a special school, special class, or special clinic, or have or continue to have education or help from a special service, except pursuant to an agreement or direction under subsection (1).
 
@@ -601,6 +601,7 @@ pursuant to an agreement or direction under subsection (1).
 <details><summary>Amendment history</summary>
 
 - Section 9(2): amended, on 8 July 2000, by [section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
+- Section 9(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 9 compare note: repealed, on 20 May 2010, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 
 </details>
@@ -1768,7 +1769,7 @@ For so long as a certificate under [section 21](#DLM178227) or [section 22](#DLM
 
 #### 24 Penalty for failure to enrol
 
-(1) Where the parent of a person required by this Act to be enrolled at a registered school fails or refuses to ensure that the person is enrolled at a registered school, the parent commits an offence, and is liable on summary conviction to a fine not exceeding $3,000.
+(1) Where the parent of a person required by this Act to be enrolled at a registered school fails or refuses to ensure that the person is enrolled at a registered school, the parent commits an offence, and is liable on conviction to a fine not exceeding $3,000.
 
 (2) The payment of a fine in respect of a conviction for an offence against subsection (1) is not a bar to proceedings for a further such offence.
 
@@ -1776,6 +1777,7 @@ For so long as a certificate under [section 21](#DLM178227) or [section 22](#DLM
 
 <details><summary>Amendment history</summary>
 
+- Section 24(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 24(1): amended, on 17 December 2008, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/108-education-national-standards-amendment-act-2008.md) of the Education (National Standards) Amendment Act 2008 (2008 No 108).
 
 </details>
@@ -1965,13 +1967,14 @@ may call on the parent to have the student enrolled at a correspondence school s
 - (a) for the period of exemption, in the case of a student exempted under [section 26(1)(b)](#DLM178251); and
 - (b) until the student turns 16, or for a shorter period specified in the notice, in every other case.
 
-(3) A parent who fails to comply with a notice under subsection (1) to have a student enrolled at a correspondence school commits an offence, and is liable on summary conviction to a fine not exceeding the maximum fine provided for in [section 24(1)](#DLM178239) (which relates to the failure to enrol at a registered school).
+(3) A parent who fails to comply with a notice under subsection (1) to have a student enrolled at a correspondence school commits an offence, and is liable on conviction to a fine not exceeding the maximum fine provided for in [section 24(1)](#DLM178239) (which relates to the failure to enrol at a registered school).
 
 1969 No 135 s 119
 
 <details><summary>Amendment history</summary>
 
 - Section 28(2)(b): amended, on 1 January 1993, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 28(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1984,7 +1987,7 @@ may call on the parent to have the student enrolled at a correspondence school s
 - (a) while enrolled at a registered school, does not attend as provided in [section 25](#DLM178240); or
 - (b) while enrolled at a correspondence school, does not do the work of the course in which the student is enrolled,—
 
-commits an offence, and is liable on summary conviction to a fine not exceeding an amount calculated at the rate of $30 for every school day for which the offence has occurred.
+commits an offence, and is liable on conviction to a fine not exceeding an amount calculated at the rate of $30 for every school day for which the offence has occurred.
 
 (2) Notwithstanding subsection (1), a fine imposed for an offence against that subsection shall not exceed $300 for a first offence against the subsection (or [section 120(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Act 1964), or $3,000 for a second or subsequent offence.
 
@@ -1994,6 +1997,7 @@ commits an offence, and is liable on summary conviction to a fine not exceeding 
 
 <details><summary>Amendment history</summary>
 
+- Section 29(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 29(1): amended, on 20 May 2010, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 - Section 29(1): amended, on 17 December 2008, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/108-education-national-standards-amendment-act-2008.md) of the Education (National Standards) Amendment Act 2008 (2008 No 108).
 - Section 29(2): amended, on 17 December 2008, by [section 5(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/108-education-national-standards-amendment-act-2008.md) of the Education (National Standards) Amendment Act 2008 (2008 No 108).
@@ -2023,7 +2027,7 @@ unless there has been produced to the employer a certificate of exemption, or ot
 - (a) being a parent of any other person, permits the other person to be employed contrary to subsection (1); or
 - (b) employs any other person in contravention of the subsection,—
 
-commits an offence, and is liable on summary conviction to a fine not exceeding $1,000.
+commits an offence, and is liable on conviction to a fine not exceeding $1,000.
 
 1964 No 135 [ss 121](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md), [122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md)
 
@@ -2032,6 +2036,7 @@ commits an offence, and is liable on summary conviction to a fine not exceeding 
 - Section 30(1): amended, on 1 January 1993, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 30(1)(ab): inserted, on 21 December 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 30(1)(d)(ia): inserted, on 21 December 2010, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 30(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2056,9 +2061,9 @@ commits an offence, and is liable on summary conviction to a fine not exceeding 
 - (a) may take the person to the person's home, or to the school at which the officer thinks the person is enrolled.
 - (b) *\[Repealed\]*
 
-(6) A person who, after an attendance officer has produced evidence of appointment, obstructs or interferes with the officer in the exercise of powers under this section, commits an offence, and is liable on summary conviction to a fine not exceeding $1,000.
+(6) A person who, after an attendance officer has produced evidence of appointment, obstructs or interferes with the officer in the exercise of powers under this section, commits an offence, and is liable on conviction to a fine not exceeding $1,000.
 
-(7) Any attendance officer, a sponsor, a principal, the Secretary, or any person appointed by a board, a sponsor, or the Secretary for the purpose may lay informations, conduct prosecutions, and take any other proceedings, under this Part.
+(7) Any attendance officer, a sponsor, a principal, the Secretary, or any person appointed by a board, a sponsor, or the Secretary for the purpose may file charging documents, conduct prosecutions, and take any other proceedings, under this Part.
 
 (8) A certificate sealed by a board showing that a person named in it is appointed for any purpose under this section is sufficient evidence of the matters specified in the certificate; and the authenticity of, and validity of the affixing of, a board's seal shall not in any proceedings under this Part be inquired into or disputed.
 
@@ -2079,6 +2084,8 @@ commits an offence, and is liable on summary conviction to a fine not exceeding 
 - Section 31(4): amended, on 1 January 1993, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 31(5): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 31(5)(b): repealed, on 1 January 1992, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 31(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 31(7): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 31(7): amended, on 13 June 2013, by [section 10(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Section 31(7): amended, on 13 June 2013, by [section 10(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Section 31(7): amended, on 17 December 2008, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/108-education-national-standards-amendment-act-2008.md) of the Education (National Standards) Amendment Act 2008 (2008 No 108).
@@ -2830,11 +2837,12 @@ As soon as practicable after the end of each financial year during which a schoo
 
 (3) The managers of a private school that is registered under [section 35A](#DLM178265) commit an offence if the school ceases to operate before the managers tell the Secretary that it will cease to operate.
 
-(4) A person who commits an offence under this section is liable on summary conviction to a fine not exceeding $200 for every day or part of a day on which the offence took place.
+(4) A person who commits an offence under this section is liable on conviction to a fine not exceeding $200 for every day or part of a day on which the offence took place.
 
 <details><summary>Amendment history</summary>
 
 - Section 35R: inserted, on 21 December 2010, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 35R(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -7558,7 +7566,7 @@ The management of any registered early childhood centre that is not an early chi
 
 #### 137 Offences
 
-(1) Every person commits an offence, and is liable on summary conviction to a fine not exceeding $2,000, who—
+(1) Every person commits an offence, and is liable on conviction to a fine not exceeding $2,000, who—
 
 - (a) makes to the Teachers Council any statement as to any person's qualifications or experience that would amount to perjury if made on oath in judicial proceedings; or
 - (b) not being a registered teacher uses, or permits to be used, in connection with the person's name or business, the words “registered teacher”, or any words or initials intended or likely to make any other person believe that the person is a registered teacher; or
@@ -7584,10 +7592,11 @@ The management of any registered early childhood centre that is not an early chi
 
   is not less than 20 half-days, or any greater number of half-days the Teachers Council has allowed that person (each being a half-day on which an early childhood education and care service or school at which the person was then employed was open for instruction).
 
-(2) Every person commits an offence, and is liable on summary conviction to a fine not exceeding $5,000, who appoints any person to a position, or continues to employ any person in a position, knowing that the appointment or employment is contrary to [section 120A](#DLM181143) or [section 120B](#DLM181148).
+(2) Every person commits an offence, and is liable on conviction to a fine not exceeding $5,000, who appoints any person to a position, or continues to employ any person in a position, knowing that the appointment or employment is contrary to [section 120A](#DLM181143) or [section 120B](#DLM181148).
 
 <details><summary>Amendment history</summary>
 
+- Section 137(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 137(1): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 137(1)(a): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 137(1)(d): substituted, on 1 January 1997, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
@@ -7614,6 +7623,7 @@ The management of any registered early childhood centre that is not an early chi
 - Section 137(1)(i)(ii): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 137(1)(i)(iii): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 137(2): added, on 1 February 2002, by [section 34(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 137(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 137 compare note: repealed, on 20 May 2010, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 
 </details>
@@ -8115,13 +8125,14 @@ The Council must from time to time appoint a chief executive, on terms and condi
 
 #### 139AO Offence to fail to report
 
-(1) An employer or former employer commits an offence and is liable on summary conviction to a fine not exceeding $5,000 if it fails without reasonable justification to report to the Teachers Council as required under any of [sections 139AK](#DLM181760), [139AL](#DLM181762), [139AM](#DLM181764), or [139N](#DLM181766).
+(1) An employer or former employer commits an offence and is liable on conviction to a fine not exceeding $5,000 if it fails without reasonable justification to report to the Teachers Council as required under any of [sections 139AK](#DLM181760), [139AL](#DLM181762), [139AM](#DLM181764), or [139N](#DLM181766).
 
 (2) It is a defence to a charge under subsection (1) against the former employer of a teacher if the former employer proves that it believed on reasonable grounds that, by virtue of [section 139AL(3)](#DLM181762), it was not required to report to the Teachers Council.
 
 <details><summary>Amendment history</summary>
 
 - Section 139AO: inserted, on 1 September 2004, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 139AO(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -8417,11 +8428,12 @@ The Council must from time to time appoint a chief executive, on terms and condi
 
 (2) A requirement under subsection (1) must be in writing signed by the chairperson of the Disciplinary Tribunal.
 
-(3) A person required to attend a hearing is entitled to be paid, by the party calling the person (or, if called on the volition of the Disciplinary Tribunal itself, by the Teachers Council), witnesses' fees, allowances, and travelling expenses, according to the scales for the time being prescribed by regulations made under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), and those regulations apply accordingly.
+(3) A person required to attend a hearing is entitled to be paid, by the party calling the person (or, if called on the volition of the Disciplinary Tribunal itself, by the Teachers Council), witnesses' fees, allowances, and travelling expenses, according to the scales for the time being prescribed by regulations made under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902), and those regulations apply accordingly.
 
 <details><summary>Amendment history</summary>
 
 - Section 139AY: inserted, on 1 September 2004, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 139AY(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -8429,13 +8441,13 @@ The Council must from time to time appoint a chief executive, on terms and condi
 
 #### 139AZ Offences
 
-(1) A person commits an offence, and is liable on summary conviction to a fine not exceeding $500 who, without lawful justification, fails or refuses—
+(1) A person commits an offence, and is liable on conviction to a fine not exceeding $500 who, without lawful justification, fails or refuses—
 
 - (a) to attend and give evidence when required by the Disciplinary Tribunal; or
 - (b) to answer truly and fully any question put to him or her by a member of the Disciplinary Tribunal; or
 - (c) to produce any document, record, or other information as required by the Disciplinary Tribunal.
 
-(2) A person commits an offence, and is liable on summary conviction to a fine not exceeding $1,000, if, without lawful excuse, he or she breaches an order made by the Disciplinary Tribunal under rules made under [section 139AJ](#DLM181751) that—
+(2) A person commits an offence, and is liable on conviction to a fine not exceeding $1,000, if, without lawful excuse, he or she breaches an order made by the Disciplinary Tribunal under rules made under [section 139AJ](#DLM181751) that—
 
 - (a) provide for a hearing to be held in private; or
 - (b) provide for evidence at a hearing to be given in private; or
@@ -8445,7 +8457,9 @@ The Council must from time to time appoint a chief executive, on terms and condi
 
 - Section 139AZ: inserted, on 1 September 2004, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 139AZ heading: amended, on 17 May 2006, by [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 139AZ(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 139AZ(2): added, on 17 May 2006, by [section 33(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 139AZ(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -8674,7 +8688,7 @@ shall use force, by way of correction or punishment, towards the student or chil
 
 #### 139C Offence of insulting, abusing, or intimidating staff
 
-(1) Every person commits an offence, and is liable on summary conviction to a fine not exceeding $1,000, who intentionally insults, abuses, or intimidates a teacher or member of staff of a school—
+(1) Every person commits an offence, and is liable on conviction to a fine not exceeding $1,000, who intentionally insults, abuses, or intimidates a teacher or member of staff of a school—
 
 - (a) within the presence or hearing of any student of the school; and
 - (b) while on school premises, or in any other place where students of the school are assembled for school purposes.
@@ -8686,6 +8700,7 @@ shall use force, by way of correction or punishment, towards the student or chil
 <details><summary>Amendment history</summary>
 
 - Section 139C: inserted, on 17 May 2006, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 139C(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -8867,7 +8882,7 @@ The purpose of [sections 144C to 144E](#DLM182056) is to help ensure the safety 
 
 - (a) adopting minimum standards that apply to hostel premises and facilities, whether the regulations set out the standards themselves or adopt standards contained in other documents:
 - (b) adopting codes of practice relating to the management of hostels, whether the regulations set out the codes themselves or adopt codes contained in other documents:
-- (c) prescribing offences for failing to comply with minimum standards or codes of practice adopted by regulations, and providing for a penalty on summary conviction for any such offence to be a fine not exceeding $10,000:
+- (c) prescribing offences for failing to comply with minimum standards or codes of practice adopted by regulations, and providing for a penalty on conviction for any such offence to be a fine not exceeding $10,000:
 - (d) providing for exemptions from the application of minimum standards or codes of practice:
 - (e) prescribing a system of licensing for hostels, which may include provisions—
   - (i) providing for different sorts of licences:
@@ -8876,7 +8891,7 @@ The purpose of [sections 144C to 144E](#DLM182056) is to help ensure the safety 
   - (iv) setting out the conditions or type of conditions that may attach to a licence:
   - (v) prohibiting students from boarding at an unlicensed hostel:
   - (vi) prohibiting the payment of a boarding bursary, or any government subsidy relating to the cost of boarding at a hostel, in respect of a student boarding at an unlicensed hostel:
-  - (vii) prescribing offences for failure to comply with all or any licence conditions, and providing for a penalty on summary conviction for any such offence to be a fine not exceeding $10,000:
+  - (vii) prescribing offences for failure to comply with all or any licence conditions, and providing for a penalty on conviction for any such offence to be a fine not exceeding $10,000:
   - (viii) providing for the suspension or cancellation of any licence:
   - (ix) establishing a licensing body:
   - (x) prescribing fees payable on application for, or renewal of, a licence, and for the return or refund of any fees in specified circumstances:
@@ -8888,6 +8903,8 @@ The purpose of [sections 144C to 144E](#DLM182056) is to help ensure the safety 
 <details><summary>Amendment history</summary>
 
 - Section 144C: inserted, on 25 October 2001, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 144C(1)(c): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 144C(1)(e)(vii): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -8905,7 +8922,7 @@ The purpose of [sections 144C to 144E](#DLM182056) is to help ensure the safety 
 
 (3) The person in charge (or apparent charge) of the hostel must, if an authorised person requests it, co-operate in allowing the authorised person access to the premises, facilities, and information relating to the management of the hostel, including assisting the authorised person to copy (in usable form) any information required for the inspection.
 
-(4) The person in charge (or apparent charge) of a hostel commits an offence and is liable upon summary conviction to a fine not exceeding $5,000 if he or she fails, without reasonable excuse, to comply with subsection (3).
+(4) The person in charge (or apparent charge) of a hostel commits an offence and is liable upon conviction to a fine not exceeding $5,000 if he or she fails, without reasonable excuse, to comply with subsection (3).
 
 (5) An authorised person may not enter or inspect the room or sleeping area of a student accommodated at the hostel unless—
 
@@ -8916,6 +8933,7 @@ The purpose of [sections 144C to 144E](#DLM182056) is to help ensure the safety 
 <details><summary>Amendment history</summary>
 
 - Section 144D: inserted, on 25 October 2001, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 144D(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -14887,7 +14905,7 @@ The Registrar or other appropriate officer of an institution shall, if so requir
 
 #### 226B Offences concerning information requests
 
-(1) Any institution that intentionally fails or refuses to comply with [section 226A(7)](#DLM185127) commits an offence and is liable on summary conviction to the penalty specified in subsection (2).
+(1) Any institution that intentionally fails or refuses to comply with [section 226A(7)](#DLM185127) commits an offence and is liable on conviction to the penalty specified in subsection (2).
 
 (1A) An institution commits an offence and is liable on summary conviction to a penalty specified in subsection (2) if, in response to any requirement to supply information under [section 226A](#DLM185127), the institution intentionally—
 
@@ -14901,6 +14919,7 @@ The Registrar or other appropriate officer of an institution shall, if so requir
 <details><summary>Amendment history</summary>
 
 - Section 226B: inserted, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 226B(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 226B(1A): inserted, on 30 August 2011, by [section 27(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 226B(2): amended, on 30 August 2011, by [section 27(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
@@ -19773,16 +19792,16 @@ The provisions of [section 226A](#DLM185127) apply to any secondary school as if
 
 #### 307AA Offences concerning allowances and student loans
 
-(1) A person commits an offence against this Act, and is liable on summary conviction to a fine not exceeding $2,000, who, in response to a requirement under subsection (3) or a question asked under subsection (5) of [section 307](#DLM186882), knowingly—
+(1) A person commits an offence against this Act, and is liable on conviction to a fine not exceeding $2,000, who, in response to a requirement under subsection (3) or a question asked under subsection (5) of [section 307](#DLM186882), knowingly—
 
 - (a) makes a false or misleading statement; or
 - (b) makes a statement from which any material matter has been omitted; or
 - (c) provides any false or misleading paper, document, or record; or
 - (d) provides a paper, document, or record from which any material matter has been omitted.
 
-(2) A recipient or non-recipient commits an offence against this Act and is liable on summary conviction to a fine not exceeding $2,000 who refuses to comply with [section 307(5)](#DLM186882).
+(2) A recipient or non-recipient commits an offence against this Act and is liable on conviction to a fine not exceeding $2,000 who refuses to comply with [section 307(5)](#DLM186882).
 
-(2A) A recipient commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 12 months or a fine not exceeding $5,000 if he or she, for the purpose of receiving or continuing to receive a statutory allowance or student loan, or a statutory allowance at a particular rate or any amount of a student loan, other than that to which he or she is entitled,—
+(2A) A recipient commits an offence and is liable on conviction to imprisonment for a term not exceeding 12 months or a fine not exceeding $5,000 if he or she, for the purpose of receiving or continuing to receive a statutory allowance or student loan, or a statutory allowance at a particular rate or any amount of a student loan, other than that to which he or she is entitled,—
 
 - (a) knowingly makes a false or misleading statement in an application for a statutory allowance or student loan; or
 - (b) knowingly makes a false or misleading statement in a notification of a change in the recipient's circumstances that materially affects his or her entitlement at any time—
@@ -19790,15 +19809,19 @@ The provisions of [section 226A](#DLM185127) apply to any secondary school as if
   - (ii) to be paid a statutory allowance at a particular rate or a particular amount of a student loan; or
 - (c) wilfully fails to comply with [section 307(6)](#DLM186882).
 
-(3) Despite [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, an information for an offence against this section may be laid at any time within 12 months after the offence was brought to the Ministry's attention.
+(3) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this section ends on the date that is 12 months after the date on which the offence was brought to the Ministry's attention.
 
 <details><summary>Amendment history</summary>
 
 - Section 307AA: inserted, on 19 December 1998, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 307AA heading: amended, on 1 November 1999, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
+- Section 307AA(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 307AA(1): amended, on 20 May 2010, by [section 66(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 - Section 307AA(2): substituted, on 20 May 2010, by [section 66(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
+- Section 307AA(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 307AA(2A): substituted, on 20 May 2010, by [section 66(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
+- Section 307AA(2A): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 307AA(3): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -20264,7 +20287,7 @@ The service provider for every licensed early childhood service must keep, and m
 - (b) the service provider ceases to operate an early childhood education and care centre for which it holds a current licence under regulations made under [section 317](#DLM187327) authorising the operation of the centre, in circumstances other than an emergency, without first telling the Secretary that it will stop operating the centre; or
 - (c) the service provider ceases to operate the early childhood education and care centre for which it holds a current licence under regulations made under [section 317](#DLM187327) authorising the operation of the centre, in circumstances involving an emergency, and fails to tell the Secretary as soon as is reasonably practicable after the closure.
 
-(3) An offence against subsection (2) is punishable on summary conviction,—
+(3) An offence against subsection (2) is punishable on conviction,—
 
 - (a) in the case of an offence under subsection (2)(a), by a fine not exceeding $200 for every day or part of a day on which the offence took place; or
 - (b) in the case of an offence under subsection (2)(b) or (c), by a fine not exceeding $200.
@@ -20274,6 +20297,7 @@ The service provider for every licensed early childhood service must keep, and m
 <details><summary>Amendment history</summary>
 
 - Section 315: substituted, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 315(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -20349,7 +20373,7 @@ A service provider for a home-based education and care service or a hospital-bas
   - (i) the control and management of each licensed early childhood education and care centre, licensed home-based education and care service, or licensed hospital-based education and care service, or any of them:
   - (ii) the education and care of children attending a licensed early childhood education and care centre, licensed home-based education and care service, or licensed hospital-based education and care service, or any of them:
 - (i) provide for transitional matters not dealt with in this Act:
-- (j) prescribe offences punishable on summary conviction by a fine not exceeding $500 in respect of the contravention of, or non-compliance with, the regulations.
+- (j) prescribe offences punishable on conviction by a fine not exceeding $500 in respect of the contravention of, or non-compliance with, the regulations.
 
 (3) Regulations made under subsection (1) may (without limitation) prescribe different standards and other requirements—
 
@@ -20367,6 +20391,7 @@ A service provider for a home-based education and care service or a hospital-bas
 <details><summary>Amendment history</summary>
 
 - Section 317: substituted, on 17 May 2006, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 317(2)(j): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -20675,7 +20700,7 @@ The service provider of a licensed home-based education and care service that ap
 
 #### 319G Offence of insulting, abusing, or intimidating staff
 
-Every person commits an offence, and is liable on summary conviction to a fine not exceeding $1,000, who intentionally insults, abuses, or intimidates a teacher or member of staff of an early childhood education and care centre—
+Every person commits an offence, and is liable on conviction to a fine not exceeding $1,000, who intentionally insults, abuses, or intimidates a teacher or member of staff of an early childhood education and care centre—
 
 - (a) within the presence or hearing of any child at the centre; and
 - (b) while on centre premises or in any other place where children are assembled for purposes associated with the centre.
@@ -20683,6 +20708,7 @@ Every person commits an offence, and is liable on summary conviction to a fine n
 <details><summary>Amendment history</summary>
 
 - Section 319G: inserted, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 319G: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -20690,11 +20716,12 @@ Every person commits an offence, and is liable on summary conviction to a fine n
 
 #### 319H Offence of obstructing power of entry
 
-Every person commits an offence, and is liable on summary conviction to a fine not exceeding $2,000, who obstructs, hinders, resists, or deceives any person exercising or attempting to exercise a power of entry conferred by [section 319A](#DLM187343), [319B](#DLM187344), or [319C](#DLM187345).
+Every person commits an offence, and is liable on conviction to a fine not exceeding $2,000, who obstructs, hinders, resists, or deceives any person exercising or attempting to exercise a power of entry conferred by [section 319A](#DLM187343), [319B](#DLM187344), or [319C](#DLM187345).
 
 <details><summary>Amendment history</summary>
 
 - Section 319H: inserted, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 319H: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -21592,13 +21619,14 @@ Despite anything in this Part, a person may use or disclose his or her own natio
 
 #### 346 Offences
 
-(1) An authorised user commits an offence, and is liable on summary conviction to a fine not exceeding $15,000, who uses or discloses a person's national student number otherwise than in accordance with the authorisations under [section 344](#DLM187618) that apply to that user.
+(1) An authorised user commits an offence, and is liable on conviction to a fine not exceeding $15,000, who uses or discloses a person's national student number otherwise than in accordance with the authorisations under [section 344](#DLM187618) that apply to that user.
 
 (2) A person (**person A**) who is not an authorised user commits an offence, and is liable on conviction to a fine not exceeding $15,000, who, without reasonable excuse, keeps a record of, or requires the disclosure of, the national student number of another person **(person B**) if the number is, or is capable by person A of being, linked to any information that may lead person A to the identification of person B.
 
 <details><summary>Amendment history</summary>
 
 - Section 346: added, on 17 May 2006, by [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 346(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 346(2): replaced, on 13 June 2013, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 
 </details>
@@ -23111,7 +23139,7 @@ provided that in the last-mentioned case he shall, if the controlling authority 
 
 (2) Any oath or affirmation required to be made under this section may be made and subscribed before a Justice of the Peace, or a solicitor of the High Court, or the chairman of an education board or of the governing body or controlling authority of a secondary school, technical institute, community college, or teachers college, or of a school's board, and every such Justice, solicitor, and chairman shall have authority to administer and receive any such oath or affirmation.
 
-(3) If any person is employed or continues to be employed, or acts, in a private school in contravention of this section, the managers of that private school commit an offence, and shall be jointly and severally liable on summary conviction to a fine not exceeding 50 pounds.
+(3) If any person is employed or continues to be employed, or acts, in a private school in contravention of this section, the managers of that private school commit an offence, and shall be jointly and severally liable on summary conviction to a fine not exceeding $100.
 
 1921–22 No 27 s 11
 
@@ -23957,6 +23985,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Education (Extension of Application Period) Order 2012 (SR 2012/204): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/204-education-extension-of-application-period-order-2012.md)
 
 Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50): [section 28(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Education (Freedom of Association) Amendment Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/80-education-freedom-of-association-amendment-act-2011.md) (2011 No 80)
 
