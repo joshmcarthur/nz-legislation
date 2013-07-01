@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2013-06-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 June 2013
+**Version as at:** 1 July 2013
 
 **Assent:** 22 July 1991
 
@@ -16389,12 +16389,13 @@ the appeal is ready for hearing and the Registrar shall arrange a hearing date a
 
 #### 308 Appeals to the Court of Appeal
 
-(1) [Section 144](../1957/87-summary-proceedings-act-1957.md#DLM313122) of the Summary Proceedings Act 1957 applies in respect of a decision of the High Court under [section 299](#DLM238272) of this Act as if the decision has been made under [section 107](../1957/87-summary-proceedings-act-1957.md#DLM312658) of the Summary Proceedings Act 1957.
+(1) [Subpart 8](../2011/81-criminal-procedure-act-2011.md#DLM3360482) of Part 6 of the Criminal Procedure Act 2011 applies as far as applicable with the necessary modifications to a decision of the High Court under [section 299](#DLM238272) as if the decision had been made under [section 300](../2011/81-criminal-procedure-act-2011.md#DLM3360489) of that Act.
 
 (2) Subsection (1) does not apply to appeals against a determination of the High Court under [section 299](#DLM238272) if that determination related to a decision of the Environment Court under [section 149U](#DLM2417790). Instead, [section 149V(3) to (7)](#DLM2417792) apply.
 
 <details><summary>Amendment history</summary>
 
+- Section 308(1): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 308(2): inserted, on 1 October 2009, by [section 134](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218770) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
@@ -17548,7 +17549,7 @@ may issue a warrant authorising the entry and search of any place or vehicle.
   - (ii) any summons or order to give evidence issued or made pursuant to [section 41](#DLM233079):
 - (c) contravenes, or permits a contravention of, any provision (as provided in [Schedule 10](#DLM242093)) specified in an instrument for the creation of an esplanade strip or in an easement for an access strip, or enters a strip which is closed under [section 237C](#DLM237282).
 
-(4) Notwithstanding anything in the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), any information in respect of any offence against subsection (1), (1A), or (1B) may be laid by any person at any time within 6 months after the time when the contravention giving rise to the information first became known, or should have become known, to the local authority or consent authority.
+(4) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against subsection (1), (1A), or (1B) ends on the date that is 6 months after the date on which the contravention giving rise to the charge first became known, or should have become known, to the local authority or consent authority.
 
 <details><summary>Amendment history</summary>
 
@@ -17557,7 +17558,7 @@ may issue a warrant authorising the entry and search of any place or vehicle.
 - Section 338(2)(e): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 338(3)(b)(i): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 338(3)(c): inserted, on 7 July 1993, by [section 155](../1993/65-resource-management-amendment-act-1993.md#DLM303583) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 338(4): amended, on 1 October 2009, by [section 138](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2286141) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 338(4): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -17572,9 +17573,9 @@ may issue a warrant authorising the entry and search of any place or vehicle.
 
 (1A) Every person who commits an offence against [section 338(1), (1A), or (1B)](#DLM239038) is also liable on conviction, if the offence is a continuing one, to a fine not exceeding $10,000 for every day or part of a day during which the offence continues.
 
-(2) Every person who commits an offence against [section 338(2)](#DLM239038) is liable on summary conviction to a fine not exceeding $10,000, and, if the offence is a continuing one, to a further fine not exceeding $1,000 for every day or part of a day during which the offence continues.
+(2) Every person who commits an offence against [section 338(2)](#DLM239038) is liable on conviction to a fine not exceeding $10,000, and, if the offence is a continuing one, to a further fine not exceeding $1,000 for every day or part of a day during which the offence continues.
 
-(3) Every person who commits an offence against [section 338(3)](#DLM239038) is liable on summary conviction to a fine not exceeding $1,500.
+(3) Every person who commits an offence against [section 338(3)](#DLM239038) is liable on conviction to a fine not exceeding $1,500.
 
 (4) A court may sentence any person who commits an offence against this Act to a sentence of community work, and the provisions of [Part 2](../2002/9-sentencing-act-2002.md#DLM135593) of the Sentencing Act 2002, with all necessary modifications, apply accordingly.
 
@@ -17589,6 +17590,8 @@ may issue a warrant authorising the entry and search of any place or vehicle.
 
 - Section 339(1): replaced, on 1 October 2009, by [section 139(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218785) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 339(1A): inserted, on 1 October 2009, by [section 139(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218785) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 339(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 339(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 339(4): replaced, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
 - Section 339(5): replaced, on 1 October 2009, by [section 139(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218785) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
@@ -17643,7 +17646,7 @@ the court may order that the amount of the fine so unpaid be levied by distress 
 - (a) is convicted of an offence against [section 338](#DLM239038) in respect of any contravention of [section 15A](#DLM231983) or [section 15B](#DLM231985) or [section 15C](#DLM231988); and
 - (b) fails to pay the full amount of any fine or other monetary penalty imposed by the court under [section 339](#DLM239042) or [section 339B](#DLM239049),—
 
-the agent of the ship shall be civilly liable to pay to the Crown or, where a local authority caused the information in respect of that offence to be laid, to that local authority, such amount of that fine or monetary penalty as remains unpaid and the Crown or that local authority may recover that amount from that agent as a debt.
+the agent of the ship shall be civilly liable to pay to the Crown or, if the proceedings in relation to the offence were commenced by or on behalf of a local authority, to that local authority, such amount of that fine or monetary penalty as remains unpaid and the Crown or that local authority may recover that amount from that agent as a debt.
 
 (3) Every agent of a ship who, under this section, pays the whole or part of any fine or other monetary penalty imposed on the master or owner of the ship shall be entitled to recover the amount so paid from that master or owner as a debt or deduct that amount out of or from any money which is or becomes payable by that agent to that master or owner; and any amount so paid by the agent shall, for the purposes of [section 4(1)(p)](../1973/119-admiralty-act-1973.md#DLM411646) of the Admiralty Act 1973, be deemed to be a disbursement made on account of the ship.
 
@@ -17654,6 +17657,7 @@ the agent of the ship shall be civilly liable to pay to the Crown or, where a lo
 <details><summary>Amendment history</summary>
 
 - Section 339C: inserted, on 20 August 1998, by [section 21](../1994/105-resource-management-amendment-act-1994.md#DLM341422) of the Resource Management Amendment Act 1994 (1994 No 105).
+- Section 339C(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -17761,7 +17765,7 @@ It is a defence to prosecution for an offence of contravening or permitting a co
 
 #### 342 Fines to be paid to local authority instituting prosecution
 
-(1) Subject to subsection (2), where a person is convicted of an offence under [section 338](#DLM239038) and the court imposes a fine, the court shall, if the information for that offence was laid on behalf of a local authority, order that the fine be paid to that local authority.
+(1) Subject to subsection (2), where a person is convicted of an offence under [section 338](#DLM239038) and the court imposes a fine, the court shall, if the proceedings in relation to the offence were commenced by or on behalf of a local authority, order that the fine be paid to that local authority.
 
 (2) There shall be deducted from every amount payable to a local authority under subsection (1), a sum equal to 10% thereof, and this sum shall be credited to a Crown Bank Account.
 
@@ -17773,6 +17777,7 @@ It is a defence to prosecution for an offence of contravening or permitting a co
 
 <details><summary>Amendment history</summary>
 
+- Section 342(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 342(2): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the  Public Finance Act 1989 (1989 No 44).
 
 </details>
@@ -17819,12 +17824,13 @@ In [sections 343B to 343D](#DLM239073)—
 
 Where any person is alleged to have committed an infringement offence, that person may either—
 
-- (a) be proceeded against for the alleged offence under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742); or
+- (a) be proceeded against by filing a charging document under [section 14](../2011/81-criminal-procedure-act-2011.md#DLM3360057) of the Criminal Procedure Act 2011; or
 - (b) be served with an infringement notice as provided for in [section 343C](#DLM239075).
 
 <details><summary>Amendment history</summary>
 
 - Section 343B: inserted, on 2 September 1996, by [section 18](../1996/160-resource-management-amendment-act-1996.md#DLM407477) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 343B(a): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -17834,7 +17840,7 @@ Where any person is alleged to have committed an infringement offence, that pers
 
 (1) Where an enforcement officer observes a person committing an infringement offence, or has reasonable cause to believe such an offence is being or has been committed by that person, an infringement notice in respect of that offence may be served on that person.
 
-(2) Any enforcement officer (not necessarily the officer who issued the notice) may deliver the infringement notice (or a copy of it) to the person alleged to have committed an infringement offence personally or by post addressed to that person's last known place of residence or business; and, in that case, for the purposes of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), it (or the copy) shall be deemed to have been served on that person when it was posted.
+(2) Any enforcement officer (not necessarily the officer who issued the notice) may deliver the infringement notice (or a copy of it) to the person alleged to have committed an infringement offence personally or by post addressed to that person's last known place of residence or business; and, in that case, it (or the copy) shall be deemed to have been served on that person when it was posted.
 
 (3) Every infringement notice shall be in the prescribed form and shall contain the following particulars:
 
@@ -17855,6 +17861,7 @@ Where any person is alleged to have committed an infringement offence, that pers
 <details><summary>Amendment history</summary>
 
 - Section 343C: inserted, on 2 September 1996, by [section 18](../1996/160-resource-management-amendment-act-1996.md#DLM407477) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 343C(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 343C(4): replaced, on 9 October 2006, by [section 36(1)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372700) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 
 </details>
@@ -18030,14 +18037,14 @@ A local authority shall be entitled to retain all infringement fees received by 
 
 #### 352A Mode of service of summons on master or owner of ship
 
-(1) If the master or owner of a ship is a defendant in a prosecution for an offence against [section 338](#DLM239038) for contravening [sections 15A](#DLM231983), [15B](#DLM231985), or [15C](#DLM231988), service on the defendant of a summons or other document is effected for the purposes of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742)—
+(1) If the master or owner of a ship is a defendant in a prosecution for an offence against [section 338](#DLM239038) for contravening [sections 15A](#DLM231983), [15B](#DLM231985), or [15C](#DLM231988), service on the defendant of a summons or other document is effected for the purposes of the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902)—
 
 - (a) if it is delivered personally to the agent of the ship on behalf of the defendant or is brought to the notice of the agent if the agent refuses to accept it on behalf of the defendant; or
 - (b) if it is sent to the agent of the ship by registered letter addressed to that agent on behalf of the defendant at the agent's last known or usual place of residence or the agent's place of business.
 
 (1A) Subsection (1) applies despite any other enactment.
 
-(2) However, a District Court Judge or Justice or Community Magistrate or the Registrar may direct that the summons or other document shall be served on the defendant in accordance with [section 24](../1957/87-summary-proceedings-act-1957.md#DLM311378) of the Summary Proceedings Act 1957, where he or she is satisfied that it would not be impracticable to do so in the particular circumstances.
+(2) However, a District Court Judge or Justice or Community Magistrate or the Registrar may direct that the summons or other document shall be served on the defendant in accordance with rules made under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902), where he or she is satisfied that it would not be impracticable to do so in the particular circumstances.
 
 (3) Unless the contrary is shown, the time at which service shall be deemed to have been effected on the defendant shall be,—
 
@@ -18050,16 +18057,19 @@ A local authority shall be entitled to retain all infringement fees received by 
 
 **Justice** has the same meaning as in [section 2](../1957/89-justices-of-the-peace-act-1957.md#DLM316197) of the Justice of the Peace Act 1957
 
-**Registrar** has the same meaning as in [section 2(1)](../1957/87-summary-proceedings-act-1957.md#DLM310749) of the Summary Proceedings Act 1957.
+**Registrar** has the same meaning as in section 2(1) of the Criminal Procedure Act 2011.
 
 <details><summary>Amendment history</summary>
 
 - Section 352A: inserted, on 20 August 1998, by [section 25](../1994/105-resource-management-amendment-act-1994.md#DLM341426) of the Resource Management Amendment Act 1994 (1994 No 105).
 - Section 352A(1): replaced, on 10 August 2005, by [section 122(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360616) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 352A(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 352A(1A): inserted, on 10 August 2005, by [section 122(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360616) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 352A(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 352A(2): amended, on 10 August 2005, by [section 122(2)](../2005/87-resource-management-amendment-act-2005.md#DLM360616) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 352A(2): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
 - Section 352A(4): replaced, on 10 August 2005, by [section 122(3)](../2005/87-resource-management-amendment-act-2005.md#DLM360616) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 352A(4)  **Registrar**: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -23819,16 +23829,26 @@ The amendments made by this Act apply to a national policy statement whether the
 
 #### 158 Enforcement proceedings
 
-(1) Subsection (2) applies to an application for an enforcement order or to an information that—
+(1) Subsection (2) applies to an application for an enforcement order or to a charging document that—
 
 - (a) relates to acts or omissions before the commencement of this section; and
 - (b) either—
-  - (i) was lodged or laid before the commencement of this section but, immediately before the commencement of this section, had not proceeded to the stage at which no further appeal was possible; or
-  - (ii) is lodged or laid after the commencement of this section.
+  - (i) was lodged or filed before the commencement of this section but, immediately before the commencement of this section, had not proceeded to the stage at which no further appeal was possible; or
+  - (ii) is lodged or filed after the commencement of this section.
 
-(2) The application, or the proceedings relating to the information, must be determined as if the amendments made by this Act had not been made.
+(2) The application, or the proceedings relating to the charge, must be determined as if the amendments made by this Act had not been made.
 
-(3) The period for laying an information in respect of an offence against section 338(1A) or (1B) of the principal Act is the period specified in section 338(4) of the principal Act, as amended by this Act, only if the offence is committed after the commencement of this section.
+(3) The period for filing a charging document in respect of an offence against section 338(1A) or (1B) of the principal Act is the period specified in section 338(4) of the principal Act, as amended by this Act, only if the offence is committed after the commencement of this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 158(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 158(1)(b)(i): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 158(1)(b)(ii): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 158(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 158(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 #### 159 Outstanding applications for resource consent where further information requested
 
@@ -23875,7 +23895,7 @@ The amendments made by this Act apply to a national policy statement whether the
 
 ### 1 General
 
-This is a reprint of the Resource Management Act 1991. The reprint incorporates all the amendments to the Act as at 28 June 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Resource Management Act 1991. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -23945,6 +23965,8 @@ Ngāti Whare Claims Settlement Act 2012 (2012 No 28): [section 62](../2012/28-ng
 Ngāti Manawa Claims Settlement Act 2012 (2012 No 27): [section 54](../2012/27-ngati-manawa-claims-settlement-act-2012.md#DLM3277018)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 300](../2012/24-search-and-surveillance-act-2012.md#DLM2137070)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Resource Management Amendment Act (No 2) 2011](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959714) (2011 No 70)
 
