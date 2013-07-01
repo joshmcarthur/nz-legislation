@@ -10,9 +10,9 @@ gazetted: "2008-08-14"
 
 # Gas Governance (Compliance) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/253/en/2008-12-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/253/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 December 2008
+**Version as at:** 1 July 2013
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry of Economic Development..
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [sections 43G](../../../act/public/1992/124-gas-act-1992.md#DLM285953), [43S](../../../act/public/1992/124-gas-act-1992.md#DLM285986), and [43T](../../../act/public/1992/124-gas-act-1992.md#DLM285989) of the Gas Act 1992, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, and on the recommendation of the Minister of Energy made in accordance with [sections 43J](../../../act/public/1992/124-gas-act-1992.md#DLM285966) to [43O](../../../act/public/1992/124-gas-act-1992.md#DLM285976) of that Act, makes the following regulations.
 
@@ -779,7 +779,13 @@ If the Rulings Panel considers that the subject matter of a hearing involves a s
 
 #### 51 Offence to breach compliance orders
 
-Every participant commits an offence, and is liable on summary conviction to a fine not exceeding $20,000, that breaches a requirement or order made under section [Section 43X(1)](../../../act/public/1992/124-gas-act-1992.md#DLM285998) of the Act.
+Every participant commits an offence, and is liable on conviction to a fine not exceeding $20,000, that breaches a requirement or order made under [section 43X(1)](../../../act/public/1992/124-gas-act-1992.md#DLM285998) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 51: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1453000"></a>
 
@@ -1247,7 +1253,7 @@ Date of notification in *Gazette*: 14 August 2008.
 
 ### 1 General
 
-This is a reprint of the Gas Governance (Compliance) Regulations 2008. The reprint incorporates all the amendments to the regulations as at 4 December 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Gas Governance (Compliance) Regulations 2008. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -1287,5 +1293,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Gas Governance (Compliance) Amendment Regulations 2008](427-gas-governance-compliance-amendment-regulations-2008.md#DLM1706400) (SR 2008/427)
