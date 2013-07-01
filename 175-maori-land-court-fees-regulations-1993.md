@@ -10,9 +10,9 @@ gazetted: "1993-06-17"
 
 # Maori Land Court Fees Regulations 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/175-maori-land-court-fees-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/175-maori-land-court-fees-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/175-maori-land-court-fees-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/175/en/1993-06-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/175-maori-land-court-fees-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/175-maori-land-court-fees-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/175-maori-land-court-fees-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/175/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 June 1993
+**Version as at:** 1 July 2013
 
 Catherine A Tizard, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 These regulations are administered by Te Puni Kōkiri.
+
+<details><summary>Amendment history</summary>
+
+- Maori Land Court Fees Regulations 1993: revoked, on 1 July 2013, by [regulation 9](../2013/219-maori-land-court-fees-regulations-2013.md#DLM5188893) of the Māori Land Court Fees Regulations 2013 (SR 2013/219).
+
+</details>
 
 Pursuant to [section 96](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291200) of Te Ture Whenua Maori Act 1993, Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -240,7 +246,7 @@ Date of notification in *Gazette*: 17 June 1993.
 
 ### 1 General
 
-This is a reprint of the Maori Land Court Fees Regulations 1993. The reprint incorporates all the amendments to the regulations as at 18 June 1993, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Maori Land Court Fees Regulations 1993. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -280,3 +286,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Māori Land Court Fees Regulations 2013](../2013/219-maori-land-court-fees-regulations-2013.md#DLM5188880) (SR 2013/219)
