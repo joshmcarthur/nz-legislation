@@ -9,9 +9,9 @@ assent: "1967-10-26"
 
 # Trustee Companies Act 1967
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/35-trustee-companies-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/35-trustee-companies-act-1967.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1967/35-trustee-companies-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/35/en/2011-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/35-trustee-companies-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/35-trustee-companies-act-1967.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1967/35-trustee-companies-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/35/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2011
+**Version as at:** 1 July 2013
 
 **Assent:** 26 October 1967
 
@@ -946,7 +946,7 @@ Every application for shares in a trustee company to which this Part applies, an
 
 (3) In the case of shares in a trustee company to which this Part applies belonging to the estate of any deceased person, or to any estate which is being administered under the Mental Health Act 1969, or the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527), the registered holder or other persons entitled to vote in respect of the shares shall not be deemed, for the purposes of any certificate to be signed by him under this section, to have given any undertaking or to be under any obligation to the beneficiary or beneficiaries of the estate as to the exercise of his voting or other rights or powers in respect of the shares.
 
-(4) Any person who signs for the purposes of this Part a false certificate commits an offence, and is liable on summary conviction to a fine of $200.
+(4) Any person who signs for the purposes of this Part a false certificate commits an offence, and is liable on conviction to a fine of $200.
 
 1934–35 No 52 s 6
 
@@ -954,6 +954,7 @@ Every application for shares in a trustee company to which this Part applies, an
 
 - Section 46(3): amended, on 1 October 1988, pursuant to [section 113](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM128103) of the Protection of Personal and Property Rights Act 1988 (1988 No 4).
 - Section 46(3): amended, on 1 April 1970, pursuant to section 129(1) of the Mental Health Act 1969 (1969 No 16).
+- Section 46(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1008,7 +1009,7 @@ The enactments specified in [Schedule 3](#DLM381763) are hereby repealed.
 
 [s 6(2)](#DLM381445)
 
-| Name of company | Nature and amount of deposit |
+| **Name of company** | **Nature and amount of deposit** |
 | --- | --- |
 |  |  |
 |  |  |
@@ -1157,15 +1158,11 @@ Date:
 
 see section 2
 
-<a id="DLM4250500"></a>
-
 #### 1 Title
 
 (1) This Act is the [Trustee Companies Amendment Act 2002](../2002/48-trustee-companies-amendment-act-2002.md#DLM164218).
 
 (2) In this Act, the Trustee Companies Act 1967 is called “the principal Act”.
-
-<a id="DLM4250502"></a>
 
 #### 2 Commencement
 
@@ -1178,8 +1175,6 @@ see section 2
 - Section 2(2): section 5 brought into force, on 1 July 2003, by the [Trustee Companies Amendment Act Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/120-trustee-companies-amendment-act-commencement-order-2003.md#DLM191066) (SR 2003/120).
 
 </details>
-
-<a id="DLM4250505"></a>
 
 #### 5 New sections 32 and 32A substituted
 
@@ -1200,7 +1195,7 @@ see section 2
 
 ### 1 General
 
-This is a reprint of the Trustee Companies Act 1967. The reprint incorporates all the amendments to the Act as at 1 October 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Trustee Companies Act 1967. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1212,7 +1207,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1240,6 +1235,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10): [section 76](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651322)
 
