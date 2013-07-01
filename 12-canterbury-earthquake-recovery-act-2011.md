@@ -9,9 +9,9 @@ assent: "2011-04-18"
 
 # Canterbury Earthquake Recovery Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/12/en/2013-06-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/12/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 June 2013
+**Version as at:** 1 July 2013
 
 **Assent:** 18 April 2011
 
@@ -759,12 +759,18 @@ The chief executive may investigate any matter or cause any matter to be investi
 
 (1) A person commits an offence if the person fails to comply with [section 38(4)(a)](#DLM3653619) or with a notice given under [section 39(2)(c)](#DLM3653620).
 
-(2) A person who commits an offence under this section is liable on summary conviction to a fine not exceeding $200,000.
+(2) A person who commits an offence under this section is liable on conviction to a fine not exceeding $200,000.
 
 (3) It is a defence to a charge against a person in relation to a failure to comply with [section 38(4)(a)](#DLM3653619) or with a notice given under [section 39(2)(c)](#DLM3653620) if the defendant proves—
 
 - (a) that the defendant took all reasonable steps to ensure that the defendant complied with that provision or notice; or
 - (b) that, in the circumstances of the particular case, the defendant could not reasonably have been expected to comply with that provision or notice.
+
+<details><summary>Amendment history</summary>
+
+- Section 42(2): amended, on 1 July 2013, by [section 413](81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM3653624"></a>
 
@@ -821,10 +827,16 @@ The chief executive may restrict or prohibit access by any person or specified c
 
 (1) A person commits an offence if the person contravenes a restriction or prohibition imposed under [section 45](#DLM3653626) or [46](#DLM3653627).
 
-(2) A person who commits an offence under this section is liable on summary conviction,—
+(2) A person who commits an offence under this section is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $5,000, or both:
 - (b) in the case of a body corporate, to a fine not exceeding $50,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 47(2): amended, on 1 July 2013, by [section 413](81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Directions
 
@@ -1350,7 +1362,13 @@ A compliance order must be served on the person who is the subject of the order.
 
 (1) A person commits an offence against this Act who, without reasonable excuse, breaches or fails to comply with the terms of a compliance order issued under [section 77](#DLM3653663).
 
-(2) A person who commits an offence against subsection (1) is liable on summary conviction to a fine not exceeding $1,000 or to imprisonment for a term not exceeding 3 months.
+(2) A person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding $1,000 or to imprisonment for a term not exceeding 3 months.
+
+<details><summary>Amendment history</summary>
+
+- Section 81(2): amended, on 1 July 2013, by [section 413](81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Other matters
 
@@ -1548,7 +1566,7 @@ Date:
 
 <a id="DLM3653683"></a>
 
-#### [Canterbury Earthquake (Cadastral Survey Act) Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/467-canterbury-earthquake-cadastral-survey-act-order-2010.md) (SR 2010/467)
+#### Canterbury Earthquake (Cadastral Survey Act) Order 2010 (SR 2010/467)
 
 [Clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/467-canterbury-earthquake-cadastral-survey-act-order-2010.md): omit “16 December 2011” and substitute “31 December 2012”.
 
@@ -1558,31 +1576,31 @@ Date:
 
 <a id="DLM3653684"></a>
 
-#### [Canterbury Earthquake (Historic Places Act) Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/333-canterbury-earthquake-historic-places-act-order-2010.md) (SR 2010/333)
+#### Canterbury Earthquake (Historic Places Act) Order 2010 (SR 2010/333)
 
 [Clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/333-canterbury-earthquake-historic-places-act-order-2010.md): omit “close of 31 March 2011” and substitute “expiry of the Canterbury Earthquake Recovery Act 2011”.
 
 <a id="DLM3653685"></a>
 
-#### [Canterbury Earthquake (Local Government Act 2002) Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/317-canterbury-earthquake-local-government-act-2002-order-2010.md) (SR 2010/317)
+#### Canterbury Earthquake (Local Government Act 2002) Order 2010 (SR 2010/317)
 
 [Clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/317-canterbury-earthquake-local-government-act-2002-order-2010.md): omit “30 June 2011” and substitute “31 December 2011”.
 
 <a id="DLM3653686"></a>
 
-#### [Canterbury Earthquake (Resource Management Act) Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/318-canterbury-earthquake-resource-management-act-order-2010.md) (SR 2010/318)
+#### Canterbury Earthquake (Resource Management Act) Order 2010 (SR 2010/318)
 
 [Clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/318-canterbury-earthquake-resource-management-act-order-2010.md): omit “close of 31 March 2012” and substitute “expiry of the Canterbury Earthquake Recovery Act 2011”.
 
 <a id="DLM3653687"></a>
 
-#### [Canterbury Earthquake (Resource Management Act) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/34-canterbury-earthquake-resource-management-act-order-2011.md) (SR 2011/34)
+#### Canterbury Earthquake (Resource Management Act) Order 2011 (SR 2011/34)
 
 [Clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/34-canterbury-earthquake-resource-management-act-order-2011.md): omit “close of 31 March 2012” and substitute “expiry of the Canterbury Earthquake Recovery Act 2011”.
 
 <a id="DLM3653688"></a>
 
-#### [Canterbury Earthquake (Resource Management Act Permitted Activities) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/36-canterbury-earthquake-resource-management-act-permitted-activities-order-2011.md) (SR 2011/36)
+#### Canterbury Earthquake (Resource Management Act Permitted Activities) Order 2011 (SR 2011/36)
 
 [Clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/36-canterbury-earthquake-resource-management-act-permitted-activities-order-2011.md): omit “close of 31 March 2012” and substitute “expiry of the Canterbury Earthquake Recovery Act 2011”.
 
@@ -1590,7 +1608,7 @@ Date:
 
 ### 1 General
 
-This is a reprint of the Canterbury Earthquake Recovery Act 2011. The reprint incorporates all the amendments to the Act as at 13 June 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Canterbury Earthquake Recovery Act 2011. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1634,5 +1652,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 Land Transport Management Amendment Act 2013 (2013 No 35): [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359)
 
 Road User Charges Act 2012 (2012 No 1): [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](81-criminal-procedure-act-2011.md#DLM3360714)
 
 Canterbury Earthquake (Building Act) Order 2011 (SR 2011/311): [clause 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/311-canterbury-earthquake-building-act-order-2011.md)
