@@ -9,9 +9,9 @@ assent: "1994-10-20"
 
 # Health and Disability Commissioner Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/88/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/88/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 20 October 1994
 
@@ -28,7 +28,7 @@ An Act to promote and protect the rights of health consumers and disability serv
 - (a) to secure the fair, simple, speedy, and efficient resolution of complaints relating to infringements of those rights; and
 - (b) to provide for the appointment of a Health and Disability Commissioner to investigate complaints against persons or bodies who provide health care or disability services; and to define the Commissioner’s functions and powers; and
 - (c) to provide for the establishment of a Health and Disability Services Consumer Advocacy Service; and
-- (d) to provide for the promulgation of a Code of Health and Disability Services Consumers’s Rights; and
+- (d) to provide for the promulgation of a Code of Health and Disability Services Consumers’ Rights; and
 - (e) to provide for matters incidental thereto
 
 <a id="DLM333588"></a>
@@ -1430,7 +1430,7 @@ Notwithstanding any provision in any enactment, where any letter appearing to be
 
 fees, allowances, and expenses as if the parties or their representatives and those persons were witnesses in a court, and, for that purpose,—
 
-- (c) the provisions of any regulations in that behalf under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) shall apply accordingly; and
+- (c) the provisions of any regulations in that behalf under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) shall apply accordingly; and
 - (d) the Commissioner shall have the powers of a court under any such regulations to fix or disallow, in whole or in part, or to increase, any amounts payable under the regulations.
 
 (5) No evidence shall be admissible in any court, or before any person acting judicially, of any information, statement, or admission disclosed or made to any person in the course of a conference called under this section.
@@ -1440,6 +1440,7 @@ fees, allowances, and expenses as if the parties or their representatives and th
 <details><summary>Amendment history</summary>
 
 - Section 61(1): amended, on 18 September 2004, by [section 17](../2003/49-health-and-disability-commissioner-amendment-act-2003.md#DLM207417) of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
+- Section 61(4)(c): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1467,10 +1468,16 @@ fees, allowances, and expenses as if the parties or their representatives and th
 
 (4) Where the attendance of any person is required by the Commissioner under [section 62](#DLM334137), the person shall be entitled to the same fees, allowances, and expenses as if the person were a witness in a court and, for the purpose,—
 
-- (a) the provisions of any regulations in that behalf under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) shall apply accordingly; and
+- (a) the provisions of any regulations in that behalf under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) shall apply accordingly; and
 - (b) the Commissioner shall have the powers of a court under any such regulations to fix or disallow, in whole or in part, or to increase, any amounts payable under the regulations.
 
 1993 No 82 [s 128](../1993/82-human-rights-act-1993.md#DLM305468)
+
+<details><summary>Amendment history</summary>
+
+- Section 63(4)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM334139"></a>
 
@@ -1695,7 +1702,7 @@ Any person purporting to exercise any power of the Commissioner or, as the case 
 
 #### 73 Offences
 
-Every person commits an offence against this Act and is liable on summary conviction to a fine not exceeding $3,000 who,—
+Every person commits an offence against this Act and is liable on conviction to a fine not exceeding $3,000 who,—
 
 - (a) without reasonable excuse, obstructs, hinders, or resists the Commissioner or any other person in the exercise of their powers under this Act:
 - (b) without reasonable excuse, refuses or fails to comply with any lawful requirement of the Commissioner or any other person under this Act:
@@ -1703,6 +1710,12 @@ Every person commits an offence against this Act and is liable on summary convic
 - (d) represents directly or indirectly that he or she holds any authority under this Act when he or she does not hold that authority.
 
 1975 No 9 [s 30](../1975/9-ombudsmen-act-1975.md#DLM431194)
+
+<details><summary>Amendment history</summary>
+
+- Section 73: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Regulations
 
@@ -2031,7 +2044,7 @@ This Act comes into force on 1 July 2012.
 
 ### 1 General
 
-This is a reprint of the Health and Disability Commissioner Act 1994. It incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Health and Disability Commissioner Act 1994. It incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2073,6 +2086,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Mental Health Commission Amendment Act 2012 (2012 No 42): [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/42-mental-health-commission-amendment-act-2012.md)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Accident Compensation Amendment Act 2010 (2010 No 1): [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701)
 
