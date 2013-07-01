@@ -9,11 +9,17 @@ assent: "1990-04-10"
 
 # Conservation Law Reform Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/31-conservation-law-reform-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/31-conservation-law-reform-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/31-conservation-law-reform-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/31/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/31-conservation-law-reform-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/31-conservation-law-reform-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/31-conservation-law-reform-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/31/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2013
 
 **Assent:** 10 April 1990
 
 **Commencement:** see section 1
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered by the Department of Conservation.
 
@@ -854,7 +860,7 @@ The principal Act is hereby amended by inserting, after [section 16](../1987/65-
 
 (2) [Sections 9 to 12](../1987/65-conservation-act-1987.md#DLM104257) of the principal Act are hereby consequentially repealed.
 
-(3) [Section 49(2)](../1987/65-conservation-act-1987.md#DLM106907) of the principal Act is hereby consequentially amended by omitting the words “(otherwise than under [section 11(1)](#DLM208326) of this Act)”.
+(3) [Section 49(2)](../1987/65-conservation-act-1987.md#DLM106907) of the principal Act is hereby consequentially amended by omitting the words “(otherwise than under section 11(1) of this Act)”.
 
 <a id="DLM208346"></a>
 
@@ -889,7 +895,7 @@ The principal Act is hereby amended by repealing [section 24](../1987/65-conserv
 >
 > (4) Nothing in this section shall affect any right, title, or interest any person may have in respect of any assets or improvements lawfully existing on any marginal strip at the commencement of this section.
 >
-> (5) Nothing in this section shall limit or affect [section 289](../1974/66-local-government-act-1974.md#DLM420156) of the Local Government Act 1974.
+> (5) Nothing in this section shall limit or affect section 289 of the Local Government Act 1974.
 >
 > (6) Every disposition of any land by the Crown to a State enterprise pursuant to the State-Owned Enterprises Act 1986, on or after the commencement of this section (whether the agreement to dispose of that land was entered into before that date or is entered into after that date), shall be deemed to be a disposition of land for the purposes of this section.
 >
@@ -1012,7 +1018,7 @@ The principal Act is hereby amended by repealing [section 24](../1987/65-conserv
 > - (a) manage the strip in a way that best serves the purposes specified in section 24C of this Act; and
 > - (b) enable members of the public to have access along the strip.
 >
-> (5) Subject to this section, the manager of a marginal strip may make improvements to the strip, and the improvements may include such planting or harvesting of crops or trees as may be provided for in any Crown forestry licence under the [Crown Forest Assets Act 1989](../1989/99-crown-forest-assets-act-1989.md#DLM191768) affecting or relating to the strip or in any agreement between the manager and the Crown.
+> (5) Subject to this section, the manager of a marginal strip may make improvements to the strip, and the improvements may include such planting or harvesting of crops or trees as may be provided for in any Crown forestry licence under the Crown Forest Assets Act 1989 affecting or relating to the strip or in any agreement between the manager and the Crown.
 >
 > (6) In the case of the holder of a Crown forestry licence under the Crown Forest Assets Act 1989, the following provisions shall also apply:
 >
@@ -1078,7 +1084,7 @@ The principal Act is hereby amended by repealing [section 24](../1987/65-conserv
 
 (2) [Section 26](../1987/65-conservation-act-1987.md#DLM104957) of the principal Act is hereby further amended by adding the following subsections:
 
-> (6) Any disposal under this section may be effected by transfer under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+> (6) Any disposal under this section may be effected by transfer under the Land Transfer Act 1952.
 >
 > (7) A District Land Registrar shall accept any such transfer as conclusive evidence that the land or interest concerned is no longer required for conservation purposes.
 
@@ -1658,7 +1664,7 @@ The principal Act is hereby amended by repealing [section 27](../1987/65-conserv
 
 #### 21 Trespassing livestock
 
-[3Section 6](../1987/65-conservation-act-1987.md#DLM106633) of the principal Act is hereby amended by inserting, after subsection (5), the following subsection:
+[Section 36](../1987/65-conservation-act-1987.md#DLM106633) of the principal Act is hereby amended by inserting, after subsection (5), the following subsection:
 
 > (5A) Any reasonable costs incurred by the Department in rounding up, destroying, or otherwise disposing of, in accordance with this section, any branded livestock shall be recoverable in any court of competent jurisdiction from the owner by the Director-General.
 
@@ -1672,7 +1678,7 @@ The principal Act is hereby amended by repealing [section 27](../1987/65-conserv
 >
 > (5) For the purposes of this section, a person shall be deemed to discharge waste into water if that person places or discharges or causes or permits to be placed or discharged any waste or water containing waste, in a position where that waste or any other waste emanating as a result of a natural process from that waste is liable to fall or descend into, or to be washed or percolate into, or to be carried by wind, tide, or current into, any water.
 >
-> (6) Where any person is convicted of an offence under subsection (4) of this section that person shall be liable to a fine not exceeding $30,000, and to a further fine of $3,000 per day if the offence is a continuing one; but it shall be a defence to the charge if the defendant can show that the effluent was discharged in terms of the conditions of a current discharge permit granted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or was a permitted activity in the relevant regional plan under that Act, and for this purpose it shall be a sufficient defence to produce a certificate to that effect from the regional council in the area of which the permit was purported to be granted or activity otherwise permitted.
+> (6) Where any person is convicted of an offence under subsection (4) of this section that person shall be liable to a fine not exceeding $30,000, and to a further fine of $3,000 per day if the offence is a continuing one; but it shall be a defence to the charge if the defendant can show that the effluent was discharged in terms of the conditions of a current discharge permit granted under the Resource Management Act 1991 or was a permitted activity in the relevant regional plan under that Act, and for this purpose it shall be a sufficient defence to produce a certificate to that effect from the regional council in the area of which the permit was purported to be granted or activity otherwise permitted.
 >
 > (7) Subsection (4) of this section shall apply in respect of all foreshore and seabed administered or managed by the Department, and all freshwater in New Zealand.
 
@@ -1728,7 +1734,7 @@ The principal Act is hereby amended by inserting, after [section 43](../1987/65-
 >
 > #### 43B Strict liability
 >
-> (1) In any prosecution for any offence against any provision of Part VB of this Act or any regulation made under [section 48A](#DLM208737) of this Act it shall not be necessary for the prosecution to prove that the defendant intended to commit an offence.
+> (1) In any prosecution for any offence against any provision of Part VB of this Act or any regulation made under section 48A of this Act it shall not be necessary for the prosecution to prove that the defendant intended to commit an offence.
 >
 > (2) It shall be a defence in any such prosecution if the defendant proves—
 >
@@ -2114,7 +2120,7 @@ This Part of this Act shall be read together with and deemed part of the [Marine
 
 > (3) For the purposes of this section but subject to any authorisation given under section 11(b) of this Act, no person shall fish in a marine reserve except—
 >
-> - (a) persons (not being persons holding a permit issued under [Part IV](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983) authorised by notice in the *Gazette* given by the Minister after having regard to the purpose specified in subsection (1) of this section; and
+> - (a) persons (not being persons holding a permit issued under Part IV of the Fisheries Act 1983) authorised by notice in the *Gazette* given by the Minister after having regard to the purpose specified in subsection (1) of this section; and
 > - (b) in accordance with such conditions as to time, place, species of fish, methods, and gear to be used in fishing, as may be specified in the notice; and
 > - (c) where not inconsistent with any conditions imposed under paragraph (b) of this subsection, in compliance with restrictions imposed on fishing by the Fisheries Act 1983 and any regulations made under it.
 
@@ -2164,7 +2170,7 @@ The principal Act is hereby amended by repealing [sections 6 to 16](../1971/15-m
 >
 > (1) The purpose of a conservation management plan under this section is to establish objectives for the management of a marine reserve or reserves.
 >
-> (2) For the purposes of this section, sections 17E (except subsections (1), (4), (6), and (7)), [17G](../1987/65-conservation-act-1987.md#DLM104611), and 17N of the Conservation Act 1987 shall, with any necessary modifications, apply with respect to conservation management plans under this section, subject to the following provisions:
+> (2) For the purposes of this section, sections 17E (except subsections (1), (4), (6), and (7)), 17G, and 17N of the Conservation Act 1987 shall, with any necessary modifications, apply with respect to conservation management plans under this section, subject to the following provisions:
 >
 > - (a) in addition to the consultation required by section 17F(a) of that Act (as applied by section 17G(1) of that Act), the Director-General shall also consult the Director-General of Agriculture and Fisheries, the Secretary for Transport, and all affected regional councils constituted under the Local Government Act 1974:
 > - (b) in addition to the notification required by section 17F(a) of that Act (as so applied), the Director-General shall also send a copy of the draft plan to the Director-General of Agriculture and Fisheries, the Secretary for Transport, and all such affected regional councils:
@@ -2288,9 +2294,15 @@ Every management committee established under [section 7](../1971/15-marine-reser
 
 (3) The Cape Rodney-Okakari Point Marine Reserve Bylaws 1989 are hereby deemed to have come into force on the 7th day of December 1989.
 
-(4) Every person who commits a breach of the Cape Rodney-Okakari Point Marine Reserve Bylaws 1989 commits an offence and is liable on summary conviction to a fine not exceeding $200.
+(4) Every person who commits a breach of the Cape Rodney-Okakari Point Marine Reserve Bylaws 1989 commits an offence and is liable on conviction to a fine not exceeding $200.
 
 (5) Clause 17 of the Cape Rodney-Okakari Point Marine Reserve Bylaws 1989 is hereby revoked.
+
+<details><summary>Amendment history</summary>
+
+- Section 62(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM208797"></a>
 
@@ -2302,9 +2314,15 @@ Every management committee established under [section 7](../1971/15-marine-reser
 
 (3) The Poor Knights Islands Marine Reserve Bylaws 1989 are hereby deemed to have come into force on the 7th day of December 1989.
 
-(4) Every person who commits a breach of the Poor Knights Islands Marine Reserve Bylaws 1989 commits an offence and is liable on summary conviction to a fine not exceeding $200.
+(4) Every person who commits a breach of the Poor Knights Islands Marine Reserve Bylaws 1989 commits an offence and is liable on conviction to a fine not exceeding $200.
 
 (5) Clause 17 of the Poor Knights Islands Marine Reserve Bylaws 1989 is hereby revoked.
+
+<details><summary>Amendment history</summary>
+
+- Section 63(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM208798"></a>
 
@@ -2757,7 +2775,7 @@ The principal Act is hereby amended by inserting, after [section 40](../1977/66-
 >
 > (7) Every draft management plan that, at the commencement of this section, is proposed to be approved under section 41 of this Act in respect of a reserve administered by the Department, is hereby deemed to be a draft conservation management plan prepared under this section, and may be approved accordingly.
 >
-> (8) For the purposes of this section, [sections 17E](../1987/65-conservation-act-1987.md#DLM104603) (except subsections (1), (4), and (6)), [17G](../1987/65-conservation-act-1987.md#DLM104611), and [17N](../1987/65-conservation-act-1987.md#DLM104629) of the Conservation Act 1987 shall, with any necessary modifications, apply with respect to management plans under this section.
+> (8) For the purposes of this section, sections 17E (except subsections (1), (4), and (6)), 17G, and 17N of the Conservation Act 1987 shall, with any necessary modifications, apply with respect to management plans under this section.
 
 <a id="DLM209160"></a>
 
@@ -2897,7 +2915,7 @@ The principal Act is hereby amended by inserting, after [section 3](../1978/80-m
 >
 > (1) The purpose of a conservation management plan under this section is to establish objectives for the management of a marine mammal sanctuary or sanctuaries.
 >
-> (2) For the purposes of this section, sections 17E (except subsections (1), (4), (6), and (7)), [17G](../1987/65-conservation-act-1987.md#DLM104611), and 17N of the Conservation Act 1987 shall, with any necessary modifications, apply with respect to conservation management plans under this section, subject to the following provisions:
+> (2) For the purposes of this section, sections 17E (except subsections (1), (4), (6), and (7)), 17G, and 17N of the Conservation Act 1987 shall, with any necessary modifications, apply with respect to conservation management plans under this section, subject to the following provisions:
 >
 > - (a) in addition to the consultation required by section 17F(a) of that Act (as applied by section 17G(1) of that Act), the Director-General shall also consult the Director-General of Agriculture and Fisheries, the Secretary for Transport, and all affected regional councils constituted under the Local Government Act 1974:
 > - (b) in addition to the notification required by section 17F(a) of that Act (as so applied), the Director-General shall also send a copy of the draft plan to the Director-General of Agriculture and Fisheries, the Secretary for Transport, and all such affected regional councils:
@@ -3038,7 +3056,7 @@ The principal Act is hereby amended by repealing [section 46](../1980/66-nationa
 >
 > (3) Every such plan shall be reviewed and that review approved as a whole at intervals of not more than 10 years in accordance with section 47 of this Act.
 >
-> (4) Subject to subsection (5) of this section, every amendment under this section shall be made in accordance with sections 47 (except subsection (1)) and [48](#DLM208765) of this Act.
+> (4) Subject to subsection (5) of this section, every amendment under this section shall be made in accordance with sections 47 (except subsection (1)) and 48 of this Act.
 >
 > (5) Where any such amendment is of such a nature that the Director-General and the Board affected consider that it will not materially affect the objectives or policies expressed in the plan or the public interest in the area concerned, the amendment shall be dealt with in accordance with sections 47 (except subsections (1) to (3)) and 48 of this Act.
 
@@ -3417,7 +3435,7 @@ Notwithstanding [section 52](../1980/66-national-parks-act-1980.md#DLM38236) of 
 
 <a id="DLM209462"></a>
 
-#### 147 Amendment to [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609)
+#### 147 Amendment to Conservation Act 1987
 
 <details><summary>Amendment history</summary>
 
@@ -3468,7 +3486,7 @@ By repealing [section 14](../1959/90-maori-purposes-act-1959.md#DLM323874) (as s
 >
 > The operation of the Conservation Act 1987, in its application to the Lake, is hereby modified as follows:
 >
-> - (a) Section 26zo of that Act shall not apply:
+> - (a) Section 26ZO of that Act shall not apply:
 > - (b) Section 26R(4)(b) of that Act shall apply as if the Trustees were a Fish and Game Council established under that Act, and the words “the area” in that provision were the words “the Lake”.
 
 <a id="DLM2708543"></a>
@@ -3561,3 +3579,43 @@ By inserting, after [section 5](../1977/111-wild-animal-control-act-1977.md#DLM1
 > - (a) statements of general policy under section 5(1)(ca) of this Act; and
 > - (b) wild animal control plans under section 5(1)(d) of this Act; and
 > - (c) conservation management strategies.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Conservation Law Reform Act 1990. The eprint incorporates all the amendments to the Act as at 1 July 2013. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
+
+Local Government Act 2002 (2002 No 84): [section 266](../2002/84-local-government-act-2002.md#DLM174092)
+
+Fisheries Act 1996 (1996 No 88): [section 314(2)(k)](../1996/88-fisheries-act-1996.md#DLM399971)
+
+National Parks Amendment Act 1996 (1996 No 4): [section 5(2)(b)](../1996/4-national-parks-amendment-act-1996.md#DLM373626)
+
+Reserves Amendment Act 1996 (1996 No 3): [sections 8(2)](../1996/3-reserves-amendment-act-1996.md#DLM373384), [9(2)](../1996/3-reserves-amendment-act-1996.md#DLM373385), [10(2)](../1996/3-reserves-amendment-act-1996.md#DLM373386)
+
+Wildlife Amendment Act 1996 (1996 No 2): [section 10](../1996/2-wildlife-amendment-act-1996.md#DLM373371)
+
+Conservation Amendment Act 1996 (1996 No 1): [sections 7(5)(b)](../1996/1-conservation-amendment-act-1996.md#DLM372895), [15(2)(a)](../1996/1-conservation-amendment-act-1996.md#DLM373303), [32(3)](../1996/1-conservation-amendment-act-1996.md#DLM373322)
+
+Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31): [section 4(1)(g)](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366835)
+
+National Parks Amendment Act 1994 (1994 No 112): section 5(2)
+
+Electricity Act 1992 (1992 No 122): [section 173(2)](../1992/122-electricity-act-1992.md#DLM284137)
+
+Crown Minerals Act 1991 (1991 No 70): section 121
+
+Resource Management Act 1991 (1991 No 69): [section 362](../1991/69-resource-management-act-1991.md#DLM239393)
+
+Local Government Official Information and Meetings Amendment Act 1991 (1991 No 54): section 7(2)(e)
