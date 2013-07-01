@@ -10,9 +10,9 @@ gazetted: "2003-12-18"
 
 # Electricity (Hazards from Trees) Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/375-electricity-hazards-from-trees-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/375-electricity-hazards-from-trees-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/375-electricity-hazards-from-trees-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/375/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/375-electricity-hazards-from-trees-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/375-electricity-hazards-from-trees-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/375-electricity-hazards-from-trees-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/375/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2010
+**Version as at:** 1 July 2013
 
 Dame Sian Elias, Administrator of the Government
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry of Economic Development.
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [section 169](../../../act/public/1992/122-electricity-act-1992.md#DLM283361) of the Electricity Act 1992, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -546,7 +546,7 @@ the owner or occupier who gave the notice is not liable for the costs of remedyi
 - (a) fails, without reasonable excuse, to cause the tree to be cut or trimmed in accordance with [regulation 10](#DLM233452); or
 - (b) in contravention of [regulation 10(3)](#DLM233452), fails, without reasonable excuse, to advise the works owner of the time and location of the cutting or trimming of the tree.
 
-(2) A person who commits an offence against subclause (1) is liable on summary conviction to a fine not exceeding $10,000 and, if the offence is a continuing one, a further fine not exceeding $500 for every day or part of a day during which the offence has continued.
+(2) A person who commits an offence against subclause (1) is liable on conviction to a fine not exceeding $10,000 and, if the offence is a continuing one, a further fine not exceeding $500 for every day or part of a day during which the offence has continued.
 
 (3) No proceedings may be taken in respect of an offence against subclause (1)(a) if—
 
@@ -554,6 +554,12 @@ the owner or occupier who gave the notice is not liable for the costs of remedyi
   - (i) has not made a decision in respect of the application; or
   - (ii) has failed to give notice to the tree owner in accordance with [regulation 20(1)(b)](#DLM233465); or
 - (b) a dispute in respect of the tree to which the offence relates has been referred to an arbitrator and the arbitrator has not made a decision in respect of that dispute.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM233475"></a>
 
@@ -566,9 +572,16 @@ the owner or occupier who gave the notice is not liable for the costs of remedyi
 
 (2) A person commits an offence who, being a works owner, fails, without reasonable excuse, to comply with [regulation 8(4)(c)](#DLM233450) or [regulation 14(1) or (4)](#DLM233457).
 
-(3) A person who commits an offence against subclause (1) is liable on summary conviction to a fine not exceeding $10,000.
+(3) A person who commits an offence against subclause (1) is liable on conviction to a fine not exceeding $10,000.
 
-(4) A person who commits an offence against subclause (2) is liable on summary conviction to a fine not exceeding $10,000 and, if the offence is a continuing one, to a further fine not exceeding $500 for every day or part of a day during which the offence has continued.
+(4) A person who commits an offence against subclause (2) is liable on conviction to a fine not exceeding $10,000 and, if the offence is a continuing one, to a further fine not exceeding $500 for every day or part of a day during which the offence has continued.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 27(3): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Regulation 27(4): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM233476"></a>
 
@@ -718,7 +731,7 @@ Arbitrators are entitled to be paid remuneration by way of fees and allowances, 
 
 #### 37 Protection of arbitrators
 
-(1) In the performance of his or her functions or duties under these regulations, an arbitrator has and enjoys the same protection that a Justice of the Peace acting in his or her criminal jurisdiction has and enjoys under [Part 7](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313779) of the Summary Proceedings Act 1957.
+(1) In the performance of his or her functions or duties under these regulations, an arbitrator has and enjoys the same protection that a Justice of the Peace acting in his or her criminal jurisdiction has and enjoys under [sections 4A to 4F](../../../act/public/1957/89-justices-of-the-peace-act-1957.md#DLM5344702) of the Justices of the Peace Act 1957.
 
 (2) The proceedings of an arbitrator are judicial proceedings.
 
@@ -726,6 +739,12 @@ Arbitrators are entitled to be paid remuneration by way of fees and allowances, 
 
 - (a) an arbitrator acting under [regulation 33(2)](#DLM233485); and
 - (b) a person who gives information, or makes any statement, to an arbitrator acting under that regulation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 37(1): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM233492"></a>
 
@@ -836,9 +855,9 @@ Date of notification in *Gazette*: 18 December 2003.
 
 ### 1 General
 
-This is a reprint of the Electricity (Hazards from Trees) Regulations 2003. The reprint incorporates all the amendments to the regulations as at 1 April 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Electricity (Hazards from Trees) Regulations 2003. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -848,7 +867,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -876,5 +895,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Electricity (Safety) Regulations 2010 (SR 2010/36): [regulation 121](../2010/36-electricity-safety-regulations-2010.md#DLM2763777)
