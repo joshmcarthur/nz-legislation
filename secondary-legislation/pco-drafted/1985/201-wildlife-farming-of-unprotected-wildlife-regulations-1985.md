@@ -10,9 +10,9 @@ gazetted: "1985-08-05"
 
 # Wildlife (Farming of Unprotected Wildlife) Regulations 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1985/201-wildlife-farming-of-unprotected-wildlife-regulations-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1985/201-wildlife-farming-of-unprotected-wildlife-regulations-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1985/201-wildlife-farming-of-unprotected-wildlife-regulations-1985.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1985/201/en/1985-08-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1985/201-wildlife-farming-of-unprotected-wildlife-regulations-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1985/201-wildlife-farming-of-unprotected-wildlife-regulations-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1985/201-wildlife-farming-of-unprotected-wildlife-regulations-1985.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1985/201/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 August 1985
+**Version as at:** 1 July 2013
 
 David Beattie, Governor-General
 
@@ -317,7 +317,13 @@ Every licensee whose licence has been surrendered or revoked, or whose licence h
 
 #### 25 Offences
 
-Every person who acts in contravention of or fails to comply in any respect with any provision of these regulations commits an offence against these regulations and is liable on summary conviction to a fine not exceeding $100.
+Every person who acts in contravention of or fails to comply in any respect with any provision of these regulations commits an offence against these regulations and is liable on conviction to a fine not exceeding $100.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 25: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM102104"></a>
 
@@ -335,24 +341,6 @@ It shall be permissible for any person to convey or sell any dead specimen, or p
 
 P G Millen,<br>Clerk of the Executive Council.
 
-<a id="DLM102107"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations provide for—
-
-- (a) the issue of licences to farm breed, and sell unprotected wildlife (ferrets, polecats, stoats, and weasels):
-- (b) a prohibition on the farming, breeding, or selling of unprotected wildlife without a licence:
-- (c) the issue of authorities to capture and convey unprotected wildlife:
-- (d) a prohibition on the capture and conveyance of unprotected wildlife for the purposes of farming, breeding, or sale without holding an authority:
-- (e) a total prohibition on the keeping in captivity, liberation, or conveyance of unprotected wildlife in or to the following areas:
-  - (i) the Chatham Islands:
-  - (ii) Stewart Island:
-  - (iii) Great Barrier Island:
-  - (iv) any other island within the territorial sea of New Zealand, except the North and South Islands.
-
 Issued under the authority of the Acts and Regulations Publication Act 1989.
 
 Date of notification in *Gazette*: 15 August 1985.
@@ -361,7 +349,7 @@ Date of notification in *Gazette*: 15 August 1985.
 
 ### 1 General
 
-This is a reprint of the Wildlife (Farming of Unprotected Wildlife) Regulations 1985. The reprint incorporates all the amendments to the regulations as at 16 August 1985, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Wildlife (Farming of Unprotected Wildlife) Regulations 1985. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -401,3 +389,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
