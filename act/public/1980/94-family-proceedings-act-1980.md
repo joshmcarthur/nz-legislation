@@ -9,9 +9,9 @@ assent: "1981-01-21"
 
 # Family Proceedings Act 1980
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/94-family-proceedings-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/94-family-proceedings-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/94-family-proceedings-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/94/en/2009-05-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/94-family-proceedings-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/94-family-proceedings-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/94-family-proceedings-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/94/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 May 2009
+**Version as at:** 1 July 2013
 
 **Assent:** 21 January 1981
 
@@ -617,9 +617,15 @@ The Family Court Judge who presides over a mediation conference between the part
 
 a District Court Judge may, on the request of a counsellor or Registrar, issue a summons requiring the person to attend before the counsellor or to attend a mediation conference at a time and place to be specified in the summons.
 
-(2) Subsections (1) to (3) and (5) of [section 20](../1957/87-summary-proceedings-act-1957.md#DLM311316) of the Summary Proceedings Act 1957 shall apply to a summons under this section as if it were a witness summons issued under that section.
+(2) [Section 159](../2011/81-criminal-procedure-act-2011.md#DLM3360276) of the Criminal Procedure Act 2011 applies to a summons under this section as if it were a witness summons issued under that section.
 
 1968 No 62 s 16(4)
+
+<details><summary>Amendment history</summary>
+
+- Section 17(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM40224"></a>
 
@@ -632,9 +638,15 @@ a District Court Judge may, on the request of a counsellor or Registrar, issue a
 
 (2) Nothing in subsection (1) shall apply to a record made by a Family Court Judge under [section 14(7)](#DLM40213), or to any consent order made under [section 15](#DLM40215), or to any proceedings for the review of such an order.
 
-(3) Except to the extent that it is necessary for a counsellor to do so in the proper discharge of that counsellor's functions, every counsellor commits an offence and is liable on summary conviction to a fine not exceeding $500 who discloses to any other person any information, statement, or admission received by or made to the counsellor in the exercise of the counsellor's functions under this Part.
+(3) Except to the extent that it is necessary for a counsellor to do so in the proper discharge of that counsellor's functions, every counsellor commits an offence and is liable on conviction to a fine not exceeding $500 who discloses to any other person any information, statement, or admission received by or made to the counsellor in the exercise of the counsellor's functions under this Part.
 
 1963 No 71 s 5; 1968 No 62 s 18
+
+<details><summary>Amendment history</summary>
+
+- Section 18(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM40225"></a>
 
@@ -1396,9 +1408,15 @@ An application for a paternity order in respect of a child (whether it is born, 
 
 #### 53 False statement in application for paternity order
 
-Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who, in any application for a paternity order under this Act, makes any statement that, if made on oath in the proceedings, would amount to perjury as defined in [section 108](../1961/43-crimes-act-1961.md#DLM328793) of the Crimes Act 1961.
+Every person commits an offence and is liable on conviction to a fine not exceeding $1,000 who, in any application for a paternity order under this Act, makes any statement that, if made on oath in the proceedings, would amount to perjury as defined in [section 108](../1961/43-crimes-act-1961.md#DLM328793) of the Crimes Act 1961.
 
 1968 No 62 s 127
+
+<details><summary>Amendment history</summary>
+
+- Section 53: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Parentage tests in civil proceedings
 
@@ -1528,7 +1546,7 @@ Where costs are incurred in the taking and testing of blood samples or buccal sa
 
 #### 59 Offences relating to parentage tests
 
-Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who, for the purpose of the providing of a blood sample or buccal sample for a parentage test, the results of which that person knows are intended to be used in any civil proceedings in which the natural parentage of a child is in issue,—
+Every person commits an offence and is liable on conviction to a fine not exceeding $1,000 who, for the purpose of the providing of a blood sample or buccal sample for a parentage test, the results of which that person knows are intended to be used in any civil proceedings in which the natural parentage of a child is in issue,—
 
 - (a) personates any other person; or
 - (b) with intent to deceive, proffers a child that is not the child whose natural parentage is in issue in the proceedings.
@@ -1536,6 +1554,7 @@ Every person commits an offence and is liable on summary conviction to a fine no
 <details><summary>Amendment history</summary>
 
 - Section 59 heading: amended, on 1 July 2005, by [section 150](../2004/90-care-of-children-act-2004.md#DLM317986) of the Care of Children Act 2004 (2004 No 90).
+- Section 59: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 59: amended, on 1 July 2005, by [section 150](../2004/90-care-of-children-act-2004.md#DLM317986) of the Care of Children Act 2004 (2004 No 90).
 
 </details>
@@ -4107,7 +4126,7 @@ In any proceedings under this Act (other than criminal proceedings or proceeding
 
 (4) A witness called by the court under this section may be examined and re-examined by the court, or by any barrister or solicitor assisting the court, and may be cross-examined by or on behalf of any party to the proceedings or by any barrister or solicitor appointed to represent a child who is involved in the proceedings.
 
-(5) [Sections 20](../1957/87-summary-proceedings-act-1957.md#DLM311316), [38](../1957/87-summary-proceedings-act-1957.md#DLM311638), and [39](../1957/87-summary-proceedings-act-1957.md#DLM311640) of the Summary Proceedings Act 1957, so far as they are applicable and with the necessary modifications, shall apply with respect to every person called as a witness by the court under this section as if that person had been called by a party to the proceedings.
+(5) [Sections 159](../2011/81-criminal-procedure-act-2011.md#DLM3360276) and [161 to 165](../2011/81-criminal-procedure-act-2011.md#DLM3360278) of the Criminal Procedure Act 2011, so far as they are applicable and with the necessary modifications, shall apply with respect to every person called as a witness by the court under this section as if that person had been called by a party to the proceedings.
 
 (6) The expenses of any witness called by the court under this section, in accordance with the prescribed scale of witnesses' expenses, shall be paid in the first instance out of public money appropriated by Parliament.
 
@@ -4116,6 +4135,7 @@ In any proceedings under this Act (other than criminal proceedings or proceeding
 <details><summary>Amendment history</summary>
 
 - Section 165(2): amended, on 26 April 2005, by [section 44(2)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
+- Section 165(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 165(6): amended, on 1 July 1989, by [section 86(1)](../1989/44-public-finance-act-1989.md#DLM163175) of the Public Finance Act 1989 (1989 No 44).
 
 </details>
@@ -4829,7 +4849,7 @@ in respect of the enforcement of the liability of any person to pay maintenance 
 
 ### 1 General
 
-This is a reprint of the Family Proceedings Act 1980. The reprint incorporates all the amendments to the Act as at 18 May 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Family Proceedings Act 1980. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -4869,6 +4889,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Family Proceedings Amendment Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/79-family-proceedings-amendment-act-2008.md) (2008 No 79)
 
