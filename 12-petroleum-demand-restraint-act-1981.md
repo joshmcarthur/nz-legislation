@@ -9,9 +9,9 @@ assent: "1981-07-23"
 
 # Petroleum Demand Restraint Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/12-petroleum-demand-restraint-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/12-petroleum-demand-restraint-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/12-petroleum-demand-restraint-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/12/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/12-petroleum-demand-restraint-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/12-petroleum-demand-restraint-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/12-petroleum-demand-restraint-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/12/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 23 July 1981
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Business, Innovation and Employment.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 An Act to make provision for the imposition of measures restraining the demand for petroleum products or ensuring the equitable distribution in New Zealand of petroleum products that are, or are likely to be, in short supply in New Zealand
 
@@ -287,7 +287,13 @@ This Act shall bind the Crown.
 
 #### 12 Publication or notification in *Gazette* to be notice to all persons concerned
 
-The publication in the *Gazette* or in accordance with the Regulations Act 1936, whether before or after the commencement of this Act, of any petroleum demand restraint regulations, or of any Order in Council, order, notice, warrant, licence, or other act of authority under this Act or under any petroleum demand restraint regulations shall for all purposes be deemed to be notice thereof to all persons concerned, and in any prosecution under this Act the liability of the accused shall be determined accordingly.
+The publication in the *Gazette* or in accordance with the Regulations Act 1936, whether before or after the commencement of this Act, of any petroleum demand restraint regulations, or of any Order in Council, order, notice, warrant, licence, or other act of authority under this Act or under any petroleum demand restraint regulations shall for all purposes be deemed to be notice thereof to all persons concerned, and in any prosecution under this Act the liability of the defendant shall be determined accordingly.
+
+<details><summary>Amendment history</summary>
+
+- Section 12: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Miscellaneous provisions
 
@@ -429,7 +435,7 @@ An enforcement officer under the [Land Transport Act 1998](../1998/110-land-tran
 
 #### 21 Offences
 
-Every person commits an offence against this Act and is liable on summary conviction to a fine not exceeding $1,000 who—
+Every person commits an offence against this Act and is liable on conviction to a fine not exceeding $1,000 who—
 
 - (a) wilfully resists, obstructs, or deceives, or attempts to deceive any court, authority, or person that is exercising or attempting to exercise any power or function under this Act or under any petroleum demand restraint regulations:
 - (b) wilfully makes any false or misleading statement or any material omission in any communication with or application to the Minister or any other person (whether in writing or otherwise) for the purposes of this Act or of any petroleum demand restraint regulations, or in any information, particulars, copy, extract, or return furnished under this Act or under any such regulations.
@@ -437,6 +443,7 @@ Every person commits an offence against this Act and is liable on summary convic
 
 <details><summary>Amendment history</summary>
 
+- Section 21: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 21(c): repealed, on 1 April 1987, by [section 25(1)](../1987/8-official-information-amendment-act-1987.md#DLM101353) of the Official Information Amendment Act 1987 (1987 No 8).
 
 </details>
@@ -449,7 +456,7 @@ Every person commits an offence against this Act and is liable on summary convic
 
 **infringement offence** means an offence against any petroleum demand restraint regulations (being an offence that is punishable by a fine not exceeding $100) which involves the use of a motor vehicle and which is specified in those regulations as an infringement offence
 
-**proceedings** means proceedings under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742); and includes the issue of an infringement notice under [section 139](../1998/110-land-transport-act-1998.md#DLM435155) of the Land Transport Act 1998.
+**proceedings** means proceedings under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) or the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742); and includes the issue of an infringement notice under [section 139](../1998/110-land-transport-act-1998.md#DLM435155) of the Land Transport Act 1998.
 
 (2) Proceedings for an infringement offence may be taken against any 1 or more of the following persons:
 
@@ -464,12 +471,12 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 - (a) the person was the driver, person in charge, and user of the vehicle at the time of the alleged offence (whether or not the person is an individual); and accordingly
 - (b) the acts or omissions of the driver, person in charge, or user of the vehicle at that time were the acts or omissions of the first-mentioned person.
 
-(4) It shall be a defence to proceedings taken under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) against a person for an infringement offence if the person proves that—
+(4) It shall be a defence to proceedings taken under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) or the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) against a person for an infringement offence if the person proves that—
 
 - (a) an infringement notice has been issued in respect of the offence and the infringement fee specified in the notice has been paid to the enforcement authority before the commencement of the proceedings; or
-- (b) another person has been ordered to pay an amount in respect of the offence pursuant to [section 78A](../1957/87-summary-proceedings-act-1957.md#DLM311856) of the Summary Proceedings Act 1957.
+- (b) another person has been ordered to pay an amount in respect of the offence pursuant to [section 375](../2011/81-criminal-procedure-act-2011.md#DLM3360592) of the Criminal Procedure Act 2011.
 
-(5) It shall be a defence to proceedings taken under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) against a person pursuant to paragraph (b) or paragraph (c) of subsection (2) if the person proves that—
+(5) It shall be a defence to proceedings taken under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) or the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) against a person pursuant to paragraph (b) or paragraph (c) of subsection (2) if the person proves that—
 
 - (a) at the time the alleged offence was committed—
   - (i) he was not lawfully entitled to possession of the vehicle (either jointly with any other person or severally); or
@@ -481,7 +488,7 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 
 (7) Nothing in this section shall limit any defence that is specifically prescribed by any petroleum demand restraint regulations as being available in respect of an offence against those regulations.
 
-(8) Every infringement offence shall be an infringement offence for the purposes of [section 139](../1998/110-land-transport-act-1998.md#DLM435155) of the Land Transport Act 1998, and a minor traffic offence for the purposes of [sections 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) and [78A](../1957/87-summary-proceedings-act-1957.md#DLM311856) of the Summary Proceedings Act 1957.
+(8) Every infringement offence shall be an infringement offence for the purposes of [section 139](../1998/110-land-transport-act-1998.md#DLM435155) of the Land Transport Act 1998, and a minor traffic offence for the purposes of [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957 and [section 375](../2011/81-criminal-procedure-act-2011.md#DLM3360592) of the Criminal Procedure Act 2011.
 
 (9) Where any petroleum demand restraint regulations specify that an offence against those regulations is an infringement offence, those regulations must specify the infringement fee (which fee must not exceed $100) that is payable in respect of that offence and that infringement fee is,—
 
@@ -496,9 +503,14 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 
 <details><summary>Amendment history</summary>
 
+- Section 22(1) **proceedings**: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 22(1) **proceedings**: amended, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 22(1) **proceedings**: amended, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
 - Section 22(2)(b): substituted, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 22(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 22(4)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 22(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 22(8): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 22(8): amended, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 22(8): amended, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
 - Section 22(9): substituted, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
@@ -511,11 +523,13 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 
 #### 23 Information may charge several offences
 
-(1) Any information may charge the defendant with any number of offences against any petroleum demand restraint regulations, if those offences are founded on the same set of facts, or form or are part of a series of offences of the same or a similar character.
+<details><summary>Amendment history</summary>
 
-(2) Where any information charges more than 1 such offence, particulars of each offence charged shall be set out separately in the information.
+- Section 23: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
-(3) All such charges shall be heard together, unless the court, either before or at any time during the hearing, considers it just that any charge should be heard separately and makes an order to that effect.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM44081"></a>
 
@@ -531,7 +545,13 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 
 #### 25 Offences to be punishable on summary conviction
 
-Subject to [section 22](#DLM44067), every offence against any petroleum demand restraint regulations shall be punishable on summary conviction.
+<details><summary>Amendment history</summary>
+
+- Section 25: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM44083"></a>
 
@@ -565,88 +585,11 @@ Nothing in this Act shall derogate from the provisions of—
 
 </details>
 
-**Search and Surveillance Act 2012**
-
-2012-04-05
-
-see section 2
-
-<a id="DLM4847406"></a>
-
-#### 1 Title
-
-This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
-
-<a id="DLM4847407"></a>
-
-#### 2 Commencement
-
-(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
-
-(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
-
-(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
-
-(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
-
-<details><summary>Amendment history</summary>
-
-- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
-
-</details>
-
-<a id="DLM4847410"></a>
-
-## Part 1 General provisions
-
-<a id="DLM4847411"></a>
-
-#### 5 Purpose
-
-The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
-
-- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
-- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
-- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
-
-<a id="DLM4847412"></a>
-
-## Part 5 Amendments, repeals, and miscellaneous provisions
-
-<a id="DLM4847413"></a>
-
-### Subpart 4 Regulation-making powers, transitional provisions, and review provision
-
-### Transitional provisions
-
-<a id="DLM4847415"></a>
-
-#### 351 Transitional provision relating to provisions brought into force under section 2
-
-(1) Despite any amendment in Part 5 of this Act,—
-
-- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
-
-(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
-
-(3) In this section,—
-
-**authorising Act** means an Act amended by Part 5
-
-**continuing warrant** means a warrant or other authority issued under an authorising Act—
-
-- (a) before the relevant commencement; or
-- (b) on or after that date on an application made before that date
-
-**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
-
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Petroleum Demand Restraint Act 1981. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Petroleum Demand Restraint Act 1981. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -688,6 +631,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 291](../2012/24-search-and-surveillance-act-2012.md#DLM2137053)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
