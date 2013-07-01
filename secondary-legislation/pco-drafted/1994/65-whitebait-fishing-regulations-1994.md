@@ -10,9 +10,9 @@ gazetted: "1994-04-28"
 
 # Whitebait Fishing Regulations 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/65-whitebait-fishing-regulations-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/65-whitebait-fishing-regulations-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/65-whitebait-fishing-regulations-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/65/en/1995-08-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/65-whitebait-fishing-regulations-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/65-whitebait-fishing-regulations-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/65-whitebait-fishing-regulations-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/65/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 August 1995
+**Version as at:** 1 July 2013
 
 Thomas Eichelbaum, Administrator of the Government
 
@@ -42,7 +42,7 @@ Pursuant to [sections 48](../../../act/public/1987/65-conservation-act-1987.md#D
 
 <details><summary>Amendment history</summary>
 
-- Regulation 1(1):  amended, on 26 May 1994, by regulation 2 of the Whitebait Fishing Regulations 1994, Amendment No 1 (SR 1994/76).
+- Regulation 1(1): amended, on 26 May 1994, by regulation 2 of the Whitebait Fishing Regulations 1994, Amendment No 1 (SR 1994/76).
 
 </details>
 
@@ -231,13 +231,19 @@ Nothing in these regulations shall be construed so as to permit any person fishi
 
 #### 16 Offences
 
-Every person commits an offence and is liable on summary conviction to a fine not exceeding $5,000 who—
+Every person commits an offence and is liable on conviction to a fine not exceeding $5,000 who—
 
 - (a) contravenes, or fails to comply with, any of [regulations 4 to 14](#DLM189554); or
 - (b) takes whitebait otherwise than in accordance with conditions imposed under [regulation 17(3)](#DLM189572); or
 - (c) takes whitebait for a hui or tangi—
   - (i) without giving the notification required by [regulation 18(b)](#DLM189573); or
   - (ii) otherwise than in accordance with any conditions imposed by the Director-General under [regulation 18(c)](#DLM189573).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM189572"></a>
 
@@ -285,9 +291,9 @@ Date of notification in *Gazette*: 28 April 1994.
 
 ### 1 General
 
-This is a reprint of the Whitebait Fishing Regulations 1994. The reprint incorporates all the amendments to the regulations as at 15 August 1995, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Whitebait Fishing Regulations 1994. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -297,7 +303,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -325,6 +331,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Whitebait Fishing Regulations 1994, Amendment No 2 (SR 1995/140)
 
