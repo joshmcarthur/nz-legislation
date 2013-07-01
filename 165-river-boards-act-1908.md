@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # River Boards Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/165-river-boards-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/165-river-boards-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/165-river-boards-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/165/en/2008-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/165-river-boards-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/165-river-boards-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/165-river-boards-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/165/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 September 2008
+**Version as at:** 1 July 2013
 
 **Assent:** 4 August 1908
 
@@ -27,12 +27,12 @@ An Act to consolidate certain enactments of the General Assembly relating to the
 
 (1) The Short Title of this Act is the River Boards Act 1908.
 
-(2) This Act is a consolidation of the enactments mentioned in Schedule [1](#DLM173953) hereto, and with respect to those enactments the following provisions shall apply:
+(2) This Act is a consolidation of the enactments mentioned in [Schedule 1](#DLM173953) hereto, and with respect to those enactments the following provisions shall apply:
 
-- (a) All river districts and River Boards subsisting under those enactments on the coming into operation of this Act shall be deemed to be constituted under this Act as the same river districts and Boards under this Act:
-- (b) All members and Chairmen of Boards in office on the coming into operation of this Act shall, subject to the provisions of this Act, continue in office until the coming into office of their successors under this Act:
-- (c) All Corporations, Proclamations, Orders in Council, orders, warrants, petitions, special orders, regulations, resolutions, rolls, lists, ratebooks, rates, records, instruments, offices, appointments, and generally all acts of authority which originated under any of the said enactments or any enactment thereby repealed, and are subsisting or in force on the coming into operation of this Act, shall enure for the purposes of this Act as fully and effectually as if they had originated under the corresponding provisions of this Act, and accordingly shall, where necessary, be deemed to have so originated:
-- (d) All matters and proceedings commenced under any such enactment, and pending or in progress on the coming into operation of this Act, may be continued, completed, and enforced under this Act.
+- (a) all river districts and River Boards subsisting under those enactments on the coming into operation of this Act shall be deemed to be constituted under this Act as the same river districts and Boards under this Act:
+- (b) all members and Chairmen of Boards in office on the coming into operation of this Act shall, subject to the provisions of this Act, continue in office until the coming into office of their successors under this Act:
+- (c) all Corporations, Proclamations, Orders in Council, orders, warrants, petitions, special orders, regulations, resolutions, rolls, lists, ratebooks, rates, records, instruments, offices, appointments, and generally all acts of authority which originated under any of the said enactments or any enactment thereby repealed, and are subsisting or in force on the coming into operation of this Act, shall enure for the purposes of this Act as fully and effectually as if they had originated under the corresponding provisions of this Act, and accordingly shall, where necessary, be deemed to have so originated:
+- (d) all matters and proceedings commenced under any such enactment, and pending or in progress on the coming into operation of this Act, may be continued, completed, and enforced under this Act.
 
 <a id="DLM172777"></a>
 
@@ -44,7 +44,7 @@ In this Act, if not inconsistent with the context,—
 
 <details><summary>Amendment history</summary>
 
-- Clerk: this definition was repealed, as from 22 October 1952, by section [2(1)](../1952/48-river-boards-amendment-act-1952.md#DLM267009) River Boards Amendment Act 1952 (1952 No 48).
+- Clerk: this definition was repealed, as from 22 October 1952, by [section 2(1)](../1952/48-river-boards-amendment-act-1952.md#DLM267009) River Boards Amendment Act 1952 (1952 No 48).
 
 </details>
 
@@ -54,8 +54,8 @@ In this Act, if not inconsistent with the context,—
 
 <details><summary>Amendment history</summary>
 
-- Local authority: this definition was substituted, as from 1 April 1980, by section [8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59).
-- local authority: this definition was substituted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Local authority: this definition was substituted, as from 1 April 1980, by [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59).
+- local authority: this definition was substituted, as from 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* [sections 273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
 
 </details>
 
@@ -64,7 +64,7 @@ In this Act, if not inconsistent with the context,—
 <details><summary>Amendment history</summary>
 
 - Ratepayer: this definition was substituted, as from 28 June 1988, by section 208(1) Rating Powers Act 1988 (1988 No 97).
-- Ratepayer: this definition was substituted, as from 1 July 2003, by section [137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) Local Government (Rating) Act 2002 (2002 No 6). *See* section [137(2)](../2002/6-local-government-rating-act-2002.md#DLM133500) of that Act as to the savings provision that provides that the changes apply for the purpose of rating in a financial year that begins on or after 1 July 2003.
+- Ratepayer: this definition was substituted, as from 1 July 2003, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) Local Government (Rating) Act 2002 (2002 No 6). *See* [section 137(2)](../2002/6-local-government-rating-act-2002.md#DLM133500) of that Act as to the savings provision that provides that the changes apply for the purpose of rating in a financial year that begins on or after 1 July 2003.
 
 </details>
 
@@ -76,7 +76,7 @@ In this Act, if not inconsistent with the context,—
 
 <details><summary>Amendment history</summary>
 
-- Secretary: this definition was inserted, as from 22 October 1952, by section [2(2)](../1952/48-river-boards-amendment-act-1952.md#DLM267009) River Boards Amendment Act 1952 (1952 No 48).
+- Secretary: this definition was inserted, as from 22 October 1952, by [section 2(2)](../1952/48-river-boards-amendment-act-1952.md#DLM267009) River Boards Amendment Act 1952 (1952 No 48).
 
 </details>
 
@@ -84,12 +84,12 @@ In this Act, if not inconsistent with the context,—
 
 **Tidal water** means any part of the sea or of a river within the ebb and flow of the tide at ordinary spring tides
 
-**Town lands** means all lands within a borough or town district or in that part of the district of a territorial authority that immediately before the constitution of the district was or formed part of a borough or town district
+**Town lands** means all lands within a borough or town district or in that part of the district of a territorial authority that immediately before the constitution of the district was or formed part of a borough or town district.
 
 <details><summary>Amendment history</summary>
 
-- Town lands: this definition was substituted, as from 1 April 1980, by section [8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59).
-- Town lands: this definition was amended, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84) by substituting the words “territorial authority” for the words “district council”. *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Town lands: this definition was substituted, as from 1 April 1980, by [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59).
+- Town lands: this definition was amended, as from 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84) by substituting the words “territorial authority” for the words “district council”. *See* [sections 273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
 
 </details>
 
@@ -107,9 +107,9 @@ The [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300),
 
 - The reference to the Local Elections and Polls Act 1908 was substituted, as from 1 April 1926, by a reference to the Local Elections and Polls Act 1925 by section 84 Local Elections and Polls Act 1925 (1925 No 35). That reference was in turn substituted, as from 27 August 1953, by section 103(1) Local Elections and Polls Act 1953 (1953 No 16). That reference was in turn substituted, as from 26 October 1966, by section 92(1) Local Elections and Polls Act 1966 (1966 No 101). That reference was in turn substituted, as from 1 April 1977, by section 124(1) Local Elections and Polls Act 1976 (1976 No 144).
 - The reference to the Rating Act 1908 was substituted, as from 1 October 1925, by a reference to the Rating Act 1925, pursuant to section 120 Rating Act 1925 (1925 No 30). That reference was in turn substituted, as from 1 April 1968, by a reference to the Rating Act 1967 pursuant to section 177(1) Rating Act 1967 (1967 No 123). That reference was in turn substituted, as from 28 June 1988, by a reference to the Rating Powers Act 1988 pursuant to section 209(1) Rating Powers Act 1988 (1988 No 97).
-- The reference to the Public Works Act 1908 was substituted, as from 6 October 1928, by a reference to the Public Works Act 1928 by section 346 Public Works Act 1928 (1928 No 21). That Act was in turn repealed, as from 1 February 1982, by section [248(1)](../1981/35-public-works-act-1981.md#DLM48604) Public Works Act 1981 (1981 No 35).
-- Section 3 was amended, as from 1 July 2003, by section [137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) Local Government (Rating) Act 2002 (2002 No 6) by substituting the words “Local Government (Rating) Act 2002” for the words “Rating Powers Act 1988”. *See* section [137(2)](../2002/6-local-government-rating-act-2002.md#DLM133500) of that Act as to the savings provision that provides that the changes apply for the purpose of rating in a financial year that begins on or after 1 July 2003.
-- Section 3 was amended, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84) by substituting the words “The Local Electoral Act 2001” for the words “The Local Elections and Polls Act 1976”. *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- The reference to the Public Works Act 1908 was substituted, as from 6 October 1928, by a reference to the Public Works Act 1928 by section 346 Public Works Act 1928 (1928 No 21). That Act was in turn repealed, as from 1 February 1982, by [section 248(1)](../1981/35-public-works-act-1981.md#DLM48604) Public Works Act 1981 (1981 No 35).
+- Section 3 was amended, as from 1 July 2003, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) Local Government (Rating) Act 2002 (2002 No 6) by substituting the words “Local Government (Rating) Act 2002” for the words “Rating Powers Act 1988”. *See* [section 137(2)](../2002/6-local-government-rating-act-2002.md#DLM133500) of that Act as to the savings provision that provides that the changes apply for the purpose of rating in a financial year that begins on or after 1 July 2003.
+- Section 3 was amended, as from 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84) by substituting the words “The Local Electoral Act 2001” for the words “The Local Elections and Polls Act 1976”. *See* [sections 273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
 
 </details>
 
@@ -131,14 +131,15 @@ The following provisions shall apply to all petitions under this Act:
 
 - (b) Every person who forges any such petition or any signature thereto, or utters the same knowing it to be forged, or makes any such declaration knowing the same to be false, is liable to a fine not exceeding $100:
 - (c) If it is represented to the Governor-General that any of the signatures to any such petition or declaration are false, or that any of the persons signing were not entitled so to sign, or that the statements in such petition are untrue, or that the provisions of this Act in respect to such petition have not been complied with, the Governor-General may cause an inquiry to be made, and may adjourn the consideration of such petition till the result of such inquiry is known:
-- (d) The Governor-General may appoint one or more persons to make such inquiry, who shall have all the powers in respect to the summoning of witnesses and their examination upon oath, and to calling for the production of books and papers touching such inquiry, as may be exercised by or under any law for the time being in force by Justices exercising summary jurisdiction; and any person interested shall be at liberty, by himself or his counsel, to appear before such persons and make such statements and produce such evidence as he thinks material:
+- (d) The Governor-General may appoint one or more persons to make such inquiry, who shall have all the powers in respect to the summoning of witnesses and their examination upon oath, and to calling for the production of books and papers touching such inquiry, as may be exercised by or under any law for the time being in force by Justices; and any person interested shall be at liberty, by himself or his counsel, to appear before such persons and make such statements and produce such evidence as he thinks material:
 - (e) The Governor-General shall not grant the prayer of any petition if the result of any such inquiry as aforesaid proves that there are not sufficient true signatures to such petition to make up the number required by this Act, or that the statements in such petitions are untrue, or that the provisions of this Act in respect to such petition have not been complied with.
 
 1884 No 49 s 4
 
 <details><summary>Amendment history</summary>
 
-- The expression “$100” was substituted, as from 10 July 1967, for the expression “fifty pounds” pursuant to section [7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+- The expression “$100” was substituted, as from 10 July 1967, for the expression “fifty pounds” pursuant to [section 7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+- Section 4(d): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -166,9 +167,9 @@ The following provisions shall apply to all petitions under this Act:
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(a) was amended, as from 2 November 1910, by section [7](../1910/23-river-boards-amendment-act-1910.md#DLM176954) River Boards Amendment Act 1910 (1910 No 23) by substituting the word “one-fourth” for the word “two-thirds”.
-- Subsection (1)(a) was further amended, as from 4 December 1913, by section [2(1)](../1913/35-river-boards-amendment-act-1913.md#DLM180319) River Boards Amendment Act 1913 (1913 No 35) by substituting the words “a majority” for the words “not less than one-fourth in number”.
-- Sections 6 to 14 were repealed, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Subsection (1)(a) was amended, as from 2 November 1910, by [section 7](../1910/23-river-boards-amendment-act-1910.md#DLM176954) River Boards Amendment Act 1910 (1910 No 23) by substituting the word “one-fourth” for the word “two-thirds”.
+- Subsection (1)(a) was further amended, as from 4 December 1913, by [section 2(1)](../1913/35-river-boards-amendment-act-1913.md#DLM180319) River Boards Amendment Act 1913 (1913 No 35) by substituting the words “a majority” for the words “not less than one-fourth in number”.
+- Sections 6 to 14 were repealed, as from 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* [sections 273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
 
 </details>
 
@@ -180,8 +181,8 @@ The following provisions shall apply to all petitions under this Act:
 
 <details><summary>Amendment history</summary>
 
-- The words “and that part of the district of a district council that immediately before the constitution of the district was or formed part of a borough or town district” were inserted, as from 1 April 1980, by section [8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59).
-- Sections 6 to 14 were repealed, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- The words “and that part of the district of a district council that immediately before the constitution of the district was or formed part of a borough or town district” were inserted, as from 1 April 1980, by [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59).
+- Sections 6 to 14 were repealed, as from 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* [sections 273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
 
 </details>
 
@@ -193,9 +194,9 @@ The following provisions shall apply to all petitions under this Act:
 
 <details><summary>Amendment history</summary>
 
-- In subsection (2) the words “territorial authority within the meaning of the Local Government Act 1974” were substituted, as from 1 April 1980, for the words “riding of a county, or for any road district, town district, or borough” by section [8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59).
+- In subsection (2) the words “territorial authority within the meaning of the Local Government Act 1974” were substituted, as from 1 April 1980, for the words “riding of a county, or for any road district, town district, or borough” by [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59).
 - Subsection (3) was substituted, as from 1 April 1974, by section 9(2) Counties Amendment Act 1974 (1974 No 8).
-- Sections 6 to 14 were repealed, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Sections 6 to 14 were repealed, as from 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* [sections 273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
 
 </details>
 
@@ -209,7 +210,7 @@ The following provisions shall apply to all petitions under this Act:
 
 <details><summary>Amendment history</summary>
 
-- Sections 6 to 14 were repealed, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Sections 6 to 14 were repealed, as from 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
 
 </details>
 
@@ -221,7 +222,7 @@ The following provisions shall apply to all petitions under this Act:
 
 <details><summary>Amendment history</summary>
 
-- Sections 6 to 14 were repealed, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Sections 6 to 14 were repealed, as from 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* [sections 273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
 
 </details>
 
@@ -233,7 +234,7 @@ The following provisions shall apply to all petitions under this Act:
 
 <details><summary>Amendment history</summary>
 
-- Sections 6 to 14 were repealed, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Sections 6 to 14 were repealed, as from 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* [sections 273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
 
 </details>
 
@@ -245,7 +246,7 @@ The following provisions shall apply to all petitions under this Act:
 
 <details><summary>Amendment history</summary>
 
-- Sections 6 to 14 were repealed, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Sections 6 to 14 were repealed, as from 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* [sections 273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
 
 </details>
 
@@ -257,7 +258,7 @@ The following provisions shall apply to all petitions under this Act:
 
 <details><summary>Amendment history</summary>
 
-- Sections 6 to 14 were repealed, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Sections 6 to 14 were repealed, as from 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* [sections 273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
 
 </details>
 
@@ -271,9 +272,9 @@ The following provisions shall apply to all petitions under this Act:
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was repealed, as from 4 December 1913, by section [3(3)](../1913/35-river-boards-amendment-act-1913.md#DLM180321) River Boards Amendment Act 1913 (1913 No 35). *See* now section [3](../1913/35-river-boards-amendment-act-1913.md#DLM180321) of that Act as to the Governor-General being conferred with the power on petition to alter or abolish districts.
-- Subsection (1) was amended, as from 2 November 1910, by section [7](../1910/23-river-boards-amendment-act-1910.md#DLM176954) River Boards Amendment Act 1910 (1910 No 23) by substituting the word “one-fourth” for the word “two-thirds”.
-- Sections 6 to 14 were repealed, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Subsection (1) was repealed, as from 4 December 1913, by [section 3(3)](../1913/35-river-boards-amendment-act-1913.md#DLM180321) River Boards Amendment Act 1913 (1913 No 35). *See* now [section 3](../1913/35-river-boards-amendment-act-1913.md#DLM180321) of that Act as to the Governor-General being conferred with the power on petition to alter or abolish districts.
+- Subsection (1) was amended, as from 2 November 1910, by [section 7](../1910/23-river-boards-amendment-act-1910.md#DLM176954) River Boards Amendment Act 1910 (1910 No 23) by substituting the word “one-fourth” for the word “two-thirds”.
+- Sections 6 to 14 were repealed, as from 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* [sections 273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
 
 </details>
 
@@ -297,7 +298,7 @@ The following provisions shall apply to all petitions under this Act:
 
 <details><summary>Amendment history</summary>
 
-- In subsection (1) the figure “4” was substituted, as from 4 December 1913, for the figure “3” by section [5](../1913/35-river-boards-amendment-act-1913.md#DLM180323) River Boards Amendment Act 1913 (1913 No 35).
+- In subsection (1) the figure “4” was substituted, as from 4 December 1913, for the figure “3” by [section 5](../1913/35-river-boards-amendment-act-1913.md#DLM180323) River Boards Amendment Act 1913 (1913 No 35).
 
 </details>
 
@@ -305,9 +306,9 @@ The following provisions shall apply to all petitions under this Act:
 
 #### 16 Boards prior to 10 November 1884
 
-(1) Notwithstanding anything in the last preceding section, it is hereby declared that in the case of Boards constituted prior to the 10th day of November 1884 (being the date of the coming into operation of the River Boards Act 1884), the number of their members and the mode of electing, appointing, or selecting the members shall continue under the respective enactments regulating the same and in force immediately prior to the coming into operation of this Act; for which purpose those enactments shall, notwithstanding the repeal thereof, be deemed to remain in operation.
+(1) Notwithstanding anything in the last preceding section, it is hereby declared that in the case of Boards constituted prior to the 10 November 1884 (being the date of the coming into operation of the River Boards Act 1884), the number of their members and the mode of electing, appointing, or selecting the members shall continue under the respective enactments regulating the same and in force immediately prior to the coming into operation of this Act; for which purpose those enactments shall, notwithstanding the repeal thereof, be deemed to remain in operation.
 
-(2) Notwithstanding anything in subsection [(1)](#DLM173252) of this section, every person who votes at an election of a member or members of a Board held in accordance with any such enactment shall be entitled to exercise only one vote.
+(2) Notwithstanding anything in subsection (1) of this section, every person who votes at an election of a member or members of a Board held in accordance with any such enactment shall be entitled to exercise only one vote.
 
 1884 No 49 s 17
 
@@ -331,8 +332,8 @@ In the case of every river district constituted on or after the date last afores
 
 The provisions of this Act respecting election of members shall have no application in any case where the members of a local authority—
 
-- (a) Form the Board; in which case the Board so constituted shall be a River Board within the meaning of this Act, and continue to perform the functions of such Board from time to time without complying with the provisions of this Act relating to elections:
-- (b) Elect any member of the Board; in which case the local authority shall conduct the election in manner as it determines; but in case of failure in making such election an extraordinary vacancy shall be created, and the Governor-General shall nominate a person to be member of the Board to supply such vacancy.
+- (a) form the Board; in which case the Board so constituted shall be a River Board within the meaning of this Act, and continue to perform the functions of such Board from time to time without complying with the provisions of this Act relating to elections:
+- (b) elect any member of the Board; in which case the local authority shall conduct the election in manner as it determines; but in case of failure in making such election an extraordinary vacancy shall be created, and the Governor-General shall nominate a person to be member of the Board to supply such vacancy.
 
 1884 No 49 s 19
 
@@ -352,7 +353,7 @@ The provisions of this Act respecting election of members shall have no applicat
 
 #### 20 Conditions on which Board may alter number of members
 
-The Board may, at any time after the creation of the district, by special order from time to time divide any undivided district into subdivisions, or increase or diminish the number of any subdivisions, and change the names thereof, and may abolish the whole or any of such subdivisions, and fix or vary the number of members to be elected for each district or any subdivision, but subject to the provisions of section [15](#DLM173250) hereof.
+The Board may, at any time after the creation of the district, by special order from time to time divide any undivided district into subdivisions, or increase or diminish the number of any subdivisions, and change the names thereof, and may abolish the whole or any of such subdivisions, and fix or vary the number of members to be elected for each district or any subdivision, but subject to the provisions of [section 15](#DLM173250) hereof.
 
 1884 No 49 s 21
 
@@ -374,11 +375,11 @@ The Board may, at any time after the creation of the district, by special order 
 
 Where a Board is dissolved under the last preceding section, then, on a day to be fixed by the Governor-General in Council, an election of a new Board shall be held, and the following provisions shall apply:
 
-- (a) The new Board when elected shall be deemed to be the same Corporation as that of the Board which was dissolved (herein referred to as **the former Board**):
-- (b) All property, real or personal, belonging to the former Board shall become vested in the new Board, and shall be deemed to have been so vested on the day of the dissolution of the former Board:
-- (c) All rates or other money payable to the former Board shall become payable to the new Board:
-- (d) All the liabilities and engagements of the former Board shall become liabilities and engagements of the new Board:
-- (e) All actions and proceedings pending by or against the former Board may be carried on and prosecuted by or against the new Board.
+- (a) the new Board when elected shall be deemed to be the same Corporation as that of the Board which was dissolved (herein referred to as **the former Board**):
+- (b) all property, real or personal, belonging to the former Board shall become vested in the new Board, and shall be deemed to have been so vested on the day of the dissolution of the former Board:
+- (c) all rates or other money payable to the former Board shall become payable to the new Board:
+- (d) all the liabilities and engagements of the former Board shall become liabilities and engagements of the new Board:
+- (e) all actions and proceedings pending by or against the former Board may be carried on and prosecuted by or against the new Board.
 
 1884 No 49 s 23
 
@@ -386,7 +387,7 @@ Where a Board is dissolved under the last preceding section, then, on a day to b
 
 #### 23 Governor-General may appoint a person to make inquiries into property of Board
 
-In the exercise of the powers given to him by section [21](#DLM173259) hereof, the Governor-General may appoint a fit person to make all such inquiries, and examine and inspect all books, papers, and accounts, as may be necessary to ascertain the debts and liabilities of the Board at the time of its dissolution or immediately prior to such time, and what property was or is vested in it; and all expenses incident to the making of such inquiries shall be defrayed by the Board out of its funds.
+In the exercise of the powers given to him by [section 21](#DLM173259) hereof, the Governor-General may appoint a fit person to make all such inquiries, and examine and inspect all books, papers, and accounts, as may be necessary to ascertain the debts and liabilities of the Board at the time of its dissolution or immediately prior to such time, and what property was or is vested in it; and all expenses incident to the making of such inquiries shall be defrayed by the Board out of its funds.
 
 1884 No 49 s 24
 
@@ -400,7 +401,7 @@ If any Board about to be dissolved, or the Chairman or any member or officer of 
 
 <details><summary>Amendment history</summary>
 
-- The expression “$100” was substituted, as from 10 July 1967, for the expression “fifty pounds” pursuant to section [7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+- The expression “$100” was substituted, as from 10 July 1967, for the expression “fifty pounds” pursuant to [section 7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
 
 </details>
 
@@ -420,7 +421,7 @@ If any Board about to be dissolved, or the Chairman or any member or officer of 
 
 <a id="DLM173267"></a>
 
-#### 26 [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300) to apply
+#### 26 Local Electoral Act 2001 to apply
 
 Subject to the provisions of this Act, all elections under this Act must be conducted under the provisions of the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300).
 
@@ -429,8 +430,8 @@ Subject to the provisions of this Act, all elections under this Act must be cond
 - The reference to the Local Elections and Polls Act 1908 was substituted, as from 1 April 1926, by a reference to the Local Elections and Polls Act 1925 by section 84 Local Elections and Polls Act 1925 (1925 No 35).
 - That Act was in turn repealed, as from 27 August 1953, by section 103(1) Local Elections and Polls Act 1953 (1953 No 16).
 - That Act was in turn repealed, as from 26 October 1966, by section 92(1) Local Elections and Polls Act 1966 (1966 No 101).
-- That Act was in turn repealed, as from 1 April 1977, by section 124(1) Local Elections and Polls Act 1976 (1976 No 144). *See* section [6](../1913/35-river-boards-amendment-act-1913.md#DLM180324) of the [River Boards Amendment Act 1913](../1913/35-river-boards-amendment-act-1913.md#DLM180313) (1913 No 35) as to action on failure to elect.
-- Section 26 was substituted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- That Act was in turn repealed, as from 1 April 1977, by section 124(1) Local Elections and Polls Act 1976 (1976 No 144). *See* [section 6](../1913/35-river-boards-amendment-act-1913.md#DLM180324) of the [River Boards Amendment Act 1913](../1913/35-river-boards-amendment-act-1913.md#DLM180313) (1913 No 35) as to action on failure to elect.
+- Section 26 was substituted, as from 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* [sections 273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
 
 </details>
 
@@ -464,15 +465,15 @@ Every ratepayer, except as provided in section 112 of the Local Elections and Po
 
 (1) No person who—
 
-- (a) Is convicted of any offence punishable by death or a term of imprisonment of 2 years or more, unless (in the case of a person seeking election) he has obtained a pardon or has served his sentence or otherwise suffered the penalty imposed on him:
+- (a) is convicted of any offence punishable by death or a term of imprisonment of 2 years or more, unless (in the case of a person seeking election) he has obtained a pardon or has served his sentence or otherwise suffered the penalty imposed on him:
 - (b) *\[Repealed\]*
 
 shall be capable of being elected to be a member of a Board or of remaining as a member of a Board.
 
 (2) In any case to which subsection (1) of this section applies—
 
-- (a) The disqualification shall not take effect until the expiration of the time for appealing against the conviction and, in the event of an appeal against the conviction, until the appeal is determined; and
-- (b) The member concerned shall be deemed to have been granted leave of absence until the expiration of that time, and shall not be capable of acting as a member during the period of that leave of absence.
+- (a) the disqualification shall not take effect until the expiration of the time for appealing against the conviction and, in the event of an appeal against the conviction, until the appeal is determined; and
+- (b) the member concerned shall be deemed to have been granted leave of absence until the expiration of that time, and shall not be capable of acting as a member during the period of that leave of absence.
 
 <details><summary>Amendment history</summary>
 
@@ -480,7 +481,7 @@ shall be capable of being elected to be a member of a Board or of remaining as a
 - Subsection (1)(d) was repealed, as from 27 August 1953, by section 103(1) Local Elections and Polls Act 1953.
 - Subsection (1)(e) was repealed by section 9(1) Local Authorities (Members' Contracts) Act 1934.
 - Subsections (2) and (3) were inserted, as from 1 January 1955, by section 54(4) Criminal Justice Act 1954 (1954 No 50).
-- Section 29 was substituted, as from 17 June 1986, by section [12](../1986/21-local-government-amendment-act-1986.md#DLM92851) Local Government Amendment Act 1986 (1986 No 21).
+- Section 29 was substituted, as from 17 June 1986, by [section 12](../1986/21-local-government-amendment-act-1986.md#DLM92851) Local Government Amendment Act 1986 (1986 No 21).
 - Section 29(1)(b): repealed, on 10 September 2008, by [section 16(2)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404058) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Section 29(2): amended, on 10 September 2008, by [section 16(3)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404058) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 
@@ -492,8 +493,8 @@ shall be capable of being elected to be a member of a Board or of remaining as a
 
 Every person of or over the age of 18 years whose name appears on the valuation roll of a river district, or of any subdivision thereof,—
 
-- (a) As the occupier of any property in a district where rates are levied on all property therein:
-- (b) As the owner of any lands in a district where rates are levied on lands only—
+- (a) as the occupier of any property in a district where rates are levied on all property therein:
+- (b) as the owner of any lands in a district where rates are levied on lands only—
 
 shall be a ratepayer so long as such roll is in force and his name so appears thereon.
 
@@ -514,7 +515,7 @@ The Secretary shall cause to be compiled, not later than 21 days before the day 
 
 <details><summary>Amendment history</summary>
 
-- Sections 30A to 30C were inserted, as from 17 June 1986, by section [12](../1986/21-local-government-amendment-act-1986.md#DLM92851) Local Government Amendment Act 1986 (1986 No 21).
+- Sections 30A to 30C were inserted, as from 17 June 1986, by [section 12](../1986/21-local-government-amendment-act-1986.md#DLM92851) Local Government Amendment Act 1986 (1986 No 21).
 
 </details>
 
@@ -524,11 +525,11 @@ The Secretary shall cause to be compiled, not later than 21 days before the day 
 
 (1) The Secretary shall ensure that the ratepayers list is accessible in a public place within the district not later than 21 days before the day on which the election, by-election, or poll is to be held.
 
-(2) The Secretary shall give public notice of the place where the ratepayers list is available and the rights of persons under section [30C](#DLM173290) of this Act to object to the list.
+(2) The Secretary shall give public notice of the place where the ratepayers list is available and the rights of persons under [section 30C](#DLM173290) of this Act to object to the list.
 
 <details><summary>Amendment history</summary>
 
-- Sections 30A to 30C were inserted, as from 17 June 1986, by section [12](../1986/21-local-government-amendment-act-1986.md#DLM92851) Local Government Amendment Act 1986 (1986 No 21).
+- Sections 30A to 30C were inserted, as from 17 June 1986, by [section 12](../1986/21-local-government-amendment-act-1986.md#DLM92851) Local Government Amendment Act 1986 (1986 No 21).
 
 </details>
 
@@ -542,14 +543,14 @@ The Secretary shall cause to be compiled, not later than 21 days before the day 
 
 (3) The ratepayers list shall come into force—
 
-- (a) Immediately after all objections have been determined and any necessary alterations made; or
-- (b) Where there are no objections, on the day after the last day for objections—
+- (a) immediately after all objections have been determined and any necessary alterations made; or
+- (b) where there are no objections, on the day after the last day for objections—
 
 and shall remain in force until another rate-payers list comes into force.
 
 <details><summary>Amendment history</summary>
 
-- Sections 30A to 30C were inserted, as from 17 June 1986, by section [12](../1986/21-local-government-amendment-act-1986.md#DLM92851) Local Government Amendment Act 1986 (1986 No 21).
+- Sections 30A to 30C were inserted, as from 17 June 1986, by [section 12](../1986/21-local-government-amendment-act-1986.md#DLM92851) Local Government Amendment Act 1986 (1986 No 21).
 
 </details>
 
@@ -601,8 +602,8 @@ If any person is elected a member of the Board for 2 or more subdivisions, he sh
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was repealed, as from 4 December 1913, by section [6(3)](../1913/35-river-boards-amendment-act-1913.md#DLM180324) River Boards Amendment Act 1913 (1913 No 35).
-- The word “Secretary” was substituted, as from 22 October 1952, for the word “Clerk” by section [2(3)](../1952/48-river-boards-amendment-act-1952.md#DLM267009) River Boards Amendment Act 1952 (1952 No 48).
+- Subsection (2) was repealed, as from 4 December 1913, by [section 6(3)](../1913/35-river-boards-amendment-act-1913.md#DLM180324) River Boards Amendment Act 1913 (1913 No 35).
+- The word “Secretary” was substituted, as from 22 October 1952, for the word “Clerk” by [section 2(3)](../1952/48-river-boards-amendment-act-1952.md#DLM267009) River Boards Amendment Act 1952 (1952 No 48).
 
 </details>
 
@@ -618,14 +619,14 @@ During any vacancy in the Board the continuing members thereof shall have power 
 
 #### 36 Acting when disqualified
 
-Any person who acts as a member of the Board without being duly qualified, or after he has become disqualified or while on leave of absence pursuant to subsection [(2)](#DLM173277) or subsection (3) of section 29 of this Act, shall incur a penalty not exceeding $100 for every such offence, to be recovered by any person, with costs of suit, in any Court of competent jurisdiction; and in any proceeding for the recovery of such penalty the burden of proving his qualification shall be on the person against whom such proceeding is taken.
+Any person who acts as a member of the Board without being duly qualified, or after he has become disqualified or while on leave of absence pursuant to subsection (2) or subsection (3) of section 29 of this Act, shall incur a penalty not exceeding $100 for every such offence, to be recovered by any person, with costs of suit, in any Court of competent jurisdiction; and in any proceeding for the recovery of such penalty the burden of proving his qualification shall be on the person against whom such proceeding is taken.
 
 1884 No 49 s 37
 
 <details><summary>Amendment history</summary>
 
 - Section 36 was amended, as from 1 January 1955, by section 54(4) Criminal Justice Act 1954 (1954 No 50) by inserting the words “or while on leave of absence pursuant to subsection (2) or subsection (3) of section 29 of this Act,”.
-- The expression “$100” was substituted, as from 10 July 1967, for the expression “fifty pounds” pursuant to section [7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+- The expression “$100” was substituted, as from 10 July 1967, for the expression “fifty pounds” pursuant to [section 7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
 
 </details>
 
@@ -639,7 +640,7 @@ Upon prima facie proof, by affidavit or otherwise, that the Chairman or any memb
 
 <details><summary>Amendment history</summary>
 
-- The words “District Court Judge” were substituted, as from 1 April 1980, for the words “Magistrate” pursuant to section [18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125).
+- The words “District Court Judge” were substituted, as from 1 April 1980, for the words “Magistrate” pursuant to [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125).
 
 </details>
 
@@ -653,7 +654,7 @@ If on the return of such summons it appears to the District Court Judge, on affi
 
 <details><summary>Amendment history</summary>
 
-- The words “District Court Judge” were substituted, as from 1 April 1980, for the words “Magistrate” pursuant to section [18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125).
+- The words “District Court Judge” were substituted, as from 1 April 1980, for the words “Magistrate” pursuant to [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125).
 
 </details>
 
@@ -667,7 +668,7 @@ In any such proceeding the District Court Judge may exercise all the powers he m
 
 <details><summary>Amendment history</summary>
 
-- The words “District Court Judge” were substituted, as from 1 April 1980, for the words “Magistrate” pursuant to section [18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125).
+- The words “District Court Judge” were substituted, as from 1 April 1980, for the words “Magistrate” pursuant to [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125).
 
 </details>
 
@@ -681,7 +682,7 @@ Any affidavit used or made in any such proceeding may be sworn before any person
 
 <details><summary>Amendment history</summary>
 
-- The words “High Court” were substituted, as from 1 April 1980, for the words the “Supreme Court” pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- The words “High Court” were substituted, as from 1 April 1980, for the words the “Supreme Court” pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
@@ -695,8 +696,8 @@ No questions which may be tried under the provisions of this Act relating to ous
 
 <details><summary>Amendment history</summary>
 
-- The words “High Court” were substituted, as from 1 April 1980, for the words “Supreme Court” pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
-- The words “District Court” were substituted, as from 1 April 1980, for the words “Magistrates Court” pursuant to section [18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125).
+- The words “High Court” were substituted, as from 1 April 1980, for the words “Supreme Court” pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- The words “District Court” were substituted, as from 1 April 1980, for the words “Magistrates Court” pursuant to [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125).
 
 </details>
 
@@ -721,9 +722,9 @@ The Board shall be deemed to be a local authority within the meaning of the [Loc
 <details><summary>Amendment history</summary>
 
 - Section 43 was amended, as from 29 June 1988, by section 208(1) Rating Powers Act 1988 (1988 No 97) by substituting the words “The Board shall be deemed to be a local authority within the meaning of the Rating Powers Act 1988” for the words “The Board shall be deemed to be a local authority within the meaning of the Rating Powers Act 1967”.
-- Section 43 was amended, as from 1 July 2003, by section [137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) Local Government (Rating) Act 2002 (2002 No 6) by substituting the words “Local Government (Rating) Act 2002” for the words “Rating Powers Act 1988”. *See* section [137(2)](../2002/6-local-government-rating-act-2002.md#DLM133500) of that Act as to the savings provision that provides that the changes apply for the purpose of rating in a financial year that begins on or after 1 July 2003.
+- Section 43 was amended, as from 1 July 2003, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) Local Government (Rating) Act 2002 (2002 No 6) by substituting the words “Local Government (Rating) Act 2002” for the words “Rating Powers Act 1988”. *See* [section 137(2)](../2002/6-local-government-rating-act-2002.md#DLM133500) of that Act as to the savings provision that provides that the changes apply for the purpose of rating in a financial year that begins on or after 1 July 2003.
 - The Public Works Act 1908 (1908 No 160) was substituted, as from 6 October 1928, by a reference to the Public Works Act 1928 by section 346 Public Works Act 1928 (1928 No 21).
-- That reference was in turn substituted, as from 1 February 1982, by section [248(1)](../1981/35-public-works-act-1981.md#DLM48604) Public Works Act 1981 (1981 No 35).
+- That reference was in turn substituted, as from 1 February 1982, by [section 248(1)](../1981/35-public-works-act-1981.md#DLM48604) Public Works Act 1981 (1981 No 35).
 
 </details>
 
@@ -782,7 +783,7 @@ The Chairman shall come into office on his election, and shall hold office until
 <details><summary>Amendment history</summary>
 
 - Section 48A was inserted, as from 1 December 1950, by section 30 Statutes Amendment Act 1950 (1950 No 91).
-- In subsection (1) the expression “one hundred dollars” was substituted, as from 10 July 1967, for the expression “fifty pounds” pursuant to section [7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+- In subsection (1) the expression “one hundred dollars” was substituted, as from 10 July 1967, for the expression “fifty pounds” pursuant to [section 7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
 - Subsection (1) was further amended, as from 13 December 1968, by section 2(1) River Boards Amendment Act 1968 (1968 No 104) by substituting the expression “two hundred dollars” for the expression “one hundred dollars”.
 - Subsection (1) was further amended, as from 8 December 1971, by section 2(1) River Boards Amendment Act 1971 (1971 No 126) by substituting the expression “$250” for the expression “two hundred dollars”.
 - Subsection (1) was further amended, as from 9 October 1975, by section 2(1) River Boards Amendment Act 1975 (1975 No 102) by substituting the expression “$400” for the expression “$250”.
@@ -790,7 +791,7 @@ The Chairman shall come into office on his election, and shall hold office until
 - Section 48A was substituted, as from 19 October 1978, by section 2(1) River Boards Amendment Act 1978 (1978 No 122).
 - Subsection (1) was amended, as from 13 January 1981, by section 2(1) River Boards Amendment Act 1980 (1980 No 140) by substituting the words “the amount for the time being fixed in that behalf by the Minister of Local Government, with the concurrence of the Minister of Finance, out of the funds of the Board as the Board from time to time fixes” for the words “\[$400\], out of the funds of the Board as the Board from time to time fixes, but no alteration in the amount of that allowance shall take effect during the term of office of any Chairman”.
 - Subsection (2) was repealed, as from 13 January 1981, by section 2(3)(a) of the River Boards Amendment Act 1980 (1980 No 140).
-- Section 48A was repealed, as from 29 March 1985, by section [39(3)](../1985/60-local-government-amendment-act-1985.md#DLM75660) Local Government Amendment Act 1985 (1985 No 60).
+- Section 48A was repealed, as from 29 March 1985, by [section 39(3)](../1985/60-local-government-amendment-act-1985.md#DLM75660) Local Government Amendment Act 1985 (1985 No 60).
 
 </details>
 
@@ -816,7 +817,7 @@ The Chairman may resign his office by writing under his hand delivered to the Bo
 
 <details><summary>Amendment history</summary>
 
-- The word “Secretary” was substituted, as from 22 October 1952, for the word “Clerk” by section [2(3)](../1952/48-river-boards-amendment-act-1952.md#DLM267009) River Boards Amendment Act 1952 (1952 No 48).
+- The word “Secretary” was substituted, as from 22 October 1952, for the word “Clerk” by [section 2(3)](../1952/48-river-boards-amendment-act-1952.md#DLM267009) River Boards Amendment Act 1952 (1952 No 48).
 
 </details>
 
@@ -830,7 +831,7 @@ The Chairman or the Secretary shall give notice in writing to each of the member
 
 <details><summary>Amendment history</summary>
 
-- The word “Secretary” was substituted, as from 22 October 1952, for the word “Clerk” by section [2(3)](../1952/48-river-boards-amendment-act-1952.md#DLM267009) River Boards Amendment Act 1952 (1952 No 48).
+- The word “Secretary” was substituted, as from 22 October 1952, for the word “Clerk” by [section 2(3)](../1952/48-river-boards-amendment-act-1952.md#DLM267009) River Boards Amendment Act 1952 (1952 No 48).
 
 </details>
 
@@ -872,7 +873,7 @@ Any meeting of the Board may be adjourned; and if a quorum is not present within
 
 <details><summary>Amendment history</summary>
 
-- The word “Secretary” was substituted, as from 22 October 1952, for the word “Clerk” by section [2(3)](../1952/48-river-boards-amendment-act-1952.md#DLM267009) River Boards Amendment Act 1952 (1952 No 48).
+- The word “Secretary” was substituted, as from 22 October 1952, for the word “Clerk” by [section 2(3)](../1952/48-river-boards-amendment-act-1952.md#DLM267009) River Boards Amendment Act 1952 (1952 No 48).
 
 </details>
 
@@ -914,7 +915,7 @@ The Board may at any time hold a special meeting, to be called either on a resol
 
 <details><summary>Amendment history</summary>
 
-- The word “Secretary” was substituted, as from 22 October 1952, for the word “Clerk” by section [2(3)](../1952/48-river-boards-amendment-act-1952.md#DLM267009) River Boards Amendment Act 1952 (1952 No 48).
+- The word “Secretary” was substituted, as from 22 October 1952, for the word “Clerk” by [section 2(3)](../1952/48-river-boards-amendment-act-1952.md#DLM267009) River Boards Amendment Act 1952 (1952 No 48).
 
 </details>
 
@@ -924,11 +925,11 @@ The Board may at any time hold a special meeting, to be called either on a resol
 
 The power given by this Act to do anything by special order shall be exercised by the Board only as follows:
 
-- (a) The resolution to do such thing shall be passed at a special meeting:
-- (b) The resolution shall be confirmed at a subsequent meeting (either ordinary or special) held not sooner than the 28th day after the day of the special meeting, and not later than the 42nd day after that special meeting:
-- (c) Public notice of the place and date fixed for the subsequent meeting and of the purport of the resolution shall be given twice during the period of 28 days immediately preceding the date of the subsequent meeting, with an interval of not less than 14 days between the 2 notifications:
-- (d) Written notice of the time and place of the subsequent meeting, under the hand of the Secretary, shall be given to each member of the Board one clear day before the subsequent meeting, which notice shall refer to the said resolution:
-- (e) The notice directed to be given by paragraph [(d)](#DLM173555) of this section shall suffice, even though the subsequent meeting may be a special meeting.
+- (a) the resolution to do such thing shall be passed at a special meeting:
+- (b) the resolution shall be confirmed at a subsequent meeting (either ordinary or special) held not sooner than the 28th day after the day of the special meeting, and not later than the 42nd day after that special meeting:
+- (c) public notice of the place and date fixed for the subsequent meeting and of the purport of the resolution shall be given twice during the period of 28 days immediately preceding the date of the subsequent meeting, with an interval of not less than 14 days between the 2 notifications:
+- (d) written notice of the time and place of the subsequent meeting, under the hand of the Secretary, shall be given to each member of the Board one clear day before the subsequent meeting, which notice shall refer to the said resolution:
+- (e) the notice directed to be given by paragraph (d) of this section shall suffice, even though the subsequent meeting may be a special meeting.
 
 <details><summary>Amendment history</summary>
 
@@ -966,7 +967,7 @@ The Secretary shall keep the minutes of the proceedings of the Board in a book, 
 
 <details><summary>Amendment history</summary>
 
-- The word “Secretary” was substituted, as from 22 October 1952, for the word “Clerk” by section [2(3)](../1952/48-river-boards-amendment-act-1952.md#DLM267009) River Boards Amendment Act 1952 (1952 No 48).
+- The word “Secretary” was substituted, as from 22 October 1952, for the word “Clerk” by [section 2(3)](../1952/48-river-boards-amendment-act-1952.md#DLM267009) River Boards Amendment Act 1952 (1952 No 48).
 
 </details>
 
@@ -988,7 +989,7 @@ All minutes of meetings, and books of account and transactions of the Board, sha
 
 <details><summary>Amendment history</summary>
 
-- The expression “$10” was substituted, as from 10 July 1967, for the expression “five pounds” pursuant to section [7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+- The expression “$10” was substituted, as from 10 July 1967, for the expression “five pounds” pursuant to [section 7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
 
 </details>
 
@@ -1002,7 +1003,7 @@ All minutes of meetings, and books of account and transactions of the Board, sha
 
 <details><summary>Amendment history</summary>
 
-- Section 66 was amended, as from 4 December 1913, by section [8](../1913/35-river-boards-amendment-act-1913.md#DLM180327) River Boards Amendment Act 1913 (1913 No 35) by substituting the words “who are required to travel not less than 5 miles (counting one way only) on the business of the Board” for the words “living at a distance of over five miles from the ordinary place of meeting”.
+- Section 66 was amended, as from 4 December 1913, by [section 8](../1913/35-river-boards-amendment-act-1913.md#DLM180327) River Boards Amendment Act 1913 (1913 No 35) by substituting the words “who are required to travel not less than 5 miles (counting one way only) on the business of the Board” for the words “living at a distance of over five miles from the ordinary place of meeting”.
 - Section 66 was substituted, as from 10 May 1956, by section 2(1) River Boards Amendment Act 1956 (1956 No 8).
 
 </details>
@@ -1017,8 +1018,8 @@ All minutes of meetings, and books of account and transactions of the Board, sha
 - The original section 66A was amended, as from 8 December 1971, by section 3 River Boards Amendment Act 1971 (1971 No 126) by substituting the expressions “a rate fixed by the Board not exceeding $5” and “$260” for the expressions “the rate of three dollars” and “one hundred and fifty-six dollars”.
 - Section 66A was substituted, as from 19 October 1978, by section 3(1) River Boards Amendment Act 1978 (1978 No 122).
 - The previous section 66A was amended, as from 13 January 1981, by section 2(2) River Boards Amendment Act 1980 (1980 No 140) by substituting the words “the amount for the time being fixed in that behalf by the Minister of Local Government, with the concurrence of the Minister of Finance” for the expression “$9”.
-- Section 66A was substituted, as from 30 March 1985, by section [39(2)](../1985/60-local-government-amendment-act-1985.md#DLM75660) Local Government Amendment Act 1985 (1985 No 60).
-- Section 66A was repealed, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Section 66A was substituted, as from 30 March 1985, by [section 39(2)](../1985/60-local-government-amendment-act-1985.md#DLM75660) Local Government Amendment Act 1985 (1985 No 60).
+- Section 66A was repealed, as from 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* [sections 273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
 
 </details>
 
@@ -1070,7 +1071,7 @@ Any Board may from time to time enter into contracts of insurance, insuring memb
 
 <details><summary>Amendment history</summary>
 
-- Section 68 was repealed, as from 23 October 1959, by section [5(2)](../1959/98-public-bodies-contracts-act-1959.md#DLM324234) Public Bodies Contracts Act 1959 (1959 No 98).
+- Section 68 was repealed, as from 23 October 1959, by [section 5(2)](../1959/98-public-bodies-contracts-act-1959.md#DLM324234) Public Bodies Contracts Act 1959 (1959 No 98).
 
 </details>
 
@@ -1087,7 +1088,7 @@ No contract the amount whereof exceeds $400 shall, except in cases of urgent nec
 <details><summary>Amendment history</summary>
 
 - Section 69 was amended, as from 10 May 1956, by section 3 River Boards Amendment Act 1956 (1956 No 8) by substituting the expression “£200” for the expression “twenty pounds”.
-- The expression “$400” was substituted, as from 10 July 1967, for the expression “£200” pursuant to section [7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+- The expression “$400” was substituted, as from 10 July 1967, for the expression “£200” pursuant to [section 7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
 
 </details>
 
@@ -1131,7 +1132,7 @@ The Board may compound with any person for such sum of money or other recompense
 
 #### 74 Power to take lands
 
-(1) Parts [2](../1981/35-public-works-act-1981.md#DLM45772), [5](../1981/35-public-works-act-1981.md#DLM46329) and [7](../1981/35-public-works-act-1981.md#DLM46992) of the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) shall be read with this Act as if the words “River Board” and “river works” had respectively been inserted in the aforesaid Parts in place of the words “local authority” and “local works” respectively.
+(1) [Parts 2](../1981/35-public-works-act-1981.md#DLM45772), [5](../1981/35-public-works-act-1981.md#DLM46329) and [7](../1981/35-public-works-act-1981.md#DLM46992) of the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) shall be read with this Act as if the words “River Board” and “river works” had respectively been inserted in the aforesaid Parts in place of the words “local authority” and “local works” respectively.
 
 (2) The Board may, in the manner provided by the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426), take or otherwise acquire land required for any river works which such Board is by this or any special Act authorised to undertake; and all such works shall be deemed to be local works within the meaning of the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426).
 
@@ -1140,7 +1141,7 @@ The Board may compound with any person for such sum of money or other recompense
 <details><summary>Amendment history</summary>
 
 - References to the Public Works Act 1908 were substituted, as from 6 October 1928, by references to the Public Works Act 1928 by section 346 Public Works Act 1928 (1928 No 21).
-- That Act was in turn repealed, as from 1 February 1982, by section [248(1)](../1981/35-public-works-act-1981.md#DLM48604) Public Works Act 1981 (1981 No 35).
+- That Act was in turn repealed, as from 1 February 1982, by [section 248(1)](../1981/35-public-works-act-1981.md#DLM48604) Public Works Act 1981 (1981 No 35).
 - The Public Works Act 1981 and Parts 2, 5 and 7 of that Act were substituted for the repealed Public Works Act 1908, and Parts 2 to 5 of that Act.
 
 </details>
@@ -1156,7 +1157,7 @@ The Board may, in the manner provided by the [Public Works Act 1981](../1981/35-
 <details><summary>Amendment history</summary>
 
 - References to the Public Works Act 1908 were substituted, as from 6 October 1928, by references to the Public Works Act 1928 by section 346 Public Works Act 1928 (1928 No 21).
-- That Act was in turn repealed, as from 1 February 1982, by section [248(1)](../1981/35-public-works-act-1981.md#DLM48604) Public Works Act 1981 (1981 No 35).
+- That Act was in turn repealed, as from 1 February 1982, by [section 248(1)](../1981/35-public-works-act-1981.md#DLM48604) Public Works Act 1981 (1981 No 35).
 
 </details>
 
@@ -1166,24 +1167,21 @@ The Board may, in the manner provided by the [Public Works Act 1981](../1981/35-
 
 The Board shall, in addition to any other powers given to it by this Act, have and possess the following powers, that is to say:
 
-- (a) It may, without any previous agreement with the owner or occupier of any land within the district, on giving 24 hours' notice, enter on any such land, whether the same is Crown land or not, and take levels of the same:
-- (b) It may enter on, take, and hold any such land for the purposes of this Act:
-- (c) It may from time to time make, maintain, alter, or discontinue any protective works or any other works whatsoever on any land to be taken as aforesaid, or on any land bounded or intersected by any river or stream under its control or within its jurisdiction, or on any such river or stream, for the purpose of preventing or lessening any damage which may be threatened or has actually occurred by the overflow of any such river or stream or from the breaking of the banks of the same:
-- (d) It may from time to time divert, impound, or take away any water from any such river or stream, or alter the course of the same:
-
-  Provided that any such power shall be exercised subject to the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
-
-- (e) It may for any of the purposes aforesaid, at all reasonable times, by itself, its servants or workmen, and with or without carriages loaded or unloaded, enter into and pass through and over any lands within the district for the purpose of carrying out any works to be constructed under this Act, and for the purpose of maintaining and repairing any existing works, doing thereby no unnecessary or avoidable damage to such lands:
-- (f) It may lay or deposit on any such lands any materials whatsoever to be used in the maintenance or construction of any such works, and may erect thereon any temporary shelter for any workmen or persons engaged in such maintenance or construction, causing thereby as little damage or inconvenience as may be.
-
-  Provided that any such power shall be exercised subject to the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+- (a) it may, without any previous agreement with the owner or occupier of any land within the district, on giving 24 hours' notice, enter on any such land, whether the same is Crown land or not, and take levels of the same:
+- (b) it may enter on, take, and hold any such land for the purposes of this Act:
+- (c) it may from time to time make, maintain, alter, or discontinue any protective works or any other works whatsoever on any land to be taken as aforesaid, or on any land bounded or intersected by any river or stream under its control or within its jurisdiction, or on any such river or stream, for the purpose of preventing or lessening any damage which may be threatened or has actually occurred by the overflow of any such river or stream or from the breaking of the banks of the same:
+- (d) it may from time to time divert, impound, or take away any water from any such river or stream, or alter the course of the same:
+- Provided that any such power shall be exercised subject to the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+- (e) it may for any of the purposes aforesaid, at all reasonable times, by itself, its servants or workmen, and with or without carriages loaded or unloaded, enter into and pass through and over any lands within the district for the purpose of carrying out any works to be constructed under this Act, and for the purpose of maintaining and repairing any existing works, doing thereby no unnecessary or avoidable damage to such lands:
+- (f) it may lay or deposit on any such lands any materials whatsoever to be used in the maintenance or construction of any such works, and may erect thereon any temporary shelter for any workmen or persons engaged in such maintenance or construction, causing thereby as little damage or inconvenience as may be.
+- Provided that any such power shall be exercised subject to the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 1884 No 49 s 78
 
 <details><summary>Amendment history</summary>
 
-- The proviso to paragraph (d) was inserted, as from 1 October 1991, by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
-- The proviso to paragraph (f) was inserted, as from 1 October 1991, by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
+- The proviso to paragraph (d) was inserted, as from 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
+- The proviso to paragraph (f) was inserted, as from 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
 
 </details>
 
@@ -1202,7 +1200,7 @@ The Board shall, in addition to any other powers given to it by this Act, have a
 <details><summary>Amendment history</summary>
 
 - Subsection (2) was amended, as from 8 November 1974, by section 2(a) and (b) of the River Boards Amendment Act 1974 (1974 No 119) by substituting the words “1.5 kilometres” and “said distance” for the words “one mile” and “aforesaid mile”.
-- The expression “$10” was substituted, as from 10 July 1967, for the expression “five pounds” pursuant to section [7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+- The expression “$10” was substituted, as from 10 July 1967, for the expression “five pounds” pursuant to [section 7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
 
 </details>
 
@@ -1232,14 +1230,15 @@ shall be and the same are hereby vested in and shall be deemed to be the propert
 
 Every person who wilfully or maliciously—
 
-- (a) Stops or obstructs any river, stream, or watercourse that is under the jurisdiction of the Board; or
-- (b) Destroys, damages, stops, or obstructs any river works or drainage works belonging to or under the jurisdiction of the Board,—
+- (a) stops or obstructs any river, stream, or watercourse that is under the jurisdiction of the Board; or
+- (b) destroys, damages, stops, or obstructs any river works or drainage works belonging to or under the jurisdiction of the Board,—
 
-commits an offence, and is liable on summary conviction before a District Court Judge to imprisonment for a term not exceeding 12 months or to a fine not exceeding $200.
+commits an offence, and is liable on conviction before a District Court Judge to imprisonment for a term not exceeding 12 months or to a fine not exceeding $200.
 
 <details><summary>Amendment history</summary>
 
 - Section 79 was substituted, as from 10 May 1956, by section 4 River Boards Amendment Act 1956 (1956 No 8).
+- Section 79: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1284,8 +1283,8 @@ Any local authority to whom, under any contract made in pursuance of either of t
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 1 April 1980, by section [8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59) by substituting the words “County Council or District Council part of whose district immediately before its constitution was or formed part of a county and any River Board within that county or district” for the words “Council of any County and any River Board within such county”.
-- Section 83 was repealed, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Subsection (1) was amended, as from 1 April 1980, by [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59) by substituting the words “County Council or District Council part of whose district immediately before its constitution was or formed part of a county and any River Board within that county or district” for the words “Council of any County and any River Board within such county”.
+- Section 83 was repealed, as from 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* [sections 273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
 
 </details>
 
@@ -1326,7 +1325,7 @@ Nothing in this Act shall prejudice or affect any power or authority vested in H
 
 <details><summary>Amendment history</summary>
 
-- Section 86(1) was substituted, as from 1 October 1991, by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
+- Section 86(1) was substituted, as from 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
 - In subsection (2), sections 176 to 182 of the Harbours Act 1950 were substituted, as from 15 October 1950, for sections 148 to 155 of the repealed Harbours Act 1908.
 
 </details>
@@ -1340,9 +1339,9 @@ Nothing in this Act shall prejudice or affect any power or authority vested in H
 <details><summary>Amendment history</summary>
 
 - Section 87 was repealed, as from 28 June 1988, by section 209(1) Rating Powers Act 1988 (1988 No 97).
-- Subsections (1) and (3) were amended, as from 2 November 1910, by section [7](../1910/23-river-boards-amendment-act-1910.md#DLM176954) River Boards Amendment Act 1910 (1910 No 23) by omitting the words “by special order”.
-- Subsection (4) was amended, as from 2 November 1910, by section [7](../1910/23-river-boards-amendment-act-1910.md#DLM176954) River Boards Amendment Act 1910 (1910 No 23) by substituting the word “direction” for the words “special order”.
-- Subsection (2) was substituted, as from 22 October 1952, by section [3](../1952/48-river-boards-amendment-act-1952.md#DLM267010) River Boards Amendment Act 1952 (1952 No 48).
+- Subsections (1) and (3) were amended, as from 2 November 1910, by [section 7](../1910/23-river-boards-amendment-act-1910.md#DLM176954) River Boards Amendment Act 1910 (1910 No 23) by omitting the words “by special order”.
+- Subsection (4) was amended, as from 2 November 1910, by [section 7](../1910/23-river-boards-amendment-act-1910.md#DLM176954) River Boards Amendment Act 1910 (1910 No 23) by substituting the word “direction” for the words “special order”.
+- Subsection (2) was substituted, as from 22 October 1952, by [section 3](../1952/48-river-boards-amendment-act-1952.md#DLM267010) River Boards Amendment Act 1952 (1952 No 48).
 - The Rating Act 1925 was substituted, as from 1 April 1968, by a reference to the Rating Act 1967 pursuant to section 177(1) Rating Act 1967 (1967 No 123).
 
 </details>
@@ -1355,8 +1354,8 @@ Nothing in this Act shall prejudice or affect any power or authority vested in H
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was repealed, and the words “by special order” were omitted, as from 2 November 1910, by section [7](../1910/23-river-boards-amendment-act-1910.md#DLM176954) River Boards Amendment Act 1910 (1910 No 23).
-- Section 88 was repealed, as from 4 December 1913, by section [11(1)](../1913/35-river-boards-amendment-act-1913.md#DLM180336) River Boards Amendment Act 1913 (1913 No 35).
+- Subsection (2) was repealed, and the words “by special order” were omitted, as from 2 November 1910, by [section 7](../1910/23-river-boards-amendment-act-1910.md#DLM176954) River Boards Amendment Act 1910 (1910 No 23).
+- Section 88 was repealed, as from 4 December 1913, by [section 11(1)](../1913/35-river-boards-amendment-act-1913.md#DLM180336) River Boards Amendment Act 1913 (1913 No 35).
 
 </details>
 
@@ -1394,7 +1393,7 @@ Provided that if such tenant or occupier has the power or right to purchase the 
 - The Local Bodies Loans Act 1908 (1908 No 106) was repealed, as from 11 December 1913, by section 115(1) Local Bodies Loans Act 1913 (1913 No 30).
 - That Act was in turn repealed, as from 1 October 1926, by section 126(1) Local Bodies Loans Act 1926 (1926 No 14).
 - That Act was in turn repealed, as from 1 April 1957, by section 135(1) Local Authorities Loans Act 1956 (1956 No 63).
-- That Act was in turn repealed, as from 1 July 1998, by section [17(1)](../1996/83-local-government-amendment-act-no-3-1996.md#DLM394153) Local Government Amendment Act (No 3) 1996 (1996 No 83).
+- That Act was in turn repealed, as from 1 July 1998, by [section 17(1)](../1996/83-local-government-amendment-act-no-3-1996.md#DLM394153) Local Government Amendment Act (No 3) 1996 (1996 No 83).
 
 </details>
 
@@ -1407,7 +1406,7 @@ Provided that if such tenant or occupier has the power or right to purchase the 
 <details><summary>Amendment history</summary>
 
 - Sections 90 to 92 were repealed, as from 28 June 1988, by section 209(1) Rating Powers Act 1988 (1988 No 97).
-- Section 92 was amended, as from 2 November 1910, by section [7](../1910/23-river-boards-amendment-act-1910.md#DLM176954) River Boards Amendment Act 1910 (1910 No 23) by substituting the words “When any rate is made and levied by the Board of any district under the foregoing provisions of this Act” for the words “When any special order making or levying any rate is made by the Board of any district”.
+- Section 92 was amended, as from 2 November 1910, by [section 7](../1910/23-river-boards-amendment-act-1910.md#DLM176954) River Boards Amendment Act 1910 (1910 No 23) by substituting the words “When any rate is made and levied by the Board of any district under the foregoing provisions of this Act” for the words “When any special order making or levying any rate is made by the Board of any district”.
 
 </details>
 
@@ -1421,7 +1420,7 @@ Provided that if such tenant or occupier has the power or right to purchase the 
 
 <details><summary>Amendment history</summary>
 
-- Section 93 was repealed, as from 4 December 1913, by section [11(1)](../1913/35-river-boards-amendment-act-1913.md#DLM180336) River Boards Amendment Act 1913 (1913 No 35).
+- Section 93 was repealed, as from 4 December 1913, by [section 11(1)](../1913/35-river-boards-amendment-act-1913.md#DLM180336) River Boards Amendment Act 1913 (1913 No 35).
 
 </details>
 
@@ -1433,7 +1432,7 @@ Provided that if such tenant or occupier has the power or right to purchase the 
 
 <details><summary>Amendment history</summary>
 
-- Section 94 was repealed, as from 4 December 1913, by section [11(1)](../1913/35-river-boards-amendment-act-1913.md#DLM180336) River Boards Amendment Act 1913 (1913 No 35).
+- Section 94 was repealed, as from 4 December 1913, by [section 11(1)](../1913/35-river-boards-amendment-act-1913.md#DLM180336) River Boards Amendment Act 1913 (1913 No 35).
 
 </details>
 
@@ -1460,7 +1459,7 @@ Provided that if such tenant or occupier has the power or right to purchase the 
 
 - Sections 95 to 105 were repealed, as from 28 June 1988, by section 209(1) Rating Powers Act 1988 (1988 No 97).
 - The words “or fixing of proportions” were inserted, as from 10 May 1956, by section 6(3) River Boards Amendment Act 1956 (1956 No 8).
-- In paragraph (a) the word “classify” was substituted, as from 4 December 1913, for the words “specify the actual liability to damage” by section [11(2)](../1913/35-river-boards-amendment-act-1913.md#DLM180336) River Boards Amendment Act 1913 (1913 No 35).
+- In paragraph (a) the word “classify” was substituted, as from 4 December 1913, for the words “specify the actual liability to damage” by [section 11(2)](../1913/35-river-boards-amendment-act-1913.md#DLM180336) River Boards Amendment Act 1913 (1913 No 35).
 - Paragraph (c) was inserted, as from 10 May 1956, by section 6(4) River Boards Amendment Act 1956 (1956 No 8).
 
 </details>
@@ -1474,8 +1473,8 @@ Provided that if such tenant or occupier has the power or right to purchase the 
 <details><summary>Amendment history</summary>
 
 - Sections 95 to 105 were repealed, as from 28 June 1988, by section 209(1) Rating Powers Act 1988 (1988 No 97).
-- The reference to the “Registrar” was substituted, as from 1 January 1949, for a reference to the “Clerk” by section [12(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 (1947 No 16).
-- The words “District Court” were substituted, as from 1 April 1980, for the words “Magistrates Court” pursuant to section [18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125).
+- The reference to the “Registrar” was substituted, as from 1 January 1949, for a reference to the “Clerk” by [section 12(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 (1947 No 16).
+- The words “District Court” were substituted, as from 1 April 1980, for the words “Magistrates Court” pursuant to [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125).
 
 </details>
 
@@ -1488,7 +1487,7 @@ Provided that if such tenant or occupier has the power or right to purchase the 
 <details><summary>Amendment history</summary>
 
 - Sections 95 to 105 were repealed, as from 28 June 1988, by section 209(1) Rating Powers Act 1988 (1988 No 97).
-- The words “District Court” and “District Court Judge” were substituted, as from 1 April 1980, for the words “Magistrates Court” and “Magistrate” pursuant to section [18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125).
+- The words “District Court” and “District Court Judge” were substituted, as from 1 April 1980, for the words “Magistrates Court” and “Magistrate” pursuant to [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125).
 
 </details>
 
@@ -1513,7 +1512,7 @@ Provided that if such tenant or occupier has the power or right to purchase the 
 <details><summary>Amendment history</summary>
 
 - Sections 95 to 105 were repealed, as from 28 June 1988, by section 209(1) Rating Powers Act 1988 (1988 No 97).
-- The words “District Court Judge” were substituted, as from 1 April 1980, for the words “Magistrate” pursuant to section [18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125).
+- The words “District Court Judge” were substituted, as from 1 April 1980, for the words “Magistrate” pursuant to [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125).
 
 </details>
 
@@ -1545,7 +1544,7 @@ Provided that if such tenant or occupier has the power or right to purchase the 
 
 <details><summary>Amendment history</summary>
 
-- The expressions “ten cents in the dollar” and “three-eighths of a cent in the dollar” were substituted, as from 10 July 1967, for the expressions “one shilling in the pound” and “three-farthings in the pound” pursuant to section [7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+- The expressions “ten cents in the dollar” and “three-eighths of a cent in the dollar” were substituted, as from 10 July 1967, for the expressions “one shilling in the pound” and “three-farthings in the pound” pursuant to [section 7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
 - Section 102 was repealed, as from 1 April 1968, by section 177(1) Rating Act 1967 (1967 No 123).
 
 </details>
@@ -1611,8 +1610,8 @@ Provided that if such tenant or occupier has the power or right to purchase the 
 - The Local Bodies Loans Act 1908 was repealed, as from 11 December 1913, by section 115(1) Local Bodies Loans Act 1913 (1913 No 30).
 - That reference was in turn substituted, as from 1 October 1926, by section 126(1) Local Bodies Loans Act 1926 (1926 No 14).
 - That reference was in turn substituted, as from 1 April 1957, by section 135(1) Local Authorities Loans Act 1956 (1956 No 63).
-- That Act was in turn repealed, as from 1 July 1998, by section [17(1)](../1996/83-local-government-amendment-act-no-3-1996.md#DLM394153) Local Government Amendment Act (No 3) 1996 (1996 No 83).
-- Sections 107 and 108 were repealed, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- That Act was in turn repealed, as from 1 July 1998, by [section 17(1)](../1996/83-local-government-amendment-act-no-3-1996.md#DLM394153) Local Government Amendment Act (No 3) 1996 (1996 No 83).
+- Sections 107 and 108 were repealed, as from 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* [sections 273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
 
 </details>
 
@@ -1627,7 +1626,7 @@ Provided that if such tenant or occupier has the power or right to purchase the 
 - The Local Bodies Loans Act 1908 was repealed, as from 11 December 1913, by section 115(1) Local Bodies Loans Act 1913 (1913 No 30).
 - That reference was in turn substituted, as from 1 October 1926, by section 126(1) Local Bodies Loans Act 1926 (1926 No 14).
 - That reference was in turn substituted, as from 1 April 1957, by section 135(1) Local Authorities Loans Act 1956 (1956 No 63).
-- Sections 107 and 108 were repealed, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Sections 107 and 108 were repealed, as from 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* [sections 273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
 
 </details>
 
@@ -1637,7 +1636,7 @@ Provided that if such tenant or occupier has the power or right to purchase the 
 
 #### 109 Alteration in terms of payment of loan
 
-The Board may agree with any person or corporate body which has lent money to the Board under any enactment mentioned in Schedule [1](#DLM173953) hereto, or under any Act or Ordinance repealed by any such enactment, for an extension of the time or alteration in the terms or mode of payment originally agreed on.
+The Board may agree with any person or corporate body which has lent money to the Board under any enactment mentioned in [Schedule 1](#DLM173953) hereto, or under any Act or Ordinance repealed by any such enactment, for an extension of the time or alteration in the terms or mode of payment originally agreed on.
 
 1891 No 20 s 9
 
@@ -1663,7 +1662,7 @@ Every Collector or other person appointed to receive any rate levied under this 
 
 <details><summary>Amendment history</summary>
 
-- The expression “$10” was substituted, as from 10 July 1967, for the expression “five pounds” pursuant to section [7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+- The expression “$10” was substituted, as from 10 July 1967, for the expression “five pounds” pursuant to [section 7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
 - In subsection (2) the words “or other instrument (not being a promissory note or bill)” were inserted, as from 8 November 1974, by section 3 River Boards Amendment Act 1974 (1974 No 119).
 
 </details>
@@ -1678,7 +1677,7 @@ The Secretary shall keep full and true accounts, in which he shall enter every s
 
 <details><summary>Amendment history</summary>
 
-- The word “Secretary” was substituted, as from 22 October 1952, for the word “Clerk” by section [2(3)](../1952/48-river-boards-amendment-act-1952.md#DLM267009) River Boards Amendment Act 1952 (1952 No 48).
+- The word “Secretary” was substituted, as from 22 October 1952, for the word “Clerk” by [section 2(3)](../1952/48-river-boards-amendment-act-1952.md#DLM267009) River Boards Amendment Act 1952 (1952 No 48).
 
 </details>
 
@@ -1692,7 +1691,7 @@ The Board may require from the Secretary, at any time and from time to time, a f
 
 <details><summary>Amendment history</summary>
 
-- The word “Secretary” was substituted, as from 22 October 1952, for the word “Clerk” by section [2(3)](../1952/48-river-boards-amendment-act-1952.md#DLM267009) River Boards Amendment Act 1952 (1952 No 48).
+- The word “Secretary” was substituted, as from 22 October 1952, for the word “Clerk” by [section 2(3)](../1952/48-river-boards-amendment-act-1952.md#DLM267009) River Boards Amendment Act 1952 (1952 No 48).
 
 </details>
 
@@ -1706,15 +1705,15 @@ The Board may require from the Secretary, at any time and from time to time, a f
 
 (3) The Board may from time to time apply the money forming the fund or funds only to the purposes aforesaid, or any of them, and the Board, until the money is required for any of those purposes, may invest any of that money in the following manner:
 
-- (a) In New Zealand Government securities; or
-- (b) On deposit in any bank lawfully carrying on the business of banking in New Zealand or in the Post Office Savings Bank or in any trustee savings bank; or
-- (c) In the Common Fund of Public Trust; or
-- (d) In any other securities that may from time to time be authorised by the Governor-General in Council.
+- (a) in New Zealand Government securities; or
+- (b) on deposit in any bank lawfully carrying on the business of banking in New Zealand or in the Post Office Savings Bank or in any trustee savings bank; or
+- (c) in the Common Fund of Public Trust; or
+- (d) in any other securities that may from time to time be authorised by the Governor-General in Council.
 
 <details><summary>Amendment history</summary>
 
 - Section 113A was inserted, as from 10 May 1956, by section 5 River Boards Amendment Act 1956 (1956 No 8).
-- Subsection (3) was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100) by substituting the words “Public Trust” for the words “the Public Trust Office”. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+- Subsection (3) was amended, as from 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100) by substituting the words “Public Trust” for the words “the Public Trust Office”. *See* [clause 2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
 
 </details>
 
@@ -1722,7 +1721,7 @@ The Board may require from the Secretary, at any time and from time to time, a f
 
 #### 114 Audit Office to audit
 
-(1) Before the 1st day of October in every year the Secretary shall balance the accounts of the Board for the year that ended with the preceding 31st day of March, and shall prepare a full and true statement of accounts showing all rates made and levied, and all money received and expended, during that year, and of all debts owing by and to the Board at the end of that year.
+(1) Before the 1st day of October in every year the Secretary shall balance the accounts of the Board for the year that ended with the preceding 31 March, and shall prepare a full and true statement of accounts showing all rates made and levied, and all money received and expended, during that year, and of all debts owing by and to the Board at the end of that year.
 
 (2) Every statement so prepared shall forthwith be signed by the Secretary and submitted to the Audit Office for audit.
 
@@ -1735,7 +1734,7 @@ The Board may require from the Secretary, at any time and from time to time, a f
 <details><summary>Amendment history</summary>
 
 - Section 114 was substituted, as from 9 December 1976, by section 2(1) River Boards Amendment Act 1976 (1976 No 118).
-- The original subsection (3) was inserted, as from 2 November 1910, by section [4](../1910/23-river-boards-amendment-act-1910.md#DLM176946) River Boards Amendment Act 1910 (1910 No 23).
+- The original subsection (3) was inserted, as from 2 November 1910, by [section 4](../1910/23-river-boards-amendment-act-1910.md#DLM176946) River Boards Amendment Act 1910 (1910 No 23).
 
 </details>
 
@@ -1745,7 +1744,7 @@ The Board may require from the Secretary, at any time and from time to time, a f
 
 <details><summary>Amendment history</summary>
 
-- The words “together with the certificate of the Audit Office” were inserted, as from 2 November 1910, by section [5](../1910/23-river-boards-amendment-act-1910.md#DLM176948) River Boards Amendment Act 1910 (1910 No 23).
+- The words “together with the certificate of the Audit Office” were inserted, as from 2 November 1910, by [section 5](../1910/23-river-boards-amendment-act-1910.md#DLM176948) River Boards Amendment Act 1910 (1910 No 23).
 - Section 115 was repealed, as from 9 December 1976, by section 2(1) River Boards Amendment Act 1976 (1976 No 118).
 
 </details>
@@ -1764,7 +1763,7 @@ If any money belonging to the Board appears at any time to be in the hands of an
 
 #### 117 Persons refusing to deliver up money and papers may be imprisoned
 
-(1) If any officer of the Board or other person fails to render any accounts hereby required, or to deliver up the vouchers in his possession relating thereto, or to pay forthwith on demand the balance thereof as already required, or fails for 5 days after demand thereof to deliver up to the Board, or to any person authorised by the Board to receive the same, all property, matters, and things in his possession or control belonging to the Board or relating to the execution of this Act, any 2 Justices may hear and determine the matter in a summary way, and may order such officer or person to render such accounts, or to deliver up such matters or things, or to pay such balance as hereby required.
+(1) If any officer of the Board or other person fails to render any accounts hereby required, or to deliver up the vouchers in his possession relating thereto, or to pay forthwith on demand the balance thereof as already required, or fails for 5 days after demand thereof to deliver up to the Board, or to any person authorised by the Board to receive the same, all property, matters, and things in his possession or control belonging to the Board or relating to the execution of this Act, any 2 Justices may hear and determine the matter, and may order such officer or person to render such accounts, or to deliver up such matters or things, or to pay such balance as hereby required.
 
 (2) If such officer or person neglects or refuses to obey such order, he may be committed to prison by any Justice for any period not exceeding 6 months.
 
@@ -1772,13 +1771,19 @@ If any money belonging to the Board appears at any time to be in the hands of an
 
 1884 No 49 ss 129, 130
 
+<details><summary>Amendment history</summary>
+
+- Section 117(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM173919"></a>
 
 #### 117A Unauthorised expenditure
 
 (1) Any River Board may in every financial year, out of its general account or any appropriate separate account, expend for purposes not authorised by any Act or law for the time being in force any sum or sums not amounting in the whole to more than one percent of the general rate levied for that year, nor in any case to more than $20,000.
 
-(2) Notwithstanding subsection [(1)](#DLM173919) of this section, if the amount authorised by that subsection is less than $100 in the case of any River Board for any year, the River Board may in that year expend as aforesaid a sum or sums not amounting in the whole to more than $100.
+(2) Notwithstanding subsection (1) of this section, if the amount authorised by that subsection is less than $100 in the case of any River Board for any year, the River Board may in that year expend as aforesaid a sum or sums not amounting in the whole to more than $100.
 
 <details><summary>Amendment history</summary>
 
@@ -1798,8 +1803,8 @@ If any money belonging to the Board appears at any time to be in the hands of an
 
 (1) The Governor-General, if he thinks fit, may by Proclamation declare any County Council or any District Council whose district immediately before its constitution comprised or formed part of a county to be the River Board in respect of any river district the limits whereof are entirely included within the limits of such county or district council district, as the case may be, subject to the conditions following:
 
-- (a) That a petition of the majority of the ratepayers of the river district is presented to the Governor-General in that behalf, after such petition has been previously publicly notified in the district for not less than 30 days; and
-- (b) That a resolution of the County Council or district council to be affected by such petition, concurring in the prayer thereof, is transmitted to the Governor-General.
+- (a) that a petition of the majority of the ratepayers of the river district is presented to the Governor-General in that behalf, after such petition has been previously publicly notified in the district for not less than 30 days; and
+- (b) that a resolution of the County Council or district council to be affected by such petition, concurring in the prayer thereof, is transmitted to the Governor-General.
 
 (2) On the proposed constitution of a new river district it shall be sufficient if the matter of the above-mentioned petition is included in any petition presented to the Governor-General praying him to constitute such district; and in such case a separate petition shall not be necessary, but the resolution of the Council shall be indispensable in all cases.
 
@@ -1807,9 +1812,9 @@ If any money belonging to the Board appears at any time to be in the hands of an
 
 <details><summary>Amendment history</summary>
 
-- In subsection (1) the words “any County Council or any District Council whose district immediately before its constitution comprised or formed part of a county” were substituted, as from 1 April 1980, for the words “the Council of any County” by section [8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59).
-- In subsection (1) the words “or district council district, as the case may be” were inserted, as from 1 April 1980, by section [8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59).
-- In subsection (1)(b) the words “or district council” were inserted, as from 1 April 1980, by section [8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59).
+- In subsection (1) the words “any County Council or any District Council whose district immediately before its constitution comprised or formed part of a county” were substituted, as from 1 April 1980, for the words “the Council of any County” by [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59).
+- In subsection (1) the words “or district council district, as the case may be” were inserted, as from 1 April 1980, by [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59).
+- In subsection (1)(b) the words “or district council” were inserted, as from 1 April 1980, by [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59).
 
 </details>
 
@@ -1819,21 +1824,21 @@ If any money belonging to the Board appears at any time to be in the hands of an
 
 Every Proclamation issued under the last preceding section shall take effect on a date to be specified therein; and on the coming into effect of such Proclamation—
 
-- (a) All provisions of this Act relating to the election of members of River Boards, their number, and their continuance in office or retirement therefrom shall be suspended from operation within the district for the whole time wherein the Proclamation aforesaid remains in force:
-- (b) The County Council or District Council for the time being in office shall be the River Board for the river district, and shall have and may exercise all the functions, powers, and duties granted to River Boards by this Act, subject as follows:
-  - (i) The Council may exercise all such powers and duties in addition to its ordinary jurisdiction under the Local Government Act 1974, and its proceedings as a River Board shall be regulated under such last-named Act instead of under this Act; excepting that—
-  - (ii) Any rate required to be made for the purposes of this Act shall be made under the [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393):
-- (c) Every County Council or District Council constituted a River Board shall have not only the powers of such Boards under this Act, but also all powers granted to such Boards under any other Act.
+- (a) all provisions of this Act relating to the election of members of River Boards, their number, and their continuance in office or retirement therefrom shall be suspended from operation within the district for the whole time wherein the Proclamation aforesaid remains in force:
+- (b) the County Council or District Council for the time being in office shall be the River Board for the river district, and shall have and may exercise all the functions, powers, and duties granted to River Boards by this Act, subject as follows:
+  - (i) the Council may exercise all such powers and duties in addition to its ordinary jurisdiction under the Local Government Act 1974, and its proceedings as a River Board shall be regulated under such last-named Act instead of under this Act; excepting that—
+  - (ii) any rate required to be made for the purposes of this Act shall be made under the [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393):
+- (c) every County Council or District Council constituted a River Board shall have not only the powers of such Boards under this Act, but also all powers granted to such Boards under any other Act.
 
 1884 No 49 s 133
 
 <details><summary>Amendment history</summary>
 
-- Paragraphs (b) and (c) were amended, as from 1 April 1980, by section [8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59) by inserting the words “or District Council”.
-- Paragraph (b) was further amended, as from 1 April 1980, by section [8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59) by substituting the words “Local Government Act 1974” for the words “Counties Act 1956”.
-- The original paragraph (b)(ii) was amended, as from 1 April 1980, by section [8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59) by substituting the words “general revenues of the county or district” for the words “County Fund”.
+- Paragraphs (b) and (c) were amended, as from 1 April 1980, by [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59) by inserting the words “or District Council”.
+- Paragraph (b) was further amended, as from 1 April 1980, by [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59) by substituting the words “Local Government Act 1974” for the words “Counties Act 1956”.
+- The original paragraph (b)(ii) was amended, as from 1 April 1980, by [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59) by substituting the words “general revenues of the county or district” for the words “County Fund”.
 - Paragraph (b)(ii) was substituted, as from 18 June 1988, by section 208(1) Rating Powers Act 1988 (1988 No 97).
-- Paragraph (b)(ii) was amended, as from 1 July 2003, by section [137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) Local Government (Rating) Act 2002 (2002 No 6) by substituting the words “the Local Government (Rating) Act 2002” for the words “sections 47 to 51 of the Rating Powers Act 1988” *See* section [137(2)](../2002/6-local-government-rating-act-2002.md#DLM133500) of that Act for the savings provision that provides that the changes apply for the purpose of rating in a financial year that begins on or after 1 July 2003.
+- Paragraph (b)(ii) was amended, as from 1 July 2003, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) Local Government (Rating) Act 2002 (2002 No 6) by substituting the words “the Local Government (Rating) Act 2002” for the words “sections 47 to 51 of the Rating Powers Act 1988” *See* [section 137(2)](../2002/6-local-government-rating-act-2002.md#DLM133500) of that Act for the savings provision that provides that the changes apply for the purpose of rating in a financial year that begins on or after 1 July 2003.
 
 </details>
 
@@ -1847,7 +1852,7 @@ The Governor-General, if he thinks fit, may revoke any Proclamation in whole, or
 
 <details><summary>Amendment history</summary>
 
-- Section 120 was amended, as from 1 April 1980, by section [8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59) by inserting the words “or District Council”.
+- Section 120 was amended, as from 1 April 1980, by [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59) by inserting the words “or District Council”.
 
 </details>
 
@@ -1875,7 +1880,7 @@ The Governor-General, if he thinks fit, may revoke any Proclamation in whole, or
 
 <details><summary>Amendment history</summary>
 
-- The word “Secretary” was substituted, as from 22 October 1952, for the word “Clerk” by section [2(3)](../1952/48-river-boards-amendment-act-1952.md#DLM267009) River Boards Amendment Act 1952 (1952 No 48).
+- The word “Secretary” was substituted, as from 22 October 1952, for the word “Clerk” by [section 2(3)](../1952/48-river-boards-amendment-act-1952.md#DLM267009) River Boards Amendment Act 1952 (1952 No 48).
 
 </details>
 
@@ -1889,7 +1894,7 @@ Every order, summons, notice, or other such document requiring authentication by
 
 <details><summary>Amendment history</summary>
 
-- The word “Secretary” was substituted, as from 22 October 1952, for the word “Clerk” by section [2(3)](../1952/48-river-boards-amendment-act-1952.md#DLM267009) River Boards Amendment Act 1952 (1952 No 48).
+- The word “Secretary” was substituted, as from 22 October 1952, for the word “Clerk” by [section 2(3)](../1952/48-river-boards-amendment-act-1952.md#DLM267009) River Boards Amendment Act 1952 (1952 No 48).
 
 </details>
 
@@ -1903,9 +1908,9 @@ In all proceedings before any Court or before Justices or before any Community M
 
 <details><summary>Amendment history</summary>
 
-- The word “Secretary” was substituted, as from 22 October 1952, for the word “Clerk” by section [2(3)](../1952/48-river-boards-amendment-act-1952.md#DLM267009) River Boards Amendment Act 1952 (1952 No 48).
-- The words “or any other person from time to time appointed by the Board for the purpose” were inserted, as from 22 October 1952, by section [4](../1952/48-river-boards-amendment-act-1952.md#DLM267011) River Boards Amendment Act 1952 (1952 No 48).
-- Section 123 was amended, as from 10 June 1998, by section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) District Courts Amendment Act 1998 (1998 No 76), by inserting the words “or before any Community Magistrate or Community Magistrates”.
+- The word “Secretary” was substituted, as from 22 October 1952, for the word “Clerk” by [section 2(3)](../1952/48-river-boards-amendment-act-1952.md#DLM267009) River Boards Amendment Act 1952 (1952 No 48).
+- The words “or any other person from time to time appointed by the Board for the purpose” were inserted, as from 22 October 1952, by [section 4](../1952/48-river-boards-amendment-act-1952.md#DLM267011) River Boards Amendment Act 1952 (1952 No 48).
+- Section 123 was amended, as from 10 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) District Courts Amendment Act 1998 (1998 No 76), by inserting the words “or before any Community Magistrate or Community Magistrates”.
 
 </details>
 
@@ -1919,8 +1924,8 @@ No Judge, District Court Judge, Justice, or Community Magistrate shall be deemed
 
 <details><summary>Amendment history</summary>
 
-- The words “District Court Judge” were substituted, as from 1 April 1980, for the words “Magistrate” pursuant to section [18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125).
-- Section 124 was amended, as from 30 June 1998, by section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) District Courts Amendment Act 1998 (1998 No 76), by substituting the words “, Justice, or Community Magistrate” for the words “or Justice”.
+- The words “District Court Judge” were substituted, as from 1 April 1980, for the words “Magistrate” pursuant to [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125).
+- Section 124 was amended, as from 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) District Courts Amendment Act 1998 (1998 No 76), by substituting the words “, Justice, or Community Magistrate” for the words “or Justice”.
 
 </details>
 
@@ -1934,7 +1939,7 @@ Every person who wilfully obstructs the Board or any officer thereof in the perf
 
 <details><summary>Amendment history</summary>
 
-- The expression “$20” was substituted, as from 10 July 1967, for the expression “ten pounds” pursuant to section [7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+- The expression “$20” was substituted, as from 10 July 1967, for the expression “ten pounds” pursuant to [section 7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
 
 </details>
 
@@ -1970,7 +1975,7 @@ In case any River Board neglects or refuses to make and levy or to direct the ma
 
 ## Schedule 1
 
-Section [1(2)](#DLM172776)
+[s 1(2)](#DLM172776)
 
 <a id="DLM173954"></a>
 
@@ -1992,7 +1997,7 @@ Section [1(2)](#DLM172776)
 
 ## Schedule 2
 
-Section [128](#DLM173951)
+[s 128](#DLM173951)
 
 <details><summary>Amendment history</summary>
 
@@ -2004,12 +2009,14 @@ Section [128](#DLM173951)
 
 ### 1 General
 
-This is an eprint of the River Boards Act 1908. It incorporates all the amendments to the River Boards Act 1908 as at 10 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the River Boards Act 1908. It incorporates all the amendments to the Act as at 1 July 2013. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): [section 16](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404058)
