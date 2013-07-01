@@ -10,9 +10,9 @@ gazetted: "2002-09-19"
 
 # Family Courts Rules 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2011-11-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 November 2011
+**Version as at:** 1 July 2013
 
 Silvia Cartwright, Governor-General
 
@@ -280,9 +280,9 @@ SR 1992/109 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - Rule 8 **representative** paragraph (da): inserted, on 7 August 2008, by [rule 4(2)(c)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425807) of the Family Courts Amendment Rules 2008 (SR 2008/207).
 - Rule 8 **representative** paragraph (e): amended, on 7 August 2008, by [rule 4(2)(d)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425807) of the Family Courts Amendment Rules 2008 (SR 2008/207).
 - Rule 8 **representative** paragraph (e): amended, on 7 August 2008, by [rule 4(2)(e)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425807) of the Family Courts Amendment Rules 2008 (SR 2008/207).
-- Rule 8 **representative** paragraph (f): added, on 7 August 2008, by [rule 4(2)(e)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425807) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+- Rule 8 **representative** paragraph (f): inserted, on 7 August 2008, by [rule 4(2)(e)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425807) of the Family Courts Amendment Rules 2008 (SR 2008/207).
 - Rule 8 **without notice**: amended, on 1 November 2009, by [rule 4(3)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374307) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
-- Rule 8 **working day**: substituted, on 1 November 2009, by [rule 4(4)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374307) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 8 **working day**: replaced, on 1 November 2009, by [rule 4(4)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374307) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 
 </details>
 
@@ -423,7 +423,7 @@ SR 1992/109 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <details><summary>Amendment history</summary>
 
-- Rule 17(1): substituted, on 7 August 2008, by [rule 5](../2008/207-family-courts-amendment-rules-2008.md#DLM1425813) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+- Rule 17(1): replaced, on 7 August 2008, by [rule 5](../2008/207-family-courts-amendment-rules-2008.md#DLM1425813) of the Family Courts Amendment Rules 2008 (SR 2008/207).
 
 </details>
 
@@ -718,9 +718,9 @@ An application must be filed in accordance with [rules 75](#DLM144765) and [76](
 
 <details><summary>Amendment history</summary>
 
-- Rule 32(1): substituted, on 1 November 2009, by [rule 5(1)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374320) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
-- Rule 32(2): substituted, on 1 November 2009, by [rule 5(1)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374320) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
-- Rule 32(4): substituted, on 1 November 2009, by [rule 5(2)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374320) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 32(1): replaced, on 1 November 2009, by [rule 5(1)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374320) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 32(2): replaced, on 1 November 2009, by [rule 5(1)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374320) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 32(4): replaced, on 1 November 2009, by [rule 5(2)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374320) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 
 </details>
 
@@ -777,12 +777,12 @@ However, [rule 36](#DLM144700) is modified by special rules in [Part 5](#DLM1475
 
 <details><summary>Amendment history</summary>
 
-- Rule 37(b): substituted, on 1 July 2005, by [rule 9](../2005/101-family-courts-amendment-rules-2005.md#DLM326615) of the Family Courts Amendment Rules 2005 (SR 2005/101).
-- Rule 37(c): substituted, on 1 July 2005, by [rule 9](../2005/101-family-courts-amendment-rules-2005.md#DLM326615) of the Family Courts Amendment Rules 2005 (SR 2005/101).
-- Rule 37(d): substituted, on 1 July 2005, by [rule 9](../2005/101-family-courts-amendment-rules-2005.md#DLM326615) of the Family Courts Amendment Rules 2005 (SR 2005/101).
-- Rule 37(e): substituted, on 1 July 2005, by [rule 9](../2005/101-family-courts-amendment-rules-2005.md#DLM326615) of the Family Courts Amendment Rules 2005 (SR 2005/101).
-- Rule 37(f): substituted, on 1 July 2005, by [rule 9](../2005/101-family-courts-amendment-rules-2005.md#DLM326615) of the Family Courts Amendment Rules 2005 (SR 2005/101).
-- Rule 37(g): added, on 1 July 2005, by [rule 9](../2005/101-family-courts-amendment-rules-2005.md#DLM326615) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Rule 37(b): replaced, on 1 July 2005, by [rule 9](../2005/101-family-courts-amendment-rules-2005.md#DLM326615) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Rule 37(c): replaced, on 1 July 2005, by [rule 9](../2005/101-family-courts-amendment-rules-2005.md#DLM326615) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Rule 37(d): replaced, on 1 July 2005, by [rule 9](../2005/101-family-courts-amendment-rules-2005.md#DLM326615) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Rule 37(e): replaced, on 1 July 2005, by [rule 9](../2005/101-family-courts-amendment-rules-2005.md#DLM326615) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Rule 37(f): replaced, on 1 July 2005, by [rule 9](../2005/101-family-courts-amendment-rules-2005.md#DLM326615) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Rule 37(g): inserted, on 1 July 2005, by [rule 9](../2005/101-family-courts-amendment-rules-2005.md#DLM326615) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 
 </details>
 
@@ -846,8 +846,8 @@ A notice of defence or notice of intention to appear must be filed and served by
 
 <details><summary>Amendment history</summary>
 
-- Rule 41(b): substituted, on 7 August 2008, by [rule 7](../2008/207-family-courts-amendment-rules-2008.md#DLM1425815) of the Family Courts Amendment Rules 2008 (SR 2008/207).
-- Rule 41(c): added, on 7 August 2008, by [rule 7](../2008/207-family-courts-amendment-rules-2008.md#DLM1425815) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+- Rule 41(b): replaced, on 7 August 2008, by [rule 7](../2008/207-family-courts-amendment-rules-2008.md#DLM1425815) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+- Rule 41(c): inserted, on 7 August 2008, by [rule 7](../2008/207-family-courts-amendment-rules-2008.md#DLM1425815) of the Family Courts Amendment Rules 2008 (SR 2008/207).
 
 </details>
 
@@ -886,7 +886,7 @@ A notice of defence or notice of intention to appear must be filed and served by
 
 <details><summary>Amendment history</summary>
 
-- Rule 42: substituted, on 3 August 2009, by [rule 4](../2009/185-family-courts-amendment-rules-2009.md#DLM2167020) of the Family Courts Amendment Rules 2009 (SR 2009/185).
+- Rule 42: replaced, on 3 August 2009, by [rule 4](../2009/185-family-courts-amendment-rules-2009.md#DLM2167020) of the Family Courts Amendment Rules 2009 (SR 2009/185).
 
 </details>
 
@@ -954,7 +954,7 @@ SR 1992/109 [r 141](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <details><summary>Amendment history</summary>
 
-- Rule 46: substituted, on 1 November 2009, by [rule 6](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374321) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 46: replaced, on 1 November 2009, by [rule 6](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374321) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 
 </details>
 
@@ -1068,7 +1068,7 @@ The following rules apply in respect of affidavits:
 
 <details><summary>Amendment history</summary>
 
-- Rule 52(2): substituted, on 1 November 2009, by [rule 8](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374324) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 52(2): replaced, on 1 November 2009, by [rule 8](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374324) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 - Rule 52(2A): inserted, on 1 November 2009, by [rule 8](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374324) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 
 </details>
@@ -1216,7 +1216,7 @@ If a court is required, or considers it necessary or desirable, to ascertain the
 
 <details><summary>Amendment history</summary>
 
-- Rule 55(4): added, on 3 August 2009, by [rule 5](../2009/185-family-courts-amendment-rules-2009.md#DLM2167022) of the Family Courts Amendment Rules 2009 (SR 2009/185).
+- Rule 55(4): inserted, on 3 August 2009, by [rule 5](../2009/185-family-courts-amendment-rules-2009.md#DLM2167022) of the Family Courts Amendment Rules 2009 (SR 2009/185).
 
 </details>
 
@@ -1581,7 +1581,7 @@ SR 1996/148 [r 69](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <details><summary>Amendment history</summary>
 
-- Rule 80(2)(d): substituted, on 1 July 2005, by [rule 11](../2005/101-family-courts-amendment-rules-2005.md#DLM326617) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Rule 80(2)(d): replaced, on 1 July 2005, by [rule 11](../2005/101-family-courts-amendment-rules-2005.md#DLM326617) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 
 </details>
 
@@ -1622,7 +1622,7 @@ SR 1992/109 [rr 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <details><summary>Amendment history</summary>
 
-- Rule 82(1)(e): substituted, on 17 November 2011, by [rule 4](../2011/349-family-courts-amendment-rules-2011.md#DLM4046840) of the Family Courts Amendment Rules 2011 (SR 2011/349).
+- Rule 82(1)(e): replaced, on 17 November 2011, by [rule 4](../2011/349-family-courts-amendment-rules-2011.md#DLM4046840) of the Family Courts Amendment Rules 2011 (SR 2011/349).
 
 </details>
 
@@ -1762,7 +1762,7 @@ SR 1992/109 [rr 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - Rule 89(2)(b): revoked, on 7 August 2008, by [rule 8(1)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425816) of the Family Courts Amendment Rules 2008 (SR 2008/207).
 - Rule 89(2A): inserted, on 7 August 2008, by [rule 8(2)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425816) of the Family Courts Amendment Rules 2008 (SR 2008/207).
 - Rule 89(2B): inserted, on 7 August 2008, by [rule 8(2)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425816) of the Family Courts Amendment Rules 2008 (SR 2008/207).
-- Rule 89(4)(e): substituted, on 1 July 2005, by [rule 12](../2005/101-family-courts-amendment-rules-2005.md#DLM326618) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Rule 89(4)(e): replaced, on 1 July 2005, by [rule 12](../2005/101-family-courts-amendment-rules-2005.md#DLM326618) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 - Rule 89(5): amended, on 7 August 2008, by [rule 8(3)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425816) of the Family Courts Amendment Rules 2008 (SR 2008/207).
 
 </details>
@@ -1979,7 +1979,7 @@ SR 1992/109 [rr 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 <details><summary>Amendment history</summary>
 
 - Rule 98(1)(b): amended, on 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Rule 98(1)(d): substituted, on 7 August 2008, by [rule 13](../2008/207-family-courts-amendment-rules-2008.md#DLM1425821) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+- Rule 98(1)(d): replaced, on 7 August 2008, by [rule 13](../2008/207-family-courts-amendment-rules-2008.md#DLM1425821) of the Family Courts Amendment Rules 2008 (SR 2008/207).
 
 </details>
 
@@ -2091,7 +2091,7 @@ SR 1992/109 [r 234](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <details><summary>Amendment history</summary>
 
-- Rule 104(e)(ii): substituted, on 1 July 2005, by [rule 13](../2005/101-family-courts-amendment-rules-2005.md#DLM326619) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Rule 104(e)(ii): replaced, on 1 July 2005, by [rule 13](../2005/101-family-courts-amendment-rules-2005.md#DLM326619) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 
 </details>
 
@@ -2113,7 +2113,7 @@ SR 1992/109 [r 234](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <details><summary>Amendment history</summary>
 
-- Rule 105(1)(a)(iii): substituted, on 1 July 2005, by [rule 14](../2005/101-family-courts-amendment-rules-2005.md#DLM326620) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Rule 105(1)(a)(iii): replaced, on 1 July 2005, by [rule 14](../2005/101-family-courts-amendment-rules-2005.md#DLM326620) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 
 </details>
 
@@ -2216,7 +2216,7 @@ SR 1992/109 [r 222](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <details><summary>Amendment history</summary>
 
-- Rule 111: substituted, on 1 July 2005, by [rule 15](../2005/101-family-courts-amendment-rules-2005.md#DLM326621) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Rule 111: replaced, on 1 July 2005, by [rule 15](../2005/101-family-courts-amendment-rules-2005.md#DLM326621) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 
 </details>
 
@@ -2254,7 +2254,7 @@ The following DCRs apply, so far as applicable and with all necessary modificati
 
 <details><summary>Amendment history</summary>
 
-- Rule 113: substituted, on 1 November 2009, by [rule 9](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374325) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 113: replaced, on 1 November 2009, by [rule 9](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374325) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 
 </details>
 
@@ -2333,7 +2333,7 @@ If an address for service given by a party under these rules is the office of a 
 
 <details><summary>Amendment history</summary>
 
-- Rule 118: substituted, on 17 November 2011, by [rule 5](../2011/349-family-courts-amendment-rules-2011.md#DLM4046854) of the Family Courts Amendment Rules 2011 (SR 2011/349).
+- Rule 118: replaced, on 17 November 2011, by [rule 5](../2011/349-family-courts-amendment-rules-2011.md#DLM4046854) of the Family Courts Amendment Rules 2011 (SR 2011/349).
 
 </details>
 
@@ -2386,7 +2386,7 @@ SR 1992/109 [r 233(1)–(3)](https://github.com/joshmcarthur/nz-legislation/blob
 
 <details><summary>Amendment history</summary>
 
-- Rule 120: substituted, on 17 November 2011, by [rule 7](../2011/349-family-courts-amendment-rules-2011.md#DLM4046857) of the Family Courts Amendment Rules 2011 (SR 2011/349).
+- Rule 120: replaced, on 17 November 2011, by [rule 7](../2011/349-family-courts-amendment-rules-2011.md#DLM4046857) of the Family Courts Amendment Rules 2011 (SR 2011/349).
 
 </details>
 
@@ -2451,7 +2451,7 @@ SR 1992/109 [r 235](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <details><summary>Amendment history</summary>
 
-- Rule 124: substituted, on 7 August 2008, by [rule 17](../2008/207-family-courts-amendment-rules-2008.md#DLM1425825) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+- Rule 124: replaced, on 7 August 2008, by [rule 17](../2008/207-family-courts-amendment-rules-2008.md#DLM1425825) of the Family Courts Amendment Rules 2008 (SR 2008/207).
 
 </details>
 
@@ -2608,7 +2608,7 @@ SR 1992/109 [r 218(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 <details><summary>Amendment history</summary>
 
-- Rule 130: substituted, on 1 November 2009, by [rule 10](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374327) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 130: replaced, on 1 November 2009, by [rule 10](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374327) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 
 </details>
 
@@ -2616,7 +2616,7 @@ SR 1992/109 [r 218(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 <details><summary>Amendment history</summary>
 
-- Heading: substituted, on 1 November 2009, by [rule 11](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374329) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Heading: replaced, on 1 November 2009, by [rule 11](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374329) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 
 </details>
 
@@ -2634,7 +2634,7 @@ The following DCRs apply, so far as applicable and with all necessary modificati
 
 <details><summary>Amendment history</summary>
 
-- Rule 131: substituted, on 1 November 2009, by [rule 11](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374329) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 131: replaced, on 1 November 2009, by [rule 11](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374329) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 
 </details>
 
@@ -2682,11 +2682,11 @@ SR 1992/109 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <details><summary>Amendment history</summary>
 
-- Rule 132(2): substituted, on 22 November 2010, by [rule 4](../2010/368-family-courts-amendment-rules-no-3-2010.md#DLM3298507) of the Family Courts Amendment Rules (No 3) 2010 (SR 2010/368).
-- Rule 132(3): substituted, on 22 November 2010, by [rule 4](../2010/368-family-courts-amendment-rules-no-3-2010.md#DLM3298507) of the Family Courts Amendment Rules (No 3) 2010 (SR 2010/368).
-- Rule 132(4): substituted, on 22 November 2010, by [rule 4](../2010/368-family-courts-amendment-rules-no-3-2010.md#DLM3298507) of the Family Courts Amendment Rules (No 3) 2010 (SR 2010/368).
-- Rule 132(5): substituted, on 22 November 2010, by [rule 4](../2010/368-family-courts-amendment-rules-no-3-2010.md#DLM3298507) of the Family Courts Amendment Rules (No 3) 2010 (SR 2010/368).
-- Rule 132(6): substituted, on 22 November 2010, by [rule 4](../2010/368-family-courts-amendment-rules-no-3-2010.md#DLM3298507) of the Family Courts Amendment Rules (No 3) 2010 (SR 2010/368).
+- Rule 132(2): replaced, on 22 November 2010, by [rule 4](../2010/368-family-courts-amendment-rules-no-3-2010.md#DLM3298507) of the Family Courts Amendment Rules (No 3) 2010 (SR 2010/368).
+- Rule 132(3): replaced, on 22 November 2010, by [rule 4](../2010/368-family-courts-amendment-rules-no-3-2010.md#DLM3298507) of the Family Courts Amendment Rules (No 3) 2010 (SR 2010/368).
+- Rule 132(4): replaced, on 22 November 2010, by [rule 4](../2010/368-family-courts-amendment-rules-no-3-2010.md#DLM3298507) of the Family Courts Amendment Rules (No 3) 2010 (SR 2010/368).
+- Rule 132(5): replaced, on 22 November 2010, by [rule 4](../2010/368-family-courts-amendment-rules-no-3-2010.md#DLM3298507) of the Family Courts Amendment Rules (No 3) 2010 (SR 2010/368).
+- Rule 132(6): replaced, on 22 November 2010, by [rule 4](../2010/368-family-courts-amendment-rules-no-3-2010.md#DLM3298507) of the Family Courts Amendment Rules (No 3) 2010 (SR 2010/368).
 
 </details>
 
@@ -2724,7 +2724,7 @@ SR 1992/109 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <details><summary>Amendment history</summary>
 
-- Rule 134: substituted, on 1 November 2009, by [rule 12](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374332) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 134: replaced, on 1 November 2009, by [rule 12](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374332) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 
 </details>
 
@@ -2793,7 +2793,7 @@ The following DCRs apply, so far as applicable and with all necessary modificati
 
 <details><summary>Amendment history</summary>
 
-- Rule 137: substituted, on 1 November 2009, by [rule 13](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374334) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 137: replaced, on 1 November 2009, by [rule 13](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374334) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 
 </details>
 
@@ -2907,7 +2907,7 @@ SR 1992/58 [r 39](../1992/58-child-support-rules-1992.md#DLM153267)
 <details><summary>Amendment history</summary>
 
 - Rule 141(2A): inserted, on 27 May 2010, by [rule 6(1)](../2010/97-family-courts-amendment-rules-2010.md#DLM2912053) of the Family Courts Amendment Rules 2010 (SR 2010/97).
-- Rule 141(3)(b): substituted, on 27 May 2010, by [rule 6(2)](../2010/97-family-courts-amendment-rules-2010.md#DLM2912053) of the Family Courts Amendment Rules 2010 (SR 2010/97).
+- Rule 141(3)(b): replaced, on 27 May 2010, by [rule 6(2)](../2010/97-family-courts-amendment-rules-2010.md#DLM2912053) of the Family Courts Amendment Rules 2010 (SR 2010/97).
 - Rule 141(4): amended, on 27 May 2010, by [rule 6(3)](../2010/97-family-courts-amendment-rules-2010.md#DLM2912053) of the Family Courts Amendment Rules 2010 (SR 2010/97).
 
 </details>
@@ -2950,7 +2950,7 @@ SR 1992/109 [r 320](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (a) arising from, and incidental to, the application; and
 - (b) in complying with any other order made on the application.
 
-SR 1992/109  [rr 323](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [324](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [rr 323](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [324](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
 <a id="DLM145676"></a>
 
@@ -3223,7 +3223,7 @@ SR 1992/109 [r 508](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <details><summary>Amendment history</summary>
 
-- Rule 160: substituted, on 7 August 2008, by [rule 20](../2008/207-family-courts-amendment-rules-2008.md#DLM1425829) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+- Rule 160: replaced, on 7 August 2008, by [rule 20](../2008/207-family-courts-amendment-rules-2008.md#DLM1425829) of the Family Courts Amendment Rules 2008 (SR 2008/207).
 
 </details>
 
@@ -3384,8 +3384,8 @@ SR 1996/148 [r 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 <details><summary>Amendment history</summary>
 
 - Rule 171 heading: amended, on 1 November 2009, by [rule 14(1)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374336) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
-- Rule 171(1): substituted, on 1 November 2009, by [rule 14(2)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374336) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
-- Rule 171(2): substituted, on 1 November 2009, by [rule 14(2)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374336) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 171(1): replaced, on 1 November 2009, by [rule 14(2)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374336) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 171(2): replaced, on 1 November 2009, by [rule 14(2)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374336) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 - Rule 171(2): amended, on 27 May 2010, by [rule 12](../2010/97-family-courts-amendment-rules-2010.md#DLM2912062) of the Family Courts Amendment Rules 2010 (SR 2010/97).
 - Rule 171(3): amended, on 1 November 2009, by [rule 14(3)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374336) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 
@@ -3408,7 +3408,7 @@ SR 1996/148 [r 76](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 <details><summary>Amendment history</summary>
 
 - Rule 172 heading: amended, on 1 November 2009, by [rule 15(1)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374337) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
-- Rule 172(1): substituted, on 1 November 2009, by [rule 15(2)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374337) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 172(1): replaced, on 1 November 2009, by [rule 15(2)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374337) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 - Rule 172(1)(c): amended, on 27 May 2010, by [rule 12](../2010/97-family-courts-amendment-rules-2010.md#DLM2912062) of the Family Courts Amendment Rules 2010 (SR 2010/97).
 
 </details>
@@ -3429,7 +3429,7 @@ In [rules 173A to 173E](#DLM2524725), unless the context otherwise requires, ter
 
 <details><summary>Amendment history</summary>
 
-- Rule 173: substituted, on 1 November 2009, by [rule 17](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374340) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 173: replaced, on 1 November 2009, by [rule 17](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374340) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 
 </details>
 
@@ -3507,7 +3507,7 @@ To ensure that an application is determined as fairly, inexpensively, simply, an
 
 <details><summary>Amendment history</summary>
 
-- Rule 174: substituted, on 1 November 2009, by [rule 18](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374347) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 174: replaced, on 1 November 2009, by [rule 18](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374347) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 
 </details>
 
@@ -3524,7 +3524,7 @@ To ensure that an application is determined as fairly, inexpensively, simply, an
 
 <details><summary>Amendment history</summary>
 
-- Rule 175: substituted, on 1 November 2009, by [rule 18](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374347) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 175: replaced, on 1 November 2009, by [rule 18](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374347) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 
 </details>
 
@@ -3677,8 +3677,8 @@ SR 1992/109 [r 438(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 <details><summary>Amendment history</summary>
 
-- Rule 178(1): substituted, on 1 November 2009, by [rule 19](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374355) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
-- Rule 178(2): substituted, on 1 November 2009, by [rule 19](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374355) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 178(1): replaced, on 1 November 2009, by [rule 19](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374355) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 178(2): replaced, on 1 November 2009, by [rule 19](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374355) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 
 </details>
 
@@ -4157,7 +4157,7 @@ SR 1981/261 [r 45](../1981/261-family-proceedings-rules-1981.md#DLM76362); SR 19
 
 <details><summary>Amendment history</summary>
 
-- Rule 207: substituted, on 1 November 2009, by [rule 20](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374356) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 207: replaced, on 1 November 2009, by [rule 20](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374356) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 
 </details>
 
@@ -4211,7 +4211,7 @@ The following DCRs apply, so far as applicable and with all necessary modificati
 
 <details><summary>Amendment history</summary>
 
-- Rule 208: substituted, on 1 November 2009, by [rule 22](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374361) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 208: replaced, on 1 November 2009, by [rule 22](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374361) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 
 </details>
 
@@ -4358,7 +4358,7 @@ SR 1992/109 [r 493(2), (4)–(6)](https://github.com/joshmcarthur/nz-legislation
 
 <details><summary>Amendment history</summary>
 
-- Rule 214: substituted, on 1 November 2009, by [rule 23](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374367) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 214: replaced, on 1 November 2009, by [rule 23](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374367) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 
 </details>
 
@@ -4585,7 +4585,7 @@ An application must be filed in accordance with [rules 75](#DLM144765) and [76](
 
 <details><summary>Amendment history</summary>
 
-- Rule 230: substituted, on 17 November 2011, by [rule 8](../2011/349-family-courts-amendment-rules-2011.md#DLM4046843) of the Family Courts Amendment Rules 2011 (SR 2011/349).
+- Rule 230: replaced, on 17 November 2011, by [rule 8](../2011/349-family-courts-amendment-rules-2011.md#DLM4046843) of the Family Courts Amendment Rules 2011 (SR 2011/349).
 
 </details>
 
@@ -5193,9 +5193,15 @@ SR 1981/261 [r 85](../1981/261-family-proceedings-rules-1981.md#DLM76543); SR 19
   - (i) failed to attend personally at the time and place specified in the bond; or
   - (ii) failed to comply with any condition fixed in the bond.
 
-(5) [Section 38](../../../act/public/2000/38-bail-act-2000.md#DLM68962) of the Bail Act 2000 applies as far as applicable and with all necessary modifications to a respondent released on bail who fails to comply with the bond issued.
+(5) [Section 39](../../../act/public/2000/38-bail-act-2000.md#DLM68964) of the Bail Act 2000 applies as far as applicable and with all necessary modifications to a respondent released on bail who fails to comply with the bond issued.
 
 SR 1981/261 [r 74](../1981/261-family-proceedings-rules-1981.md#DLM76518); SR 1992/58 [r 57](../1992/58-child-support-rules-1992.md#DLM153295)
+
+<details><summary>Amendment history</summary>
+
+- Rule 272(5): amended, on 1 July 2013, by [rule 4](../2013/181-family-courts-amendment-rules-2013.md#DLM5185518) of the Family Courts Amendment Rules 2013 (SR 2013/181).
+
+</details>
 
 <a id="DLM147569"></a>
 
@@ -5805,10 +5811,10 @@ SR 1989/295 [r 46](../1989/295-children-young-persons-and-their-families-rules-1
 
 <details><summary>Amendment history</summary>
 
-- Rule 304(2): added, on 1 July 2010, by [rule 4](../2010/122-family-courts-amendment-rules-no-2-2010.md#DLM2976770) of the Family Courts Amendment Rules (No 2) 2010 (SR 2010/122).
-- Rule 304(3): added, on 1 July 2010, by [rule 4](../2010/122-family-courts-amendment-rules-no-2-2010.md#DLM2976770) of the Family Courts Amendment Rules (No 2) 2010 (SR 2010/122).
-- Rule 304(4): added, on 1 July 2010, by [rule 4](../2010/122-family-courts-amendment-rules-no-2-2010.md#DLM2976770) of the Family Courts Amendment Rules (No 2) 2010 (SR 2010/122).
-- Rule 304(5): added, on 1 July 2010, by [rule 4](../2010/122-family-courts-amendment-rules-no-2-2010.md#DLM2976770) of the Family Courts Amendment Rules (No 2) 2010 (SR 2010/122).
+- Rule 304(2): inserted, on 1 July 2010, by [rule 4](../2010/122-family-courts-amendment-rules-no-2-2010.md#DLM2976770) of the Family Courts Amendment Rules (No 2) 2010 (SR 2010/122).
+- Rule 304(3): inserted, on 1 July 2010, by [rule 4](../2010/122-family-courts-amendment-rules-no-2-2010.md#DLM2976770) of the Family Courts Amendment Rules (No 2) 2010 (SR 2010/122).
+- Rule 304(4): inserted, on 1 July 2010, by [rule 4](../2010/122-family-courts-amendment-rules-no-2-2010.md#DLM2976770) of the Family Courts Amendment Rules (No 2) 2010 (SR 2010/122).
+- Rule 304(5): inserted, on 1 July 2010, by [rule 4](../2010/122-family-courts-amendment-rules-no-2-2010.md#DLM2976770) of the Family Courts Amendment Rules (No 2) 2010 (SR 2010/122).
 
 </details>
 
@@ -5822,7 +5828,7 @@ SR 1989/295 [r 46](../1989/295-children-young-persons-and-their-families-rules-1
 
 <details><summary>Amendment history</summary>
 
-- Rule 305(2): added, on 17 November 2011, by [rule 9](../2011/349-family-courts-amendment-rules-2011.md#DLM4046836) of the Family Courts Amendment Rules 2011 (SR 2011/349).
+- Rule 305(2): inserted, on 17 November 2011, by [rule 9](../2011/349-family-courts-amendment-rules-2011.md#DLM4046836) of the Family Courts Amendment Rules 2011 (SR 2011/349).
 
 </details>
 
@@ -6096,7 +6102,7 @@ SR 1996/148 [rr 67(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 <details><summary>Amendment history</summary>
 
 - Rule 319(1): amended, on 17 November 2011, by [rule 10(1)](../2011/349-family-courts-amendment-rules-2011.md#DLM4046838) of the Family Courts Amendment Rules 2011 (SR 2011/349).
-- Rule 319(2)(a): substituted, on 1 July 2010, by [rule 5](../2010/122-family-courts-amendment-rules-no-2-2010.md#DLM2976775) of the Family Courts Amendment Rules (No 2) 2010 (SR 2010/122).
+- Rule 319(2)(a): replaced, on 1 July 2010, by [rule 5](../2010/122-family-courts-amendment-rules-no-2-2010.md#DLM2976775) of the Family Courts Amendment Rules (No 2) 2010 (SR 2010/122).
 - Rule 319(2)(b): amended, on 17 November 2011, by [rule 10(2)](../2011/349-family-courts-amendment-rules-2011.md#DLM4046838) of the Family Courts Amendment Rules 2011 (SR 2011/349).
 - Rule 319(3): amended, on 17 November 2011, by [rule 10(1)](../2011/349-family-courts-amendment-rules-2011.md#DLM4046838) of the Family Courts Amendment Rules 2011 (SR 2011/349).
 
@@ -6152,7 +6158,7 @@ SR 1996/148 [rr 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <details><summary>Amendment history</summary>
 
-- Rule 323 heading: substituted, on 3 August 2009, by [rule 7(1)](../2009/185-family-courts-amendment-rules-2009.md#DLM2167024) of the Family Courts Amendment Rules 2009 (SR 2009/185).
+- Rule 323 heading: replaced, on 3 August 2009, by [rule 7(1)](../2009/185-family-courts-amendment-rules-2009.md#DLM2167024) of the Family Courts Amendment Rules 2009 (SR 2009/185).
 - Rule 323(1): amended, on 3 August 2009, by [rule 7(2)](../2009/185-family-courts-amendment-rules-2009.md#DLM2167024) of the Family Courts Amendment Rules 2009 (SR 2009/185).
 - Rule 323(2): amended, on 3 August 2009, by [rule 7(3)](../2009/185-family-courts-amendment-rules-2009.md#DLM2167024) of the Family Courts Amendment Rules 2009 (SR 2009/185).
 
@@ -6169,7 +6175,7 @@ The following DCRs apply, so far as applicable and with all necessary modificati
 
 <details><summary>Amendment history</summary>
 
-- Rule 324: substituted, on 1 November 2009, by [rule 28](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374375) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 324: replaced, on 1 November 2009, by [rule 28](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374375) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 
 </details>
 
@@ -6181,7 +6187,7 @@ The following DCRs apply, so far as applicable and with all necessary modificati
 
 <details><summary>Amendment history</summary>
 
-- Rule 325: substituted, on 1 November 2009, by [rule 29](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374377) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 325: replaced, on 1 November 2009, by [rule 29](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374377) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 
 </details>
 
@@ -6306,7 +6312,7 @@ In this rule and [rules 334 to 376](#DLM148261), unless the context otherwise re
 
 <details><summary>Amendment history</summary>
 
-- Rule 333 **Acts**: substituted, on 1 July 2005, by [rule 21](../2005/101-family-courts-amendment-rules-2005.md#DLM326628) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Rule 333 **Acts**: replaced, on 1 July 2005, by [rule 21](../2005/101-family-courts-amendment-rules-2005.md#DLM326628) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 - Rule 333 **Care of Children Act**: inserted, on 1 July 2005, by [rule 21](../2005/101-family-courts-amendment-rules-2005.md#DLM326628) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 - Rule 333 **Guardianship Act**: revoked, on 1 July 2005, by [rule 21](../2005/101-family-courts-amendment-rules-2005.md#DLM326628) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 
@@ -6322,7 +6328,7 @@ In this rule and [rules 334 to 376](#DLM148261), unless the context otherwise re
 
 <details><summary>Amendment history</summary>
 
-- Rule 334(2): added, on 1 July 2005, by [rule 22](../2005/101-family-courts-amendment-rules-2005.md#DLM326633) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Rule 334(2): inserted, on 1 July 2005, by [rule 22](../2005/101-family-courts-amendment-rules-2005.md#DLM326633) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 
 </details>
 
@@ -6352,10 +6358,10 @@ SR 1981/261 [rr 16(1)(2)(b), (6)](../1981/261-family-proceedings-rules-1981.md#D
 
 <details><summary>Amendment history</summary>
 
-- Rule 335(1)(a): substituted, on 1 July 2005, by [rule 23](../2005/101-family-courts-amendment-rules-2005.md#DLM326634) of the Family Courts Amendment Rules 2005 (SR 2005/101).
-- Rule 335(1)(b): substituted, on 1 July 2005, by [rule 23](../2005/101-family-courts-amendment-rules-2005.md#DLM326634) of the Family Courts Amendment Rules 2005 (SR 2005/101).
-- Rule 335(1)(c): substituted, on 1 July 2005, by [rule 23](../2005/101-family-courts-amendment-rules-2005.md#DLM326634) of the Family Courts Amendment Rules 2005 (SR 2005/101).
-- Rule 335(1)(d): substituted, on 1 July 2005, by [rule 23](../2005/101-family-courts-amendment-rules-2005.md#DLM326634) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Rule 335(1)(a): replaced, on 1 July 2005, by [rule 23](../2005/101-family-courts-amendment-rules-2005.md#DLM326634) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Rule 335(1)(b): replaced, on 1 July 2005, by [rule 23](../2005/101-family-courts-amendment-rules-2005.md#DLM326634) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Rule 335(1)(c): replaced, on 1 July 2005, by [rule 23](../2005/101-family-courts-amendment-rules-2005.md#DLM326634) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Rule 335(1)(d): replaced, on 1 July 2005, by [rule 23](../2005/101-family-courts-amendment-rules-2005.md#DLM326634) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 
 </details>
 
@@ -6737,8 +6743,8 @@ SR 1981/261 [r 32](../1981/261-family-proceedings-rules-1981.md#DLM76321)
 
 <details><summary>Amendment history</summary>
 
-- Rule 351(a)(ii): substituted, on 1 July 2005, by [rule 26](../2005/101-family-courts-amendment-rules-2005.md#DLM326641) of the Family Courts Amendment Rules 2005 (SR 2005/101).
-- Rule 351(a)(iii): added, on 1 July 2005, by [rule 26](../2005/101-family-courts-amendment-rules-2005.md#DLM326641) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Rule 351(a)(ii): replaced, on 1 July 2005, by [rule 26](../2005/101-family-courts-amendment-rules-2005.md#DLM326641) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Rule 351(a)(iii): inserted, on 1 July 2005, by [rule 26](../2005/101-family-courts-amendment-rules-2005.md#DLM326641) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 
 </details>
 
@@ -6767,10 +6773,10 @@ SR 1981/261 [r 32A](../1981/261-family-proceedings-rules-1981.md#DLM76324)
 
 <details><summary>Amendment history</summary>
 
-- Rule 352(1): substituted, on 27 May 2010, by [rule 11](../2010/97-family-courts-amendment-rules-2010.md#DLM2912061) of the Family Courts Amendment Rules 2010 (SR 2010/97).
+- Rule 352(1): replaced, on 27 May 2010, by [rule 11](../2010/97-family-courts-amendment-rules-2010.md#DLM2912061) of the Family Courts Amendment Rules 2010 (SR 2010/97).
 - Rule 352(1A): inserted, on 27 May 2010, by [rule 11](../2010/97-family-courts-amendment-rules-2010.md#DLM2912061) of the Family Courts Amendment Rules 2010 (SR 2010/97).
-- Rule 352(5): added, on 1 July 2005, by [rule 27](../2005/101-family-courts-amendment-rules-2005.md#DLM326642) of the Family Courts Amendment Rules 2005 (SR 2005/101).
-- Rule 352(6): added, on 1 July 2005, by [rule 27](../2005/101-family-courts-amendment-rules-2005.md#DLM326642) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Rule 352(5): inserted, on 1 July 2005, by [rule 27](../2005/101-family-courts-amendment-rules-2005.md#DLM326642) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Rule 352(6): inserted, on 1 July 2005, by [rule 27](../2005/101-family-courts-amendment-rules-2005.md#DLM326642) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 
 </details>
 
@@ -6793,9 +6799,9 @@ SR 1981/261 [r 32B](../1981/261-family-proceedings-rules-1981.md#DLM76326)
 
 <details><summary>Amendment history</summary>
 
-- Rule 353(b)(ii): substituted, on 1 July 2005, by [rule 28(1)](../2005/101-family-courts-amendment-rules-2005.md#DLM326643) of the Family Courts Amendment Rules 2005 (SR 2005/101).
-- Rule 353(c): added, on 1 July 2005, by [rule 28(2)](../2005/101-family-courts-amendment-rules-2005.md#DLM326643) of the Family Courts Amendment Rules 2005 (SR 2005/101).
-- Rule 353(d): added, on 1 July 2005, by [rule 28(2)](../2005/101-family-courts-amendment-rules-2005.md#DLM326643) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Rule 353(b)(ii): replaced, on 1 July 2005, by [rule 28(1)](../2005/101-family-courts-amendment-rules-2005.md#DLM326643) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Rule 353(c): inserted, on 1 July 2005, by [rule 28(2)](../2005/101-family-courts-amendment-rules-2005.md#DLM326643) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Rule 353(d): inserted, on 1 July 2005, by [rule 28(2)](../2005/101-family-courts-amendment-rules-2005.md#DLM326643) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 
 </details>
 
@@ -7159,13 +7165,14 @@ SR 1981/261 [r 62](../1981/261-family-proceedings-rules-1981.md#DLM76397)
   - (i) failed to attend personally at the time and place specified in the bond; or
   - (ii) failed to comply with any condition fixed in the bond.
 
-(8) [Section 38](../../../act/public/2000/38-bail-act-2000.md#DLM68962) of the Bail Act 2000 applies so far as applicable and with all necessary modifications to a respondent released on bail who fails to comply with the bond issued.
+(8) [Section 39](../../../act/public/2000/38-bail-act-2000.md#DLM68964) of the Bail Act 2000 applies so far as applicable and with all necessary modifications to a respondent released on bail who fails to comply with the bond issued.
 
 SR 1981/261 [r 74](../1981/261-family-proceedings-rules-1981.md#DLM76518); SR 1992/58 [r 57](../1992/58-child-support-rules-1992.md#DLM153295)
 
 <details><summary>Amendment history</summary>
 
 - Rule 369(6): amended, on 1 July 2005, by [rule 30](../2005/101-family-courts-amendment-rules-2005.md#DLM326646) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Rule 369(8): amended, on 1 July 2013, by [rule 5](../2013/181-family-courts-amendment-rules-2013.md#DLM5185520) of the Family Courts Amendment Rules 2013 (SR 2013/181).
 
 </details>
 
@@ -7322,7 +7329,7 @@ SR 1992/109 [r 444(1), (4)](https://github.com/joshmcarthur/nz-legislation/blob/
 
 - Rule 380(2): amended, on 3 August 2009, by [rule 8(1)](../2009/185-family-courts-amendment-rules-2009.md#DLM2167025) of the Family Courts Amendment Rules 2009 (SR 2009/185).
 - Rule 380(2)(d): amended, on 3 August 2009, by [rule 8(2)](../2009/185-family-courts-amendment-rules-2009.md#DLM2167025) of the Family Courts Amendment Rules 2009 (SR 2009/185).
-- Rule 380(2)(e): added, on 3 August 2009, by [rule 8(2)](../2009/185-family-courts-amendment-rules-2009.md#DLM2167025) of the Family Courts Amendment Rules 2009 (SR 2009/185).
+- Rule 380(2)(e): inserted, on 3 August 2009, by [rule 8(2)](../2009/185-family-courts-amendment-rules-2009.md#DLM2167025) of the Family Courts Amendment Rules 2009 (SR 2009/185).
 - Rule 380(2A): inserted, on 3 August 2009, by [rule 8(3)](../2009/185-family-courts-amendment-rules-2009.md#DLM2167025) of the Family Courts Amendment Rules 2009 (SR 2009/185).
 
 </details>
@@ -7368,7 +7375,7 @@ SR 1992/109 [r 444(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 <details><summary>Amendment history</summary>
 
-- Rule 382(1): substituted, on 3 August 2009, by [rule 9(1)](../2009/185-family-courts-amendment-rules-2009.md#DLM2167026) of the Family Courts Amendment Rules 2009 (SR 2009/185).
+- Rule 382(1): replaced, on 3 August 2009, by [rule 9(1)](../2009/185-family-courts-amendment-rules-2009.md#DLM2167026) of the Family Courts Amendment Rules 2009 (SR 2009/185).
 - Rule 382(1A): inserted, on 3 August 2009, by [rule 9(1)](../2009/185-family-courts-amendment-rules-2009.md#DLM2167026) of the Family Courts Amendment Rules 2009 (SR 2009/185).
 - Rule 382(2): amended, on 3 August 2009, by [rule 9(2)](../2009/185-family-courts-amendment-rules-2009.md#DLM2167026) of the Family Courts Amendment Rules 2009 (SR 2009/185).
 
@@ -7567,7 +7574,7 @@ SR 2001/380 r 8
 
 <details><summary>Amendment history</summary>
 
-- Rule 392(1)(a): substituted, on 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Rule 392(1)(a): replaced, on 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Rule 392(1)(c): amended, on 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Rule 392(1)(e): amended, on 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Rule 392(1)(e)(ii): amended, on 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -7706,7 +7713,7 @@ SR 2001/380 r 17
 
 (2) A person summoned in that way may be required to produce a book, paper, or document relating to the respondent's affairs or property.
 
-(3) A person who is required by a summons issued under subclause (1) to travel more than 20 kilometres to attend the examination is not bound to attend unless expenses in accordance with the scale prescribed by regulations made under the [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742) are tendered to that person.
+(3) A person who is required by a summons issued under subclause (1) to travel more than 20 kilometres to attend the examination is not bound to attend unless expenses in accordance with the scale prescribed by the [Witnesses and Interpreters Fees Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/124-witnesses-and-interpreters-fees-regulations-1974.md) are tendered to that person.
 
 (4) On the failure of a person to appear before the court in answer to a summons under subclause (1), a Judge may issue a warrant in [form P(R) 6](#DLM152563) to arrest the person and bring the person before the court as soon as possible.
 
@@ -7715,6 +7722,7 @@ SR 2001/380 r 18
 <details><summary>Amendment history</summary>
 
 - Rule 402(1): amended, on 3 August 2009, by [rule 11](../2009/185-family-courts-amendment-rules-2009.md#DLM2167028) of the Family Courts Amendment Rules 2009 (SR 2009/185).
+- Rule 402(3): amended, on 1 July 2013, by [rule 6](../2013/181-family-courts-amendment-rules-2013.md#DLM5185524) of the Family Courts Amendment Rules 2013 (SR 2013/181).
 
 </details>
 
@@ -7747,10 +7755,17 @@ SR 2001/380 r 19
 
 (5) On an examination under [rule 400](#DLM150103), the following sections apply, so far as applicable and with all necessary modifications, as if the examination were the hearing of a charge:
 
-- (a) [section 46](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311662) of the Summary Proceedings Act 1957; and
-- (b) [sections 28 to 31](../../../act/public/2000/38-bail-act-2000.md#DLM68942) of the Bail Act 2000.
+- (a) [section 168](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360288) of the Criminal Procedure Act 2011; and
+- (b) [sections 27 to 30](../../../act/public/2000/38-bail-act-2000.md#DLM68940) of the Bail Act 2000.
 
 SR 2001/380 r 20
+
+<details><summary>Amendment history</summary>
+
+- Rule 404(5)(a): amended, on 1 July 2013, by [rule 7(1)](../2013/181-family-courts-amendment-rules-2013.md#DLM5185522) of the Family Courts Amendment Rules 2013 (SR 2013/181).
+- Rule 404(5)(b): amended, on 1 July 2013, by [rule 7(2)](../2013/181-family-courts-amendment-rules-2013.md#DLM5185522) of the Family Courts Amendment Rules 2013 (SR 2013/181).
+
+</details>
 
 ### Protection of Personal and Property Rights Act 1988
 
@@ -7928,8 +7943,8 @@ SR 1988/213 r 34(1), (4)
 
 <details><summary>Amendment history</summary>
 
-- Rule 418(2): substituted, on 1 November 2009, by [rule 32(1)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374381) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
-- Rule 418(4): substituted, on 1 November 2009, by [rule 32(2)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374381) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 418(2): replaced, on 1 November 2009, by [rule 32(1)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374381) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 418(4): replaced, on 1 November 2009, by [rule 32(2)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374381) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 
 </details>
 
@@ -8282,7 +8297,7 @@ SR 1992/109 [r 677](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 |  |  |
 | --- | --- |
-| In the Family Court <br>at \[*place*\] | No:  \_\_\_\_ |
+| In the Family Court<br>at \[*place*\] | No:  \_\_\_\_ |
 
 |  |
 | --- |
@@ -8303,7 +8318,7 @@ This document is filed by \[*name and address for service, and, if filed by lawy
 
 |  |  |
 | --- | --- |
-| In the Family Court <br>at \[*place*\] | No:  \_\_\_\_ |
+| In the Family Court<br>at \[*place*\] | No:  \_\_\_\_ |
 
 |  |
 | --- |
@@ -8334,7 +8349,7 @@ This document is filed by \[*name and address for service, and, if filed by lawy
 
 Dated \[*date*\].
 
-\_\_\_\_ <br>Applicant (*or* Respondent <br>*or* Third party)<br> \[*If this document notifies a change*<br> *of lawyer, it must be signed by the*<br> *party personally or by the party's*<br> *attorney*.\]
+\_\_\_\_ <br>Applicant (*or* Respondent<br>*or* Third party)<br>\[*If this document notifies a change*<br>*of lawyer, it must be signed by the*<br>*party personally or by the party's*<br>*attorney*.\]
 
 ###### **To** the Registrar
 
@@ -8603,7 +8618,7 @@ Address for service:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form G 7: substituted, on 7 August 2008, by [rule 23](../2008/207-family-courts-amendment-rules-2008.md#DLM1425834) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+- Schedule 1 form G 7: replaced, on 7 August 2008, by [rule 23](../2008/207-family-courts-amendment-rules-2008.md#DLM1425834) of the Family Courts Amendment Rules 2008 (SR 2008/207).
 - Schedule 1 form G 7: amended, on 17 November 2011, by [rule 11](../2011/349-family-courts-amendment-rules-2011.md#DLM4046816) of the Family Courts Amendment Rules 2011 (SR 2011/349).
 - Schedule 1 form G 7: amended, on 22 November 2010, by [rule 5](../2010/368-family-courts-amendment-rules-no-3-2010.md#DLM3298508) of the Family Courts Amendment Rules (No 3) 2010 (SR 2010/368).
 
@@ -8630,7 +8645,7 @@ I, \[*full name*\], of \[*address*\], \[*occupation*\], **swear** (*or* **affirm
 
 **Sworn** (*or* **Affirmed**) at \[*place*\], \[*date*\], before me:
 
-\_\_\_\_ <br>Registrar<br>(*or* Justice of the Peace <br>*or* Solicitor of the High Court)
+\_\_\_\_ <br>Registrar<br>(*or* Justice of the Peace<br>*or* Solicitor of the High Court)
 
 <a id="DLM2512087"></a>
 
@@ -8726,7 +8741,7 @@ I, \[*full name*\], of \[*address*\], \[*occupation*\], **swear** (*or* **affirm
 
 **Sworn** (*or* **Affirmed**) at \[*place*\], \[*date*\], before me:
 
-\_\_\_\_ <br>Registrar<br> (*or* Justice of the Peace<br> *or* Solicitor of the High Court
+\_\_\_\_ <br>Registrar<br>(*or* Justice of the Peace<br>*or* Solicitor of the High Court
 
 <a id="DLM2512090"></a>
 
@@ -8823,7 +8838,7 @@ This notice requires you, within 7 working days after the date on which this not
 
 \[*set out, and number, the facts required to be admitted*\].
 
-\_\_\_\_ <br>(Lawyer for)<br> \[*party giving notice*\]<br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>(Lawyer for)<br>\[*party giving notice*\]<br> \_\_\_\_ <br>Date
 
 <a id="DLM2512093"></a>
 
@@ -8854,7 +8869,7 @@ Signature:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form G 15: substituted, on 27 May 2010, by [rule 13](../2010/97-family-courts-amendment-rules-2010.md#DLM2912063) of the Family Courts Amendment Rules 2010 (SR 2010/97).
+- Schedule 1 form G 15: replaced, on 27 May 2010, by [rule 13](../2010/97-family-courts-amendment-rules-2010.md#DLM2912063) of the Family Courts Amendment Rules 2010 (SR 2010/97).
 
 </details>
 
@@ -8899,7 +8914,7 @@ I, \[*full name*\], of \[*address*\], \[*occupation*\], **swear** (*or* **affirm
 
 **Sworn** (*or* **Affirmed**) at \[*place*\], \[*date*\], before me:
 
-\_\_\_\_ <br>Registrar<br> (*or* Justice of the Peace<br> *or* Solicitor of the High Court)
+\_\_\_\_ <br>Registrar<br>(*or* Justice of the Peace<br>*or* Solicitor of the High Court)
 
 <a id="DLM2512095"></a>
 
@@ -8934,7 +8949,7 @@ We (*or* I) say:
 
 \_\_\_\_ <br>(Lawyer for) applicant<br> \_\_\_\_ <br>Date
 
-\_\_\_\_ <br>\*Barrister or solicitor<br> for the child (*or* young person)<br> in respect of whom the<br> application is made
+\_\_\_\_ <br>\*Barrister or solicitor<br>for the child (*or* young person)<br>in respect of whom the<br>application is made
 
 |  |
 | --- |
@@ -9012,7 +9027,7 @@ I, \[*full name of applicant*\], apply for \[*specify the order(s) or declaratio
 
 This application is made in reliance on \[*state any statutory provision, regulation, rule, or principle of law relied on*\].
 
-\_\_\_\_ <br>Signature of \[*full name*\], \[*lawyer for*\]<br> \[*party applying*\]<br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Signature of \[*full name*\], \[*lawyer for*\]<br>\[*party applying*\]<br> \_\_\_\_ <br>Date
 
 ###### To the Registrar
 
@@ -9058,7 +9073,7 @@ This application is made in reliance on \[*state any statutory provision, regula
 
 Certified under the rules of court to be correct.
 
-\_\_\_\_ <br>Signature of \[*full name*\], \[*lawyer for*\]<br> \[*party applying*\]<br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Signature of \[*full name*\], \[*lawyer for*\]<br>\[*party applying*\]<br> \_\_\_\_ <br>Date
 
 ###### To the Registrar
 
@@ -9103,7 +9118,7 @@ Signature:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form G 22: added, on 1 November 2009, by [rule 34](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374383) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Schedule 1 form G 22: inserted, on 1 November 2009, by [rule 34](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374383) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 
 </details>
 
@@ -9133,7 +9148,7 @@ Signature:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form G 23: added, on 1 November 2009, by [rule 34](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374383) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Schedule 1 form G 23: inserted, on 1 November 2009, by [rule 34](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374383) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 
 </details>
 
@@ -9163,7 +9178,7 @@ Signature:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form G 24: added, on 1 November 2009, by [rule 34](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374383) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Schedule 1 form G 24: inserted, on 1 November 2009, by [rule 34](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374383) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 
 </details>
 
@@ -9208,7 +9223,7 @@ Sealed: \[*date*\]
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form G 25: added, on 1 November 2009, by [rule 34](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374383) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Schedule 1 form G 25: inserted, on 1 November 2009, by [rule 34](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374383) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 
 </details>
 
@@ -9254,7 +9269,7 @@ Sealed: \[*date*\]
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form G 26: added, on 1 November 2009, by [rule 34](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374383) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Schedule 1 form G 26: inserted, on 1 November 2009, by [rule 34](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374383) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 
 </details>
 
@@ -9322,7 +9337,7 @@ This statement sets out your rights and obligations relating to the subpoena.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form G 27: added, on 1 November 2009, by [rule 34](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374383) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Schedule 1 form G 27: inserted, on 1 November 2009, by [rule 34](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374383) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 
 </details>
 
@@ -9350,7 +9365,7 @@ Signature:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form G 28: added, on 1 November 2009, by [rule 34](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374383) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Schedule 1 form G 28: inserted, on 1 November 2009, by [rule 34](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374383) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 
 </details>
 
@@ -9368,9 +9383,9 @@ rr 62(2), 241(1)
 
 |  |  |
 | --- | --- |
-| In the Family Court <br>at \[*place*\] | Adoption No:  \_\_\_\_ |
+| In the Family Court<br>at \[*place*\] | Adoption No:  \_\_\_\_ |
 |  |  |
-|  | In the matter of the [Adoption Act 1955](../../../act/public/1955/93-adoption-act-1955.md#DLM292660)<br> and<br> In the matter of an application by<br> \[*full name(s)*\] to adopt a child. |
+|  | In the matter of the [Adoption Act 1955](../../../act/public/1955/93-adoption-act-1955.md#DLM292660)<br>and<br>In the matter of an application by<br>\[*full name(s)*\] to adopt a child. |
 
 \[*Set out full description of document (including whether it is made with or without notice), its date, and, in the case of an affidavit or affirmation, the name of the deponent and in whose support it is filed.*\]
 
@@ -9384,9 +9399,9 @@ This document is filed by \[*name and address for service, and, if filed by lawy
 
 |  |  |
 | --- | --- |
-| In the Family Court <br>at \[*place*\] | Adoption No:  \_\_\_\_ |
+| In the Family Court<br>at \[*place*\] | Adoption No:  \_\_\_\_ |
 |  |  |
-|  | In the matter of the [Adoption Act 1955](../../../act/public/1955/93-adoption-act-1955.md#DLM292660)<br> and<br> In the matter of an application by<br> \[*full name(s)*\] to adopt a child. |
+|  | In the matter of the [Adoption Act 1955](../../../act/public/1955/93-adoption-act-1955.md#DLM292660)<br>and<br>In the matter of an application by<br>\[*full name(s)*\] to adopt a child. |
 
 <a id="DLM2512502"></a>
 
@@ -9447,9 +9462,9 @@ We (*or* I) have read the explanation of the effect of an order set out below.
 |  |  |  |
 | --- | --- | --- |
 | Signed by \[*full name*\] on \[*date*\], in the presence of †— | } | \_\_\_\_ |
-| A B<br> \[*occupation and address*\]. |  |  |
+| A B<br>\[*occupation and address*\]. |  |  |
 | Signed by \[*full name*\] on \[*date*\], in the presence of †— | } | \_\_\_\_ |
-| C D<br> \[*occupation and address*\]. |  |  |
+| C D<br>\[*occupation and address*\]. |  |  |
 
 |  |
 | --- |
@@ -9502,9 +9517,9 @@ We (*or* I) have read the explanation set out below of the effect of an order.
 |  |  |  |
 | --- | --- | --- |
 | Signed by \[*full name*\] on \[*date*\], in the presence of †— | } | \_\_\_\_ |
-| A B<br> \[*occupation and address*\]. |  |  |
+| A B<br>\[*occupation and address*\]. |  |  |
 | Signed by \[*full name*\] on \[*date*\], in the presence of †— | } | \_\_\_\_ |
-| C D<br> \[*occupation and address*\]. |  |  |
+| C D<br>\[*occupation and address*\]. |  |  |
 
 |  |
 | --- |
@@ -9587,7 +9602,7 @@ The applicant(s) apply for the issue of an adoption order and state as follows:
 
 Dated at \[*place*\], \[*date*\].
 
-\_\_\_\_ <br> Signature(s)<br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Signature(s)<br> \_\_\_\_ <br>Date
 
 ###### To the Registrar
 
@@ -9669,7 +9684,7 @@ On the application of \[*name, address, and occupation*\], \*and \[*name, addres
 
 |  |  |
 | --- | --- |
-| In the Family Court <br>at \[*place*\] | CS No:  \_\_\_\_ |
+| In the Family Court<br>at \[*place*\] | CS No:  \_\_\_\_ |
 
 |  |
 | --- |
@@ -9696,7 +9711,7 @@ This document is filed by \[*name and address for service, and, if filed by lawy
 
 |  |  |
 | --- | --- |
-| In the Family Court <br>at \[*place*\] | CS No:  \_\_\_\_ |
+| In the Family Court<br>at \[*place*\] | CS No:  \_\_\_\_ |
 
 |  |
 | --- |
@@ -9823,7 +9838,7 @@ I say:
 
 \[*set out sufficient information to inform the court of the facts relied on in support of the application*\].
 
-\_\_\_\_ <br> Signature of appellant<br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Signature of appellant<br> \_\_\_\_ <br>Date
 
 ###### To the Registrar
 
@@ -10011,7 +10026,7 @@ I say:
 
 \[*set out sufficient information to inform the court of the facts relied on in support of the application*\].
 
-\_\_\_\_ <br> Signature of appellant<br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Signature of appellant<br> \_\_\_\_ <br>Date
 
 ###### To the Registrar
 
@@ -10081,7 +10096,7 @@ I say:
 | --- |
 | \*Delete if inapplicable. |
 
-\_\_\_\_ <br> Signature of appellant <br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Signature of appellant<br> \_\_\_\_ <br>Date
 
 ###### To the Registrar
 
@@ -10157,7 +10172,7 @@ I say:
 | --- |
 | \*Delete if inapplicable. |
 
-\_\_\_\_ <br> Signature of appellant<br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Signature of appellant<br> \_\_\_\_ <br>Date
 
 ###### To the Registrar
 
@@ -10221,7 +10236,7 @@ I say:
 
 \[*set out sufficient information to inform the court of the facts relied on in support of the appeal*\].
 
-\_\_\_\_ <br> Signature of appellant <br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Signature of appellant<br> \_\_\_\_ <br>Date
 
 ###### To the Registrar
 
@@ -10304,7 +10319,7 @@ I say:
 
 \[*set out sufficient information to inform the court of the facts relied on in support of the application*\].
 
-\_\_\_\_ <br> Signature of applicant <br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Signature of applicant<br> \_\_\_\_ <br>Date
 
 ###### To the Registrar
 
@@ -10395,7 +10410,7 @@ I say:
 | --- |
 | \*Delete if inapplicable. |
 
-\_\_\_\_ <br> Signature of applicant <br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Signature of applicant<br> \_\_\_\_ <br>Date
 
 ###### To the Registrar
 
@@ -10492,7 +10507,7 @@ I say:
 
 \[*set out sufficient information to inform the court of the facts relied on in support of the application*\].
 
-\_\_\_\_ <br> Signature of applicant <br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Signature of applicant<br> \_\_\_\_ <br>Date
 
 ###### To the Registrar
 
@@ -10566,7 +10581,7 @@ I say:
 | --- |
 | \*Delete if inapplicable. |
 
-\_\_\_\_ <br> Signature of applicant <br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Signature of applicant<br> \_\_\_\_ <br>Date
 
 ###### To the Registrar
 
@@ -10618,7 +10633,7 @@ I am not a social security beneficiary.
 
 \[*set out sufficient information to inform the court of the facts relied on in support of the application*\].
 
-\_\_\_\_ <br> Signature of applicant <br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Signature of applicant<br> \_\_\_\_ <br>Date
 
 ###### To the Registrar
 
@@ -10673,7 +10688,7 @@ I say:
 
 \[*set out sufficient information to inform the court of the facts relied on in support of the application*\].
 
-\_\_\_\_ <br> Signature of applicant <br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Signature of applicant<br> \_\_\_\_ <br>Date
 
 ###### To the Registrar
 
@@ -10879,7 +10894,7 @@ I am—
 | --- |
 | \*Delete if inapplicable. |
 
-\_\_\_\_ <br> Signature of person intervening<br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Signature of person intervening<br> \_\_\_\_ <br>Date
 
 ###### To the Registrar
 
@@ -10975,7 +10990,7 @@ I certify—
 - (a) that payments of financial support are in arrears and unpaid for not less than 14 days; and
 - (b) that there is now due and owing by way of financial support the sum of \[*state amount*\] up to \[*date*\].
 
-\_\_\_\_ <br> Signature<br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Signature<br> \_\_\_\_ <br>Date
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -11005,7 +11020,7 @@ You are directed to pay what you levy to the Registrar of this court (*or* to th
 
 If no sufficient goods or money can be found or if the respondent cannot be found, you are required to report back to this court and to state what your inquiries have shown.
 
-\_\_\_\_ <br> Judge<br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Judge<br> \_\_\_\_ <br>Date
 
 ###### Notes
 
@@ -11246,7 +11261,7 @@ I direct you to arrest the witness, \[*full name*\], and bring him (*or* her) be
 
 If you believe that the witness cannot be brought before the court within 72 hours after the arrest of the witness, you need not execute the warrant immediately.
 
-\_\_\_\_ <br> Judge <br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Judge<br> \_\_\_\_ <br>Date
 
 <a id="DLM2512552"></a>
 
@@ -11281,7 +11296,7 @@ I direct you to arrest the respondent and bring the respondent before the court 
 
 If you believe that the respondent cannot be brought before the court within 72 hours after the respondent's arrest, you need not execute the warrant immediately.
 
-\_\_\_\_ <br> Judge <br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Judge<br> \_\_\_\_ <br>Date
 
 ###### Note
 
@@ -11297,7 +11312,7 @@ The warrant will cease to have effect if the amount due under the Act is paid.
 
 |  |  |
 | --- | --- |
-| In the Family Court <br>at \[*place*\] | CS No:  \_\_\_\_ |
+| In the Family Court<br>at \[*place*\] | CS No:  \_\_\_\_ |
 
 |  |
 | --- |
@@ -11323,11 +11338,11 @@ I make oath and say that—
 
 I apply for the issue of a warrant for the arrest of the respondent.
 
-\_\_\_\_ <br> Signature of applicant
+\_\_\_\_ <br>Signature of applicant
 
 **Sworn** (*or* **Affirmed**) at \[*place*\], \[*date*\], before me:
 
-\_\_\_\_ <br>Registrar <br>(*or* Justice of the Peace<br> *or* Solicitor)
+\_\_\_\_ <br>Registrar<br>(*or* Justice of the Peace<br>*or* Solicitor)
 
 **To** the Registrar
 
@@ -11345,7 +11360,7 @@ This application is filed by \[*full name*\], whose address for service is \[*ad
 
 |  |  |
 | --- | --- |
-| In the Family Court <br>at \[*place*\] | CS No:  \_\_\_\_ |
+| In the Family Court<br>at \[*place*\] | CS No:  \_\_\_\_ |
 
 |  |
 | --- |
@@ -11367,7 +11382,7 @@ I am satisfied that—
 | --- |
 | \*Delete if inapplicable. |
 
-\_\_\_\_ <br> Judge<br>(*or* Registrar (not being <br>a constable))<br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Judge<br>(*or* Registrar (not being<br>a constable))<br> \_\_\_\_ <br>Date
 
 <a id="DLM151262"></a>
 
@@ -11383,7 +11398,7 @@ I am satisfied that—
 
 |  |  |
 | --- | --- |
-| In the Family Court <br>at \[*place*\] | CYPF No:  \_\_\_\_ |
+| In the Family Court<br>at \[*place*\] | CYPF No:  \_\_\_\_ |
 
 ###### Child or young person the application is about
 
@@ -11401,7 +11416,7 @@ This document is filed by \[*name and address for service, and, if filed by lawy
 
 |  |  |
 | --- | --- |
-| In the Family Court <br>at \[*place*\] | CYPF No:  \_\_\_\_ |
+| In the Family Court<br>at \[*place*\] | CYPF No:  \_\_\_\_ |
 
 ###### Child or young person the application is about
 
@@ -11430,7 +11445,7 @@ This document is filed by \[*name and address for service, and, if filed by lawy
 | --- |
 | \*Delete if inapplicable. |
 
-\_\_\_\_ <br> Care and Protection Co-ordinator <br>(*or* Youth Justice Co-ordinator)<br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Care and Protection Co-ordinator<br>(*or* Youth Justice Co-ordinator)<br> \_\_\_\_ <br>Date
 
 <a id="DLM2512558"></a>
 
@@ -11440,7 +11455,7 @@ This document is filed by \[*name and address for service, and, if filed by lawy
 
 |  |  |
 | --- | --- |
-| In the Family Court <br>at \[*place*\] | CYPF No:  \_\_\_\_ |
+| In the Family Court<br>at \[*place*\] | CYPF No:  \_\_\_\_ |
 
 ###### Particulars of child or young person that the application is about
 
@@ -11849,7 +11864,7 @@ I authorise you to take possession of \[*full name of child or young person*\] a
 
 For the purpose of executing this warrant, you are authorised by [section 123](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150482) of the Children, Young Persons, and Their Families Act 1989 to enter and search any dwellinghouse, building, aircraft, ship, carriage, vehicle, premises, or place, with or without assistance and by force if necessary.
 
-\_\_\_\_ <br> Judge <br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Judge<br> \_\_\_\_ <br>Date
 
 <details><summary>Amendment history</summary>
 
@@ -11881,7 +11896,7 @@ I authorise you to take possession of \[*full name of child or young person*\] a
 
 For the purpose of executing this warrant, you are authorised by [section 123](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150482) of the Children, Young Persons, and Their Families Act 1989 to enter and search any dwellinghouse, building, aircraft, ship, carriage, vehicle, premises, or place, with or without assistance and by force if necessary.
 
-\_\_\_\_ <br> Judge <br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Judge<br> \_\_\_\_ <br>Date
 
 <details><summary>Amendment history</summary>
 
@@ -11911,7 +11926,7 @@ The court will then inquire into the circumstances of the case and your conduct 
 
 Dated at \[*place*\], \[*date*\].
 
-\_\_\_\_ <br>Judge<br> (*or* Justice of the Peace<br> *or* Registrar (not being<br> a constable)) <br>
+\_\_\_\_ <br>Judge<br>(*or* Justice of the Peace<br>*or* Registrar (not being<br>a constable))
 
 ###### Notice to person summoned
 
@@ -11960,7 +11975,7 @@ I say:
 
 \[*set out sufficient information to inform the court of the facts relied on to support the application*\].
 
-\_\_\_\_ <br> Signature of applicant <br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Signature of applicant<br> \_\_\_\_ <br>Date
 
 ###### To the Registrar,
 
@@ -12044,7 +12059,7 @@ At any hearing of the matter, you are entitled to appear and be heard as a party
 
 |  |  |
 | --- | --- |
-| In the Family Court <br>at \[*place*\] | DV No:  \_\_\_\_ |
+| In the Family Court<br>at \[*place*\] | DV No:  \_\_\_\_ |
 
 |  |
 | --- |
@@ -12072,7 +12087,7 @@ This document is filed by \[*name and address for service, and, if filed by lawy
 
 |  |  |
 | --- | --- |
-| In the Family Court <br>at \[*place*\] | DV No:  \_\_\_\_ |
+| In the Family Court<br>at \[*place*\] | DV No:  \_\_\_\_ |
 
 |  |
 | --- |
@@ -12187,7 +12202,7 @@ and that previous application was filed in a court other than the court in which
 | --- |
 | \*Delete if inapplicable. |
 
-\_\_\_\_ <br> Signature of applicant <br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Signature of applicant<br> \_\_\_\_ <br>Date
 
 ###### \*Certificate of lawyer
 
@@ -12205,7 +12220,7 @@ I certify that—
 | --- |
 | \*Delete if inapplicable. |
 
-\_\_\_\_ <br> Lawyer for applicant<br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Lawyer for applicant<br> \_\_\_\_ <br>Date
 
 ###### \*Date of hearing
 
@@ -12402,11 +12417,11 @@ I, \[*full name*\], of \*\[*address*\], \[*occupation*\], **swear** (*or* **affi
 | --- |
 | \*Delete if inapplicable. |
 
-\_\_\_\_ <br> Signature of deponent
+\_\_\_\_ <br>Signature of deponent
 
 **Sworn** (*or* **Affirmed**) at \[*place*\], this \[*date*\], before me:
 
-\_\_\_\_ <br>Registrar<br> (*or* Solicitor of the High Court<br> *or* Justice of the Peace)
+\_\_\_\_ <br>Registrar<br>(*or* Solicitor of the High Court<br>*or* Justice of the Peace)
 
 ###### Notes
 
@@ -12453,7 +12468,7 @@ I request that my residential address and telephone numbers be kept confidential
 
 I have provided an address for service on the information sheet accompanying the application.
 
-\_\_\_\_ <br> Signature of applicant <br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Signature of applicant<br> \_\_\_\_ <br>Date
 
 <a id="DLM2512575"></a>
 
@@ -12554,7 +12569,7 @@ Date of birth:  \_\_\_\_ / \_\_\_\_ / \_\_\_\_   \_\_\_\_  Age in years:  \_\_\_
 
   \_\_\_\_
 
-\_\_\_\_ <br> Signature of applicant <br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Signature of applicant<br> \_\_\_\_ <br>Date
 
 \[Note: *The [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) defines a weapon as any firearm, airgun, pistol, restricted weapon, ammunition, or explosive, as those terms are defined in the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md).*\]
 
@@ -12660,7 +12675,7 @@ I say: \[*set out sufficient particulars to show the grounds on which you claim 
 | --- |
 | \*Delete if inapplicable. |
 
-\_\_\_\_ <br> Signature of applicant <br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Signature of applicant<br> \_\_\_\_ <br>Date
 
 ###### To the Registrar
 
@@ -12719,7 +12734,7 @@ I rely on the content of the affidavit dated \[*date*\] filed in support of this
 
 I say: \[*set out sufficient particulars to show the grounds on which you claim to be entitled to the order sought, and sufficient information to inform the court of the facts relied on in support of the application*\].
 
-\_\_\_\_ <br> Signature of applicant <br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Signature of applicant<br> \_\_\_\_ <br>Date
 
 ###### To the Registrar
 
@@ -12862,7 +12877,7 @@ I say, in answer to the applicant,—
 | --- |
 | \*Delete if inapplicable. |
 
-\_\_\_\_ <br> Respondent<br>(*or* Associated respondent)
+\_\_\_\_ <br>Respondent<br>(*or* Associated respondent)
 
 ###### To the Registrar
 
@@ -12912,7 +12927,7 @@ I, \[*full name*\], of \[*address*\], \[*occupation*\], the respondent (*or* ass
 
 I rely on the content of the affidavit dated \[*date*\] filed in support of this notice.
 
-\_\_\_\_ <br> Respondent<br> (*or* Associated respondent)<br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Respondent<br>(*or* Associated respondent)<br> \_\_\_\_ <br>Date
 
 ###### To the Registrar
 
@@ -12958,11 +12973,11 @@ I, \[*full name*\], of \[*address*\], \[*occupation*\], swear (*or* affirm):
 | --- |
 | \*Delete if inapplicable. |
 
-\_\_\_\_ <br> Signature of deponent
+\_\_\_\_ <br>Signature of deponent
 
 **Sworn** (*or* **Affirmed**) at \[*place*\], this \[*date*\], before me:
 
-\_\_\_\_ <br>Registrar<br>(*or* Solicitor of the High Court<br> *or* Justice of the Peace)
+\_\_\_\_ <br>Registrar<br>(*or* Solicitor of the High Court<br>*or* Justice of the Peace)
 
 <a id="DLM2512582"></a>
 
@@ -14629,7 +14644,7 @@ I do not wish to be heard at a hearing.
 
 \[*Include any other relevant information that may assist the court.*\]
 
-\_\_\_\_ <br> Signature of objector<br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Signature of objector<br> \_\_\_\_ <br>Date
 
 ###### To the Registrar
 
@@ -14729,7 +14744,7 @@ I, \[*name of programme provider*\], the provider of that programme, request tha
 
 I say: \[*set out sufficient information to inform the court of the facts relied on in support of the request, including grounds for the belief that the programme is inappropriate or, if applicable, details of the failure to participate*\].
 
-\_\_\_\_ <br> Signature of programme provider <br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Signature of programme provider<br> \_\_\_\_ <br>Date
 
 <a id="DLM2512598"></a>
 
@@ -14773,7 +14788,7 @@ The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Friday
 
 <details><summary>Amendment history</summary>
 
-- Schedule 6 heading: substituted, on 1 July 2005, by [rule 34](../2005/101-family-courts-amendment-rules-2005.md#DLM326652) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Schedule 6 heading: replaced, on 1 July 2005, by [rule 34](../2005/101-family-courts-amendment-rules-2005.md#DLM326652) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 
 </details>
 
@@ -14846,11 +14861,11 @@ Complete the following for all requests:
   | --- |
   | \*Delete if inapplicable. |
 
-\_\_\_\_ <br> Signature(s)<br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Signature(s)<br> \_\_\_\_ <br>Date
 
 <details><summary>Amendment history</summary>
 
-- Schedule 6 form FP 1: substituted, on 1 July 2005, by [rule 35(a)](../2005/101-family-courts-amendment-rules-2005.md#DLM326653) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Schedule 6 form FP 1: replaced, on 1 July 2005, by [rule 35(a)](../2005/101-family-courts-amendment-rules-2005.md#DLM326653) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 
 </details>
 
@@ -14961,7 +14976,7 @@ This application is made on the ground that—
 | --- |
 | \*Delete if inapplicable. |
 
-\_\_\_\_ <br> Signature of applicant <br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Signature of applicant<br> \_\_\_\_ <br>Date
 
 ###### Notes
 
@@ -15056,11 +15071,11 @@ the parties reached the following understandings:
 | --- |
 | \*Delete if inapplicable. |
 
-\_\_\_\_ <br> Signature of counsellor<br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Signature of counsellor<br> \_\_\_\_ <br>Date
 
 <details><summary>Amendment history</summary>
 
-- Schedule 6 form FP 4: substituted, on 1 July 2005, by [rule 35(b)](../2005/101-family-courts-amendment-rules-2005.md#DLM326653) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Schedule 6 form FP 4: replaced, on 1 July 2005, by [rule 35(b)](../2005/101-family-courts-amendment-rules-2005.md#DLM326653) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 
 </details>
 
@@ -15150,7 +15165,7 @@ You have failed to comply with a letter sent to you by post requesting you to at
 
 If, without sufficient cause, you refuse or neglect to attend or to produce anything that you are required to produce, you may be prosecuted and fined.
 
-\_\_\_\_ <br> Judge <br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Judge<br> \_\_\_\_ <br>Date
 
 <details><summary>Amendment history</summary>
 
@@ -15187,7 +15202,7 @@ I say—
   - (or) *\[Blank\]*
   - (b) We did not agree to separate.
 
-\_\_\_\_ <br> Signature of applicant <br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Signature of applicant<br> \_\_\_\_ <br>Date
 
 ###### Notes
 
@@ -15219,7 +15234,7 @@ I say:
 
 \[*set out sufficient information to inform the court of the facts relied on in support of the application*\].
 
-\_\_\_\_ <br>Signature of applicant <br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Signature of applicant<br> \_\_\_\_ <br>Date
 
 ###### Notes
 
@@ -15271,7 +15286,7 @@ I say—
 | --- |
 | \*Delete if inapplicable. |
 
-\_\_\_\_ <br> Signature of applicant <br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Signature of applicant<br> \_\_\_\_ <br>Date
 
 ###### Notes
 
@@ -15318,7 +15333,7 @@ I say—
 
 - (3) It is impracticable for me to make any arrangements for the day-to-day care, maintenance, and welfare of the children of the marriage or civil union because \[*give reasons*\].
 
-\_\_\_\_ <br> Signature of applicant <br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Signature of applicant<br> \_\_\_\_ <br>Date
 
 ###### Date of hearing
 
@@ -15407,7 +15422,7 @@ I say:
 
 - (7) It is impracticable for me to make any arrangements for the day-to-day care, maintenance, and welfare of the children of the marriage or civil union because \[*give reasons*\].
 
-\_\_\_\_ <br> Signature of applicant <br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Signature of applicant<br> \_\_\_\_ <br>Date
 
 ###### \*Date of hearing
 
@@ -15529,7 +15544,7 @@ I, \[*full name*\], of \[*address*\], \[*occupation*\], **swear** (*or* **affirm
 
 \***Sworn** (*or* **Affirmed**) at \[*place*\], \[*date*\], before me:
 
-\_\_\_\_ <br> Registrar <br>(*or* Justice of the Peace<br> *or* Solicitor of the High Court)
+\_\_\_\_ <br>Registrar<br>(*or* Justice of the Peace<br>*or* Solicitor of the High Court)
 
 ###### Notes
 
@@ -15621,7 +15636,7 @@ We say:
 
 - (7) It is impracticable for us to make any arrangements for the day-to-day care, maintenance, and welfare of the children of the marriage or civil union because \[*give reasons*\].
 
-\_\_\_\_ <br> Signature of applicant(s) <br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Signature of applicant(s)<br> \_\_\_\_ <br>Date
 
 ###### \*Date of hearing
 
@@ -15729,11 +15744,11 @@ I, \[*full name*\], of \[*address*\], \[*occupation*\], and I, \[*full name*\], 
 | --- |
 | \*Include if there are children of the marriage or civil union. |
 
-\_\_\_\_ <br> Signatures of deponents
+\_\_\_\_ <br>Signatures of deponents
 
 Severally **sworn** (*or* **affirmed**) at \[*place*\] by both the above-named deponents this \[*date*\] before me:
 
-\_\_\_\_ <br> Registrar<br> (*or* Justice of the Peace<br> *or* Solicitor of the High Court)
+\_\_\_\_ <br>Registrar<br>(*or* Justice of the Peace<br>*or* Solicitor of the High Court)
 
 ###### Notes
 
@@ -15783,7 +15798,7 @@ I say:
 - (2) \[*If [section 49(2)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40444) of the Family Proceedings Act 1980 is relied on to bring the application within the period of limitation, the facts must be stated here*.\]
 - (3) \[*Set out sufficient information to inform the court of the facts relied on in support of the application*.\]
 
-\_\_\_\_ <br> Signature of applicant <br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Signature of applicant<br> \_\_\_\_ <br>Date
 
 ###### Note
 
@@ -15819,7 +15834,7 @@ I am—
 - □ a person who alleges that the relationship of father and child exists between me and \[*full name*\] of \[*address, if known*\]:
 - □ a person who wishes to have it determined whether the relationship of father and child exists between the child or alleged child and \[*full name*\] of \[*address, if known*\] and I have a proper interest in the result \[*specify the nature of the interest*\].
 
-\_\_\_\_ <br> Signature of applicant <br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Signature of applicant<br> \_\_\_\_ <br>Date
 
 ###### Note
 
@@ -15925,7 +15940,7 @@ If you need help, consult a lawyer or contact a Family Court office immediately.
 
 The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
 
-\_\_\_\_ <br> Registrar <br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Registrar<br> \_\_\_\_ <br>Date
 
 <details><summary>Amendment history</summary>
 
@@ -16078,7 +16093,7 @@ I, \[*full name*\], of \[*address*\], \[*occupation*\], **swear** (*or* **affirm
 
 **Sworn** (*or* **Affirmed**) at \[*place*\], \[*date*\], before me:
 
-\_\_\_\_ <br>Registrar<br> (*or* Justice of the Peace<br> *or* Solicitor of the High Court)
+\_\_\_\_ <br>Registrar<br>(*or* Justice of the Peace<br>*or* Solicitor of the High Court)
 
 <details><summary>Amendment history</summary>
 
@@ -16136,13 +16151,13 @@ Family Court at \[*place*\]
 - (3) This request is made on the ground that there has been the following change of circumstances since the time of the filing of the application for the order: \[*set out sufficient information to inform the court of the facts relied on in support of the request*\].
 - (4) I estimate that the duration of the hearing will be \[*specify period*\] because \[*set out all available information affecting the estimated length of the hearing*\].
 
-\_\_\_\_ <br> Signature of party<br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Signature of party<br> \_\_\_\_ <br>Date
 
 ###### Date of hearing
 
 I appoint \[*date*\] at \[*time*\] at the Family Court at \[*place*\] for the hearing.
 
-\_\_\_\_ <br> Registrar<br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Registrar<br> \_\_\_\_ <br>Date
 
 <details><summary>Amendment history</summary>
 
@@ -16325,7 +16340,7 @@ I am satisfied that the address of the respondent is unknown (*or* a summons has
 
 I direct you to arrest the respondent and bring the respondent before a court as soon as possible.
 
-\_\_\_\_ <br>Judge<br> (*or* Registrar)<br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Judge<br>(*or* Registrar)<br> \_\_\_\_ <br>Date
 
 <a id="DLM2512624"></a>
 
@@ -16409,7 +16424,7 @@ I am satisfied that the address of the respondent is unknown (*or* a summons has
 
 I direct you to arrest the respondent and bring the respondent before a court as soon as possible.
 
-\_\_\_\_ <br> Judge <br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Judge<br> \_\_\_\_ <br>Date
 
 <a id="DLM2512626"></a>
 
@@ -16543,7 +16558,7 @@ I acknowledge myself bound to forfeit to the Crown the sum of $\[*specify*\] and
 
 Taken before me at \[*place*\] on \[*date*\]:
 
-\_\_\_\_ <br>Judge<br> (*or* Registrar)
+\_\_\_\_ <br>Judge<br>(*or* Registrar)
 
 <a id="DLM2512630"></a>
 
@@ -16561,7 +16576,7 @@ The respondent, who was remanded into your custody after the respondent's arrest
 
 The respondent has now entered into a bail bond with (*or* without) surety (*or* sureties) in the required amount(s), and you are now directed, if the respondent is detained on the warrant and no other, to release the respondent immediately.
 
-\_\_\_\_ <br>Judge<br> (*or* Registrar)<br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Judge<br>(*or* Registrar)<br> \_\_\_\_ <br>Date
 
 <details><summary>Amendment history</summary>
 
@@ -16601,7 +16616,7 @@ You must also comply with any other applicable requirements of [section 75(2)](.
 | --- |
 | \*Delete if inapplicable. |
 
-\_\_\_\_ <br> Judge <br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Judge<br> \_\_\_\_ <br>Date
 
 ###### Notes
 
@@ -16618,7 +16633,7 @@ If use of a faxed copy of this warrant is authorised by an authority to prevent 
 
 <details><summary>Amendment history</summary>
 
-- Schedule 6 form FP 32: substituted, on 1 July 2005, by [rule 35(c)](../2005/101-family-courts-amendment-rules-2005.md#DLM326653) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Schedule 6 form FP 32: replaced, on 1 July 2005, by [rule 35(c)](../2005/101-family-courts-amendment-rules-2005.md#DLM326653) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 
 </details>
 
@@ -16650,7 +16665,7 @@ When you have executed this warrant in accordance with the direction, you must a
 | --- |
 | \*Delete if inapplicable. |
 
-\_\_\_\_ <br> Judge<br> (*or* Registrar (not being<br> a constable))<br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Judge<br>(*or* Registrar (not being<br>a constable))<br> \_\_\_\_ <br>Date
 
 ###### Notes
 
@@ -16667,7 +16682,7 @@ If use of a faxed copy of this warrant is authorised by an authority to prevent 
 
 <details><summary>Amendment history</summary>
 
-- Schedule 6 form FP 33: substituted, on 1 July 2005, by [rule 35(d)](../2005/101-family-courts-amendment-rules-2005.md#DLM326653) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Schedule 6 form FP 33: replaced, on 1 July 2005, by [rule 35(d)](../2005/101-family-courts-amendment-rules-2005.md#DLM326653) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 - Schedule 6 form FP 33: amended, on 17 November 2011, by [rule 11](../2011/349-family-courts-amendment-rules-2011.md#DLM4046816) of the Family Courts Amendment Rules 2011 (SR 2011/349).
 
 </details>
@@ -16815,7 +16830,7 @@ I/We \*do/do not consider that the order should provide for persons other than m
 | --- |
 | \*Delete if inapplicable. |
 
-\_\_\_\_ <br> Signature of applicant(s)<br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Signature of applicant(s)<br> \_\_\_\_ <br>Date
 
 **To** the Registrar
 
@@ -16994,7 +17009,7 @@ It is also an offence to, without reasonable excuse and with the intention of pr
 
 <details><summary>Amendment history</summary>
 
-- Schedule 6 form FP 36: substituted, on 1 July 2005, by [rule 35(e)](../2005/101-family-courts-amendment-rules-2005.md#DLM326653) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Schedule 6 form FP 36: replaced, on 1 July 2005, by [rule 35(e)](../2005/101-family-courts-amendment-rules-2005.md#DLM326653) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 - Schedule 6 form FP 36: amended, on 17 November 2011, by [rule 11](../2011/349-family-courts-amendment-rules-2011.md#DLM4046816) of the Family Courts Amendment Rules 2011 (SR 2011/349).
 
 </details>
@@ -17019,7 +17034,7 @@ This bond may be forfeited to the Crown if \[*full name of person required to pa
 
 After \[*date*\], the deposited bond money will no longer be required, and will be refunded subject to any direction of the court under section 70(4) of the Act.
 
-\_\_\_\_ <br> Judge <br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Judge<br> \_\_\_\_ <br>Date
 
 ###### Important notes for the person required to pay bond
 
@@ -17073,7 +17088,7 @@ I give notice that I wish to be heard on whether a final order should be substit
 
 I rely on the content of the affidavit dated \[*date*\] filed in support of this notice.
 
-\_\_\_\_ <br> Signature <br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Signature<br> \_\_\_\_ <br>Date
 
 This notice is filed by \[*full name*\], whose address for service is \[*address*\].
 
@@ -17221,11 +17236,11 @@ I, \[*full name*\], of \[*address*\], \[*occupation*\], **swear** (*or* **affirm
 
 I apply for the issue of a warrant for the arrest of the respondent.
 
-\_\_\_\_ <br> Signature of applicant
+\_\_\_\_ <br>Signature of applicant
 
 **Sworn** (*or* **Affirmed**) before me at \[*place*\], \[*date*\].
 
-\_\_\_\_ <br> Judge<br> (*or* Solicitor<br> *or* Registrar (not being a constable))
+\_\_\_\_ <br>Judge<br>(*or* Solicitor<br>*or* Registrar (not being a constable))
 
 **To** the Registrar
 
@@ -17256,7 +17271,7 @@ I certify—
 - (a) that payments under the order (*or* agreement) are in arrears and unpaid for not less than 14 days; and
 - (b) that there is now due and owing under the order (*or* agreement) the sum of $\[*specify*\] up to \[*date*\].
 
-\_\_\_\_ <br> Signature <br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Signature<br> \_\_\_\_ <br>Date
 
 <a id="DLM2512645"></a>
 
@@ -17280,7 +17295,7 @@ You are directed to pay what you levy to the Registrar of this court (*or* to th
 
 If insufficient goods or money can be found or if the respondent cannot be found, you are required to report back to this court and to state what your inquiries have shown.
 
-\_\_\_\_ <br> Judge <br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Judge<br> \_\_\_\_ <br>Date
 
 ###### Notes
 
@@ -17526,7 +17541,7 @@ I am satisfied that there is reasonable cause to believe the respondent is about
 | --- |
 | \*Delete if inapplicable. |
 
-\_\_\_\_ <br> Judge<br> (*or* Registrar (not being a constable))<br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Judge<br>(*or* Registrar (not being a constable))<br> \_\_\_\_ <br>Date
 
 <a id="DLM2512652"></a>
 
@@ -17561,7 +17576,7 @@ When you have executed this warrant in accordance with the direction, you must a
 | --- |
 | \*Delete if inapplicable. |
 
-\_\_\_\_ <br> Judge<br> (*or* Registrar of a District Court<br>(not being a constable))<br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Judge<br>(*or* Registrar of a District Court<br>(not being a constable))<br> \_\_\_\_ <br>Date
 
 ###### Notes
 
@@ -17608,7 +17623,7 @@ You must also comply with any other applicable requirements of [section 75(2)](.
 | --- |
 | \*Delete if inapplicable. |
 
-\_\_\_\_ <br> Judge <br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Judge<br> \_\_\_\_ <br>Date
 
 ###### Notes
 
@@ -18271,13 +18286,13 @@ You must, within **20 working days** of the date on which you receive the attach
 
 Your affidavit in support must have a front page (in [form G 1](#DLM2512079)) and include information about any of the following matters that are relevant to your case—
 
-- (a) when the marriage or civil union or  relationship began, and the duration of the marriage or civil union or  relationship:
+- (a) when the marriage or civil union or relationship began, and the duration of the marriage or civil union or relationship:
 - (b) the parties and their property:
-- (c) children of the marriage or civil union or  relationship:
+- (c) children of the marriage or civil union or relationship:
 - (d) proposed arrangements for the division of property:
-- (e) if the application is one that relates to the estate of a deceased spouse or  partner,—
+- (e) if the application is one that relates to the estate of a deceased spouse or partner,—
   - (i) whether the deceased died testate or intestate; and
-  - (ii) whether the survivor of the deceased spouse or  partner has chosen option A or option B:
+  - (ii) whether the survivor of the deceased spouse or partner has chosen option A or option B:
 - (f) matters in issue between the applicant and you.
 
 Your affidavit in support may have annexed to it a copy of any document you rely on. *See* [rule 392(4)(b)](#DLM149192).
@@ -18439,7 +18454,7 @@ You are summoned to appear as a witness at the examination at \[*time*\] on \[*d
 | --- |
 | \*Delete if inapplicable. |
 
-\_\_\_\_ <br> Judge (*or* Registrar)<br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Judge (*or* Registrar)<br> \_\_\_\_ <br>Date
 
 ###### Notes
 
@@ -18488,7 +18503,7 @@ If you believe that the witness cannot be brought before the Family Court within
 
 This warrant ceases to have effect if a sufficient affidavit of assets and liabilities is filed by the respondent.
 
-\_\_\_\_ <br> Judge <br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Judge<br> \_\_\_\_ <br>Date
 
 <a id="DLM152589"></a>
 
@@ -18591,7 +18606,7 @@ I say:
 | --- |
 | \*Delete if inapplicable. |
 
-\_\_\_\_ <br> Signature of applicant<br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Signature of applicant<br> \_\_\_\_ <br>Date
 
 ###### Notes
 
@@ -18666,7 +18681,7 @@ I say:
 | --- |
 | \*Delete if inapplicable. |
 
-\_\_\_\_ <br> Signature of applicant<br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Signature of applicant<br> \_\_\_\_ <br>Date
 
 ###### Notes
 
@@ -18745,7 +18760,7 @@ I say:
 | --- |
 | \*Delete if inapplicable.<br>†Delete if the proposed appointee is not named in the application. |
 
-\_\_\_\_ <br> Signature of applicant <br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Signature of applicant <br> \_\_\_\_ <br>Date
 
 ###### Notes
 
@@ -18824,7 +18839,7 @@ I say:
 | --- |
 | \*Delete if inapplicable.<br>†Delete if the proposed appointee is not named in the application. |
 
-\_\_\_\_ <br> Signature of applicant<br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Signature of applicant<br> \_\_\_\_ <br>Date
 
 ###### Notes
 
@@ -18901,7 +18916,7 @@ I say:
 | --- |
 | \*Delete if inapplicable.<br>†Delete if no proposed appointee is named in the application. |
 
-\_\_\_\_ <br> Signature of applicant<br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Signature of applicant<br> \_\_\_\_ <br>Date
 
 ###### Notes
 
@@ -19689,7 +19704,7 @@ Occupation:
 
 You have failed to comply with a letter sent to you by post requesting you to attend a pre-hearing conference at \[*time*\] on \[*date*\] at \[*place*\].
 
-**You are summoned**  to attend a pre-hearing conference at \[*time*\] on \[*date*\] at \[*place*\].
+**You are summoned** to attend a pre-hearing conference at \[*time*\] on \[*date*\] at \[*place*\].
 
 \*You are required to bring with you and produce \[*specify what is to be produced*\].
 
@@ -19994,7 +20009,7 @@ When filing this application you must lodge in the office of the court, unless t
 
 <details><summary>Amendment history</summary>
 
-- Schedule 9 form PPPR 23: added, on 26 September 2008, by [rule 4](../2008/316-family-courts-amendment-rules-no-2-2008.md#DLM1608124) of the Family Courts Amendment Rules (No 2) 2008 (SR 2008/316).
+- Schedule 9 form PPPR 23: inserted, on 26 September 2008, by [rule 4](../2008/316-family-courts-amendment-rules-no-2-2008.md#DLM1608124) of the Family Courts Amendment Rules (No 2) 2008 (SR 2008/316).
 
 </details>
 
@@ -20196,7 +20211,7 @@ When filing this application you must, if possible, lodge in the office of the c
 
 <details><summary>Amendment history</summary>
 
-- Schedule 9 form PPPR 24: added, on 26 September 2008, by [rule 4](../2008/316-family-courts-amendment-rules-no-2-2008.md#DLM1608124) of the Family Courts Amendment Rules (No 2) 2008 (SR 2008/316).
+- Schedule 9 form PPPR 24: inserted, on 26 September 2008, by [rule 4](../2008/316-family-courts-amendment-rules-no-2-2008.md#DLM1608124) of the Family Courts Amendment Rules (No 2) 2008 (SR 2008/316).
 
 </details>
 
@@ -20369,7 +20384,7 @@ When filing this application you must, if possible, lodge in the office of the c
 
 <details><summary>Amendment history</summary>
 
-- Schedule 9 form PPPR 25: added, on 26 September 2008, by [rule 4](../2008/316-family-courts-amendment-rules-no-2-2008.md#DLM1608124) of the Family Courts Amendment Rules (No 2) 2008 (SR 2008/316).
+- Schedule 9 form PPPR 25: inserted, on 26 September 2008, by [rule 4](../2008/316-family-courts-amendment-rules-no-2-2008.md#DLM1608124) of the Family Courts Amendment Rules (No 2) 2008 (SR 2008/316).
 
 </details>
 
@@ -20383,7 +20398,7 @@ Date of notification in *Gazette*: 19 September 2002.
 
 ### 1 General
 
-This is a reprint of the Family Courts Rules 2002. The reprint incorporates all the amendments to the rules as at 17 November 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Family Courts Rules 2002. The reprint incorporates all the amendments to the rules as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -20395,7 +20410,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -20423,6 +20438,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Family Courts Amendment Rules 2013](../2013/181-family-courts-amendment-rules-2013.md#DLM5185529) (SR 2013/181)
 
 [Family Courts Amendment Rules 2011](../2011/349-family-courts-amendment-rules-2011.md#DLM4046847) (SR 2011/349)
 
