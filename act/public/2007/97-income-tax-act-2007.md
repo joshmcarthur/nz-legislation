@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2013-06-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 June 2013
+**Version as at:** 1 July 2013
 
 **Assent:** 1 November 2007
 
@@ -788,7 +788,7 @@ amount , business , income
 
 (5) This section overrides [section CB 1](#DLM1512399).
 
-amount , assessable income , business , dispose , distribution , income year , market value , property , taxable income trading stock
+amount , assessable income , business , dispose , distribution , income year , market value , property , taxable income , trading stock
 
 2004 No 35 s [FB 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -1543,7 +1543,7 @@ amount , dispose , income , mineral , own
 
 If a person derives an amount from the sale of a patent application with a complete specification or from the sale of patent rights, the amount is income of the person.
 
-amount , income, patent rights
+amount , income , patent rights
 
 2004 No 35 s [CB 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -1619,14 +1619,14 @@ amount , effective look-through interest , income , look-through company
 
 **Income**
 
-(1) A person has an amount of income for an income year equal to the amount given by the formula in subsection (3) if the income year is one in which the person has,––
+(1) A person has an amount of income for an income year equal to the amount given by the formula in subsection (3) if the income year is one in which the person has,—
 
 - (a) on the first day of that year, an effective look-through interest for a look-through company (**LTC**), and the company existed in the previous income year, but was not a look-through company in that previous year:
 - (b) on the day after a look-through company amalgamates in that year with a company that ceases to exist after the amalgamation (the **amalgamating company**), an effective look-through interest for the LTC, and the amalgamating company was not a look-through company immediately before the amalgamation.
 
 **Exclusion**
 
-(2) A person does not have income under this section if the income year is 1 of the first or second income year that starts on or after 1 April 2011, and––
+(2) A person does not have income under this section if the income year is 1 of the first or second income year that starts on or after 1 April 2011, and—
 
 - (a) the LTC was a qualifying company that first becomes a look-through company for the income year; and
 - (b) subsection (1)(b) does not apply for the income year.
@@ -1639,7 +1639,7 @@ untaxed reserves × effective interest.
 
 **Definition of items in formula**
 
-(4) In the formula in subsection (3),––
+(4) In the formula in subsection (3),—
 
 - (a) **untaxed reserves** is the amount given by the formula in subsection (5):
 - (b) **effective interest** is the person's effective look-through interest for a look-through company on the relevant day under subsection (1)(a) or (b).
@@ -3252,7 +3252,7 @@ amount , capital limitation , Commissioner , co-operative company , dividend , i
 
 **General rule: co-operative company distributions not dividends**
 
-(2) If the requirements in subsection (4) are met, a distribution by a co-operative company, or by a subsidiary, to a member of the co-operative company is not a dividend, to the extent to which the distribution is for their––
+(2) If the requirements in subsection (4) are met, a distribution by a co-operative company, or by a subsidiary, to a member of the co-operative company is not a dividend, to the extent to which the distribution is for their—
 
 - (a) transaction shares:
 - (b) projected transactions shareholding:
@@ -3260,22 +3260,22 @@ amount , capital limitation , Commissioner , co-operative company , dividend , i
 
 **Exception: distributions for excess shareholdings**
 
-(3) Subsection (2)(c) is ignored,––
+(3) Subsection (2)(c) is ignored,—
 
 - (a) for a distribution to a member, if the member holds shares in the co-operative company that—
   - (i) are not transaction shares, are not their projected transactions shareholding, and are not limited non-transaction shares; and
   - (ii) may entitle members to enter trading transactions:
-- (b) for all distributions to all members, if the constitution of the co-operative company permits any member to hold shares that––
+- (b) for all distributions to all members, if the constitution of the co-operative company permits any member to hold shares that—
   - (i) are not transaction shares, are not their projected transaction shareholding, and are not limited non-transaction shares; and
   - (ii) may entitle members to enter trading transactions.
 
 **Requirements**
 
-(4) For the purposes of subsection (2), the requirements are––
+(4) For the purposes of subsection (2), the requirements are—
 
 - (a) the co-operative company is resident in New Zealand for the period to which the distribution relates; and
 - (b) the company making the distribution is resident in New Zealand for the period to which the distribution relates; and
-- (c) the co-operative company believes on reasonable grounds that the member at the time of the distribution––
+- (c) the co-operative company believes on reasonable grounds that the member at the time of the distribution—
   - (i) is resident in New Zealand:
   - (ii) has a fixed establishment in New Zealand.
 
@@ -3296,14 +3296,14 @@ amount , capital limitation , Commissioner , co-operative company , dividend , i
 
 **Meaning of trading transactions**
 
-(8) In this section, **trading transactions** means transactions between the member and the co-operative company or subsidiary that are––
+(8) In this section, **trading transactions** means transactions between the member and the co-operative company or subsidiary that are—
 
 - (a) the sale and purchase of trading stock of the vendor that is not intangible property; and
 - (b) not subject to [section CB 2](#DLM1512401) (Amounts received on disposal of business assets that include trading stock).
 
 **Companies Act 1993**
 
-(9) The 20 working day rule for fixing a date in [section 125(2)](../1993/105-companies-act-1993.md#DLM320626) of the Companies Act 1993 does not apply to members' entitlements to receive distributions that are for transaction shares, projected transaction shareholdings, limited non-transaction shares, or shares described in subsection (3), if––
+(9) The 20 working day rule for fixing a date in [section 125(2)](../1993/105-companies-act-1993.md#DLM320626) of the Companies Act 1993 does not apply to members' entitlements to receive distributions that are for transaction shares, projected transaction shareholdings, limited non-transaction shares, or shares described in subsection (3), if—
 
 - (a) the co-operative company or the subsidiary, as the case may be, has given a copy of the election described in subsection (1) to the Registrar of Companies before the relevant distributions are paid; and
 - (b) for the purposes of [section 125(1)](../1993/105-companies-act-1993.md#DLM320626) of the Companies Act 1993, the co-operative company or the subsidiary, as the case may be, fixes a date in relation to members' entitlements to receive distributions before the entitlements arise, and that date is within the year or period to which the distributions relate.
@@ -4784,7 +4784,7 @@ amount , business , income , income year
 
 (3) The income is allocated to the income year in which the amount is received.
 
-amount , business , deduction , depreciation loss , income , income year trading stock
+amount , business , deduction , depreciation loss , income , income year , trading stock
 
 2004 No 35 s [CG 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -4886,7 +4886,7 @@ amount , capital contribution , income , income year , return of income
 
 (4) The value of the excepted financial arrangements or share-lending right, calculated under [section ED 1](#DLM1514483) (Valuation of excepted financial arrangements), is income of the person in the income year.
 
-excepted financial arrangement , income , income year , original share , revenue account property , share-lending right , share supplier trading stock
+excepted financial arrangement , income , income year , original share , revenue account property , share-lending right , share supplier , trading stock
 
 2004 No 35 s [CH 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -5029,7 +5029,7 @@ amount , arrangement , Commissioner , income , relative
 - (a) on disposal of trading stock under [section GC 1](#DLM1517069) (Disposals of trading stock at below market value):
 - (b) on the lease of a property under [section GC 5](#DLM1517081) (Leases for inadequate rent).
 
-amount , income , lease trading stock
+amount , income , lease , trading stock
 
 ### Interest apportionment on thin capitalisation
 
@@ -5448,7 +5448,7 @@ amount , business , fixed establishment , general insurance , gross , income , i
 
 (1) This section applies for—
 
-- (a) an insurer who––
+- (a) an insurer who—
   - (i) uses IFRS 4, Appendix D for general insurance contracts:
   - (ii) is a life insurer who has general insurance contracts; and
 - (b) general insurance contracts, excluding contracts having premiums to which [section CR 3](#DLM1512898) (Income of non-resident general insurer) applies.
@@ -5882,7 +5882,7 @@ controlled foreign company , New Zealand , petroleum miner , petroleum mining op
 
 (4) *\[Repealed\]*
 
-consideration , permit area , petroleum , petroleum miner petroleum mining operations, , petroleum permit
+consideration , permit area , petroleum , petroleum miner , petroleum mining operations , petroleum permit
 
 2004 No 35 s [CT 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -7211,7 +7211,7 @@ amount , exempt income , forestry company , holding company , Maori incorporatio
 
 **When this section applies**
 
-(1) This section applies when a person's right to take timber (the **old right**) is extinguished, and new rights (the **new rights**) to take timber are granted to the person in place of the old right, if––
+(1) This section applies when a person's right to take timber (the **old right**) is extinguished, and new rights (the **new rights**) to take timber are granted to the person in place of the old right, if—
 
 - (a) the sole reason for the new rights replacing the old right is to facilitate a Treaty of Waitangi claim settlement process; and
 - (b) the rights and obligations of the new rights are equivalent to the old right, ignoring differences that are solely for the reason in paragraph (a).
@@ -7482,7 +7482,7 @@ company , dividend , deductible foreign equity distribution , exempt income , fi
 
 (6) The dividend must not be derived by a trustee in trust for a sickness, accident, or death benefit fund from a company registered as an insurer under the Accident Insurance Act 1998 that is under the control of the trustee.
 
-amount , company , council-controlled organisation , deduction , dividend , exempt income , foreign company , friendly society , income year , local authority , net income , New Zealand , resident in New Zealand , sickness , accident, or death benefit fund , tax avoidance arrangement , trustee , wholly-owned group of companies
+amount , company , council-controlled organisation , deduction , dividend , exempt income , foreign company , friendly society , income year , local authority , net income , New Zealand , resident in New Zealand , sickness, accident, or death benefit fund , tax avoidance arrangement , trustee , wholly-owned group of companies
 
 2004 No 35 [s CW 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -8216,6 +8216,20 @@ amount , Australian approved deposit fund , Australian exempt public sector supe
 
 2004 No 35 s [CW 23B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+<a id="DLM5346100"></a>
+
+#### CW 29B Amounts from Australian complying superannuation schemes reinvested in KiwiSaver schemes
+
+An amount of income derived in an income year by a natural person from an Australian complying superannuation scheme is exempt income if, in the income year, it is contributed to a KiwiSaver scheme.
+
+amount , Australian complying superannuation scheme , exempt income , income , income year , KiwiSaver scheme
+
+<details><summary>Amendment history</summary>
+
+- Section CW 29B: inserted, on 1 July 2013, by [section 13](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546320) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
+
 <a id="DLM1513234"></a>
 
 #### CW 30 Annuities from Crown Bank Accounts
@@ -8524,7 +8538,7 @@ amount , charitable purpose , council-controlled organisation , exempt income , 
 (5) In this section and [sections CW 42](#DLM1513271) and [CW 43](#DLM1513273), **tax charity** means,—
 
 - (a) a trustee or trustees of a trust, a society, or an institution, registered as a charitable entity under the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367):
-- (b) a trustee or trustee of a trust, a society, or an institution (the **entity**), that––
+- (b) a trustee or trustee of a trust, a society, or an institution (the **entity**), that—
   - (i) has started, before 1 July 2008, to take reasonable steps in the process of preparing an application for registering the entity as a charitable entity under the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367); and
   - (ii) intends to complete the process of preparing an application described in subparagraph (i); and
   - (iii) has not been notified by the Commissioner that the entity is not a tax charity:
@@ -9533,7 +9547,7 @@ contribution , employee , employer , employer's superannuation cash contribution
 
 A fringe benefit arises when an employer makes a contribution for the benefit of an employee to a sickness, accident, or death benefit fund.
 
-contribution , employee , employer , fringe benefit , sickness , accident , or death benefit fund
+contribution , employee , employer , fringe benefit , sickness, accident, or death benefit fund
 
 2004 No 35 s [CX 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -10721,7 +10735,7 @@ amount , dividend , excluded income , foreign investment PIE , income , investor
 
 (2) If subsection (1)(a) to (c) does not apply to the investor, the amount is excluded income to the extent to which the amount of the distribution or dividend is more than the amount that is fully credited as described in [section CD 43(26)](#DLM1512674) (Available subscribed capital amount).
 
-amount , dividend , excluded income , income year , investor , listed PIE , PIEresident return of income , trustee
+amount , dividend , excluded income , income year , investor , listed PIE , PIE , resident , return of income , trustee
 
 <details><summary>Amendment history</summary>
 
@@ -10857,7 +10871,7 @@ exit dividends – dividends after look-through.
 
 **Exit dividends**
 
-(4) **Exit dividends** is the sum of the amounts that would be dividends if the company, immediately after it ceased to be a look-through company,––
+(4) **Exit dividends** is the sum of the amounts that would be dividends if the company, immediately after it ceased to be a look-through company,—
 
 - (a) disposed of all of its property, other than cash, to an unrelated person at market value for cash; and
 - (b) met all its liabilities at market value, excluding income tax payable through disposing of the property or meeting the liabilities; and
@@ -11097,7 +11111,7 @@ excess expenditure , excluded income , farm-out arrangement , transferor
 - (a) the amount has been excluded by section 4(3) of the Land and Income Tax Act 1954 from treatment as a dividend; or
 - (b) the issue has been excluded by section 3(3) of the Income Tax Act 1976 from treatment as a bonus issue.
 
-amount , bonus issue , company , dividend trading stock
+amount , bonus issue , company , dividend , trading stock
 
 2004 No 35 s [CZ 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -11804,7 +11818,7 @@ ancillary tax , deduction , ESCT , FBT , general permission , income tax , New Z
 - (a) subsection (1) overrides the general permission:
 - (b) subsection (2) supplements the general permission; the general limitations still apply.
 
-amount , Commissioner deductible output tax, deduction , depreciable property , depreciation loss , general limitation , general permission , goods , GST , GST payable , income , input tax , output tax , pay , registered person , services , supplement
+amount , Commissioner , deductible output tax , deduction , depreciable property , depreciation loss , general limitation , general permission , goods , GST , GST payable , income , input tax , output tax , pay , registered person , services , supplement
 
 2004 No 35 s [DB 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -12686,7 +12700,7 @@ income , land , property
 
 (5) This section supplements the general permission and overrides the capital limitation. The other general limitations still apply.
 
-amount , capital limitation , deduction , dispose , general limitation , general permission , generally accepted accounting practice , income , income year , mineral , specified mineral trading stock
+amount , capital limitation , deduction , dispose , general limitation , general permission , generally accepted accounting practice , income , income year , mineral , specified mineral , trading stock
 
 2004 No 35 s [DB 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -13797,7 +13811,7 @@ amount , arrangement , close company , Commissioner , deduction , depreciation l
 
 (3) Subsection (1) overrides, and subsection (2) supplements, the general permission. The general limitations still apply.
 
-deduction , general limitations , general permission , lease trading stock
+deduction , general limitations , general permission , lease , trading stock
 
 2004 No 35 ss [GD 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [GD 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -13936,7 +13950,7 @@ amount , capital limitation , deduction , general limitation , general permissio
 
 **When this section applies**
 
-(1) This section applies if,––
+(1) This section applies if,—
 
 - (a) a person has derived a capital contribution after 20 May 2010; and
 - (b) in the absence of this section, the person would be allowed a deduction for an amount of depreciation loss for an item of depreciable property for which the capital contribution is a contribution (*see*: definition of **capital contribution**); and
@@ -13964,7 +13978,7 @@ adjusted tax value , amount , capital contribution , deduction , general permiss
 
 **When this section applies**
 
-(1) This section applies when––
+(1) This section applies when—
 
 - (a) a person owns an item that is a commercial building (the **building**), and the building is depreciable property with an annual rate of 0%, in an income year; and
 - (b) the item starting pool described in subsection (3)(a) is greater than the total of all deductions allowed under this section for income years before the income year; and
@@ -13984,7 +13998,7 @@ adjusted tax value , amount , capital contribution , deduction , general permiss
 
 **Definition of items in formula**
 
-(3) In the formula in subsection (2),––
+(3) In the formula in subsection (2),—
 
 - (a) **starting pool** is the amount given by the formula in subsection (4):
 - (b) **whole months** is the number of whole months in the income year in which the item is used, or is available for use, by the person in deriving assessable income or carrying on a business for the purpose of deriving assessable income.
@@ -13997,10 +14011,10 @@ adjusted tax value , amount , capital contribution , deduction , general permiss
 
 **Definition of items in formula**
 
-(5) In the formula in subsection (4),––
+(5) In the formula in subsection (4),—
 
 - (a) **building atv** is the adjusted tax value of the building that results for the 2010–11 income year after all relevant amounts for that income year have been subtracted under [subpart EE](#DLM1514489) (Depreciation):
-- (b) **fitout atv** is the total adjusted tax value of all items of commercial fit-out that results for the 2010–11 income year after all relevant amounts for that income year have been subtracted under [subpart EE](#DLM1514489), if––
+- (b) **fitout atv** is the total adjusted tax value of all items of commercial fit-out that results for the 2010–11 income year after all relevant amounts for that income year have been subtracted under [subpart EE](#DLM1514489), if—
   - (i) the items of commercial fit-out relate to the building and were acquired after the building was acquired; and
   - (ii) the person has had a deduction for an amount of depreciation loss for the items of commercial fit-out.
 
@@ -15629,7 +15643,7 @@ attributable FIF income method , calculation method , capital limitation , deduc
   - (ii) is required by a court order to settle on the trust the proceeds of damages or compensation for the beneficiaries of the trust:
 - (d) the settlor of the trust is the Accident Compensation Corporation.
 
-accounting period , amount , attributable FIF income method , attributing interest , calculation method , CFC , FIF FIF income, FIF loss , foreign company , foreign superannuation scheme , grey list , grey list company , income interest , income year , life insurance policy , loss , New Zealand resident , non-attributing Australian CFC, non-resident , relative , share , shareholder , transitional resident , trustee , unit trust
+accounting period , amount , attributable FIF income method , attributing interest , calculation method , CFC , FIF , FIF income , FIF loss , foreign company , foreign superannuation scheme , grey list , grey list company , income interest , income year , life insurance policy , loss , New Zealand resident , non-attributing Australian CFC, non-resident , relative , share , shareholder , transitional resident , trustee , unit trust
 
 2004 No 35 s [DN 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -15701,7 +15715,7 @@ amount , calculation method , FIF loss
 
 (3) Any excess not able to be deducted because of subsection (1) or (1B) is a FIF net loss able to be used under [section IQ 3](#DLM1517805) (Ring-fencing cap on FIF net losses).
 
-accounting period , amount , attributed CFC income , attributable FIF income method , attributed CFC loss , CFC , deduction , election commencement year, elective attributing CFC , elective attributing FIF , FIF , FIF income , FIF loss , FIF net loss , income year
+accounting period , amount , attributed CFC income , attributable FIF income method , attributed CFC loss , CFC , deduction , election commencement year , elective attributing CFC , elective attributing FIF , FIF , FIF income , FIF loss , FIF net loss , income year
 
 2004 No 35 s [DN 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -16643,7 +16657,7 @@ amount , associated person , dispose , income , pay , right to take timber , sta
 
 (5) This section supplements the general permission and overrides the capital limitation. The other general limitations still apply.
 
-amount , capital limitation , cost of timber , deduction , dispose , exempt income , general permission , income , income year , timber trading stock
+amount , capital limitation , cost of timber , deduction , dispose , exempt income , general permission , income , income year , timber , trading stock
 
 <details><summary>Amendment history</summary>
 
@@ -16808,7 +16822,7 @@ amount , deduction , general permission , income year , life insurer , policyhol
 
 **No deduction**
 
-A life insurer is denied a deduction for life reinsurance premiums they incur if the relevant life reinsurance policy,––
+A life insurer is denied a deduction for life reinsurance premiums they incur if the relevant life reinsurance policy,—
 
 - (a) was not offered in New Zealand:
 - (b) was not entered into in New Zealand.
@@ -16827,7 +16841,7 @@ amount , deduction , general permission , income year , life insurer , life rein
 
 **No deduction on account of claims**
 
-(1) For a life insurer's life insurance policies, the life insurer is denied a deduction relating to the life insurer's outstanding claims or for a claim's expenditure or loss for an income year, except as provided by––
+(1) For a life insurer's life insurance policies, the life insurer is denied a deduction relating to the life insurer's outstanding claims or for a claim's expenditure or loss for an income year, except as provided by—
 
 - (a) [section EY 24](#DLM1515852) (Outstanding claims reserving amount: non-participation policies not annuities):
 - (b) subsection (2).
@@ -17983,7 +17997,7 @@ asset , income from mining , mining company , mining development expenditure , m
 
 **Relationship with sections IA 2 to IA 5 and IS 2**
 
-(5) Expenditure or loss of a resident mining operator for which it would be allowed a deduction in an income year in the absence of subsection (3) is a tax loss component of the operator in the income year for the purposes of [sections IA 2 to IA 5](#DLM1517687)and [IS 2](#DLM1517826) (which relate to the use of tax losses).
+(5) Expenditure or loss of a resident mining operator for which it would be allowed a deduction in an income year in the absence of subsection (3) is a tax loss component of the operator in the income year for the purposes of [sections IA 2 to IA 5](#DLM1517687) and [IS 2](#DLM1517826) (which relate to the use of tax losses).
 
 amount , associated mining operations , deduction , income , income year , loss , mining company , mining operations , mining outgoing excess , prescribed amount , resident mining operator , tax loss component
 
@@ -17995,7 +18009,7 @@ amount , associated mining operations , deduction , income , income year , loss 
 
 **Sections of this subpart and subpart IS applying to non-resident mining operators**
 
-(1) [Sections DU 1 to DU 6](#DLM1514092)and [IS 1](#DLM1517824), [IS 3](#DLM1517828), and [IS 4](#DLM1517830) (which relate to the use of tax losses by mining companies) apply, with any necessary modifications, to non-resident mining operators as if non-resident mining operators were mining companies, income from mining were income from a mining venture, mining operations were mining ventures, and associated mining operations were mining ventures.
+(1) [Sections DU 1 to DU 6](#DLM1514092) and [IS 1](#DLM1517824), [IS 3](#DLM1517828), and [IS 4](#DLM1517830) (which relate to the use of tax losses by mining companies) apply, with any necessary modifications, to non-resident mining operators as if non-resident mining operators were mining companies, income from mining were income from a mining venture, mining operations were mining ventures, and associated mining operations were mining ventures.
 
 **Application of section DU 1**
 
@@ -18879,7 +18893,7 @@ amount, deduction, partner, partnership
 
 **When this section applies**
 
-(1) This section applies to a person when,––
+(1) This section applies to a person when,—
 
 - (a) for an income year, a person's partnership (the **partnership**) has effectively replaced a qualifying company or companies under a QCP transitional process; and
 - (b) ignoring the application of [section HZ 4B(3)](#DLM3683722) (Qualifying companies: transition into partnership), the company or companies would have had loss balances to carry forward to the first or second income year, as applicable, starting on or after 1 April 2011 (the **relevant transitional income year**).
@@ -18902,7 +18916,7 @@ amount, deduction, partner, partnership
 
 **Definition of items in formula**
 
-(5) In the formula,––
+(5) In the formula,—
 
 - (a) **loss balance extinguished** is the loss balance cancelled under subsection (2):
 - (b) **subsequent deductions** is the total amount of deductions allowed for previous income years under this section for all persons with a partnership share in the partnership:
@@ -18910,7 +18924,7 @@ amount, deduction, partner, partnership
 
 **Exception**
 
-(6) Despite subsection (3), a person is not allowed a deduction for an amount in subsection (4) to the extent to which––
+(6) Despite subsection (3), a person is not allowed a deduction for an amount in subsection (4) to the extent to which—
 
 - (a) it arises from an amount carried forward under [subparts IA](#DLM1517684) and [IQ](#DLM1517800) (which relate to the treatment of foreign losses); and
 - (b) it is greater than the maximum amount they may subtract from their net income under [subpart IQ](#DLM1517800), treating the amount as an attributed CFC net loss or a FIF net loss carried forward under subpart IQ, and the person as having the net income they would have for the income year if they were treated as having only income and deductions arising from the application of subpart HG for the partnership.
@@ -18974,7 +18988,7 @@ deduction , effective look-through interest , look-through company
 
 **Definition of items in formula**
 
-(4) In the formula,––
+(4) In the formula,—
 
 - (a) **loss balance extinguished** is the loss balance that would have been carried forward to the relevant transitional income year:
 - (b) **subsequent deductions** is the total amount of deductions allowed for previous income years under this section for all persons with an effective look-through interest for the LTC:
@@ -18982,7 +18996,7 @@ deduction , effective look-through interest , look-through company
 
 **Exception**
 
-(5) Despite subsection (2), a person is denied a deduction for an amount in subsection (3) to the extent to which––
+(5) Despite subsection (2), a person is denied a deduction for an amount in subsection (3) to the extent to which—
 
 - (a) it arises from an amount carried forward under [subparts IA](#DLM1517684) and [IQ](#DLM1517800) (which relate to the treatment of foreign losses); and
 - (b) it is greater than the maximum amount they may subtract from their net income under [subpart IQ](#DLM1517800), treating the amount as an attributed CFC net loss or a FIF net loss carried forward under subpart IQ, and the person as having the net income they would have for the income year if they were treated as having only income and deductions arising from the application of [subpart HB](#DLM3683716) for the LTC.
@@ -19013,7 +19027,7 @@ amount , attributed CFC net loss , deduction , effective look-through interest ,
 
 **When this section applies**
 
-(1) This section applies to a person when,––
+(1) This section applies to a person when,—
 
 - (a) for an income year, the person's sole tradership has effectively replaced a qualifying company under a QCST transitional process; and
 - (b) ignoring the application of [section HZ 4D(3)](#DLM3683724) (Qualifying companies: transition into sole traderships), the company would have had a loss balance to carry forward to the first or second income year, as applicable, starting on or after 1 April 2011 (the **relevant transitional income year**).
@@ -19034,14 +19048,14 @@ loss balance extinguished − subsequent deductions.
 
 **Definition of items in formula**
 
-(5) In the formula,––
+(5) In the formula,—
 
 - (a) **loss balance extinguished** is the loss balance cancelled under subsection (2):
 - (b) **subsequent deductions** is the total amount of deductions allowed for previous income years under this section.
 
 **Exception**
 
-(6) Despite subsection (3), a person is denied a deduction for an amount in subsection (4) to the extent to which––
+(6) Despite subsection (3), a person is denied a deduction for an amount in subsection (4) to the extent to which—
 
 - (a) it arises from an amount carried forward under [subparts IA](#DLM1517684) and [IQ](#DLM1517800) (which relate to the treatment of foreign losses); and
 - (b) it is greater than the maximum amount they may subtract from their net income under [subpart IQ](#DLM1517800), treating the amount as an attributed CFC net loss or a FIF net loss carried forward under subpart IQ.
@@ -19161,7 +19175,7 @@ amount , deduction , depreciation loss , film , general permission , income , in
 
 (1) This section applies for—
 
-- (a) an insurer who––
+- (a) an insurer who—
   - (i) uses IFRS 4, Appendix D for general insurance contracts:
   - (ii) is a life insurer who has general insurance contracts; and
 - (b) general insurance contracts, excluding contracts having premiums to which [section CR 3](#DLM1512898) (Income of non-resident general insurer) applies.
@@ -19898,7 +19912,7 @@ deduction , general limitation , general permission , income , income year , los
 - (b) [section EC 2](#DLM1514344) (Valuation of livestock); and
 - (c) [section ED 1](#DLM1514483) (Valuation of excepted financial arrangements).
 
-deduction , excepted financial arrangement , income , income year , original share , pay , revenue account property , share-lending right , share supplier, trading stock
+deduction , excepted financial arrangement , income , income year , original share , pay , revenue account property , share-lending right , share supplier , trading stock
 
 2004 No 35 s [EA 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -19925,7 +19939,7 @@ deduction , excepted financial arrangement , income , income year , original sha
 - (a) the income year in which the person disposes of the property; and
 - (b) the income year in which the property ceases to exist.
 
-deduction , excepted financial arrangement , film , film right , financial arrangement , income year , lease , pay , petroleum development expenditure , petroleum exploration expenditure , revenue account property , specified lease, trading stock
+deduction , excepted financial arrangement , film , film right , financial arrangement , income year , lease , pay , petroleum development expenditure , petroleum exploration expenditure , revenue account property , specified lease , trading stock
 
 2004 No 35 s [EA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -20068,7 +20082,7 @@ amount , arrangement , associated person , business , deduction , employee , emp
 
 This subpart applies when a person who owns or carries on a business has trading stock for the purpose of selling or exchanging it in the ordinary course of the business.
 
-business, trading stock
+business , trading stock
 
 2004 No 35 s [EB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -20108,7 +20122,7 @@ business, trading stock
 - (i) an emissions unit:
 - (j) a non-Kyoto greenhouse gas unit.
 
-business , depreciable property , emissions unit , excepted financial arrangement , financial arrangement , hire purchase agreement , income , land , lessor , life insurer , non-Kyoto greenhouse gas unit, trading stock
+business , depreciable property , emissions unit , excepted financial arrangement , financial arrangement , hire purchase agreement , income , land , lessor , life insurer , non-Kyoto greenhouse gas unit , trading stock
 
 2004 No 35 s [EB 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -20143,7 +20157,7 @@ business , depreciable property , emissions unit , excepted financial arrangemen
 
 (3) Despite anything in this subpart, the value of any trading stock that is an excepted financial arrangement must be determined under [subpart ED](#DLM1514482) (Valuation of excepted financial arrangements).
 
-business , excepted financial arrangement , income year, trading stock
+business , excepted financial arrangement , income year , trading stock
 
 2004 No 35 s [EB 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -20168,7 +20182,7 @@ business , excepted financial arrangement , income year, trading stock
 
 (3) In certain circumstances, a person may value closing stock under [section EB 23](#DLM1514335).
 
-closing stock , cost , low-turnover trader, trading stock
+closing stock , cost , low-turnover trader , trading stock
 
 2004 No 35 s [EB 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -20196,7 +20210,7 @@ closing stock , cost , low-turnover trader, trading stock
 
 (3) If the companies stop being part of the same wholly-owned group, company B is treated as disposing of and reacquiring the trading stock for its market value at the time. If the market value of the trading stock cannot be determined separately from other property, its market value at the time company B acquired it is treated as its value.
 
-business , closing stock , Commissioner , company , cost , income year , market value , net income , resident in New Zealandtrading stock, wholly-owned group of companies
+business , closing stock , Commissioner , company , cost , income year , market value , net income , resident in New Zealand , trading stock , wholly-owned group of companies
 
 2004 No 35 s [EB 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -20274,7 +20288,7 @@ closing stock , cost , generally accepted accounting practice , NZIAS 2 , NZIAS 
 
 (6) A person who determines the value of their closing stock at cost must use the same cost-flow method of allocating costs as they use in their financial statements for the income year.
 
-closing stock , cost , financial statements , income year, trading stock
+closing stock , cost , financial statements , income year , trading stock
 
 2004 No 35 s [EB 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -20297,7 +20311,7 @@ closing stock , cost , financial statements , income year, trading stock
 
 (2) If any difference arises between the estimated costs of production included in the financial statements of the business for the income year and the actual costs of production, the person must apportion the difference between the cost of trading stock sold during the income year and the closing stock.
 
-business , closing stock , cost , financial statements , income year , low-turnover trader, trading stock
+business , closing stock , cost , financial statements , income year , low-turnover trader , trading stock
 
 2004 No 35 s [EB 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -20340,7 +20354,7 @@ business , closing stock , cost , financial statements , income year , low-turno
 - (a) calculate the normal gross profit margin for each income year for each category of goods; and
 - (b) include all costs that [sections EB 6 to EB 8](#DLM1514298) require to be included.
 
-closing stock , cost , financial statements , income year , NZIAS 2 trading stock, turnover
+closing stock , cost , financial statements , income year , NZIAS 2 , trading stock , turnover
 
 2004 No 35 s [EB 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -20368,7 +20382,7 @@ closing stock , cost , financial statements , income year , NZIAS 2 trading stoc
   - (ii) if there is no such market value, the last price that the person paid during the income year to acquire equivalent trading stock; and
 - (b) does not include an amount of input tax for the supply of the replacement trading stock to the person.
 
-closing stock , financial statements , income year , input tax, trading stock
+closing stock , financial statements , income year , input tax , trading stock
 
 2004 No 35 s [EB 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -20408,7 +20422,7 @@ closing stock , financial statements , income year , input tax, trading stock
 - (b) discounted selling price, as described in [section EB 9](#DLM1514304) or [EB 19](#DLM1514326); or
 - (c) replacement price, as described in [section EB 10](#DLM1514306) or [EB 20](#DLM1514328).
 
-amount , business , closing stock , cost , financial statements, trading stock
+amount , business , closing stock , cost , financial statements , trading stock
 
 2004 No 35 s [EB 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -20533,7 +20547,7 @@ cost , low-turnover trader
 
 (3) If the low-turnover trader allocates costs by a budgeted method or a standard cost method, and if any difference arises between the estimated costs of production included in the financial statements of the business for the income year and the actual costs of production, the low-turnover trader is not required to apportion the difference between the cost of trading stock sold during the income year and the closing stock.
 
-amount , business , closing stock , cost , depreciation loss , financial statements , income year , low-turnover trader, trading stock
+amount , business , closing stock , cost , depreciation loss , financial statements , income year , low-turnover trader , trading stock
 
 2004 No 35 s [EB 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -20555,7 +20569,7 @@ amount , business , closing stock , cost , depreciation loss , financial stateme
 - (a) the purchase price; and
 - (b) any direct transport and insurance costs that they incur in bringing the stock to the place and condition in which they have it.
 
-closing stock , cost , low-turnover trader, trading stock
+closing stock , cost , low-turnover trader , trading stock
 
 2004 No 35 s [EB 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -20594,7 +20608,7 @@ closing stock , cost , low-turnover trader, trading stock
 - (a) calculate the normal gross profit margin for each income year for each category of goods; and
 - (b) include all costs that [sections EB 16 to EB 18](#DLM1514320) require to be included.
 
-closing stock , cost , financial statements , income year , low-turnover trader , NZIAS 2 trading stock, turnover
+closing stock , cost , financial statements , income year , low-turnover trader , NZIAS 2 , trading stock , turnover
 
 2004 No 35 s [EB 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -20624,7 +20638,7 @@ closing stock , cost , financial statements , income year , low-turnover trader 
 - (a) the market value of the trading stock on the last day of the income year; or
 - (b) the last price that the low-turnover trader paid during the income year to acquire equivalent trading stock.
 
-financial statements , income year , low-turnover trader, trading stock
+financial statements , income year , low-turnover trader , trading stock
 
 2004 No 35 s [EB 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -20673,7 +20687,7 @@ closing stock , cost , income year , low-turnover trader
 
 (4) A low-turnover trader who makes a change as described in subsection (3) must keep sufficient details of the change, and the reasons for the change, under [section 22](../1994/166-tax-administration-act-1994.md#DLM350462) of the Tax Administration Act 1994.
 
-closing stock , cost , generally accepted accounting practice , income tax liability , income year , low-turnover trader ,  NZIAS 8, trading stock
+closing stock , cost , generally accepted accounting practice , income tax liability , income year , low-turnover trader ,  NZIAS 8 , trading stock
 
 2004 No 35 s [EB 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -20701,7 +20715,7 @@ closing stock , cost , generally accepted accounting practice , income tax liabi
 
 (2) The person may use the opening value of their trading stock as the value of their closing stock for the income year.
 
-closing stock , income year , low-turnover trader trading stock, turnover
+closing stock , income year , low-turnover trader , trading stock , turnover
 
 2004 No 35 s [EB 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -20744,7 +20758,7 @@ closing stock , income year , low-turnover trader trading stock, turnover
 
 (5) A disposal under this section includes a transfer under a settlement of relationship property.
 
-amount , business , dispose , financial arrangement , financial arrangements rules , land , market value , registered bank , right to take timber , settlement of relationship property , timber, trading stock
+amount , business , dispose , financial arrangement , financial arrangements rules , land , market value , registered bank , right to take timber , settlement of relationship property , timber , trading stock
 
 2004 No 35 ss [FB 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [FF 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -21470,13 +21484,13 @@ class , income year , lease , pay , specified livestock
 
 **Definition of items in formula**
 
-(4) In the formula,––
+(4) In the formula,—
 
 - (a) **livestock cost base difference** is the cost base that the entering partner would have for the specified livestock at the end of the income year in which the acquisition of the specified livestock occurred, ignoring subsection (2) reduced by the entering partner's existing cost base for the specified livestock at the end of that year, described in subsection (2). It must be a positive number:
-- (b) **current year count**,––
+- (b) **current year count**,—
   - (i) is the allowed years reduced by the number of years between the current year and the income year in which the entering partner's acquisition of the specified livestock occurred, ignoring years in which the partners do not use the cost price method or national standard cost scheme (for example: **current year count** is **1**, if the allowed years is **4**, and the acquisition of the specified livestock occurred in the 2010–11 income year, and the current year is the 2013–14 income year, and the relevant method or scheme was used for all relevant income years):
   - (ii) may equal the allowed years (for example: the current year is the same year as the income year in which the entering partner's acquisition of the specified livestock occurred), but must not be a negative number:
-- (c) **allowed years** is––
+- (c) **allowed years** is—
   - (i) 4, if the partners acquire or dispose of any partnership interests that include any livestock after the entering partner's acquisition of the specified livestock and before the end of the income year in which that acquisition occurred; or
   - (ii) 5, if the partners do not acquire or dispose of any partnership interests that include any livestock after the entering partner's acquisition of the specified livestock and before the end of the income year in which that acquisition occurred.
 
@@ -22543,7 +22557,7 @@ The following property is not **depreciable property**:
 - (i) property for whose cost a person other than the property’s owner is allowed a deduction:
 - (j) property for whose cost a person is allowed a deduction under a provision of this Act outside this subpart or under a provision of an earlier Act, except for an asset to which [section DU 6(4)](#DLM1514106) (Depreciation) applies.
 
-building , deduction , depreciable property , dispose , excepted financial arrangement , financial arrangement , own , property, trading stock
+building , deduction , depreciable property , dispose , excepted financial arrangement , financial arrangement , own , property , trading stock
 
 2004 No 35 s [EE 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -23384,7 +23398,7 @@ building , Commissioner , depreciable property , diminishing value rate , econom
 
 **Requirements for subsection (2) rate**
 
-(2A) This subsection applies, and the rate is 1 of the rates given by subsection (2), if the person––
+(2A) This subsection applies, and the rate is 1 of the rates given by subsection (2), if the person—
 
 - (a) acquires the item on or before 20 May 2010; or
 - (b) decides to purchase or construct the item, meets the administrative requirements in subsection (4), and—
@@ -23406,7 +23420,7 @@ building , Commissioner , depreciable property , diminishing value rate , econom
 
 **Requirements for subsection (3) rate**
 
-(3A) This subsection applies, and the rate is 1 of the rates given by subsection (3), if subsections (2A) and (2) do not apply and the person––
+(3A) This subsection applies, and the rate is 1 of the rates given by subsection (3), if subsections (2A) and (2) do not apply and the person—
 
 - (a) acquires the item after 20 May 2010; or
 - (b) decides to purchase or construct the item, and—
@@ -23423,7 +23437,7 @@ building , Commissioner , depreciable property , diminishing value rate , econom
 
 **Administrative requirements**
 
-(4) For the purposes of subsection (2A)(b), a person must––
+(4) For the purposes of subsection (2A)(b), a person must—
 
 - (a) have available for the Commissioner documents dated on or before 20 May 2010 that evidence that the person had, on or before 20 May 2010, decided to purchase or construct the relevant item:
 - (b) send to the Commissioner a statutory declaration that the person had, on or before 20 May 2010, decided to purchase or construct the relevant item.
@@ -23650,7 +23664,7 @@ amount , deduction , depreciation loss , economic rate , income year , provision
 (3) For income years following the income year in which the person makes the improvement,—
 
 - (a) a person who uses the diminishing value method or the straight-line method for the item that was improved may choose to apply subsection (4) or (5), if paragraph (ab) does not apply:
-- (ab) a person who uses the diminishing value method or the straight-line method for the item that was improved must use subsection (3B) if––
+- (ab) a person who uses the diminishing value method or the straight-line method for the item that was improved must use subsection (3B) if—
   - (i) treating the improvement as an item, [section EE 31(2A)](#DLM1514607) does not apply, but section EE 31(3A) does apply; and
   - (ii) the item that was improved is a grandparented structure, or is not a building, is not a used import car, is not an international aircraft, or has not been used or held for use in New Zealand as an item of depreciable property before the date on which the person acquires it:
 - (b) a person who uses the pool method for the item that was improved must apply subsections (6) and (7).
@@ -23753,7 +23767,7 @@ adjusted tax value , building , depreciable property , diminishing value method 
 
 (8) The Governor-General may make an Order in Council increasing the sum specified in subsection (1)(a) and (f).
 
-acquire , amount , assessable income , business , deduction , depreciable property , depreciation loss , depreciation recovery income , dispose , fringe benefit tax , income year , property , return of income, trading stock
+acquire , amount , assessable income , business , deduction , depreciable property , depreciation loss , depreciation recovery income , dispose , fringe benefit tax , income year , property , return of income , trading stock
 
 2004 No 35 s [EE 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -24013,7 +24027,7 @@ arrangement , consideration , dispose , geothermal energy proving period , geoth
 
 **General rule**
 
-(1) For the purposes of [section EE 44](#DLM1514649), the **consideration** equals the amount that a person derives excluding any GST charged if the person is a registered person, as modified by subsections (3) to (11) minus the amount (the **disposal cost**) that they incur in deriving that amount, to the extent to which the disposal cost––
+(1) For the purposes of [section EE 44](#DLM1514649), the **consideration** equals the amount that a person derives excluding any GST charged if the person is a registered person, as modified by subsections (3) to (11) minus the amount (the **disposal cost**) that they incur in deriving that amount, to the extent to which the disposal cost—
 
 - (a) is not allowed as a deduction to the person other than as a deduction for an amount of depreciation loss; and
 - (b) is not counted in “the amount that a person derives”.
@@ -24757,7 +24771,7 @@ acquire , adjusted tax value , amount , assessable income , associated person , 
 
 **1995–1996 income year or later: buildings with estimated useful lives of 50 years or more**
 
-(3B) The rate is the rate set by [section EE 31(2)(d)](#DLM1514607), or by section EE 31(3)(c), as applicable, if the item is a building that––
+(3B) The rate is the rate set by [section EE 31(2)(d)](#DLM1514607), or by section EE 31(3)(c), as applicable, if the item is a building that—
 
 - (a) has an economic rate or provisional rate of more than 0% due to an estimated useful life of 50 years or more; and
 - (b) the person acquires in their 1995–96 income year or a later income year.
@@ -27932,7 +27946,7 @@ amount , deduction , income year , permit area , petroleum development expenditu
 
 **When this section applies**
 
-(1) This section applies to a petroleum miner's petroleum development expenditure that relates to petroleum mining developments in a permit area, when the expenditure is incurred––
+(1) This section applies to a petroleum miner's petroleum development expenditure that relates to petroleum mining developments in a permit area, when the expenditure is incurred—
 
 - (a) on or after 1 April 2008; and
 - (b) an election to apply this section, described in subsection (2), is made for the permit area.
@@ -29007,7 +29021,7 @@ amount , financial arrangement , financial arrangements rules , income
 - (h) petroleum development expenditure:
 - (i) petroleum exploration expenditure.
 
-bloodstock , film , film production expenditure , film right , financial arrangement , financial arrangements rules , income , low-turnover trader , petroleum development expenditure , petroleum exploration expenditure , revenue account property, trading stock
+bloodstock , film , film production expenditure , film right , financial arrangement , financial arrangements rules , income , low-turnover trader , petroleum development expenditure , petroleum exploration expenditure , revenue account property , trading stock
 
 2004 No 35 s [EW 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -29647,7 +29661,7 @@ amount , derivative instrument , fair value method , IFRS , impaired credit adju
 
 - (a) a person chooses in a return of income to use a determination alternative to IFRS for a financial arrangement; and
 - (b) the method is available under its terms for the person to use; and
-- (c) the financial arrangement––
+- (c) the financial arrangement—
   - (i) is not treated under IFRSs by the person as a hedge; or
   - (ii) is treated under IFRSs by the person as a hedge of other financial arrangements, for each of which the person does not use the fair value method; or
   - (iii) is treated under IFRSs by the person as a hedge of something that is not a financial arrangement.
@@ -29718,7 +29732,7 @@ amount , company , derivative instrument , financial arrangement , financial arr
 
 - (a) a person has entered into a financial arrangement in the ordinary course of their business and the person is not in the business of dealing in relation to the financial arrangement; and
 - (b) the financial arrangement is denominated in a currency other than New Zealand dollars or is a derivative instrument; and
-- (c) the financial arrangement––
+- (c) the financial arrangement—
   - (i) is not treated under IFRSs by the person as a hedge; or
   - (ii) is treated under IFRSs by the person as a hedge of other financial arrangements, for each of which the person does not use the fair value method; or
   - (iii) is treated under IFRSs by the person as a hedge of something that is not a financial arrangement; and
@@ -29774,7 +29788,7 @@ amount , associated person , business , Commissioner , company , derivative inst
 
 - (a) a person has entered into a financial arrangement in the ordinary course of their business and the person is not in the business of dealing in relation to the financial arrangement; and
 - (b) the financial arrangement is denominated in a currency other than New Zealand dollars or is a derivative instrument; and
-- (c) the financial arrangement––
+- (c) the financial arrangement—
   - (i) is not treated under IFRSs by the person as a hedge; or
   - (ii) is treated under IFRSs by the person as a hedge of other financial arrangements, for each of which the person does not use the fair value method; or
   - (iii) is treated under IFRSs by the person as a hedge of something that is not a financial arrangement; and
@@ -30072,10 +30086,10 @@ amount , Commissioner , financial arrangement , IFRS
 
 #### EW 21 Financial reporting method
 
-A person who is a party to a financial arrangement may use a financial reporting method if––
+A person who is a party to a financial arrangement may use a financial reporting method if—
 
 - (a) the person cannot use the yield to maturity method or an alternative; and
-- (b) the person––
+- (b) the person—
   - (i) may not use the straight-line method or a market valuation method; or
   - (ii) may use the straight-line method or a market valuation method but chooses not to do so; and
 - (c) the person is not required to use a method under [section EW 15B](#DLM1629848); and
@@ -31468,7 +31482,7 @@ cash basis person , financial arrangement , spreading method
 
 (10) The Governor-General may make an Order in Council increasing a sum specified in any of subsections (1) to (3).
 
-absolute value, amount , cash basis person , Commissioner , financial arrangement , fixed principal financial arrangement , income , income year , old financial arrangements rules , spreading method , variable principal debt instrument
+absolute value , amount , cash basis person , Commissioner , financial arrangement , fixed principal financial arrangement , income , income year , old financial arrangements rules , spreading method , variable principal debt instrument
 
 2004 No 35 s [EW 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -33215,7 +33229,7 @@ accounting period , attributable FIF income method , CFC , deductible foreign eq
 
 (35) *\[Repealed\]*
 
-absolute value , accounting period , adjusted tax value , amount , annual gross income , arrangement , associated person , attributable CFC amount , attributed CFC income , attributed CFC loss , attributable FIF income method , attributed repatriation , attributing interest , branch equivalent loss , business , CFC , close of trading spot exchange rate , Commissioner , consideration , consolidation rules , deduction , depreciation loss , dividend , exempt income , FIF , FIF income , finance lease , financial arrangement , financial arrangements rules , foreign company , GST , GST payable , income , income interest , income tax , income year , input tax , lease , life insurance , life insurance rules , loss , mineral , net attributable CFC income , net attributable CFC loss , net income , net loss , New Zealand , New Zealand resident , non-attributing active CFC , non-complying trust , non-resident , output tax , pay , petroleum , resident in New Zealand , share , shareholder , specified lease , tax , taxable distributiontrading stock, variable principal debt instrument
+absolute value , accounting period , adjusted tax value , amount , annual gross income , arrangement , associated person , attributable CFC amount , attributed CFC income , attributed CFC loss , attributable FIF income method , attributed repatriation , attributing interest , branch equivalent loss , business , CFC , close of trading spot exchange rate , Commissioner , consideration , consolidation rules , deduction , depreciation loss , dividend , exempt income , FIF , FIF income , finance lease , financial arrangement , financial arrangements rules , foreign company , GST , GST payable , income , income interest , income tax , income year , input tax , lease , life insurance , life insurance rules , loss , mineral , net attributable CFC income , net attributable CFC loss , net income , net loss , New Zealand , New Zealand resident , non-attributing active CFC , non-complying trust , non-resident , output tax , pay , petroleum , resident in New Zealand , share , shareholder , specified lease , tax , taxable distribution, trading stock , variable principal debt instrument
 
 2004 No 35 s [EX 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -34626,7 +34640,7 @@ amount , FIF income , life insurance policy , New Zealand resident , year
 - (c) an interest in a non-resident holding directly or indirectly assets of which 80% or more by value at a time in the income year—
   - (i) consist of fixed-rate foreign equities, or financial arrangements providing funds to a person; and
   - (ii) are denominated in New Zealand dollars or, under NZIAS 39, are hedged items having a value in New Zealand dollars governed by a hedging instrument that is highly effective:
-- (cb) an interest in a non-resident if––
+- (cb) an interest in a non-resident if—
   - (i) the non-resident holds directly or indirectly assets of which 80% or more by value at a time in the income year consist of fixed-rate foreign equities or financial arrangements providing funds to a person ignoring financial arrangements between the non-resident and other members of a group of companies that it is a member of; and
   - (ii) the non-resident is not listed on a recognised exchange or is listed on a recognised exchange but is a foreign PIE equivalent, ignoring [section HL 10(4)](#DLM1517522) (Further eligibility requirements relating to investments) for the purposes of this subparagraph; and
   - (iii) the interest is, under NZIAS 39, a hedged item having a value in New Zealand dollars governed by a hedging instrument that is highly effective:
@@ -35793,7 +35807,7 @@ accounting period , amount , attributing interest , calculation method , CFC , c
 
 (4) The interest is not trading stock in the period and accordingly subpart [EB](#DLM1514280) (Valuation of trading stock (including dealer’s livestock)) does not apply.
 
-amount , attributing interest , calculation method , company , comparative value method , cost method , deduction , deemed rate of return method , direct income interest , dividend , fair dividend rate method , FIF , FIF income , FIF loss , foreign PIE equivalent , income , life insurance , loss , portfolio investment entity, trading stock
+amount , attributing interest , calculation method , company , comparative value method , cost method , deduction , deemed rate of return method , direct income interest , dividend , fair dividend rate method , FIF , FIF income , FIF loss , foreign PIE equivalent , income , life insurance , loss , portfolio investment entity , trading stock
 
 2004 No 35 s [EX 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -36864,7 +36878,7 @@ deduction , life insurance , life insurance policy , life insurer , life risk , 
 
 **Default basis**
 
-(1) For a class of policies, income of a particular source or nature, and tax credits received, are apportioned between the policyholder base and shareholder base––
+(1) For a class of policies, income of a particular source or nature, and tax credits received, are apportioned between the policyholder base and shareholder base—
 
 - (a) in the same proportion as the policyholder base income relating to the particular source, nature, or credits bears to the life insurer's total gross gains relating to the particular source, nature, or credits, in the case of the policyholder base:
 - (b) in the same proportion as the shareholder base income relating to the particular source, nature, or credits bears to the life insurer's total gross gains relating to the particular source, nature, or credits, in the case of the shareholder base.
@@ -37235,7 +37249,7 @@ associated , company , employee , employer , income year , life insurance , life
 
 **life financial reinsurance** is a contract that may be life reinsurance under subsection (1)(a), but is not included under subsection (1)(b)
 
-**financial risk**––
+**financial risk**—
 
 - (a) means risk, whether or not specific to a party to the relevant arrangement relating to risk, that is contingent on a valuation or disposal of financial arrangements, or contingent on profitability or creditworthiness, or contingent on a variable such as future expenditure:
 - (b) does not include life risk
@@ -37320,10 +37334,10 @@ life insurance , life insurer , life reinsurance , life reinsurer
 
 **What is included**
 
-(1) For an income year, a life insurer's income is included as their policyholder base income if it relates to life insurance policies that are not profit participation policies, and it––
+(1) For an income year, a life insurer's income is included as their policyholder base income if it relates to life insurance policies that are not profit participation policies, and it—
 
 - (a) does not relate to life risk components of premiums and claims:
-- (b) is investment income that––
+- (b) is investment income that—
   - (i) is included in investment income gains or losses in the financial statements of the life insurer; and
   - (ii) is not a premium; and
   - (iii) is fairly attributable to savings product policies.
@@ -37351,7 +37365,7 @@ life insurance , life insurer , life reinsurance , life reinsurer
 
 **Treatment of de minimis life risk component amounts**
 
-(5) An amount of income relating to a policy that, but for this subsection, is an amount related to the life risk of a premium or life reinsurance claim, is treated as not relating to the relevant life risk component for the purposes of subsection (1), if––
+(5) An amount of income relating to a policy that, but for this subsection, is an amount related to the life risk of a premium or life reinsurance claim, is treated as not relating to the relevant life risk component for the purposes of subsection (1), if—
 
 - (a) the life insurer has actuarially determined that the life risk is 1% or less of the premium or life reinsurance claim; and
 - (b) chooses to apply this subsection for the policy.
@@ -37375,7 +37389,7 @@ actuarially determined , amount , claim , income , income year , life insurance 
 
 **Basis of apportionment**
 
-(2) Despite subsection (1), if a deduction is included in a life insurer's policyholder base allowable deduction under subsection (1), but may also be a shareholder base allowable deduction under [section EY 20](#DLM1515840), ignoring section EY 20(1)(d), the life insurer must use a basis of apportionment for the deduction which is––
+(2) Despite subsection (1), if a deduction is included in a life insurer's policyholder base allowable deduction under subsection (1), but may also be a shareholder base allowable deduction under [section EY 20](#DLM1515840), ignoring section EY 20(1)(d), the life insurer must use a basis of apportionment for the deduction which is—
 
 - (a) the same as in [section EY 15(2) and (3)](#DLM1515815)with necessary modifications; or
 - (b) is the same as in [section EY 15(4)](#DLM1515815) with necessary modifications.
@@ -37410,7 +37424,7 @@ asset base gross income × (1 − retained earnings average <br>− future share
 
 (2) In the formula,—
 
-- (a) **asset base gross income** is the amount of annual gross income that the life insurer would have for the policies' asset base, if––
+- (a) **asset base gross income** is the amount of annual gross income that the life insurer would have for the policies' asset base, if—
   - (i) the life insurer is treated as having no assets other than the asset base; and
   - (ii) amounts under [sections EY 28](#DLM1515863) and [EY 29](#DLM1515880) are ignored:
 - (b) **retained earnings average** is an actuarially determined amount that is the average of the following 2 proportions:
@@ -37444,7 +37458,7 @@ actuarially determined , amount , annual gross income , asset base , income year
 
 #### EY 18 Policyholder base allowable deductions: profit participation policies
 
-For an income year, a life insurer has policyholder base allowable deductions equal to the amount they would have, for profit participation policies, under the formula in [section EY 17(1)](#DLM1515820), if––
+For an income year, a life insurer has policyholder base allowable deductions equal to the amount they would have, for profit participation policies, under the formula in [section EY 17(1)](#DLM1515820), if—
 
 - (a) the life insurer is treated as having no assets other than the asset base; and
 - (b) the item **asset base gross income** is treated as being the annual total deduction for the policies' asset base; and
@@ -37482,7 +37496,7 @@ amount , annual total deduction , asset base , income year , life insurer , poli
 
 **What is included**
 
-(1) For an income year, a life insurer's income is included as their shareholder base income if it relates to life insurance policies that are not profit participation policies, and it––
+(1) For an income year, a life insurer's income is included as their shareholder base income if it relates to life insurance policies that are not profit participation policies, and it—
 
 - (a) relates to life risk components of premiums and claims, other than for annuities, and is not described in paragraphs (b) to (d):
 - (b) relates to fees and commissions:
@@ -37492,7 +37506,7 @@ amount , annual total deduction , asset base , income year , life insurer , poli
 
 **Treatment of de minimis life risk component amounts**
 
-(2) An amount of income relating to a policy that, but for this subsection, is an amount related to the life risk of a premium or life reinsurance claim, is treated as not relating to the life risk component for the purposes of subsection (1), if––
+(2) An amount of income relating to a policy that, but for this subsection, is an amount related to the life risk of a premium or life reinsurance claim, is treated as not relating to the life risk component for the purposes of subsection (1), if—
 
 - (a) the life insurer has actuarially determined that the life risk is 1% or less of the premium or life reinsurance claim; and
 - (b) chooses to apply [section EY 15(5)](#DLM1515815) for the policy.
@@ -37516,13 +37530,13 @@ actuarially determined , amount , claim , income year , life insurer , life insu
 
 **What is included**
 
-(1) For an income year, a life insurer's deduction is included as their shareholder base allowable deduction if it relates to life insurance policies that are not profit participation policies, and it––
+(1) For an income year, a life insurer's deduction is included as their shareholder base allowable deduction if it relates to life insurance policies that are not profit participation policies, and it—
 
 - (a) relates to life risk components of premiums and claims, other than for annuities, and is not described in paragraphs (b) to (e):
 - (b) relates to fees and commissions:
 - (c) relates to the life risk component of life reinsurance premiums:
 - (d) is a deduction in relation to investment income that is not included as their policyholder base allowable deduction under [section EY 16](#DLM1515817):
-- (e) is a premium payback amount, and––
+- (e) is a premium payback amount, and—
   - (i) [section EY 19](#DLM1515835) applies or has applied to include the original premium as shareholder base income; and
   - (ii) [section EY 30(7)](#DLM1515885) does not apply or has not applied to calculate a transitional amount for the original premium:
 - (f) is not otherwise accounted for in this subpart, for the income year.
@@ -37561,7 +37575,7 @@ asset base gross income × (retained earnings average <br>+ future shareholder t
 
 (2) In the formula,—
 
-- (a) **asset base gross income** is the amount of annual gross income that the life insurer would have for the profit participation policies' asset base, if––
+- (a) **asset base gross income** is the amount of annual gross income that the life insurer would have for the profit participation policies' asset base, if—
   - (i) the life insurer is treated as having no assets other than the asset base; and
   - (ii) amounts under [sections EY 28](#DLM1515863) and [EY 29](#DLM1515880) are ignored:
 - (b) **retained earnings average** is an actuarially determined amount that is the average of the following 2 proportions:
@@ -37587,7 +37601,7 @@ actuarially determined , amount , annual gross income , asset base , income , in
 
 #### EY 22 Shareholder base allowable deductions: profit participation policies
 
-For an income year, a life insurer has shareholder base allowable deductions equal to the amount they would have, for profit participation policies, under the formula in [section EY 21(1)](#DLM1515843) if––
+For an income year, a life insurer has shareholder base allowable deductions equal to the amount they would have, for profit participation policies, under the formula in [section EY 21(1)](#DLM1515843) if—
 
 - (a) the life insurer is treated as having no assets other than the asset base; and
 - (b) the item **asset base gross income** is treated as being the annual total deduction for the policies' asset base; and
@@ -37642,7 +37656,7 @@ amount , annual total deduction , asset base , income year , life insurer , prof
 
 **Meaning of PSR period**
 
-(6) **PSR period** means, for a policy in the relevant class of policies, a period beginning, continuing or ending in the income year for which––
+(6) **PSR period** means, for a policy in the relevant class of policies, a period beginning, continuing or ending in the income year for which—
 
 - (a) premiums payable are level or substantially level, and the period is 1 or more years; or
 - (b) there is a material mismatch between the incidence of life risk components and the timing of premiums payable, and the period is 1 or more years.
@@ -37704,7 +37718,7 @@ amount , best estimate assumptions , claim , class of policies , income year , l
 
 **Calculation of reserving amount**
 
-(1) For an income year (the **current year**), a life insurer has a premium smoothing reserving amount for a class of policies, during the policies' PSR periods, calculated using the formula––
+(1) For an income year (the **current year**), a life insurer has a premium smoothing reserving amount for a class of policies, during the policies' PSR periods, calculated using the formula—
 
 opening premium smoothing reserve <br>− closing premium smoothing reserve.
 
@@ -37712,7 +37726,7 @@ opening premium smoothing reserve <br>− closing premium smoothing reserve.
 
 (2) In the formula,—
 
-- (a) **opening premium smoothing reserve** is––
+- (a) **opening premium smoothing reserve** is—
   - (i) the amount of the life insurer’s closing premium smoothing reserve for the class of policies, for the income year (the **prior year**) before the current year; or
   - (ii) the amount that would be the premium smoothing reserve for the class of policies, using the principles in subsection (3) with necessary modifications, calculated at the end of the prior year, if the life insurer has no closing premium smoothing reserve for the prior year:
 - (b) **closing premium smoothing reserve** is the amount of the life insurer’s premium smoothing reserve calculated under the principles in subsection (3) for the class of policies, calculated at the end of the current year.
@@ -37730,14 +37744,14 @@ opening premium smoothing reserve <br>− closing premium smoothing reserve.
 
 **Special grouping rule for the purposes of best estimate assumptions**
 
-(5) For the purposes of determining premium smoothing reserve amounts, life insurance policies may be grouped together if the policies have in common,––
+(5) For the purposes of determining premium smoothing reserve amounts, life insurance policies may be grouped together if the policies have in common,—
 
 - (a) substantially the same contractual terms and conditions, other than their PSR periods; and
 - (b) substantially the same assumptions for pricing their life risk.
 
 **Meaning of expected life risk proportion**
 
-(6) In this section, **expected life risk proportion** means a proportion of the total life risk and life risk renewal expenses of premiums for life insurance policies in the relevant class during their PSR periods, where that proportion fairly reflects the life risk and an amount of life risk renewal expenses expected to be borne in that income year if the policies were still existing at the earlier of––
+(6) In this section, **expected life risk proportion** means a proportion of the total life risk and life risk renewal expenses of premiums for life insurance policies in the relevant class during their PSR periods, where that proportion fairly reflects the life risk and an amount of life risk renewal expenses expected to be borne in that income year if the policies were still existing at the earlier of—
 
 - (a) the end of the income year:
 - (b) immediately before the end of the policies' PSR period.
@@ -37837,7 +37851,7 @@ amount , class of policies , income year , life insurer , pay , policyholder bas
 
 **Calculation of income**
 
-(1) For an income year, a life insurer has an amount, for profit participation policies that are existing business, that is calculated using the formula––
+(1) For an income year, a life insurer has an amount, for profit participation policies that are existing business, that is calculated using the formula—
 
 |  |  |  |
 | --- | --- | --- |
@@ -37884,13 +37898,13 @@ amount , class of policies , income year , life insurer , pay , policyholder bas
 
 **Meaning of existing business**
 
-(8) For the purposes of this section and [section EY 29](#DLM1515880), **existing business** means, for a policy, that it is––
+(8) For the purposes of this section and [section EY 29](#DLM1515880), **existing business** means, for a policy, that it is—
 
 - (a) issued on or before 30 June 2009:
-- (b) issued after 30 June 2009, if––
+- (b) issued after 30 June 2009, if—
   - (i) issued on the same substantial and material terms, conditions, and bonus entitlements as profit participation policies that the life insurer issued on or before 30 June 2009, ignoring any annual increase in life insurance cover that is less than 10% or less than annual percentage change in the consumer price index:
   - (ii) issued as the result of conversion rights in a policy issued on or before 30 June 2009:
-- (c) the replacement of another policy (the **replaced policy**) caused by a life insurer being sold, or selling or transferring its rights and obligations under the replaced policy, and––
+- (c) the replacement of another policy (the **replaced policy**) caused by a life insurer being sold, or selling or transferring its rights and obligations under the replaced policy, and—
   - (i) the replaced policy was existing business under this subsection; and
   - (ii) the replaced policy and the policy have the same substantial and material terms, conditions, and bonus entitlements ignoring any annual increase in life insurance cover that is less than 10% or is less than the annual percentage change in the consumer price index.
 
@@ -37991,7 +38005,7 @@ actuarially determined , amount , best estimate assumptions , claim , existing b
 
 **When this section applies: treatment of old and new policies**
 
-(1) This section applies to life insurance policies described in subsections (2) to (4). For the purposes of this section, a policy (the **new policy**) is treated as being issued at the same time as another policy (the **old policy**) that the new policy replaces, if the replacement is caused by––
+(1) This section applies to life insurance policies described in subsections (2) to (4). For the purposes of this section, a policy (the **new policy**) is treated as being issued at the same time as another policy (the **old policy**) that the new policy replaces, if the replacement is caused by—
 
 - (a) reinstating the old policy after either a lapse in premium payments or cancellation by the insured, if the new policy comes into force within 90 days of the lapse or cancellation, and the life insurer treats the new policy and old policy the same; or
 - (b) the life insurer being sold, or the life insurer selling or transferring its rights and obligations under the old policy.
@@ -38002,7 +38016,7 @@ actuarially determined , amount , best estimate assumptions , claim , existing b
 
 **Life insurance policies**
 
-(2) This section applies to a life insurance policy, excluding an annuity, a multiple life policy through which the life insurer can look to the individual lives covered, credit card repayment insurance, and a workplace group policy, if the policy is issued by the life insurer before the grandparenting start day or if the life insurer receives an application and a deposit in money before the grandparenting start day for the policy which is issued after that day, and––
+(2) This section applies to a life insurance policy, excluding an annuity, a multiple life policy through which the life insurer can look to the individual lives covered, credit card repayment insurance, and a workplace group policy, if the policy is issued by the life insurer before the grandparenting start day or if the life insurer receives an application and a deposit in money before the grandparenting start day for the policy which is issued after that day, and—
 
 - (a) the life insurer has no policyholder base income or policyholder base allowable deduction for the policy; and
 - (b) the policy meets the relevant requirements for the relevant period described in subsection (5)(a) to (c); and
@@ -38011,7 +38025,7 @@ actuarially determined , amount , best estimate assumptions , claim , existing b
 
 **Multiple life policies**
 
-(3) This section applies to a multiple life policy through which the life insurer can look to either the individual lives covered or a relevant underlying life insurance policy, if the multiple life policy (the **policy**) is issued by the life insurer before the grandparenting start day or if the life insurer receives an application and a deposit in money before the grandparenting start day for the policy which is issued after that day, and––
+(3) This section applies to a multiple life policy through which the life insurer can look to either the individual lives covered or a relevant underlying life insurance policy, if the multiple life policy (the **policy**) is issued by the life insurer before the grandparenting start day or if the life insurer receives an application and a deposit in money before the grandparenting start day for the policy which is issued after that day, and—
 
 - (a) the life insurer has no policyholder base income or policyholder base allowable deduction for the policy; and
 - (b) the policy meets the requirements for the period described in subsection (5)(c), or, looking through to the individual lives covered or relevant underlying life insurance policy, to the extent to which the policy meets the requirements for the period described in subsection (5)(a), (b), or (c); and
@@ -38019,13 +38033,13 @@ actuarially determined , amount , best estimate assumptions , claim , existing b
   - (i) the cover was first in place before the grandparenting start day:
   - (ii) the multiple life policy is a life reinsurance policy that was first in place before the grandparenting start day; and
 - (d) the substantial and material terms and conditions of the policy do not change on or after the grandparenting start day; and
-- (e) either––
+- (e) either—
   - (i) to the extent to which, looking through to the individual lives covered, the amount of life insurance cover at the finish of a cover review period, or at the finish of any shorter period if the life insurer chooses to measure within the cover review period, has not increased by more than the greater of 10% and the percentage change in the consumer price index for the relevant period, as compared to the amount of life insurance cover at the beginning of the relevant cover review period; or
   - (ii) in the case of a policy that is life reinsurance, to the extent to which a relevant underlying life insurance policy is, or would be ignoring [section EY 10(2)](#DLM1515794), one that this subsection or subsection (2) applies to.
 
 **Credit card repayment insurance and workplace group policies**
 
-(4) This section applies to a credit card repayment insurance and to a workplace group policy, if the policy is issued by the life insurer before the grandparenting start day or if the life insurer receives an application and a deposit in money before the grandparenting start day, and––
+(4) This section applies to a credit card repayment insurance and to a workplace group policy, if the policy is issued by the life insurer before the grandparenting start day or if the life insurer receives an application and a deposit in money before the grandparenting start day, and—
 
 - (a) the life insurer has no policyholder base income or policyholder base allowable deduction for the policy; and
 - (b) the policy, if it is a credit card repayment insurance, meets the requirements for the period described in subsection (5)(c), or, if it is a workplace group policy, meets the requirements for the period described in subsection (5)(d); and
@@ -38036,7 +38050,7 @@ actuarially determined , amount , best estimate assumptions , claim , existing b
 
 (5) The following are the requirements and periods for the purposes of subsections (2)(b), (3)(b), and (4)(b), for a policy:
 
-- (a) for a life insurance policy for which only 1 premium is ever payable, or for which the amount of each premium is the same, the period that––
+- (a) for a life insurance policy for which only 1 premium is ever payable, or for which the amount of each premium is the same, the period that—
   - (i) starts on the grandparenting start day; and
   - (ii) finishes on the day that the policy ceases to be in force:
 - (b) for a life insurance policy for which the premium is set for a continuous period beginning before the grandparenting start day and for which the premium does not go up in that period (the **continuous rate period**) ignoring any increase directly linked to the percentage change in the consumer price index if that increase was the subject of agreement before the grandparenting start day, the period that starts on the grandparenting start day and ends on the later of the following:
@@ -38063,7 +38077,7 @@ actuarially determined , amount , best estimate assumptions , claim , existing b
 
 **Adjustment**
 
-(7) A life insurer has an amount of shareholder base allowable deduction for a policy calculated using the following formula, to the extent to which this section applies for the relevant income year for the policy––
+(7) A life insurer has an amount of shareholder base allowable deduction for a policy calculated using the following formula, to the extent to which this section applies for the relevant income year for the policy—
 
 premiums − total net reserving amounts <br>− (1.2 × expected death strain).
 
@@ -38081,7 +38095,7 @@ premiums − total net reserving amounts <br>− (1.2 × expected death strain).
 
 **Meaning of cover review period**
 
-(10) **Cover review period** means––
+(10) **Cover review period** means—
 
 - (a) the relevant income year, if the life insurer has not chosen a different period under paragraph (b):
 - (b) a period of a year that has a starting and anniversary date that the life insurer irrevocably chooses, for a class of policies, in a return of income for the tax year corresponding to the income year in which the grandparenting start day is included.
@@ -38096,7 +38110,7 @@ premiums − total net reserving amounts <br>− (1.2 × expected death strain).
 
 **Meaning of grandparenting start day**
 
-(13) **Grandparenting start day** means––
+(13) **Grandparenting start day** means—
 
 - (a) 1 July 2010, if paragraph (b) does not apply:
 - (b) a life insurer's early life regime application day, if the life insurer irrevocably chooses that day as their grandparenting start day.
@@ -38934,7 +38948,7 @@ amount , associated person , Commissioner , depreciation loss , pay , relationsh
 
 **Rate**
 
-(2) The rate is––
+(2) The rate is—
 
 - (a) the item's economic rate, if the item is not a building that has an economic rate or provisional rate of more than 0% due to an estimated useful life of 50 years or more; or
 - (b) the pre-1993 depreciation rate described in [section EZ 14](#DLM1516029), if the person chooses under that section; or
@@ -39649,7 +39663,7 @@ amount , deduction , income , income year
 - (c) its construction was not completed before 1 April 1994; or
 - (d) the item was not first used by the person before 1 April 1994.
 
-acquire , new asset trading stock
+acquire , new asset , trading stock
 
 2004 No 35 s [EZ 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -39687,7 +39701,7 @@ acquire , new asset trading stock
 - (a) not used in New Zealand before the date on which the person acquired it; and
 - (b) not an item or part of an item that qualified for a deduction for depreciation under the Income Tax Act 1976 for a period before the date on which the person acquired it.
 
-acquire , new asset , New Zealand , New Zealand-new asset trading stock
+acquire , new asset , New Zealand , New Zealand-new asset , trading stock
 
 2004 No 35 s [EZ 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -40898,10 +40912,10 @@ creditor workout , financial arrangement , IFRS , income year
 
 **How and when this section applies**
 
-(1) This section does not alter or affect a person's tax position in relation to *Determination G22: Optional convertible notes denominated in New Zealand dollars convertible at the option of the holder* or the person's litigation of their tax position in relation to *Determination G22*. It does not alter or affect the Commissioner's assessment of, or litigation of, that tax position. It applies after *Determination G22* has applied for a person's financial arrangement, and only if, for the financial arrangement,––
+(1) This section does not alter or affect a person's tax position in relation to *Determination G22: Optional convertible notes denominated in New Zealand dollars convertible at the option of the holder* or the person's litigation of their tax position in relation to *Determination G22*. It does not alter or affect the Commissioner's assessment of, or litigation of, that tax position. It applies after *Determination G22* has applied for a person's financial arrangement, and only if, for the financial arrangement,—
 
 - (a) *Determination G22A: Optional convertible notes denominated in New Zealand dollars* did not apply while *Determination G22* applied, because of the application of [section 90AE](../1994/166-tax-administration-act-1994.md#DLM353388) of the Tax Administration Act 1994, or the application of *Determination G22A*, clause 3(1)(b); and
-- (b) *Determination G22A* starts applying immediately after––
+- (b) *Determination G22A* starts applying immediately after—
   - (i) [section 90AE](../1994/166-tax-administration-act-1994.md#DLM353388) of the Tax Administration Act 1994 stops applying; or
   - (ii) *Determination G22A*, clause 3(1)(b) stops applying.
 
@@ -40927,7 +40941,7 @@ amount , assessment , financial arrangement , spreading method
 
 **How and when this section applies**
 
-(1) This section does not alter or affect a person's tax position in relation to *Determination G22* or the person's litigation of their tax position in relation to *Determination G22*. It does not alter or affect the Commissioner's assessment of, or litigation of, that tax position. It applies after *Determination G22* has applied for a person's financial arrangement, and only if, for the financial arrangement,––
+(1) This section does not alter or affect a person's tax position in relation to *Determination G22* or the person's litigation of their tax position in relation to *Determination G22*. It does not alter or affect the Commissioner's assessment of, or litigation of, that tax position. It applies after *Determination G22* has applied for a person's financial arrangement, and only if, for the financial arrangement,—
 
 - (a) [section EZ 52C](#DLM3282600) applied; and
 - (b) *Determination G22A* applies when the person is required to calculate a base price adjustment for the financial arrangement.
@@ -40952,7 +40966,7 @@ X − Z.
 
 **Definition of items in formula**
 
-(6) In the formula,––
+(6) In the formula,—
 
 - (a) **X** is, for the financial arrangement, an amount equal to the item **s** in *Determination G22*, clause 6(1), if that item were calculated in accordance with that Determination at the time immediately before the change of spreading method described in [section EZ 52C(2)](#DLM3282600):
 - (b) **Z** is, for the financial arrangement, an amount equal to the item **s** in *Determination G22*, clause 6(1), if that item were calculated in accordance with that Determination at the time when it first applied.
@@ -41092,7 +41106,7 @@ actuarial reserves , amount , claim , income year , life insurance policy , life
 - (b) on the assumption that the life insured died at the start of the income year; and
 - (c) using the same assumptions and bases of calculation as are used to calculate the life insurer’s actuarial reserves for the income year.
 
-actuarial reserves , income year , life insurance policy , life insured , life insurer payment present value (net)
+actuarial reserves , income year , life insurance policy , life insured , life insurer payment, present value (net)
 
 <details><summary>Amendment history</summary>
 
@@ -41120,7 +41134,7 @@ actuarial reserves , income year , life insurance policy , life insured , life i
 - (b) on the assumption that the life insured survived to the date or age; and
 - (c) using the same assumptions and bases of calculation as are used to calculate the life insurer’s actuarial reserves for the income year.
 
-actuarial reserves , income year , life insurance policy , life insured , life insurer , pay payment present value (net)
+actuarial reserves , income year , life insurance policy , life insured , life insurer , pay payment, present value (net)
 
 <details><summary>Amendment history</summary>
 
@@ -41221,7 +41235,7 @@ actuarial reserves , life insurance policy , life insurer
 
 (7) The actuarial reserves of a life insurer who has partial life reinsurance must be reduced by an amount that the actuary responsible for actuarial control of the life insurer considers appropriate having regard to the nature of the life reinsurance policies.
 
-actuarial reserves , actuary , amount , income year , life insurance policy , life insurer , life reinsurance policy , partial reinsurance payment shareholder , superannuation scheme
+actuarial reserves , actuary , amount , income year , life insurance policy , life insurer , life reinsurance policy , partial reinsurance , payment , shareholder , superannuation scheme
 
 <details><summary>Amendment history</summary>
 
@@ -41243,7 +41257,7 @@ actuarial reserves , actuary , amount , income year , life insurance policy , li
 
 **Policyholder base allowable deduction**
 
-(1) For an income year that includes 1 July 2010 and later income years, a life insurer may choose, by a notice received by the Commissioner on or before the last day for furnishing a return of income for the relevant income year or within such further time as the Commissioner may allow, that an amount (the **deduction amount**) is included as their policyholder base allowable deduction for the income year, if––
+(1) For an income year that includes 1 July 2010 and later income years, a life insurer may choose, by a notice received by the Commissioner on or before the last day for furnishing a return of income for the relevant income year or within such further time as the Commissioner may allow, that an amount (the **deduction amount**) is included as their policyholder base allowable deduction for the income year, if—
 
 - (a) the life insurer has no taxable income, other than in relation to its policyholder base, for the tax year corresponding to the income year, and no taxable income, other than in relation to its policyholder base, for every earlier tax year going back to, and including, the tax year that corresponds with the income year that includes 1 July 2010; and
 - (b) the deduction amount is stated in the notice and it is equal to or less than the least of the following:
@@ -41278,14 +41292,14 @@ amount , Commissioner , income year , life insurer , net loss , policyholder bas
 
 #### EZ 62 Reinsurance transition: life financial reinsurance may be life reinsurance
 
-(1) If a life contract that is entered into before a life insurer's reinsurance grandparenting start day would be a contract for life financial reinsurance but for this section, then it is treated as life reinsurance, instead of life financial reinsurance, for the period starting on the reinsurance grandparenting start day, and ending on the earlier of,––
+(1) If a life contract that is entered into before a life insurer's reinsurance grandparenting start day would be a contract for life financial reinsurance but for this section, then it is treated as life reinsurance, instead of life financial reinsurance, for the period starting on the reinsurance grandparenting start day, and ending on the earlier of,—
 
 - (a) the last day of the term of the contract, as that term is stated in the contract before the reinsurance grandparenting start day; and
 - (b) the day 5 years after the reinsurance grandparenting start day.
 
 **Meaning of reinsurance grandparenting start day**
 
-(2) **Reinsurance grandparenting start day** means––
+(2) **Reinsurance grandparenting start day** means—
 
 - (a) 1 July 2010, if the life insurer does not have an early life regime application day; or
 - (b) a life insurer's early life regime application day, if the life insurer has an early life regime application day.
@@ -41572,7 +41586,7 @@ amount , dividend , income year , pay , revenue account property , share
 
 (7) The amount referred to in subsection (2)(b) or (3)(a) must be fairly divided among, and added to, the cost of the shareholder’s remaining shares of the same class.
 
-amount , company , deduction , dividend , market value , notice , off-market cancellation , revenue account property , share , shareholder , shares of the same class, trading stock
+amount , company , deduction , dividend , market value , notice , off-market cancellation , revenue account property , share , shareholder , shares of the same class , trading stock
 
 2004 No 35 s [FC 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -41907,7 +41921,7 @@ amount , hire purchase agreement , loan
 
 (4) The seller is denied a deduction under [section DB 14](#DLM1513604) or [DB 31](#DLM1513650) (which relate to debts sold at a discount and bad debts) for an amount owing under the hire purchase agreement.
 
-amount , deduction , hire purchase agreement , income year , net income, trading stock
+amount , deduction , hire purchase agreement , income year , net income , trading stock
 
 2004 No 35 s [FC 10(1)(c), (5)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -42348,7 +42362,7 @@ amount , deduction , pay , settlement of relationship property
 
 (7) This section overrides [sections GC 1](#DLM1517069) and [GC 2](#DLM1517074) (which relate to the disposal of trading stock for inadequate consideration).
 
-amount , business , consideration , income year , settlement of relationship property , specified livestock trading stock, year of transfer
+amount , business , consideration , income year , settlement of relationship property , specified livestock , trading stock , year of transfer
 
 2004 No 35 s [FF 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -42871,7 +42885,7 @@ attributable FIF income method , CFC , FIF , income , income interest , interest
 - (f) a company that is resident in New Zealand and has—
   - (i) an ownership interest in a company described in paragraph (e) of 50% or more:
   - (ii) control of a company described in paragraph (e) by any other means:
-- (g) a natural person, or a trustee of a trust settled by a New Zealand resident, if the natural person or trustee is resident in New Zealand and has––
+- (g) a natural person, or a trustee of a trust settled by a New Zealand resident, if the natural person or trustee is resident in New Zealand and has—
   - (i) an income interest in a CFC:
   - (ib) an interest in a FIF that satisfies the requirements of [section EX 35](#DLM1515530):
   - (ic) an interest in a FIF for which the person uses the attributable FIF income method:
@@ -42892,9 +42906,9 @@ attributable FIF income method , CFC , FIF , income , income interest , interest
 
 **New Zealand banking group of Crown-owned registered bank**
 
-(5) If the members of the New Zealand banking group of a registered bank are given by section FE 36B, the interests held by a member of the group for the purposes of subsection (1)(e) and (f) do not include interests held by an associated person who is not a member of the group.
+(5) If the members of the New Zealand banking group of a registered bank are given by [section FE 36B](#DLM4471954), the interests held by a member of the group for the purposes of subsection (1)(e) and (f) do not include interests held by an associated person who is not a member of the group.
 
-associated person , attributable FIF income method , CFC , company FIF, income interest , income year , interest , New Zealand New Zealand banking group, non-complying trust , non-resident , non-resident company , relative , resident in New Zealand , settlement , trustee
+associated person , attributable FIF income method , CFC , company , FIF , income interest , income year , interest , New Zealand , New Zealand banking group , non-complying trust , non-resident , non-resident company , relative , resident in New Zealand , settlement , trustee
 
 2004 No 35 s [FG 2(1), (6), (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -42925,11 +42939,11 @@ associated person , attributable FIF income method , CFC , company FIF, income i
 
 (1) This subpart applies to a natural person or trustee not described in [section FE 2(1)(g)](#DLM1516400) with the following modifications:
 
-- (a) the New Zealand group of the natural person or trustee is made up of the natural person or trustee and all associated persons who––
+- (a) the New Zealand group of the natural person or trustee is made up of the natural person or trustee and all associated persons who—
   - (i) are resident in New Zealand; or
   - (ii) are carrying on business in New Zealand through a fixed establishment in New Zealand; or
   - (iii) derive income, other than non-resident passive income, that has a source in New Zealand and for which relief from New Zealand tax under a double tax agreement is unavailable:
-- (b) the worldwide group of the trustee is made up of the trustee and––
+- (b) the worldwide group of the trustee is made up of the trustee and—
   - (i) the trustee's New Zealand group; and
   - (ii) all non-residents who are associated with the trustee or a member of the trustee's New Zealand group:
 - (c) in the calculation of the amount of the natural person's total assets, private and domestic assets are excluded.
@@ -42938,11 +42952,11 @@ associated person , attributable FIF income method , CFC , company FIF, income i
 
 (2) This subpart applies to a natural person or trustee described in [section FE 2(1)(g)](#DLM1516400) with the following modifications:
 
-- (a) the New Zealand group of the natural person or trustee is made up of the natural person or trustee and all associated persons who are not excess debt outbound companies and are not included in a New Zealand group of an excess debt outbound company, and who––
+- (a) the New Zealand group of the natural person or trustee is made up of the natural person or trustee and all associated persons who are not excess debt outbound companies and are not included in a New Zealand group of an excess debt outbound company, and who—
   - (i) are resident in New Zealand; or
   - (ii) are carrying on business in New Zealand through a fixed establishment in New Zealand; or
   - (iii) derive income, other than non-resident passive income, that has a source in New Zealand and for which relief from New Zealand tax under a double tax agreement is unavailable:
-- (b) the worldwide group of the trustee is made up of the trustee and––
+- (b) the worldwide group of the trustee is made up of the trustee and—
   - (i) the trustee's New Zealand group; and
   - (ii) all CFCs in which the trustee or a member of the trustee's New Zealand group has an income interest; and
   - (iii) all FIFs in which the trustee or a member of the trustee's New Zealand group has an interest that meets the requirements of [section EX 35](#DLM1515530) (Exemption for interest in FIF resident in Australia); and
@@ -43009,12 +43023,12 @@ excess debt entity , income year , natural person , New Zealand , New Zealand ba
 
 **Threshold for excess debt entity**
 
-(1) An excess debt entity must apportion its interest expenditure for an income year under section FE 6 if,––
+(1) An excess debt entity must apportion its interest expenditure for an income year under section FE 6 if,—
 
-- (a) the excess debt entity is not a trustee and not an excess debt outbound company, or is a trustee who is not described in [section FE 2(1)(g)](#DLM1516400), and––
+- (a) the excess debt entity is not a trustee and not an excess debt outbound company, or is a trustee who is not described in [section FE 2(1)(g)](#DLM1516400), and—
   - (i) the debt percentage of its New Zealand group for the income year is more than 60%; and
   - (ii) for a company or a trustee, the debt percentage of its New Zealand group for the income year is more than 110% of the debt percentage of the worldwide group; or
-- (b) the excess debt entity is an excess debt outbound company, or is a trustee who is described in [section FE 2(1)(g)](#DLM1516400), and––
+- (b) the excess debt entity is an excess debt outbound company, or is a trustee who is described in [section FE 2(1)(g)](#DLM1516400), and—
   - (i) the debt percentage of its New Zealand group for the income year is more than 75%; and
   - (ii) for a company or a trustee, the debt percentage of its New Zealand group for the income year is more than 110% of the debt percentage of the worldwide group.
 
@@ -43058,7 +43072,7 @@ excess debt entity , income year , natural person , New Zealand , New Zealand ba
 
 **Natural persons' worldwide group total assets**
 
-(1C) For the purposes of subsection (1B)(a), the total group assets of a natural person's worldwide group under [section FE 18](#DLM1516461) are measured on the basis that the natural person is an excess debt entity that has a worldwide group made up of––
+(1C) For the purposes of subsection (1B)(a), the total group assets of a natural person's worldwide group under [section FE 18](#DLM1516461) are measured on the basis that the natural person is an excess debt entity that has a worldwide group made up of—
 
 - (a) the natural person; and
 - (b) the natural person's New Zealand group; and
@@ -43098,7 +43112,7 @@ excess debt entity , income year , natural person , New Zealand , New Zealand ba
 
 **Threshold for natural person**
 
-(3) A natural person must apportion their interest expenditure for an income year under section FE 6 if,––
+(3) A natural person must apportion their interest expenditure for an income year under section FE 6 if,—
 
 - (a) they are not described in [section FE 2(1)(g)](#DLM1516400), and the debt percentage of their New Zealand group for the income year is more than 60%; or
 - (b) they are described in [section FE 2(1)(g)](#DLM1516400), and the debt percentage of their New Zealand group for the income year is more than 75%.
@@ -43177,7 +43191,7 @@ attributable FIF income method , CFC , company , excess debt entity , excess deb
 - (a) **total deduction** is the whole amount of the excess debt entity’s deduction for interest allowed under any of [sections DB 6 to DB 8](#DLM1513590) (which relate to deductions for interest expenditure) less—
   - (i) the total amount allowed in relation to interest payable to a company that is a member of the entity’s New Zealand group under [sections FE 3](#DLM1516402) and [FE 28](#DLM1516517), but this does not include an amount referred to in subparagraph (ii); and
   - (ii) the total amount allowed in relation to interest payable under a financial arrangement excluded from the total group debt of its New Zealand group under [section FE 15](#DLM1516452):
-- (ab) **FRD** is the total amount of dividends paid by the excess debt entity in relation to fixed-rate foreign equity or fixed-rate shares––
+- (ab) **FRD** is the total amount of dividends paid by the excess debt entity in relation to fixed-rate foreign equity or fixed-rate shares—
   - (i) issued by the entity; and
   - (ii) held by a person resident in New Zealand who is not a company that is a member of the entity's New Zealand group:
 - (ac) **adjust** is—
@@ -43436,7 +43450,7 @@ arrangement
 
 **Membership of company’s worldwide group**
 
-(5) For an excess debt entity that is a company, the worldwide group is made up of all companies included as members of the worldwide group under––
+(5) For an excess debt entity that is a company, the worldwide group is made up of all companies included as members of the worldwide group under—
 
 - (a) [sections FE 31](#DLM1516527) and [FE 32](#DLM1516529), for an excess debt entity that is not an excess debt outbound company:
 - (b) [sections FE 31B to FE 32](#DLM2553315), for an excess debt outbound company.
@@ -43660,7 +43674,7 @@ amount , deduction , excess debt entity , financial arrangement , fixed-rate for
 
 **CFC investments excluded**
 
-(1B) If the excess debt entity or another member of the New Zealand group has an investment in a CFC in which the entity or member has an income interest, or an investment in a FIF in which the entity or member has an interest meeting the requirements of [section EX 35](#DLM1515530) (Exemption for interest for FIF resident in Australia) or for which the person uses the attributable FIF income method, the value of the total group assets calculated and measured under this section does not include the value of the investment, except––
+(1B) If the excess debt entity or another member of the New Zealand group has an investment in a CFC in which the entity or member has an income interest, or an investment in a FIF in which the entity or member has an interest meeting the requirements of [section EX 35](#DLM1515530) (Exemption for interest for FIF resident in Australia) or for which the person uses the attributable FIF income method, the value of the total group assets calculated and measured under this section does not include the value of the investment, except—
 
 - (a) to the extent to which—
   - (i) the value of the investment represents the outstanding balances of financial arrangements to which [section FE 13](#DLM1516446) applies:
@@ -43678,7 +43692,7 @@ amount , deduction , excess debt entity , financial arrangement , fixed-rate for
 
 (2) The amount of total group assets must be calculated under generally accepted accounting practice, with the exception of the values referred to in subsection (1)(c) or (d).
 
-adjusted tax value , amount , attributable FIF income method , CFC , double tax agreement , excess debt entity , FIF , finance lease , generally accepted accounting practice , income interest , income tax liability , income year , lease , market value , natural person , New Zealand , non-resident passive income , personal property lease asset , source in New Zealand , specified lease , tax, trading stock
+adjusted tax value , amount , attributable FIF income method , CFC , double tax agreement , excess debt entity , FIF , finance lease , generally accepted accounting practice , income interest , income tax liability , income year , lease , market value , natural person , New Zealand , non-resident passive income , personal property lease asset , source in New Zealand , specified lease , tax , trading stock
 
 2004 No 35 s [FG 4(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -43746,13 +43760,13 @@ company , excess debt entity , generally accepted accounting practice , non-resi
 
 **Default percentage**
 
-(5) The debt percentage of the worldwide group of an excess debt entity is treated as,––
+(5) The debt percentage of the worldwide group of an excess debt entity is treated as,—
 
-- (a) 54.5454%, if the excess debt entity is not a trustee and not an excess debt outbound company, or is a trustee who is not described in [section FE 2(1)(g)](#DLM1516400), and––
+- (a) 54.5454%, if the excess debt entity is not a trustee and not an excess debt outbound company, or is a trustee who is not described in [section FE 2(1)(g)](#DLM1516400), and—
   - (i) the entity is unable to calculate the percentage and does not ask the Commissioner to make an estimate under subsection (4):
   - (ii) the Commissioner cannot reasonably estimate the debt percentage under subsection (4):
   - (iii) no member of the entity's worldwide group, other than the entity, is not resident in New Zealand; or
-- (b) 68.1818%, if the excess debt entity is an excess debt outbound company, or is a trustee who is described in [section FE 2(1)(g)](#DLM1516400), and––
+- (b) 68.1818%, if the excess debt entity is an excess debt outbound company, or is a trustee who is described in [section FE 2(1)(g)](#DLM1516400), and—
   - (i) the entity is unable to calculate the percentage and does not ask the Commissioner to make an estimate under subsection (4):
   - (ii) the Commissioner cannot reasonably estimate the debt percentage under subsection (4):
   - (iii) no member of the entity's worldwide group, other than the entity, is not resident in New Zealand.
@@ -44309,7 +44323,7 @@ business , company , double tax agreement , excess debt entity , excess debt out
 
 **When this section applies**
 
-(1) This section applies when a natural person or trustee described in [section FE 2(1)(g)](#DLM1516400) has––
+(1) This section applies when a natural person or trustee described in [section FE 2(1)(g)](#DLM1516400) has—
 
 - (a) a 50% or more ownership interest in a member of a New Zealand group (**group 1**) having a member that is an excess debt outbound company; and
 - (b) a 50% or more ownership interest in a member of a different New Zealand group (**group 2**) having a member that is an excess debt outbound company.
@@ -44513,7 +44527,7 @@ attributable FIF income method , CFC , excess debt outbound company , FIF , inco
 
 - (a) a person (the **excluded joint venturer**) holds an ownership interest equal to 50% in the joint venture company; and
 - (b) 1 other person (the **included joint venturer**) in the worldwide group holds an ownership interest equal to 50% in the joint venture company; and
-- (c) but for the application of this section, the worldwide group includes every person who holds both an ownership interest equal to 50% in the joint venture company and––
+- (c) but for the application of this section, the worldwide group includes every person who holds both an ownership interest equal to 50% in the joint venture company and—
   - (i) who has an ownership interest in the included joint venturer; or
   - (ii) in whom the included joint venture company has an ownership interest.
 
@@ -44703,7 +44717,7 @@ fixed establishment , generally accepted accounting practice , group of companie
 - (a) under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md), is a member of the financial reporting group for which the registered bank is the reporting member:
 - (b) would be a member of the financial reporting group referred to in paragraph (a) but for the relevant materiality thresholds.
 
-direct voting interest , New Zealand , New Zealand banking group , registered bank, resident
+direct voting interest , New Zealand , New Zealand banking group , registered bank , resident
 
 <details><summary>Amendment history</summary>
 
@@ -45267,7 +45281,7 @@ amount , company , consolidated group , income year
   - (ii) the remission of a financial arrangement to which the financial arrangements rules apply, if the parties were not consolidated group companies for the whole term of the arrangement; or
 - (c) a dividend under [section CD 4(1)](#DLM1512548) (Transfers of value generally) between group companies arising from the release of an obligation to repay money lent before the companies are treated under [section FM 35](#DLM1516725) as part of the consolidated group.
 
-amount , arrangement , company , consolidated group , dividend , excluded income , financial arrangement , financial arrangements rules , income , money lent , pay, trading stock
+amount , arrangement , company , consolidated group , dividend , excluded income , financial arrangement , financial arrangements rules , income , money lent , pay , trading stock
 
 2004 No 35 s [HB 2(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -45460,7 +45474,7 @@ annual gross income , annual total deduction , company , consolidated group , in
 
 (7) Company B is treated as allowed the pre-transfer deductions that company A is allowed for amounts of depreciation loss under [section EZ 7](#DLM1516008) or [EZ 8](#DLM1516011), or for an amount of expenditure or loss under another amortisation provision of this Act.
 
-acquire , adjusted tax value , amortising property , amount , company , consolidated group , deduction , depreciation loss , financial arrangement , financial arrangements rules , income , market value , other amortisation provision , pool , revenue account property, trading stock
+acquire , adjusted tax value , amortising property , amount , company , consolidated group , deduction , depreciation loss , financial arrangement , financial arrangements rules , income , market value , other amortisation provision , pool , revenue account property , trading stock
 
 2004 No 35 s [FD 10(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -45503,7 +45517,7 @@ business , company , consolidated group , deduction , income year , land
 
 (3) If subsection (2) does not apply, the consideration for the transfer is the cost of the trading stock to company A.
 
-Commissioner , company , consolidated group , income year , nominated company , notify , return of income, trading stock
+Commissioner , company , consolidated group , income year , nominated company , notify , return of income , trading stock
 
 2004 No 35 s [FD 10(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -46705,7 +46719,7 @@ amalgamated company , amalgamating company , amalgamation , amount , income year
 
 (7) An amalgamating company is allowed a deduction under [section DV 15(3)](#DLM1514173) (Amalgamated companies: property passing on resident’s restricted amalgamation) for an amount of depreciation loss for property transferred to the amalgamated company for the period beginning on the first day of the income year of amalgamation and ending on the day before the date of the amalgamation.
 
-amalgamated company , amalgamating company , amortising property , amount , deduction , financial arrangement , income year , land , market value , resident’s restricted amalgamation , revenue account property, trading stock
+amalgamated company , amalgamating company , amortising property , amount , deduction , financial arrangement , income year , land , market value , resident’s restricted amalgamation , revenue account property , trading stock
 
 2004 No 35 ss [FE 6(1)–(3B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [FE 6A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -48146,7 +48160,7 @@ close company , Commissioner , company , director , dividend , New Zealand resid
 
 **When this section applies**
 
-(1) This section applies to the extent to which, for an income year,––
+(1) This section applies to the extent to which, for an income year,—
 
 - (a) a person (an **owner**) has an effective look-through interest for a look-through company (the **LTC**); and
 - (b) for the LTC, 2 or more owners are relatives, 1 of whom is under 20 years old (the **relevant relative**); and
@@ -48507,7 +48521,7 @@ arrangement , Commissioner , employee , employer , employment , FBT rules
 
 (2B) Subsection (3) does not apply when—
 
-- (a) the benefit is provided by an employer that is––
+- (a) the benefit is provided by an employer that is—
   - (i) an LTC:
   - (ii) a partnership or limited partnership; and
 - (b) the person associated with the employee, described in subsection (1)(a), is—
@@ -49160,7 +49174,7 @@ amount , arrangement , partner , partnership
 - (b) by the person to another person who is not associated with them, for use by the other person in a farming, agricultural, or fishing business that is affected by a self-assessed adverse event:
 - (c) under a share-lending arrangement, by a share user to a share supplier or by a share supplier to a share user.
 
-amount , associated person , business , relationship agreement , self-assessed adverse event , share , share-lending arrangement , share supplier , share user, trading stock
+amount , associated person , business , relationship agreement , self-assessed adverse event , share , share-lending arrangement , share supplier , share user , trading stock
 
 2004 No 35 s [GD 1(1), (3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -49194,7 +49208,7 @@ amount , associated person , business , relationship agreement , self-assessed a
 
 (3) [Section GC 1(4)](#DLM1517069) does not apply if the disposal is of land with standing timber subject to a right to take timber.
 
-timber, trading stock
+timber , trading stock
 
 2004 No 35 s [GD 1(2), (3A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -49210,7 +49224,7 @@ timber, trading stock
 
 [Section GC 1](#DLM1517069) applies to a life insurer that disposes of any property, other than a financial arrangement, in the course of their business of life insurance, as if the property were trading stock.
 
-financial arrangement , life insurance , life insurer , property, trading stock
+financial arrangement , life insurance , life insurer , property , trading stock
 
 2004 No 35 s [GD 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -49233,7 +49247,7 @@ financial arrangement , life insurance , life insurer , property, trading stock
   - (ii) to a person (the **transferee**) as a party to a forestry rights agreement as defined in the [Forestry Rights Registration Act 1983](../1983/42-forestry-rights-registration-act-1983.md#DLM72448); and
   - (iii) as required by a provision of the forestry rights agreement relating to the allocation of income or emissions units between the transferor and the transferee.
 
-disposal emissions unit, trading stock
+disposal , emissions unit , trading stock
 
 <details><summary>Amendment history</summary>
 
@@ -49758,7 +49772,7 @@ arrangement , company LAQC, qualifying company
 
 **Extension of time in some cases**
 
-(1B) An election is treated as made before the start of the grandparenting income year for the purposes of subsection (1), if the relevant persons choose before the end of the time allowed by [section 37](../1994/166-tax-administration-act-1994.md#DLM351161) of the Tax Administration Act 1994 for providing a return for the company's first income year, and––
+(1B) An election is treated as made before the start of the grandparenting income year for the purposes of subsection (1), if the relevant persons choose before the end of the time allowed by [section 37](../1994/166-tax-administration-act-1994.md#DLM351161) of the Tax Administration Act 1994 for providing a return for the company's first income year, and—
 
 - (a) that income year is—
   - (i) the grandparenting income year; and
@@ -49781,7 +49795,7 @@ arrangement , company LAQC, qualifying company
 
 (5) In this section, **grandparenting income year** means the income year before the first income year that starts on or after 1 April 2011.
 
-Commissioner , company , director grandparenting income year, income year LAQC, notice , qualifying company , shareholder
+Commissioner , company , director , grandparenting income year , income year LAQC, notice , qualifying company , shareholder
 
 2004 No 35 ss [HG 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [HG 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [HG 14(a), (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [OB 3(1)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -50897,7 +50911,7 @@ company , effective interest , income year , market value interest , shareholder
 
 **When this section applies**
 
-(1) This section applies for the purposes of this Act, other than the PAYE rules, the FBT rules, the NRWT rules, the RWT rules, the ESCT rules, and the RSCT rules, for a person in their capacity of owner of an effective look-through interest for a look-through company (the **LTC**), for an income year, if––
+(1) This section applies for the purposes of this Act, other than the PAYE rules, the FBT rules, the NRWT rules, the RWT rules, the ESCT rules, and the RSCT rules, for a person in their capacity of owner of an effective look-through interest for a look-through company (the **LTC**), for an income year, if—
 
 - (a) for the LTC, an LTC election described in [section HB 13(1) and (2)](#DLM3676669) has been received by the Commissioner under section HB 13(3) and (4) for the income year; and
 - (b) the LTC meets the requirements in the definition of **look-through company** at all times in the income year; and
@@ -50913,7 +50927,7 @@ company , effective interest , income year , market value interest , shareholder
 
 **Look-through for effective look-through interest**
 
-(4) For a person, unless the context requires otherwise,––
+(4) For a person, unless the context requires otherwise,—
 
 - (a) the person is treated as carrying on an activity carried on by the LTC, and having a status, intention, and purpose of the LTC, and the LTC is treated as not carrying on the activity or having the status, intention, or purpose:
 - (b) the person is treated as holding property that the LTC holds, in proportion to the person's effective look-through interest, and the LTC is treated as not holding the property:
@@ -50922,10 +50936,10 @@ company , effective interest , income year , market value interest , shareholder
 
 **Effective look-through interest**
 
-(5) For the purposes of this section, **effective look-through interest** means for a person and an LTC, treating the LTC as a company for the purposes of this subsection,––
+(5) For the purposes of this section, **effective look-through interest** means for a person and an LTC, treating the LTC as a company for the purposes of this subsection,—
 
 - (a) a person's average daily look-through interest for the company for the income year, if there is no market value circumstance for the LTC and paragraph (b) does not apply:
-- (b) a person's look-through interest for the relevant time of look-through under subsection (4), if there is no market value circumstance for the LTC, and––
+- (b) a person's look-through interest for the relevant time of look-through under subsection (4), if there is no market value circumstance for the LTC, and—
   - (i) the assessable income of the LTC, ignoring this subpart, is or will be $3,000,000 or more in a 12-month period including the relevant time of look-through, and the Commissioner has notified the LTC that look-through interests for the relevant time of look-through under subsection (4) must be used under this section:
   - (ii) all persons with look-through interests have agreed to use their look-through interests for the relevant time of look-through:
 - (c) if there is a market value circumstance for the LTC and paragraph (d) does not apply, the average of the following 2 amounts:
@@ -51029,7 +51043,7 @@ disposal payment + previous payments <br>− (gross tax value − liabilities) �
 
 - (a) **disposal payment** is the total amount of consideration paid or payable to the exiting owner for the current interests:
 - (b) **previous payments** is the total amount of consideration paid or payable to the exiting owner for other disposals of some or all of their owner’s interests (the **other interests**) that have occurred in the year before the disposal of the current interests:
-- (c) **gross tax value** is the total of––
+- (c) **gross tax value** is the total of—
   - (i) the value under this Act of the current interests and other interests at the time the relevant interest is disposed of, to the extent to which the interests are revenue account property or depreciable property or financial arrangements:
   - (ii) the market value of the current interests and other interests at the time the relevant interest is disposed of, to the extent to which the interests are not revenue account property or depreciable property or financial arrangements:
 - (d) **liabilities** is the amount of liabilities under generally accepted accounting practice at the time the relevant interest is disposed of, calculated by reference to the exiting owner’s ownership share for the relevant interest.
@@ -51216,7 +51230,7 @@ deduction , dispose , entering owner , excluded income , income tax liability , 
 
 **When this section applies**
 
-(1) This section applies when a person disposes of some or all of their owner's interests to an entering owner and [section HB 4(2)](#DLM3676684) applies, to the extent to which those interests include specified livestock and that specified livestock includes female breeding livestock and, for the income year, the owners use––
+(1) This section applies when a person disposes of some or all of their owner's interests to an entering owner and [section HB 4(2)](#DLM3676684) applies, to the extent to which those interests include specified livestock and that specified livestock includes female breeding livestock and, for the income year, the owners use—
 
 - (a) the national standard cost scheme for specified livestock, described in [section EC 22](#DLM1514397) (National standard cost scheme); or
 - (b) the cost price method for specified livestock, described in [section EC 25](#DLM1514405) (Cost price, replacement price, or market value).
@@ -51289,7 +51303,7 @@ investments − distributions + income <br>− deductions − disallowed amount.
 (7C) In the formula,—
 
 - (a) **dividend** is the amount that would, under [section HB 1](#DLM3676672), be the person's proportion of the dividend paid by a FIF to the LTC, if [section CD 36(1)](#DLM1512656) were ignored:
-- (b) **FIF amount** is––
+- (b) **FIF amount** is—
   - (i) zero, if subparagraph (ii) does not apply:
   - (ii) the amount that is the person's FIF income, for the relevant income year and FIF, if the person has such an amount.
 
@@ -51315,9 +51329,9 @@ investments − distributions + income <br>− deductions − disallowed amount.
 
 **Some definitions**
 
-(12) In this section,––
+(12) In this section,—
 
-**guarantor** means––
+**guarantor** means—
 
 - (a) a person (**person A**) who has an effective look-through interest for the LTC, if—
   - (i) person A, ignoring [section HB 1](#DLM3676672), secures the relevant debt by guarantee or indemnity:
@@ -51369,7 +51383,7 @@ amount , assessable income , associated person , company , deduction , dispose ,
 
 **Carry-forward: conditional on continued existence of look-through company and holding of effective look-through interest**
 
-(2) The person is allowed a deduction, for an amount for which the person is denied a deduction under [section HB 11](#DLM3678210), for the income year (the **later year**) after the income year for which it is denied under section HB 11, unless––
+(2) The person is allowed a deduction, for an amount for which the person is denied a deduction under [section HB 11](#DLM3678210), for the income year (the **later year**) after the income year for which it is denied under section HB 11, unless—
 
 - (a) the look-through company ceases to be a look-through company in the later year:
 - (b) the person ceases to have an effective look-through interest in the later year.
@@ -51404,7 +51418,7 @@ amount , deduction , dividend , effective look-through interest , income year , 
 
 **LTC elections**
 
-(1) For the purposes of [section HB 1](#DLM3676672), an LTC election (the **election**) is a notice that––
+(1) For the purposes of [section HB 1](#DLM3676672), an LTC election (the **election**) is a notice that—
 
 - (a) is signed and dated by a director of the company that becomes a look-through company (the **LTC**) or other agent with appropriate authority; and
 - (b) is in the form prescribed by the Commissioner; and
@@ -51419,7 +51433,7 @@ amount , deduction , dividend , effective look-through interest , income year , 
 
 **Time of receipt of LTC elections**
 
-(3) For the purposes of [section HB 1](#DLM3676672), the election––
+(3) For the purposes of [section HB 1](#DLM3676672), the election—
 
 - (a) must be received by the Commissioner before the start of the income year specified in the election; or
 - (b) in the case of a company that has not previously been required to file a return of income for a year before the income year specified in the election, must be received by the Commissioner before the last day for filing the return of income required by [section 42B](../1994/166-tax-administration-act-1994.md#DLM3632508) of the Tax Administration Act 1994 for the year specified in the election; or
@@ -52490,7 +52504,7 @@ amount , complying trust , distribution , election expiry date , foreign trust ,
 
 (6) For the purposes of subsections (1) and (3)(b), assessable income does not include an amount derived only as non-resident passive income.
 
-amount , assessable income , business , charitable trust , consideration , depreciation loss , financial arrangement , financial arrangements rules , income , income tax , income tax liability , income year , non-resident , non-resident passive income , pay , resident in New Zealand , settlor trading stock , trustee , trustee income
+amount , assessable income , business , charitable trust , consideration , depreciation loss , financial arrangement , financial arrangements rules , income , income tax , income tax liability , income year , non-resident , non-resident passive income , pay , resident in New Zealand , settlor , trading stock , trustee , trustee income
 
 2004 No 35 s [HH 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -53889,7 +53903,7 @@ arrangement CTR additional dividend, FDP credit , imputation credit , income , p
 
 **Exclusion: partnerships of persons in marriage, civil union, or de facto relationships**
 
-(5) This section does not apply if––
+(5) This section does not apply if—
 
 - (a) immediately before the dissolution, there are only 2 partners of the partnership and they are married to each other, in a civil union together, or in a de facto relationship together; and
 - (b) the dissolution is caused by death of a partner, or the dissolution relates to the settlement of relationship property; and
@@ -53927,7 +53941,7 @@ amount , associated person , dispose , partner , partner’s interests , partner
 
 - (a) **disposal payment** is the total amount of consideration paid or payable to the exiting partner for the current interests:
 - (b) **previous payments** is the total amount of consideration paid or payable to the exiting partner for other disposals of some or all of their partner’s interests (the **other interests**) that have occurred in the year before the disposal of the current interests:
-- (c) **gross tax value** is the total of––
+- (c) **gross tax value** is the total of—
   - (i) the value under this Act of the current interests and other interests at the time the relevant interest is disposed of, to the extent to which the interests are revenue account property or depreciable property, or financial arrangments:
   - (ii) the market value of the current interests and other interests at the time the relevant interest is disposed of, to the extent to which the interests are not revenue account property or depreciable property or financial arrangements:
 - (d) **liabilities** is the amount of liabilities under generally accepted accounting practice at the time the relevant interest is disposed of, calculated by reference to the exiting partner’s partnership share for the relevant interest.
@@ -54150,7 +54164,7 @@ deduction disposal entering partner , excluded income , income tax liability , p
 
 **When this section applies**
 
-(1) This section applies when a person disposes of some or all of their partner's interests to an entering partner and [section HG 3(3)](#DLM1185061) applies, to the extent to which those interests include specified livestock and that specified livestock includes female breeding livestock and, for the income year, the partners use––
+(1) This section applies when a person disposes of some or all of their partner's interests to an entering partner and [section HG 3(3)](#DLM1185061) applies, to the extent to which those interests include specified livestock and that specified livestock includes female breeding livestock and, for the income year, the partners use—
 
 - (a) the national standard cost scheme for specified livestock, described in [section EC 22](#DLM1514397) (National standard cost scheme); or
 - (b) the cost price method for specified livestock, described in [section EC 25](#DLM1514405) (Cost price, replacement price, or market value).
@@ -54231,7 +54245,7 @@ investments − distributions + income <br>− deductions − disallowed amount.
 (7C) In the formula,—
 
 - (a) **dividend** is the amount that would be the partner's share of the dividend paid by a FIF to the limited partnership, if [section CD 36(1)](#DLM1512656) (Foreign investment fund income) were ignored:
-- (b) **FIF amount** is––
+- (b) **FIF amount** is—
   - (i) zero, if subparagraph (ii) does not apply:
   - (ii) the amount that is the person's FIF income, for the relevant income year and FIF, if the person has such an amount.
 
@@ -54259,14 +54273,14 @@ investments − distributions + income <br>− deductions − disallowed amount.
 
 (12) In this section,—
 
-**capital contribution** includes––
+**capital contribution** includes—
 
 - (a) a capital contribution for the purposes of the [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100):
 - (b) amounts that the limited partnership is debtor for in relation to the partner, including a loan to the limited partnership and a credit balance in a current account
 
-**guarantor** means––
+**guarantor** means—
 
-- (a) a partner, if––
+- (a) a partner, if—
   - (i) the partner secures the relevant debt by guarantee or indemnity:
   - (ii) the partner's associate secures the relevant debt by guarantee or indemnity:
 - (b) a person who is not described in paragraph (a)(i) and (ii) but who secures the relevant debt by guarantee or indemnity, if the partner or a partner's associate also secures the relevant debt as described in paragraph (a)(i) or (ii)
@@ -54321,7 +54335,7 @@ amount , capital contribution , deduction , dividends , entering partner , FIF ,
 
 **Carry-forward**
 
-(2) The partner is allowed a deduction, for an amount for which the partner is denied a deduction under [section HG 11](#DLM1185092), for the income year (the **later income year**) after the one for which it is denied under section HG 11, unless––
+(2) The partner is allowed a deduction, for an amount for which the partner is denied a deduction under [section HG 11](#DLM1185092), for the income year (the **later income year**) after the one for which it is denied under section HG 11, unless—
 
 - (a) the limited partnership ceases to be a limited partnership in the later year:
 - (b) the partner ceases to be a partner in the later year
@@ -55429,7 +55443,7 @@ amount , associated person , attributed PIE income , dividend , FIF income , inc
 
 **Certain investments of foreign investment PIEs**
 
-(6) Despite the exclusion in subsection (1)(a) and (c), if a foreign investment variable-rate PIE has an investment in a land investment company resident in New Zealand or in an entity that qualifies for PIE status, the investment must––
+(6) Despite the exclusion in subsection (1)(a) and (c), if a foreign investment variable-rate PIE has an investment in a land investment company resident in New Zealand or in an entity that qualifies for PIE status, the investment must—
 
 - (a) carry voting interests in the company or entity, as applicable, of no more than 20%; or
 - (b) have a market value of no more than 20% of all interests in the entity, if the entity is a unit trust.
@@ -57491,7 +57505,7 @@ amount , assessable income , income , income year , New Zealand resident , non-r
 
 **Rate applying on and after 1 October 2010**
 
-(2) On and after 1 October 2010, the person's notified investor rate is––
+(2) On and after 1 October 2010, the person's notified investor rate is—
 
 - (a) 10.5%, if it was 12.5% on 30 September 2010:
 - (b) 17.5%, if it was 19.5% or 21% on 30 September 2010:
@@ -57830,7 +57844,7 @@ amount , formation loss , multi-rate PIE , pay , PIE , quarter
 
 If the total amount of formation loss carried forward under [section HM 67](#DLM2888863) is less than 5% of the total market value of the PIE’s investments at the time it becomes a PIE, it may allocate to an attribution period the amount not already allocated, when calculating under [section HM 35(5)](#DLM2888783) the taxable amount of an investor class for the attribution period.
 
-amount , attribution period , formation loss , investor class , market value , PIE, taxable amount
+amount , attribution period , formation loss , investor class , market value , PIE taxable amount
 
 2007 No 97 s HL 30(3)
 
@@ -58522,7 +58536,7 @@ foreign-sourced amount , New Zealand resident , non-resident , notice , resident
 
 #### HR 9 Financial institution special purpose vehicles are transparent
 
-For the purposes of the liabilities and obligations under an Inland Revenue Act of a financial institution described in the definition of **financial institution special purpose vehicle**, paragraph (b), and the relevant financial institution special purpose vehicle,––
+For the purposes of the liabilities and obligations under an Inland Revenue Act of a financial institution described in the definition of **financial institution special purpose vehicle**, paragraph (b), and the relevant financial institution special purpose vehicle,—
 
 - (a) the financial institution is treated as carrying on an activity carried on by the financial institution special purpose vehicle, and having a status, intention, and purpose of the financial institution special purpose vehicle, and the financial institution special purpose vehicle is treated as not carrying on that activity or having that status, intention, or purpose:
 - (b) the financial institution is treated as holding property that the financial institution special purpose vehicle holds, and the financial institution special purpose vehicle is treated as not holding that property:
@@ -58557,7 +58571,7 @@ arrangement , financial institution , financial institution special purpose vehi
 
 #### HR 9B Bankruptcy-remote property during application of section HR 9
 
-Despite [section HR 9](#DLM2575743), property that a financial institution holds because of the application of section HR 9 cannot be attached, charged, disposed of, or otherwise used in the payment of its tax debt, except to the extent to which––
+Despite [section HR 9](#DLM2575743), property that a financial institution holds because of the application of section HR 9 cannot be attached, charged, disposed of, or otherwise used in the payment of its tax debt, except to the extent to which—
 
 - (a) the tax debt—
   - (i) does not relate to income tax or provisional tax; and
@@ -58756,7 +58770,7 @@ limited partnership , partner , partnership
 
 - (a) the moving to the partnership of the assets, liabilities, and associated legal rights and obligations, is treated as not being a transfer of such assets, liabilities, rights, and obligations:
 - (b) the qualifying company or companies has, before the first day of the transitional income year, the relevant tax position in relation to the assets and liabilities, and associated rights and obligations (the **historical tax positions**):
-- (c) the partnership is treated as stepping into the place of the qualifying company or companies, and as having, on and after the first day of the transitional income year,––
+- (c) the partnership is treated as stepping into the place of the qualifying company or companies, and as having, on and after the first day of the transitional income year,—
   - (i) the qualifying company's or companies' historical tax positions; and
   - (ii) the tax position in relation to the assets and liabilities, and associated rights and obligations, that it would have if it had always had the historical tax positions:
 - (d) the qualifying company has no tax position in relation to the assets and liabilities, and associated rights and obligations, on and after the first day of the transitional income year:
@@ -58856,7 +58870,7 @@ effective look-through interest , income year , Inland Revenue Acts , look-throu
 
 - (a) the moving to the sole tradership of the assets, liabilities, and associated rights and obligations, is treated as not being a transfer of such assets, liabilities, rights, and obligations:
 - (b) the qualifying company has, before the first day of the transitional income year, the tax position in relation to the assets and liabilities, and associated rights and obligations (the **historical tax position**):
-- (c) the sole tradership is treated as stepping into the place of the qualifying company, and as having, on and after the first day of the transitional income year,––
+- (c) the sole tradership is treated as stepping into the place of the qualifying company, and as having, on and after the first day of the transitional income year,—
   - (i) the qualifying company's historical tax position; and
   - (ii) the tax position in relation to the assets and liabilities, and associated rights and obligations, that it would have if it had always had the historical tax position:
 - (d) the qualifying company has no tax position in relation to the assets and liabilities, and associated rights and obligations, on and after the first day of the transitional income year:
@@ -59252,7 +59266,7 @@ company , consolidated group , group of companies , tax loss
 
 **Mining net losses**
 
-(7) The general rules do not apply to a net loss of a mining company, a resident mining operator, or a non-resident mining operator to the extent to which the net loss relates to a mining permit area. The provisions that deal with these net losses are [sections IS 1 to IS 4](#DLM1517824)and [IS 6](#DLM1517834) (which relate to mining companies’ tax losses).
+(7) The general rules do not apply to a net loss of a mining company, a resident mining operator, or a non-resident mining operator to the extent to which the net loss relates to a mining permit area. The provisions that deal with these net losses are [sections IS 1 to IS 4](#DLM1517824) and [IS 6](#DLM1517834) (which relate to mining companies’ tax losses).
 
 **Petroleum net losses**
 
@@ -62174,7 +62188,7 @@ amount , amount of tax , income year , pay , personal service rehabilitation pay
 
 **When this section applies**
 
-(1) This section applies for a natural person, for a period (the **credit period**) in a tax year when the person––
+(1) This section applies for a natural person, for a period (the **credit period**) in a tax year when the person—
 
 - (a) is not receiving an income-tested benefit; and
 - (b) is not receiving a veteran's pension; and
@@ -62191,7 +62205,7 @@ amount , amount of tax , income year , pay , personal service rehabilitation pay
 
 **Amount of credit**
 
-(2) For the credit period, the person has a tax credit equal to the positive amount calculated using the formula––
+(2) For the credit period, the person has a tax credit equal to the positive amount calculated using the formula—
 
 |  |
 | --- |
@@ -62577,7 +62591,7 @@ amount , assessable income , attributing interest , credit transfer notice , div
 
 **When this section applies**
 
-(1) This section applies when––
+(1) This section applies when—
 
 - (a) a person described in subsection (2) has an amount of tax credit remaining for a tax year under [section LA 5(4)](#DLM1517901) (Treatment of remaining credits):
 - (b) a life insurer has an amount of tax credit remaining for a tax year under [section LA 5(4)](#DLM1517901), but only to the extent to which the amount is for their shareholder base.
@@ -62634,7 +62648,7 @@ amount , company , corresponding income year , income tax , life insurer , Maori
 
 **Policyholder base allowable deduction**
 
-(2) The life insurer has a deduction included as their policyholder base allowable deduction, for the income year corresponding to the tax year after the surplus credit year equal to an amount calculated using the formula––
+(2) The life insurer has a deduction included as their policyholder base allowable deduction, for the income year corresponding to the tax year after the surplus credit year equal to an amount calculated using the formula—
 
 |  |
 | --- |
@@ -62643,7 +62657,7 @@ amount , company , corresponding income year , income tax , life insurer , Maori
 
 **Definition of items in formula**
 
-(3) In the formula,––
+(3) In the formula,—
 
 - (a) **policyholder remaining credit** is the amount of the tax credit remaining for the surplus credit year under [section LA 5(4)](#DLM1517901), but only to the extent to which the amount is for the life insurer's policyholder base:
 - (b) **policyholder rate** is the basic rate of income tax set out in [schedule 1, part A, clause 8](#DLM1523207) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits).
@@ -64608,7 +64622,7 @@ amount , company , dividend , imputation credit , non-resident , pay , supplemen
 
 (1) This section applies when a company resident in New Zealand pays a dividend and a related supplementary dividend to—
 
-- (a) a non-resident, if––
+- (a) a non-resident, if—
   - (i) the non-resident has less than a 10% direct voting interest in the company; and
   - (ii) the post-treaty tax rate for the dividend and the related supplementary dividend is 15% or more; or
 - (b) *\[Repealed\]*
@@ -66723,7 +66737,7 @@ civil union partner , de facto partner , income-tested benefit , in-work tax cre
 
 **Normally full-time earner**
 
-(1) The fifth requirement for an entitlement to an in-work tax credit is that either or both the person referred to in [section MD 4](#DLM1518522) and their spouse, civil union partner, or de facto partner, is normally a full-time earner (the **earner**). Also, the earner must––
+(1) The fifth requirement for an entitlement to an in-work tax credit is that either or both the person referred to in [section MD 4](#DLM1518522) and their spouse, civil union partner, or de facto partner, is normally a full-time earner (the **earner**). Also, the earner must—
 
 - (a) derive income as set out in subsections (2) and (3) as a full-time earner or derive an amount of compensation described in subsection (4); or
 - (b) if they are a full-time earner in relation to a close company, be a major shareholder in the close company, and the company must derive gross income in the income year.
@@ -66974,10 +66988,10 @@ amount , civil union partner , de facto partner , entitlement period , family cr
 
 <details><summary>Amendment history</summary>
 
-- Section MD 13(3)(a)(i): amended, on 24 May 2011, by [section 5(1)(a)](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741011) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
+- Section MD 13(3)(a)(i): amended, on 1 April 2012, by [section 5(1)(a)](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741011) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
 - Section MD 13(3)(a)(i): amended, on 1 April 2009, by [section 6(2)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328019) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section MD 13(3)(a)(i): amended (with effect from 1 April 2008), on 29 May 2008, by [section 6(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328019) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Section MD 13(3)(a)(ii): amended, on 24 May 2011, by [section 5(1)(b)](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741011) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
+- Section MD 13(3)(a)(ii): amended, on 1 April 2012, by [section 5(1)(b)](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741011) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
 - Section MD 13(3)(a)(ii): amended, on 1 April 2009, by [section 6(2)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328019) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section MD 13(3)(a)(ii): amended (with effect from 1 April 2008), on 29 May 2008, by [section 6(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328019) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section MD 13(3)(b): amended, on 1 April 2008, by [section 476(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172789) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -67476,7 +67490,7 @@ amount , child tax credit , Commissioner , family credit abatement , family sche
 (12) In the formula,—
 
 - (a) **prescribed amount** is $20,800:
-- (b) **net family scheme income** is the net family scheme income, calculated using the formula in [section ME 3](#DLM1686886) (Meaning of net family scheme income), for a relationship period containing the entitlement period, of––
+- (b) **net family scheme income** is the net family scheme income, calculated using the formula in [section ME 3](#DLM1686886) (Meaning of net family scheme income), for a relationship period containing the entitlement period, of—
   - (i) the person; or
   - (ii) their spouse, civil union, or de facto partner; or
   - (iii) the person and their spouse, civil union, or de facto partner:
@@ -67581,7 +67595,7 @@ amount , child , civil union partner , de facto partner , dependent child , enti
 (12) In the formula,—
 
 - (a) **prescribed amount** is $21,216:
-- (b) **net family scheme income** is the net family scheme income, calculated using the formula in [section ME 3](#DLM1686886) (Meaning of net family scheme income), for a relationship period containing the entitlement period, of––
+- (b) **net family scheme income** is the net family scheme income, calculated using the formula in [section ME 3](#DLM1686886) (Meaning of net family scheme income), for a relationship period containing the entitlement period, of—
   - (i) the person; or
   - (ii) their spouse, civil union, or de facto partner; or
   - (iii) the person and their spouse, civil union, or de facto partner:
@@ -67978,7 +67992,7 @@ amount , Commissioner , fund provider , pay , tax credit
 
 **When this section applies**
 
-(1) This section applies in the case of a permanent emigration from New Zealand when a person for whom a tax credit has been paid asks their fund provider after their emigration to withdraw or transfer from their KiwiSaver scheme or complying superannuation fund under [schedule 1, clause 14](../2006/40-kiwisaver-act-2006.md#DLM379709) of the KiwiSaver Act 2006 or an equivalent provision.
+(1) This section applies in the case of a permanent emigration from New Zealand when a person for whom a tax credit has been paid asks their fund provider after their emigration to withdraw or transfer from their KiwiSaver scheme or complying superannuation fund under schedule 1, [clause 14](../2006/40-kiwisaver-act-2006.md#DLM379709) of the KiwiSaver Act 2006 for a KiwiSaver scheme or under a provision equivalent to that one for a complying superannuation fund.
 
 **Payment to Commissioner**
 
@@ -67998,6 +68012,11 @@ amount , Commissioner , complying superannuation fund , employee’s superannuat
 
 <details><summary>Amendment history</summary>
 
+- Section MK 8 heading: amended, on 1 July 2013, by [section 115(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353316) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section MK 8 heading: amended, on 1 July 2013, by [section 94(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955165) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section MK 8(1): amended, on 1 July 2013, by [section 115(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353316) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section MK 8(1): amended, on 1 July 2013, by [section 94(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955165) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section MK 8(1): amended, on 1 July 2013, by [section 94(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955165) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section MK 8(2)(a): amended, on 1 April 2008, by [section 131](110-taxation-kiwisaver-act-2007.md#DLM1107405) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
@@ -76061,7 +76080,7 @@ amount , Commissioner , company , consolidated imputation group , imputation deb
 
 **No debit**
 
-(2) The debit in subsection (1) does not include––
+(2) The debit in subsection (1) does not include—
 
 - (a) a refund of income tax paid by a life insurer to satisfy its schedular income tax liability for schedular policyholder base income; or
 - (b) a refund of income tax paid before a debit arises under [section OP 42](#DLM1519499) to the extent to which the amount of the refund is less than the amount of the debit.
@@ -83239,7 +83258,7 @@ employer , employer's superannuation cash contribution , ESCT rules
 
 **Contribution in money for benefit of employees or past employees**
 
-(1) An **employer's superannuation cash contribution** means a superannuation contribution paid in money either to a superannuation fund or under the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371) to the Commissioner for later payment to a superannuation fund, if the contribution is––
+(1) An **employer's superannuation cash contribution** means a superannuation contribution paid in money either to a superannuation fund or under the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371) to the Commissioner for later payment to a superannuation fund, if the contribution is—
 
 - (a) an employer's superannuation contribution:
 - (b) made by a person for the benefit of 1 or more of their past employees.
@@ -83358,10 +83377,10 @@ amount , amount of tax , Commissioner , employee , employer , employer's superan
 
 #### RD 67 Calculating amounts of tax for employer's superannuation cash contributions
 
-The amount of tax for an employer's superannuation cash contribution is––
+The amount of tax for an employer's superannuation cash contribution is—
 
 - (a) the amount determined under [schedule 1](#DLM1523192), part D, clause 1 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits), unless paragraph (b) applies; or
-- (b) 33% of the employer's superannuation cash contribution, if––
+- (b) 33% of the employer's superannuation cash contribution, if—
   - (i) the contribution is made by a person for the benefit of 1 or more of their past employees:
   - (ii) an employer chooses 33% and the contribution is to a defined benefit fund.
 
@@ -87175,29 +87194,29 @@ amount , New Zealand superannuitant , residual income tax , tax year
 
 **When this section applies**
 
-(1) This section applies to the calculation of a person's provisional tax liability, when [section RC 5](#DLM1519810) (Methods for calculating provisional tax liability) applies,––
+(1) This section applies to the calculation of a person's provisional tax liability, when [section RC 5](#DLM1519810) (Methods for calculating provisional tax liability) applies,—
 
 - (a) for instalments payable on or after 1 October 2010 for the 2010–11 income year and for instalments for the 2011–12 and 2012–13 income years, if the person is a new personal tax rate person:
 - (b) for instalments payable for the 2011–12 and 2012–13 income years, if the person is a new company tax rate person.
 
 **Standard method modified: for 5% uplift**
 
-(2) The standard method under [section RC 5(2)](#DLM1519810) is modified so that––
+(2) The standard method under [section RC 5(2)](#DLM1519810) is modified so that—
 
 - (a) for instalments payable on or after 1 October 2010 for the 2010–11 income year, instead of using 105%, the amount of provisional tax payable is calculated using 95%, if the person is a new personal tax rate person:
-- (b) for the 2011–12 income year, instead of using 105%, the amount of provisional tax payable is calculated using––
+- (b) for the 2011–12 income year, instead of using 105%, the amount of provisional tax payable is calculated using—
   - (i) 95%, if the person is a new personal tax rate person; or
   - (ii) 100%, if the person is a new company tax rate person.
 
 **Standard method modified: for 10% uplift**
 
-(3) The standard method under [section RC 5(3)](#DLM1519810) is modified so that––
+(3) The standard method under [section RC 5(3)](#DLM1519810) is modified so that—
 
 - (a) for instalments payable on or after 1 October 2010 for the 2010–11 income year, instead of using 110%, the amount of provisional tax payable is calculated using 95%, if the person is a new personal tax rate person:
-- (b) for the 2011–12 income year, instead of using 110%, the amount of provisional tax payable is calculated using––
+- (b) for the 2011–12 income year, instead of using 110%, the amount of provisional tax payable is calculated using—
   - (i) 95%, if the person is a new personal tax rate person; or
   - (ii) 105%, if the person is a new company tax rate person:
-- (c) for the 2012–13 income year, instead of using 110%, the amount of provisional tax payable is calculated using––
+- (c) for the 2012–13 income year, instead of using 110%, the amount of provisional tax payable is calculated using—
   - (i) 100%, if the person is a new personal tax rate person; or
   - (ii) 105%, if the person is a new company tax rate person.
 
@@ -87215,26 +87234,26 @@ amount , income year , new company tax rate person , new personal tax rate perso
 
 **When this section applies**
 
-(1) This section applies to the calculation of a person's provisional tax liability, when [section RC 8](#DLM1519816) (GST ratio method) applies and requires an amount of residual income tax or an assessment of income tax for the calculation of the GST ratio,––
+(1) This section applies to the calculation of a person's provisional tax liability, when [section RC 8](#DLM1519816) (GST ratio method) applies and requires an amount of residual income tax or an assessment of income tax for the calculation of the GST ratio,—
 
 - (a) for instalments payable on or after 1 October 2010 for the 2010–11 income year and for instalments for the 2011–12, 2012–13, and 2013–14 income years, if the person is a new personal tax rate person:
 - (b) for instalments payable for the 2011–12, 2012–13, and 2013–14 income years, if the person is a new company tax rate person.
 
-(2) The GST ratio method under [section RC 8](#DLM1519816) is modified so that––
+(2) The GST ratio method under [section RC 8](#DLM1519816) is modified so that—
 
-- (a) for instalments payable on or after 1 October 2010 for the 2010–11 income year, and for the 2011–12 income year, if the person is a new personal tax rate person,––
+- (a) for instalments payable on or after 1 October 2010 for the 2010–11 income year, and for the 2011–12 income year, if the person is a new personal tax rate person,—
   - (i) the amount of residual income tax or the amount of an assessment of income tax for the preceding year, as applicable, is reduced by multiplying the amount by 0.90:
   - (ii) the amount of residual income tax or the amount of an assessment of income tax for the tax year before the preceding year or the transitional year, as applicable, is reduced by multiplying the amount by 0.85:
   - (iii) the amount of residual income tax or the amount of an assessment of income tax for the year that is 2 years before the preceding year or the transitional year, as applicable, is reduced by multiplying the amount by 0.80:
-- (b) for instalments payable for the 2012–13 income year, if the person is a new personal tax rate person,––
+- (b) for instalments payable for the 2012–13 income year, if the person is a new personal tax rate person,—
   - (i) the amount of residual income tax or the amount of an assessment of income tax for the tax year before the preceding year or the transitional year, as applicable, is reduced by multiplying the amount by 0.90:
   - (ii) the amount of residual income tax or the amount of an assessment of income tax for the year that is 2 years before the preceding year or the transitional year, as applicable, is reduced by multiplying the amount by 0.85:
 - (c) for instalments payable for the 2013–14 income year, if the person is a new personal tax rate person, the amount of residual income tax or the amount of an assessment of income tax for the year that is 2 years before the preceding year or the transitional year, as applicable, is reduced by multiplying the amount by 0.90:
-- (d) for instalments payable for the 2011–12 income year, if the person is a new company tax rate person,––
+- (d) for instalments payable for the 2011–12 income year, if the person is a new company tax rate person,—
   - (i) the amount of residual income tax or the amount of an assessment of income tax for the preceding year, as applicable, is reduced by multiplying the amount by 0.95:
   - (ii) the amount of residual income tax or the amount of an assessment of income tax for the tax year before the preceding year or the transitional year, as applicable, is reduced by multiplying the amount by 0.95:
   - (iii) the amount of residual income tax or the amount of an assessment of income tax for the year that is 2 years before the preceding year or the transitional year, as applicable, is reduced by multiplying the amount by 0.95:
-- (e) for instalments payable for the 2012–13 income year, if the person is a new company tax rate person,––
+- (e) for instalments payable for the 2012–13 income year, if the person is a new company tax rate person,—
   - (i) the amount of residual income tax or the amount of an assessment of income tax for the tax year before the preceding year or the transitional year, as applicable, is reduced by multiplying the amount by 0.95:
   - (ii) the amount of residual income tax or the amount of an assessment of income tax for the year that is 2 years before the preceding year or the transitional year, as applicable, is reduced by multiplying the amount by 0.95:
 - (f) for instalments payable for the 2013–14 income year, if the person is a new company tax rate person, the amount of residual income tax or the amount of an assessment of income tax for the year that is 2 years before the preceding year or the transitional year, as applicable, is reduced by multiplying the amount by 0.95.
@@ -87253,29 +87272,29 @@ amount , assessment , GST ratio , income tax , income year , new company tax rat
 
 **When this section applies**
 
-(1) This section applies to the calculation of a person's provisional tax liability, when [section RC 10](#DLM1519824) (Calculating amount of instalment under standard and estimation methods) applies,––
+(1) This section applies to the calculation of a person's provisional tax liability, when [section RC 10](#DLM1519824) (Calculating amount of instalment under standard and estimation methods) applies,—
 
 - (a) for instalments payable on or after 1 October 2010 for the 2010–11 income year and for instalments for the 2011–12 and 2012–13 income years, if the person is a new personal tax rate person:
 - (b) for instalments payable for the 2011–12 and 2012–13 income years, if the person is a new company tax rate person.
 
 **Calculation modified: for 5% uplift**
 
-(2) In the calculation of the amount of an instalment, in [section RC 10(3)(a)](#DLM1519824), subparagraph (i) is modified so that––
+(2) In the calculation of the amount of an instalment, in [section RC 10(3)(a)](#DLM1519824), subparagraph (i) is modified so that—
 
 - (a) for instalments payable on or after 1 October 2010 for the 2010–11 income year, instead of using a 5% uplift, a 5% reduction is used, if the person is a new personal tax rate person:
-- (b) for the 2011–12 income year, instead of using a 5% uplift, the amount of provisional tax payable is calculated using––
+- (b) for the 2011–12 income year, instead of using a 5% uplift, the amount of provisional tax payable is calculated using—
   - (i) a 5% reduction, if the person is a new personal tax rate person; or
   - (ii) no uplift, if the person is a new company tax rate person.
 
 **Calculation modified: for 10% uplift**
 
-(3) In the calculation of the amount of an instalment, in [section RC 10(3)(a)](#DLM1519824), subparagraph (ii) is modified so that––
+(3) In the calculation of the amount of an instalment, in [section RC 10(3)(a)](#DLM1519824), subparagraph (ii) is modified so that—
 
 - (a) for instalments payable on or after 1 October 2010 for the 2010–11 income year, instead of using a 10% uplift, a 5% reduction is used, if the person is a new personal tax rate person:
-- (b) for the 2011–12 income year, instead of using a 10% uplift, the amount of provisional tax payable is calculated using––
+- (b) for the 2011–12 income year, instead of using a 10% uplift, the amount of provisional tax payable is calculated using—
   - (i) a 5% reduction, if the person is a new personal tax rate person; or
   - (ii) a 5% uplift, if the person is a new company tax rate person:
-- (c) for the 2012–13 income year, instead of using a 10% uplift, the amount of provisional tax payable is calculated using––
+- (c) for the 2012–13 income year, instead of using a 10% uplift, the amount of provisional tax payable is calculated using—
   - (i) no uplift, if the person is a new personal tax rate person; or
   - (ii) a 5% uplift, if the person is a new company tax rate person.
 
@@ -87336,7 +87355,7 @@ amount , income year , new company tax rate person , new personal tax rate perso
   - (ii) in subsection (3)(b)(ii), a reference to a 5% uplift had been replaced by a reference to no uplift:
   - (iii) in subsection (3)(c)(ii), a reference to a 5% uplift had been replaced by a reference to no uplift.
 
-Maori authority , new company rate person, provisional tax liability
+Maori authority , new company rate person , provisional tax liability
 
 <details><summary>Amendment history</summary>
 
@@ -87448,7 +87467,7 @@ amount , Commissioner , income tax , pay
 
 #### RZ 11 Refunds for life insurers
 
-The Commissioner must refund an amount of tax that a life insurer has paid to the extent to which––
+The Commissioner must refund an amount of tax that a life insurer has paid to the extent to which—
 
 - (a) the tax paid gave rise to imputation credits; and
 - (b) for a tax year corresponding to an income year before the income year that includes 1 July 2010, the life insurer would be entitled to a refund under [section RM 2(1)](#DLM1520416) (Refunds for overpaid tax) or any provision corresponding to it in an earlier Act, treating section RM 2(1)(a) and any corresponding provision as modified so as to exclude the amount of the life insurer's policyholder base income tax liability from the tax required to be paid by them; and
@@ -87489,7 +87508,7 @@ In this Act, unless the context requires otherwise,—
 - (a) means a person other than a person who is resident in New Zealand during any part of the tax year:
 - (b) is defined in [section HD 18](#DLM1517429) (Agency in relation to absentees generally) for the purposes of [subpart HD](#DLM1517377) (Agents)
 
-**absolute** value means the value irrespective of whether the value’s sign is positive or negative
+**absolute value** means the value irrespective of whether the value’s sign is positive or negative
 
 **ACC** means the Accident Compensation Corporation continued by [section 259](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103134) of the Accident Compensation Act 2001
 
@@ -87614,22 +87633,22 @@ In this Act, unless the context requires otherwise,—
 
 **airport operator’s activities** is defined in [section HR 7](#DLM1517669) (Meaning of airport operator’s activities) for the purposes of [sections HR 5 and HR 6](#DLM1517664) (which relate to airport operators)
 
-**amalgamated company** means––
+**amalgamated company** means—
 
 - (a) the 1 company that results from and continues after an amalgamation and that may be 1 of the amalgamating companies or a new company:
 - (b) for an amalgamation of building societies, a building society described as **society B** in the definition of **amalgamation**, paragraph (b)
 
-**amalgamating company** means––
+**amalgamating company** means—
 
 - (a) a company that amalgamates with 1 or more other companies under an amalgamation:
 - (b) for an amalgamation of building societies, a building society described as **society A** or as **society B** in the definition of **amalgamation**, paragraph (b)
 
-**amalgamation** means––
+**amalgamation** means—
 
 - (a) an amalgamation to which both of the following apply:
   - (i) it occurs under [Part 13](../1993/105-companies-act-1993.md#DLM321142) or [15](../1993/105-companies-act-1993.md#DLM321178) of the Companies Act 1993, or it occurs or occurred under a foreign law that has the same or similar effect to Part 13 or 15 of the Companies Act 1993; and
   - (ii) it causes 2 or more companies to amalgamate and continue as 1 company:
-- (b) a transfer by a building society (**society A**) of all of its engagements to another building society (**society B**) under [section 33](../1965/22-building-societies-act-1965.md#DLM371647) of the Building Societies Act 1965 if––
+- (b) a transfer by a building society (**society A**) of all of its engagements to another building society (**society B**) under [section 33](../1965/22-building-societies-act-1965.md#DLM371647) of the Building Societies Act 1965 if—
   - (i) a notice of the transfer (the **notice**) is registered under [section 34(3)](../1965/22-building-societies-act-1965.md#DLM371649) of the Building Societies Act 1965; and
   - (ii) society A's funds, property, and assets are transferred or assigned to society B, except to the extent required to settle its affairs before being removed from the register of building societies; and
   - (iii) society A does not carry on business after the notice is registered, except to the extent required to settle its affairs before being removed from the register of building societies; and
@@ -87771,6 +87790,8 @@ In this Act, unless the context requires otherwise,—
 
 **Australian approved deposit fund** means an approved deposit fund as defined in section 10 of the Superannuation Industry (Supervision) Act 1993 (Aust)
 
+**Australian complying superannuation scheme** means an entity that is a complying superannuation fund for the purposes of Part 5, Division 2 of the Superannuation Industry (Supervision) Act 1993 (Aust) and that is regulated by the Australian Prudential Regulation Authority
+
 **Australian exempt public sector superannuation scheme** means an exempt public sector superannuation scheme as defined in section 10 of the Superannuation Industry (Supervision) Act 1993 (Aust)
 
 **Australian financial year** is defined in [section CV 8(3)](#DLM1513101) (Regulations: Australian wine producer rebate) for the purposes of that section
@@ -87835,7 +87856,7 @@ In this Act, unless the context requires otherwise,—
 - (c) has not chosen to cancel PIE status under [section HM 29](#DLM2888768) (Choosing to cancel status); and
 - (d) does not attribute amounts to investors
 
-**best estimate assumptions** means assumptions about the future that––
+**best estimate assumptions** means assumptions about the future that—
 
 - (a) are actuarially determined; and
 - (b) are made using professional judgement, training and experience; and
@@ -87926,7 +87947,7 @@ In this Act, unless the context requires otherwise,—
 
 **capital contribution**—
 
-- (a) in [sections CG 8](#DLM3019315), [DB 64](#DLM3019326), and [EE 48](#DLM1514660) (which relate to capital contributions), means an amount that––
+- (a) in [sections CG 8](#DLM3019315), [DB 64](#DLM3019326), and [EE 48](#DLM1514660) (which relate to capital contributions), means an amount that—
   - (i) is paid by a person (the **payer**) to a person (the **recipient**) under an agreement between them; and
   - (ii) is paid by the payer other than in their capacity of settlor, partner, or shareholder of the recipient; and
   - (iii) is not income of the recipient, ignoring [section CG 8](#DLM3019315); and
@@ -88071,10 +88092,10 @@ In this Act, unless the context requires otherwise,—
 
 **commercial building** means a building that is not, in part or in whole, a dwelling, unless use as a dwelling is a secondary and minor use
 
-**commercial fit-out** means an item to the extent to which it is––
+**commercial fit-out** means an item to the extent to which it is—
 
 - (a) plant attached to a commercial building, but not used inside a dwelling within the commercial building:
-- (b) attached to, and non-structural in relation to, a building, if the item is not used for weatherproofing the building and––
+- (b) attached to, and non-structural in relation to, a building, if the item is not used for weatherproofing the building and—
   - (i) is not used in relation to, and is not part of, a dwelling within the building; or
   - (ii) is used in relation to, but is not part of, a dwelling within the building, and the building is a commercial building
 
@@ -88363,7 +88384,7 @@ In this Act, unless the context requires otherwise,—
   - (ii) the days in the month in which securities are first allotted by the scheme or fund for the person:
   - (iii) for the period beginning on 1 July 2007 and ending on the day on which securities are first allotted by the scheme for the person, and for a person who contributes to the scheme before 1 November 2007, the days in the month on which the scheme receives a valid application for membership from the person and the days remaining in the period
 
-**creditor workout**, in relation to a financial arrangement, means––
+**creditor workout**, in relation to a financial arrangement, means—
 
 - (a) a compromise, as that term is defined in [section 227](../1993/105-companies-act-1993.md#DLM321161) of the Companies Act 1993, in writing that, for the parties to the financial arrangement, is binding under [Part 14](../1993/105-companies-act-1993.md#DLM321160), [15](../1993/105-companies-act-1993.md#DLM321178), or [15A](../1993/105-companies-act-1993.md#DLM321191) of that Act, or is otherwise legally binding, to the extent to which the compromise does not cancel all of a debt:
 - (b) a suspension in part of the repayment of any deposit, the payment of any debt, or the discharge of any obligation, under [section 44](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144954) of the Corporations (Investigation and Management) Act 1989
@@ -88603,7 +88624,7 @@ In this Act, unless the context requires otherwise,—
 
 **double tax agreement** is defined in [section BH 1](#DLM1512385) (Double tax agreements)
 
-**dwelling**––
+**dwelling**—
 
 - (a) means any place used predominantly as a place of residence or abode, including any appurtenances belonging to or enjoyed with the place; but
 - (b) does not include any of the following:
@@ -88749,7 +88770,7 @@ In this Act, unless the context requires otherwise,—
 
 **engaged in full-time work**
 
-**entering owner**––
+**entering owner**—
 
 - (a) means a person who acquires an owner's interests for a look-through company:
 - (b) includes a person who already has owner's interests for a look-through company when they acquire another owner's interests
@@ -89077,14 +89098,14 @@ In this Act, unless the context requires otherwise,—
 
 **financial institution** means a registered bank or an entity subject to the [Deposit Takers (Credit Ratings) Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/420-deposit-takers-credit-ratings-regulations-2009.md) that must use IFRSs to prepare financial statements and to which [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 applies
 
-**financial institution special purpose vehicle** means a company or a trustee of a trust that, ignoring [section HR 9](#DLM2575743),––
+**financial institution special purpose vehicle** means a company or a trustee of a trust that, ignoring [section HR 9](#DLM2575743),—
 
 - (a) derives no exempt income; and
 - (b) has all of its financial arrangements that are its assets treated as a financial institution's financial arrangements for financial reporting purposes, but ignoring any current account balance that is incidental to the company's or trustees' sole purpose described in paragraph (e); and
 - (c) receives only funds that—
   - (i) relate to financial arrangements described in paragraph (b):
   - (ii) are incidental to the company's or trustees's sole purpose described in paragraph (e); and
-- (d) either––
+- (d) either—
   - (i) operates to guarantee liabilities of the financial institution or of a company, incorporated in and resident in New Zealand, that is a member of a wholly-owned group of companies which includes the financial institution; or
   - (ii) operates in relation to the company's or trustees' issue of residential mortgage backed securities; and
 - (e) has interests in financial arrangements only for the sole purpose of carrying out the company's or trustees' operations described in paragraph (d)(i) or (ii); and
@@ -89645,7 +89666,7 @@ In this Act, unless the context requires otherwise,—
 
 **increase in savings** is defined in [section LZ 12](#DLM1518401) (Meaning of increase in savings) for the purposes of [sections LZ 9 to LZ 11](#DLM1518393) (which relate to credits for savings in special accounts)
 
-**independent living** means occupancy of a place under an arrangement that––
+**independent living** means occupancy of a place under an arrangement that—
 
 - (a) does not have a level of compulsory care:
 - (b) has a level of compulsory care that is merely incidental to the occupancy
@@ -89947,9 +89968,9 @@ In this Act, unless the context requires otherwise,—
 
 **life risk** means an actuarially determined risk contingent on human life
 
-**life risk component**––
+**life risk component**—
 
-- (a) means––
+- (a) means—
   - (i) for a premium paid under a life insurance policy, the amount of the premium that gives rise to income derived by the life insurer for providing services, including the bearing of life risk:
   - (ii) for a claim payable under a life insurance policy, the amount of the claim that gives rise to deductions for the life insurer for providing services, including the bearing of life risk:
 - (b) does not include an amount that is a savings component
@@ -90061,7 +90082,7 @@ In this Act, unless the context requires otherwise,—
 
 **long-term bailment** is defined in [section EC 27](#DLM1514414) (Some definitions) for the purposes of [subpart EC](#DLM1514340) (Valuation of livestock)
 
-**look-through company** means an entity––
+**look-through company** means an entity—
 
 - (a) that is described in paragraph (a) of the definition of **company**; and
 - (b) that, treating the entity as a company for the purposes of this definition, is resident in New Zealand under [section YD 2](#DLM1522977) (Residence of companies); and
@@ -90073,13 +90094,13 @@ In this Act, unless the context requires otherwise,—
 
 **look-through company deduction** is defined in [section HB 11(12)](#DLM3678210) (Limitation on deductions by persons with interests in look-through companies)
 
-**look-through counted owner** means, for an entity, a person who––
+**look-through counted owner** means, for an entity, a person who—
 
-- (a) is a natural person that––
+- (a) is a natural person that—
   - (i) is not a trustee; and
   - (ii) has a look-through interest for the entity:
 - (b) is a natural person who has derived, as beneficiary income of a trust, income that arose from a direct or indirect beneficial interest in a look-through interest for the entity for the current income year or 1 of the last 3 income years:
-- (c) is a trustee of a trust that––
+- (c) is a trustee of a trust that—
   - (i) has a look-through interest for the entity or that has a direct or indirect beneficial interest in a look-through interest for the entity, treating co-trustees as 1 person; and
   - (ii) has not distributed, as beneficiary income, all income that arose from a direct or indirect beneficial interest in a look-through interest for the entity for the current income year and all of the last 3 income years:
 - (d) is a natural person that has a voting interest or a market value interest in relation to a company that has derived, as beneficiary income from a trust, income that arose from a direct or indirect beneficial interest in a look-through interest for the entity for the current income year or 1 of the last 3 income years
@@ -90252,6 +90273,7 @@ In this Act, unless the context requires otherwise,—
   - (ii) a contribution withdrawn under a mortgage diversion facility provided for in regulations made under [section 229](../2006/40-kiwisaver-act-2006.md#DLM379480) of the KiwiSaver Act 2006:
   - (iib) Crown contribution (as that term is defined in the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371)) for the person:
   - (iii) an amount accounted for under paragraph (b):
+  - (iv) a superannuation contribution that was transferred from an Australian complying superannuation scheme and contributed to a KiwiSaver scheme:
 - (b) an amount received and held for the person by the Commissioner that is an amount to which [section 73](../2006/40-kiwisaver-act-2006.md#DLM379051), [74](../2006/40-kiwisaver-act-2006.md#DLM379052), or [75](../2006/40-kiwisaver-act-2006.md#DLM379053) of the KiwiSaver Act 2006 applies, other than—
   - (i) an employer's superannuation cash contribution made for the person:
   - (ii) an amount received and held by the Commissioner but not paid to the provider of the person's KiwiSaver scheme in the relevant member credit year unless the amount has not been paid because of the person's death or because of a refund under [section 113](../2006/40-kiwisaver-act-2006.md#DLM379118) of the KiwiSaver Act 2006
@@ -90413,7 +90435,7 @@ In this Act, unless the context requires otherwise,—
 
 **new business** is defined in [section EY 29](#DLM1515880) (Shareholder base other profit: profit participation policies that are new business) for the purposes of that section
 
-**new company tax rate person**,––
+**new company tax rate person**,—
 
 - (a) means a person who uses a 28% basic tax rate for the 2011–12 income year or later income years:
 - (b) includes, for the purposes of [subpart OZ](#DLM1519709) (Terminating provisions), a multi-rate PIE:
@@ -90714,7 +90736,7 @@ In this Act, unless the context requires otherwise,—
 - (a) in [section FA 10](#DLM1516286) (Treatment when lease ends: lessor acquiring asset), includes principal, interest, and penalties that are owing by the lessee to the lessor on the date that the lease is terminated
 - (b) is defined in [section FZ 2(9)](#DLM1516841) (Effect of specified lease on lessor and lessee) for the purposes of [sections FZ 2](#DLM1516841) and [FZ 3](#DLM1516848) (which relate to specified leases)
 
-**outstanding claims reserve** means––
+**outstanding claims reserve** means—
 
 - (a) for an insurer who uses IFRS 4, the amount of the insurer's outstanding claims liability for general insurance contracts, excluding contracts having premiums to which [section CR 3](#DLM1512898) (Income of non-resident general insurer) applies, as that liability is measured under Appendix D, paragraphs 5.1 to 5.2.12 of IFRS 4 for the insurer's financial statements less the amount of reinsurance and non-reinsurance recoveries receivable, as measured for the financial statements:
 - (b) for a life insurer, the amount that would be the life insurer's outstanding claims reserve under [section EY 24(3) and (4)](#DLM1515852) (Outstanding claims reserving amount: non-participation policies not annuities) for general insurance contracts, excluding contracts having premiums to which [section CR 3](#DLM1512898) applies, if section EY 24(3) and (4) were modified so as to apply to general insurance contracts and reinsurance contracts, instead of to life insurance policies and reinsurance contracts
@@ -91127,12 +91149,12 @@ In this Act, unless the context requires otherwise,—
 
 **prescribed rate of interest** means the rate of interest declared by regulations made under [section RA 21(3)](#DLM1519779) (Regulations) to be the rate applying to employment-related loans
 
-**present value (gross)** means––
+**present value (gross)** means—
 
 - (a) a present value calculated using the risk-free rate of return as the discount rate, gross of tax; but
 - (b) face value, if the whole discount period is less than a year
 
-**present value (net)** means––
+**present value (net)** means—
 
 - (a) a present value calculated using the risk-free rate of return as the discount rate, net of tax; but
 - (b) face value, if the whole discount period is less than a year
@@ -91191,16 +91213,16 @@ In this Act, unless the context requires otherwise,—
   - (ii) gives the notified shareholders an option to have some or all of the shares issued to them repurchased by the company:
 - (b) does not include an issue of shares under a share purchase agreement or a share purchase scheme
 
-**profit participation policy**––
+**profit participation policy**—
 
-- (a) means a class of life insurance policy having––
+- (a) means a class of life insurance policy having—
   - (i) a segregated or identifiable asset base; and
   - (ii) policyholders who are entitled to a share of profits that is distributed to, or vested in, the policyholders from the asset base, and the policies provide for the entitlement; and
   - (iii) a fixed formula, expressed in terms of a proportion of a policyholder's share of profits from the asset base, that calculates a transfer to the benefit of the life insurer's shareholders from the profits of the asset base, and that fixed formula is consistently applied:
 - (b) includes a class of life insurance policy that substantially meets the requirements of paragraph (a) and that has a guarantee by the life insurer that capital invested will be returned or that a minimum return on capital will be paid, if—
   - (i) the life insurer has irrevocably chosen that the class be treated as a profit participation policy; and
   - (ii) the Commissioner receives a notice of the election before the start of the first income year to which it relates:
-- (c) does not include a life insurance policy that covers life risk and is––
+- (c) does not include a life insurance policy that covers life risk and is—
   - (i) life reinsurance:
   - (ii) a multiple life policy, as defined in [section EY 30(14)](#DLM1515885) (Transitional adjustments: life risk):
   - (iii) a workplace group policy, as defined in [section EY 30(15)](#DLM1515885)
@@ -91407,7 +91429,7 @@ In this Act, unless the context requires otherwise,—
   - (v) being the trustee of a trust under which a relative has benefited or is eligible to benefit:
 - (b) is defined in [section HC 36(5)](#DLM1517363) for the purposes of only that section:
 - (bb) in the definition of **look-through company**, means a person connected with another person by any of the means described in paragraph (a)(i) to (iv):
-- (c) for the purposes of the definition of **relative** in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978, means a person connected with another person by––
+- (c) for the purposes of the definition of **relative** in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978, means a person connected with another person by—
   - (i) being within the fourth degree of blood relationship to the other:
   - (ii) being in a marriage, civil union, or de facto relationship with the other:
   - (iii) being in a marriage, civil union, or de facto relationship with a person who is within the fourth degree of blood relationship to the other:
@@ -91604,12 +91626,12 @@ In this Act, unless the context requires otherwise,—
 - (a) is defined in [section RD 5](#DLM1519947) (Salary or wages):
 - (b) is further defined in [schedule 28](#DLM1695106), clause 7 (Requirements for complying fund rules) for the purposes of that schedule
 
-**savings component** means,––
+**savings component** means,—
 
 - (a) for a premium paid under a life insurance policy, the actuarially determined amount of the premium that is like the policyholder making an investment and is accounted for as increasing policyholder liabilities:
 - (b) for a claim payable under a life insurance policy, the actuarially determined amount of the claim that is like the policyholder withdrawing an investment and is accounted for as reducing policyholder liabilities
 
-**savings product policy** means a life insurance policy, other than an annuity, that may or may not have a life risk component and that has or will have a surrender value which––
+**savings product policy** means a life insurance policy, other than an annuity, that may or may not have a life risk component and that has or will have a surrender value which—
 
 - (a) is greater than zero; and
 - (b) does not arise wholly from the payback of a some or all of a policyholder's premiums relating to life risk
@@ -91753,10 +91775,10 @@ In this Act, unless the context requires otherwise,—
 - (b) does not include a holder of a withdrawable share in a building society, except in the definitions of **investment society dividend** and **withdrawable share**:
 - (c) in subparts HA (Qualifying companies (QC) and loss-attributing qualifying companies (LAQC)) and OE (Branch equivalent tax accounts (BETA)) and OJ (Policyholder credit accounts (PCA)), in the FDP rules and the imputation rules, and in the definition of **shareholder dividend statement**, includes a sharemilker (as defined in [section 2](../1937/37-share-milking-agreements-act-1937.md#DLM222504) of the Sharemilking Agreements Act 1937), to the extent to which the sharemilker derives payment for produce transactions directly from a co-operative dairy or milk company
 
-**shareholder agreement**, for a company,––
+**shareholder agreement**, for a company,—
 
 - (a) includes an arrangement to which the shareholders of the company are parties, in their capacity as shareholders; but
-- (b) does not include an arrangement that is––
+- (b) does not include an arrangement that is—
   - (i) the company's constitution:
   - (ii) the terms of a debt security:
   - (iii) the terms of the company's shares
@@ -91972,7 +91994,7 @@ In this Act, unless the context requires otherwise,—
 
 **starting date**
 
-**state enterprise** means a person specified in schedule 36, [part A](#DLM4581506) (Government enterprises)
+**State enterprise** means a person specified in schedule 36, [part A](#DLM4581506) (Government enterprises)
 
 **statutory producer board** means—
 
@@ -92479,10 +92501,10 @@ In this Act, unless the context requires otherwise,—
 - (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign’s birthday, and Waitangi Day; and
 - (b) a day in the period starting on 25 December in a year and ending on 15 January (both dates inclusive) in the following year
 
-**working owner** means a person who, in relation to a look-through company that is not wholly or mainly engaged in investing money or in holding, or dealing in, shares, securities, investments, or estates or interests in land, ignoring [section HB 1](#DLM3676672) (Look-through companies are transparent),––
+**working owner** means a person who, in relation to a look-through company that is not wholly or mainly engaged in investing money or in holding, or dealing in, shares, securities, investments, or estates or interests in land, ignoring [section HB 1](#DLM3676672) (Look-through companies are transparent),—
 
 - (a) is an owner of the look-through company; and
-- (b) personally and actively performs duties that––
+- (b) personally and actively performs duties that—
   - (i) are required to be performed in carrying on the business of the look-through company; and
   - (ii) are performed by the person during the currency of, and as required by, a contract of employment
 
@@ -92535,6 +92557,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **attributed PIE income**: inserted, on 1 April 2010, by [section 557(17)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **attributed PIE loss**: inserted, on 1 April 2010, by [section 557(17)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **attribution period**: inserted, on 1 April 2010, by [section 557(18)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **Australian complying superannuation scheme**: inserted, on 1 July 2013, by [section 117(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **available tax loss** paragraph (c): added (with effect on 1 April 2008), on 29 August 2011, by [section 130(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **available tax loss** paragraph (d): added (with effect on 1 April 2008), on 29 August 2011, by [section 130(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **balance date**: amended, on 29 August 2011, by [section 130(4)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -92850,6 +92873,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **member credit contribution**: inserted, on 1 April 2008, by [section 135(6)](110-taxation-kiwisaver-act-2007.md#DLM1107430) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section YA 1 **member credit contribution** paragraph (a)(i): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(119)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **member credit contribution** paragraph (a)(iib): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(119)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **member credit contribution** paragraph (a)(iv): inserted, on 1 July 2013, by [section 117(17)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **member credit contribution** paragraph (b): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(119)(c)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **minimum family tax credit**: inserted, on 1 April 2008, by [section 550(29)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **mining permit**: amended, on 24 May 2013, by [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570) of the Crown Minerals Amendment Act 2013 (2013 No 14).
@@ -93123,7 +93147,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **stapled**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(202)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **stapled debt security**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(202)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **starting date**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(203)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 **state enterprise**: amended, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+- Section YA 1 **State enterprise**: amended, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section YA 1 **subsidy claim form** paragraph (b): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **subsidy claim form** paragraph (f): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **substituting debenture**: amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(204)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -94575,7 +94599,7 @@ amalgamation , company , continuity provisions , limited attribution company , m
 
 **Definitions**
 
-(5) In this section,––
+(5) In this section,—
 
 - (a) **ownership interest** has the same meaning as in [section YC 18(6)](#DLM1523118), except that for the purposes of this section, excluded preference shares are ignored:
 - (b) **excluded preference share** means a share that is disregarded, under section 703–37 of the Income Tax Assessment Act 1997 (Aust), in determining whether a company can be a subsidiary member of a consolidated group for the purposes of that Act.
@@ -95541,7 +95565,7 @@ To the extent to which a person does not have a basic rate under [clauses 2 to 8
 |  |
 | --- |
 | tax under table 1 |
-| taxable income. |
+| taxable income: |
 
 - (a) **tax under table 1** means the total tax, calculated for each dollar in the person’s taxable income, using table 1:
 - (b) **taxable income** means the number of dollars in the person’s taxable income.
@@ -95784,12 +95808,12 @@ If [clause 4](#DLM1523224) does not apply, the payment rate for a payment of res
 |  | - (c) is not required to use a rate notified by the Commissioner under [section 25A](../1994/166-tax-administration-act-1994.md#DLM2878422) of the Tax Administration Act 1994. |  | 0.330 |
 | 3 | The payer of the interest— |  |  |
 |  | - (a) has been supplied with the tax file number of a person who is paid the interest; and |  |  |
-|  | - (b) has received a payment rate election from the recipient of the interest–– |  |  |
+|  | - (b) has received a payment rate election from the recipient of the interest— |  |  |
 |  |  | - (i) before 1 October 2010, choosing the 0.390 or 0.380 payment rate, and the payer is not required to use a rate notified by the Commissioner under [section 25A](../1994/166-tax-administration-act-1994.md#DLM2878422) of the Tax Administration Act 1994: |  |
 |  |  | - (ii) on or after 1 October 2010, choosing the 0.330 payment rate. | 0.330 |
 | 4 | The payer of the interest— |  |  |
 |  | - (a) has been supplied with the tax file number of a person who is paid the interest; and |  |  |
-|  | - (b) has received a payment rate election from the recipient of the interest–– |  |  |
+|  | - (b) has received a payment rate election from the recipient of the interest— |  |  |
 |  |  | - (i) before 1 October 2010, choosing the 0.330 payment rate, and the payer is not required to use a rate notified by the Commissioner under [section 25A](../1994/166-tax-administration-act-1994.md#DLM2878422) of the Tax Administration Act 1994: |  |
 |  |  | - (ii) on or after 1 October 2010, choosing the 0.300 payment rate. | 0.300 |
 | 5 | The payer of the interest— |  |  |
@@ -95798,18 +95822,18 @@ If [clause 4](#DLM1523224) does not apply, the payment rate for a payment of res
 |  | - (c) is not required to use a rate notified by the Commissioner under [section 25A](../1994/166-tax-administration-act-1994.md#DLM2878422) of the Tax Administration Act 1994. |  | 0.175 |
 | 6 | The payer of the interest— |  |  |
 |  | - (a) has been supplied with the tax file number of a person who is paid the interest; and |  |  |
-|  | - (b) has received a payment rate election from the recipient of the interest–– |  |  |
+|  | - (b) has received a payment rate election from the recipient of the interest— |  |  |
 |  |  | - (i) before 1 October 2010, choosing the 0.195 or 0.210 payment rate, and the payer is not required to use a rate notified by the Commissioner under [section 25A](../1994/166-tax-administration-act-1994.md#DLM2878422) of the Tax Administration Act 1994: |  |
 |  |  | - (ii) on or after 1 October 2010, choosing the 0.175 payment rate. | 0.175 |
 | 7 | The payer of the interest— |  |  |
 |  | - (a) has been supplied with the tax file number of a person, other than a trustee, who is paid the interest; and |  |  |
-|  | - (b) has received a payment rate election from the recipient of the interest–– |  |  |
+|  | - (b) has received a payment rate election from the recipient of the interest— |  |  |
 |  |  | - (i) before 1 October 2010, choosing the 0.125 payment rate, and the payer is not required to use a rate notified by the Commissioner under [section 25A](../1994/166-tax-administration-act-1994.md#DLM2878422) of the Tax Administration Act 1994: |  |
 |  |  | - (ii) on or after 1 October 2010, choosing the 0.105 payment rate; and |  |
 |  | - (c) the recipient has a reasonable expectation at the time of the election that their income for the income year will be $14,000 or less. |  | 0.105 |
 | 8 | The payer of the interest— |  |  |
 |  | - (a) has been supplied with the tax file number of a person who is paid the interest as a trustee of a testamentary trust to which [section HC 37](#DLM1517375) applies; and |  |  |
-|  | - (b) has received a payment rate election from the recipient of the interest–– |  |  |
+|  | - (b) has received a payment rate election from the recipient of the interest— |  |  |
 |  |  | - (i) before 1 October 2010, choosing the 0.125 payment rate, and the payer of the interest is not required to use a rate notified by the Commissioner under [section 25A](../1994/166-tax-administration-act-1994.md#DLM2878422) of the Tax Administration Act 1994: |  |
 |  |  | - (ii) on or after 1 October 2010, choosing the 0.105 payment rate. | 0.105 |
 
@@ -95862,10 +95886,10 @@ The payment rate for a payment of resident passive income that consists of inter
 - Schedule 1 part D table 3 row 1: substituted, on 1 April 2011, by [section 98](../2010/27-taxation-budget-measures-act-2010.md#DLM2981201) of the Taxation (Budget Measures) Act 2010  (2010 No 27).
 - Schedule 1 part D table 3 row 2: substituted, on 1 April 2011, by [section 98](../2010/27-taxation-budget-measures-act-2010.md#DLM2981201) of the Taxation (Budget Measures) Act 2010  (2010 No 27).
 - Schedule 1 part D table 3 row 3: substituted, on 1 October 2010, by [section 33](../2010/27-taxation-budget-measures-act-2010.md#DLM2981067) of the Taxation (Budget Measures) Act 2010  (2010 No 27).
-- Schedule 1 part D table 3 row 3: amended (with effect on 1 October 2010), on 29 August 2011, by [section 136(6)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388875) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Schedule 1 part D table 3 row 3: amended (with effect on 1 April 2011), on 29 August 2011, by [section 136(6)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388875) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Schedule 1 part D table 3 row 3: amended, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 122(3)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226630) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Schedule 1 part D table 3 row 4: substituted, on 1 October 2010, by [section 33](../2010/27-taxation-budget-measures-act-2010.md#DLM2981067) of the Taxation (Budget Measures) Act 2010  (2010 No 27).
-- Schedule 1 part D table 3 row 4: amended (with effect on 1 October 2010), on 29 August 2011, by [section 136(7)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388875) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Schedule 1 part D table 3 row 4: amended (with effect on 1 April 2011), on 29 August 2011, by [section 136(7)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388875) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Schedule 1 part D table 3 row 4: amended, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 122(3)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226630) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 </details>
@@ -96240,7 +96264,7 @@ A payment of a company director’s fee, or an examiner’s fee, or an honorariu
 
 #### 1B
 
-A payment has a 0.33 rate of tax for each dollar of the payment, if it is for work or services performed by––
+A payment has a 0.33 rate of tax for each dollar of the payment, if it is for work or services performed by—
 
 - (a) a local government elected representative:
 - (b) an official of a community organisation, society, or club:
@@ -109786,7 +109810,7 @@ This Act is the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters)
 - (b) the subsections (2) of the sections come into force on 1 April 2010:
 - (c) the subsections (3) of the sections come into force on 1 April 2011.
 
-(5) In [Part 3](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328047),––
+(5) In [Part 3](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328047),—
 
 - (a) [Sections 59](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328115) and [60](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328117) are treated as coming into force on 19 December 2007:
 - (b) [Sections 24](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328057), [25](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328058), [26(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328059), [27](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328060), [28](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328061), [29](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328062), [30](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328063), [32](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328065), [33](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328066), [34](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328075), [35](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328076), [36](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328077), [37](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328078), [38](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328079), [43](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328084), [44](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328085), [45](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328086), [46](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328087), [48(2)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328093) and (3)(a), [49](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328101), [50](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328102), [56](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328109), and [58](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328113)are treated as coming into force on 1 April 2008:
@@ -110037,14 +110061,14 @@ This Act is the [Taxation (Urgent Measures and Annual Rates) Act 2008](../2008/1
 - (b) the subsections (2) of the sections come into force on 1 April 2010:
 - (c) the subsections (3) of the sections come into force on 1 April 2011.
 
-(3) In [Part 2](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764946),––
+(3) In [Part 2](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764946),—
 
 - (a) [sections 24](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764961), [27](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764965), and [28](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764967) are treated as coming into force on 19 December 2007:
 - (b) [section 19(1)(a)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764949) and (b) is treated as coming into force on 1 April 2008:
 - (c) [sections 19(1)(c)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764949), [21](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764957), [25](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764963), and [26](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764964) come into force on 1 April 2009:
 - (d) [sections 19(1)(d)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764949), [20(2) to (7)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764950), and [22](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764958) come into force on 1 October 2009.
 
-(4) In [Part 3](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764968),––
+(4) In [Part 3](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764968),—
 
 - (a) [sections 33(1)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764979) and [40](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764988) are treated as coming into force on 1 April 2008:
 - (b) [section 41](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764990) is treated as coming into force on 29 May 2008:
@@ -110108,7 +110132,7 @@ This Act is the [Taxation (Business Tax Measures) Act 2009](../2009/5-taxation-b
 
 (2) In [Part 1](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826007), the sections, other than [sections 3](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826009) and [24](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826029), come into force on 1 April 2009.
 
-(3) In [Part 2](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826031),––
+(3) In [Part 2](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826031),—
 
 - (a) [section 32](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826038) is treated as coming into force on 19 December 2007:
 - (b) [sections 29(1)](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826034), [30(1)](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826035), and [31(1)](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826036) come into force on 1 April 2009:
@@ -110523,7 +110547,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (1) *Amendments incorporated in the principal Act.*
 
-(2) Subsection (1) applies––
+(2) Subsection (1) applies—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
@@ -110536,10 +110560,10 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies—
 
-- (a) for an insurer who uses IFRS 4,––
+- (a) for an insurer who uses IFRS 4,—
   - (i) for the 2009–10 and later income years, unless subparagraph (ii) applies:
   - (ii) for the first income year for which an insurer adopts IFRSs for the purposes of financial reporting and later income years, if that first income year is before the 2009–10 income year and the person chooses to use IFRS 4 in a return of income for that first year:
-- (b) for a life insurer,––
+- (b) for a life insurer,—
   - (i) on and after 1 July 2010, unless subparagraph (ii) applies:
   - (ii) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
@@ -110642,7 +110666,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (1) *Amendments incorporated in the principal Act.*
 
-(2) Subsection (1) applies––
+(2) Subsection (1) applies—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
@@ -110679,7 +110703,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (1) *Amendments incorporated in the principal Act.*
 
-(2) Subsection (1) applies––
+(2) Subsection (1) applies—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
@@ -110859,7 +110883,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (1) *Amendments incorporated in the principal Act.*
 
-(2) Subsection (1) applies––
+(2) Subsection (1) applies—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
@@ -110996,10 +111020,10 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies—
 
-- (a) for an insurer who uses IFRS 4,––
+- (a) for an insurer who uses IFRS 4,—
   - (i) for the 2009–10 and later income years, unless subparagraph (ii) applies:
   - (ii) for the first income year for which an insurer adopts IFRSs for the purposes of financial reporting and later income years, if that first income year is before the 2009–10 income year and the person chooses to use IFRS 4 in a return of income for that first year:
-- (b) for a life insurer,––
+- (b) for a life insurer,—
   - (i) on and after 1 July 2010, unless subparagraph (ii) applies:
   - (ii) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
@@ -111406,7 +111430,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (1) *Amendments incorporated in the principal Act.*
 
-(2) Subsection (1) applies––
+(2) Subsection (1) applies—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
@@ -111417,7 +111441,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (1) *Amendments incorporated in the principal Act.*
 
-(2) Subsection (1) applies––
+(2) Subsection (1) applies—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
@@ -111428,7 +111452,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (1) *Amendments incorporated in the principal Act.*
 
-(2) Subsection (1) applies––
+(2) Subsection (1) applies—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
@@ -111455,7 +111479,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (3) *Amendments incorporated in the principal Act.*
 
-(4) Subsections (1) and (2) apply––
+(4) Subsections (1) and (2) apply—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
@@ -111466,7 +111490,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (1) *Amendments incorporated in the principal Act.*
 
-(2) Subsection (1) applies––
+(2) Subsection (1) applies—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
@@ -111479,7 +111503,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) *Amendments incorporated in the principal Act.*
 
-(3) Subsections (1) and (2) apply––
+(3) Subsections (1) and (2) apply—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
@@ -111496,7 +111520,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (4) *Amendments incorporated in the principal Act.*
 
-(5) Subsections (1) to (4) apply––
+(5) Subsections (1) to (4) apply—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
@@ -111523,7 +111547,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (1) *Amendments incorporated in the principal Act.*
 
-(2) Subsection (1) applies––
+(2) Subsection (1) applies—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
@@ -112282,7 +112306,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (6) *Amendments incorporated in the principal Act.*
 
-(7) Subsection (1) applies––
+(7) Subsection (1) applies—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
@@ -112301,7 +112325,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (3) *Amendments incorporated in the principal Act.*
 
-(4) Subsections (1) and (3) apply––
+(4) Subsections (1) and (3) apply—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
@@ -112396,7 +112420,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (1) *Amendments incorporated in the principal Act.*
 
-(2) Subsection (1) applies––
+(2) Subsection (1) applies—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
@@ -112407,7 +112431,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (1) *Amendments incorporated in the principal Act.*
 
-(2) Subsection (1) applies––
+(2) Subsection (1) applies—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
@@ -112490,7 +112514,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (5) *Amendments incorporated in the principal Act.*
 
-(6) Subsections (1) to (4) apply––
+(6) Subsections (1) to (4) apply—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
@@ -112501,7 +112525,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (1) *Amendments incorporated in the principal Act.*
 
-(2) Subsection (1) applies––
+(2) Subsection (1) applies—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
@@ -112514,7 +112538,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) *Amendments incorporated in the principal Act.*
 
-(3) Subsection (1) applies––
+(3) Subsection (1) applies—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
@@ -112835,7 +112859,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (1) *Amendments incorporated in the principal Act.*
 
-(2) Subsection (1) applies––
+(2) Subsection (1) applies—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
@@ -112850,7 +112874,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (3) *Amendments incorporated in the principal Act.*
 
-(4) Subsections (1) and (2) apply––
+(4) Subsections (1) and (2) apply—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
@@ -112863,7 +112887,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) *Amendments incorporated in the principal Act.*
 
-(3) Subsection (1) applies––
+(3) Subsection (1) applies—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
@@ -112876,7 +112900,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) *Amendments incorporated in the principal Act.*
 
-(3) Subsection (1) applies––
+(3) Subsection (1) applies—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
@@ -112925,7 +112949,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (1) *Amendments incorporated in the principal Act.*
 
-(2) Subsection (1) applies––
+(2) Subsection (1) applies—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
@@ -112942,7 +112966,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (4) Subsection (2) applies for the 2008–09 and later income years.
 
-(5) Subsection (1) applies––
+(5) Subsection (1) applies—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
@@ -112955,7 +112979,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) *Amendments incorporated in the principal Act.*
 
-(3) Subsection (1) applies––
+(3) Subsection (1) applies—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
@@ -112974,7 +112998,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (1) *Amendments incorporated in the principal Act.*
 
-(2) Subsection (1) applies––
+(2) Subsection (1) applies—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
@@ -112997,7 +113021,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (3) *Amendments incorporated in the principal Act.*
 
-(4) Subsection (1) applies––
+(4) Subsection (1) applies—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
@@ -113034,7 +113058,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (1) *Amendments incorporated in the principal Act.*\\
 
-(2) Subsection (1) applies––
+(2) Subsection (1) applies—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
@@ -113071,7 +113095,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (1) *Amendments incorporated in the principal Act.*
 
-(2) Subsection (1) applies––
+(2) Subsection (1) applies—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
@@ -113118,7 +113142,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (8) Subsection (4) applies for the 2008–09 and later income years.
 
-(9) Subsection (5) applies––
+(9) Subsection (5) applies—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
@@ -113135,7 +113159,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (4) *Amendments incorporated in the principal Act.*
 
-(5) Subsections (1) and (4) apply––
+(5) Subsections (1) and (4) apply—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
@@ -113164,7 +113188,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (1) *Amendments incorporated in the principal Act.*
 
-(2) Subsection (1) applies––
+(2) Subsection (1) applies—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
@@ -113233,7 +113257,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (1) *Amendments incorporated in the principal Act.*
 
-(2) Subsection (1) applies––
+(2) Subsection (1) applies—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
@@ -113244,7 +113268,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (1) *Amendments incorporated in the principal Act.*
 
-(2) Subsection (1) applies––
+(2) Subsection (1) applies—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
@@ -113311,7 +113335,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (1) *Amendments incorporated in the principal Act.*
 
-(2) Subsection (1) applies––
+(2) Subsection (1) applies—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
@@ -113334,7 +113358,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (3) Subsection (1) applies for the 2008–09 and later income years.
 
-(4) Subsection (2) applies––
+(4) Subsection (2) applies—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
@@ -113491,7 +113515,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (1) *Amendments incorporated in the principal Act.*
 
-(2) Subsection (1) applies––
+(2) Subsection (1) applies—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
@@ -113548,7 +113572,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (4) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
-(5) Subsections (2) and (3) apply––
+(5) Subsections (2) and (3) apply—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
@@ -113575,7 +113599,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (3) *Amendments incorporated in the principal Act.*
 
-(4) Subsection (1) applies––
+(4) Subsection (1) applies—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
@@ -113598,7 +113622,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) *Amendments incorporated in the principal Act.*
 
-(3) Subsection (1) applies––
+(3) Subsection (1) applies—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
@@ -113609,7 +113633,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (1) *Amendments incorporated in the principal Act.*
 
-(2) Subsection (1) applies––
+(2) Subsection (1) applies—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
@@ -113620,7 +113644,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (1) *Amendments incorporated in the principal Act.*
 
-(2) Subsection (1) applies––
+(2) Subsection (1) applies—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
@@ -113637,7 +113661,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (4) *Amendments incorporated in the principal Act.*
 
-(5) Subsections (1) and (2) apply––
+(5) Subsections (1) and (2) apply—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
@@ -113658,7 +113682,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (1) *Amendments incorporated in the principal Act.*
 
-(2) Subsection (1) applies––
+(2) Subsection (1) applies—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
@@ -113699,7 +113723,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (1) *Amendments incorporated in the principal Act.*
 
-(2) Subsection (1) applies––
+(2) Subsection (1) applies—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
@@ -113714,7 +113738,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (3) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
-(4) Subsection (2) applies––
+(4) Subsection (2) applies—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
@@ -113733,7 +113757,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (5) *Amendments incorporated in the principal Act.*
 
-(6) Subsections (1) and (5) apply––
+(6) Subsections (1) and (5) apply—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
@@ -113752,7 +113776,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (3) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
-(4) Subsection (2) applies––
+(4) Subsection (2) applies—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
@@ -113805,7 +113829,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (1) *Amendments incorporated in the principal Act.*
 
-(2) Subsection (1) applies––
+(2) Subsection (1) applies—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
@@ -113828,7 +113852,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (3) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
-(4) Subsection (2) applies––
+(4) Subsection (2) applies—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
@@ -113943,7 +113967,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (1) *Amendments incorporated in the principal Act.*
 
-(2) Subsection (1) applies––
+(2) Subsection (1) applies—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
@@ -113954,7 +113978,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (1) *Amendments incorporated in the principal Act.*
 
-(2) Subsection (1) applies––
+(2) Subsection (1) applies—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
@@ -115015,16 +115039,16 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (224) Subsections (7) and (141) apply—
 
-- (a) for an insurer who uses IFRS 4,––
+- (a) for an insurer who uses IFRS 4,—
   - (i) for the 2009–10 and later income years, unless subparagraph (ii) applies:
   - (ii) for the first income year for which an insurer adopts IFRSs for the purposes of financial reporting and later income years, if that first income year is before the 2009–10 income year and the person chooses to use IFRS 4 in a return of income for that first year:
-- (b) for a life insurer,––
+- (b) for a life insurer,—
   - (i) on and after 1 July 2010, unless subparagraph (ii) applies:
   - (ii) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
 (225) Subsections (5), (10), (29), (36), (42), (51), (54), (55), (57), (58), (59), (62), (68), (84), (88), (99), (109), (119), (130), (134), (144), (145), (146), (184), (187), (193), (195), (198), (199), (214), and (217) apply for the 2008–09 and later income years.
 
-(226) Subsections (6), (12), (20), (27), (33), (35), (46), (56), (65), (67), (72), (87), (90), (112), (113), (120), (122), (124), (151), (152), (153), (161), (162), (163), (168), (169), (172), (178), (189), (190), (194), (201), (205), (207), (218), and (219) apply––
+(226) Subsections (6), (12), (20), (27), (33), (35), (46), (56), (65), (67), (72), (87), (90), (112), (113), (120), (122), (124), (151), (152), (153), (161), (162), (163), (168), (169), (172), (178), (189), (190), (194), (201), (205), (207), (218), and (219) apply—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
@@ -115198,8 +115222,6 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 see section 2
 
-<a id="DLM2726918"></a>
-
 #### 1 Title
 
 This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226500).
@@ -115248,8 +115270,6 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 ## Part 1 Amendments to Income Tax Act 2007
 
-<a id="DLM2726920"></a>
-
 #### 11 Research or development
 
 (1) *Amendment(s) incorporated in the Act(s).*
@@ -115258,15 +115278,11 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 (3) Subsections (1) and (2) apply for the 2008–09 and later income years.
 
-<a id="DLM2726923"></a>
-
 #### 14 Cost of acquiring timber or right to take timber: other cases
 
 (1) *Amendment(s) incorporated in the Act(s).*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM2726925"></a>
 
 #### 15 Section DP 11 replaced
 
@@ -115274,15 +115290,11 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2726930"></a>
-
 #### 16 Acquiring film rights
 
 (1) *Amendment(s) incorporated in the Act(s).*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM2726932"></a>
 
 #### 17 Mining exploration expenditure or mining development expenditure on acquisition of asset
 
@@ -115290,23 +115302,17 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2726934"></a>
-
 #### 18 Meaning of income from forestry
 
 (1) *Amendment(s) incorporated in the Act(s).*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2726937"></a>
-
 #### 19 Determination alternatives
 
 (1) *Amendment(s) incorporated in the Act(s).*
 
 (2) Subsection (1) applies for the 2009–10 and later income years.
-
-<a id="DLM2516225"></a>
 
 #### 23 Attributable CFC amount
 
@@ -115318,15 +115324,11 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 (4) Subsections (1) to (3) apply for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2726943"></a>
-
 #### 24 Net attributable CFC income or loss
 
 (1) *Amendment(s) incorporated in the Act(s).*
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2726945"></a>
 
 #### 25 Adjustment of fraction for excessively debt funded CFC
 
@@ -115334,23 +115336,17 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2726947"></a>
-
 #### 26 Attributable CFC amount and net attributable CFC income or loss
 
 (1) *Amendment(s) incorporated in the Act(s).*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2726949"></a>
-
 #### 27 Non-attributing active CFC: default test
 
 (1) *Amendment(s) incorporated in the Act(s).*
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2726951"></a>
 
 #### 28 Non-attributing active CFC: test based on accounting standard
 
@@ -115362,23 +115358,17 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 (4) Subsections (1) to (3) apply for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2726955"></a>
-
 #### 29 Exemption for Australian unit trusts with adequate turnover or distributions
 
 (1) *Amendment(s) incorporated in the Act(s).*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2726957"></a>
-
 #### 31 Accounting profits method
 
 (1) *Amendment(s) incorporated in the Act(s).*
 
 (2) Subsection (1) applies for the 2008–09 and later income years. However, subsection (1) does not apply to a person in relation to a tax position taken by the person in a return of income filed before the date of Royal assent of this Act in relation to the calculation of an income interest in a FIF, relying on section EX 49(6) before the amendment made by this section.
-
-<a id="DLM3121700"></a>
 
 #### 33 Policyholder base income: profit participation policies
 
@@ -115390,23 +115380,19 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 (4) *Amendment(s) incorporated in the Act(s).*
 
-(5) Subsections (1) to (4) apply––
+(5) Subsections (1) to (4) apply—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 in a return of income for the tax year corresponding to the first relevant income year.
-
-<a id="DLM3121706"></a>
 
 #### 34 Policyholder base allowable deductions: profit participation policies
 
 (1) *Amendment(s) incorporated in the Act(s).*
 
-(2) Subsection (1) applies––
+(2) Subsection (1) applies—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 in a return of income for the tax year corresponding to the first relevant income year.
-
-<a id="DLM3121709"></a>
 
 #### 36 Shareholder base income: profit participation policies
 
@@ -115416,23 +115402,19 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 (3) *Amendment(s) incorporated in the Act(s).*
 
-(4) Subsections (1) to (3) apply––
+(4) Subsections (1) to (3) apply—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009in a return of income for the tax year corresponding to the first relevant income year.
-
-<a id="DLM3121714"></a>
 
 #### 37 Shareholder base allowable deductions: profit participation policies
 
 (1) *Amendment(s) incorporated in the Act(s).*
 
-(2) Subsection (1) applies––
+(2) Subsection (1) applies—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 in a return of income for the tax year corresponding to the first relevant income year.
-
-<a id="DLM3121717"></a>
 
 #### 38 Transitional adjustments: life risk
 
@@ -115458,20 +115440,16 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 (11) *Amendment(s) incorporated in the Act(s).*
 
-(12) Subsections (1) to (11) apply––
+(12) Subsections (1) to (11) apply—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 in a return of income for the tax year corresponding to the first relevant income year.
-
-<a id="DLM2726960"></a>
 
 #### 41 Attribution rule for income from personal services
 
 (1) *Amendment(s) incorporated in the Act(s).*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM2726964"></a>
 
 #### 43 Beneficiary income
 
@@ -115483,8 +115461,6 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 (4) Subsections (1) to (3) apply for income years corresponding to the 2009–10 and later tax years.
 
-<a id="DLM2726969"></a>
-
 #### 44 Who is a settlor?
 
 (1) *Amendment(s) incorporated in the Act(s).*
@@ -115495,15 +115471,11 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 - (b) in relation to a payment to an employee share purchase agreement in consideration of a valid salary sacrifice made by the employee; and
 - (c) relying upon paragraph (a)(i) of the definition of **settlor** in the Income Tax Act 2004, that the term **settlor** in the trust rules, and in the definitions of **corpus**, **foreign trust**, and **settlement**, for a trust other than a unit trust, means a person who makes, or has made at any time, a disposition of property to or for the benefit of the trust or on terms of the trust for less than market value.
 
-<a id="DLM2726978"></a>
-
 #### 45 Unlisted company choosing to become portfolio listed company
 
 (1) *Amendment(s) incorporated in the Act(s).*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM2726980"></a>
 
 #### 54 Tax losses
 
@@ -115527,8 +115499,6 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 (10) Subsections (1) to (9) apply for the 2008–09 and later income years.
 
-<a id="DLM2726991"></a>
-
 #### 55 Using tax losses in tax year
 
 (1) *Amendment(s) incorporated in the Act(s).*
@@ -115537,8 +115507,6 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 (3) Subsections (1) and (2) apply for the 2008–09 and later income years.
 
-<a id="DLM2726994"></a>
-
 #### 56 Using loss balances carried forward to tax year
 
 (1) *Amendment(s) incorporated in the Act(s).*
@@ -115546,8 +115514,6 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 (2) *Amendment(s) incorporated in the Act(s).*
 
 (3) Subsections (1) and (2) apply for the 2008–09 and later income years.
-
-<a id="DLM2726999"></a>
 
 #### 57 Restrictions on companies' loss balances carried forward
 
@@ -115559,15 +115525,11 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 (4) Subsections (1) to (3) apply for the 2008–09 and later income years.
 
-<a id="DLM2727105"></a>
-
 #### 58 Restrictions on companies grouping tax losses
 
 (1) *Amendment(s) incorporated in the Act(s).*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM2727107"></a>
 
 #### 59 Restrictions relating to ring-fenced losses
 
@@ -115579,23 +115541,17 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 (4) Subsections (1) to (3) apply for the 2008–09 and later income years.
 
-<a id="DLM2727111"></a>
-
 #### 60 General treatment
 
 (1) *Amendment(s) incorporated in the Act(s).*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2727113"></a>
-
 #### 61 New section IQ 1B inserted
 
 (1) *Amendment(s) incorporated in the Act(s).*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM2727117"></a>
 
 #### 62 Ring-fencing cap on attributed CFC net losses
 
@@ -115607,8 +115563,6 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 (4) Subsections (1) to (3) apply for the 2008–09 and later income years.
 
-<a id="DLM2727121"></a>
-
 #### 63 Ring-fencing cap on FIF net losses
 
 (1) *Amendment(s) incorporated in the Act(s).*
@@ -115616,8 +115570,6 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 (2) *Amendment(s) incorporated in the Act(s).*
 
 (3) Subsections (1) and (2) apply for the 2008–09 and later income years.
-
-<a id="DLM2727124"></a>
 
 #### 64 Group companies using attributed CFC net losses
 
@@ -115631,15 +115583,11 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 (5) Subsections (1) to (4) apply for the 2008–09 and later income years.
 
-<a id="DLM2727129"></a>
-
 #### 65 Pre-consolidation losses: general treatment
 
 (1) *Amendment(s) incorporated in the Act(s).*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM2727131"></a>
 
 #### 66 When group membership lacking in loss period
 
@@ -115649,8 +115597,6 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 (3) Subsections (1) and (2) apply for the 2008–09 and later income years.
 
-<a id="DLM2727134"></a>
-
 #### 67 When group membership lacking in tax year of use
 
 (1) *Amendment(s) incorporated in the Act(s).*
@@ -115658,8 +115604,6 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 (2) *Amendment(s) incorporated in the Act(s).*
 
 (3) Subsections (1) and (2) apply for the 2008–09 and later income years.
-
-<a id="DLM2727137"></a>
 
 #### 68 General treatment of mining companies' tax losses
 
@@ -115670,8 +115614,6 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 (3) *Amendment(s) incorporated in the Act(s).*
 
 (4) Subsections (1) to (3) apply for the 2008–09 and later income years.
-
-<a id="DLM2727142"></a>
 
 #### 69 Treatment of tax losses resulting from certain expenditure
 
@@ -115689,23 +115631,17 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 (7) Subsections (1) to (6) apply for the 2008–09 and later income years.
 
-<a id="DLM2727149"></a>
-
 #### 70 Holding companies' tax losses
 
 (1) *Amendment(s) incorporated in the Act(s).*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2727151"></a>
-
 #### 71 Petroleum miners' tax losses
 
 (1) *Amendment(s) incorporated in the Act(s).*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM2727153"></a>
 
 #### 72 Life insurers' policyholder net losses
 
@@ -115715,23 +115651,17 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 (3) Subsections (1) and (2) apply for the 2008–09 and later income years.
 
-<a id="DLM2727156"></a>
-
 #### 84 Adjustments for calculation of family scheme income
 
 (1) *Amendment(s) incorporated in the Act(s).*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2727158"></a>
-
 #### 85 Calculation of maximum permitted ratios
 
 (1) *Amendment(s) incorporated in the Act(s).*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM2727161"></a>
 
 #### 87 ICA debit for loss of shareholder continuity
 
@@ -115741,8 +115671,6 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 (3) Subsections (1) and (2) apply for the 2008–09 and later income years.
 
-<a id="DLM2727164"></a>
-
 #### 89 FDPA debit for loss of shareholder continuity
 
 (1) *Amendment(s) incorporated in the Act(s).*
@@ -115750,8 +115678,6 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 (2) *Amendment(s) incorporated in the Act(s).*
 
 (3) Subsections (1) and (2) apply for the 2008–09 and later income years.
-
-<a id="DLM2727167"></a>
 
 #### 91 BETA credit for loss of shareholder continuity
 
@@ -115761,8 +115687,6 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 (3) Subsections (1) and (2) apply for the 2008–09 and later income years.
 
-<a id="DLM2727169"></a>
-
 #### 93 MACA debit for loss of shareholder continuity
 
 (1) *Amendment(s) incorporated in the Act(s).*
@@ -115770,8 +115694,6 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 (2) *Amendment(s) incorporated in the Act(s).*
 
 (3) Subsections (1) and (2) apply for the 2008–09 and later income years.
-
-<a id="DLM2727172"></a>
 
 #### 95 Consolidated ICA debit for loss of shareholder continuity
 
@@ -115781,8 +115703,6 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 (3) Subsections (1) and (2) apply for the 2008–09 and later income years.
 
-<a id="DLM2727175"></a>
-
 #### 97 Consolidated FDPA debit for loss of shareholder continuity
 
 (1) *Amendment(s) incorporated in the Act(s).*
@@ -115790,8 +115710,6 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 (2) *Amendment(s) incorporated in the Act(s).*
 
 (3) Subsections (1) and (2) apply for the 2008–09 and later income years.
-
-<a id="DLM2727178"></a>
 
 #### 99 Consolidated BETA credit for loss of shareholder continuity
 
@@ -115801,15 +115719,11 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 (3) Subsections (1) and (2) apply for the 2008–09 and later income years.
 
-<a id="DLM2727181"></a>
-
 #### 101 Amounts treated as income tax
 
 (1) *Amendment(s) incorporated in the Act(s).*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM2727183"></a>
 
 #### 104 Payment of extra pay with other PAYE income payments
 
@@ -115821,15 +115735,11 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 (4) Subsection (2) applies for the 2010–11 and later income years.
 
-<a id="DLM2727191"></a>
-
 #### 105 RWT rules and their application
 
 (1) *Amendment(s) incorporated in the Act(s).*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM2727193"></a>
 
 #### 106 Resident passive income
 
@@ -115837,15 +115747,11 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2727195"></a>
-
 #### 107 New section RE 10B inserted
 
 (1) *Amendment(s) incorporated in the Act(s).*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM2727199"></a>
 
 #### 110 When payment treated as non-resident passive income
 
@@ -115853,15 +115759,11 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2727201"></a>
-
 #### 111 NRWT rules and their application
 
 (1) *Amendment(s) incorporated in the Act(s).*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM2727203"></a>
 
 #### 112 Obligation to withhold amounts of tax for non-resident passive income
 
@@ -115871,23 +115773,17 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 (3) Subsections (1) and (2) apply for the 2008–09 and later income years.
 
-<a id="DLM2727206"></a>
-
 #### 113 When amounts of tax not withheld or partly withheld
 
 (1) *Amendment(s) incorporated in the Act(s).*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2727208"></a>
-
 #### 117 Overpaid RWT or NRWT
 
 (1) *Amendment(s) incorporated in the Act(s).*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM2727210"></a>
 
 #### 118 Definitions
 
@@ -115967,22 +115863,18 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 (38) Subsections (5), (18), (22), (25), and (36) apply for the 2010–11 and later income years.
 
-(39) Subsections (6), (19), (28), and (34) apply––
+(39) Subsections (6), (19), (28), and (34) apply—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 in a return of income for the tax year corresponding to the first relevant income year.
 
 (40) Subsection (30) applies for the 2013–14 and later income years.
 
-<a id="DLM2727401"></a>
-
 #### 121 Transparency of nominees
 
 (1) *Amendment(s) incorporated in the Act(s).*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM2727403"></a>
 
 #### 122 Schedule 1—Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits
 
@@ -116004,8 +115896,6 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 (9) Subsection (3) applies for the 2011–12 and later income years.
 
-<a id="DLM2727412"></a>
-
 #### 123 Schedule 2—Basic tax rates for PAYE income payments
 
 (1) *Amendment(s) incorporated in the Act(s).*
@@ -116017,8 +115907,6 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 (4) Subsection (1) applies for the 2008–09 and later income years.
 
 (5) Subsections (2) and (3) apply for the 2010–11 and later income years.
-
-<a id="DLM2727421"></a>
 
 #### 125 Schedule 51—Identified changes in legislation
 
@@ -116034,13 +115922,9 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 see section 2
 
-<a id="DLM3254118"></a>
-
 #### 1 Title
 
 This Act is the [Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546300).
-
-<a id="DLM3254120"></a>
 
 #### 2 Commencement
 
@@ -116096,8 +115980,6 @@ This Act is the [Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiS
 
 ## Part 2 Amendments to Income Tax Act 2007
 
-<a id="DLM3254124"></a>
-
 #### 17 Benefits provided to employees who are shareholders or investors
 
 (1) *Amendment(s) incorporated in the Act(s).*
@@ -116109,8 +115991,6 @@ This Act is the [Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiS
   - (i) in the period from 1 April 2008 to the date of the Royal assent of this Act; and
   - (ii) in a return of income, an FBT return, or a GST return filed before the date of the Royal assent of this Act; and
   - (iii) relying upon section CX 17(4) as it was before the amendment made by subsection (1).
-
-<a id="DLM3254127"></a>
 
 #### 27 Apportionment on disposal of business assets that include trading stock
 
@@ -116124,8 +116004,6 @@ This Act is the [Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiS
   - (ii) relating to an apportionment of an amount on a disposal of trading stock and other assets; and
   - (iii) relying on section EB 24(1) as it was before the amendment made by subsection (1).
 
-<a id="DLM3254130"></a>
-
 #### 42 Meaning of controlled foreign company
 
 (1) *Amendment(s) incorporated in the Act(s).*
@@ -116137,8 +116015,6 @@ This Act is the [Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiS
   - (i) before 19 November 2009; and
   - (ii) relying on the provision amended by this section as it was immediately before the amendment made by this section.
 
-<a id="DLM3254132"></a>
-
 #### 45 Part-year tax calculations
 
 (1) *Amendment(s) incorporated in the Act(s).*
@@ -116147,56 +116023,46 @@ This Act is the [Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiS
 
 (3) *Amendment(s) incorporated in the Act(s).*
 
-(4) Subsections (1) to (3) apply––
+(4) Subsections (1) to (3) apply—
 
 - (a) on and after 1 July 2010, except if paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 in a return of income for the tax year corresponding to the first relevant income year.
-
-<a id="DLM3254137"></a>
 
 #### 46 Outstanding claims reserving amount: non-participation policies not annuities
 
 (1) *Amendment(s) incorporated in the Act(s).*
 
-(2) Subsection (1) applies––
+(2) Subsection (1) applies—
 
 - (a) on and after 1 July 2010, except if paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 in a return of income for the tax year corresponding to the first relevant income year.
-
-<a id="DLM3254138"></a>
 
 #### 47 Premium smoothing reserving amount: non-participation policies not annuities
 
 (1) *Amendment(s) incorporated in the Act(s).*
 
-(2) Subsection (1) applies––
+(2) Subsection (1) applies—
 
 - (a) on and after 1 July 2010, except if paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 in a return of income for the tax year corresponding to the first relevant income year.
-
-<a id="DLM3254139"></a>
 
 #### 48 Unearned premium reserving amount: non-participation policies not annuities
 
 (1) *Amendment(s) incorporated in the Act(s).*
 
-(2) Subsection (1) applies––
+(2) Subsection (1) applies—
 
 - (a) on and after 1 July 2010, except if paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 in a return of income for the tax year corresponding to the first relevant income year.
-
-<a id="DLM3254140"></a>
 
 #### 49 Capital guarantee reserving amount: non-participation policies not annuities
 
 (1) *Amendment(s) incorporated in the Act(s).*
 
-(2) Subsection (1) applies––
+(2) Subsection (1) applies—
 
 - (a) on and after 1 July 2010, except if paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 in a return of income for the tax year corresponding to the first relevant income year.
-
-<a id="DLM3254141"></a>
 
 #### 50 Transitional adjustments: life risk
 
@@ -116232,12 +116098,10 @@ This Act is the [Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiS
 
 (16) *Amendment(s) incorporated in the Act(s).*
 
-(17) Subsections (1) to (15) apply––
+(17) Subsections (1) to (15) apply—
 
 - (a) on and after 1 July 2010, except if paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 in a return of income for the tax year corresponding to the first relevant income year.
-
-<a id="DLM3254169"></a>
 
 #### 54 Disposals of trading stock at below market value
 
@@ -116250,8 +116114,6 @@ This Act is the [Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiS
   - (i) in a return of income filed before 28 October 2009; and
   - (ii) relating to a disposal of trading stock; and
   - (iii) relying on section GC 1 as it was before the replacement made by subsection (1).
-
-<a id="DLM3254175"></a>
 
 #### 89 Limitation on deductions
 
@@ -116268,11 +116130,9 @@ This Act is the [Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiS
   - (i) before 19 November 2009; and
   - (ii) relying on the provision amended by this section as it was immediately before the amendment made by this section.
 
-<a id="DLM3254180"></a>
-
 #### 117 Definitions
 
-(1) This section amends [section YA 1](#DLM1520575).
+(1) This section amends section YA 1.
 
 (2) *Amendment(s) incorporated in the Act(s).*
 
@@ -116348,14 +116208,12 @@ This Act is the [Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiS
 
 (34) Subsection (13) applies for the 2010–11 and later income years.
 
-(35) Subsection (26) applies––
+(35) Subsection (26) applies—
 
 - (a) on and after 1 July 2010, except if paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 in a return of income for the tax year corresponding to the first relevant income year.
 
-<a id="DLM3254339"></a>
-
-#### 121 Schedule 4––Rates of tax for schedular payments
+#### 121 Schedule 4—Rates of tax for schedular payments
 
 (1) *Amendment(s) incorporated in the Act(s).*
 
@@ -116363,7 +116221,7 @@ This Act is the [Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiS
 
 (3) *Amendment(s) incorporated in the Act(s).*
 
-(4) Subsection (2) applies to a payment for work and services made in the 2008–09 and later income years, other than a payment––
+(4) Subsection (2) applies to a payment for work and services made in the 2008–09 and later income years, other than a payment—
 
 - (a) for work or services performed before the day that this Act receives the Royal assent; and
 - (b) from which the payer is not obliged to withhold an amount of tax, ignoring subsection (2).
@@ -116374,13 +116232,9 @@ This Act is the [Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiS
 
 see section 2
 
-<a id="DLM3552832"></a>
-
 #### 1 Title
 
 This Act is the [Taxation (GST and Remedial Matters) Act 2010](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123402).
-
-<a id="DLM3552669"></a>
 
 #### 2 Commencement
 
@@ -116430,29 +116284,23 @@ This Act is the [Taxation (GST and Remedial Matters) Act 2010](../2010/130-taxat
 
 ## Part 2 Amendments to Income Tax Act 2007
 
-<a id="DLM3552834"></a>
-
 #### 58 Outstanding claims reserving amount: non-participation policies not annuities
 
 (1) *Amendment(s) incorporated in the Act(s).*
 
-(2) Subsection (1) applies––
+(2) Subsection (1) applies—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 in a return of income for the tax year corresponding to the first relevant income year.
-
-<a id="DLM3552836"></a>
 
 #### 59 Transitional adjustments: life risk
 
 (1)–(3) *Amendment(s) incorporated in the Act(s).*
 
-(4) Subsections (1), (2), and (3) apply––
+(4) Subsections (1), (2), and (3) apply—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 in a return of income for the tax year corresponding to the first relevant income year.
-
-<a id="DLM3554905"></a>
 
 #### 84 New section HL 19B inserted
 
@@ -116464,8 +116312,6 @@ This Act is the [Taxation (GST and Remedial Matters) Act 2010](../2010/130-taxat
 - (b) in relation to the attribution of income to investors in the entity and the determination of net amounts in section HL 19; and
 - (c) relying on the rules related to portfolio investment entities as they were before the amendment made by subsection (1).
 
-<a id="DLM3552840"></a>
-
 #### 95 New section HM 35B inserted
 
 (1) *Amendment(s) incorporated in the Act(s).*
@@ -116476,27 +116322,15 @@ This Act is the [Taxation (GST and Remedial Matters) Act 2010](../2010/130-taxat
 - (b) in relation to the attribution of income to investors in the PIE and the determination of net amounts in section HM 35; and
 - (c) relying on the PIE rules as they were before the amendment made by subsection (1).
 
-<a id="DLM3626800"></a>
-
-#### 115 Treatment of tax credits on permanent emigration other than to Australia
-
-(1) In the heading to section MK 8(1), “**other than to Australia**” is omitted.
-
-(2) In section MK 8(1), “to a place other than Australia” is omitted.
-
 **Taxation (Tax Administration and Remedial Matters) Act 2011**
 
 2011-08-29
 
 see section 2
 
-<a id="DLM4083701"></a>
-
 #### 1 Title
 
 This Act is the [Taxation (Tax Administration and Remedial Matters) Act 2011](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388802).
-
-<a id="DLM4083702"></a>
 
 #### 2 Commencement
 
@@ -116544,18 +116378,14 @@ This Act is the [Taxation (Tax Administration and Remedial Matters) Act 2011](..
 
 (22) Sections 21(2) and (4), 37(2), (4), and (6), and 44(2) and (4) come into force on 30 June 2013.
 
-<a id="DLM4083847"></a>
-
 #### 8 Dividend within New Zealand wholly-owned group
 
-(1)–(2) *Amendment(s) incorporated in the Act(s).*
+(1), (2) *Amendment(s) incorporated in the Act(s).*
 
 (3) Subsections (1) and (2) apply to—
 
 - (a) dividends derived by a company, other than a Maori authority, on or after the first day of the company's 2010–11 income year; or
 - (b) dividends derived by a Maori authority on or after the first day of the Maori authority's 2012–13 income year.
-
-<a id="DLM4083850"></a>
 
 #### 13 New section DB 3B
 
@@ -116571,8 +116401,6 @@ This Act is the [Taxation (Tax Administration and Remedial Matters) Act 2011](..
   - (i) in a return of income that they have furnished on or before 24 November 2010:
   - (ii) in a notice of proposed adjustment that is issued on or before 24 November 2010.
 
-<a id="DLM4083860"></a>
-
 #### 39 Limits on choice of calculation methods
 
 (1) *Amendment(s) incorporated in the Act(s).*
@@ -116584,8 +116412,6 @@ This Act is the [Taxation (Tax Administration and Remedial Matters) Act 2011](..
   - (i) in a return of income filed before the date of Royal assent to the Taxation (Tax Administration and Remedial Matters) Act 2011; and
   - (ii) relating to the calculation of FIF income or loss from shares; and
   - (iii) relying on section EX 46(10)(a) as it was before the replacement made by subsection (1).
-
-<a id="DLM4083863"></a>
 
 #### 45 Apportionment of interest by excess debt entity
 
@@ -116599,8 +116425,6 @@ This Act is the [Taxation (Tax Administration and Remedial Matters) Act 2011](..
 
 (6) Subsection (3) applies for the 2008–09 and later income years.
 
-<a id="DLM4083869"></a>
-
 #### 49 Further eligibility requirements relating to investments
 
 (1) After section HL 10(2)(b)(vii), the following is added:
@@ -116608,8 +116432,6 @@ This Act is the [Taxation (Tax Administration and Remedial Matters) Act 2011](..
 > - (viii) an amount of income under section CW 4 (Annuities under life insurance policies) or CX 40 (Superannuation fund deriving amount from life insurance policy).
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM4083870"></a>
 
 #### 50 Portfolio entity tax liability and tax credits of portfolio tax rate entity for period
 
@@ -116628,7 +116450,7 @@ This Act is the [Taxation (Tax Administration and Remedial Matters) Act 2011](..
 
 #### 94 Ring-fencing cap on attributed CFC net losses
 
-(1)–(2) *Amendment(s) incorporated in the Act(s).*
+(1), (2) *Amendment(s) incorporated in the Act(s).*
 
 (3) Section IQ 2(1), other than its heading, is replaced by the following:
 
@@ -116643,9 +116465,7 @@ This Act is the [Taxation (Tax Administration and Remedial Matters) Act 2011](..
 
 (10) Subsections (1), (3), and (7) apply for the 2008–09 and later income years.
 
-(11)–(12) *Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM4084600"></a>
+(11), (12) *Amendment(s) incorporated in the Act(s).*
 
 #### 96 Ring-fencing cap on FIF net losses
 
@@ -116658,8 +116478,6 @@ This Act is the [Taxation (Tax Administration and Remedial Matters) Act 2011](..
 (5) Subsections (1), (3), and (4) apply for the 2008–09 and later income years.
 
 (6) *Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM4083874"></a>
 
 #### 130 Definitions
 
@@ -116681,13 +116499,9 @@ This Act is the [Taxation (Tax Administration and Remedial Matters) Act 2011](..
 
 see section 2
 
-<a id="DLM4905035"></a>
-
 #### 1 Title
 
 This Act is the [Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985802).
-
-<a id="DLM4905036"></a>
 
 #### 2 Commencement
 
@@ -116771,8 +116585,6 @@ This Act is the [Taxation (Annual Rates, Returns Filing, and Remedial Matters) A
 
 ## Part 2 Amendments to Income Tax Act 2007
 
-<a id="DLM4907660"></a>
-
 #### 12 Section CG 4 replaced
 
 (1) *Amendment(s) incorporated in the Act(s).*
@@ -116782,31 +116594,25 @@ This Act is the [Taxation (Annual Rates, Returns Filing, and Remedial Matters) A
 - (a) the 2011–12 and later income years, except as given by paragraph (b); or
 - (b) the 2010–11 and later income years for a person who is granted an extension of time for filing a return of income for the 2010–11 income year under the Canterbury Earthquake (Inland Revenue Acts) Order 2011.
 
-<a id="DLM4907665"></a>
-
 #### 13 Receipts from insurance, indemnity, or compensation for interruption or impairment of business activities
 
-(1)–(2) *Amendment(s) incorporated in the Act(s).*
+(1), (2) *Amendment(s) incorporated in the Act(s).*
 
 (3) Subsections (1) and (2) apply for—
 
 - (a) the 2011–12 and later income years, except as given by paragraph (b); or
 - (b) the 2010–11 and later income years for a person who is granted an extension of time for filing a return of income for the 2010–11 income year under the Canterbury Earthquake (Inland Revenue Acts) Order 2011.
 
-<a id="DLM4907669"></a>
-
 #### 27 Deduction for general insurance outstanding claims reserve
 
-(1)–(2) *Amendment(s) incorporated in the Act(s).*
+(1), (2) *Amendment(s) incorporated in the Act(s).*
 
-(3) Subsections (1) and (2) apply to a transfer of general insurance contracts––
+(3) Subsections (1) and (2) apply to a transfer of general insurance contracts—
 
 - (a) on and after 1 October 2012, unless paragraph (b) applies:
 - (b) on and after 7 September 2010, if the transferor chooses to apply subsection (1) and the transfer is made—
   - (i) to a transferee who is a non-resident and does not carry on a business in New Zealand through a fixed establishment; and
   - (ii) for the purposes of complying with the Insurance (Prudential Supervision) Act 2010.
-
-<a id="DLM4909000"></a>
 
 #### 30 Application of subpart
 
@@ -116818,31 +116624,25 @@ This Act is the [Taxation (Annual Rates, Returns Filing, and Remedial Matters) A
 - (b) relating to the valuation of livestock; and
 - (c) relying on the provisions of subpart EC as they were before the amendment made by subsection (1).
 
-<a id="DLM4909003"></a>
-
 #### 33 New section ED 3
 
 (1) *Amendment(s) incorporated in the Act(s).*
 
-(2) Subsection (1) applies to a transfer of general insurance contracts––
+(2) Subsection (1) applies to a transfer of general insurance contracts—
 
 - (a) on and after 1 October 2012, unless paragraph (b) applies:
 - (b) on and after 7 September 2010, if the transferor chooses to apply subsection (1) and the transfer is made—
   - (i) to a transferee who is a non-resident and does not carry on a business in New Zealand through a fixed establishment; and
   - (ii) for the purposes of complying with the Insurance (Prudential Supervision) Act 2010.
 
-<a id="DLM4909008"></a>
-
 #### 35 Cases affecting pool
 
-(1)–(2) *Amendment(s) incorporated in the Act(s).*
+(1), (2) *Amendment(s) incorporated in the Act(s).*
 
 (3) Subsections (1) and (2) apply for—
 
 - (a) the 2011–12 and later income years, except as given by paragraph (b); or
 - (b) the 2010–11 and later income years for a person who is granted an extension of time for filing a return of income for the 2010–11 income year under the Canterbury Earthquake (Inland Revenue Acts) Order 2011.
-
-<a id="DLM4909012"></a>
 
 #### 36 Consideration for purposes of section EE 44
 
@@ -116853,29 +116653,23 @@ This Act is the [Taxation (Annual Rates, Returns Filing, and Remedial Matters) A
 - (a) the 2011–12 and later income years, except as given by paragraph (b); or
 - (b) the 2010–11 and later income years for a person who is granted an extension of time for filing a return of income for the 2010–11 income year under the Canterbury Earthquake (Inland Revenue Acts) Order 2011.
 
-<a id="DLM4909015"></a>
-
 #### 54 Shareholder base other profit: profit participation policies that are existing business
 
-(1)–(2) *Amendment(s) incorporated in the Act(s).*
+(1), (2) *Amendment(s) incorporated in the Act(s).*
 
-(3) Subsections (1) and (2) apply––
+(3) Subsections (1) and (2) apply—
 
 - (a) on and after 1 July 2010, except if paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 in a return of income for the tax year corresponding to the first relevant income year.
-
-<a id="DLM4909021"></a>
 
 #### 55 Transitional adjustments: life risk
 
 (1)–(4) *Amendment(s) incorporated in the Act(s).*
 
-(5) Subsections (1) to (4) apply––
+(5) Subsections (1) to (4) apply—
 
 - (a) on and after 1 July 2010, except if paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 in a return of income for the tax year corresponding to the first relevant income year.
-
-<a id="DLM4909027"></a>
 
 #### 139 ESCT rules and their application
 
@@ -116883,15 +116677,11 @@ This Act is the [Taxation (Annual Rates, Returns Filing, and Remedial Matters) A
 
 (3) Subsections (1) and (2) do not apply for a tax position that is inconsistent with subsections (1) and (2) and that is taken in a tax return filed before the date on which the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Bill was introduced.
 
-<a id="DLM4909028"></a>
-
 #### 140 Employer's superannuation cash contributions
 
 (1)–(3) *Amendment(s) incorporated in the Act(s).*
 
 (4) Subsections (1) and (2) do not apply for a tax position that is inconsistent with subsections (1) and (2) and that is taken in a tax return filed before the date on which the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Bill was introduced.
-
-<a id="DLM4909218"></a>
 
 #### 141 Calculating amounts of tax for employer's superannuation cash contributions
 
@@ -116901,8 +116691,6 @@ This Act is the [Taxation (Annual Rates, Returns Filing, and Remedial Matters) A
 
 (3) Subsections (1) and (2) do not apply for a tax position that is inconsistent with subsections (1) and (2) and that is taken in a tax return filed before the date on which the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Bill was introduced.
 
-<a id="DLM4909221"></a>
-
 #### 143 Choosing different rates for employer's superannuation cash contributions
 
 (1) In section RD 69(1), “on behalf of an employee” is replaced by “that is an employer's superannuation contribution”.
@@ -116911,23 +116699,17 @@ This Act is the [Taxation (Annual Rates, Returns Filing, and Remedial Matters) A
 
 (3) Subsections (1) and (2) do not apply for a tax position that is inconsistent with subsections (1) and (2) and that is taken in a tax return filed before the date on which the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Bill was introduced.
 
-<a id="DLM4909041"></a>
-
 #### 144 Calculating amounts of tax on failure to withhold
 
 (1) *Amendment(s) incorporated in the Act(s).*
 
 (2) Subsection (1) does not apply for a tax position that is inconsistent with subsection (1) and that is taken in a tax return filed before the date on which the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Bill was introduced.
 
-<a id="DLM4909042"></a>
-
 #### 145 Amounts of tax treated as paid to and received by superannuation funds
 
 (1) *Amendment(s) incorporated in the Act(s).*
 
 (2) Subsection (1) does not apply for a tax position that is inconsistent with subsection (1) and that is taken in a tax return filed before the date on which the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Bill was introduced.
-
-<a id="DLM4909045"></a>
 
 #### 154 Definitions
 
@@ -116968,7 +116750,7 @@ This Act is the [Taxation (Annual Rates, Returns Filing, and Remedial Matters) A
 
 ### 1 General
 
-This is a reprint of the Income Tax Act 2007. The reprint incorporates all the amendments to the Act as at 13 June 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Income Tax Act 2007. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -117057,7 +116839,7 @@ Taxation (GST and Remedial Matters) Act 2010 (2010 No 130): [Part 2](../2010/130
 
 Governor-General Act 2010 (2010 No 122): [sections 22–25](../2010/122-governor-general-act-2010.md#DLM2999144)
 
-Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109): [sections 5–12](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955101), [14–93](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546323), [95–116](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546343), [117(2), (4)–(16), (18)–(35)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349), [118–124](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546375)
+Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109): [Part 2](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546309)
 
 Taxation (Definitions of Dependent Child) Act 2010 (2010 No 104): [section 7](../2010/104-taxation-definitions-of-dependent-child-act-2010.md#DLM3170220)
 
