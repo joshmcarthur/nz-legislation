@@ -9,11 +9,17 @@ assent: "1953-11-26"
 
 # Incorporated Societies Amendment Act 1953
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/80-incorporated-societies-amendment-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/80-incorporated-societies-amendment-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/80-incorporated-societies-amendment-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/80/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/80-incorporated-societies-amendment-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/80-incorporated-societies-amendment-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/80-incorporated-societies-amendment-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/80/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2013
 
 **Assent:** 26 November 1953
 
-This Act is administered in the Ministry of Justice.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+This Act is administered by the Ministry of Justice.
 
 An Act to amend the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md)
 
@@ -42,10 +48,11 @@ An Act to amend the [Incorporated Societies Act 1908](https://github.com/joshmca
 
 #### 3 Penalty for improper use of word “Incorporated”
 
-If any society, not being a society incorporated under the principal Act, operates under any name or title of which the word “Incorporated”, or any contraction or imitation of that word, is the last word, every member of the society shall be liable on summary conviction to a fine not exceeding $2 for every day upon which that name or title has been used.
+If any society, not being a society incorporated under the principal Act, operates under any name or title of which the word “Incorporated”, or any contraction or imitation of that word, is the last word, every member of the society shall be liable on conviction to a fine not exceeding $2 for every day upon which that name or title has been used.
 
 <details><summary>Amendment history</summary>
 
+- Section 3: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 3 was amended, as from 10 July 1967, by section [7](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27) by substituting the expression “$2” for the words “one pound”.
 
 </details>
@@ -65,3 +72,19 @@ If any society, not being a society incorporated under the principal Act, operat
 - Subsection (1) was amended, as from 27 October 1965, by section 3 Incorporated Societies Amendment Act 1965 (1965 No 88) by substituting the words “for the making, amendment, or rescission of” for the words “empowering the society from time to time, by resolution in general meeting, to make, amend, or rescind”.
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Incorporated Societies Amendment Act 1953. The eprint incorporates all the amendments to the Act as at 1 July 2013. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
