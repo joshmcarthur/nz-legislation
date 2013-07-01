@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2012-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 September 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 28 September 1993
 
@@ -1668,7 +1668,7 @@ For the purposes of [section 71](#DLM320413), a **disclosure document** is a doc
 
 (3) If, after a resolution is passed under subsection (1) and before the financial assistance is given, the board ceases to be satisfied on reasonable grounds that the company will, immediately after the financial assistance is given, satisfy the solvency test, any financial assistance given by the company is deemed not to have been authorised.
 
-(4) Every director of a company who fails to comply with subsection (2) commits an offence and is liable to the penalty set out in [section 373(1)](#DLM323231).
+(4) Every director of a company who fails to comply with subsection (2) commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231).
 
 (5) The provisions of [section 56](#DLM320176) apply in relation to the giving of financial assistance by a company with such modifications as may be necessary.
 
@@ -1682,6 +1682,7 @@ For the purposes of [section 71](#DLM320413), a **disclosure document** is a doc
 
 <details><summary>Amendment history</summary>
 
+- Section 77(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 77(6): substituted, on 1 July 1994, by section 12 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 - Section 77(6) **assets**: amended, on 15 April 2004, by [section 5(a)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244128) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
 - Section 77(6) **liabilities**: amended, on 15 April 2004, by [section 5(b)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244128) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
@@ -12321,18 +12322,24 @@ Notwithstanding any other Act or rule of law, a report prepared by a person in r
 
 #### 375 Proceedings for offences
 
-(1) The offences specified in—
+(1) *\[Repealed\]*
 
-- (a) subsections (1), (2), and (3) of [section 373](#DLM323231); and
-- (b) [section 374](#DLM323235)—
+(2) *\[Repealed\]*
 
-are triable summarily.
+(3) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011,—
 
-(2) The offences specified in subsection (4) of [section 373](#DLM323231) are triable on indictment.
-
-(3) Notwithstanding anything to the contrary in the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), any information for an offence referred to in subsection (1) may be laid at any time within 3 years after the date of the offence.
+- (a) a charging document may be filed at any time in respect of an offence against [section 373(4)](#DLM323231); and
+- (b) the limitation period in respect of an offence specified in [section 373(1) or (2)](#DLM323231), or [section 374](#DLM323235) of this Act ends on the date that is 3 years after the date on which the offence was committed.
 
 (4) Nothing in [sections 377 to 380](#DLM323244) affects the liability of any person under any other Act, but no person shall be convicted of an offence against any of those sections and a provision of any other Act in respect of the same conduct.
+
+<details><summary>Amendment history</summary>
+
+- Section 375(1): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 375(2): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 375(3): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM323243"></a>
 
@@ -12447,7 +12454,7 @@ Any person who, not being incorporated with limited liability, whether alone or 
 
 (1) Where—
 
-- (a) a person has been convicted on indictment of any offence in connection with the promotion, formation, or management of a company; or
+- (a) a person has been convicted under any of subparagraphs (g) to (j) of [section 373(4)](#DLM323231) of any offence in connection with the promotion, formation, or management of a company; or
 - (b) a person has been convicted of an offence under any of [sections 377 to 380](#DLM323244) or of any crime involving dishonesty as defined in [section 2(1)](../1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961; or
 - (c) *\[Repealed\]*
 
@@ -12463,6 +12470,7 @@ that person shall not, during the period of 5 years after the conviction or the 
 
 <details><summary>Amendment history</summary>
 
+- Section 382(1)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 382(1)(c): repealed, on 29 February 2008, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 
 </details>
@@ -12473,7 +12481,7 @@ that person shall not, during the period of 5 years after the conviction or the 
 
 (1) Where—
 
-- (a) a person has been convicted on indictment of an offence in connection with the promotion, formation, or management of a company, or has been convicted of a crime involving dishonesty as defined in [section 2(1)](../1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961; or
+- (a) a person has been convicted under [section 373(4)](#DLM323231) of an offence in connection with the promotion, formation, or management of a company, or has been convicted of a crime involving dishonesty as defined in [section 2(1)](../1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961; or
 - (b) a person has committed an offence for which the person is liable (whether convicted or not) under this Part; or
 - (c) a person has, while a director of a company and whether convicted or not,—
   - (i) persistently failed to comply with this Act or the Companies Act 1955, the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), the [Takeovers Act 1993](107-takeovers-act-1993.md#DLM325508), or the takeovers code in force under that Act or, if the company has failed to so comply, persistently failed to take reasonable steps to obtain compliance with those Acts or the code; or
@@ -12513,6 +12521,7 @@ the court may make an order that the person must not, without the leave of the c
 
 <details><summary>Amendment history</summary>
 
+- Section 383(1)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 383(1)(c)(i): substituted, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 - Section 383(1)(ca): inserted, on 22 November 2006, by [section 14](../2006/62-companies-amendment-act-no-2-2006.md#DLM392174) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 - Section 383(1)(d): repealed, on 29 February 2008, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
@@ -12634,13 +12643,14 @@ while that person was so acting.
 - (b) directly or indirectly be concerned in or take part in the promotion, formation, or management of a phoenix company; or
 - (c) directly or indirectly be concerned in or take part in the carrying on of a business that has the same name as the failed company's pre-liquidation name or a similar name.
 
-(2) A person who contravenes subsection (1) commits an offence and is liable on conviction on indictment to the penalty set out in [section 373(4)](#DLM323231).
+(2) A person who contravenes subsection (1) commits an offence and is liable on conviction to the penalty set out in [section 373(4)](#DLM323231).
 
 Insolvency Act 1986 s 216 (UK)
 
 <details><summary>Amendment history</summary>
 
 - Section 386A: inserted, on 1 November 2007, by [section 35](../2006/56-companies-amendment-act-2006.md#DLM389268) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 386A(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -14054,7 +14064,7 @@ The amendments in Part 1 do not apply to any special resolution passed under sec
 
 ### 1 General
 
-This is a reprint of the Companies Act 1993. The reprint incorporates all the amendments to the Act as at 28 September 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Companies Act 1993. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -14102,6 +14112,8 @@ Takeovers Amendment Act 2012 (2012 No 68): [section 10](../2012/68-takeovers-ame
 [Companies Amendment Act (No 2) 2012](../2012/60-companies-amendment-act-no-2-2012.md#DLM4443900) (2012 No 60)
 
 [Companies Amendment Act 2012](../2012/7-companies-amendment-act-2012.md#DLM4013902) (2012 No 7)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Student Loan Scheme Act 2011 (2011 No 62): [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446)
 
