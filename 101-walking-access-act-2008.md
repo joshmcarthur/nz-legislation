@@ -9,9 +9,9 @@ assent: "2008-09-29"
 
 # Walking Access Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/101-walking-access-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/101-walking-access-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/101-walking-access-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/101/en/2012-09-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/101-walking-access-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/101-walking-access-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/101-walking-access-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/101/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 September 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 29 September 2008
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Agriculture and Forestry.
+This Act is administered by the Ministry for Primary Industries.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -837,9 +837,19 @@ A person who does, or omits to do, an act in the course of performing a duty or 
 
 #### 53 How proceedings commenced
 
-(1) Despite [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, proceedings for offences are commenced by laying an information under that Act not later than 1 year after the commission of the offence.
+(1) Proceedings are commenced by filing a charging document under [section 14](../2011/81-criminal-procedure-act-2011.md#DLM3360057) of the Criminal Procedure Act 2011.
 
-(2) Any person, including the Commission, an enforcement officer, or an honorary enforcement officer, may lay an information.
+(1A) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this Act ends on the date that is 12 months after the date on which the offence was committed.
+
+(2) Any person, including the Commission, an enforcement officer, or an honorary enforcement officer, may file a charging document.
+
+<details><summary>Amendment history</summary>
+
+- Section 53(1): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 53(1A): inserted, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 53(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Offences
 
@@ -964,9 +974,16 @@ If there is an inconsistency between an offence under this Act and an offence un
 
 #### 59 Penalties
 
-(1) A person who commits an offence against [section 54](#DLM1244173) is liable on summary conviction to a fine not exceeding $5,000.
+(1) A person who commits an offence against [section 54](#DLM1244173) is liable on conviction to a fine not exceeding $5,000.
 
-(2) A person who commits an offence against [section 56](#DLM1244183) is liable on summary conviction to a fine not exceeding $10,000.
+(2) A person who commits an offence against [section 56](#DLM1244183) is liable on conviction to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 59(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 59(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1244193"></a>
 
@@ -978,7 +995,13 @@ A person who commits an offence against [section 56(2)(b)](#DLM1244183) is liabl
 
 #### 61 Penalties for bodies corporate
 
-A body corporate that commits an offence against [section 54](#DLM1244173) or 56 is liable on summary conviction to a fine not exceeding 5 times the maximum fine otherwise provided for the offence.
+A body corporate that commits an offence against [section 54](#DLM1244173) or 56 is liable on conviction to a fine not exceeding 5 times the maximum fine otherwise provided for the offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 61: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1244195"></a>
 
@@ -1093,7 +1116,13 @@ A court may sentence a person who commits an offence against [section 54](#DLM12
 
 (4) Despite anything to the contrary in this Act or in any other enactment, the controlling authority must not delegate the power conferred by subsection (1).
 
-(5) A person who fails to comply with any bylaw made under this section contravenes this subsection and is liable, on summary conviction, to a fine not exceeding $1,000.
+(5) A person who fails to comply with any bylaw made under this section contravenes this subsection and is liable, on conviction, to a fine not exceeding $1,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 68(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1244203"></a>
 
@@ -1370,7 +1399,7 @@ Definition of **walkway** in section 4(1): repeal and substitute:
 
 ### 1 General
 
-This is a reprint of the Walking Access Act 2008. The reprint incorporates all the amendments to the Act as at 18 September 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Walking Access Act 2008. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1412,3 +1441,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Biosecurity Law Reform Act 2012 (2012 No 73): [section 93](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388552)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
