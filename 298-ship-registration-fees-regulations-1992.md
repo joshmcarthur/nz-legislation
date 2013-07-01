@@ -10,9 +10,9 @@ gazetted: "1992-10-22"
 
 # Ship Registration (Fees) Regulations 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/298-ship-registration-fees-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/298-ship-registration-fees-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/298-ship-registration-fees-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/298/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/298-ship-registration-fees-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/298-ship-registration-fees-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/298-ship-registration-fees-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/298/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2010
+**Version as at:** 1 July 2013
 
 Thomas Eichelbaum, Administrator of the Government
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 These regulations are administered by the Ministry of Transport.
+
+<details><summary>Amendment history</summary>
+
+- Ship Registration (Fees) Regulations 1992: revoked, on 1 July 2013, by [regulation 7](../2013/156-ship-registration-fees-regulations-2013.md#DLM5201426) of the Ship Registration (Fees) Regulations 2013 (SR 2013/156).
+
+</details>
 
 Pursuant to [section 87](../../../act/public/1992/89-ship-registration-act-1992.md#DLM276673) of the Ship Registration Act 1992, His Excellency the Administrator of the Government, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -169,7 +175,7 @@ Date of notification in *Gazette*: 22 October 1992.
 
 ### 1 General
 
-This is a reprint of the Ship Registration (Fees) Regulations 1992. The reprint incorporates all the amendments to the regulations as at 1 October 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Ship Registration (Fees) Regulations 1992. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -209,6 +215,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Ship Registration (Fees) Regulations 2013 (SR 2013/156): [regulation 7](../2013/156-ship-registration-fees-regulations-2013.md#DLM5201426)
 
 [Ship Registration (Fees) Amendment Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/284-ship-registration-fees-amendment-regulations-2010.md) (SR 2010/284)
 
