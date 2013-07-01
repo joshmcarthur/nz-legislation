@@ -9,9 +9,9 @@ assent: "2006-12-04"
 
 # Evidence Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/69-evidence-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/69-evidence-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/69-evidence-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/69/en/2012-03-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/69-evidence-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/69-evidence-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/69-evidence-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/69/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 March 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 4 December 2006
 
@@ -916,6 +916,20 @@ In a criminal proceeding, no person other than the defendant or the defendant’
 
 Voice identification evidence offered by the prosecution in a criminal proceeding is inadmissible unless the prosecution proves on the balance of probabilities that the circumstances in which the identification was made have produced a reliable identification.
 
+<a id="DLM5330100"></a>
+
+#### 46A Caution regarding reliance on identification evidence
+
+If evidence of identity is given against the defendant and the defendant disputes that evidence, the court must bear in mind the need for caution before convicting the defendant in reliance on the correctness of any such identification and, in particular, the possibility that the witness may be mistaken.
+
+1957 No 87 [s 67A](../1957/87-summary-proceedings-act-1957.md#DLM311801)
+
+<details><summary>Amendment history</summary>
+
+- Section 46A: inserted, on 1 July 2013, by [section 4](../2011/89-evidence-amendment-act-2011.md#DLM4058407) of the Evidence Amendment Act 2011 (2011 No 89).
+
+</details>
+
 <a id="DLM393641"></a>
 
 ### Subpart 7 Evidence of convictions and civil judgments
@@ -1431,7 +1445,7 @@ In a proceeding for defamation that is based on a statement to the effect that a
 
 (3) A proceeding has been determined for the purposes of subsection (2) if—
 
-- (a) the proceeding has been stayed or, in a summary proceeding, the information against the associated defendant has been withdrawn or dismissed; or
+- (a) the proceeding has been stayed or the charge against the associated defendant has been withdrawn or dismissed; or
 - (b) the associated defendant has been acquitted of the offence; or
 - (c) the associated defendant, having pleaded guilty to, or having been found guilty of, the offence, has been sentenced or otherwise dealt with for that offence.
 
@@ -1439,6 +1453,12 @@ In a proceeding for defamation that is based on a statement to the effect that a
 
 - (a) an offence that arose in relation to the same events as did the offence for which the defendant is being prosecuted; or
 - (b) an offence that relates to, or is connected with, the offence for which the defendant is being prosecuted.
+
+<details><summary>Amendment history</summary>
+
+- Section 73(3)(a): amended, on 1 July 2013, by [section 5](../2011/89-evidence-amendment-act-2011.md#DLM4058409) of the Evidence Amendment Act 2011 (2011 No 89).
+
+</details>
 
 <a id="DLM393900"></a>
 
@@ -1777,7 +1797,13 @@ In any proceeding, the party who calls a witness may, if the Judge determines th
 - (b) require the question to be put to the witness in a form rephrased by the Judge; or
 - (c) refuse to allow the question to be put to the witness.
 
-(7) Subsection (1) overrides [section 354](../1961/43-crimes-act-1961.md#DLM331703) of the Crimes Act 1961.
+(7) Subsection (1) overrides [section 11](../2011/81-criminal-procedure-act-2011.md#DLM3865709) of the Criminal Procedure Act 2011.
+
+<details><summary>Amendment history</summary>
+
+- Section 95(7): amended, on 1 July 2013, by [section 5](../2011/89-evidence-amendment-act-2011.md#DLM4058409) of the Evidence Amendment Act 2011 (2011 No 89).
+
+</details>
 
 <a id="DLM393927"></a>
 
@@ -1962,10 +1988,7 @@ If an application for directions is made under [section 103](#DLM393936), before
 
 #### 106 Video record evidence
 
-(1) In a criminal proceeding tried on indictment, the video record evidence of a witness that is to be offered as an alternative way of giving evidence at the trial—
-
-- (a) must, if a video record of that witness’s evidence was offered in evidence at the standard committal or the committal hearing, include the same video record; and
-- (b) may include a video record made after the standard committal or the committal hearing.
+(1) Without limiting [section 105(1)(a)(iii)](#DLM393938), in a criminal proceeding, the video record evidence of a witness that is to be offered as an alternative way of giving evidence at the trial must, if a video record of that witness's evidence was filed as a formal statement under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) or the witness gave oral evidence by way of a video record in accordance with an oral evidence order made under that Act, include that video record.
 
 (2) A video record offered as an alternative way of giving evidence must be recorded in compliance with any regulations made under this Act.
 
@@ -1986,8 +2009,7 @@ If an application for directions is made under [section 103](#DLM393936), before
 
 <details><summary>Amendment history</summary>
 
-- Section 106(1)(a): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
-- Section 106(1)(b): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 106(1): replaced, on 1 July 2013, by [section 5](../2011/89-evidence-amendment-act-2011.md#DLM4058409) of the Evidence Amendment Act 2011 (2011 No 89).
 
 </details>
 
@@ -2022,14 +2044,14 @@ If an application for directions is made under [section 103](#DLM393936), before
 
 #### 108 Undercover Police officers
 
-(1) This section and [section 109](#DLM393945) apply in any case where a person is being, or is to be, proceeded against by indictment—
+(1) This section and [section 109](#DLM393945) apply in any case where a person is being, or is to be, proceeded against—
 
 - (a) for any offence that is punishable by imprisonment for life or for a term of at least 7 years; or
-- (b) for any other offence against any provisions of the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100), except [sections 7](../1975/116-misuse-of-drugs-act-1975.md#DLM436239) and [13](../1975/116-misuse-of-drugs-act-1975.md#DLM436407); or
+- (b) for any other offence against any provisions of the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100) punishable by imprisonment for life or for a term of at least 5 years; or
 - (c) for an offence against [section 98A](../1961/43-crimes-act-1961.md#DLM328596) of the Crimes Act 1961; or
 - (d) for conspiracy to commit, or for attempting to commit, an offence described in paragraph (a) or (b).
 
-(2) If, in any proceeding to which this section applies, it is intended to call an undercover Police officer as a witness for the prosecution, the Commissioner of Police may, at any time before an indictment is presented, file in the court in which the proceedings are to be held a certificate signed by the Commissioner stating, in respect of that witness, the following particulars:
+(2) If, in any proceeding to which this section applies, it is intended to call an undercover Police officer as a witness for the prosecution, the Commissioner of Police may, as soon as is reasonably practicable after a defendant has pleaded not guilty, file in the court in which the proceedings are to be held a certificate signed by the Commissioner stating, in respect of that witness, the following particulars:
 
 - (a) that during the period specified in the certificate the witness was a member of the Police and acted as an undercover Police officer:
 - (b) that the witness has not been convicted of any offence or (as the case may require) that the witness has not been convicted of any offence other than the offence, or offences, described in the certificate:
@@ -2050,6 +2072,9 @@ If an application for directions is made under [section 103](#DLM393936), before
 
 <details><summary>Amendment history</summary>
 
+- Section 108(1): amended, on 1 July 2013, by [section 5](../2011/89-evidence-amendment-act-2011.md#DLM4058409) of the Evidence Amendment Act 2011 (2011 No 89).
+- Section 108(1)(b): amended, on 1 July 2013, by [section 5](../2011/89-evidence-amendment-act-2011.md#DLM4058409) of the Evidence Amendment Act 2011 (2011 No 89).
+- Section 108(2): amended, on 1 July 2013, by [section 5](../2011/89-evidence-amendment-act-2011.md#DLM4058409) of the Evidence Amendment Act 2011 (2011 No 89).
 - Section 108(2)(c): substituted, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Section 108(6): added, on 1 December 2009, by [section 184](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451423) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
 
@@ -2071,7 +2096,7 @@ If an application for directions is made under [section 103](#DLM393936), before
 
 - (a) that there is some evidence before the Judge that, if believed by the jury, could call into question the credibility of the witness; and
 - (b) that it is necessary in the interests of justice that the defendant be enabled to test properly the credibility of the witness; and
-- (c) that it would be impracticable for the defendant to test properly the credibility of the witness if the accused were not informed of the true name or the true address of the witness.
+- (c) that it would be impracticable for the defendant to test properly the credibility of the witness if the defendant were not informed of the true name or the true address of the witness.
 
 (3) An application for leave under subsection (1)(d)—
 
@@ -2083,18 +2108,24 @@ If an application for directions is made under [section 103](#DLM393936), before
 
 1908 No 56 [s 13A(6)–(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 109(2)(c): amended, on 1 July 2013, by [section 5](../2011/89-evidence-amendment-act-2011.md#DLM4058409) of the Evidence Amendment Act 2011 (2011 No 89).
+
+</details>
+
 ### Giving of evidence by anonymous witnesses
 
 <a id="DLM393947"></a>
 
 #### 110 Pre-trial witness anonymity order
 
-(1) This section and [section 111](#DLM393948) apply if a person is charged with an offence and is to be proceeded against by indictment.
+(1) This section and [section 111](#DLM393948) apply if a person is charged with a category 3 or 4 offence.
 
 (2) At any time after the person is charged, the prosecution or the defendant may apply to a Judge for an order—
 
-- (a) excusing the applicant from disclosing to the other party prior to the standard committal or the committal hearing (if required) the name, address, and occupation of any witness, and (except with leave of the Judge) any other particulars likely to lead to the witness’s identification; and
-- (b) excusing the witness from stating for the purposes of or at the standard committal or committal hearing (if required) his or her name, address, and occupation, and (except with leave of the Judge) any other particulars likely to lead to the witness’s identification.
+- (a) excusing the applicant from disclosing to the other party before the trial the name, address, and occupation of any witness, and (except with the leave of the Judge) any other particulars likely to lead to the witness's identification; and
+- (b) excusing the witness from stating in any formal statement, or in giving oral evidence in accordance with an oral evidence order, his or her name, address, and occupation, and (except with leave of the Judge) any other particulars likely to lead to the witness's identification.
 
 (3) The Judge must hear and determine the application in chambers, and—
 
@@ -2117,7 +2148,7 @@ If an application for directions is made under [section 103](#DLM393936), before
 
 (6) A pre-trial witness anonymity order may be made by—
 
-- (a) a District Court Judge who holds a warrant under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) to conduct trials on indictment:
+- (a) a District Court Judge who holds a warrant under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) to conduct jury trials:
 - (b) if the preliminary hearing is held in a Youth Court, a Judge referred to in [section 274(2)(a)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153420) of the Children, Young Persons, and Their Families Act 1989:
 - (c) a High Court Judge.
 
@@ -2125,8 +2156,9 @@ If an application for directions is made under [section 103](#DLM393936), before
 
 <details><summary>Amendment history</summary>
 
-- Section 110(2)(a): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
-- Section 110(2)(b): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 110(1): replaced, on 1 July 2013, by [section 5](../2011/89-evidence-amendment-act-2011.md#DLM4058409) of the Evidence Amendment Act 2011 (2011 No 89).
+- Section 110(2): replaced, on 1 July 2013, by [section 5](../2011/89-evidence-amendment-act-2011.md#DLM4058409) of the Evidence Amendment Act 2011 (2011 No 89).
+- Section 110(6)(a): amended, on 1 July 2013, by [section 5](../2011/89-evidence-amendment-act-2011.md#DLM4058409) of the Evidence Amendment Act 2011 (2011 No 89).
 
 </details>
 
@@ -2137,18 +2169,19 @@ If an application for directions is made under [section 103](#DLM393936), before
 If a pre-trial witness anonymity order is made under [section 110](#DLM393947),—
 
 - (a) the party who applied for the order must give the Judge the name, address, and occupation of the witness; and
-- (b) at the standard committal or during the course of the committal hearing (if required), no lawyer, officer of the court, or other person involved in that process may disclose the name, address, or occupation of the witness, or any other particulars likely to lead to the witness’s identification; and
-- (c) during the course of the committal hearing (if required),—
-  - (i) no oral evidence may be given, and no question may be put to any witness, if the evidence or question relates to the name, address, or occupation of the witness who is subject to the order; and
-  - (ii) except with leave of the Judge, no oral evidence may be given, and no question may be put to any witness, if the evidence or question relates to any other particulars likely to lead to the identification of the witness who is subject to the order; and
+- (b) no formal statement filed under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) may disclose the name, address, or occupation of the witness, or any other particulars likely to lead to the witness's identification; and
+- (c) during the giving of oral evidence before the trial,—
+  - (i) no lawyer, officer of the court, or other person involved in that process may disclose the name, address, or occupation of the witness, or any other particular likely to lead to the witness's identification; and
+  - (ii) no oral evidence may be given, and no question put to any witness, if the evidence or question relates to the name, address, or occupation of the witness who is subject to the order; and
+  - (iii) except with the leave of the Judge, no oral evidence may be given, and no question put to any witness, if the evidence or question relates to any other particulars likely to lead to the identification of the witness who is subject to the order; and
 - (d) no person may publish, in any report or account relating to the proceeding, the name, address, or occupation of the witness, or any other particulars likely to lead to the witness’s identification.
 
 1908 No 56 [s 13B(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md)
 
 <details><summary>Amendment history</summary>
 
-- Section 111(b): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
-- Section 111(c): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 111(b): replaced, on 1 July 2013, by [section 5](../2011/89-evidence-amendment-act-2011.md#DLM4058409) of the Evidence Amendment Act 2011 (2011 No 89).
+- Section 111(c): replaced, on 1 July 2013, by [section 5](../2011/89-evidence-amendment-act-2011.md#DLM4058409) of the Evidence Amendment Act 2011 (2011 No 89).
 
 </details>
 
@@ -2156,12 +2189,9 @@ If a pre-trial witness anonymity order is made under [section 110](#DLM393947),�
 
 #### 112 Witness anonymity order for purpose of High Court trial
 
-(1) This section and [section 113](#DLM393950) apply if a person is charged with an indictable offence and is committed to—
+(1) This section and [section 113](#DLM393950) apply if a person is charged with a category 3 or 4 offence.
 
-- (a) the High Court for trial; or
-- (b) a District Court for trial and is the subject of an application under [section 28J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 to transfer the proceeding to the High Court.
-
-(2) At any time after the person is committed for trial, the prosecution or the accused may apply to a High Court Judge for a witness anonymity order under this section.
+(2) The prosecution or the defendant may apply to a High Court Judge for a witness anonymity order under this section.
 
 (3) The Judge must hear and determine the application in chambers, and—
 
@@ -2172,9 +2202,9 @@ If a pre-trial witness anonymity order is made under [section 110](#DLM393947),�
 
 - (a) the safety of the witness or of any other person is likely to be endangered, or there is likely to be serious damage to property, if the witness’s identity is disclosed; and
 - (b) either—
-  - (i) there is no reason to believe that the witness has a motive or tendency to be dishonest, having regard (where applicable) to the witness’s previous convictions or the witness’s relationship with the accused or any associates of the accused; or
+  - (i) there is no reason to believe that the witness has a motive or tendency to be dishonest, having regard (where applicable) to the witness’s previous convictions or the witness’s relationship with the defendant or any associates of the defendant; or
   - (ii) the witness’s credibility can be tested properly without disclosure of the witness’s identity; and
-- (c) the making of the order would not deprive the accused of a fair trial.
+- (c) the making of the order would not deprive the defendant of a fair trial.
 
 (5) Without limiting subsection (4), in considering the application, the Judge must have regard to—
 
@@ -2186,6 +2216,15 @@ If a pre-trial witness anonymity order is made under [section 110](#DLM393947),�
 - (f) whether there is other evidence that corroborates the witness’s evidence.
 
 1908 No 56 [s 13C(1)–(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 112(1): replaced, on 1 July 2013, by [section 4](../2013/29-evidence-amendment-act-2013.md#DLM5189089) of the Evidence Amendment Act 2013 (2013 No 29).
+- Section 112(2): replaced, on 1 July 2013, by [section 4](../2013/29-evidence-amendment-act-2013.md#DLM5189089) of the Evidence Amendment Act 2013 (2013 No 29).
+- Section 112(4)(b)(i): amended, on 1 July 2013, by [section 5](../2011/89-evidence-amendment-act-2011.md#DLM4058409) of the Evidence Amendment Act 2011 (2011 No 89).
+- Section 112(4)(c): amended, on 1 July 2013, by [section 5](../2011/89-evidence-amendment-act-2011.md#DLM4058409) of the Evidence Amendment Act 2011 (2011 No 89).
+
+</details>
 
 <a id="DLM393950"></a>
 
@@ -2209,13 +2248,21 @@ If a witness anonymity order is made under [section 112](#DLM393949),—
 
 #### 114 Trial to be held in High Court if witness anonymity order made
 
-(1) If an application to transfer a proceeding to the High Court is made under [section 28J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 and a witness anonymity order is made under [section 112](#DLM393949) in that case before the application is dealt with, the Judge considering the application must transfer the proceeding to the High Court.
+(1) In any case where a witness who may be called to give evidence in a criminal trial is the subject of a witness anonymity order made under [section 112](#DLM393949), the trial must be held in the High Court.
 
-(2) In any other case where a witness who may be called to give evidence in a criminal trial is the subject of a witness anonymity order made under [section 112](#DLM393949), the trial must be held in the High Court.
+(2) *\[Repealed\]*
 
-(3) This section has effect despite anything in [sections 28A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) and [28J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947.
+(3) This section has effect despite anything in the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902).
 
 1908 No 56 [s 13A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 114(1): replaced, on 1 July 2013, by [section 5(1)](../2013/29-evidence-amendment-act-2013.md#DLM5189090) of the Evidence Amendment Act 2013 (2013 No 29).
+- Section 114(2): repealed, on 1 July 2013, by [section 5(2)](../2013/29-evidence-amendment-act-2013.md#DLM5189090) of the Evidence Amendment Act 2013 (2013 No 29).
+- Section 114(3): amended, on 1 July 2013, by [section 5](../2011/89-evidence-amendment-act-2011.md#DLM4058409) of the Evidence Amendment Act 2011 (2011 No 89).
+
+</details>
 
 <a id="DLM393952"></a>
 
@@ -2243,17 +2290,17 @@ If a witness anonymity order is made under [section 112](#DLM393949),—
 
 #### 116 Judge may make orders and give directions to preserve anonymity of witness
 
-(1) A Judge who makes an order under [section 110](#DLM393947) or [112](#DLM393949) may, for the purposes of any committal hearing or the trial (as the case may be), also make any orders and give any directions that the Judge considers necessary to preserve the anonymity of the witness, including (without limitation) 1 or more of the following directions:
+(1) A Judge who makes an order under [section 110](#DLM393947) or [112](#DLM393949) may, for the purposes of the giving of oral evidence in accordance with an oral evidence order or the trial (as the case may be), also make any orders and give any directions that the Judge considers necessary to preserve the anonymity of the witness, including (without limitation) 1 or more of the following directions:
 
 - (a) that the court be cleared of members of the public:
 - (b) that the witness be screened from the defendant:
 - (c) that the witness give evidence by closed-circuit television or by video link.
 
-(2) In considering whether to give directions concerning the mode in which the witness is to give his or her evidence at any committal hearing or the trial, the Judge must have regard to the need to protect the witness while at the same time ensuring a fair hearing for the defendant.
+(2) In considering whether to give directions concerning the mode in which the witness is to give his or her evidence in accordance with an oral evidence order or at the trial, the Judge must have regard to the need to protect the witness while at the same time ensuring a fair hearing for the defendant.
 
 (3) This section does not limit—
 
-- (a) [section 206](../1957/87-summary-proceedings-act-1957.md#DLM314081) of the Summary Proceedings Act 1957 (which confers power to deal with contempt of court); or
+- (a) [section 365](../2011/81-criminal-procedure-act-2011.md#DLM3360580) of the Criminal Procedure Act 2011 (which confers power to deal with contempt of court); or
 - (b) [section 197](../2011/81-criminal-procedure-act-2011.md#DLM3360340) of the Criminal Procedure Act 2011 (which confers power to clear the court); or
 - (c) any power of the court to direct that evidence be given, or to permit evidence to be given, by a particular mode.
 
@@ -2261,8 +2308,9 @@ If a witness anonymity order is made under [section 112](#DLM393949),—
 
 <details><summary>Amendment history</summary>
 
-- Section 116(1): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
-- Section 116(2): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 116(1): amended, on 1 July 2013, by [section 5](../2011/89-evidence-amendment-act-2011.md#DLM4058409) of the Evidence Amendment Act 2011 (2011 No 89).
+- Section 116(2): amended, on 1 July 2013, by [section 5](../2011/89-evidence-amendment-act-2011.md#DLM4058409) of the Evidence Amendment Act 2011 (2011 No 89).
+- Section 116(3)(a): amended, on 1 July 2013, by [section 5](../2011/89-evidence-amendment-act-2011.md#DLM4058409) of the Evidence Amendment Act 2011 (2011 No 89).
 - Section 116(3)(b): amended, on 5 March 2012 (applying in relation to a proceeding for an offence that was committed before that date in accordance with the provisions of sections 397 and 399–401 of the Criminal Procedure Act 2011), by [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -2287,11 +2335,11 @@ If, at any time after the events that are the subject of a charge, a witness und
 
 #### 119 Offences
 
-(1) A person commits an offence and is liable on conviction on indictment to a term of imprisonment not exceeding 7 years who, with knowledge of a pre-trial witness anonymity order made under [section 110](#DLM393947), intentionally contravenes [section 111(b) or (d)](#DLM393948).
+(1) A person commits an offence and is liable on conviction to a term of imprisonment not exceeding 7 years who, with knowledge of a pre-trial witness anonymity order made under [section 110](#DLM393947), intentionally contravenes [section 111(b) or (d)](#DLM393948).
 
-(2) A person commits an offence and is liable on conviction on indictment to a term of imprisonment not exceeding 7 years who, with knowledge of a witness anonymity order made under [section 112](#DLM393949), intentionally contravenes [section 113(c) or (e)](#DLM393950).
+(2) A person commits an offence and is liable on conviction to a term of imprisonment not exceeding 7 years who, with knowledge of a witness anonymity order made under [section 112](#DLM393949), intentionally contravenes [section 113(c) or (e)](#DLM393950).
 
-(3) If a person contravenes [section 111(b) or (d)](#DLM393948) or [113(c) or (e)](#DLM393950), and that contravention does not constitute an offence against subsection (1) or (2), the person commits an offence and is liable on summary conviction,—
+(3) If a person contravenes [section 111(b) or (d)](#DLM393948) or [113(c) or (e)](#DLM393950), and that contravention does not constitute an offence against subsection (1) or (2), the person commits an offence and is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $2,000:
 - (b) in the case of a body corporate, to a fine not exceeding $10,000.
@@ -2299,6 +2347,14 @@ If, at any time after the events that are the subject of a charge, a witness und
 (4) Nothing in this section limits the power of any court to punish any contempt of court.
 
 1908 No 56 [s 13J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 119(1): amended, on 1 July 2013, by [section 5](../2011/89-evidence-amendment-act-2011.md#DLM4058409) of the Evidence Amendment Act 2011 (2011 No 89).
+- Section 119(2): amended, on 1 July 2013, by [section 5](../2011/89-evidence-amendment-act-2011.md#DLM4058409) of the Evidence Amendment Act 2011 (2011 No 89).
+- Section 119(3): amended, on 1 July 2013, by [section 5](../2011/89-evidence-amendment-act-2011.md#DLM4058409) of the Evidence Amendment Act 2011 (2011 No 89).
+
+</details>
 
 ### Signature of statements by assumed name
 
@@ -3271,9 +3327,15 @@ For the purposes of [sections 174](#DLM394270) and [175](#DLM394271), the place 
 - (c) wilfully interrupts or obstructs the proceeding; or
 - (d) wilfully and without lawful excuse, disobeys any order or direction of the Australian court in the course of the proceeding.
 
-(2) Every person who commits an offence against this section is liable on summary conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000, or to both.
+(2) Every person who commits an offence against this section is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000, or to both.
 
 1994 No 31 [s 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 179(2): amended, on 1 July 2013, by [section 5](../2011/89-evidence-amendment-act-2011.md#DLM4058409) of the Evidence Amendment Act 2011 (2011 No 89).
+
+</details>
 
 <a id="DLM394276"></a>
 
@@ -3454,7 +3516,13 @@ No order may be made under this subpart that is binding on the Crown or on any p
 - (a) which he or she knows to be false in a material particular; or
 - (b) which is false in a material particular and which he or she does not believe to be true.
 
-(2) Every person who commits an offence against subsection (1) is liable on summary conviction to imprisonment for a term not exceeding 3 years.
+(2) Every person who commits an offence against subsection (1) is liable on conviction to imprisonment for a term not exceeding 3 years.
+
+<details><summary>Amendment history</summary>
+
+- Section 189(2): amended, on 1 July 2013, by [section 5](../2011/89-evidence-amendment-act-2011.md#DLM4058409) of the Evidence Amendment Act 2011 (2011 No 89).
+
+</details>
 
 <a id="DLM394504"></a>
 
@@ -3567,9 +3635,15 @@ This subpart does not affect the application or operation of [subpart 1](#DLM394
 
 #### 196 Witnesses’ expenses
 
-Every witness required to attend for examination by an order made under [section 192](#DLM394515) is entitled to a sum for his or her allowances and travelling expenses and loss of time in accordance with the scale prescribed for the time being by regulations made under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
+Every witness required to attend for examination by an order made under [section 192](#DLM394515) is entitled to a sum for his or her allowances and travelling expenses and loss of time in accordance with the scale prescribed for the time being by regulations made under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902).
 
 1908 No 56 [s 48E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 196: amended, on 1 July 2013, by [section 5](../2011/89-evidence-amendment-act-2011.md#DLM4058409) of the Evidence Amendment Act 2011 (2011 No 89).
+
+</details>
 
 <a id="DLM394521"></a>
 
@@ -4193,7 +4267,7 @@ Repeal [section 3(5)](../1996/69-united-nations-convention-on-the-law-of-the-sea
 
 ### 1 General
 
-This is a reprint of the Evidence Act 2006. The reprint incorporates all the amendments to the Act as at 5 March 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Evidence Act 2006. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -4233,6 +4307,10 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Evidence Amendment Act 2013](../2013/29-evidence-amendment-act-2013.md#DLM5189082) (2013 No 29)
+
+[Evidence Amendment Act 2011](../2011/89-evidence-amendment-act-2011.md#DLM4058400) (2011 No 89)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810)
 
