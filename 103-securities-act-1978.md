@@ -9,9 +9,9 @@ assent: "1978-10-20"
 
 # Securities Act 1978
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/103-securities-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/103-securities-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/103/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/103-securities-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/103-securities-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/103/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 20 October 1978
 
@@ -282,6 +282,8 @@ provided that for the purposes of this Act, a person shall not be regarded as a 
 
 **receive**, in relation to a document, information, or other matter, includes receive by any form of electronic or other means of communication in a manner that enables the recipient to readily store the document, information, or other matter in a permanent form and, with or without the aid of any equipment, to retrieve and read it
 
+**register** means, except in respect of a register kept under [section 51](#DLM29104), the register of securities offers kept under [sections 43N to 43S](#DLM5329506)
+
 **registered bank** has the same meaning as in section 2(1) of the Reserve Bank of New Zealand Act 1989
 
 **registered prospectus** means,—
@@ -439,6 +441,7 @@ and **written** has a corresponding meaning.
 - Section 2(1) **prospectus**: substituted, on 16 December 1982, by section 2(10) of the Securities Amendment Act 1982 (1982 No 147).
 - Section 2(1) **qualified auditor**: substituted, on 1 October 1997, by [section 3(15)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 2(1) **receive**: inserted, on 1 October 1997, by [section 3(15)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2(1) **register**: inserted, on 1 July 2013, by [section 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 2(1) **registered bank**: inserted, on 24 March 1995, by section 13(2) of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
 - Section 2(1) **registered prospectus**: substituted, on 1 May 2011, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 2(1) **Registrar**: substituted, on 1 May 2011, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
@@ -1848,7 +1851,7 @@ provided that a director shall not be so liable if he or she proves that the def
   - (iii) any information, documents, or copies of documents required to be sent, delivered, or provided to the person in accordance with an exemption of a kind referred to in [section 37AC(1)(e)(i)](#DLM28323), if the contravention of [section 37](#DLM28302) was caused by a failure to send, deliver, or provide that information, those documents, or those copies to the person in accordance with that exemption:
   - (iv) an investment statement relating to the security, unless an exemption from [section 37A(1)(a)](#DLM28351) granted or provided under this Act applies to the security or to the issuer in respect of the security (or would have applied but for a failure to comply with a condition of that exemption):
   - (v) a statement to the effect that there is a registered prospectus in relation to the security and that, at the request of the person and on payment of any prescribed fee, the issuer will send the registered prospectus to the person:
-  - (vi) a statement that describes the effect of [section 363](../1993/105-companies-act-1993.md#DLM323211) of the Companies Act 1993 (as applied by [section 66](#DLM29712)) in relation to that prospectus:
+  - (vi) a statement that information concerning that prospectus can be obtained from the register:
   - (vii) if the security is offered in a simplified disclosure prospectus, a copy of that simplified disclosure prospectus.
 
 (1A) However, subsection (1)(b)(iv) and (v) do not apply to securities that are offered in a simplified disclosure prospectus.
@@ -1865,6 +1868,7 @@ provided that a director shall not be so liable if he or she proves that the def
 - Section 37AD: inserted, on 15 April 2004, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
 - Section 37AD(1)(b)(iii): amended, on 1 May 2011, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 37AD(1)(b)(iv): amended, on 1 May 2011, by [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 37AD(1)(b)(vi): replaced, on 1 July 2013, by [section 16(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 37AD(1)(b)(vii): added, on 28 July 2009, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Section 37AD(1A): inserted, on 28 July 2009, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Section 37AD(2): amended, on 1 May 2011, by [section 16(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
@@ -2532,7 +2536,7 @@ the FMA may make an order prohibiting the distribution of that advertisement or 
 - (a) it shall forthwith notify the issuer of the securities that the order has been made and the reasons for making it; and
 - (b) it may notify any other person that the order has been made and the reasons for making it.
 
-(5) Every person who contravenes an order made under this section commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
+(5) Every person who contravenes an order made under this section commits an offence and is liable on conviction to a fine not exceeding $5,000.
 
 (6) It is a defence to a charge under subsection (5) if the defendant proves that the advertisement was distributed—
 
@@ -2552,6 +2556,7 @@ the FMA may make an order prohibiting the distribution of that advertisement or 
 - Section 38B(2): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 38B(3): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 38B(4): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 38B(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 38B(7): substituted, on 1 May 2011, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 38B(8): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 
@@ -3141,6 +3146,210 @@ It is not the function of the Registrar, when acting under [section 42](#DLM2882
 <details><summary>Amendment history</summary>
 
 - Section 43M: inserted, on 1 May 2011, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
+
+</details>
+
+### Register of securities offers
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2013, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
+
+</details>
+
+<a id="DLM5329506"></a>
+
+#### 43N Register of securities offers
+
+(1) A register called the register of securities offers is established.
+
+(2) The register must be kept by the Registrar.
+
+(3) The register may be—
+
+- (a) an electronic register; or
+- (b) kept in any other manner that the Registrar thinks fit.
+
+(4) The register must be operated at all times unless—
+
+- (a) the Registrar suspends the operation of the register, in whole or in part, in accordance with subsection (5); or
+- (b) otherwise provided in regulations.
+
+(5) The Registrar may refuse access to the register or otherwise suspend the operation of the register, in whole or in part, if the Registrar considers that it is not practical to provide access to the register.
+
+<details><summary>Amendment history</summary>
+
+- Section 43N: inserted, on 1 July 2013, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
+
+</details>
+
+<a id="DLM5329507"></a>
+
+#### 43O Purpose of register
+
+The purpose of the register is—
+
+- (a) to give public notice of offers of securities made under registered prospectuses; and
+- (b) to enable any person to—
+  - (i) obtain information contained in, or concerning, registered prospectuses; and
+  - (ii) obtain other information about, or copies of documents relating to, offers of securities made under registered prospectuses; and
+  - (iii) compare information about offers of securities made under registered prospectuses; and
+- (c) to assist any person to decide whether or not to subscribe for securities offered to the public; and
+- (d) to assist any person to perform a financial adviser service (within the meaning of the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)) or to otherwise comment on an offer of securities to the public; and
+- (e) to assist any person—
+  - (i) in the exercise of the person's powers under this Act or any other enactment; or
+  - (ii) in the performance of the person's functions or duties under this Act or any other enactment.
+
+<details><summary>Amendment history</summary>
+
+- Section 43O: inserted, on 1 July 2013, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
+
+</details>
+
+<a id="DLM5329508"></a>
+
+#### 43P Contents of register
+
+(1) The register must contain all of the following information and documents, to the extent that the information or documents are relevant, for each registered prospectus:
+
+- (a) the name of the issuer and the issuer's financial service provider number (if any):
+- (b) the name of every promoter in relation to the offer and the promoter's financial service provider number, if any (subject to subsection (3)):
+- (c) the name of every relevant trustee or supervisor and the relevant trustee or supervisor's financial service provider number (if any):
+- (d) the name of the offer that is specified in the prospectus and the registration number for the prospectus (as specified in the certificate given under [section 42](#DLM28829)):
+- (e) the type of security or securities being offered (for example, an equity security, a debt security, a participatory security, a unit in a unit trust, an interest in a superannuation scheme, or a life insurance policy):
+- (f) the date of the prospectus:
+- (g) the date specified in the prospectus as the last day on which the offer is able to be accepted or, if there is no such date, a statement to that effect:
+- (h) if there is any minimum or maximum number or amount of the securities being offered, the number or amount:
+- (i) the status of the prospectus (being a status that is determined and described in the prescribed manner):
+- (j) the date of registration of the prospectus and of every instrument that amends the prospectus:
+- (k) a copy of the prospectus and of every instrument that amends the prospectus:
+- (l) a copy of each investment statement distributed by or on behalf of the issuer in respect of the offer:
+- (m) a copy of any relevant deed (incorporating or together with all amendments to the deed):
+- (n) a copy of all documents that are required by the regulations to be attached to, or to accompany, the prospectus when it is delivered to the Registrar for registration:
+- (o) a copy of any certificate registered under [section 37A(1A)](#DLM28351) and any financial statements that accompany that certificate:
+- (p) any notice or information provided by the FMA in respect of the prospectus or an investment statement for the offer under [section 43J](#DLM3724905) or [43K](#DLM3724906):
+- (q) a copy of the most recent financial statements of, or relating to, the issuer (and, if there is a scheme, the scheme) that have been registered under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993, together with a copy of the auditor's report on those statements:
+- (r) any documents, information, and other matters made publicly available under [section 54C](#DLM3726526):
+- (s) any other prescribed matters.
+
+(2) However, the register is not required to contain information or documents that are prescribed as being information or documents that are not required to be contained in the register.
+
+(3) Subsection (1)(b) does not apply in respect of a director who is a promoter merely as a result of paragraph (b) of the definition of promoter in [section 2](#DLM26805).
+
+(4) The register must also contain—
+
+- (a) all other documents required to be registered by the Registrar under this Act; and
+- (b) any other prescribed information or documents.
+
+(5) In this section and [section 43S](#DLM5329518),—
+
+**financial service provider number**, in relation to a person, is the number given to the person on the person's registration under the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400)
+
+**relevant deed** means, in the case of an offer of—
+
+- (a) debt securities, the trust deed:
+- (b) participatory securities, the deed of participation:
+- (c) units in a unit trust, the trust deed for the unit trust:
+- (d) interests in a superannuation scheme, the trust deed for the superannuation scheme
+
+**relevant trustee or supervisor** means, in the case of an offer of—
+
+- (a) debt securities, the trustee:
+- (b) participatory securities, the statutory supervisor:
+- (c) units in a unit trust, the unit trustee:
+- (d) interests in a superannuation scheme, the superannuation trustee.
+
+<details><summary>Amendment history</summary>
+
+- Section 43P: inserted, on 1 July 2013, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
+
+</details>
+
+<a id="DLM5329515"></a>
+
+#### 43Q Duty to notify relevant matters and provide certain documents and information to Registrar
+
+(1) An issuer must, in the prescribed manner,—
+
+- (a) notify the Registrar of any relevant changes in respect of a registered prospectus within 5 working days of becoming aware of the change; and
+- (b) provide to the Registrar a copy of any documents, information, and other matters made, or to be made, publicly available under [section 54C](#DLM3726526) before the date that is 5 working days after that material is made available under that section; and
+- (c) provide to the Registrar, before the date that is 5 working days after it is first distributed, a copy of each investment statement that is, or is to be, distributed by or on behalf of the issuer in respect of the offer.
+
+(2) In this section, **relevant changes**, in respect of a registered prospectus,—
+
+- (a) means—
+  - (i) any change in the information referred to in [section 43P(1)(a) to (h)](#DLM5329508) in respect of the prospectus; or
+  - (ii) any change in circumstances that would result in a change to the status of the prospectus as referred to in [section 43P(1)(i)](#DLM5329508); or
+  - (iii) any other prescribed change that is relevant to the issuer, the scheme (if any), or the prospectus; but
+- (b) does not include—
+  - (i) any change in respect of which the FMA is required to notify the Registrar (for example, an order made under [section 43G](#DLM3724901)); or
+  - (ii) any change that occurs after the period within which allotments of securities may be made under the prospectus has ended as a result of [section 37A(1)(c)](#DLM28351); or
+  - (iii) any other change that is prescribed.
+
+(3) An issuer commits an offence and is liable on conviction to a fine not exceeding $300,000 if the issuer,—
+
+- (a) without reasonable excuse, contravenes subsection (1); or
+- (b) in purported compliance with subsection (1), supplies a document, information, or other matter knowing it to be false or misleading.
+
+(4) This section does not apply to changes that occur, or investment statements that are distributed, before the commencement of this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 43Q: inserted, on 1 July 2013, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
+
+</details>
+
+<a id="DLM5329517"></a>
+
+#### 43R Amendments to register
+
+(1) The Registrar may amend the register if—
+
+- (a) an issuer or the FMA informs the Registrar of information that is different from the information entered on the register; or
+- (b) the Registrar is satisfied at any time that the register contains a typographical error or a mistake, or omits information supplied to the Registrar.
+
+(2) The Registrar must amend the register if the regulations require the Registrar to do so in circumstances specified by the regulations.
+
+<details><summary>Amendment history</summary>
+
+- Section 43R: inserted, on 1 July 2013, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
+
+</details>
+
+<a id="DLM5329518"></a>
+
+#### 43S Search of register
+
+(1) A person may search the register in accordance with this Act or the regulations.
+
+(2) The register may be searched only by reference to the following criteria:
+
+- (a) the name of an offer as specified in a prospectus:
+- (b) the registration number of a prospectus:
+- (c) the name of an issuer:
+- (d) the name of a promoter:
+- (e) the name of a relevant trustee or supervisor:
+- (f) the financial service provider number of an issuer, a promoter, or a relevant trustee or supervisor:
+- (g) the status of a prospectus (being a status that is determined and described in the prescribed manner):
+- (h) prospectuses that have a particular date or have a date within a range of dates:
+- (i) prospectuses that were registered on a particular date or at any time during a range of dates:
+- (j) prospectuses under which offers are open for acceptance on a particular date or at any time during a range of dates:
+- (k) orders made by the FMA in respect of prospectuses that are in force on a particular date or at any time during a range of dates:
+- (l) the type of security being offered:
+- (m) any other prescribed criteria:
+- (n) any combination of the criteria in paragraphs (a) to (m).
+
+(3) A search of the register may be carried out only by the following persons for the following purposes:
+
+- (a) an individual, or a person with the consent of the individual, for the purpose of searching for information about that individual:
+- (b) a person, for a purpose referred to in [section 43O](#DLM5329507):
+- (c) a person, for the purpose of advising another person in connection with any of the purposes referred to in this section.
+
+(4) A person who searches the register for personal information in breach of this section must be treated, for the purposes of [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993, as having breached an information privacy principle under [section 66(1)(a)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 43S: inserted, on 1 July 2013, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 
 </details>
 
@@ -4482,20 +4691,16 @@ commits an offence.
 
 (4) No person shall be convicted of an offence under subsection (3) if the person proves either that the statement was immaterial or that he or she had reasonable grounds to believe, and did, up to the time of the distribution of the prospectus, believe that the statement was true.
 
-(5) Every person who commits an offence against this section is liable—
+(5) Every person who commits an offence against this section is liable on conviction to—
 
-- (a) on conviction on indictment to—
-  - (i) imprisonment for a term not exceeding 5 years; or
-  - (ii) a fine not exceeding $300,000 and, if the offence is a continuing one, to a further fine not exceeding $10,000 for every day or part of a day during which the offence is continued; or
-- (b) on summary conviction to—
-  - (i) imprisonment for a term not exceeding 3 months; or
-  - (ii) a fine not exceeding $300,000 and, if the offence is a continuing one, to a further fine not exceeding $10,000 for every day or part of a day during which the offence is continued.
+- (a) imprisonment for a term not exceeding 5 years; or
+- (b) a fine not exceeding $300,000 and, if the offence is a continuing one, to a further fine not exceeding $10,000 for every day or part of a day during which the offence is continued.
 
 <details><summary>Amendment history</summary>
 
 - Section 58: substituted, on 15 December 1994, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/158-securities-amendment-act-no-2-1994.md) of the Securities Amendment Act (No 2) 1994 (1994 No 158).
 - Section 58(3): amended, on 1 May 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
-- Section 58(5): substituted, on 1 December 2002, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
+- Section 58(5): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -4510,20 +4715,24 @@ commits an offence.
 - (c) every promoter of the security; and
 - (d) every person who has authorised himself or herself to be named and is named in any advertisement or registered prospectus relating to the security as a director of the issuer or as having agreed to become a director either immediately or after an interval of time—
 
-each commits an offence, and is liable on summary conviction to a fine not exceeding $300,000 and, if the offence is a continuing one, to a further fine not exceeding $10,000 for every day or part of a day during which the offence is continued.
+each commits an offence, and is liable on conviction to a fine not exceeding $300,000 and, if the offence is a continuing one, to a further fine not exceeding $10,000 for every day or part of a day during which the offence is continued.
 
 (2) No person shall be convicted under subsection (1) for any such contravention if—
 
 - (a) the contravention was in respect of matters which in the opinion of the court dealing with the case were immaterial, or was otherwise such as, in the opinion of the court having regard to all the circumstances of the case, ought reasonably to be excused; or
 - (b) in the case of a person other than the issuer, in the opinion of the court dealing with the case, the contravention did not take place with his or her knowledge and consent.
 
+(3) In proceedings for an offence against this section, the burden of proving any of the matters described in subsection (2) lies on the defendant.
+
 <details><summary>Amendment history</summary>
 
+- Section 59(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 59(1): amended, on 1 December 2002, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
 - Section 59(1): amended, on 1 September 1983, by section 31(1) of the Securities Amendment Act 1982 (1982 No 147).
 - Section 59(1)(d): amended, on 3 May 2001, by [section 5(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
 - Section 59(1)(d): amended, on 1 September 1983, by section 31(2) of the Securities Amendment Act 1982 (1982 No 147).
 - Section 59(2)(b): amended, on 3 May 2001, by [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 59(3): inserted, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -4541,13 +4750,14 @@ each commits an offence, and is liable on summary conviction to a fine not excee
 - (a) an instrument to amend the prospectus is delivered to the Registrar for registration under this Act that would result, if the amendment were made, in the prospectus failing to comply with [section 39(1)](#DLM28821) or [40](#DLM28824); and
 - (b) when the instrument is delivered for registration under this Act, the issuer knows, or ought reasonably to know, that if the amendment in the instrument were made it would result in the prospectus failing to comply with [section 39(1)](#DLM28821) or [40](#DLM28824).
 
-(3) An issuer that commits an offence under subsection (1) or (2) is liable, on summary conviction, to a fine not exceeding $30,000.
+(3) An issuer that commits an offence under subsection (1) or (2) is liable, on conviction, to a fine not exceeding $30,000.
 
 (4) This section applies in respect of prospectuses and instruments of amendment delivered to the Registrar for registration under this Act on or after the commencement of this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 59A: substituted, on 1 May 2011, by [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 59A(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -4562,9 +4772,9 @@ each commits an offence, and is liable on summary conviction to a fine not excee
 - (c) *\[Repealed\]*
 - (d) without reasonable excuse, acts in contravention of, or fails to comply in any respect with, any provision of [sections 35](#DLM28194), [43B(1)](#DLM3723292), [47](#DLM28890), [50](#DLM28899), [51](#DLM29104), [52](#DLM29108), and [54](#DLM29133) or any requirement imposed pursuant to any of those sections—
 
-commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
+commits an offence and is liable on conviction to a fine not exceeding $5,000.
 
-(2) If a person contravenes or fails to comply in any respect with any provision of [sections 7](#DLM27579), [37(4)](#DLM28302), [43D(1)](#DLM3723295), [48](#DLM28895), [53 to 53E](#DLM29112), and [54A to 54C](#DLM29138), or any requirement imposed pursuant to any of those sections, the person, and every principal officer thereof, commits an offence, and is liable on summary conviction to a fine not exceeding $300,000 and, if the offence is a continuing one, to a further fine not exceeding $10,000 for every day or part of a day during which the offence is continued:
+(2) If a person contravenes or fails to comply in any respect with any provision of [sections 7](#DLM27579), [37(4)](#DLM28302), [43D(1)](#DLM3723295), [48](#DLM28895), [53 to 53E](#DLM29112), and [54A to 54C](#DLM29138), or any requirement imposed pursuant to any of those sections, the person, and every principal officer thereof, commits an offence, and is liable on conviction to a fine not exceeding $300,000 and, if the offence is a continuing one, to a further fine not exceeding $10,000 for every day or part of a day during which the offence is continued:
 
 provided that—
 
@@ -4573,12 +4783,14 @@ provided that—
 
 <details><summary>Amendment history</summary>
 
+- Section 60(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 60(1): amended, on 1 December 2002, by [section 19(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
 - Section 60(1)(a): repealed, on 1 December 2002, by [section 19(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
 - Section 60(1)(b): repealed, on 1 December 2002, by [section 19(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
 - Section 60(1)(c): repealed, on 1 May 2011, by [section 34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 60(1)(d): amended, on 1 May 2011, by [section 34(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 60(1)(d): amended, on 1 December 2002, by [section 19(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
+- Section 60(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 60(2): amended, on 1 May 2011, by [section 34(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 60(2): amended, on 1 May 2011, by [section 34(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 60(2): amended, on 1 December 2002, by [section 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
@@ -4645,11 +4857,12 @@ A management banning order may, for a period stated in the order of 10 years or 
 
 #### 60C Offence of contravening management banning order
 
-An individual who acts in contravention of a management banning order under [section 60A](#DLM29434) commits an offence and is liable on conviction on indictment to imprisonment for a term not exceeding 3 years or to a fine not exceeding $100,000, or to both.
+An individual who acts in contravention of a management banning order under [section 60A](#DLM29434) commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 years or to a fine not exceeding $100,000, or to both.
 
 <details><summary>Amendment history</summary>
 
 - Section 60C: inserted, on 25 October 2006, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
+- Section 60C: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -4681,13 +4894,14 @@ If conduct by a person constitutes grounds for making an order under any 1 or mo
 - (a) at the time of conviction or making of the order, or at any other time on the application of the relevant person:
 - (b) in respect of a particular incorporated or unincorporated body, a class of incorporated or unincorporated bodies, or incorporated or unincorporated bodies generally.
 
-(3) An individual who acts in contravention of this section commits an offence and is liable on conviction on indictment to imprisonment for a term not exceeding 3 years or to a fine not exceeding $100,000, or to both.
+(3) An individual who acts in contravention of this section commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 years or to a fine not exceeding $100,000, or to both.
 
 <details><summary>Amendment history</summary>
 
 - Section 60E: inserted, on 25 October 2006, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 - Section 60E(1): substituted, on 1 May 2011, by [section 36(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 60E(2A): inserted, on 1 May 2011, by [section 36(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 60E(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -4838,7 +5052,7 @@ Corporations Act 2001 s 1323(7), (8) (Aust)
 
 #### 60K Offence
 
-A person commits an offence who contravenes an order by the court under [section 60H](#DLM29458) or [section 60I](#DLM29460) that is applicable to the person and is liable on conviction on indictment,—
+A person commits an offence who contravenes an order by the court under [section 60H](#DLM29458) or [section 60I](#DLM29460) that is applicable to the person and is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 3 years or to a fine not exceeding $100,000, or both:
 - (b) in the case of a body corporate, to a fine not exceeding $300,000.
@@ -4848,6 +5062,7 @@ Corporations Act 2001 s 1323(9), (10) (Aust).
 <details><summary>Amendment history</summary>
 
 - Section 60K: inserted, on 25 October 2006, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
+- Section 60K: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -5008,9 +5223,20 @@ A court hearing a proceeding brought against a person under the [Fair Trading Ac
 
 <a id="DLM29496"></a>
 
-#### 64 Time in which information may be laid
+#### 64 Time for filing charging document for certain offences
 
-Notwithstanding anything to the contrary in the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), any information for an offence against this Act punishable on summary conviction may be laid at any time within 3 years after the date of the offence.
+(1) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011,—
+
+- (a) a charging document may be filed at any time in relation to an offence against [section 58](#DLM29406), [60C](#DLM29440), [60E(3)](#DLM29444), or [60K](#DLM29464) of this Act; and
+- (b) the limitation period in respect of an offence against [section 38B(5)](#DLM28802) or [60(1)](#DLM29420) of this Act ends on the date that is 3 years after the date on which the offence was committed.
+
+(2) Nothing in subsection (1) affects the application of [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011 in relation to any offence not mentioned in that subsection.
+
+<details><summary>Amendment history</summary>
+
+- Section 64: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM29497"></a>
 
@@ -5152,18 +5378,13 @@ A person that considers that a decision of the FMA under any of the following pr
 
 #### 66 Registers to be kept by Registrar for purposes of this Act
 
-(1) The Registrar shall cause to be kept in the office of each District Registrar of Companies such registers as he or she considers necessary for the purposes of this Act, and all matters required by this Act to be registered or recorded by the Registrar shall be recorded therein.
-
-(2) [Sections 360](../1993/105-companies-act-1993.md#DLM323203), [361](../1993/105-companies-act-1993.md#DLM323208), and [363](../1993/105-companies-act-1993.md#DLM323211) of the Companies Act 1993 apply in respect of any documents kept by the Registrar for the purposes of this Act as if they were documents kept for the purposes of that Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 66(1): amended, on 3 May 2001, by [section 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
-- Section 66(2): substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Section 66(2): amended, on 15 April 2004, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
-- Section 66(2): amended, on 15 April 2004, by [section 24(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
+- Section 66: repealed, on 1 July 2013, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM29717"></a>
 
@@ -5720,6 +5941,19 @@ A person that considers that a decision of the FMA under any of the following pr
 - (f) *\[Repealed\]*
 - (g) prescribing the information and other matters that shall be included in trust deeds and deeds of participation for the purposes of this Act, and the clauses that shall be deemed to be contained in, or may be adopted by, such deeds; and different matters and clauses may be prescribed in respect of deeds relating to different kinds of securities and different classes of issuers:
 - (h) regulating the offer to the public of interests in contributory mortgages; and prescribing requirements relating to the management of such interests, including requirements relating to the auditing thereof:
+- (ha) prescribing procedures, requirements, and other matters, not inconsistent with this Act, for the register, including matters that relate to—
+  - (i) the operation of the register:
+  - (ii) the form of the register:
+  - (iii) the information or documents to be contained in the register:
+  - (iv) prescribing information and documents for the purposes of [section 43P(2)](#DLM5329508):
+  - (v) the information and documents to be supplied under [sections 41(2)](#DLM28827) and [43(2)](#DLM28836):
+  - (vi) access to the register:
+  - (vii) search criteria for the register:
+  - (viii) circumstances in which amendments must be made to the register:
+  - (ix) the manner in which the status of a registered prospectus is determined and manner in which that status is described in the register:
+- (hb) prescribing matters for the purposes of [section 43Q](#DLM5329515), including—
+  - (i) the manner in which information, documents, or other matters are notified or provided:
+  - (ii) changes for the purposes of [section 43Q(2)(a)(iii) and (b)(iii)](#DLM5329515):
 - (i) prescribing the places at which documents shall be delivered, and the number of copies of such documents required, for the purposes of this Act:
 - (j) prescribing transitional and savings provisions relating to the coming into force of this Act; and without limiting the generality of the foregoing, any such regulation may provide that, subject to such terms and conditions as are specified in the regulation, specified provisions of this Act shall not apply during a specified transitional period, or specified provisions of Acts repealed by this Act shall continue to apply, in respect of any specified person or class of persons:
 - (k) prescribing offences in respect of the contravention of or non-compliance with any regulations made under this Act; and prescribing the fines, not exceeding $5,000, that may be imposed in respect of any such offence:
@@ -5755,6 +5989,8 @@ A person that considers that a decision of the FMA under any of the following pr
 - Section 70(1)(e): repealed, on 16 December 1982, by section 35 of the Securities Amendment Act 1982 (1982 No 147).
 - Section 70(1)(f): repealed, on 16 December 1982, by section 35 of the Securities Amendment Act 1982 (1982 No 147).
 - Section 70(1)(g): amended, on 1 October 2011, by [section 73(1)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651315) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
+- Section 70(1)(ha): inserted, on 1 July 2013, by [section 43(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 70(1)(hb): inserted, on 1 July 2013, by [section 43(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 70(1A): inserted, on 1 October 2011, by [section 73(2)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651315) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
 - Section 70(2): amended, on 12 March 2009, by [section 25(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
 - Section 70(3): substituted, on 12 March 2009, by [section 25(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
@@ -6152,7 +6388,7 @@ In this Part, **country** includes a State, a territory, a country, or a group o
 - (c) every promoter of the security; and
 - (d) every person who has authorised himself or herself to be named and is named in any advertisement relating to the security as a director of the issuer or as having agreed to become a director either immediately or after an interval of time.
 
-(2) A person who commits an offence against subsection (1) is liable on summary conviction to a fine not exceeding $300,000 and, if the offence is a continuing one, to a further fine not exceeding $10,000 for every day or part of a day during which the offence is continued.
+(2) A person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding $300,000 and, if the offence is a continuing one, to a further fine not exceeding $10,000 for every day or part of a day during which the offence is continued.
 
 (3) No person may be convicted under subsection (1) for a contravention if—
 
@@ -6162,6 +6398,7 @@ In this Part, **country** includes a State, a territory, a country, or a group o
 <details><summary>Amendment history</summary>
 
 - Section 76: substituted, on 1 December 2002, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
+- Section 76(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -6615,10 +6852,16 @@ This Act amends the Securities Act 1978.
 - (a) means a prospectus that was registered before the commencement of this subsection and under which allotments may still be made in accordance with the principal Act after that commencement; but
 - (b) does not include a prospectus if no allotments of securities will be made under the prospectus after the date that is 40 working days after the commencement of this subsection.
 
-(6) An issuer commits an offence and is liable on summary conviction to a fine not exceeding $30,000 if the issuer,—
+(6) An issuer commits an offence and is liable on  conviction to a fine not exceeding $30,000 if the issuer,—
 
 - (a) without reasonable excuse, fails to comply with subsection (3); or
 - (b) in purported compliance with that subsection, supplies information or a document knowing it to be false or misleading.
+
+<details><summary>Amendment history</summary>
+
+- Section 49(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 6).
+
+</details>
 
 #### 50 Regulations for purposes of section 49
 
@@ -6668,7 +6911,7 @@ If a trust deed or deed of participation was registered under the principal Act 
 
 ### 1 General
 
-This is a reprint of the Securities Act 1978. The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Act 1978. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -6708,6 +6951,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Financial Reporting Amendment Act 2011 (2011 No 22): [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759)
 
