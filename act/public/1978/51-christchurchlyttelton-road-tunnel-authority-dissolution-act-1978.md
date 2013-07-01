@@ -9,9 +9,9 @@ assent: "1978-10-11"
 
 # Christchurch–Lyttelton Road Tunnel Authority Dissolution Act 1978
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/51-christchurchlyttelton-road-tunnel-authority-dissolution-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/51-christchurchlyttelton-road-tunnel-authority-dissolution-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/51-christchurchlyttelton-road-tunnel-authority-dissolution-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/51/en/2011-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/51-christchurchlyttelton-road-tunnel-authority-dissolution-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/51-christchurchlyttelton-road-tunnel-authority-dissolution-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/51-christchurchlyttelton-road-tunnel-authority-dissolution-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/51/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 May 2011
+**Version as at:** 1 July 2013
 
 **Assent:** 11 October 1978
 
@@ -145,7 +145,7 @@ Subject to such apportionment of costs and expenses and to such other conditions
 
 (4) For the purposes of the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), any bylaw made under this section is to be treated as being made under [section 22AB](../1998/110-land-transport-act-1998.md#DLM2609705) of the Land Transport Act 1998.
 
-(5) Every person who acts in contravention of or fails to comply with any bylaw for the time being in force under this section commits an offence and shall be liable on summary conviction to a fine not exceeding $200 and, if the offence is a continuing one, to a further fine not exceeding $10 for every day or part of a day during which the offence has continued.
+(5) Every person who acts in contravention of or fails to comply with any bylaw for the time being in force under this section commits an offence and shall be liable on conviction to a fine not exceeding $200 and, if the offence is a continuing one, to a further fine not exceeding $10 for every day or part of a day during which the offence has continued.
 
 <details><summary>Amendment history</summary>
 
@@ -154,6 +154,7 @@ Subject to such apportionment of costs and expenses and to such other conditions
 - Section 8(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 8(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 8(4): substituted, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 8(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -167,7 +168,7 @@ The Christchurch–Lyttelton Road Tunnel Act 1956 is hereby repealed.
 
 ### 1 General
 
-This is a reprint of the Christchurch–Lyttelton Road Tunnel Authority Dissolution Act 1978. The reprint incorporates all the amendments to the Act as at 10 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Christchurch–Lyttelton Road Tunnel Authority Dissolution Act 1978. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -207,6 +208,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
