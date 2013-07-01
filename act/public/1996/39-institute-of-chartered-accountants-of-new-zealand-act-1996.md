@@ -9,9 +9,9 @@ assent: "1996-06-24"
 
 # New Zealand Institute of Chartered Accountants Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/39/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/39/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2012
+**Version as at:** 1 July 2013
 
 **Former title:** Institute of Chartered Accountants of New Zealand Act 1996
 
@@ -23,7 +23,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Economic Development.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 <details><summary>Amendment history</summary>
 
@@ -253,7 +253,13 @@ In the exercise of their functions and powers, the Professional Conduct Committe
 
 (8) A summons that is posted shall be treated as having been served when it would have been served in the ordinary course of post.
 
-(9) There shall be paid or tendered to the witness by the person requiring the attendance of the witness at the time the summons is served, or at some other reasonable time before the hearing, the sum estimated to be payable to that witness for fees, allowances, and expenses in accordance with the scales for the time being prescribed by regulations under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
+(9) There shall be paid or tendered to the witness by the person requiring the attendance of the witness at the time the summons is served, or at some other reasonable time before the hearing, the sum estimated to be payable to that witness for fees, allowances, and expenses in accordance with the scales for the time being prescribed by regulations under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902).
+
+<details><summary>Amendment history</summary>
+
+- Section 11(9): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM391412"></a>
 
@@ -292,7 +298,13 @@ has the same privileges as witnesses have in a court.
 - (c) not being a member of the Institute, describes himself or herself in writing as a registered accountant, unless it is proved that the manner and circumstances in which the description was given were such as to raise no reasonable inference that it was referring to membership of the Institute; or
 - (d) not being entitled to do so under the rules, uses in connection with his or her name, or with the name under which he or she carries on business, the initials CA, ACA, FCA, FACA, CA (PP), ACA (PP), or AT or an abbreviation of the words chartered accountant, associate chartered accountant, registered accountant, or accounting technician, or any combination of any such initials or abbreviations, unless it is proved that the manner and circumstances in which the initials or abbreviations were used were such as to raise no reasonable inference that they were referring to membership of the Institute.
 
-(2) Every person who commits an offence against subsection (1) is liable on summary conviction to a fine not exceeding $5,000.
+(2) Every person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding $5,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 14(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM391416"></a>
 
@@ -309,12 +321,13 @@ has the same privileges as witnesses have in a court.
 - (c) any person or member of a club, institution, or association which is not carried on with a view to profit from acting as auditor of the club, institution, or association:
 - (d) any Minister of the Crown or officer charged with the administration of any law or the Controller and Auditor-General from appointing, or authorising or approving the appointment of, any person as auditor in respect of any undertaking.
 
-(4) Every person who commits an offence against this section is liable on summary conviction to a fine not exceeding $5,000.
+(4) Every person who commits an offence against this section is liable on conviction to a fine not exceeding $5,000.
 
 (5) Nothing in this section limits [sections 8](../2011/21-auditor-regulation-act-2011.md#DLM3231435) and [9](../2011/21-auditor-regulation-act-2011.md#DLM3616753) of the Auditor Regulation Act 2011.
 
 <details><summary>Amendment history</summary>
 
+- Section 15(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 15(5): inserted, on 1 July 2012, by [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
 
 </details>
@@ -333,7 +346,13 @@ has the same privileges as witnesses have in a court.
 
 (2) A person summoned to attend a hearing of a disciplinary body shall not be convicted of an offence against subsection (1) of this section unless witnesses expenses are paid or tendered to that person in accordance with [section 11(9)](#DLM391411).
 
-(3) Every person who commits an offence against this section is liable on summary conviction to a fine not exceeding $1,000.
+(3) Every person who commits an offence against this section is liable on conviction to a fine not exceeding $1,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 16(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Appointment of agent to conduct practice of sole practitioner
 
@@ -826,7 +845,7 @@ The appointment of an agent may be made only with the consent of the agent and, 
 
 ### 1 General
 
-This is a reprint of the New Zealand Institute of Chartered Accountants Act 1996. It incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the New Zealand Institute of Chartered Accountants Act 1996. It incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -866,6 +885,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Auditor Regulation Act 2011 (2011 No 21): [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525)
 
