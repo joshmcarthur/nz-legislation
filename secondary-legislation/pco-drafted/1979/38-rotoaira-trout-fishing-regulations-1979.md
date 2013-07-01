@@ -10,9 +10,9 @@ gazetted: "1979-03-08"
 
 # Rotoaira Trout Fishing Regulations 1979
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1979/38-rotoaira-trout-fishing-regulations-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1979/38-rotoaira-trout-fishing-regulations-1979.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1979/38-rotoaira-trout-fishing-regulations-1979.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1979/38/en/1979-03-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1979/38-rotoaira-trout-fishing-regulations-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1979/38-rotoaira-trout-fishing-regulations-1979.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1979/38-rotoaira-trout-fishing-regulations-1979.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1979/38/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 March 1979
+**Version as at:** 1 July 2013
 
 Keith Holyoake, Governor-General
 
@@ -538,7 +538,13 @@ Every person commits an offence who does any act in contravention of or fails to
 
 #### 53 Penalty for offences
 
-Every person who commits an offence against these regulations is liable on summary conviction to a fine not exceeding $100.
+Every person who commits an offence against these regulations is liable on conviction to a fine not exceeding $100.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 53: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM65725"></a>
 
@@ -636,20 +642,6 @@ Signature of issuing officer:
 
 P G Millen,<br>Clerk of the Executive Council.
 
-<a id="DLM65735"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations consolidate and amend the various regulations relating to trout fishing in Lake Rotoaira.
-
-The main amendments provide—
-
-- (a) for a new description of the Lake, which was altered in size due to the effect of hydroelectric works on the waters flowing into and out of the Lake:
-- (b) for metric weights and measures:
-- (c) for various provisions to be brought into line with those contained in the Taupo Trout Fishing Regulations 1971 (SR 1971/66) and their amendments.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 8 March 1979.
@@ -658,7 +650,7 @@ Date of notification in *Gazette*: 8 March 1979.
 
 ### 1 General
 
-This is a reprint of the Rotoaira Trout Fishing Regulations 1979. The reprint incorporates all the amendments to the regulations as at 9 March 1979, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Rotoaira Trout Fishing Regulations 1979. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -698,3 +690,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
