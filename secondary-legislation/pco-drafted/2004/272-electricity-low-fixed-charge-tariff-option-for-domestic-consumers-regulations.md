@@ -10,9 +10,9 @@ gazetted: "2004-09-02"
 
 # Electricity (Low Fixed Charge Tariff Option for Domestic Consumers) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/272-electricity-low-fixed-charge-tariff-option-for-domestic-consumers-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/272-electricity-low-fixed-charge-tariff-option-for-domestic-consumers-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/272-electricity-low-fixed-charge-tariff-option-for-domestic-consumers-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/272/en/2009-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/272-electricity-low-fixed-charge-tariff-option-for-domestic-consumers-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/272-electricity-low-fixed-charge-tariff-option-for-domestic-consumers-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/272-electricity-low-fixed-charge-tariff-option-for-domestic-consumers-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/272/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2009
+**Version as at:** 1 July 2013
 
 Silvia Cartwright, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry of Economic Development.
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [sections 172B](../../../act/public/1992/122-electricity-act-1992.md#DLM283703), [172J](../../../act/public/1992/122-electricity-act-1992.md#DLM283750), and [172K](../../../act/public/1992/122-electricity-act-1992.md#DLM283754) of the Electricity Act 1992, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -314,7 +314,7 @@ The electricity retailer must advertise a low fixed charge tariff option at the 
 (3) However, an electricity retailer need not give a consumer a notice of a kind described in subclause (2) if—
 
 - (a) every tariff option offered by the retailer that is available to the consumer is a low fixed charge tariff option; or
-- (b) obtaining the information referred to in subclause (2)(a) is, in repect of that particular consumer, technically difficult or otherwise impractical; but in that case, the retailer must give the consumer a different notice that explains why it is not providing a notice of a kind described in subclause (2).
+- (b) obtaining the information referred to in subclause (2)(a) is, in respect of that particular consumer, technically difficult or otherwise impractical; but in that case, the retailer must give the consumer a different notice that explains why it is not providing a notice of a kind described in subclause (2).
 
 <details><summary>Amendment history</summary>
 
@@ -476,17 +476,31 @@ The information required under [regulation 22](#DLM283689) is all of the followi
 
 #### 24 Offences against low fixed charge tariff option and regulated distributor tariff option requirements
 
-(1) An electricity retailer that knowingly contravenes any of [regulations 5 to 7](#DLM283666) or [9 to 11](#DLM283671) commits an offence and is liable on summary conviction to a fine not exceeding $20,000.
+(1) An electricity retailer that knowingly contravenes any of [regulations 5 to 7](#DLM283666) or [9 to 11](#DLM283671) commits an offence and is liable on conviction to a fine not exceeding $20,000.
 
-(2) An electricity distributor that knowingly contravenes any of [regulations 14 to 16](#DLM283677) commits an offence and is liable on summary conviction to a fine not exceeding $20,000.
+(2) An electricity distributor that knowingly contravenes any of [regulations 14 to 16](#DLM283677) commits an offence and is liable on conviction to a fine not exceeding $20,000.
 
-(3) An electricity distributor, electricity retailer, or other electricity provider that knowingly contravenes [regulation 21](#DLM283687) commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+(3) An electricity distributor, electricity retailer, or other electricity provider that knowingly contravenes [regulation 21](#DLM283687) commits an offence and is liable on conviction to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24(1): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Regulation 24(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Regulation 24(3): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM283693"></a>
 
 #### 25 Offences against supply of information requirements
 
-An electricity retailer or electricity distributor that without reasonable excuse contravenes [regulation 22](#DLM283689) commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
+An electricity retailer or electricity distributor that without reasonable excuse contravenes [regulation 22](#DLM283689) commits an offence and is liable on conviction to a fine not exceeding $5,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 25: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Exemptions
 
@@ -633,7 +647,7 @@ Date of notification in *Gazette*: 2 September 2004.
 
 ### 1 General
 
-This is a reprint of the Electricity (Low Fixed Charge Tariff Option for Domestic Consumers) Regulations 2004. The reprint incorporates all the amendments to the regulations as at 1 April 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Electricity (Low Fixed Charge Tariff Option for Domestic Consumers) Regulations 2004. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -673,5 +687,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Electricity (Low Fixed Charge Tariff Option for Domestic Consumers) Amendment Regulations 2008](../2008/315-electricity-low-fixed-charge-tariff-option-for-domestic-consumers-amendment.md#DLM1608300) (SR 2008/315)
