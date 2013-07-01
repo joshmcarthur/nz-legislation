@@ -9,9 +9,9 @@ assent: "1991-12-18"
 
 # Child Support Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2013-04-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 April 2013
+**Version as at:** 1 July 2013
 
 **Assent:** 18 December 1991
 
@@ -3020,7 +3020,7 @@ The Commissioner may, under this subpart, make a determination expressed to be r
 
 (2) The Commissioner or a Family Court may grant leave under subsection (1) with or without conditions.
 
-(3) Every person who contravenes subsection (1) commits an offence against this Act and is liable on summary conviction,—
+(3) Every person who contravenes subsection (1) commits an offence against this Act and is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 3 months, or to a fine not exceeding $2,000:
 - (b) in the case of a body corporate, to a fine not exceeding $10,000.
@@ -3038,6 +3038,7 @@ The Commissioner may, under this subpart, make a determination expressed to be r
 <details><summary>Amendment history</summary>
 
 - Section 89X: substituted, on 18 May 2009, by [section 4](../2008/75-child-support-amendment-act-2008.md#DLM1301675) of the Child Support Amendment Act 2008 (2008 No 75).
+- Section 89X(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3699,7 +3700,7 @@ The Commissioner may, under this Part, make a determination expressed to be retr
 
 (2) The Commissioner or a Family Court may grant leave under subsection (1) with or without conditions.
 
-(3) Every person who contravenes subsection (1) commits an offence against this Act and is liable on summary conviction,—
+(3) Every person who contravenes subsection (1) commits an offence against this Act and is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 3 months, or to a fine not exceeding $2,000:
 - (b) in the case of a body corporate, to a fine not exceeding $10,000.
@@ -3717,6 +3718,7 @@ The Commissioner may, under this Part, make a determination expressed to be retr
 <details><summary>Amendment history</summary>
 
 - Section 96P: substituted, on 18 May 2009, by [section 5](../2008/75-child-support-amendment-act-2008.md#DLM1301677) of the Child Support Amendment Act 2008 (2008 No 75).
+- Section 96P(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -4024,7 +4026,7 @@ The Commissioner may, under this Part, make a determination expressed to be retr
 
 (2) The Commissioner or a Family Court may grant leave under subsection (1) with or without conditions.
 
-(3) Every person who contravenes subsection (1) commits an offence against this Act and is liable on summary conviction,—
+(3) Every person who contravenes subsection (1) commits an offence against this Act and is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 3 months, or to a fine not exceeding $2,000:
 - (b) in the case of a body corporate, to a fine not exceeding $10,000.
@@ -4042,6 +4044,7 @@ The Commissioner may, under this Part, make a determination expressed to be retr
 <details><summary>Amendment history</summary>
 
 - Section 96ZF: substituted, on 18 May 2009, by [section 6](../2008/75-child-support-amendment-act-2008.md#DLM1301679) of the Child Support Amendment Act 2008 (2008 No 75).
+- Section 96ZF(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -6575,7 +6578,7 @@ An order made under this Part for the purpose of enforcing payment of any money 
 
 #### 190 Power to issue summons to appear in court
 
-(1) Where a person who is liable to pay financial support under this Act refuses or fails to make payment of any financial support so payable, the Registrar of the District Court or Family Court nearest to the place where the person resides or carries on business, on the application of the Commissioner, supported by sufficient evidence of default, may, unless the Registrar knows that the person is undergoing a sentence of detention, as defined in the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), issue a summons in the prescribed form to that person.
+(1) Where a person who is liable to pay financial support under this Act refuses or fails to make payment of any financial support so payable, the Registrar of the District Court or Family Court nearest to the place where the person resides or carries on business, on the application of the Commissioner, supported by sufficient evidence of default, may, unless the Registrar knows that the person is undergoing a custodial sentence, as defined in [section 4](../2004/36-criminal-records-clean-slate-act-2004.md#DLM280848) of the Criminal Records (Clean Slate) Act 2004, issue a summons in the prescribed form to that person.
 
 (2) A summons issued under subsection (1) shall require the person, unless the amount of arrears of financial support (including any penalty or other charge imposed thereon under this Act) due under this Act is sooner paid, to appear at the time and place appointed in the summons to be examined orally by the District Court or Family Court as to the person's means and the reason for the alleged default.
 
@@ -6584,6 +6587,12 @@ An order made under this Part for the purpose of enforcing payment of any money 
 (4) If a summons issued under this section cannot be served or if a person on whom such a summons has been served fails to appear before the District Court or Family Court at the time and place specified in the summons, or at any subsequent time and place to which the examination is adjourned, a District Court or Family Court Judge may issue a warrant to arrest the person and bring the person before the court as soon as possible.
 
 1980 No 94 [s 124](../1980/94-family-proceedings-act-1980.md#DLM41293)
+
+<details><summary>Amendment history</summary>
+
+- Section 190(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM257049"></a>
 
@@ -6606,11 +6615,17 @@ the Registrar may issue a summons in the prescribed form requiring that person t
 
 (2) Any person so summoned may be required to produce any book, paper, or document relating to the affairs, finances, or property of the liable person.
 
-(3) No person who is required by a summons issued under subsection (1) to travel more than 20 kilometres to attend the examination shall be bound to attend unless expenses in accordance with the scale prescribed by regulations made under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) are tendered to that person.
+(3) No person who is required by a summons issued under subsection (1) to travel more than 20 kilometres to attend the examination shall be bound to attend unless expenses in accordance with the scale prescribed by regulations made under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) are tendered to that person.
 
 (4) On the failure of any person to appear before the court in answer to a summons under subsection (1), a District Court or Family Court Judge may issue a warrant to arrest that person and bring that person before the court as soon as possible.
 
 1980 No 94 [s 126](../1980/94-family-proceedings-act-1980.md#DLM41297)
+
+<details><summary>Amendment history</summary>
+
+- Section 192(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM257051"></a>
 
@@ -6641,9 +6656,15 @@ the Registrar may issue a summons in the prescribed form requiring that person t
 
 (5) Any examination under [section 190](#DLM257048) may from time to time be adjourned by the court to a time and place to be appointed.
 
-(6) On any examination under [section 190](#DLM257048) of this Act, [sections 46 to 49A](../1957/87-summary-proceedings-act-1957.md#DLM311662) of the Summary Proceedings Act 1957 shall apply, so far as they are applicable and with the necessary modifications, as if the examination were the hearing of a charge.
+(6) On any examination under [section 190](#DLM257048) of this Act, [sections 168](../2011/81-criminal-procedure-act-2011.md#DLM3360288) and [206](../2011/81-criminal-procedure-act-2011.md#DLM3360356) of the Criminal Procedure Act 2011 apply, so far as they are applicable and with the necessary modifications, as if the examination were the hearing of a charge.
 
 1980 No 94 [s 128](../1980/94-family-proceedings-act-1980.md#DLM41401)
+
+<details><summary>Amendment history</summary>
+
+- Section 194(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM257053"></a>
 
@@ -6675,9 +6696,9 @@ Upon completion of an examination under [section 190](#DLM257048), the District 
 
 (7) A warrant under subsection (5) shall cease to have effect if the amount due under this Act is paid.
 
-(8) An order made under subsection (1) shall have effect as if the liable person, following conviction on an information, had been sentenced to community work.
+(8) An order made under subsection (1) shall have effect as if the liable person, following conviction, had been sentenced to community work.
 
-(9) Where a District Court or Family Court, acting under this section, orders a liable person to do community work, the person shall have the same right of appeal to the High Court against the order as the person would have had if the person had been convicted and sentenced by the District Court on an information.
+(9) Where a District Court or Family Court, acting under this section, orders a liable person to do community work, the person shall have the same right of appeal to the High Court against the order as the person would have had if the person had been convicted and sentenced by the District Court.
 
 (10) Doing community work under this section shall not operate to extinguish or affect the liability of the respondent under this Act.
 
@@ -6688,7 +6709,9 @@ Upon completion of an examination under [section 190](#DLM257048), the District 
 <details><summary>Amendment history</summary>
 
 - Section 196(1): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
+- Section 196(8): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 196(8): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
+- Section 196(9): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 196(9): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
 - Section 196(10): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
 - Section 196(11): substituted, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
@@ -6738,11 +6761,17 @@ Every liable person who is summoned or brought before a District Court or Family
 
 (3) On making an order under subsection (2)(b) or (c), the court may direct the Registrar to give notice of the order to such departments of State, offices, or persons as the court or the Registrar thinks proper.
 
-(4) Every person commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 3 months, or to a fine not exceeding $2,000 who, being a person against whom an order under subsection (2)(b) is in force, leaves New Zealand, or attempts or does any act with intent to leave New Zealand.
+(4) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months, or to a fine not exceeding $2,000 who, being a person against whom an order under subsection (2)(b) is in force, leaves New Zealand, or attempts or does any act with intent to leave New Zealand.
 
 (5) A person against whom an order under subsection (2) is in force may apply to the court for the discharge of the order, and the court may discharge the order accordingly.
 
 1980 No 94 [s 134](../1980/94-family-proceedings-act-1980.md#DLM41413)
+
+<details><summary>Amendment history</summary>
+
+- Section 199(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Miscellaneous provisions
 
@@ -6918,7 +6947,7 @@ Every person commits an offence against this Act who—
 - (b) on the second occasion on which the person is convicted of any such offence or more than 1 such offence, be liable, in respect of that offence or, as the case may be, each of those offences, to a fine not exceeding $4,000:
 - (c) on every occasion, other than the occasions referred to in paragraphs (a) and (b), on which the person is convicted of any such offence or more than 1 such offence, be liable, in respect of that offence or, as the case may be, each of those offences, to a fine not exceeding $6,000.
 
-(4) Every person who commits an offence against [section 208(j)](#DLM257075) shall be liable to a fine not exceeding the maximum fine applicable to the offence committed by the person aided, abetted, incited, or conspired with.
+(4) Every person who commits an offence against [section 208(j)](#DLM257075) shall be liable on conviction to a fine not exceeding the maximum fine applicable to the offence committed by the person aided, abetted, incited, or conspired with.
 
 1976 No 65 s 416B; 1986 No 3 s 42(1)
 
@@ -6926,36 +6955,49 @@ Every person commits an offence against this Act who—
 
 - Section 210(1): repealed, on 26 July 1996, by section 11(a) of the Child Support Amendment Act 1996 (1996 No 65).
 - Section 210(2): amended, on 26 July 1996, by section 11(b) of the Child Support Amendment Act 1996 (1996 No 65).
+- Section 210(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
 <a id="DLM257086"></a>
 
-#### 211 Proceedings to be taken summarily
+#### 211 Proceedings must be commenced by Commissioner
 
-All proceedings for offences against this Act shall be taken by way of summary prosecution before a District Court Judge upon the information of the Commissioner.
+All proceedings for offences against this Act must be commenced by filing a charging document in the name of the Commissioner.
 
-1976 No 65 s 417
+<details><summary>Amendment history</summary>
+
+- Section 211: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM257087"></a>
 
-#### 212 Information may charge several offences
+#### 212 Charging document may charge several offences
 
-(1) Any information may charge the defendant with any number of offences against this Act if those offences are founded on the same set of facts or form or are part of a series of offences of the same or similar character.
+(1) Any charging document may charge the defendant with any number of offences against this Act if those offences are founded on the same set of facts or form or are part of a series of offences of the same or similar character.
 
-(2) Where any information charges more than 1 such offence, particulars of each offence charged shall be set out separately in the information.
+(2) Where a charging document charges more than 1 such offence, particulars of each offence charged shall be set out separately in the charging document.
 
 (3) All such charges shall be heard together, unless the court, either before or at any time during the hearing, considers it just that any charge should be heard separately and makes an order to that effect.
 
-1976 No 65 s 418
+<details><summary>Amendment history</summary>
+
+- Section 212: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM257088"></a>
 
-#### 213 Information may be laid within 10 years
+#### 213 Charging document may be filed within 10 years
 
-Notwithstanding anything in the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) or in any other Act, any information in respect of any offence against this Act or against any regulations made under this Act may be laid at any time within 10 years after the end of the child support year in which the offence was committed.
+Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011 or in any other Act, the limitation period in respect of an offence against this Act or any regulations made under it ends on the date that is 10 years after the end of the child support year in which the offence was committed.
 
-1976 No 65 s 419
+<details><summary>Amendment history</summary>
+
+- Section 213: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM257089"></a>
 
@@ -7299,11 +7341,17 @@ In any proceeding under this Act (other than criminal proceedings), and whether 
 
 (4) A witness called by the court under this section may be examined and re-examined by the court, or by any barrister or solicitor assisting the court, and may be cross-examined by or on behalf of any party to the proceeding or by any barrister or solicitor appointed to represent a child who is involved in the proceeding.
 
-(5) [Sections 20](../1957/87-summary-proceedings-act-1957.md#DLM311316), [38](../1957/87-summary-proceedings-act-1957.md#DLM311638), and [39](../1957/87-summary-proceedings-act-1957.md#DLM311640) of the Summary Proceedings Act 1957, so far as they are applicable and with the necessary modifications, shall apply with respect to every person called as a witness by the court under this section as if that person had been called by a party to the proceeding.
+(5) [Sections 159](../2011/81-criminal-procedure-act-2011.md#DLM3360276) and [161 to 165](../2011/81-criminal-procedure-act-2011.md#DLM3360278) of the Criminal Procedure Act 2011, so far as they are applicable and with the necessary modifications, shall apply with respect to every person called as a witness by the court under this section as if that person had been called by a party to the proceeding.
 
 (6) The expenses of any witness called by the court under this section, in accordance with the prescribed scale of witnesses' expenses, shall be paid in the first instance out of public money appropriated by Parliament.
 
 1980 No 94 [s 165](../1980/94-family-proceedings-act-1980.md#DLM41848)
+
+<details><summary>Amendment history</summary>
+
+- Section 229(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM257342"></a>
 
@@ -7494,7 +7542,7 @@ In any proceeding under this Act the court may make such order as to costs as it
 
 (2) For the purposes of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342), the following communications shall be deemed to be communications of matters made for the purpose of carrying into effect the provisions of this Act:
 
-- (a) the communication of such information as is necessary for the purpose of any prosecution under any Act of the Parliament of New Zealand or under the law of any country or territory outside New Zealand, or such information as the Commissioner considers desirable for the purpose of any investigation into any suspected indictable or summary offence being a prosecution or, as the case may be, an investigation in relation to—
+- (a) the communication of such information as is necessary for the purpose of any prosecution under any Act of the Parliament of New Zealand or under the law of any country or territory outside New Zealand, or such information as the Commissioner considers desirable for the purpose of any investigation into any suspected offence being a prosecution or, as the case may be, an investigation in relation to—
   - (i) any threat made by a liable parent against the welfare of the custodian of any child of that person or the welfare of that child; or
   - (ii) any threat made by a liable spouse or partner against the welfare of the person to whom the liable spouse or partner is required to make payments under this Act; or
   - (iii) any threat made by a liable person against the welfare of an officer of the Inland Revenue Department:
@@ -7533,7 +7581,7 @@ In any proceeding under this Act the court may make such order as to costs as it
 - (bb) if it is given by any persons referred to in subsection (2)(dc), be kept by the New Zealand Police as a permanent record; or
 - (c) where it is given by any other person referred to in subsection (2), be kept by the Inland Revenue Department as a permanent record.
 
-(7) Every person to whom this section applies who knowingly acts in contravention of any provision of this section commits an offence against this section and is liable on summary conviction to imprisonment for a term not exceeding 6 months or to a fine not exceeding $15,000.
+(7) Every person to whom this section applies who knowingly acts in contravention of any provision of this section commits an offence against this section and is liable on conviction to imprisonment for a term not exceeding 6 months or to a fine not exceeding $15,000.
 
 (8) Notwithstanding anything in any other Act, nothing shall prevent the Commissioner or any officer of the Inland Revenue Department from—
 
@@ -7558,6 +7606,7 @@ In any proceeding under this Act the court may make such order as to costs as it
 - Section 240(1) **Inland Revenue Acts**: amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by [section YB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md) of the Income Tax Act 1994 (1994 No 164).
 - Section 240(1) **officer of the Department**: amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by [section YB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md) of the Income Tax Act 1994 (1994 No 164).
 - Section 240(2): amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by [section YB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md) of the Income Tax Act 1994 (1994 No 164).
+- Section 240(2)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 240(2)(a)(ii): amended, of 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 240(2)(ba): inserted, on 1 February 1999, by [section 80](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 240(2)(c): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
@@ -7577,6 +7626,7 @@ In any proceeding under this Act the court may make such order as to costs as it
 - Section 240(6)(b): amended, on 26 September 2006, by [section 45(2)](../2006/42-child-support-amendment-act-2006.md#DLM381373) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 240(6)(b): amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 - Section 240(6)(bb): inserted, on 26 September 2006, by [section 45(3)](../2006/42-child-support-amendment-act-2006.md#DLM381373) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 240(7): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 240(9): amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by [section YB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md) of the Income Tax Act 1994 (1994 No 164).
 - Section 240(10): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
@@ -8731,7 +8781,7 @@ Every objection made under Part 6 of the principal Act before the commencement o
 
 ### 1 General
 
-This is a reprint of the Child Support Act 1991. The reprint incorporates all the amendments to the Act as at 17 April 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Child Support Act 1991. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -8775,6 +8825,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 [Child Support Amendment Act 2013](../2013/12-child-support-amendment-act-2013.md#DLM4071702) (2013 No 12)
 
 Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50): [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033287)
 
