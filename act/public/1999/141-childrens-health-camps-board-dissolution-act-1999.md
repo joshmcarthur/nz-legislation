@@ -9,9 +9,9 @@ assent: "1999-10-14"
 
 # Children's Health Camps Board Dissolution Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/141-childrens-health-camps-board-dissolution-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/141-childrens-health-camps-board-dissolution-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/141-childrens-health-camps-board-dissolution-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/141/en/2001-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/141-childrens-health-camps-board-dissolution-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/141-childrens-health-camps-board-dissolution-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/141-childrens-health-camps-board-dissolution-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/141/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2001
+**Version as at:** 1 July 2013
 
 **Assent:** 14 October 1999
 
@@ -191,7 +191,13 @@ Subject to this Act, the [Trustee Act 1956](https://github.com/joshmcarthur/nz-l
 - (a) for the purposes of sale, apply or cause to be applied to any article the emblem of the Foundation or any colourable imitation of that emblem without the prior written consent of the Foundation; or
 - (b) knowing that the emblem of the Foundation or any colourable imitation of that emblem has been applied to any article without the prior written consent of the Foundation, sell that article, or cause it to be sold, or offer or expose that article for sale, or cause it to be offered or exposed for sale.
 
-(3) Every person who contravenes subsection (2) commits an offence and is liable on summary conviction to a fine not exceeding $2,000.
+(3) Every person who contravenes subsection (2) commits an offence and is liable on conviction to a fine not exceeding $2,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 14(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM49659"></a>
 
@@ -311,7 +317,7 @@ Subject to this Act, the [Trustee Act 1956](https://github.com/joshmcarthur/nz-l
 
 ### 1 General
 
-This is a reprint of the Children's Health Camps Board Dissolution Act 1999. The reprint incorporates all the amendments to the Act as at 1 July 2001, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Children's Health Camps Board Dissolution Act 1999. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -351,5 +357,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Public Audit Act 2001 (2001 No 10): [section 52](../2001/10-public-audit-act-2001.md#DLM88956)
