@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Offences and Penalties) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2013-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2013
+**Version as at:** 1 July 2013
 
 Michael Hardie Boys, Governor-General
 
@@ -90,11 +90,11 @@ For the purposes of the definition of the term overloading offence in [section 2
 
 <a id="DLM280128"></a>
 
-#### 3 Summary offences and penalties
+#### 3 Offences and penalties
 
 (1) A breach of a provision specified in the first column of [Schedule 1](#DLM280158) is an offence against the Act.
 
-(2) A person who commits an offence referred to in subclause (1) is liable on summary conviction,—
+(2) A person who commits an offence referred to in subclause (1) is liable on conviction,—
 
 - (a) in the case of an individual,—
   - (i) to a fine not exceeding the amount specified in relation to that offence in the third column of [Schedule 1](#DLM280158); or
@@ -105,14 +105,17 @@ For the purposes of the definition of the term overloading offence in [section 2
 
 (3) *\[Revoked\]*
 
-(4) To avoid doubt, the penalty applicable to a person who is liable on summary conviction for an overloading offence is specified by the scale in the applicable table in [Part 3](#DLM2093802) of Schedule 1B.
+(4) To avoid doubt, the penalty applicable to a person who is liable on conviction for an overloading offence is specified by the scale in the applicable table in [Part 3](#DLM2093802) of Schedule 1B.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3 heading: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Regulation 3(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Regulation 3(2)(a): substituted, on 27 February 2005, by [regulation 5(1)](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306118) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
 - Regulation 3(2)(b): substituted, on 27 February 2005, by [regulation 5(2)](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306118) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
 - Regulation 3(3): revoked, on 27 February 2005, by [regulation 5(3)](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306118) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
 - Regulation 3(4): added, on 1 July 2002, by [regulation 3](../2002/140-land-transport-offences-and-penalties-amendment-regulations-no-2-2002.md#DLM127885) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2002 (SR 2002/140).
+- Regulation 3(4): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Regulation 3(4): amended, on 27 February 2005, by [regulation 5(4)](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306118) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
 
 </details>
@@ -306,7 +309,7 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 
 </details>
 
-| **Provision** | **Brief description** | **Maximum penalty on summary conviction for individual**<br>**($)** | **Maximum penalty on summary conviction for body corporate**<br>**($)** | **Infringement fee for individual**<br>**($)** | **Infringement fee for body corporate**<br>**($)** |
+| **Provision** | **Brief description** | **Maximum penalty on conviction for individual**<br>**($)** | **Maximum penalty on conviction for body corporate**<br>**($)** | **Infringement fee for individual**<br>**($)** | **Infringement fee for body corporate**<br>**($)** |
 | --- | --- | --- | --- | --- | --- |
 | *Government Roading Powers Act 1989:* |  |  |  |  |  |
 | [87(1)(a)](../../../act/public/1989/75-transit-new-zealand-act-1989.md#DLM175462) | Acts in contravention of or fails to comply in any respect with any provision of [section 82](../../../act/public/1989/75-transit-new-zealand-act-1989.md#DLM175457) of the Government Roading Powers Act 1989 (restrictions on use of motorways) | — | — | 250 | — |
@@ -996,6 +999,7 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Schedule 1: amended, on 1 June 2013, by [regulation 4](../2013/104-land-transport-offences-and-penalties-amendment-regulations-2013.md#DLM4693403) of the Land Transport (Offences and Penalties) Amendment Regulations 2013 (SR 2013/104).
 - Schedule 1: amended, on 1 October 2012, by [regulation 4(2)](../2012/228-land-transport-offences-and-penalties-amendment-regulations-2012.md#DLM4678907) of the Land Transport (Offences and Penalties) Amendment Regulations 2012 (SR 2012/228).
 - Schedule 1: amended, on 1 October 2012, by [regulation 4(3)](../2012/228-land-transport-offences-and-penalties-amendment-regulations-2012.md#DLM4678907) of the Land Transport (Offences and Penalties) Amendment Regulations 2012 (SR 2012/228).
@@ -2200,7 +2204,7 @@ Date of notification in *Gazette*: 1 April 1999.
 
 ### 1 General
 
-This is a reprint of the Land Transport (Offences and Penalties) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 1 June 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport (Offences and Penalties) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2246,6 +2250,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 [Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2012](../2012/327-land-transport-offences-and-penalties-amendment-regulations-no-2-2012.md#DLM4816245) (SR 2012/327)
 
 [Land Transport (Offences and Penalties) Amendment Regulations 2012](../2012/228-land-transport-offences-and-penalties-amendment-regulations-2012.md#DLM4678900) (SR 2012/228)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Land Transport (Offences and Penalties) Amendment Regulations (No 3) 2011](../2011/366-land-transport-offences-and-penalties-amendment-regulations-no-3-2011.md#DLM4066314) (SR 2011/366)
 
