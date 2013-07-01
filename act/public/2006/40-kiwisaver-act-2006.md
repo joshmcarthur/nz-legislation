@@ -9,9 +9,9 @@ assent: "2006-09-06"
 
 # KiwiSaver Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2013-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2013
+**Version as at:** 1 July 2013
 
 **Assent:** 6 September 2006
 
@@ -71,6 +71,8 @@ This Act is the KiwiSaver Act 2006.
 
 - (a) in relation to a restricted KiwiSaver scheme, means a person to whom the trustees have contracted some or all of the administration of the scheme; and
 - (b) in relation to any other KiwiSaver scheme, means a person to whom the manager has contracted some or all of the administration of the scheme
+
+**Australian complying superannuation scheme** means an entity that is a complying superannuation fund for the purposes of Part 5, Division 2 of the Superannuation Industry (Supervision) Act 1993 (Aust) and that is regulated by the Australian Prudential Regulation Authority
 
 **automatic enrolment rules** means [sections 10 to 21](#DLM378830)
 
@@ -213,6 +215,7 @@ This Act is the KiwiSaver Act 2006.
 **member’s accumulation**, in relation to a member of a KiwiSaver scheme or a member of a registered superannuation scheme, means the net value of the total of—
 
 - (a) the member’s contributions; and
+- (ab) an amount that was transferred from an Australian complying superannuation scheme and contributed to a KiwiSaver scheme; and
 - (b) any vested employer contributions in respect of the member; and
 - (c) any fee subsidies paid in respect of the member; and
 - (d) the Crown contribution paid in respect of the member
@@ -324,6 +327,7 @@ This Act is the KiwiSaver Act 2006.
 <details><summary>Amendment history</summary>
 
 - Section 4(1) **administration manager**: inserted, on 1 May 2011, by [section 4(7)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638121) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 4(1) **Australian complying superannuation scheme**: inserted, on 1 July 2013, by [section 176(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546428) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 4(1) **benefit**: inserted, on 1 May 2011, by [section 4(7)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638121) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 4(1) **complying superannuation fund**: inserted, on 1 July 2007, by [section 221](81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401663) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 4(1) **complying superannuation fund**: amended, on 1 April 2008, pursuant to [section ZA 1(1)](../2007/97-income-tax-act-2007.md#DLM1523174) of the Income Tax Act 2007 (2007 No 97).
@@ -354,6 +358,7 @@ This Act is the KiwiSaver Act 2006.
 - Section 4(1) **KiwiSaver scheme**: amended, on 1 May 2011, by [section 4(3)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638121) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 4(1) **KiwiSaver scheme**: amended, on 1 April 2008, by [section 27(9)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) **manager**: inserted, on 1 May 2011, by [section 4(7)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638121) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 4(1) **member's accumulation** paragraph (ab): inserted, on 1 July 2013, by section 176(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 4(1) **New Zealand resident**: inserted, on 1 May 2011, by [section 4(7)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638121) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 4(1) **nominated person**: inserted, on 1 May 2011, by [section 4(7)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638121) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 4(1) **nominee**: inserted, on 1 May 2011, by [section 4(7)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638121) of the KiwiSaver Amendment Act 2011 (2011 No 8).
@@ -1593,11 +1598,12 @@ This subpart applies when, because of a mistake,—
 - (b) ending on the earlier of—
   - (i) 3 months after the mistake is discovered by the person’s KiwiSaver scheme provider:
   - (ii) 3 months after the mistake is notified to the provider by the Commissioner or another person:
-  - (iii) the day the provider pays the member’s accumulation for the person to the Commissioner.
+  - (iii) the day the provider pays the amount of the member's accumulation, less the amount that was transferred from an Australian complying superannuation scheme for the person to the Commissioner.
 
 <details><summary>Amendment history</summary>
 
 - Section 59B: inserted (with effect on 1 July 2007), on 19 December 2007, by [section 47](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107235) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 59B(2)(b)(iii): amended, on 1 July 2013, by [section 183](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546438) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -1634,10 +1640,14 @@ This subpart applies when, because of a mistake,—
 (2) The relevant provider must immediately—
 
 - (a) provide the Commissioner with a notice stating, for the relevant person:
-  - (i) the amount of contributions received directly by the provider (not via the Commissioner) and when they were received; and
+  - (i) the amount of contributions received directly by the provider (not via the Commissioner), when they were received, and (if available) who they were paid by; and
   - (ii) the amounts paid out by the provider under a mortgage diversion facility, and when they were paid out; and
   - (iii) the amounts paid out by the provider to the person as permitted withdrawals, when they were paid out, the types of permitted withdrawals, and the amount of Crown contributions included in the permitted withdrawals; and
-- (b) pay the member’s accumulation for the person to the Commissioner, if the provider has not already done so.
+- (b) pay the amount of the member's accumulation, less the amount that was transferred from an Australian complying superannuation scheme, for the person to the Commissioner, if the provider has not already done so; and
+- (c) pay the amount that was transferred from an Australian complying superannuation scheme (the **transferor scheme**) or the amount of the member's accumulation (whichever amount is smaller), for the person to––
+  - (i) the transferor scheme; or
+  - (ii) an Australian complying superannuation scheme chosen by the person; or
+  - (iii) an Australian complying superannuation scheme chosen by the Commissioner, if the person does not choose one and it is not appropriate to pay to the transferor scheme.
 
 (3) The Commissioner must pay, in accordance with subsection (4), as soon as practicable and without further authority than this section, an amount (the **refund amount**) equal to the total of—
 
@@ -1645,12 +1655,13 @@ This subpart applies when, because of a mistake,—
   - (i) the amounts paid out by the provider under a mortgage diversion facility:
   - (ii) the amounts paid out by the provider to the person as permitted withdrawals, excluding the amount of Crown contributions included in the permitted withdrawals:
   - (iii) Crown contributions:
+  - (iv) the amount that was transferred from an Australian complying superannuation scheme:
 - (b) the contributions held in respect of the person in the holding account described in [section 72](#DLM379049), net of interest under [section 84](#DLM379063):
-- (c) the total amount of interest that the Commissioner would be liable for under [section 84](#DLM379063) on contributions described in paragraphs (a) and (b), excluding amounts described in paragraph (a)(i) to (iii) on a first-in first-out basis. For the purposes of calculating the amount of interest payable on the relevant contributions, the interest period in [section 87](#DLM379071) is treated as the number of days in the period—
+- (c) the total amount of interest that the Commissioner would be liable for under [section 84](#DLM379063) on contributions described in paragraphs (a) and (b), excluding amounts described in paragraph (a)(i) to (iv) on a first-in first-out basis. For the purposes of calculating the amount of interest payable on the relevant contributions, the interest period in [section 87](#DLM379071) is treated as the number of days in the period—
   - (i) beginning on the day the Commissioner received the contribution or the provider received the contribution (if the contribution was not via the Commissioner):
   - (ii) ending with the day that the Commissioner pays the refund amount under this section.
 
-(4) The refund amount must be paid to the person, their employer, the Crown, and any other person making a contribution in respect of the person, in proportion to the Commissioner’s best estimate of what they contributed, taking into account amounts described in subsection (3)(a)(i) and (ii).
+(4) The refund amount must be paid to the person, their employer, the Crown, and any other person making a contribution in respect of the person, in proportion to the Commissioner’s best estimate of what they contributed, taking into account amounts described in subsection (3)(a)(i) to (iv).
 
 (5) When the Commissioner has paid the refund amount, the amount of member’s accumulation for the person previously paid to the Commissioner (the **accumulation money**), and the contributions held by the Commissioner in respect of the person in the holding account described in [section 72](#DLM379049) including interest under [section 84](#DLM379063) (the **holding account money**) are treated in the following ways:
 
@@ -1660,7 +1671,12 @@ This subpart applies when, because of a mistake,—
 <details><summary>Amendment history</summary>
 
 - Section 59D: inserted (with effect on 1 July 2007), on 19 December 2007, by [section 47](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107235) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 59D(4): amended (with effect on 1 July 2007), on 6 October 2009, by [section 720](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401727) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 59D(2)(a)(i): amended, on 1 July 2013, by [section 184(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546439) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 59D(2)(b): replaced, on 1 July 2013, by [section 184(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546439) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 59D(2)(c): inserted, on 1 July 2013, by [section 184(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546439) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 59D(3)(a)(iv): inserted, on 1 July 2013, by [section 184(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546439) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 59D(3)(c): amended, on 1 July 2013, by [section 184(4)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546439) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 59D(4): amended, on 1 July 2013, by [section 184(5)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546439) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -5342,7 +5358,7 @@ Any person referred to in [clause 2](#DLM379489) of the KiwiSaver scheme rules w
 
 #### 197 Offence to fail to provide information under this Part
 
-(1) Every person commits an offence against this Part, and is liable on summary conviction to a fine not exceeding the amount set out in [section 199](#DLM379436), who fails without reasonable excuse, as and when required by this Part or any regulations made under [section 228](#DLM379479),—
+(1) Every person commits an offence against this Part, and is liable on conviction to a fine not exceeding the amount set out in [section 199](#DLM379436), who fails without reasonable excuse, as and when required by this Part or any regulations made under [section 228](#DLM379479),—
 
 - (a) to deliver any paper, document, record, report, copy, thing, or certificate; or
 - (b) to allow a person to look at a paper, document, record, report, copy, or thing; or
@@ -5357,6 +5373,7 @@ Any person referred to in [clause 2](#DLM379489) of the KiwiSaver scheme rules w
 
 <details><summary>Amendment history</summary>
 
+- Section 197(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 197(2): amended, on 1 May 2011, by [section 50(a)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638435) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 197(2)(a): amended, on 1 May 2011, by [section 50(b)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638435) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 197(2)(b): amended, on 1 May 2011, by [section 50(b)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638435) of the KiwiSaver Amendment Act 2011 (2011 No 8).
@@ -5368,7 +5385,7 @@ Any person referred to in [clause 2](#DLM379489) of the KiwiSaver scheme rules w
 
 #### 198 Other offences under this Part
 
-(1) Every person commits an offence, and is liable on summary conviction to a fine not exceeding the amount set out in [section 199](#DLM379436), who knowingly or recklessly—
+(1) Every person commits an offence, and is liable on conviction to a fine not exceeding the amount set out in [section 199](#DLM379436), who knowingly or recklessly—
 
 - (a) fails to carry out any direction or order of the FMA made under [section 169(4)(a) or (b)](#DLM379196); or
 - (b) fails to designate or appoint an independent trustee, if required to do so under [section 172](#DLM379199); or
@@ -5382,6 +5399,7 @@ Any person referred to in [clause 2](#DLM379489) of the KiwiSaver scheme rules w
 
 <details><summary>Amendment history</summary>
 
+- Section 198(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 198(1)(a): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
@@ -6033,6 +6051,7 @@ A Crown contribution paid in respect of a member of a KiwiSaver scheme under [se
   - (ii) half of the person’s contributions to their complying superannuation funds, but limited to 4% of their annual gross base salary or wages for each complying superannuation fund:
 - (ia) an amount may not be diverted if it was received by the relevant provider before the provider has received from the person a request to divert amounts under the mortgage diversion facility:
 - (j) employer contributions may not be diverted:
+- (jb) an amount that was transferred from an Australian complying superannuation scheme may not be diverted:
 - (k) the facility is available for new mortgages and existing mortgages.
 
 (3) The regulations may specify all or any of the terms and conditions that apply to the mortgage diversion facility, including—
@@ -6059,6 +6078,7 @@ A Crown contribution paid in respect of a member of a KiwiSaver scheme under [se
 - Section 229(2)(i): substituted, on 19 December 2007, by [section 99(7)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107336) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 229(2)(i): amended (with effect on 1 July 2008), on 6 October 2009, by [section 732(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178979) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 229(2)(ia): inserted (with effect on 1 July 2008), on 6 October 2009, by [section 732(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178979) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 229(2)(jb): inserted, on 1 July 2013, by [section 188](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546442) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -6423,6 +6443,18 @@ If requested by the trustee, the manager must—
 
 </details>
 
+<a id="DLM5345326"></a>
+
+#### 4B Amounts from Australian complying superannuation schemes
+
+A member may withdraw the amount that was transferred from an Australian complying superannuation scheme (disregarding any positive or negative returns for the purpose of calculating that amount), if the member is 60 years or more and the member's retirement (as that term is defined in regulation 6.01(7) of the Superannuation Industry (Supervision) Regulations 1994 (Aust), with necessary modification for KiwiSaver scheme trustees (in the case of a restricted KiwiSaver scheme) or the manager (in the case of any other KiwiSaver scheme)) is taken to have occurred.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 4B: inserted, on 1 July 2013, by [section 189(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546443) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
+
 <a id="DLM379494"></a>
 
 #### 5 Trustees and managers must pay permitted withdrawal as lump sum
@@ -6486,7 +6518,10 @@ A trustee (in the case of a restricted KiwiSaver scheme) or the manager (in the 
   - (i) the land is, or is intended to be, the principal place of residence for the member or for the member and members of the member’s family; and
   - (ii) the member is a qualifying person under the regulations.
 
-(4) A member may not make a withdrawal under this clause of more than an amount equal to the member’s accumulation less the amount of the Crown contribution (disregarding any positive or negative returns for the purpose of calculating the amount of the Crown contribution) at the time of the withdrawal.
+(4) A member may not make a withdrawal under this clause of more than an amount equal to the member's accumulation, at the time of the withdrawal, less the total of the following 2 amounts:
+
+- (a) the amount of the Crown contribution (disregarding any positive or negative returns for the purpose of calculating the amount of the Crown contribution):
+- (b) the amount that was transferred from an Australian complying superannuation scheme (disregarding any positive or negative returns for the purpose of calculating that amount).
 
 (5) If a person holds an estate in land in any of the following circumstances, that estate must be disregarded for the purposes of subclause (3)(b)(ii):
 
@@ -6511,6 +6546,7 @@ A trustee (in the case of a restricted KiwiSaver scheme) or the manager (in the 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 8(1): substituted, on 6 October 2009, by [section 733(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178980) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Schedule 1 clause 8(4): replaced, on 1 July 2013, by [section 189(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546443) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Schedule 1 clause 8(5): amended (with effect on 1 July 2010), on 21 December 2010, by [section 180(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353331) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Schedule 1 clause 8(5)(ab): inserted (with effect on 1 July 2010), on 21 December 2010, by [section 180(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353331) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Schedule 1 clause 8(6): amended (with effect on 1 July 2010), on 21 December 2010, by [section 180(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353331) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -6610,9 +6646,15 @@ If a member dies, the trustees (in the case of a restricted KiwiSaver scheme) or
 
 #### 14 Withdrawal or transfer to foreign scheme in cases of permanent emigration
 
-(1) A member may, on application to the trustees (in the case of a restricted KiwiSaver scheme) or the manager (in the case of any other KiwiSaver scheme), and no earlier than 1 year after the member’s permanent emigration from New Zealand, withdraw an amount equal to the value of the member’s accumulation less the amount of the Crown contribution arising from a tax credit under [section MK 1](../2007/97-income-tax-act-2007.md#DLM1518600) of the Income Tax Act 2007 (disregarding any positive or negative returns for the purposes of calculating that amount of Crown contribution) on the date of withdrawal.
+(1) Subject to [clause 14B](#DLM5345337), a member may, on application to the trustees (in the case of a restricted KiwiSaver scheme) or the manager (in the case of any other KiwiSaver scheme), and no earlier than 1 year after the member's permanent emigration from New Zealand, withdraw an amount equal to the member's accumulation, at the time of the withdrawal, less the total of the following 2 amounts:
 
-(2) A member may, on application to the trustees (in the case of a restricted KiwiSaver scheme) or the manager (in the case of any other KiwiSaver scheme), at any time after the member’s permanent emigration from New Zealand, have the trustees or manager (as the case may be) transfer the member’s accumulation less the amount of Crown contribution arising from a tax credit under [section MK 1](../2007/97-income-tax-act-2007.md#DLM1518600) of the Income Tax Act 2007 (disregarding any positive or negative returns for the purposes of calculating that amount of Crown contribution) to a foreign superannuation scheme authorised for that purpose under regulations made under [section 228](#DLM379479).
+- (a) the amount of the Crown contribution arising from a tax credit under [section MK 1](../2007/97-income-tax-act-2007.md#DLM1518600) of the Income Tax Act 2007 (disregarding any positive or negative returns for the purpose of calculating the amount of the Crown contribution):
+- (b) the amount that was transferred from an Australian complying superannuation scheme (disregarding any positive or negative returns for the purpose of calculating that amount).
+
+(2) Subject to [clause 14B](#DLM5345337), a member may, on application to the trustees (in the case of a restricted KiwiSaver scheme) or the manager (in the case of any other KiwiSaver scheme), at any time after the member's permanent emigration from New Zealand, have the trustees or the manager (as the case may be) transfer to a foreign superannuation scheme authorised for that purpose under regulations made under [section 228](#DLM379479) the member's accumulation, less the total of the following 2 amounts:
+
+- (a) the amount of the Crown contribution arising from a tax credit under [section MK 1](../2007/97-income-tax-act-2007.md#DLM1518600) of the Income Tax Act 2007 (disregarding any positive or negative returns for the purpose of calculating the amount of the Crown contribution):
+- (b) the amount that was transferred from an Australian complying superannuation scheme (disregarding any positive or negative returns for the purpose of calculating that amount).
 
 (3) An application under subclause (1) or (2) must be in the form required by the trustees or manager (as the case may be) and must include—
 
@@ -6625,15 +6667,36 @@ If a member dies, the trustees (in the case of a restricted KiwiSaver scheme) or
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 14(1): amended, on 1 May 2011, by [section 54(12)(a)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638439) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Schedule 1 clause 14(1): amended (with effect on 1 April 2008), on 6 October 2009, by [section 733(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178980) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Schedule 1 clause 14(1): amended, on 1 July 2007, by section [69(2)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408530) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Schedule 1 clause 14(2): amended, on 1 May 2011, by [section 54(12)(a)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638439) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Schedule 1 clause 14(2): amended, on 1 April 2008, by [section 102(9)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107341) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Schedule 1 clause 14(2): amended (with effect on 1 July 2007), on 19 December 2007, by [section 102(8)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107341) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Schedule 1 clause 14(1): replaced, on 1 July 2013, by [section 189(4)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546443) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Schedule 1 clause 14(2): replaced, on 1 July 2013, by [section 189(4)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546443) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Schedule 1 clause 14(3): amended, on 1 May 2011, by [section 54(12)(b)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638439) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Schedule 1 clause 14(3)(b): amended, on 1 May 2011, by [section 54(12)(b)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638439) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Schedule 1 clause 14(4): amended, on 1 May 2011, by [section 54(12)(b)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638439) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+
+</details>
+
+<a id="DLM5345337"></a>
+
+#### 14B Exceptions to clause 14 for Australian permanent emigration
+
+(1) For a KiwiSaver scheme (but not for a complying superannuation fund) a member may not withdraw any amount, or have the trustees or the manager (as the case may be) transfer any amount, after the member's permanent emigration to Australia, except as provided by this clause.
+
+(2) At any time after the member's permanent emigration to Australia, a member may, on application to the trustees (in the case of a restricted KiwiSaver scheme) or the manager (in the case of any other KiwiSaver scheme), have the trustees or the manager (as the case may be) transfer the member's accumulation to an Australian complying superannuation scheme.
+
+(3) As soon as practicable after receiving a satisfactory application, the trustees or the manager (as the case may be) must transfer the whole of the member's accumulation to the relevant Australian complying superannuation scheme and provide that scheme with any necessary information it reasonably requires.
+
+(4) An application under subclause (2) must be in the form required by the trustees or the manager (as the case may be) and must include––
+
+- (a) a completed statutory declaration in respect of the member to the effect that the member has permanently emigrated to Australia; and
+- (b) proof to the satisfaction of the trustees or the manager (as the case may be)––
+  - (i) of the member's departure from New Zealand (*see*, for examples of proof: [clause 14(3)(b)(i)](#DLM379709)); and
+  - (ii) that the member has resided at an Australian address at some time following the member's departure from New Zealand.
+
+(5) The trustees or the manager (as the case may be) may require that any other documents, things, or information produced in an application under subclause (2) be verified by oath, statutory declaration, or otherwise.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 14B: inserted, on 1 July 2013, by [section 189(5)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546443) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -7018,7 +7081,7 @@ Unless the context otherwise requires, a reference (express or implied) to the d
 
 ### 1 General
 
-This is a reprint of the KiwiSaver Act 2006. The reprint incorporates all the amendments to the Act as at 1 April 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the KiwiSaver Act 2006. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -7061,6 +7124,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88): [sections 228–238](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505232)
 
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
+
 Student Loan Scheme Act 2011 (2011 No 62): [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446)
 
 Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63): [sections 210](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819777), [211](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389054)
@@ -7077,7 +7142,7 @@ Financial Markets Authority Act 2011 (2011 No 5): [sections 82](../2011/5-financ
 
 Taxation (GST and Remedial Matters) Act 2010 (2010 No 130): [sections 172–180](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425836)
 
-Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109): [sections 176(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546428), [177–182](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955223), [185–187](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546440)
+Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109): [sections 176–189](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546428)
 
 Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
