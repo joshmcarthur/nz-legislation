@@ -10,9 +10,9 @@ gazetted: "1998-12-17"
 
 # Biosecurity (Bovine Tuberculosis–Otago Land Levy) Order 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/442-biosecurity-bovine-tuberculosisotago-land-levy-order-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/442-biosecurity-bovine-tuberculosisotago-land-levy-order-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/442-biosecurity-bovine-tuberculosisotago-land-levy-order-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/442/en/2012-09-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/442-biosecurity-bovine-tuberculosisotago-land-levy-order-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/442-biosecurity-bovine-tuberculosisotago-land-levy-order-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/442-biosecurity-bovine-tuberculosisotago-land-levy-order-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/442/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 September 2012
+**Version as at:** 1 July 2013
 
 Michael Hardie Boys, Governor-General
 
@@ -52,8 +52,6 @@ Pursuant to [section 90](../../../act/public/1993/95-biosecurity-act-1993.md#DLM
 
 In this order, unless the context otherwise requires,—
 
-**Board** has the same meaning as in the [Biosecurity (National Bovine Tuberculosis Pest Management Plan) Order 1998](179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md#DLM251983)
-
 **common costs** has the same meaning as in the [Biosecurity (National Bovine Tuberculosis Pest Management Plan) Order 1998](179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md#DLM251983)
 
 **district valuation roll** has the same meaning as in [section 2(1)](../../../act/public/1998/69-rating-valuations-act-1998.md#DLM427402) of the Rating Valuations Act 1998; and includes a roll deemed to have been approved in accordance with [section 59(3)](../../../act/public/1998/69-rating-valuations-act-1998.md#DLM427724) of that Act
@@ -73,13 +71,15 @@ In this order, unless the context otherwise requires,—
 
 **rural property** means a rating unit with a property category recorded by the territorial authority in accordance with rules made under the [Rating Valuations Act 1998](../../../act/public/1998/69-rating-valuations-act-1998.md#DLM427296) that has, on 1 July in the financial year in which the levy is payable, a first character of A, D, P, S, H, L, or F
 
+**TBfree New Zealand** means TBfree New Zealand Limited
+
 **tuberculosis vector risk area** has the same meaning as in the [Biosecurity (National Bovine Tuberculosis Pest Management Plan) Order 1998](179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md#DLM251983)
 
 **vector control** has the same meaning as in the [Biosecurity (National Bovine Tuberculosis Pest Management Plan) Order 1998](179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md#DLM251983).
 
 <details><summary>Amendment history</summary>
 
-- Clause 2 **Board**: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Clause 2 **Board**: revoked, on 1 July 2013, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/201-biosecurity-bovine-tuberculosisotago-land-levy-amendment-order-2013.md) of the Biosecurity (Bovine Tuberculosis—Otago Land Levy) Amendment Order 2013 (SR 2013/201).
 - Clause 2 **capital value**: revoked, on 1 July 2004, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/183-biosecurity-bovine-tuberculosis-otago-land-levy-amendment-order-2004.md) of the Biosecurity (Bovine Tuberculosis—Otago Land Levy) Amendment Order 2004 (SR 2004/183).
 - Clause 2 **common costs**: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Clause 2 **land value**: inserted, on 1 July 2004, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/183-biosecurity-bovine-tuberculosis-otago-land-levy-amendment-order-2004.md) of the Biosecurity (Bovine Tuberculosis—Otago Land Levy) Amendment Order 2004 (SR 2004/183).
@@ -90,6 +90,7 @@ In this order, unless the context otherwise requires,—
 - Clause 2 **regional vector control zone**: revoked, on 1 July 2004, by [clause 3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/183-biosecurity-bovine-tuberculosis-otago-land-levy-amendment-order-2004.md) of the Biosecurity (Bovine Tuberculosis—Otago Land Levy) Amendment Order 2004 (SR 2004/183).
 - Clause 2 **rural property**: amended, on 1 July 2003, by [section 137(1)](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 - Clause 2 **separately rateable property**: revoked, on 1 July 2003, by [section 137(1)](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Clause 2 **TBfree New Zealand**: inserted, on 1 July 2013, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/201-biosecurity-bovine-tuberculosisotago-land-levy-amendment-order-2013.md) of the Biosecurity (Bovine Tuberculosis—Otago Land Levy) Amendment Order 2013 (SR 2013/201).
 - Clause 2 **tuberculosis vector risk area**: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Clause 2 **vector control**: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
@@ -99,10 +100,11 @@ In this order, unless the context otherwise requires,—
 
 #### 3 Levy imposed
 
-This order imposes a levy payable to the Board for the purposes of partially funding the implementation of the National Bovine Tuberculosis Pest Management Plan.
+This order imposes a levy payable to TBfree New Zealand for the purposes of partially funding the implementation of the National Bovine Tuberculosis Pest Management Plan.
 
 <details><summary>Amendment history</summary>
 
+- Clause 3: amended, on 1 July 2013, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/201-biosecurity-bovine-tuberculosisotago-land-levy-amendment-order-2013.md) of the Biosecurity (Bovine Tuberculosis—Otago Land Levy) Amendment Order 2013 (SR 2013/201).
 - Clause 3: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
@@ -154,9 +156,16 @@ where—
 
 <a id="DLM269273"></a>
 
-#### 6 Levy payable to Board
+#### 6 Levy payable to TBfree New Zealand
 
-The levy payable by the occupier in accordance with [clause 4](#DLM269265) is payable directly to the Board.
+The levy payable by the occupier in accordance with [clause 4](#DLM269265) is payable directly to TBfree New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Clause 6 heading: amended, on 1 July 2013, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/201-biosecurity-bovine-tuberculosisotago-land-levy-amendment-order-2013.md) of the Biosecurity (Bovine Tuberculosis—Otago Land Levy) Amendment Order 2013 (SR 2013/201).
+- Clause 6: amended, on 1 July 2013, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/201-biosecurity-bovine-tuberculosisotago-land-levy-amendment-order-2013.md) of the Biosecurity (Bovine Tuberculosis—Otago Land Levy) Amendment Order 2013 (SR 2013/201).
+
+</details>
 
 <a id="DLM269274"></a>
 
@@ -168,12 +177,20 @@ The money raised by the levy must be spent on the common costs and vector contro
 
 #### 8 Consultation
 
-The Board must, before the end of each financial year,—
+TBfree New Zealand (or, before 1 July 2013, the Animal Health Board (Incorporated)) must, before the end of each financial year,—
 
 - (a) send to each occupier of a rural property in the Otago Region, a document setting out the proposed vector control programme for the Otago Region for the next financial year:
-- (b) give each occupier the opportunity to express the occupier's views to the Board—
+- (b) give each occupier the opportunity to express the occupier's views to TBfree New Zealand (or, before 1 July 2013, the Animal Health Board (Incorporated))—
   - (i) in writing; or
-  - (ii) at public meetings convened by the Board in the Otago Region.
+  - (ii) at public meetings convened by TBfree New Zealand (or, before 1 July 2013, the Animal Health Board (Incorporated)) in the Otago Region.
+
+<details><summary>Amendment history</summary>
+
+- Clause 8: amended, on 1 July 2013, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/201-biosecurity-bovine-tuberculosisotago-land-levy-amendment-order-2013.md) of the Biosecurity (Bovine Tuberculosis—Otago Land Levy) Amendment Order 2013 (SR 2013/201).
+- Clause 8(b): amended, on 1 July 2013, by [clause 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/201-biosecurity-bovine-tuberculosisotago-land-levy-amendment-order-2013.md) of the Biosecurity (Bovine Tuberculosis—Otago Land Levy) Amendment Order 2013 (SR 2013/201).
+- Clause 8(b)(ii): amended, on 1 July 2013, by [clause 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/201-biosecurity-bovine-tuberculosisotago-land-levy-amendment-order-2013.md) of the Biosecurity (Bovine Tuberculosis—Otago Land Levy) Amendment Order 2013 (SR 2013/201).
+
+</details>
 
 <a id="DLM269276"></a>
 
@@ -207,11 +224,11 @@ The rate of levy fixed under [clause 12](#DLM269281) must not exceed 0.065% of t
 
 <a id="DLM269281"></a>
 
-#### 12 Board to fix actual rate of levy
+#### 12 TBfree New Zealand to fix actual rate of levy
 
-(1) In each financial year, the Board must fix the rate of levy payable.
+(1) In each financial year, TBfree New Zealand must fix the rate of levy payable.
 
-(2) The Board must not fix the rate of levy before complying with [clause 8](#DLM269275).
+(2) TBfree New Zealand must not fix the rate of levy before complying with [clause 8](#DLM269275).
 
 (3) The rate of levy must be calculated by—
 
@@ -221,6 +238,9 @@ The rate of levy fixed under [clause 12](#DLM269281) must not exceed 0.065% of t
 <details><summary>Amendment history</summary>
 
 - Clause 12: substituted, on 1 July 2004, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/183-biosecurity-bovine-tuberculosis-otago-land-levy-amendment-order-2004.md) of the Biosecurity (Bovine Tuberculosis—Otago Land Levy) Amendment Order 2004 (SR 2004/183).
+- Clause 12 heading: amended, on 1 July 2013, by [clause 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/201-biosecurity-bovine-tuberculosisotago-land-levy-amendment-order-2013.md) of the Biosecurity (Bovine Tuberculosis—Otago Land Levy) Amendment Order 2013 (SR 2013/201).
+- Clause 12(1): amended, on 1 July 2013, by [clause 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/201-biosecurity-bovine-tuberculosisotago-land-levy-amendment-order-2013.md) of the Biosecurity (Bovine Tuberculosis—Otago Land Levy) Amendment Order 2013 (SR 2013/201).
+- Clause 12(2): amended, on 1 July 2013, by [clause 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/201-biosecurity-bovine-tuberculosisotago-land-levy-amendment-order-2013.md) of the Biosecurity (Bovine Tuberculosis—Otago Land Levy) Amendment Order 2013 (SR 2013/201).
 
 </details>
 
@@ -228,25 +248,29 @@ The rate of levy fixed under [clause 12](#DLM269281) must not exceed 0.065% of t
 
 #### 13 Notification of rate of levy
 
-The rate of levy payable must be published by the Board in the *Gazette*, the *Otago Daily Times*, and *The Southland Times* not later than 1 December in each financial year.
+The rate of levy payable must be published by TBfree New Zealand in the *Gazette*, the *Otago Daily Times*, and *The Southland Times* not later than 1 December in each financial year.
 
 <details><summary>Amendment history</summary>
 
 - Clause 13: substituted, on 1 July 2004, by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/183-biosecurity-bovine-tuberculosis-otago-land-levy-amendment-order-2004.md) of the Biosecurity (Bovine Tuberculosis—Otago Land Levy) Amendment Order 2004 (SR 2004/183).
+- Clause 13: amended, on 1 July 2013, by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/201-biosecurity-bovine-tuberculosisotago-land-levy-amendment-order-2013.md) of the Biosecurity (Bovine Tuberculosis—Otago Land Levy) Amendment Order 2013 (SR 2013/201).
 
 </details>
 
 <a id="DLM269285"></a>
 
-#### 14 Provision of district valuation rolls to Board
+#### 14 Provision of district valuation rolls to TBfree New Zealand
 
-To enable the Board to determine the amounts of levy payable by each occupier, each territorial authority wholly or partially in the Otago Region must,—
+To enable TBfree New Zealand to determine the amounts of levy payable by each occupier, each territorial authority wholly or partially in the Otago Region must,—
 
-- (a) on or before 15 July in each year, make a return to the Board containing the information in its district valuation roll on 1 July and the supporting information relating to property categories that the territorial authority is required to maintain in accordance with rules made under the [Rating Valuations Act 1998](../../../act/public/1998/69-rating-valuations-act-1998.md#DLM427296).
+- (a) on or before 15 July in each year, make a return to TBfree New Zealand containing the information in its district valuation roll on 1 July and the supporting information relating to property categories that the territorial authority is required to maintain in accordance with rules made under the [Rating Valuations Act 1998](../../../act/public/1998/69-rating-valuations-act-1998.md#DLM427296).
 - (b) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
+- Clause 14 heading: amended, on 1 July 2013, by [clause 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/201-biosecurity-bovine-tuberculosisotago-land-levy-amendment-order-2013.md) of the Biosecurity (Bovine Tuberculosis—Otago Land Levy) Amendment Order 2013 (SR 2013/201).
+- Clause 14: amended, on 1 July 2013, by [clause 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/201-biosecurity-bovine-tuberculosisotago-land-levy-amendment-order-2013.md) of the Biosecurity (Bovine Tuberculosis—Otago Land Levy) Amendment Order 2013 (SR 2013/201).
+- Clause 14(a): amended, on 1 July 2013, by [clause 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/201-biosecurity-bovine-tuberculosisotago-land-levy-amendment-order-2013.md) of the Biosecurity (Bovine Tuberculosis—Otago Land Levy) Amendment Order 2013 (SR 2013/201).
 - Clause 14(b): revoked, on 1 July 2004, by [clause 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/183-biosecurity-bovine-tuberculosis-otago-land-levy-amendment-order-2004.md) of the Biosecurity (Bovine Tuberculosis—Otago Land Levy) Amendment Order 2004 (SR 2004/183).
 
 </details>
@@ -275,10 +299,12 @@ The levies determined or fixed under this order are exclusive of goods and servi
 
 #### 16 Auditor's remuneration
 
-A person appointed as an auditor under [section 100P](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4758118) of the Biosecurity Act 1993 must be remunerated by the Board at a rate determined by the Minister after consultation with the Board.
+A person appointed as an auditor under [section 100P](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4758118) of the Biosecurity Act 1993 must be remunerated by TBfree New Zealand at a rate determined by the Minister after consultation with TBfree New Zealand (or, if the consultation occurred before 1 July 2013, the Animal Health Board (Incorporated)).
 
 <details><summary>Amendment history</summary>
 
+- Clause 16: amended, on 1 July 2013, by [clause 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/201-biosecurity-bovine-tuberculosisotago-land-levy-amendment-order-2013.md) of the Biosecurity (Bovine Tuberculosis—Otago Land Levy) Amendment Order 2013 (SR 2013/201).
+- Clause 16: amended, on 1 July 2013, by [clause 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/201-biosecurity-bovine-tuberculosisotago-land-levy-amendment-order-2013.md) of the Biosecurity (Bovine Tuberculosis—Otago Land Levy) Amendment Order 2013 (SR 2013/201).
 - Clause 16: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
@@ -333,55 +359,11 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in *Gazette*: 17 December 1998.
 
-**Local Government (Rating) Act 2002**
-
-2002-03-30
-
-see section 2
-
-#### 1 Title
-
-This Act is the [Local Government (Rating) Act 2002](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM131393).
-
-## Part 1 Preliminary and key provisions
-
-### Subpart 1 Preliminary provisions
-
-#### 2 Commencement
-
-(1) Section 137(1), so far as it relates to the item relating to section 122ZAA of the Local Government Act 1974 in Schedule 5, comes into force on the day after the date on which this Act receives the Royal assent.
-
-(2) The following provisions come into force on the day after the date on which this Act receives the Royal assent, but only for the purpose of rating in a financial year that begins on or after 1 July 2003:
-
-- (a) section 11, so far as it relates to district valuation rolls; and
-- (b) section 137(1), so far as it relates to—
-  - (i) Schedule 4; and
-  - (ii) items relating to the Rating Valuations Regulations 1998 in Schedule 5.
-
-(3) The following provisions come into force on 30 April 2003:
-
-- (a) section 11, so far as it relates to rating information databases; and
-- (b) sections 27 to 36.
-
-(4) The rest of this Act comes into force on 1 July 2003.
-
-## Part 5 Replacement of rates and miscellaneous matters
-
-### Subpart 2 Miscellaneous matters
-
-### Amendments, savings, repeals of other enactments, and transitional provisions
-
-#### 137 Amendments to other enactments
-
-(1) The Acts and regulations specified in Schedules 4 and 5 are amended in the manner indicated in those schedules.
-
-(2) However, those Acts and regulations continue in force as if they had not been amended to the extent necessary for the levying and collection of rates made or levied for the financial year ending on 30 June 2003 or a previous financial year.
-
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Biosecurity (Bovine Tuberculosis–Otago Land Levy) Order 1998. The reprint incorporates all the amendments to the order as at 18 September 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Biosecurity (Bovine Tuberculosis–Otago Land Levy) Order 1998. The reprint incorporates all the amendments to the order as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -421,6 +403,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Biosecurity (Bovine Tuberculosis—Otago Land Levy) Amendment Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/201-biosecurity-bovine-tuberculosisotago-land-levy-amendment-order-2013.md) (SR 2013/201)
 
 Biosecurity Law Reform Act 2012 (2012 No 73): [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552)
 
