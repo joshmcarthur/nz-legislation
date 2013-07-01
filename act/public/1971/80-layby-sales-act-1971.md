@@ -9,9 +9,9 @@ assent: "1971-12-08"
 
 # Layby Sales Act 1971
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/80-layby-sales-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/80-layby-sales-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/80-layby-sales-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/80/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/80-layby-sales-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/80-layby-sales-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/80-layby-sales-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/80/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 December 2007
+**Version as at:** 1 July 2013
 
 **Assent:** 8 December 1971
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Economic Development.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 An Act to reform the law relating to layby sales of certain goods
 
@@ -113,11 +113,17 @@ provided that where delivery has been delayed through the fault of the buyer, th
 
 (3) Where the seller cancels a layby sale he shall, upon request, give to the buyer free of charge a statement complying with subsection (1) and, if the address of the buyer is known to the seller, he shall, whether the buyer requests it or not, give to the buyer, free of charge, such a statement within 7 days after the date of cancellation.
 
-(4) Every seller who makes default in complying with subsection (1) or subsection (3) commits an offence and is liable on summary conviction to a fine not exceeding $200.
+(4) Every seller who makes default in complying with subsection (1) or subsection (3) commits an offence and is liable on conviction to a fine not exceeding $200.
 
 (5) Nothing in this section shall apply in respect of any layby sale under which the purchase price does not exceed $10.
 
 Lay-by Sales Act 1943 s 9(2) (NSW)
+
+<details><summary>Amendment history</summary>
+
+- Section 7(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM405304"></a>
 
@@ -267,7 +273,7 @@ Nothing in this Act shall derogate from the provisions of the [Door to Door Sale
 
 ### 1 General
 
-This is a reprint of the Layby Sales Act 1971. The reprint incorporates all the amendments to the Act as at 3 December 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Layby Sales Act 1971. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -307,6 +313,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
 
