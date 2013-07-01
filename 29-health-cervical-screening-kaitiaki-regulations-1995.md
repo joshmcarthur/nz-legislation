@@ -10,9 +10,9 @@ gazetted: "1995-03-02"
 
 # Health (Cervical Screening (Kaitiaki)) Regulations 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/29-health-cervical-screening-kaitiaki-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/29-health-cervical-screening-kaitiaki-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/29-health-cervical-screening-kaitiaki-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/29/en/1995-03-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/29-health-cervical-screening-kaitiaki-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/29-health-cervical-screening-kaitiaki-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/29-health-cervical-screening-kaitiaki-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/29/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 March 1995
+**Version as at:** 1 July 2013
 
 Catherine A Tizard, Governor-General
 
@@ -177,23 +177,19 @@ Pursuant to [sections 74A](../../../act/public/1956/65-health-act-1956.md#DLM307
 
 #### 11 Offences
 
-Every person commits an offence and is liable on summary conviction to a fine not exceeding $500 who, without lawful excuse,—
+Every person commits an offence and is liable on conviction to a fine not exceeding $500 who, without lawful excuse,—
 
 - (a) in contravention of [regulation 3(1)](#DLM198888), discloses, under [section 74A(5)(f)](../../../act/public/1956/65-health-act-1956.md#DLM307229) of the Act, any protected information without the approval of the Group; or
 - (b) in contravention of [regulation 3(2)](#DLM198888), discloses or uses or publishes any protected information without the approval of the Group; or
 - (c) contravenes or fails to comply with any condition imposed on any approval granted under [regulation 5](#DLM198890).
 
+<details><summary>Amendment history</summary>
+
+- Regulation 11: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 Marie Shroff,<br>Clerk of the Executive Council.
-
-<a id="DLM199100"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 April 1995, relate to the disclosure, use, and publication of information that is contained on the National Cervical Screening Register and that relates to Maori women.
-
-The regulations prohibit the disclosure, use, and publication of such information without the approval of a National Kaitiaki Group, which is to be appointed by the Minister of Health.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
@@ -203,7 +199,7 @@ Date of notification in *Gazette*: 2 March 1995.
 
 ### 1 General
 
-This is a reprint of the Health (Cervical Screening (Kaitiaki)) Regulations 1995. The reprint incorporates all the amendments to the regulations as at 3 March 1995, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Health (Cervical Screening (Kaitiaki)) Regulations 1995. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -243,3 +239,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
