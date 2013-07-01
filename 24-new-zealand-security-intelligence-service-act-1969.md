@@ -9,9 +9,9 @@ assent: "1969-09-11"
 
 # New Zealand Security Intelligence Service Act 1969
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/24/en/2011-07-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/24/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 July 2011
+**Version as at:** 1 July 2013
 
 **Assent:** 11 September 1969
 
@@ -564,7 +564,7 @@ This Act shall bind the Crown.
 - (a) to the detection of activities prejudicial to security; or
 - (b) to the gathering of foreign intelligence information essential to security.
 
-(3) Every person who knowingly fails to comply with subsection (1) or (2A) commits an offence and is liable on summary conviction to a fine not exceeding $1,000.
+(3) Every person who knowingly fails to comply with subsection (1) or (2A) commits an offence and is liable on conviction to a fine not exceeding $1,000.
 
 <details><summary>Amendment history</summary>
 
@@ -572,6 +572,7 @@ This Act shall bind the Crown.
 - Section 4G heading: amended, on 13 July 2011, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/28-new-zealand-security-intelligence-service-amendment-act-2011.md) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
 - Section 4G(1): amended, on 13 July 2011, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/28-new-zealand-security-intelligence-service-amendment-act-2011.md) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
 - Section 4G(2A): inserted, on 13 July 2011, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/28-new-zealand-security-intelligence-service-amendment-act-2011.md) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
+- Section 4G(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 4G(3): amended, on 13 July 2011, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/28-new-zealand-security-intelligence-service-amendment-act-2011.md) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
 
 </details>
@@ -584,13 +585,15 @@ This Act shall bind the Crown.
 
 (2) In subsection (1), **serious crime** means,—
 
-- (a) in relation to New Zealand, any indictable offence; and
-- (b) in relation to an overseas country, any offence that, if it occurred in New Zealand, would be an indictable offence.
+- (a) in relation to New Zealand, any offence punishable by 2 or more years' imprisonment; and
+- (b) in relation to an overseas country, any offence that, if it occurred in New Zealand, would be an offence punishable by 2 or more years' imprisonment.
 
 <details><summary>Amendment history</summary>
 
 - Section 4H: inserted, on 1 September 1999, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/91-new-zealand-security-intelligence-service-amendment-act-no-2-1999.md) of the New Zealand Security Intelligence Service Amendment Act (No 2) 1999 (1999 No 91).
 - Section 4H(1): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 4H(2)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 4H(2)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1066,7 +1069,7 @@ The appointment of the Director, and the employment of an officer of the Securit
 
 (3) A person who acquires knowledge of any information knowing that it was gained as a result of any interception or seizure, or electronic tracking, in accordance with an intelligence warrant shall not knowingly disclose that information otherwise than in the course of his duty.
 
-(4) Every person commits an offence and is liable on conviction on indictment to imprisonment for a term not exceeding 2 years or a fine not exceeding $2,000 who fails to comply with or acts in contravention of the foregoing provisions of this section.
+(4) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 2 years or a fine not exceeding $2,000 who fails to comply with or acts in contravention of the foregoing provisions of this section.
 
 <details><summary>Amendment history</summary>
 
@@ -1076,6 +1079,7 @@ The appointment of the Director, and the employment of an officer of the Securit
 - Section 12A(2): amended, on 13 July 2011, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/28-new-zealand-security-intelligence-service-amendment-act-2011.md) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
 - Section 12A(3): amended, on 13 July 2011, by [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/28-new-zealand-security-intelligence-service-amendment-act-2011.md) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
 - Section 12A(3): amended, on 13 July 2011, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/28-new-zealand-security-intelligence-service-amendment-act-2011.md) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
+- Section 12A(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1083,13 +1087,19 @@ The appointment of the Director, and the employment of an officer of the Securit
 
 #### 13 Personation
 
-Every person commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 3 months, or to a fine not exceeding $200, or to both, who (not being the Director or an officer or employee of the Security Intelligence Service) describes himself or otherwise holds himself out as the Director or an officer or employee of the Security Intelligence Service, unless he establishes that the manner and circumstances in which he did the act which is proved were such as to raise no reasonable inference that he was describing himself or otherwise holding himself out as being in reality the Director or such an officer or employee.
+Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months, or to a fine not exceeding $200, or to both, who (not being the Director or an officer or employee of the Security Intelligence Service) describes himself or otherwise holds himself out as the Director or an officer or employee of the Security Intelligence Service, unless he establishes that the manner and circumstances in which he did the act which is proved were such as to raise no reasonable inference that he was describing himself or otherwise holding himself out as being in reality the Director or such an officer or employee.
+
+<details><summary>Amendment history</summary>
+
+- Section 13: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM392018"></a>
 
 #### 13A Restriction on publication and broadcasting of information regarding staff
 
-(1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000, who (except with the written consent of the Minister) publishes or causes or allows to be published in a newspaper or other document, or broadcasts or causes or allows to be broadcast by radio or television or otherwise, the fact that any person is—
+(1) Every person commits an offence and is liable on conviction to a fine not exceeding $1,000, who (except with the written consent of the Minister) publishes or causes or allows to be published in a newspaper or other document, or broadcasts or causes or allows to be broadcast by radio or television or otherwise, the fact that any person is—
 
 - (a) a member of the New Zealand Security Intelligence Service other than the Director; or
 - (b) is connected in any way with a member of the New Zealand Security Intelligence Service.
@@ -1101,6 +1111,7 @@ Every person commits an offence and is liable on summary conviction to imprisonm
 <details><summary>Amendment history</summary>
 
 - Section 13A: inserted, on 16 November 1977, by section 8 of the New Zealand Security Intelligence Service Amendment Act 1977 (1977 No 50).
+- Section 13A(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1260,7 +1271,7 @@ Every person commits an offence and is liable on summary conviction to imprisonm
 
 ### 1 General
 
-This is a reprint of the New Zealand Security Intelligence Service Act 1969. The reprint incorporates all the amendments to the Act as at 13 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the New Zealand Security Intelligence Service Act 1969. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1300,6 +1311,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [New Zealand Security Intelligence Service Amendment Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/28-new-zealand-security-intelligence-service-amendment-act-2011.md) (2011 No 28)
 
