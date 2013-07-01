@@ -9,9 +9,9 @@ assent: "1964-11-11"
 
 # Joint Family Homes Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/45-joint-family-homes-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/45-joint-family-homes-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/45-joint-family-homes-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/45/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/45-joint-family-homes-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/45-joint-family-homes-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/45-joint-family-homes-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/45/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 December 2007
+**Version as at:** 1 July 2013
 
 **Assent:** 11 November 1964
 
@@ -286,8 +286,8 @@ provided that no such extension shall be granted unless the application for exte
 
 (4) Where a company contravenes or fails to comply with any of the provisions of paragraphs (b), (d), and (e) of subsection (1),—
 
-- (a) the company commits an offence and is liable on summary conviction to a fine not exceeding $1,000:
-- (b) every director of the company commits an offence, and is liable on summary conviction to a fine not exceeding $1,000, unless the director shows that—
+- (a) the company commits an offence and is liable on conviction to a fine not exceeding $1,000:
+- (b) every director of the company commits an offence, and is liable on conviction to a fine not exceeding $1,000, unless the director shows that—
   - (i) the company took all reasonable and proper steps to ensure that the requirements of the relevant paragraph would be complied with; or
   - (ii) he or she took all reasonable steps to ensure that the company complied with the requirements of the relevant paragraph; or
   - (iii) in the circumstances he or she could not reasonably have been expected to take steps to ensure that the company complied with the requirements of the relevant paragraph.
@@ -302,6 +302,8 @@ provided that no such extension shall be granted unless the application for exte
 - Section 8(3): amended, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
 - Section 8(3A): inserted, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
 - Section 8(4): substituted, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
+- Section 8(4)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 8(4)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -476,8 +478,8 @@ the property shall, without transfer or conveyance but subject to all mortgages,
 
 (2) In a case where a company fails to comply with subsection (1),—
 
-- (a) the company commits an offence and is liable on summary conviction to a fine not exceeding $1,000:
-- (b) every director of the company commits an offence and is liable on summary conviction to a fine not exceeding $1,000, unless the director shows that—
+- (a) the company commits an offence and is liable on conviction to a fine not exceeding $1,000:
+- (b) every director of the company commits an offence and is liable on conviction to a fine not exceeding $1,000, unless the director shows that—
   - (i) the company took all reasonable and proper steps to ensure that the requirements of that subsection would be complied with; or
   - (ii) he or she took all reasonable steps to ensure that the company complied with the requirements of that subsection; or
   - (iii) in the circumstances he or she could not reasonably have been expected to take steps to ensure that the company complied with the requirements of that subsection.
@@ -485,6 +487,8 @@ the property shall, without transfer or conveyance but subject to all mortgages,
 <details><summary>Amendment history</summary>
 
 - Section 12(2): substituted, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
+- Section 12(2)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 12(2)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -900,7 +904,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 ### 1 General
 
-This is a reprint of the Joint Family Homes Act 1964. It incorporates all the amendments to the Act as at 3 December 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Joint Family Homes Act 1964. It incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -940,6 +944,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
 
