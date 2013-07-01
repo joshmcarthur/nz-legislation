@@ -9,9 +9,9 @@ assent: "1999-03-09"
 
 # Nuclear-Test-Ban Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/10-nuclear-test-ban-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/10-nuclear-test-ban-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/10-nuclear-test-ban-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/10/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/10-nuclear-test-ban-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/10-nuclear-test-ban-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/10-nuclear-test-ban-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/10/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 July 2013
 
 **Assent:** 9 March 1999
 
@@ -94,9 +94,15 @@ This Act binds the Crown.
 
 (2) Every person who engages in conduct prohibited by subsection (1) commits an offence.
 
-(3) Every person who commits an offence against subsection (2) is liable on conviction on indictment to imprisonment for a term not exceeding 10 years or a fine not exceeding $1,000,000.
+(3) Every person who commits an offence against subsection (2) is liable on conviction to imprisonment for a term not exceeding 10 years or a fine not exceeding $1,000,000.
 
 (4) Nothing in subsections (1) to (3) limits the [New Zealand Nuclear Free Zone, Disarmament, and Arms Control Act 1987](../1987/86-new-zealand-nuclear-free-zone-disarmament-and-arms-control-act-1987.md#DLM115115).
+
+<details><summary>Amendment history</summary>
+
+- Section 5(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM20106"></a>
 
@@ -109,10 +115,16 @@ This Act binds the Crown.
 
 (2) If an offence against [section 5(2)](#DLM20105) is alleged to have occurred anywhere outside New Zealand,—
 
-- (a) an information may be laid only with the consent of the Attorney-General and on his or her certificate that it is expedient that the information be laid:
+- (a) a charging document may be filed only with the consent of the Attorney-General and on his or her certificate that it is expedient that the charging document be filed:
 - (b) before the Attorney-General's consent has been obtained, a person may be arrested, or a warrant for a person's arrest may be issued and executed, and the person may be remanded in custody or on bail, but no further or other proceedings are to be taken until that consent has been obtained.
 
 1996 No 37 [s 5](../1996/37-chemical-weapons-prohibition-act-1996.md#DLM386881)
+
+<details><summary>Amendment history</summary>
+
+- Section 6(2)(a): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM20107"></a>
 
@@ -145,7 +157,13 @@ This Act binds the Crown.
 
 (1) Every person commits an offence who, without reasonable excuse, fails to comply with a notice under [section 7](#DLM20108) to the extent that the person is capable of complying with it.
 
-(2) Every person who commits an offence against subsection (1) is liable on summary conviction to imprisonment for a term not exceeding 1 year or a fine not exceeding $100,000.
+(2) Every person who commits an offence against subsection (1) is liable on conviction to imprisonment for a term not exceeding 1 year or a fine not exceeding $100,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 8(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM20110"></a>
 
@@ -153,9 +171,15 @@ This Act binds the Crown.
 
 (1) Every person commits an offence who, in any document prepared under [section 7](#DLM20108), makes a statement or omits any matter knowing that, or being reckless as to whether, the statement or omission makes the document false or misleading in a material particular.
 
-(2) Every person who commits an offence against subsection (1) is liable on summary conviction to imprisonment for a term not exceeding 1 year or a fine not exceeding $100,000.
+(2) Every person who commits an offence against subsection (1) is liable on conviction to imprisonment for a term not exceeding 1 year or a fine not exceeding $100,000.
 
 1996 No 37 [s 15](../1996/37-chemical-weapons-prohibition-act-1996.md#DLM386893)
+
+<details><summary>Amendment history</summary>
+
+- Section 9(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM20111"></a>
 
@@ -241,9 +265,15 @@ To facilitate on-site inspections, an international inspector may be accompanied
 
 (2) Every person commits an offence who wilfully fails to comply with a direction given by the Minister under subsection (1).
 
-(3) Every person who commits an offence against subsection (2) is liable on summary conviction to a fine not exceeding $100,000.
+(3) Every person who commits an offence against subsection (2) is liable on conviction to a fine not exceeding $100,000.
 
 1996 No 37 [s 20](../1996/37-chemical-weapons-prohibition-act-1996.md#DLM388301)
+
+<details><summary>Amendment history</summary>
+
+- Section 14(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### New Zealand assistance with on-site inspections
 
@@ -346,9 +376,15 @@ The Minister may issue a certificate identifying an international inspector or o
 
 (2) Nothing in subsection (1) applies to a refusal to give consent to entry by an international inspector who is not acting pursuant to [section 18](#DLM20127) or a search warrant (whether issued under [section 17](#DLM20125) or otherwise).
 
-(3) Every person who commits an offence against subsection (1) is liable on summary conviction to imprisonment for a term not exceeding 6 months or a fine not exceeding $20,000.
+(3) Every person who commits an offence against subsection (1) is liable on conviction to imprisonment for a term not exceeding 6 months or a fine not exceeding $20,000.
 
 1996 No 37 [s 26](../1996/37-chemical-weapons-prohibition-act-1996.md#DLM388310)
+
+<details><summary>Amendment history</summary>
+
+- Section 20(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM20130"></a>
 
@@ -375,7 +411,7 @@ The Minister may issue a certificate identifying an international inspector or o
 (1) The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
 - (a) providing for any matter that is necessary or desirable for the purpose of implementing the Treaty or any agreement or arrangement that is concluded between New Zealand and the Organization under the Treaty:
-- (b) prescribing offences in respect of the contravention of or non-compliance with any provision of any regulations made under this section, and prescribing fines, not exceeding $5,000, that may, on summary conviction, be imposed in respect of any such offence:
+- (b) prescribing offences in respect of the contravention of or non-compliance with any provision of any regulations made under this section, and prescribing fines, not exceeding $5,000, that may, on conviction, be imposed in respect of any such offence:
 - (c) providing for such other matters as are contemplated by or necessary for giving full effect to this Act and for its due administration.
 
 (2) The Governor-General may from time to time, by Order in Council,—
@@ -386,6 +422,12 @@ The Minister may issue a certificate identifying an international inspector or o
 (3) Any order made under subsection (2) is a regulation for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
 
 1996 No 37 [s 29(1)](../1996/37-chemical-weapons-prohibition-act-1996.md#DLM388314)
+
+<details><summary>Amendment history</summary>
+
+- Section 22(1)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Application to Tokelau
 
@@ -1630,9 +1672,9 @@ Algeria, Argentina, Australia, Austria, Bangladesh, Belgium, Brazil, Bulgaria, C
 
 ### 1 General
 
-This is a reprint of the Nuclear-Test-Ban Act 1999. The reprint incorporates all the amendments to the Act as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Nuclear-Test-Ban Act 1999. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -1642,7 +1684,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1670,5 +1712,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
