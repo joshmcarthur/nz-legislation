@@ -9,9 +9,9 @@ assent: "1996-07-01"
 
 # Inspector-General of Intelligence and Security Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/47/en/2011-07-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/47/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 July 2011
+**Version as at:** 1 July 2013
 
 **Assent:** 1 July 1996
 
@@ -370,7 +370,7 @@ In conducting any inquiry under [section 11(1)](#DLM392526), the Inspector-Gener
 
 (5) Where any person is bound by the provisions of any enactment (being an Act of Parliament or any regulations within the meaning of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) made by Order in Council) to maintain secrecy in relation to, or not to disclose, any matter, compliance by that person with a requirement of the Inspector-General (being a requirement made pursuant to subsection (1)) is not a breach of the relevant obligation of secrecy or non-disclosure or of the enactment by which that obligation is imposed.
 
-(6) Witnesses' fees, allowances, and travelling expenses according to the scales for the time being prescribed by regulations made under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742)—
+(6) Witnesses' fees, allowances, and travelling expenses according to the scales for the time being prescribed by regulations made under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902)—
 
 - (a) shall be paid by the Inspector-General to any person who appears as a witness before the Inspector-General pursuant to a summons under subsection (2); and
 - (b) may, if the Inspector-General so decides, be paid by the Inspector-General to any other person who appears as a witness before the Inspector-General;—
@@ -379,13 +379,20 @@ and those regulations, with all necessary modifications, shall apply accordingly
 
 (7) For the purposes of this section the Inspector-General shall have the powers of a court under any such regulations to fix or disallow, in whole or in part, or increase the amounts payable thereunder.
 
-(8) Every person commits an offence and is liable on summary conviction to a fine not exceeding $5,000 who—
+(8) Every person commits an offence and is liable on conviction to a fine not exceeding $5,000 who—
 
 - (a) without lawful justification or excuse, wilfully obstructs, hinders, or resists the Inspector-General or any other person in the exercise of his or her powers under this Act:
 - (b) without lawful justification or excuse, refuses or wilfully fails to comply with any lawful requirement of the Inspector-General or any other person under this Act:
 - (c) wilfully makes any false statement to or misleads or attempts to mislead the Inspector-General or any other person in the exercise of his or her powers under this Act.
 
 1969 No 24 [s 20(6), (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md); 1977 No 50 s 11(2)
+
+<details><summary>Amendment history</summary>
+
+- Section 23(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 23(8): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM392543"></a>
 
@@ -497,13 +504,19 @@ the Prime Minister may exclude that matter from the copy of the report to be lai
 
 (2) Nothing in subsection (1) applies in relation to the disclosure or use of any information after its disclosure or use has been approved in writing by the Minister.
 
-(3) Every person commits an offence and is liable on conviction on indictment to imprisonment for a term not exceeding 2 years or a fine not exceeding $10,000 or to both, who acts in contravention of subsection (1).
+(3) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 2 years or a fine not exceeding $10,000 or to both, who acts in contravention of subsection (1).
 
 (4) The Inspector-General and any employee of the Inspector-General shall be deemed for the purposes of [sections 105](../1961/43-crimes-act-1961.md#DLM328753) and [105A](../1961/43-crimes-act-1961.md#DLM328755) of the Crimes Act 1961 to be officials.
 
 (5) No prosecution for an offence against this section shall be commenced except with the leave of the Attorney-General.
 
 (6) *Amendment(s) incorporated in the [Act(s)](../1957/87-summary-proceedings-act-1957.md#DLM311185).*
+
+<details><summary>Amendment history</summary>
+
+- Section 28(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM392549"></a>
 
@@ -518,7 +531,7 @@ the Prime Minister may exclude that matter from the copy of the report to be lai
 
 (3) Every person commits an offence who publishes or broadcasts or causes to be published or broadcast or otherwise distributes or discloses any report or account in contravention of subsection (1).
 
-(4) Every person who commits an offence against subsection (3) is liable on summary conviction—
+(4) Every person who commits an offence against subsection (3) is liable on conviction—
 
 - (a) in the case of a company or other corporation, to a fine not exceeding $50,000; and
 - (b) in the case of a natural person to imprisonment for a term not exceeding 1 year or to a fine not exceeding $10,000 or to both.
@@ -528,6 +541,12 @@ the Prime Minister may exclude that matter from the copy of the report to be lai
 (6) Nothing in this section shall restrict the broadcasting or reporting of proceedings in Parliament.
 
 1969 No 24 [s 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md); 1977 No 50 s 14
+
+<details><summary>Amendment history</summary>
+
+- Section 29(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Amendments to Ombudsmen Act 1975
 
@@ -561,7 +580,7 @@ the Prime Minister may exclude that matter from the copy of the report to be lai
 
 ### 1 General
 
-This is a reprint of the Inspector-General of Intelligence and Security Act 1996. The reprint incorporates all the amendments to the Act as at 13 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Inspector-General of Intelligence and Security Act 1996. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -601,6 +620,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28): [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/28-new-zealand-security-intelligence-service-amendment-act-2011.md)
 
