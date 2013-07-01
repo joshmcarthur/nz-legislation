@@ -9,9 +9,9 @@ assent: "1987-06-18"
 
 # New Zealand Horticulture Export Authority Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/93/en/2008-03-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/93/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 March 2008
+**Version as at:** 1 July 2013
 
 **Assent:** 18 June 1987
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Agriculture and Forestry.
+This Act is administered by the Ministry for Primary Industries.
 
 An Act to establish the New Zealand Horticulture Export Authority and to provide for its powers and functions
 
@@ -397,11 +397,12 @@ The Authority may, for the purpose of providing superannuation or retiring allow
 - (a) uses any information to which this section applies other than for the purposes of carrying out that person's functions under this Act; or
 - (b) discloses any such information other than for the purposes of carrying out that person's functions under this Act, or in accordance with the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or any other enactment,—
 
-commits an offence and shall be liable on summary conviction to a fine not exceeding $10,000.
+commits an offence and shall be liable on conviction to a fine not exceeding $10,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 22(1)(a)(ii): amended, on 31 October 2003, by [section 4](../2003/117-new-zealand-horticulture-export-authority-amendment-act-2003.md#DLM226217) of the New Zealand Horticulture Export Authority Amendment Act 2003 (2003 No 117).
+- Section 22(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -801,7 +802,13 @@ The Minister shall not recommend the revocation of an Order in Council made unde
 
 (3) For the purposes of this section, any person who has applied for an export licence before the date referred to in subsection (2)(b) shall be deemed to hold an export licence until the date on which the Authority notifies that person of its determination of the application.
 
-(4) Every person who exports any prescribed product in contravention of subsection (1) commits an offence and shall be liable on summary conviction to a fine not exceeding $10,000.
+(4) Every person who exports any prescribed product in contravention of subsection (1) commits an offence and shall be liable on conviction to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 34(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM118115"></a>
 
@@ -1432,7 +1439,13 @@ The Authority may, in any financial year, expend out of the funds of the Authori
 
 (1) Every person commits an offence against this Act who, with intent to deceive, makes any false or misleading statement or any material omission in any application, statement, or other communication made to the Authority or to any other person for the purposes of this Act.
 
-(2) Every person who commits an offence against this Act or against any regulations made under this Act for which no penalty is provided elsewhere than in this subsection shall be liable on summary conviction to a fine not exceeding $4,000.
+(2) Every person who commits an offence against this Act or against any regulations made under this Act for which no penalty is provided elsewhere than in this subsection shall be liable on conviction to a fine not exceeding $4,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 63(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM118177"></a>
 
@@ -1452,7 +1465,7 @@ The Authority may, in any financial year, expend out of the funds of the Authori
 
 ### 1 General
 
-This is a reprint of the New Zealand Horticulture Export Authority Act 1987. The reprint incorporates all the amendments to the Act as at 27 March 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the New Zealand Horticulture Export Authority Act 1987. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1492,6 +1505,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [New Zealand Horticulture Export Authority Amendment Act 2008](../2008/15-new-zealand-horticulture-export-authority-amendment-act-2008.md#DLM1209240) (2008 No 15)
 
