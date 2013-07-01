@@ -2,16 +2,16 @@
 title: "New Zealand Film Commission Act 1978"
 work: "act/public/1978/61"
 number: "1978 No 61"
-assent: "1978-10-12"
+assent: "1978-10-11"
 ---
 
 <a id="DLM22639"></a>
 
 # New Zealand Film Commission Act 1978
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/61-new-zealand-film-commission-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/61-new-zealand-film-commission-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/61-new-zealand-film-commission-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/61/en/2005-01-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/61-new-zealand-film-commission-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/61-new-zealand-film-commission-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/61-new-zealand-film-commission-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/61/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 January 2005
+**Version as at:** 1 July 2013
 
 **Assent:** 12 October 1978
 
@@ -341,7 +341,7 @@ In this Act, unless the context otherwise requires,—
   - (iii) the persons who have or are to have the copyright in the film:
 - (d) the sources from which the money that was used or is to be used to make the film was or is to be derived:
 - (e) the ownership and whereabouts of the equipment and technical facilities that were or are to be used to make the film:
-- (f) any other matters that in the opinion of the Commission are relevant to the purposes of this Act.
+- (f) any other matters that, in the opinion of the Commission, are relevant to the purposes of this Act.
 
 (2A) A film shall be deemed to have a significant New Zealand content if it is made pursuant to an agreement or arrangement entered into in respect of the film between—
 
@@ -511,7 +511,7 @@ Any local authority within the meaning of the [Local Government Act 2002](../200
 
 <a id="DLM23044"></a>
 
-#### 29 Commission to be a charity for certain purposes
+#### 29 Commission to be charity for certain purposes
 
 For the purposes of the Inland Revenue Acts (as defined in [section 3](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994), and for the purposes of the [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496), the Commission is hereby declared to have been established exclusively for charitable purposes in New Zealand.
 
@@ -586,9 +586,15 @@ For the purposes of the Inland Revenue Acts (as defined in [section 3](../1994/1
 - (a) trade or carry on business under the name “New Zealand Film Commission”; or
 - (b) trade or carry on business under any other name, knowing that the name so resembles the name of the Commission as to be likely to mislead any person.
 
-(3) Any person who contravenes subsection (2) commits an offence and is liable on summary conviction to a fine not exceeding $200.
+(3) Any person who contravenes subsection (2) commits an offence and is liable on conviction to a fine not exceeding $200.
 
 (4) In any criminal proceedings in which a person is charged with having contravened subsection (2), it shall be a defence to the charge if he proves that, either by himself or with any other person or persons, he has carried on business continuously under the name to which the charge relates since any date before 23 August 1978.
+
+<details><summary>Amendment history</summary>
+
+- Section 34(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM23061"></a>
 
@@ -636,7 +642,7 @@ The enactments specified in the [Schedule](#DLM23065) are hereby amended in the 
 
 ### 1 General
 
-This is a reprint of the New Zealand Film Commission Act 1978. The reprint incorporates all the amendments to the Act as at 25 January 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the New Zealand Film Commission Act 1978. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -676,6 +682,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Crown Entities Act 2004 (2004 No 115): [section 200](../2004/115-crown-entities-act-2004.md#DLM331111)
 
