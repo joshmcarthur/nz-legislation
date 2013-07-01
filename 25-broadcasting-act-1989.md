@@ -9,9 +9,9 @@ assent: "1989-05-27"
 
 # Broadcasting Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/25-broadcasting-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/25-broadcasting-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/25-broadcasting-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/25/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/25-broadcasting-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/25-broadcasting-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/25-broadcasting-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/25/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 27 May 1989
 
@@ -481,7 +481,7 @@ related to further programmes within the series.
 
 #### 14 Offences
 
-Every broadcaster commits an offence and is liable on summary conviction to a fine not exceeding $100,000—
+Every broadcaster commits an offence and is liable on conviction to a fine not exceeding $100,000—
 
 - (a) who fails to comply with an order made in respect of that broadcaster under [section 13(1)](#DLM157431); or
 - (b) who contravenes an order made under [section 13A](#DLM157433).
@@ -489,6 +489,7 @@ Every broadcaster commits an offence and is liable on summary conviction to a fi
 <details><summary>Amendment history</summary>
 
 - Section 14: substituted, on 1 July 1996, by [section 7](../1996/53-broadcasting-amendment-act-1996.md#DLM392914) of the Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 14: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 14(b): amended, on 3 June 1998, by [section 2](../1998/28-broadcasting-amendment-act-1998.md#DLM426244) of the Broadcasting Amendment Act 1998 (1998 No 28).
 
 </details>
@@ -821,7 +822,7 @@ shall be admissible in evidence against any person in any court or in any inquir
 
 (3) Any rules made under this section may require a broadcaster, when requested to do so by the Authority, to obtain recordings of programmes broadcast by that broadcaster and to make suitable arrangements to enable the Authority to view or hear any recordings held or obtained by the broadcaster.
 
-(4) Every person commits an offence and is liable on summary conviction to a fine not exceeding $5,000 who fails to comply with any rules made under this section.
+(4) Every person commits an offence and is liable on conviction to a fine not exceeding $5,000 who fails to comply with any rules made under this section.
 
 (5) Rules made under this section shall be deemed to be regulations for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
 
@@ -829,6 +830,7 @@ shall be admissible in evidence against any person in any court or in any inquir
 
 - Section 30(1): substituted, on 1 July 2000, by [section 5(1)](../2000/3-broadcasting-amendment-act-2000.md#DLM53458) of the Broadcasting Amendment Act 2000 (2000 No 3).
 - Section 30(3): substituted, on 1 July 2000, by [section 5(2)](../2000/3-broadcasting-amendment-act-2000.md#DLM53458) of the Broadcasting Amendment Act 2000 (2000 No 3).
+- Section 30(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 30(5): amended, on 19 December 1989, pursuant to [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of the Regulations (Disallowance) Act 1989 (1989 No 143).
 
 </details>
@@ -943,11 +945,12 @@ The amount of the levy calculated under [section 30B](#DLM157490) is exclusive o
 
 #### 30G Offence
 
-Every broadcaster commits an offence and is liable on summary conviction to a fine not exceeding $100,000 who contravenes [section 30A](#DLM157488).
+Every broadcaster commits an offence and is liable on conviction to a fine not exceeding $100,000 who contravenes [section 30A](#DLM157488).
 
 <details><summary>Amendment history</summary>
 
 - Section 30G: inserted, on 1 July 1996, by [section 13](../1996/53-broadcasting-amendment-act-1996.md#DLM392920) of the Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 30G: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2521,7 +2524,7 @@ The Electoral Commission must, not later than 3 working days after it receives a
 
 #### 80 Offences
 
-Every person commits an offence and is liable on summary conviction to a fine not exceeding $100,000 who—
+Every person commits an offence and is liable on conviction to a fine not exceeding $100,000 who—
 
 - (a) fails to comply with [section 70](#DLM158186) or [section 77(1)](#DLM158481) or [section 79A](#DLM158495) or [section 79B](#DLM158498) or [section 79C](#DLM158902); or
 - (b) in an election period,—
@@ -2533,6 +2536,7 @@ other than pursuant to, and in conformity with, this Part.
 <details><summary>Amendment history</summary>
 
 - Section 80: substituted, on 1 July 1996, by [section 19](../1996/53-broadcasting-amendment-act-1996.md#DLM392926) of the Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 80: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 80(a): amended, on 7 December 2004, by [section 18](../2004/100-broadcasting-amendment-act-2004.md#DLM322925) of the Broadcasting Amendment Act 2004 (2004 No 100).
 
 </details>
@@ -2573,7 +2577,7 @@ Where the Electoral Commission believes that any person has committed an offence
 - (b) Good Friday; or
 - (c) Easter Sunday.
 
-(3) Every person commits an offence and is liable on summary conviction to a fine not exceeding $100,000 who contravenes subsection (1) or subsection (2).
+(3) Every person commits an offence and is liable on conviction to a fine not exceeding $100,000 who contravenes subsection (1) or subsection (2).
 
 (4) Nothing in this section prevents the inclusion in any programme broadcast on television or sound radio of a credit in respect of a sponsorship or underwriting arrangement entered into in relation to that programme.
 
@@ -2589,6 +2593,7 @@ Where the Electoral Commission believes that any person has committed an offence
 
 <details><summary>Amendment history</summary>
 
+- Section 81(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 81(5): added, on 8 July 1993, by [section 20](../1993/69-broadcasting-amendment-act-1993.md#DLM304205) of the Broadcasting Amendment Act 1993 (1993 No 69).
 - Section 81(6): added, on 8 July 1993, by [section 20](../1993/69-broadcasting-amendment-act-1993.md#DLM304205) of the Broadcasting Amendment Act 1993 (1993 No 69).
 
@@ -3109,7 +3114,7 @@ For the purpose of providing a superannuation fund or retiring allowance for any
 
 ### 1 General
 
-This is a reprint of the Broadcasting Act 1989. The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Broadcasting Act 1989. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3149,6 +3154,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Electoral (Administration) Amendment Act 2011 (2011 No 57): [section 53](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367684)
 
