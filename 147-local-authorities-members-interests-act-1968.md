@@ -9,9 +9,9 @@ assent: "1968-12-18"
 
 # Local Authorities (Members' Interests) Act 1968
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/147/en/2010-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/147/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2010
+**Version as at:** 1 July 2013
 
 **Assent:** 18 December 1968
 
@@ -186,9 +186,15 @@ provided that nothing in this subsection shall apply with respect to the spouse 
 
 #### 5 Penalty for acting unlawfully
 
-Every person commits an offence who does any act as a member of any local authority or of a committee thereof while incapacitated under [section 3](#DLM390021), and is liable on summary conviction to a fine not exceeding $200.
+Every person commits an offence who does any act as a member of any local authority or of a committee thereof while incapacitated under [section 3](#DLM390021), and is liable on conviction to a fine not exceeding $200.
 
 1954 No 49 s 5
+
+<details><summary>Amendment history</summary>
+
+- Section 5: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM390047"></a>
 
@@ -276,7 +282,7 @@ shall be entitled to take part in the discussion before that body, or any commit
 
 #### 7 Penalty for discussing or voting when pecuniarily interested
 
-(1) Where any person does any act in contravention of or fails to comply with any provision of subsection (1) of [section 6](#DLM390047), he commits an offence and is liable on summary conviction to a fine not exceeding $100.
+(1) Where any person does any act in contravention of or fails to comply with any provision of subsection (1) of [section 6](#DLM390047), he commits an offence and is liable on conviction to a fine not exceeding $100.
 
 (2) It shall be a defence in proceedings for an offence against subsection (1) if the defendant proves that when he took part in the discussion of, or, as the case may be, voted on, the matter before the local authority or committee he did not know and had no reasonable opportunity of knowing that he had a pecuniary interest in that matter other than an interest in common with the public.
 
@@ -291,6 +297,12 @@ shall be entitled to take part in the discussion before that body, or any commit
 - (b) the vacancy shall be deemed an extraordinary vacancy, and shall be dealt with in the manner (if any) provided by law for dealing with extraordinary or casual vacancies in the membership of that local authority or committee. If no provision exists for dealing with extraordinary or casual vacancies, the vacancy may be dealt with in such manner as the Governor-General, by Order in Council, prescribes.
 
 1954 No 49 s 5(2); 1957 No 60 s 2(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 7(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM390058"></a>
 
@@ -831,7 +843,7 @@ Local Authorities (Members' Contracts) Order 1965 (SR 1965/130)
 
 ### 1 General
 
-This is a reprint of the Local Authorities (Members' Interests) Act 1968. The reprint incorporates all the amendments to the Act as at 1 June 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Authorities (Members' Interests) Act 1968. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -871,6 +883,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Carter Observatory Act Repeal Act 2010 (2010 No 34): [section 12](../2010/34-carter-observatory-act-repeal-act-2010.md#DLM2272429)
 
