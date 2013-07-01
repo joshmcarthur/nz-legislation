@@ -10,9 +10,9 @@ gazetted: "2005-06-09"
 
 # Biosecurity (Meat and Food Waste for Pigs) Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/150-biosecurity-meat-and-food-waste-for-pigs-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/150-biosecurity-meat-and-food-waste-for-pigs-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/150-biosecurity-meat-and-food-waste-for-pigs-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/150/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/150-biosecurity-meat-and-food-waste-for-pigs-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/150-biosecurity-meat-and-food-waste-for-pigs-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/150-biosecurity-meat-and-food-waste-for-pigs-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/150/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 July 2013
 
 Silvia Cartwright, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry of Agriculture and Forestry.
+These regulations are administered by the Ministry for Primary Industries.
 
 Pursuant to [section 165(1)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316753) of the Biosecurity Act 1993, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and on the recommendation of the Minister for Biosecurity after consultation in accordance with subsection (2) of that section, makes the following regulations.
 
@@ -155,8 +155,14 @@ In these regulations, unless the context otherwise requires,—
 
 - (a) with the leave of the court; or
 - (b) if—
-  - (i) the defendant has served on the informant a notice in writing identifying the event or cause relied on by the defendant; and
+  - (i) the defendant has served on the prosecutor a notice in writing identifying the event or cause relied on by the defendant; and
   - (ii) the notice is served not later than 14 days before the date on which the hearing of the proceedings begins.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8(4)(b)(i): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM332650"></a>
 
@@ -176,7 +182,7 @@ Date of notification in *Gazette*: 9 June 2005.
 
 ### 1 General
 
-This is a reprint of the Biosecurity (Meat and Food Waste for Pigs) Regulations 2005. The reprint incorporates all the amendments to the regulations as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Biosecurity (Meat and Food Waste for Pigs) Regulations 2005. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -216,5 +222,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349)
