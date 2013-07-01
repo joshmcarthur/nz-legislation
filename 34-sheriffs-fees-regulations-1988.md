@@ -10,9 +10,9 @@ gazetted: "1988-03-10"
 
 # Sheriffs' Fees Regulations 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1988/34-sheriffs-fees-regulations-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1988/34-sheriffs-fees-regulations-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1988/34-sheriffs-fees-regulations-1988.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1988/34/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1988/34-sheriffs-fees-regulations-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1988/34-sheriffs-fees-regulations-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1988/34-sheriffs-fees-regulations-1988.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1988/34/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 1 July 2013
 
 Paul Reeves, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 These regulations are administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Sheriffs' Fees Regulations 1988: revoked, on 1 July 2013, by [regulation 28(e)](../2013/226-high-court-fees-regulations-2013.md#DLM5196178) of the High Court Fees Regulations 2013 (SR 2013/226).
+
+</details>
 
 Pursuant to [section 100A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -216,11 +222,69 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in *Gazette*: 10 March 1988.
 
+**High Court Fees Regulations 2013**
+
+Jerry Mateparae, Governor-General
+
+**Order in Council**
+
+At Wellington this 20th day of May 2013
+
+Present:<br>His Excellency the Governor-General in Council
+
+Pursuant to section 18(4) of the Administration Act 1969, section 11(4) of the Admiralty Act 1973, section 100A of the Judicature Act 1908, sections 57 and 339(g) of the Lawyers and Conveyancers Act 2006, sections 67(2)(b) and 70(2) of the Local Government (Rating) Act 2002, section 52 of the Māori Trustee Act 1953, section 363(d) of the Property Law Act 2007, section 147 of the Public Trust Act 2001, and section 41 of the Trustee Companies Act 1967, His Excellency the Governor-General, acting—
+
+- (a) on the advice and with the consent of the Executive Council; and
+- (b) to the extent that these regulations prescribe the fees referred to in section 12BA of the Māori Trustee Act 1953, on the recommendation of the Minister of Māori Affairs,—
+
+makes the following regulations.
+
+**Regulations**
+
+<a id="DLM5462300"></a>
+
+#### 1 Title
+
+These regulations are the [High Court Fees Regulations 2013](../2013/226-high-court-fees-regulations-2013.md#DLM5196100).
+
+<a id="DLM5462301"></a>
+
+#### 2 Commencement
+
+(1) Except as provided in subclause (2), these regulations come into force on 1 July 2013.
+
+(2) Item 29 in the fees table, which relates to filing an application for an order protecting a secured party's interests, comes into force on the later of—
+
+- (a) 1 July 2013; and
+- (b) the date appointed under section 2(2) of the District Courts Amendment Act 2011 for the coming into force of section 33 of that Act.
+
+### Consequential and transitional matters
+
+<a id="DLM5462303"></a>
+
+#### 29 Transitional provision
+
+(1) In respect of a proceeding commenced before 1 July 2013,—
+
+- (a) an enactment revoked by regulations 25 to 28 continues to apply in respect of any step taken before 1 July 2013; and
+- (b) these regulations apply in respect of any step taken on or after that date.
+
+(2) However, in respect of a hearing described in subclause (3),—
+
+- (a) regulations 9 to 14 of these regulations and items 17 to 20 of the fees table do not apply; and
+- (b) regulations 11, 11A, and 12 and items 6 to 9 of the Schedule of the High Court Fees Regulations 2001 continue to apply.
+
+(3) Subclause (2) applies to a hearing if the Registrar notifies the parties of the scheduled hearing date before 1 July 2013.
+
+Rebecca Kitteridge,<br>Clerk of the Executive Council.
+
+Date of notification in *Gazette*: 23 May 2013.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Sheriffs' Fees Regulations 1988. The reprint incorporates all the amendments to the regulations as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Sheriffs' Fees Regulations 1988. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -260,6 +324,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+High Court Fees Regulations 2013 (SR 2013/226): [regulation 28(e)](../2013/226-high-court-fees-regulations-2013.md#DLM5196178)
 
 [Sheriffs' Fees Amendment Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/171-sheriffs-fees-amendment-regulations-2011.md) (SR 2011/171)
 
