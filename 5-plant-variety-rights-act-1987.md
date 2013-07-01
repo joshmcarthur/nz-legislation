@@ -9,9 +9,9 @@ assent: "1987-02-21"
 
 # Plant Variety Rights Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/5-plant-variety-rights-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/5-plant-variety-rights-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/5/en/2009-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/5-plant-variety-rights-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/5-plant-variety-rights-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/5/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2009
+**Version as at:** 1 July 2013
 
 **Assent:** 21 February 1987
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Economic Development.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 An Act to consolidate and amend the law relating to the granting of proprietary rights in respect of plant varieties
 
@@ -375,7 +375,7 @@ and, unless sooner cancelled, shall then expire.
 - (d) that the grantee was not, at the time that grant was made, an owner of that variety; or
 - (e) that the grantee of that variety, after being requested by the Commissioner to provide the Commissioner (within a period specified by the Commissioner) with reproductive material capable of producing that variety with its characteristics as described when the grant was made, has failed to do so; or
 - (f) that that grantee, after being requested by the Commissioner to allow the Commissioner (within a period specified by the Commissioner) to inspect the measures taken for the maintenance of that variety, or to provide documents or information in relation to that variety, has failed to do so; or
-- (g) that any annual grant fee in relation to the grant has not been paid within the prescribed period; or
+- (g) that any annual grant fee in relation to the grant has not been paid within the prescribed period.
 - (h) *\[Repealed\]*
 
 (3) Before cancelling a grant under subsection (2), the Commissioner shall give the grantee written notice of intention to do so and, unless that grantee shows sufficient cause within 28 days of the date of the notice why that grant should not be cancelled, shall cancel that grant on the expiration of that period.
@@ -813,11 +813,17 @@ commits an offence.
 
 (6) Every person who acts in contravention of [section 31(2)](#DLM101088) commits an offence.
 
-(7) Every person who commits an offence against this Act shall be liable on summary conviction to a fine not exceeding $1,000.
+(7) Every person who commits an offence against this Act shall be liable on conviction to a fine not exceeding $1,000.
 
 (8) *Amendment(s) incorporated in the [Act(s)](../1957/87-summary-proceedings-act-1957.md#DLM314314).*
 
 1973 No 37 s 35
+
+<details><summary>Amendment history</summary>
+
+- Section 37(7): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM101098"></a>
 
@@ -913,7 +919,7 @@ For the purpose of giving effect to any international agreement or arrangement t
 
 ### 1 General
 
-This is a reprint of the Plant Variety Rights Act 1987. The reprint incorporates all the amendments to the Act as at 1 November 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Plant Variety Rights Act 1987. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -953,6 +959,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 District Courts Rules 2009 (SR 2009/257): [rule 17.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
