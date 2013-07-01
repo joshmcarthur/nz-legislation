@@ -9,9 +9,9 @@ assent: "1988-07-28"
 
 # Disputes Tribunals Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/110-disputes-tribunals-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/110/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/110-disputes-tribunals-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/110/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 1 July 2013
 
 **Assent:** 28 July 1988
 
@@ -1218,7 +1218,7 @@ A Registrar shall ensure that assistance is reasonably available, either from th
 
 #### 56 Contempt of Tribunal
 
-(1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who—
+(1) Every person commits an offence and is liable on conviction to a fine not exceeding $1,000 who—
 
 - (a) wilfully assaults, insults, or obstructs a Referee, or any witness or any officer of a Tribunal during a sitting of a Tribunal or while a Referee, a witness, or an officer is going to, or returning from, a sitting of a Tribunal; or
 - (b) wilfully assaults, insults, or obstructs any person in attendance at a sitting of a Tribunal; or
@@ -1228,6 +1228,12 @@ A Registrar shall ensure that assistance is reasonably available, either from th
 (2) A Referee may order the exclusion from a sitting of a Tribunal of any person whose behaviour, in the opinion of the Referee, constitutes an offence against subsection (1), whether or not such person is charged with the offence; and any Registrar, or officer under a Registrar's control, or constable may take such steps as are reasonably necessary to enforce such exclusion.
 
 1976 No 35 s 39
+
+<details><summary>Amendment history</summary>
+
+- Section 56(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM134110"></a>
 
@@ -1241,7 +1247,7 @@ The Registrar shall cause to be published, in such manner as the Minister from t
 
 #### 58 Protection of Referees, Investigators, etc
 
-(1) A Referee, in the performance of his or her duties under this Act, shall have and enjoy the same protection as a Justice of the Peace acting in his or her criminal jurisdiction has and enjoys under [Part 7](../1957/87-summary-proceedings-act-1957.md#DLM313779) of the Summary Proceedings Act 1957.
+(1) A Referee, in the performance of his or her duties under this Act, shall have and enjoy the same protection as a Justice of the Peace acting in his or her criminal jurisdiction has and enjoys under [sections 4A to 4F](../1957/89-justices-of-the-peace-act-1957.md#DLM5344702) of the Justices of the Peace Act 1957.
 
 (2) For the avoidance of doubt as to the privileges and immunities of Referees, parties, representatives, and witnesses in the proceedings of a Tribunal it is hereby declared that such proceedings are judicial proceedings.
 
@@ -1252,6 +1258,12 @@ The Registrar shall cause to be published, in such manner as the Minister from t
 - (c) a person who gives information, or makes any statement, to the Investigator or Tribunal on any such occasion.
 
 1976 No 35 s 41; 1979 No 144 s 3
+
+<details><summary>Amendment history</summary>
+
+- Section 58(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM134112"></a>
 
@@ -1711,7 +1723,7 @@ Motor Vehicle Securities Act 1989
 
 ### 1 General
 
-This is a reprint of the Disputes Tribunals Act 1988. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Disputes Tribunals Act 1988. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1751,6 +1763,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Disputes Tribunals (Prescribed Rate of Interest) Order 2011 (SR 2011/175): [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/175-disputes-tribunals-prescribed-rate-of-interest-order-2011.md)
 
