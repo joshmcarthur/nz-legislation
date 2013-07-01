@@ -9,11 +9,17 @@ assent: "1908-08-04"
 
 # Trade Unions Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/196-trade-unions-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/196-trade-unions-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/196-trade-unions-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/196/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/196-trade-unions-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/196-trade-unions-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/196-trade-unions-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/196/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2013
 
 **Assent:** 4 August 1908
 
-This Act is administered in the Department of Labour
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+This Act is administered by the Department of Labour.
 
 An Act to consolidate certain enactments of the General Assembly relating to the regulation and management of trade unions in New Zealand
 
@@ -23,10 +29,10 @@ An Act to consolidate certain enactments of the General Assembly relating to the
 
 (1) The Short Title of this Act is the Trade Unions Act 1908.
 
-(2) This Act is a consolidation of the enactments mentioned in Schedule [1](#DLM175766) hereto, and with respect to those enactments the following provisions shall apply:
+(2) This Act is a consolidation of the enactments mentioned in [Schedule 1](#DLM175766), and with respect to those enactments the following provisions shall apply:
 
-- (a) All offices, appointments, Orders in Council, orders, regulations, rules, certificates, registers, registrations, records, instruments, and generally all acts of authority which originated under any of the said enactments, and are subsisting or in force on the coming into operation of this Act, shall enure for the purposes of this Act as fully and effectually as if they had originated under the corresponding provisions of this Act, and accordingly shall, where necessary, be deemed to have so originated:
-- (b) All matters and proceedings commenced under any such enactment, and pending or in progress on the coming into operation of this Act, may be continued, completed, and enforced under this Act.
+- (a) all offices, appointments, Orders in Council, orders, regulations, rules, certificates, registers, registrations, records, instruments, and generally all acts of authority which originated under any of the said enactments, and are subsisting or in force on the coming into operation of this Act, shall enure for the purposes of this Act as fully and effectually as if they had originated under the corresponding provisions of this Act, and accordingly shall, where necessary, be deemed to have so originated:
+- (b) all matters and proceedings commenced under any such enactment, and pending or in progress on the coming into operation of this Act, may be continued, completed, and enforced under this Act.
 
 <a id="DLM175707"></a>
 
@@ -40,15 +46,13 @@ In this Act, if not inconsistent with the context,—
 
 Provided that this Act shall not affect—
 
-- (a) Any agreement between partners as to their own business:
-- (b) Any agreement between an employer and those employed by him as to such employment:
-- (c) Any agreement in consideration of the sale of the goodwill of a business, or of instruction in any profession, trade, or handicraft.
+- (a) any agreement between partners as to their own business:
+- (b) any agreement between an employer and those employed by him as to such employment:
+- (c) any agreement in consideration of the sale of the goodwill of a business, or of instruction in any profession, trade, or handicraft.
 
 1878 No 8 s 2
 
-<a id="DLM175713"></a>
-
-## Part Criminal provisions
+### Criminal provisions
 
 <a id="DLM175714"></a>
 
@@ -64,26 +68,26 @@ The purposes of any trade union shall not, by reason merely that they are in res
 
 The purposes of any trade union shall not, by reason merely that they are in restraint of trade, be unlawful so as to render void or voidable any agreement or trust.
 
-1878 No 8 s 4; Trade Union Act 1871, s 3 (UK)
+1878 No 8 s 4; Trade Union Act 1871 s 3 (UK)
 
 <a id="DLM175716"></a>
 
 #### 5 Trade union contracts when not enforceable
 
-Nothing in this Act shall enable any Court to entertain any legal proceeding instituted with the object of directly enforcing or recovering damages for the breach of any of the following agreements, namely:
+Nothing in this Act shall enable any court to entertain any legal proceeding instituted with the object of directly enforcing or recovering damages for the breach of any of the following agreements, namely:
 
-- (a) Any agreement between members of a trade union as such, concerning the conditions on which any members for the time being of such trade union shall or shall not sell their goods, transact business, employ, or be employed:
-- (b) Any agreement for the payment by any person of any subscription or fine to a trade union:
-- (c) Any agreement for the application of the funds of a trade union—
-  - (i) To provide benefits to members; or
-  - (ii) To furnish contributions to any employer or worker not a member of such trade union, in consideration of such employer or worker acting in conformity with the rules or resolutions of such trade unions; or
-  - (iii) To discharge any fine imposed on any person by sentence of a Court of justice:
-- (d) Any agreement made between one trade union and another:
-- (e) Any bond to secure the performance of any of the above-mentioned agreements:
+- (a) any agreement between members of a trade union as such, concerning the conditions on which any members for the time being of such trade union shall or shall not sell their goods, transact business, employ, or be employed:
+- (b) any agreement for the payment by any person of any subscription or fine to a trade union:
+- (c) any agreement for the application of the funds of a trade union—
+  - (i) to provide benefits to members; or
+  - (ii) to furnish contributions to any employer or worker not a member of such trade union, in consideration of such employer or worker acting in conformity with the rules or resolutions of such trade unions; or
+  - (iii) to discharge any fine imposed on any person by sentence of a court of justice:
+- (d) any agreement made between one trade union and another:
+- (e) any bond to secure the performance of any of the above-mentioned agreements:
 
 But nothing in this section shall be deemed to constitute any of the above-mentioned agreements unlawful.
 
-1878 No 8 s 5; Trade Union Act 1871, s 4 (UK)
+1878 No 8 s 5; Trade Union Act 1871 s 4 (UK)
 
 <a id="DLM175717"></a>
 
@@ -91,23 +95,21 @@ But nothing in this section shall be deemed to constitute any of the above-menti
 
 (1) The following Acts, that is to say,—
 
-- (a) The Companies Act 1955;
-- (ab) The [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569);
-- (b) The [Life Insurance Act 1908](105-life-insurance-act-1908.md#DLM169542);
-- (c) The [Friendly Societies and Credit Unions Act 1982](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731); and
-- (d) The [Industrial and Provident Societies Act 1908](81-industrial-and-provident-societies-act-1908.md#DLM144405)—
+- (a) the Companies Act 1955;
+- (ab) the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569);
+- (b) the [Life Insurance Act 1908](105-life-insurance-act-1908.md#DLM169542);
+- (c) the [Friendly Societies and Credit Unions Act 1982](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731); and
+- (d) the [Industrial and Provident Societies Act 1908](81-industrial-and-provident-societies-act-1908.md#DLM144405)—
 
 shall not apply to any trade union registered under this Act, and the registration of any such trade union under any of the said Acts shall be void.
 
-(2) The validity of the registration before the 31st day of October 1936 of any company or society under the Companies Act 1908, the Friendly Societies Act 1908, the Companies Act 1933, or any of the Acts specified in subsection [(1)](#DLM175717) of this section shall not be questioned on the ground that such company or society is or was a trade union unless on the date of its registration under that Act it was a registered trade union.
+(2) The validity of the registration before 31 October 1936 of any company or society under the Companies Act 1908, the Friendly Societies Act 1908, the Companies Act 1933, or any of the Acts specified in subsection (1) of this section shall not be questioned on the ground that such company or society is or was a trade union unless on the date of its registration under that Act it was a registered trade union.
 
 <details><summary>Amendment history</summary>
 
-- A reference to the Companies Act 1955 in paragraph (a) of the original section 6 was substituted, as from 1 January 1957, for a reference to the Companies Act 1933 pursuant to section 474(1) Companies Act 1955 (1955 No 63).
-- The original section 6 was amended, as from 31 October 1936, by section [77(1)](../1936/58-statutes-amendment-act-1936.md#DLM221727) Statutes Amendment Act 1936 (1936 No 58) by inserting the words “registered under this Act” and the word “such”.
-- This section was substituted, as from 13 December 1979, by section 2(1) Trade Unions Amendment Act 1979 (1979 No 113).
-- Subsection (1)(ab) was inserted, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Subsection (1)(c) was substituted, as from 1 April 1983, by section [161(1)](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM61310) Friendly Societies and Credit Unions Act 1982 (1982 No 118).
+- Section 6: replaced, on 13 December 1979, by section 2(1) of the Trade Unions Amendment Act 1979 (1979 No 113).
+- Section 6(1)(ab): inserted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 6(1)(c): replaced, on 1 April 1983, by [section 161(1)](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM61310) of the Friendly Societies and Credit Unions Act 1982 (1982 No 118).
 
 </details>
 
@@ -115,19 +117,17 @@ shall not apply to any trade union registered under this Act, and the registrati
 
 #### 7 Application of certain provisions of Friendly Societies Act
 
-Notwithstanding anything in the last preceding section a trade union, whether registered or unregistered, which insures or pays money on the death of a child under 10 years of age shall be deemed to be within the provisions of section [46](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59879) of the [Friendly Societies and Credit Unions Act 1982](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731).
+Notwithstanding anything in the last preceding section a trade union, whether registered or unregistered, which insures or pays money on the death of a child under 10 years of age shall be deemed to be within the provisions of [section 46](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59879) of the Friendly Societies and Credit Unions Act 1982.
 
-1878 No 8 s 7; Trade Union Act Amendment Act 1876, s 2 (UK)
+1878 No 8 s 7; Trade Union Act Amendment Act 1876 s 2 (UK)
 
 <details><summary>Amendment history</summary>
 
-- The reference to “s 46 of the Friendly Societies and Credit Unions Act 1982” was substituted for a reference to “s 59 of the Friendly Societies Act 1909” by section [161(1)](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM61310) Friendly Societies and Credit Unions Act 1982 (1982 No 118).
+- Section 7: amended, on 1 April 1983, by [section 161(1)](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM61310) of the Friendly Societies and Credit Unions Act 1982 (1982 No 118).
 
 </details>
 
-<a id="DLM175725"></a>
-
-## Part Registered trade unions
+### Registered trade unions
 
 <a id="DLM175726"></a>
 
@@ -137,7 +137,7 @@ Notwithstanding anything in the last preceding section a trade union, whether re
 
 (2) Every trade union registered under the Trade Union Act 1878, and subsisting on the coming into operation of this Act, shall be deemed to be registered under this Act.
 
-1878 No 8 s 8; Trade Union Act 1871, s 6 (UK)
+1878 No 8 s 8; Trade Union Act 1871 s 6 (UK)
 
 <a id="DLM175727"></a>
 
@@ -147,7 +147,7 @@ Notwithstanding anything in the last preceding section a trade union, whether re
 
 (2) For the purpose of this section every branch of a trade union shall be considered a distinct union.
 
-1878 No 8 s 9; Trade Union Act 1871, s 7 (UK)
+1878 No 8 s 9; Trade Union Act 1871 s 7 (UK)
 
 <a id="DLM175728"></a>
 
@@ -157,9 +157,15 @@ Notwithstanding anything in the last preceding section a trade union, whether re
 
 (2) On the death or removal of any such trustees the same shall vest in the succeeding trustees for the same estate and interest as the former trustees had therein, and subject to the same trusts, without any conveyance or assignment whatsoever, save and except in the case of funds invested in any debentures, bonds, or Treasury bills issued under any Act which shall be transferred into the names of such new trustees.
 
-(3) In all actions, or indictments, or summary proceedings before any Court of summary jurisdiction touching or concerning any such property, the same shall be stated to be the property of the person or persons for the time being holding the said office of trustee, in their proper names, as trustees of such trade union, without any further description.
+(3) In all proceedings before a court touching or concerning any such property, the same shall be stated to be the property of the person or persons for the time being holding the said office of trustee, in their proper names, as trustees of such trade union, without any further description.
 
-1878 No 8 s 10; Trade Union Act 1871, s 8 (UK)
+1878 No 8 s 10; Trade Union Act 1871 s 8 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 10(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM175729"></a>
 
@@ -169,25 +175,25 @@ Notwithstanding anything in the last preceding section a trade union, whether re
 
 (2) Such transfer shall be made by the surviving or continuing trustees, and if there are no such trustees, or if such trustees refuse or are unable to make such transfer, the Registrar may direct that, where such funds, debentures, securities, or money—
 
-- (a) Are standing in the books of the Minister of Finance, or are in his control, such transfer be made by the Minister or some officer of the Government to be named in the order:
-- (b) Are standing in the books or in the control of any bank or banking corporation or other corporation or body, such transfer be made by some officer of such bank or banking corporation, or other corporation or body, to be named in the order:
-- (c) Are standing in the books or are in the hands or control of any other person or persons, such transfer be made by such person or persons.
+- (a) are standing in the books of the Minister of Finance, or are in his control, such transfer be made by the Minister or some officer of the Government to be named in the order:
+- (b) are standing in the books or in the control of any bank or banking corporation or other corporation or body, such transfer be made by some officer of such bank or banking corporation, or other corporation or body, to be named in the order:
+- (c) are standing in the books or are in the hands or control of any other person or persons, such transfer be made by such person or persons.
 
 (3) The Minister of Finance and every such bank and banking corporation, and all corporations, companies, and persons, and their officers and servants respectively, are hereby indemnified for anything done by him or them, or any of his or their officers, in pursuance of this section against any claim or demand of any person injuriously affected thereby.
 
-1878 No 8 s 11; Trade Union Act Amendment Act 1876, s 4 (UK)
+1878 No 8 s 11; Trade Union Act Amendment Act 1876 s 4 (UK)
 
 <a id="DLM175730"></a>
 
 #### 12 Actions by or against trustees
 
-(1) The trustees of any trade union registered under this Act, or any other officer of such trade union authorised so to do by the rules thereof, are hereby empowered to bring or defend, or cause to be brought or defended, any action, prosecution, or complaint in any Court touching or concerning the property, right, or claim to property of the trade union.
+(1) The trustees of any trade union registered under this Act, or any other officer of such trade union authorised so to do by the rules thereof, are hereby empowered to bring or defend, or cause to be brought or defended, any action, prosecution, or complaint in any court touching or concerning the property, right, or claim to property of the trade union.
 
-(2) In all cases concerning the real or personal property of such trade union the trustees shall and may sue and be sued in any Court in their proper names, without other description than the title of their office.
+(2) In all cases concerning the real or personal property of such trade union the trustees shall and may sue and be sued in any court in their proper names, without other description than the title of their office.
 
 (3) No such action, prosecution, or complaint shall be discontinued or shall abate by the death or removal from office of such persons or any of them, but the same shall and may be proceeded in by their successor or successors as if such death, resignation, or removal had not taken place; and such successor shall pay or receive the like costs as if the action, prosecution, or complaint had been commenced in their names for the benefit of or to be reimbursed from the funds of such trade union, and the summons to be issued to such trustee or other officer may be served by leaving the same at the registered office of the trade union.
 
-1878 No 8 s 12; Trade Union Act 1871, s 9 (UK)
+1878 No 8 s 12; Trade Union Act 1871 s 9 (UK)
 
 <a id="DLM175731"></a>
 
@@ -195,7 +201,7 @@ Notwithstanding anything in the last preceding section a trade union, whether re
 
 A trustee of any trade union registered under this Act shall not be liable to make good any deficiency which may arise or happen in the funds of such trade union, but shall be liable only for the money actually received by him on account of such trade union.
 
-1878 No 8 s 13; Trade Union Act 1871, s 10 (UK)
+1878 No 8 s 13; Trade Union Act 1871 s 10 (UK)
 
 <a id="DLM175732"></a>
 
@@ -205,27 +211,29 @@ A trustee of any trade union registered under this Act shall not be liable to ma
 
 (2) Such treasurer, if thereunto required, on the said account being audited shall forthwith hand over to the said trustees the balance which on such audit appears to be due from him, and shall also, if required, hand over to such trustees all securities and effects, books, papers, and property of the said trade union in his hands or custody.
 
-(3) If he fails to do so the trustees of the trade union may sue him in any Court of competent jurisdiction for the balance appearing to have been due from him upon the account last rendered by him, and for all the money since received by him on account of the trade union, and for the securities and effects, books, papers, and property in his hands or custody, leaving him to set off in such action the sums (if any) he may have since paid on account of the trade union; and in such action the trustees shall be entitled to recover their full costs of suit, to be taxed as between solicitor and client.
+(3) If he fails to do so the trustees of the trade union may sue him in any court of competent jurisdiction for the balance appearing to have been due from him upon the account last rendered by him, and for all the money since received by him on account of the trade union, and for the securities and effects, books, papers, and property in his hands or custody, leaving him to set off in such action the sums (if any) he may have since paid on account of the trade union; and in such action the trustees shall be entitled to recover their full costs of suit, to be taxed as between solicitor and client.
 
-1878 No 8 s 14; Trade Union Act 1871, s 11 (UK)
+1878 No 8 s 14; Trade Union Act 1871 s 11 (UK)
 
 <a id="DLM175733"></a>
 
 #### 15 Punishment for withholding money
 
-If any officer, member, or other person being or representing himself to be a member of a trade union registered under this Act, or the nominee, executor, administrator, or assignee of a member thereof, or any person whatsoever, by false representation or imposition obtains possession of any money, securities, books, papers, or other effects of such trade union, or, having the same in his possession, wilfully withholds or fraudulently misapplies the same, or wilfully applies any part of the same to purposes other than those expressed or directed in the rules of such trade union, or any part thereof, he shall, on complaint made by any person on behalf of such trade union, or by the Registrar, be liable on summary conviction to a fine not exceeding $100 and costs, and to be ordered to deliver up all such property, or to repay all money applied improperly, and in default of such delivery or repayment, or of the payment of such fine and costs aforesaid, to be imprisoned . . . for any term not exceeding 6 months; but nothing herein shall prevent any such person from being proceeded against by way of indictment, if not previously convicted of the same offence under the provisions of this Act.
+(1) If any officer, member, or other person being or representing himself to be a member of a trade union registered under this Act, or the nominee, executor, administrator, or assignee of a member thereof, or any person whatsoever, by false representation or imposition obtains possession of any money, securities, books, papers, or other effects of such trade union, or, having the same in his possession, wilfully withholds or fraudulently misapplies the same, or wilfully applies any part of the same to purposes other than those expressed or directed in the rules of such trade union, or any part thereof, he shall, in proceedings commenced by any person on behalf of such trade union, or by the Registrar, be liable on conviction to a fine not exceeding 50 pounds and costs, and to be ordered to deliver up all such property, or to repay all money applied improperly, and in default of such delivery or repayment, or of the payment of such fine and costs aforesaid, to be imprisoned for any term not exceeding 6 months.
 
-1878 No 8 s 15; Trade Union Act 1871, s 12 (UK)
+(2) Nothing in this section prevents a person being proceeded against under any other enactment for an offence constituted by conduct in a particular case that is the same as conduct punishable under this section if the person has not previously been convicted under this section in respect of that particular conduct.
+
+1878 No 8 s 15; Trade Union Act 1871 s 12 (UK)
 
 <details><summary>Amendment history</summary>
 
-- Section 15 was amended by section 40(1) Criminal Justice Act 1954 by omitting the words “with or without hard labour”.
+- Section 15(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 15(1): amended, on 1 January 1955, pursuant to section 40(1) of the Criminal Justice Act 1954 (1954 No 50).
+- Section 15(2): inserted, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
-<a id="DLM175735"></a>
-
-## Part Registry of Trade Unions
+### Registry of Trade Unions
 
 <a id="DLM175736"></a>
 
@@ -239,8 +247,7 @@ If any officer, member, or other person being or representing himself to be a me
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was substituted, as from 1 April 1983, by section [161(1)](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM61310) Friendly Societies and Credit Unions Act 1982 (1982 No 118).
-- Subsection (1) was further substituted, as from 15 May 1991, by section 170 Employment Contracts Act 1991 (1991 No 22).
+- Section 16(1): replaced, on 15 May 1991, by section 170 of the Employment Contracts Act 1991 (1991 No 22).
 
 </details>
 
@@ -250,13 +257,13 @@ If any officer, member, or other person being or representing himself to be a me
 
 With respect to the registry under this Act of a trade union, and of the rules thereof, the following provisions shall have effect:
 
-- (a) An application to register the trade union and printed copies of the rules, together with a list of the titles and names of the officers, shall be sent to the Registrar:
-- (b) The Registrar, on being satisfied that the trade union has complied with the regulations respecting registry in force under this Act, shall register such trade union and such rules:
-- (c) No trade union shall be registered under a name identical with that under which any other existing trade union has been registered, or so nearly resembling such name as to be likely to deceive the members or the public:
-- (d) Where a trade union applying to be registered has been in operation for more than a year before the date of such application, there shall be delivered to the Registrar before the registry thereof a general statement of the receipts, funds, effects, and expenditure of such trade union, in the same form and showing the same particulars as if it were the annual general statement required as hereinafter mentioned to be transmitted annually to the Registrar:
-- (e) The Registrar on registering such trade union shall issue a certificate of registry, which certificate, unless proved to have been withdrawn or cancelled, shall be conclusive evidence that the provisions of this Act with respect to registry have been complied with.
+- (a) an application to register the trade union and printed copies of the rules, together with a list of the titles and names of the officers, shall be sent to the Registrar:
+- (b) the Registrar, on being satisfied that the trade union has complied with the regulations respecting registry in force under this Act, shall register such trade union and such rules:
+- (c) no trade union shall be registered under a name identical with that under which any other existing trade union has been registered, or so nearly resembling such name as to be likely to deceive the members or the public:
+- (d) where a trade union applying to be registered has been in operation for more than a year before the date of such application, there shall be delivered to the Registrar before the registry thereof a general statement of the receipts, funds, effects, and expenditure of such trade union, in the same form and showing the same particulars as if it were the annual general statement required as hereinafter mentioned to be transmitted annually to the Registrar:
+- (e) the Registrar on registering such trade union shall issue a certificate of registry, which certificate, unless proved to have been withdrawn or cancelled, shall be conclusive evidence that the provisions of this Act with respect to registry have been complied with.
 
-1878 No 8 s 17; Trade Union Act 1871, s 13 (UK)
+1878 No 8 s 17; Trade Union Act 1871 s 13 (UK)
 
 <a id="DLM175740"></a>
 
@@ -264,20 +271,20 @@ With respect to the registry under this Act of a trade union, and of the rules t
 
 With respect to the rules of a trade union registered under this Act the following provisions shall have effect:
 
-- (a) The rules of every such trade union shall contain provisions in respect of the several matters mentioned in Schedule [2](#DLM175767) hereto:
-- (b) A copy of the rules shall be delivered by the trade union to every person on demand on payment of a sum not exceeding 10 cents.
+- (a) the rules of every such trade union shall contain provisions in respect of the several matters mentioned in [Schedule 2](#DLM175767):
+- (b) a copy of the rules shall be delivered by the trade union to every person on demand on payment of a sum not exceeding 1 shilling.
 
-1878 No 8 s 18; Trade Union Act 1871, s 14 (UK)
+1878 No 8 s 18; Trade Union Act 1871 s 14 (UK)
 
 <a id="DLM175741"></a>
 
 #### 19 Registered office of trade union
 
-(1) Every trade union registered under this Act shall have a registered office to which all communications and notices may be addressed; if any trade union under this Act is in operation for 7 days without having such an office, such trade union and every officer thereof shall each be liable to a fine not exceeding $10 for every day during which it is so in operation.
+(1) Every trade union registered under this Act shall have a registered office to which all communications and notices may be addressed; if any trade union under this Act is in operation for 7 days without having such an office, such trade union and every officer thereof shall each be liable to a fine not exceeding 5 pounds for every day during which it is so in operation.
 
 (2) Notice of the situation of such registered office, and of any change therein, shall be given to the Registrar and be recorded by him, and until such notice is given the trade union shall not be deemed to have complied with the provisions of this Act.
 
-1878 No 8 s 19; Trade Union Act 1871, s 15 (UK)
+1878 No 8 s 19; Trade Union Act 1871 s 15 (UK)
 
 <a id="DLM175742"></a>
 
@@ -285,21 +292,20 @@ With respect to the rules of a trade union registered under this Act the followi
 
 (1) No certificate of registration of a trade union shall be withdrawn or cancelled otherwise than by the Registrar and in the following cases:
 
-- (a) At the request of the trade union, to be evidenced in such manner as the Registrar from time to time directs:
-- (b) On proof to his satisfaction that the certificate has been obtained by fraud or mistake, or that the registration of the trade union has become void under section [8](#DLM175726) hereof, or that such trade union has wilfully, and after notice from the Registrar, violated any of the provisions of this Act, or has ceased to exist.
+- (a) at the request of the trade union, to be evidenced in such manner as the Registrar from time to time directs:
+- (b) on proof to his satisfaction that the certificate has been obtained by fraud or mistake, or that the registration of the trade union has become void under [section 8](#DLM175726), or that such trade union has wilfully, and after notice from the Registrar, violated any of the provisions of this Act, or has ceased to exist.
 
-(1A) If a trade union makes default in forwarding to the Registrar the annual returns required by section [28](#DLM175754) of this Act, the Registrar may send by post to the last known officers of the union a letter inquiring whether the union is in existence, and, if within 2 months of sending the letter, the Registrar does not receive any answer thereto, or receives an answer to the effect that the union is defunct, the union shall for the purposes of subsection [(1)](#DLM175742) of this section be deemed to have ceased to exist, and the Registrar may, subject to the provisions of subsection [(2)](#DLM175742) of this section, cancel the certificate of registration thereof.
+(1A) If a trade union makes default in forwarding to the Registrar the annual returns required by [section 28](#DLM175754) of this Act, the Registrar may send by post to the last known officers of the union a letter inquiring whether the union is in existence, and, if within 2 months of sending the letter, the Registrar does not receive any answer thereto, or receives an answer to the effect that the union is defunct, the union shall for the purposes of subsection (1) of this section be deemed to have ceased to exist, and the Registrar may, subject to the provisions of subsection (2) of this section, cancel the certificate of registration thereof.
 
 (2) Not less than 2 months' previous notice in writing, specifying briefly the ground of any proposed withdrawal or cancelling of certificate (unless where the same is shown to have become void as aforesaid, in which case it shall be the duty of the Registrar to cancel the same forthwith), shall be given by the Registrar to a trade union before the certificate of registration of the same can be withdrawn or cancelled (except at its request).
 
 (3) A trade union whose certificate of registration has been withdrawn or cancelled shall, from the time of such withdrawal or cancelling, absolutely cease to enjoy as such the privileges of a registered trade union, but without prejudice to any liability actually incurred by such trade union, which may be enforced against the same as if such withdrawal or cancelling had not taken place.
 
-1878 No 8 s 20; Trade Union Act Amendment Act 1876, s 8 (UK)
+1878 No 8 s 20; Trade Union Act Amendment Act 1876 s 8 (UK)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1A) was inserted, as from 31 October 1936, by section [78](../1936/58-statutes-amendment-act-1936.md#DLM221728) Statutes Amendment Act 1936 (1936 No 58).
-- Subsection (1A) was substituted, as from 13 December 1979, by section 3(1) Trade Unions Amendment Act 1979 (1979 No 113).
+- Section 20(1A): replaced, on 13 December 1979, by section 3(1) of the Trade Unions Amendment Act 1979 (1979 No 113).
 
 </details>
 
@@ -309,11 +315,11 @@ With respect to the rules of a trade union registered under this Act the followi
 
 A person under the age of 20 but above the age of 14 years may be a member of a trade union, unless provision is made in the rules thereof to the contrary; and may, subject to the rules of the trade union, enjoy all the rights of a member except as herein provided, and execute all instruments and give all acquittances necessary to be executed or given under the rules; but shall not be a member of the committee of management, trustee, or treasurer of the trade union.
 
-1878 No 8 s 21; 1896 No 24 s 2; Trade Union Act Amendment Act 1876, s 9 (UK)
+1878 No 8 s 21; 1896 No 24 s 2; Trade Union Act Amendment Act 1876 s 9 (UK)
 
 <details><summary>Amendment history</summary>
 
-- The expression “20” was substituted for the words “twenty-one” by section [6](../1970/137-age-of-majority-act-1970.md#DLM396805) Age of Majority Act 1970 (1970 No 137).
+- Section 21: amended, on 1 January 1971, by [section 6](../1970/137-age-of-majority-act-1970.md#DLM396805) of the Age of Majority Act 1970 (1970 No 137).
 
 </details>
 
@@ -321,13 +327,13 @@ A person under the age of 20 but above the age of 14 years may be a member of a 
 
 #### 22 Payments to nominees of deceased members
 
-A member of a trade union not being under the age of 14 years may, by writing under his hand, delivered at or sent to the registered office of the trade union, nominate any person not being an officer or servant of the trade union (unless such officer or servant is the husband, wife, civil union partner, de facto partner, father, mother, child, brother, sister, nephew, or niece of the nominator) to whom any money payable on the death of such member not exceeding $100 shall be paid at his decease, and may from time to time revoke or vary such nomination by a writing under his hand similarly delivered or sent; and on receiving satisfactory proof of the death of a nominator, the trade union shall pay to the nominee the amount due to the deceased member not exceeding the sum aforesaid.
+A member of a trade union not being under the age of 14 years may, by writing under his hand, delivered at or sent to the registered office of the trade union, nominate any person not being an officer or servant of the trade union (unless such officer or servant is the husband, wife, civil union partner, de facto partner, father, mother, child, brother, sister, nephew, or niece of the nominator) to whom any money payable on the death of such member not exceeding 50 pounds shall be paid at his decease, and may from time to time revoke or vary such nomination by a writing under his hand similarly delivered or sent; and on receiving satisfactory proof of the death of a nominator, the trade union shall pay to the nominee the amount due to the deceased member not exceeding the sum aforesaid.
 
-1878 No 8 s 22; 1896 No 24 s 2; Trade Union Act Amendment Act 1876, s 10 (UK)
+1878 No 8 s 22; 1896 No 24 s 2; Trade Union Act Amendment Act 1876 s 10 (UK)
 
 <details><summary>Amendment history</summary>
 
-- Section 22 was amended, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “civil union partner, de facto partner,” after the word “wife,”.
+- Section 22: amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
 
@@ -339,7 +345,7 @@ A member of a trade union not being under the age of 14 years may, by writing un
 
 (2) No change of name shall affect any right or obligation of the trade union or of any member thereof, and any pending legal proceedings may be continued by or against the trustees of the trade union or any other officer who may sue or be sued on behalf of such trade union notwithstanding its new name.
 
-1878 No 8 s 23; Trade Union Act Amendment Act 1876, s 11 (UK)
+1878 No 8 s 23; Trade Union Act Amendment Act 1876 s 11 (UK)
 
 <a id="DLM175750"></a>
 
@@ -347,7 +353,7 @@ A member of a trade union not being under the age of 14 years may, by writing un
 
 Any 2 or more trade unions may, with the consent of not less than two-thirds of the members of each or every such trade union, become amalgamated together as one trade union, with or without any dissolution or division of the funds of such trade unions, or either or any of them; but no amalgamation shall prejudice any right of a creditor of any union party thereto.
 
-1878 No 8 s 24; Trade Union Act Amendment Act 1876, s 12 (UK)
+1878 No 8 s 24; Trade Union Act Amendment Act 1876 s 12 (UK)
 
 <a id="DLM175751"></a>
 
@@ -355,7 +361,7 @@ Any 2 or more trade unions may, with the consent of not less than two-thirds of 
 
 Notice in writing of every change of name or amalgamation, signed, in the case of a change of name, by 7 members, and countersigned by the secretary of the trade union changing its name, and accompanied by a declaration by such secretary that the provisions of this Act in respect of changes of names have been complied with, and in the case of an amalgamation signed by 7 members, and countersigned by the secretary of each or every union party thereto, and accompanied by a declaration by each or every such secretary that the provisions of this Act in respect of amalgamations have been complied with, shall be sent to the Registrar and registered in his office, and until such change of name or amalgamation is so registered the same shall not take effect.
 
-1878 No 8 s 25; Trade Union Act Amendment Act 1876, s 13 (UK)
+1878 No 8 s 25; Trade Union Act Amendment Act 1876 s 13 (UK)
 
 <a id="DLM175752"></a>
 
@@ -363,21 +369,21 @@ Notice in writing of every change of name or amalgamation, signed, in the case o
 
 The rules of every trade union shall provide for the manner of dissolving the same, and notice of every dissolution of a trade union under the hand of the secretary and 7 members of the same shall be sent within 14 days thereafter to the Registrar.
 
-1878 No 8 s 26; Trade Union Act Amendment Act 1876, s 14 (UK)
+1878 No 8 s 26; Trade Union Act Amendment Act 1876 s 14 (UK)
 
 <a id="DLM175753"></a>
 
 #### 27 Failure to give notice
 
-A trade union which fails to give any notice or send any document which it is required by this Act to give or send, and every officer or other person bound by the rules thereof to give or send the same, or if there is no such officer, then every member of the committee of management of the union, unless proved to have been ignorant of or to have attempted to prevent the omission to give or send the same, is liable to a fine not exceeding $10 and not less than $2, recoverable at the suit of the Registrar or of any person aggrieved, and to an additional fine of the like amount for each week during which the omission continues.
+A trade union which fails to give any notice or send any document which it is required by this Act to give or send, and every officer or other person bound by the rules thereof to give or send the same, or if there is no such officer, then every member of the committee of management of the union, unless proved to have been ignorant of or to have attempted to prevent the omission to give or send the same, is liable to a fine not exceeding 5 pounds and not less than 1 pound, recoverable at the suit of the Registrar or of any person aggrieved, and to an additional fine of the like amount for each week during which the omission continues.
 
-1878 No 8 s 27; Trade Union Act Amendment Act 1876, s 15 (UK)
+1878 No 8 s 27; Trade Union Act Amendment Act 1876 s 15 (UK)
 
 <a id="DLM175754"></a>
 
 #### 28 Annual returns
 
-(1) A general statement of the receipts, funds, effects, and expenditure of every trade union registered under this Act shall be transmitted to the Registrar before the 1st day of June in every year, and shall show fully the assets and liabilities at the date, and the receipts and expenditure of the trade union during the year preceding the date, to which it is made out.
+(1) A general statement of the receipts, funds, effects, and expenditure of every trade union registered under this Act shall be transmitted to the Registrar before 1 June in every year, and shall show fully the assets and liabilities at the date, and the receipts and expenditure of the trade union during the year preceding the date, to which it is made out.
 
 (2) Such statement shall show separately the expenditure in respect of the several objects of the trade union, and shall be prepared and made out up to such date, in such form, and shall comprise such particulars as the Registrar from time to time requires.
 
@@ -385,44 +391,47 @@ A trade union which fails to give any notice or send any document which it is re
 
 (4) Together with such general statement there shall be sent to the Registrar a copy of all alterations of rules and new rules and changes of officers made by the trade union during the year preceding the date up to which the general statement is made out, and a copy of the rules of the trade union as they exist at that date.
 
-(5) Every trade union which fails to comply with or acts in contravention of this section, and also every officer of the trade union so failing, is each liable to a fine not exceeding $10 for each offence.
+(5) Every trade union which fails to comply with or acts in contravention of this section, and also every officer of the trade union so failing, is each liable to a fine not exceeding 5 pounds for each offence.
 
-(6) Every person who wilfully makes or orders to be made any false entry in or any omission from any such general statement or in or from the return of such copies of rules or alterations of rules, is liable to a fine not exceeding $100 for each offence.
+(6) Every person who wilfully makes or orders to be made any false entry in or any omission from any such general statement or in or from the return of such copies of rules or alterations of rules, is liable to a fine not exceeding 50 pounds for each offence.
 
-1878 No 8 s 28; Trade Union Act 1871, s 16 (UK)
+1878 No 8 s 28; Trade Union Act 1871 s 16 (UK)
 
 <a id="DLM175755"></a>
 
 #### 29 Circulating false copies of rules, etc
 
-If any person with intent to mislead or defraud gives to any member of a trade union registered under this Act, or to any person intending or applying to become a member of such trade union, a copy of any rules or of any alterations or amendments of the same other than those respectively which exist for the time being, on the pretence that the same are the existing rules of such trade union, or that there are no other rules of such trade union, or if any person with the intent aforesaid gives a copy of any rules to any person on the pretence that such rules are the rules of a trade union registered under this Act which is not so registered, he shall be liable on indictment to a fine not exceeding $100, or to imprisonment . . . for any term not exceeding 2 years.
+If any person with intent to mislead or defraud gives to any member of a trade union registered under this Act, or to any person intending or applying to become a member of such trade union, a copy of any rules or of any alterations or amendments of the same other than those respectively which exist for the time being, on the pretence that the same are the existing rules of such trade union, or that there are no other rules of such trade union, or if any person with the intent aforesaid gives a copy of any rules to any person on the pretence that such rules are the rules of a trade union registered under this Act which is not so registered, he or she commits an offence and is liable on conviction to a fine not exceeding 50 pounds, or to imprisonment for any term not exceeding 2 years.
 
-1878 No 8 s 29; Trade Union Act 1871, s 18 (UK)
+1878 No 8 s 29; Trade Union Act 1871 s 18 (UK)
 
 <details><summary>Amendment history</summary>
 
-- This section was amended by section 40(1) Criminal Justice Act 1954 by omitting the words “with or without hard labour”.
+- Section 29: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 29: amended, on 1 January 1955, pursuant to section 40(1) of the Criminal Justice Act 1954 (1954 No 50).
 
 </details>
 
-<a id="DLM175757"></a>
-
-## Part Miscellaneous
+### Miscellaneous
 
 <a id="DLM175758"></a>
 
-#### 30 Summary proceedings for offences, fines, etc
+#### 30 Proceedings for offences, fines, etc
 
 With respect to offences the following provisions shall have effect:
 
-- (a) All offences and fines under this Act (otherwise than under section [29](#DLM175755) hereof) may be prosecuted and recovered in a summary way, in the manner directed by the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), as respects a prosecution against a trade union or branch, or its officers, in the place where the registered office of the trade union is, or where the offence was committed, or as respects any prosecution against any person other than a trade union or branch, or its officers, in the place where such person is resident at the time of the institution of such prosecution, or where the offence was committed:
-- (b) In any information or complaint under this Act it is sufficient to describe the offence in the words of this Act, and no exemption, proviso, excuse, or qualification accompanying the description of the offence in this Act need be specified or negatived.
+- (a) proceedings for offences against this Act must be commenced by filing a charging document in accordance with the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902),—
+  - (i) in the case of a prosecution against a trade union or branch, or its officers, in the place where the registered office of the trade union is, or where the offence was committed; or
+  - (ii) in the case of a prosecution against any person other than a trade union or branch, or its officers, in the place where such person is resident at the time of the institution of such prosecution, or where the offence was committed:
+- (b) in any charge under this Act it is sufficient to describe the offence in the words of this Act, and no exemption, proviso, excuse, or qualification accompanying the description of the offence in this Act need be specified or negatived.
 
-1878 No 8 s 30; Trade Union Act 1871, s 19 (UK)
+1878 No 8 s 30; Trade Union Act 1871 s 19 (UK)
 
 <details><summary>Amendment history</summary>
 
-- In paragraph (a) the Summary Proceedings Act 1957 has been substituted for the repealed Justices of the Peace Act 1908.
+- Section 30 heading: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 30(a): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 30(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -450,17 +459,17 @@ With respect to offences the following provisions shall have effect:
 
 <details><summary>Amendment history</summary>
 
-- In subsection (2) the reference to the Consolidated Account was substituted for a reference to the Consolidated Revenue Account (as substituted by section 4(4) Public Revenues Amendment Act 1963 for a reference to the Consolidated Fund) by section 114(6) Public Finance Act 1977. The Public Account and Consolidated Account were abolished by section [83(1)](../1989/44-public-finance-act-1989.md#DLM163167) Public Finance Act 1989 and are now both deemed to form part of the Crown Bank Account.
+- Section 32(2): amended, on 1 April 1978, pursuant to section 114(6) of the Public Finance Act 1977 (1977 No 65).
 
 </details>
 
 <a id="DLM175763"></a>
 
-#### 33
+#### 33 Expenses of Act
 
 <details><summary>Amendment history</summary>
 
-- This section was repealed, as from 1 April 1983, by section [161(1)](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM61310) Friendly Societies and Credit Unions Act 1982 (1982 No 118).
+- Section 33: repealed, on 1 April 1983, by [section 161(1)](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM61310) of the Friendly Societies and Credit Unions Act 1982 (1982 No 118).
 
 </details>
 
@@ -472,13 +481,13 @@ With respect to offences the following provisions shall have effect:
 
 Every instrument or document, copy or extract of an instrument or document, bearing the seal or stamp of the Registrar shall be received in evidence without further proof; and every document purporting to be signed by the Registrar shall, in the absence of any evidence to the contrary, be received in evidence without proof of the signature.
 
-1878 No 8 s 34.
+1878 No 8 s 34
 
 <a id="DLM175766"></a>
 
 ## Schedule 1 Enactments consolidated
 
-Section [1(2)](#DLM175706)
+[s 1(2)](#DLM175706)
 
 - 1878, No 8-The Trade Union Act 1878.
 - 1896, No 24-The Trade Union Act 1878 Amendment Act 1896.
@@ -487,7 +496,7 @@ Section [1(2)](#DLM175706)
 
 ## Schedule 2 Matters to be provided for by the rules of trade unions registered under this Act
 
-Section [18](#DLM175740)
+[s 18](#DLM175740)
 
 <a id="DLM175768"></a>
 
@@ -524,3 +533,19 @@ A provision for the investment of the funds, and for an annual or periodical aud
 #### 6
 
 The inspection of the books and names of members of the trade union by every person having an interest in the funds of the trade union.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Trade Unions Act 1908. The eprint incorporates all the amendments to the Act as at 1 July 2013. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
