@@ -10,9 +10,9 @@ gazetted: "1965-04-29"
 
 # Transport (Vehicular Traffic Road Closure) Regulations 1965
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1965/63-transport-vehicular-traffic-road-closure-regulations-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1965/63-transport-vehicular-traffic-road-closure-regulations-1965.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1965/63-transport-vehicular-traffic-road-closure-regulations-1965.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1965/63/en/2011-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1965/63-transport-vehicular-traffic-road-closure-regulations-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1965/63-transport-vehicular-traffic-road-closure-regulations-1965.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1965/63-transport-vehicular-traffic-road-closure-regulations-1965.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1965/63/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 May 2011
+**Version as at:** 1 July 2013
 
 Bernard Fergusson, Governor-General
 
@@ -132,11 +132,12 @@ The provisions of the enactments and bylaws specified in [Schedule 2](#DLM21361)
 
 (2) In a prosecution for any offence against these regulations, the production of copy of a newspaper containing the relevant notice in form B in [Schedule 1](#DLM21356) shall be sufficient evidence that the requirements precedent to the closure of the road have been duly complied with by the controlling authority.
 
-(3) A person who commits an offence against these regulations is liable on summary conviction to a fine not exceeding $500.
+(3) A person who commits an offence against these regulations is liable on conviction to a fine not exceeding $500.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 11(3): replaced, on 3 May 1999, by [regulation 3](../1999/89-transport-vehicular-traffic-road-closure-amendment-regulations-1999.md#DLM279044) of the Transport (Vehicular Traffic Road Closure) Amendment Regulations 1999 (SR 1999/89).
+- Regulation 11(3): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -237,7 +238,7 @@ Date of notification in *Gazette*: 29 April 1965.
 
 ### 1 General
 
-This is a reprint of the Transport (Vehicular Traffic Road Closure) Regulations 1965. The reprint incorporates all the amendments to the regulations as at 10 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Transport (Vehicular Traffic Road Closure) Regulations 1965. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -277,6 +278,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
