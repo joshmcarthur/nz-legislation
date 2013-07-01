@@ -10,9 +10,9 @@ gazetted: "1990-12-20"
 
 # Fish and Game Council Elections Regulations 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/361-fish-and-game-council-elections-regulations-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/361-fish-and-game-council-elections-regulations-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/361-fish-and-game-council-elections-regulations-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/361/en/1990-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/361-fish-and-game-council-elections-regulations-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/361-fish-and-game-council-elections-regulations-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/361-fish-and-game-council-elections-regulations-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/361/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 December 1990
+**Version as at:** 1 July 2013
 
 Catherine A Tizard, Governor-General
 
@@ -313,9 +313,16 @@ The New Zealand Fish and Game Council may appoint an officer or officers to over
 
 #### 25 Offences
 
-(1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $5,000 who contravenes or fails to comply with [regulation 9(3)](#DLM143486).
+(1) Every person commits an offence and is liable on conviction to a fine not exceeding $5,000 who contravenes or fails to comply with [regulation 9(3)](#DLM143486).
 
-(2) Every returning officer or scrutineer or person assisting any such person commits an offence, and is liable on summary conviction to a fine not exceeding $5,000, who is guilty of any wilful or negligent act of commission or omission contrary to the provisions of these regulations in respect of any election.
+(2) Every returning officer or scrutineer or person assisting any such person commits an offence, and is liable on conviction to a fine not exceeding $5,000, who is guilty of any wilful or negligent act of commission or omission contrary to the provisions of these regulations in respect of any election.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 25(1): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Regulation 25(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM143903"></a>
 
@@ -825,14 +832,6 @@ Hokitika Angling Club
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-<a id="DLM3662000"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force 28 days after the date of their notification in the *Gazette*, prescribe the procedure for the election of members of Fish and Game Councils and the appointment by such Councils of members of the New Zealand Fish and Game Council.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 20 December 1990.
@@ -841,7 +840,7 @@ Date of notification in *Gazette*: 20 December 1990.
 
 ### 1 General
 
-This is a reprint of the Fish and Game Council Elections Regulations 1990. The reprint incorporates all the amendments to the regulations as at 21 December 1990, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fish and Game Council Elections Regulations 1990. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -881,3 +880,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
