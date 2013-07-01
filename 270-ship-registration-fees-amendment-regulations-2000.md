@@ -2,6 +2,7 @@
 title: "Ship Registration (Fees) Amendment Regulations 2000"
 work: "secondary-legislation/pco-drafted/2000/270"
 number: "SR 2000/270"
+made: "2000-12-11"
 gazetted: "2000-12-14"
 ---
 
@@ -9,9 +10,21 @@ gazetted: "2000-12-14"
 
 # Ship Registration (Fees) Amendment Regulations 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/270-ship-registration-fees-amendment-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/270-ship-registration-fees-amendment-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/270-ship-registration-fees-amendment-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/270/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/270-ship-registration-fees-amendment-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/270-ship-registration-fees-amendment-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/270-ship-registration-fees-amendment-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/270/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2013
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Ministry of Transport.
+
+<details><summary>Amendment history</summary>
+
+- Ship Registration (Fees) Amendment Regulations 2000: revoked, on 1 July 2013, pursuant to [regulation 7](../2013/156-ship-registration-fees-regulations-2013.md#DLM5201426) of the Ship Registration (Fees) Regulations 2013 (SR 2013/156).
+
+</details>
 
 PURSUANT to section [87](../../../act/public/1992/89-ship-registration-act-1992.md#DLM276673) of the [Ship Registration Act 1992](../../../act/public/1992/89-ship-registration-act-1992.md#DLM275026), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -103,3 +116,19 @@ These regulations, which come into force on the 28th day after the date of their
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 14 December 2000.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Ship Registration (Fees) Amendment Regulations 2000. The eprint incorporates all the amendments to the regulations as at 1 July 2013. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Ship Registration (Fees) Regulations 2013 (SR 2013/156): [regulation 7](../2013/156-ship-registration-fees-regulations-2013.md#DLM5201426)
