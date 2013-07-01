@@ -9,9 +9,9 @@ assent: "1975-06-13"
 
 # Eastwoodhill Trust Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1975/1-eastwoodhill-trust-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1975/1-eastwoodhill-trust-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1975/1-eastwoodhill-trust-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/private/1975/1/en/1994-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1975/1-eastwoodhill-trust-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1975/1-eastwoodhill-trust-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1975/1-eastwoodhill-trust-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/private/1975/1/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 December 1994
+**Version as at:** 1 July 2013
 
 **Assent:** 13 June 1975
 
@@ -267,12 +267,13 @@ The board may from time to time by resolution make bylaws for all or any of the 
 
 #### 15 Penalty for breach of bylaws
 
-(1) Every person who contravenes or fails to comply with any bylaw made under this Act commits an offence and shall be liable on summary conviction to a fine not exceeding $100, and shall also be civilly liable for all damage caused by the contravention or non-compliance.
+(1) Every person who contravenes or fails to comply with any bylaw made under this Act commits an offence and shall be liable on conviction to a fine not exceeding $100, and shall also be civilly liable for all damage caused by the contravention or non-compliance.
 
 (2) The board is hereby declared to be a local authority for the purposes of [section 73](../../public/1989/44-public-finance-act-1989.md#DLM163137) of the Public Finance Act 1989.
 
 <details><summary>Amendment history</summary>
 
+- Section 15(1): amended, on 1 July 2013, by [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 15(2): replaced, on 1 July 1989, by [section 86(1)](../../public/1989/44-public-finance-act-1989.md#DLM163175) of the Public Finance Act 1989 (1989 No 44).
 
 </details>
@@ -344,7 +345,7 @@ An estate in fee simple in all that parcel of land containing 131.02734 ha (323 
 
 ### 1 General
 
-This is a reprint of the Eastwoodhill Trust Act 1975. The reprint incorporates all the amendments to the Act as at 15 December 1994, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Eastwoodhill Trust Act 1975. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -384,6 +385,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Eastwoodhill Trust Amendment Act 1994 (1994 No 7 (P))
 
