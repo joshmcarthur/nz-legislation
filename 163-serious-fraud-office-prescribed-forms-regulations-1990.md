@@ -10,9 +10,9 @@ gazetted: "1990-07-12"
 
 # Serious Fraud Office (Prescribed Forms) Regulations 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/163-serious-fraud-office-prescribed-forms-regulations-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/163-serious-fraud-office-prescribed-forms-regulations-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/163-serious-fraud-office-prescribed-forms-regulations-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/163/en/1990-07-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/163-serious-fraud-office-prescribed-forms-regulations-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/163-serious-fraud-office-prescribed-forms-regulations-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/163-serious-fraud-office-prescribed-forms-regulations-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/163/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 July 1990
+**Version as at:** 1 July 2013
 
 Paul Reeves, Governor-General
 
@@ -28,7 +28,7 @@ A general outline of these changes is set out in the notes at the end of this re
 
 These regulations are administered by the Ministry of Justice.
 
-Pursuant to [section 53](../../../act/public/1990/51-serious-fraud-office-act-1990.md#DLM211496) of the Serious Fraud Office Act 1990, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+Pursuant to [section 53](../../../act/public/1990/51-serious-fraud-office-act-1990.md#DLM211496) of the [Serious Fraud Office Act 1990](../../../act/public/1990/51-serious-fraud-office-act-1990.md#DLM210989), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
 **Regulations**
 
@@ -56,25 +56,25 @@ Expressions defined in the Act have the same meaning in these regulations.
 
 #### 3 Notice to require production of documents
 
-Every notice under [section 5](../../../act/public/1990/51-serious-fraud-office-act-1990.md#DLM211429) of the Act shall be in form 1.
+Every notice under [section 5](../../../act/public/1990/51-serious-fraud-office-act-1990.md#DLM211429) of the Act shall be in [form 1](#DLM2744000).
 
 <a id="DLM138966"></a>
 
 #### 4 Search warrant under Part 1
 
-Every warrant issued under [section 6](../../../act/public/1990/51-serious-fraud-office-act-1990.md#DLM211430) of the Act shall be in form 2.
+Every warrant issued under [section 6](../../../act/public/1990/51-serious-fraud-office-act-1990.md#DLM211430) of the Act shall be in [form 2](#DLM2744001).
 
 <a id="DLM138967"></a>
 
 #### 5 Notice to require attendance before Director, production of documents, etc
 
-Every notice under [section 9](../../../act/public/1990/51-serious-fraud-office-act-1990.md#DLM211434) of the Act shall be in form 3.
+Every notice under [section 9](../../../act/public/1990/51-serious-fraud-office-act-1990.md#DLM211434) of the Act shall be in [form 3](#DLM2744002).
 
 <a id="DLM138968"></a>
 
 #### 6 Search warrant under Part 2
 
-Every warrant issued under [section 10](../../../act/public/1990/51-serious-fraud-office-act-1990.md#DLM211435) of the Act shall be in form 4.
+Every warrant issued under [section 10](../../../act/public/1990/51-serious-fraud-office-act-1990.md#DLM211435) of the Act shall be in [form 4](#DLM2744003).
 
 <a id="DLM138969"></a>
 
@@ -128,7 +128,7 @@ The Director may apply for a search warrant in accordance with section 6 of the 
 
 ###### Offence to obstruct investigation, etc
 
-You will commit an offence, and be liable on conviction on indictment,—
+You will commit an offence, and be liable on conviction,—
 
 - (a) if you are an individual, to imprisonment for a term not exceeding 12 months or to a fine not exceeding $15,000:
 - (b) if you are a corporation, to a fine not exceeding $40,000,—
@@ -137,10 +137,16 @@ if you, in the course of complying with any requirement imposed pursuant to this
 
 ###### Offence to destroy, alter, or conceal records, etc
 
-You will commit an offence, and be liable on conviction on indictment to imprisonment for a term not exceeding 2 years or to a fine not exceeding $50,000 if you, with intent to defeat any investigation being carried out or likely to be carried out by the Serious Fraud Office, or with intent to prevent the Serious Fraud Office exercising any power under the Act,—
+You will commit an offence, and be liable on conviction to imprisonment for a term not exceeding 2 years or to a fine not exceeding $50,000 if you, with intent to defeat any investigation being carried out or likely to be carried out by the Serious Fraud Office, or with intent to prevent the Serious Fraud Office exercising any power under the Act,—
 
 - (a) destroy, alter, or conceal any book, document, or record; or
 - (b) send any book, document, or record out of New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 1: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2744001"></a>
 
@@ -184,7 +190,7 @@ Judge
 
 <a id="DLM2744002"></a>
 
-### Notice to require attendance before director, production of documents, etc
+### 3 Notice to require attendance before director, production of documents, etc
 
 [r 5](#DLM138967)
 
@@ -232,7 +238,7 @@ The Director may apply for a search warrant in accordance with section 10 of the
 
 ###### Offence to obstruct investigation, etc
 
-You will commit an offence, and be liable on conviction on indictment,—
+You will commit an offence, and be liable on conviction,—
 
 - (a) if you are an individual, to imprisonment for a term not exceeding 12 months or to a fine not exceeding $15,000:
 - (b) if you are a corporation, to a fine not exceeding $40,000,—
@@ -252,14 +258,20 @@ if you,—
 
 ###### Offence to destroy, alter, or conceal records, etc
 
-You will commit an offence, and be liable on conviction on indictment to imprisonment for a term not exceeding 2 years or to a fine not exceeding $50,000 if you, with intent to defeat any investigation being carried out or likely to be carried out by the Serious Fraud Office, or with intent to prevent the Serious Fraud Office exercising any power under the Act,—
+You will commit an offence, and be liable on conviction to imprisonment for a term not exceeding 2 years or to a fine not exceeding $50,000 if you, with intent to defeat any investigation being carried out or likely to be carried out by the Serious Fraud Office, or with intent to prevent the Serious Fraud Office exercising any power under the Act,—
 
 - (a) destroy, alter, or conceal any book, document, or record; or
 - (b) send any book, document, or record out of New Zealand.
 
+<details><summary>Amendment history</summary>
+
+- Schedule form 3: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM2744003"></a>
 
-### Search warrant
+### 4 Search warrant
 
 [r 6](#DLM138968)
 
@@ -300,18 +312,6 @@ Judge
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-<a id="DLM138983"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations prescribe the following forms that are required by the [Serious Fraud Office Act 1990](../../../act/public/1990/51-serious-fraud-office-act-1990.md#DLM210989):
-
-- (a) a form to require the production of documents pursuant to [section 5](../../../act/public/1990/51-serious-fraud-office-act-1990.md#DLM211429) of the Act:
-- (b) a form to require attendance before the Director of the Serious Fraud Office, production of documents, etc, pursuant to [section 9](../../../act/public/1990/51-serious-fraud-office-act-1990.md#DLM211434) of the Act:
-- (c) forms of search warrants required pursuant to [section 6](../../../act/public/1990/51-serious-fraud-office-act-1990.md#DLM211430) and [section 10](../../../act/public/1990/51-serious-fraud-office-act-1990.md#DLM211435) of the Act.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 12 July 1990.
@@ -320,7 +320,7 @@ Date of notification in *Gazette*: 12 July 1990.
 
 ### 1 General
 
-This is a reprint of the Serious Fraud Office (Prescribed Forms) Regulations 1990. The reprint incorporates all the amendments to the regulations as at 13 July 1990, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Serious Fraud Office (Prescribed Forms) Regulations 1990. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -360,3 +360,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
