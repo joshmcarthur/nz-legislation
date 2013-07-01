@@ -9,9 +9,9 @@ assent: "1995-09-25"
 
 # Radio New Zealand Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/52-radio-new-zealand-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/52-radio-new-zealand-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/52-radio-new-zealand-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/52/en/2005-01-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/52-radio-new-zealand-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/52-radio-new-zealand-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/52-radio-new-zealand-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/52/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 January 2005
+**Version as at:** 1 July 2013
 
 **Assent:** 25 September 1995
 
@@ -368,7 +368,13 @@ This Act binds the Crown.
 - (a) trade or carry on business, or provide radio news services, under the name “Radio New Zealand News” without the prior consent of the public radio company; or
 - (b) trade or carry on business, or provide radio news services, under any other name, knowing that the name so resembles the name “Radio New Zealand News” as to be likely to mislead any person.
 
-(3) Every person who contravenes subsection (2) commits an offence, and is liable on summary conviction to a fine not exceeding $2,500.
+(3) Every person who contravenes subsection (2) commits an offence, and is liable on conviction to a fine not exceeding $2,500.
+
+<details><summary>Amendment history</summary>
+
+- Section 18(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Provisions relating to separation
 
@@ -465,7 +471,7 @@ Every reference in any Act other than this Act to Radio New Zealand Limited shal
 
 ### 1 General
 
-This is a reprint of the Radio New Zealand Act 1995. The reprint incorporates all the amendments to the Act as at 25 January 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Radio New Zealand Act 1995. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -505,6 +511,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Crown Entities Act 2004 (2004 No 115): [section 200](../2004/115-crown-entities-act-2004.md#DLM331111)
 
