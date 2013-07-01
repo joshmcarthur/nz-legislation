@@ -10,9 +10,9 @@ gazetted: "2005-12-15"
 
 # Education (Hostels) Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/332-education-hostels-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/332-education-hostels-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/332-education-hostels-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/332/en/2009-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/332-education-hostels-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/332-education-hostels-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/332-education-hostels-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/332/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2009
+**Version as at:** 1 July 2013
 
 Silvia Cartwright, Governor-General
 
@@ -1041,7 +1041,13 @@ These regulations do not limit or affect requirements—
 
 (2) A licensee commits an offence if the licensee contravenes subclause (1) at any time when boarders are accommodated in the hostel.
 
-(3) The offence is punishable on summary conviction by a fine not exceeding $10,000.
+(3) The offence is punishable on conviction by a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 74(3): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM362458"></a>
 
@@ -1054,7 +1060,13 @@ These regulations do not limit or affect requirements—
 
 (2) An owner commits an offence if the owner contravenes subclause (1)(a) or (b) at any time when boarders are accommodated in the hostel.
 
-(3) The offence is punishable on summary conviction by a fine not exceeding $10,000.
+(3) The offence is punishable on conviction by a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 75(3): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM362459"></a>
 
@@ -1084,7 +1096,7 @@ Date of notification in *Gazette*: 15 December 2005.
 
 ### 1 General
 
-This is a reprint of the Education (Hostels) Regulations 2005. The reprint incorporates all the amendments to the regulations as at 1 November 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Education (Hostels) Regulations 2005. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -1124,6 +1136,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Education (Hostels) Amendment Regulations 2009](../2009/262-education-hostels-amendment-regulations-2009.md#DLM2338529) (SR 2009/262)
 
