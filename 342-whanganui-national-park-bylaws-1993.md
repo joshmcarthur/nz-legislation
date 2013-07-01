@@ -10,9 +10,9 @@ gazetted: "1993-10-21"
 
 # Whanganui National Park Bylaws 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/342-whanganui-national-park-bylaws-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/342-whanganui-national-park-bylaws-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/342-whanganui-national-park-bylaws-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/342/en/1993-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/342-whanganui-national-park-bylaws-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/342-whanganui-national-park-bylaws-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/342-whanganui-national-park-bylaws-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/342/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 October 1993
+**Version as at:** 1 July 2013
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -110,7 +110,13 @@ Every person commits an offence against these bylaws who acts in contravention o
 
 #### 7 Penalties
 
-Every person who commits an offence against these bylaws is liable on summary conviction to a fine not exceeding $500.
+Every person who commits an offence against these bylaws is liable on conviction to a fine not exceeding $500.
+
+<details><summary>Amendment history</summary>
+
+- Bylaw 7: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM183231"></a>
 
@@ -153,7 +159,7 @@ Date of notification in *Gazette*: 21 October 1993.
 
 ### 1 General
 
-This is a reprint of the Whanganui National Park Bylaws 1993. The reprint incorporates all the amendments to the bylaws as at 22 October 1993, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Whanganui National Park Bylaws 1993. The reprint incorporates all the amendments to the bylaws as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -193,3 +199,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
