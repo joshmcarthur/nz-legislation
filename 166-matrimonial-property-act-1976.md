@@ -9,9 +9,9 @@ assent: "1976-12-14"
 
 # Property (Relationships) Act 1976
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/166-matrimonial-property-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/166-matrimonial-property-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1976/166-matrimonial-property-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/166/en/2009-05-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/166-matrimonial-property-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/166-matrimonial-property-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1976/166-matrimonial-property-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/166/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 May 2009
+**Version as at:** 1 July 2013
 
 **Former title:** Matrimonial Property Act 1976
 
@@ -3477,7 +3477,7 @@ Subject to any rules of procedure made for the purposes of this Act, in any proc
 
 (1) Where proceedings are pending under this Act, no party knowing that the proceedings are pending shall, without the leave of a Judge of the High Court or a District Court Judge or a Family Court Judge or a Registrar, or the consent in writing of the other party, sell, charge, or dispose of any of the family chattels or (except in an emergency) remove from the family home or homes any of the family chattels which are household appliances or effects or which form part of the furniture of that home or those homes.
 
-(2) Any person who does any act in contravention of the provisions of this section commits an offence, and is liable on summary conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $2,000, or to both.
+(2) Any person who does any act in contravention of the provisions of this section commits an offence, and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $2,000, or to both.
 
 1968 No 62 s 43; 1971 No 59 s 7
 
@@ -3486,6 +3486,7 @@ Subject to any rules of procedure made for the purposes of this Act, in any proc
 - Section 45(1): amended, on 1 February 2002, by [section 52(1)(a)](../2001/5-property-relationships-amendment-act-2001.md#DLM87292) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 45(1): amended, on 1 February 2002, by [section 52(1)(b)](../2001/5-property-relationships-amendment-act-2001.md#DLM87292) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 45(1): amended, on 1 October 1981, by [section 17(1)](../1980/161-family-courts-act-1980.md#DLM43501) of the Family Courts Act 1980 (1980 No 161).
+- Section 45(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 45(2): amended, on 1 February 2002, by [section 52(2)](../2001/5-property-relationships-amendment-act-2001.md#DLM87292) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 
 </details>
@@ -5026,7 +5027,7 @@ The purposes of this Act are—
 
 ### 1 General
 
-This is a reprint of the Property (Relationships) Act 1976. The reprint incorporates all the amendments to the Act as at 18 May 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Property (Relationships) Act 1976. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5066,6 +5067,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Property (Relationships) Amendment Act 2008](../2008/83-property-relationships-amendment-act-2008.md#DLM1303800) (2008 No 83)
 
