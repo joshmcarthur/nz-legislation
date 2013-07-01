@@ -10,9 +10,9 @@ gazetted: "2005-02-24"
 
 # Secondhand Dealers and Pawnbrokers Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/24-secondhand-dealers-and-pawnbrokers-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/24-secondhand-dealers-and-pawnbrokers-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/24-secondhand-dealers-and-pawnbrokers-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/24/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/24-secondhand-dealers-and-pawnbrokers-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/24-secondhand-dealers-and-pawnbrokers-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/24-secondhand-dealers-and-pawnbrokers-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/24/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 1 July 2013
 
 Silvia Cartwright, Governor-General
 
@@ -110,21 +110,34 @@ For the purposes of the Act, a person who acquires secondhand whiteware as a tra
 
 (1) The fees payable for applications are as follows:
 
-- (a) for an application under [section 8](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305172) of the Act by an individual for a licence, $413.80:
+- (a) for an application under [section 8](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305172) of the Act by an individual for a licence, $410:
 - (b) for an application under [section 8](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305172) of the Act by a company for a licence—
-  - (i) for a company with 1 director, $413.80:
-  - (ii) for a company with more than 1 director, $413.80 for the first director, and $177.30 each for each additional director:
-- (c) for an application under [section 21](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305187) of the Act for a certificate, $177.30.
+  - (i) for a company with 1 director, $410:
+  - (ii) for a company with more than 1 director, $410 for the first director, and $180 each for each additional director:
+- (c) for an application under [section 21](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305187) of the Act for a certificate, $180.
 
-(2) The fees prescribed in subclause (1) are inclusive of goods and services tax.
+(2) Despite subclause (1)(c), no fee is payable for an application for a certificate made under [section 21](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305187) of the Act if that application is submitted along with—
+
+- (a) an application for a licence made under [section 8](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305172) of the Act for which any fee or fees are payable under subclause (1)(b); or
+- (b) advice to issue an amended licence submitted under [section 17](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305181) of the Act for which any fee or fees are payable under subclause (1)(b).
+
+(3) If a licence has been issued to a company under [section 10](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305174) of the Act and the Licensing Authority is subsequently required to amend the licence under [section 17](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305181) of the Act to account for a new director of the company,—
+
+- (a) the new director is to be treated as an additional director who is part of an application to which subclause (1)(b)(ii) applies; and
+- (b) the fee payable for the new director is $180.
+
+(4) The fees prescribed in these regulations are inclusive of goods and services tax.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 5(1)(a): amended, on 1 July 2011, by [regulation 4(1)](../2011/169-secondhand-dealers-and-pawnbrokers-fees-amendment-regulations-2011.md#DLM3742513) of the Secondhand Dealers and Pawnbrokers (Fees) Amendment Regulations 2011 (SR 2011/169).
-- Regulation 5(1)(b)(i): amended, on 1 July 2011, by [regulation 4(1)](../2011/169-secondhand-dealers-and-pawnbrokers-fees-amendment-regulations-2011.md#DLM3742513) of the Secondhand Dealers and Pawnbrokers (Fees) Amendment Regulations 2011 (SR 2011/169).
-- Regulation 5(1)(b)(ii): amended, on 1 July 2011, by [regulation 4(1)](../2011/169-secondhand-dealers-and-pawnbrokers-fees-amendment-regulations-2011.md#DLM3742513) of the Secondhand Dealers and Pawnbrokers (Fees) Amendment Regulations 2011 (SR 2011/169).
-- Regulation 5(1)(b)(ii): amended, on 1 July 2011, by [regulation 4(2)](../2011/169-secondhand-dealers-and-pawnbrokers-fees-amendment-regulations-2011.md#DLM3742513) of the Secondhand Dealers and Pawnbrokers (Fees) Amendment Regulations 2011 (SR 2011/169).
-- Regulation 5(1)(c): amended, on 1 July 2011, by [regulation 4(2)](../2011/169-secondhand-dealers-and-pawnbrokers-fees-amendment-regulations-2011.md#DLM3742513) of the Secondhand Dealers and Pawnbrokers (Fees) Amendment Regulations 2011 (SR 2011/169).
+- Regulation 5(1)(a): amended, on 1 July 2013, by [regulation 4(1)(a)](../2013/222-secondhand-dealers-and-pawnbrokers-fees-amendment-regulations-2013.md#DLM5186848) of the Secondhand Dealers and Pawnbrokers (Fees) Amendment Regulations 2013 (SR 2013/222).
+- Regulation 5(1)(b)(i): amended, on 1 July 2013, by [regulation 4(1)(a)](../2013/222-secondhand-dealers-and-pawnbrokers-fees-amendment-regulations-2013.md#DLM5186848) of the Secondhand Dealers and Pawnbrokers (Fees) Amendment Regulations 2013 (SR 2013/222).
+- Regulation 5(1)(b)(ii): amended, on 1 July 2013, by [regulation 4(1)(a)](../2013/222-secondhand-dealers-and-pawnbrokers-fees-amendment-regulations-2013.md#DLM5186848) of the Secondhand Dealers and Pawnbrokers (Fees) Amendment Regulations 2013 (SR 2013/222).
+- Regulation 5(1)(b)(ii): amended, on 1 July 2013, by [regulation 4(1)(b)](../2013/222-secondhand-dealers-and-pawnbrokers-fees-amendment-regulations-2013.md#DLM5186848) of the Secondhand Dealers and Pawnbrokers (Fees) Amendment Regulations 2013 (SR 2013/222).
+- Regulation 5(1)(c): amended, on 1 July 2013, by [regulation 4(1)(b)](../2013/222-secondhand-dealers-and-pawnbrokers-fees-amendment-regulations-2013.md#DLM5186848) of the Secondhand Dealers and Pawnbrokers (Fees) Amendment Regulations 2013 (SR 2013/222).
+- Regulation 5(2): replaced, on 1 July 2013, by [regulation 4(2)](../2013/222-secondhand-dealers-and-pawnbrokers-fees-amendment-regulations-2013.md#DLM5186848) of the Secondhand Dealers and Pawnbrokers (Fees) Amendment Regulations 2013 (SR 2013/222).
+- Regulation 5(3): inserted, on 1 July 2013, by [regulation 4(2)](../2013/222-secondhand-dealers-and-pawnbrokers-fees-amendment-regulations-2013.md#DLM5186848) of the Secondhand Dealers and Pawnbrokers (Fees) Amendment Regulations 2013 (SR 2013/222).
+- Regulation 5(4): inserted, on 1 July 2013, by [regulation 4(2)](../2013/222-secondhand-dealers-and-pawnbrokers-fees-amendment-regulations-2013.md#DLM5186848) of the Secondhand Dealers and Pawnbrokers (Fees) Amendment Regulations 2013 (SR 2013/222).
 
 </details>
 
@@ -382,7 +395,7 @@ Date of notification in *Gazette*: 24 February 2005.
 
 ### 1 General
 
-This is a reprint of the Secondhand Dealers and Pawnbrokers Regulations 2005. The reprint incorporates all the amendments to the regulations as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Secondhand Dealers and Pawnbrokers Regulations 2005. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -423,7 +436,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-[Secondhand Dealers and Pawnbrokers Amendment Regulations 2011](../2011/169-secondhand-dealers-and-pawnbrokers-fees-amendment-regulations-2011.md#DLM3742506) (SR 2011/169)
+[Secondhand Dealers and Pawnbrokers (Fees) Amendment Regulations 2013](../2013/222-secondhand-dealers-and-pawnbrokers-fees-amendment-regulations-2013.md#DLM5186841) (SR 2013/222)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349)
 
