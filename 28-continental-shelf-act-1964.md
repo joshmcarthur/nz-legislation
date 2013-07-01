@@ -9,9 +9,9 @@ assent: "1964-11-03"
 
 # Continental Shelf Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/28-continental-shelf-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/28-continental-shelf-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/28-continental-shelf-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/28/en/2013-06-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/28-continental-shelf-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/28-continental-shelf-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/28-continental-shelf-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/28/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 June 2013
+**Version as at:** 1 July 2013
 
 **Assent:** 3 November 1964
 
@@ -118,7 +118,7 @@ All rights that are exercisable by New Zealand with respect to the continental s
 
 (6) Subject to the provisions of subsection (3), nothing in the Mining Act 1926 or in the Coal Mines Act 1925 shall apply with respect to minerals in the seabed or subsoil of the continental shelf.
 
-(7) Every person commits an offence, and is liable on summary conviction to a fine not exceeding £100, who prospects or mines for, or carries on operations for the recovery of, minerals in the seabed or subsoil of the continental shelf otherwise than pursuant to a licence under this section and in accordance with the conditions of the licence (not being a condition relating to the payment of royalties to the Crown).
+(7) Every person commits an offence, and is liable on conviction to a fine not exceeding £100, who prospects or mines for, or carries on operations for the recovery of, minerals in the seabed or subsoil of the continental shelf otherwise than pursuant to a licence under this section and in accordance with the conditions of the licence (not being a condition relating to the payment of royalties to the Crown).
 
 (8) No licence may be granted under this section after the commencement of [section 5AA](#DLM5236113), regardless of whether an application for the licence is made before that date. Instead, clause 5 of [Schedule 1](../1991/70-crown-minerals-act-1991.md#DLM247367) of the Crown Minerals Act 1991 applies to the application as if it were an application described in subclause (1) of that clause.
 
@@ -129,6 +129,7 @@ All rights that are exercisable by New Zealand with respect to the continental s
 - Section 5(2): amended, on 1 April 1978, by section 25 of the Ministry of Energy Act 1977 (1977 No 33).
 - Section 5(3): amended, on 1 August 1996, by section 3 of the Continental Shelf Amendment Act 1996 (1996 No 71).
 - Section 5(4): amended, on 1 April 1978, by section 25 of the Ministry of Energy Act 1977 (1977 No 33).
+- Section 5(7): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 5(8): inserted, on 24 May 2013, by [section 5](../2013/16-continental-shelf-amendment-act-2013.md#DLM5138008) of the Continental Shelf Amendment Act 2013 (2013 No 16).
 - Section 5(9): inserted, on 24 May 2013, by [section 5](../2013/16-continental-shelf-amendment-act-2013.md#DLM5138008) of the Continental Shelf Amendment Act 2013 (2013 No 16).
 
@@ -287,7 +288,7 @@ provided that a person so charged may be arrested or a warrant for his arrest ma
 
 ### 1 General
 
-This is a reprint of the Continental Shelf Act 1964. The reprint incorporates all the amendments to the Act as at 28 June 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Continental Shelf Act 1964. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -328,9 +329,11 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+[Continental Shelf Amendment Act 2013](../2013/16-continental-shelf-amendment-act-2013.md#DLM5138003) (2013 No 16)
+
 Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72): [section 171](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956359)
 
-[Continental Shelf Amendment Act 2013](../2013/16-continental-shelf-amendment-act-2013.md#DLM5138003) (2013 No 16)
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Continental Shelf Amendment Act 2005](../2005/96-continental-shelf-amendment-act-2005.md#DLM361159) (2005 No 96)
 
