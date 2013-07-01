@@ -9,9 +9,9 @@ assent: "1975-09-19"
 
 # Protected Objects Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/41-antiquities-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/41-antiquities-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/41-antiquities-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/41/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/41-antiquities-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/41-antiquities-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/41-antiquities-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/41/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2011
+**Version as at:** 1 July 2013
 
 **Assent:** 19 September 1975
 
@@ -23,7 +23,7 @@ A general outline of these changes is set out in the notes at the end of this re
 
 This Act is administered by the Ministry for Culture and Heritage.
 
-- Title *\[Blank\]*
+Title
 
 <details><summary>Amendment history</summary>
 
@@ -298,7 +298,7 @@ This Act shall bind the Crown.
   - (iii) the export conforms with any terms and conditions imposed by that authorisation; or
 - (b) unless the chief executive, by notice in the *Gazette*, exempts any category or categories of protected New Zealand objects from the provisions of this section if he or she is satisfied that sufficient examples of that category or those categories are held in public ownership in New Zealand.
 
-(2) Every person who exports, or attempts to export, a protected New Zealand object, other than in accordance with subsection (1) or without reasonable excuse in the circumstances, commits an offence and is liable on summary conviction,—
+(2) Every person who exports, or attempts to export, a protected New Zealand object, other than in accordance with subsection (1) or without reasonable excuse in the circumstances, commits an offence and is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $100,000 or a term of imprisonment not exceeding 5 years, or to both:
 - (b) in the case of a body corporate, to a fine not exceeding $200,000.
@@ -308,6 +308,7 @@ UNESCO Convention art 3
 <details><summary>Amendment history</summary>
 
 - Section 5: substituted, on 1 November 2006, by [section 10](../2006/37-protected-objects-amendment-act-2006.md#DLM376248) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 5(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -839,7 +840,7 @@ provided that in the case of any taonga tūturu found during the course of any a
 
 (8) For the purposes of this section, **ownership**, whether actual or traditional, includes (but is not limited to) collective or joint ownership.
 
-(9) Every person who finds a taonga tūturu, knowing or having reasonable cause to suspect that it is a taonga tūturu, and who contravenes subsection (3), commits an offence and is liable on summary conviction,—
+(9) Every person who finds a taonga tūturu, knowing or having reasonable cause to suspect that it is a taonga tūturu, and who contravenes subsection (3), commits an offence and is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $10,000 for each taonga tūturu:
 - (b) in the case of a body corporate, to a fine not exceeding $20,000 for each taonga tūturu.
@@ -863,6 +864,7 @@ provided that in the case of any taonga tūturu found during the course of any a
 - Section 11(7): added, on 1 November 2006, by [section 16(5)](../2006/37-protected-objects-amendment-act-2006.md#DLM376280) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 11(8): added, on 1 November 2006, by [section 16(5)](../2006/37-protected-objects-amendment-act-2006.md#DLM376280) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 11(9): added, on 1 November 2006, by [section 16(5)](../2006/37-protected-objects-amendment-act-2006.md#DLM376280) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 11(9): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -941,7 +943,7 @@ provided that this subsection shall not apply to any disposition by any person t
 
 (3) Without limiting in any way his or her powers under subsection (2), the chief executive may, on application and subject to such conditions as the chief executive considers necessary, authorise approved institutions to employ destructive analytical techniques to specified ngā taonga tūturu or to specified classes of ngā taonga tūturu.
 
-(4) Every person, other than a registered collector, who contravenes the provisions of this section commits an offence and is liable on summary conviction,—
+(4) Every person, other than a registered collector, who contravenes the provisions of this section commits an offence and is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $10,000 for each taonga tūturu:
 - (b) in the case of a body corporate, to a fine not exceeding $20,000 for each taonga tūturu.
@@ -962,6 +964,7 @@ provided that this subsection shall not apply to any disposition by any person t
 - Section 13(3): amended, on 1 November 2006, by [section 19(4)(c)](../2006/37-protected-objects-amendment-act-2006.md#DLM376285) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 13(3): amended, on 1 October 2000, by [section 12](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67196) of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
 - Section 13(4): substituted, on 1 November 2006, by [section 19(5)](../2006/37-protected-objects-amendment-act-2006.md#DLM376285) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 13(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 13(5): amended, on 1 November 2006, by [section 19(6)](../2006/37-protected-objects-amendment-act-2006.md#DLM376285) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 13(6): amended, on 1 November 2006, by [section 19(7)(a)](../2006/37-protected-objects-amendment-act-2006.md#DLM376285) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 13(6): amended, on 1 November 2006, by [section 19(7)(b)](../2006/37-protected-objects-amendment-act-2006.md#DLM376285) of the Protected Objects Amendment Act 2006 (2006 No 37).
@@ -997,7 +1000,7 @@ provided that this subsection shall not apply to any disposition by any person t
   - (ii) falsely declares to any person that he or she is a registered collector; or
 - (b) being a registered collector, fails to comply with any of the conditions of registration specified in subsection (3).
 
-(7) Every person who commits an offence under subsection (6) is liable on summary conviction,—
+(7) Every person who commits an offence under subsection (6) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $10,000 for each taonga tūturu:
 - (b) in the case of a body corporate, to a fine not exceeding $20,000 for each taonga tūturu.
@@ -1025,6 +1028,7 @@ provided that this subsection shall not apply to any disposition by any person t
 - Section 14(5): amended, on 1 February 1981, pursuant to section 61 of the Historic Places Act 1980 (1980 No 16).
 - Section 14(6): substituted, on 1 November 2006, by [section 20(5)](../2006/37-protected-objects-amendment-act-2006.md#DLM376286) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 14(7): added, on 1 November 2006, by [section 20(5)](../2006/37-protected-objects-amendment-act-2006.md#DLM376286) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 14(7): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1034,7 +1038,7 @@ provided that this subsection shall not apply to any disposition by any person t
 
 (1) If a registered collector dies, the executor of the estate of that collector must, as soon as practicable (but no later than 90 days after the death of that collector), notify the chief executive that the collector has died.
 
-(2) Every person who knowingly contravenes subsection (1) commits an offence and is liable on summary conviction,—
+(2) Every person who knowingly contravenes subsection (1) commits an offence and is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $10,000:
 - (b) in the case of a body corporate, to a fine not exceeding $20,000.
@@ -1042,6 +1046,7 @@ provided that this subsection shall not apply to any disposition by any person t
 <details><summary>Amendment history</summary>
 
 - Section 14A: inserted, on 1 November 2006, by [section 21](../2006/37-protected-objects-amendment-act-2006.md#DLM376287) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 14A(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1079,7 +1084,7 @@ provided that this subsection shall not apply to any disposition by any person t
 - (a) in a manner contrary to the provisions of this section, purchases or attempts to purchase, or sells or attempts to sell, a taonga tūturu, knowing or having reasonable cause to suspect that it is a taonga tūturu, or falsely declares to any person that he or she is a licensed auctioneer or a licensed secondhand dealer; or
 - (b) being a licensed auctioneer or a licensed secondhand dealer, fails to comply with any of the conditions of his or her licence specified in subsection (2).
 
-(7) Every person who commits an offence under subsection (6) is liable on summary conviction,—
+(7) Every person who commits an offence under subsection (6) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $10,000 for each taonga tūturu:
 - (b) in the case of a body corporate, to a fine not exceeding $20,000 for each taonga tūturu.
@@ -1121,6 +1126,7 @@ provided that this subsection shall not apply to any disposition by any person t
 - Section 15(5)(b): amended, on 1 April 2005, by [section 89](../2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305677) of the Secondhand Dealers and Pawnbrokers Act 2004 (2004 No 70).
 - Section 15(6): substituted, on 1 November 2006, by [section 22(10)](../2006/37-protected-objects-amendment-act-2006.md#DLM376289) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 15(7): added, on 1 November 2006, by [section 22(10)](../2006/37-protected-objects-amendment-act-2006.md#DLM376289) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 15(7): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1140,7 +1146,7 @@ provided that this subsection shall not apply to any disposition by any person t
 - (b) who knowingly alters a certificate of examination issued by an authorised public museum in respect of any taonga tūturu; or
 - (c) who makes or causes to be made any certificate of examination purporting to be issued by an authorised public museum without the authority of that museum—
 
-commits an offence, and shall be liable on summary conviction, in the case of an individual, to a fine not exceeding $10,000 for each taonga tūturu or, in the case of a body corporate, to a fine not exceeding $20,000 for each taonga tūturu.
+commits an offence, and shall be liable on conviction, in the case of an individual, to a fine not exceeding $10,000 for each taonga tūturu or, in the case of a body corporate, to a fine not exceeding $20,000 for each taonga tūturu.
 
 <details><summary>Amendment history</summary>
 
@@ -1148,6 +1154,7 @@ commits an offence, and shall be liable on summary conviction, in the case of an
 - Section 16(2): amended, on 1 November 2006, by [section 23(2)](../2006/37-protected-objects-amendment-act-2006.md#DLM376290) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 16(3): amended, on 1 November 2006, by [section 23(3)](../2006/37-protected-objects-amendment-act-2006.md#DLM376290) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 16(3): amended, on 1 October 2000, by [section 12](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67196) of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
+- Section 16(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 16(4): amended, on 1 November 2006, by [section 23(5)](../2006/37-protected-objects-amendment-act-2006.md#DLM376290) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 16(4)(a): amended, on 1 November 2006, by [section 23(4)](../2006/37-protected-objects-amendment-act-2006.md#DLM376290) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 16(4)(b): amended, on 1 November 2006, by [section 23(4)](../2006/37-protected-objects-amendment-act-2006.md#DLM376290) of the Protected Objects Amendment Act 2006 (2006 No 37).
@@ -1160,7 +1167,7 @@ commits an offence, and shall be liable on summary conviction, in the case of an
 
 (1) No person who under this Act becomes aware of the ownership or location of any taonga tūturu shall disclose any information relating thereto to any other person except as required or permitted pursuant to this Act, or with the written consent of the chief executive or of the owner of the taonga tūturu or of the person having lawful custody thereof.
 
-(2) Every person who knowingly acts in contravention of subsection (1) commits an offence and is liable on summary conviction,—
+(2) Every person who knowingly acts in contravention of subsection (1) commits an offence and is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $10,000 for each taonga tūturu:
 - (b) in the case of a body corporate, to a fine not exceeding $20,000 for each taonga tūturu.
@@ -1170,6 +1177,7 @@ commits an offence, and shall be liable on summary conviction, in the case of an
 - Section 17(1): amended, on 1 November 2006, by [section 24(1)](../2006/37-protected-objects-amendment-act-2006.md#DLM376291) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 17(1): amended, on 1 October 2000, by [section 12](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67196) of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
 - Section 17(2): substituted, on 1 November 2006, by [section 24(2)](../2006/37-protected-objects-amendment-act-2006.md#DLM376291) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 17(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1179,7 +1187,7 @@ commits an offence, and shall be liable on summary conviction, in the case of an
 
 (1) Any person who manufactures for sale a replica of any taonga tūturu shall be required to identify it clearly and permanently as such.
 
-(2) Every person who, without reasonable cause, fails to comply with the provisions of subsection (1) commits an offence, and is liable on summary conviction,—
+(2) Every person who, without reasonable cause, fails to comply with the provisions of subsection (1) commits an offence, and is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $10,000 for each taonga tūturu:
 - (b) in the case of a body corporate, to a fine not exceeding $20,000 for each taonga tūturu.
@@ -1189,6 +1197,7 @@ commits an offence, and shall be liable on summary conviction, in the case of an
 - Section 18 heading: amended, on 1 November 2006, by [section 25(1)](../2006/37-protected-objects-amendment-act-2006.md#DLM376292) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 18(1): amended, on 1 November 2006, by [section 25(2)](../2006/37-protected-objects-amendment-act-2006.md#DLM376292) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 18(2): substituted, on 1 November 2006, by [section 25(3)](../2006/37-protected-objects-amendment-act-2006.md#DLM376292) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 18(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1196,7 +1205,7 @@ commits an offence, and shall be liable on summary conviction, in the case of an
 
 #### 18A Wilful damage
 
-Every person who wilfully damages or destroys an object that is subject to an export application, or has been refused export permission under this Act, commits an offence, and is liable on summary conviction,—
+Every person who wilfully damages or destroys an object that is subject to an export application, or has been refused export permission under this Act, commits an offence, and is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $10,000 for each object or a term of imprisonment not exceeding 2 years:
 - (b) in the case of a body corporate, to a fine not exceeding $20,000 for each object.
@@ -1204,6 +1213,7 @@ Every person who wilfully damages or destroys an object that is subject to an ex
 <details><summary>Amendment history</summary>
 
 - Section 18A: inserted, on 1 November 2006, by [section 26](../2006/37-protected-objects-amendment-act-2006.md#DLM376293) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 18A: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1398,9 +1408,8 @@ For the purposes of this Convention, the term “cultural property” means prop
 
 ### Article 2
 
-(1.) The States Parties to this Convention recognize that the illicit import, export and transfer of ownership of cultural property is one of the main causes of the impoverishment of the cultural heritage of the countries of origin of such property and that international co-operation constitutes one of the most efficient means of protecting each country’s cultural property against all the dangers resulting therefrom.
-
-(2.) To this end, the States Parties undertake to oppose such practices with the means at their disposal, and particularly by removing their causes, putting a stop to current practices, and by helping to make the necessary reparations.
+- (1.) The States Parties to this Convention recognize that the illicit import, export and transfer of ownership of cultural property is one of the main causes of the impoverishment of the cultural heritage of the countries of origin of such property and that international co-operation constitutes one of the most efficient means of protecting each country’s cultural property against all the dangers resulting therefrom.
+- (2.) To this end, the States Parties undertake to oppose such practices with the means at their disposal, and particularly by removing their causes, putting a stop to current practices, and by helping to make the necessary reparations.
 
 <a id="DLM1808015"></a>
 
@@ -1459,7 +1468,7 @@ The States Parties to this Convention undertake:
 
 ### Article 8
 
-The States Parties to this Convention undertake to impose penalties or administrative sanctions on any person responsible for infringing the prohibitions referred to under [Articles 6(b)](#DLM1803200) and [7(b)](#DLM1803202) above.
+The States Parties to this Convention undertake to impose penalties or administrative sanctions on any person responsible for infringing the prohibitions referred to under Articles 6(b) and 7(b) above.
 
 <a id="DLM1808025"></a>
 
@@ -1521,19 +1530,14 @@ The States Parties to this Convention shall in their periodic reports submitted 
 
 ### Article 17
 
-(1.) The States Parties to this Convention may call on the technical assistance of the United Nations Educational, Scientific and Cultural Organization, particularly as regards:
-
-- (a.) information and education;
-- (b.) consultation and expert advice;
-- (c.) co-ordination and good offices.
-
-(2.) The United Nations Educational, Scientific and Cultural Organization may, on its own initiative conduct research and publish studies on matters relevant to the illicit movement of cultural property.
-
-(3.) To this end, the United Nations Educational, Scientific and Cultural Organization may also call on the co-operation of any competent non-governmental organization.
-
-(4.) The United Nations Educational, Scientific and Cultural Organization may, on its own initiative, make proposals to States Parties to this Convention for its implementation.
-
-(5.) At the request of at least two States Parties to this Convention which are engaged in a dispute over its implementation, Unesco may extend its good offices to reach a settlement between them.
+- (1.) The States Parties to this Convention may call on the technical assistance of the United Nations Educational, Scientific and Cultural Organization, particularly as regards:
+  - (a.) information and education;
+  - (b.) consultation and expert advice;
+  - (c.) co-ordination and good offices.
+- (2.) The United Nations Educational, Scientific and Cultural Organization may, on its own initiative conduct research and publish studies on matters relevant to the illicit movement of cultural property.
+- (3.) To this end, the United Nations Educational, Scientific and Cultural Organization may also call on the co-operation of any competent non-governmental organization.
+- (4.) The United Nations Educational, Scientific and Cultural Organization may, on its own initiative, make proposals to States Parties to this Convention for its implementation.
+- (5.) At the request of at least two States Parties to this Convention which are engaged in a dispute over its implementation, Unesco may extend its good offices to reach a settlement between them.
 
 <a id="DLM1808043"></a>
 
@@ -1545,17 +1549,15 @@ This Convention is drawn up in English, French, Russian and Spanish, the four te
 
 ### Article 19
 
-(1.) This Convention shall be subject to ratification or acceptance by States members of the United Nations Educational, Scientific and Cultural Organization in accordance with their respective constitutional procedures.
-
-(2.) The instruments of ratification or acceptance shall be deposited with the Director-General of the United Nations Educational, Scientific and Cultural Organization.
+- (1.) This Convention shall be subject to ratification or acceptance by States members of the United Nations Educational, Scientific and Cultural Organization in accordance with their respective constitutional procedures.
+- (2.) The instruments of ratification or acceptance shall be deposited with the Director-General of the United Nations Educational, Scientific and Cultural Organization.
 
 <a id="DLM1803204"></a>
 
 ### Article 20
 
-(1.) This Convention shall be open to accession by all States not members of the United Nations Educational, Scientific and Cultural Organization which are invited to accede to it by the Executive Board of the Organization.
-
-(2.) Accession shall be effected by the deposit of an instrument of accession with the Director-General of the United Nations Educational, Scientific and Cultural Organization.
+- (1.) This Convention shall be open to accession by all States not members of the United Nations Educational, Scientific and Cultural Organization which are invited to accede to it by the Executive Board of the Organization.
+- (2.) Accession shall be effected by the deposit of an instrument of accession with the Director-General of the United Nations Educational, Scientific and Cultural Organization.
 
 <a id="DLM1808047"></a>
 
@@ -1573,25 +1575,22 @@ The States Parties to this Convention recognize that the Convention is applicabl
 
 ### Article 23
 
-(1.) Each State Party to this Convention may denounce the Convention on its own behalf or on behalf of any territory for whose international relations it is responsible.
-
-(2.) The denunciation shall be notified by an instrument in writing, deposited with the Director-General of the United Nations Educational, Scientific and Cultural Organization.
-
-(3.) The denunciation shall take effect twelve months after the receipt of the instrument of denunciation.
+- (1.) Each State Party to this Convention may denounce the Convention on its own behalf or on behalf of any territory for whose international relations it is responsible.
+- (2.) The denunciation shall be notified by an instrument in writing, deposited with the Director-General of the United Nations Educational, Scientific and Cultural Organization.
+- (3.) The denunciation shall take effect twelve months after the receipt of the instrument of denunciation.
 
 <a id="DLM1808051"></a>
 
 ### Article 24
 
-The Director-General of the United Nations Educational, Scientific and Cultural Organization shall inform the States members of the Organization, the States not members of the Organization which are referred to in [Article 20](#DLM1803204), as well as the United Nations, of the deposit of all the instruments of ratification, acceptance and accession provided for in [Articles 19](#DLM1803206) and 20, and of the notifications and denunciations provided for in [Articles 22](#DLM1803208) and [23](#DLM1803210) respectively.
+The Director-General of the United Nations Educational, Scientific and Cultural Organization shall inform the States members of the Organization, the States not members of the Organization which are referred to in Article 20, as well as the United Nations, of the deposit of all the instruments of ratification, acceptance and accession provided for in Articles 19 and 20, and of the notifications and denunciations provided for in Articles 22 and 23 respectively.
 
 <a id="DLM1808053"></a>
 
 ### Article 25
 
-(1.) This Convention may be revised by the General Conference of the United Nations Educational, Scientific and Cultural Organization. Any such revision shall, however, bind only the States which shall become Parties to the revising convention.
-
-(2.) If the General Conference should adopt a new convention revising this Convention in whole or in part, then, unless the new convention otherwise provides, this Convention shall cease to be open to ratification, acceptance or accession, as from the date on which the new revising convention enters into force.
+- (1.) This Convention may be revised by the General Conference of the United Nations Educational, Scientific and Cultural Organization. Any such revision shall, however, bind only the States which shall become Parties to the revising convention.
+- (2.) If the General Conference should adopt a new convention revising this Convention in whole or in part, then, unless the new convention otherwise provides, this Convention shall cease to be open to ratification, acceptance or accession, as from the date on which the new revising convention enters into force.
 
 <a id="DLM1808055"></a>
 
@@ -1599,7 +1598,7 @@ The Director-General of the United Nations Educational, Scientific and Cultural 
 
 In conformity with Article 102 of the Charter of the United Nations, this Convention shall be registered with the Secretariat of the United Nations at the request of the Director-General of the United Nations Educational, Scientific and Cultural Organization.
 
-Done in Paris this seventeenth day of November 1970, in two authentic copies bearing the signature of the President of the sixteenth session of the General Conference and of the Director-General of the United Nations Educational, Scientific and Cultural Organization, which shall be deposited in the archives of the United Nations Educational, Scientific and Cultural Organization, and certified true copies of which shall be delivered to all the States referred to in [Articles 19](#DLM1803206) and [20](#DLM1803204) as well as to the United Nations.
+Done in Paris this seventeenth day of November 1970, in two authentic copies bearing the signature of the President of the sixteenth session of the General Conference and of the Director-General of the United Nations Educational, Scientific and Cultural Organization, which shall be deposited in the archives of the United Nations Educational, Scientific and Cultural Organization, and certified true copies of which shall be delivered to all the States referred to in Articles 19 and 20 as well as to the United Nations.
 
 The foregoing is the authentic text of the Convention duly adopted by the General Conference of the United Nations Educational, Scientific and Cultural Organization during its sixteenth session, which was held in Paris and declared closed the fourteenth day of November 1970.
 
@@ -1662,7 +1661,7 @@ This Convention applies to claims of an international character for:
 
 #### Article 2
 
-For the purposes of this Convention, cultural objects are those which, on religious or secular grounds, are of importance for archaeology, prehistory, history, literature, art or science and belong to one of the categories listed in the [Annex](#DLM432616) to this Convention.
+For the purposes of this Convention, cultural objects are those which, on religious or secular grounds, are of importance for archaeology, prehistory, history, literature, art or science and belong to one of the categories listed in the Annex to this Convention.
 
 <a id="DLM432592"></a>
 
@@ -1672,40 +1671,28 @@ For the purposes of this Convention, cultural objects are those which, on religi
 
 #### Article 3
 
-(1) The possessor of a cultural object which has been stolen shall return it.
-
-(2) For the purposes of this Convention, a cultural object which has been unlawfully excavated or lawfully excavated but unlawfully retained shall be considered stolen, when consistent with the law of the State where the excavation took place.
-
-(3) Any claim for restitution shall be brought within a period of three years from the time when the claimant knew the location of the cultural object and the identity of its possessor, and in any case within a period of fifty years from the time of the theft.
-
-(4) However, a claim for restitution of a cultural object forming an integral part of an identified monument or archaeological site, or belonging to a public collection, shall not be subject to time limitations other than a period of three years from the time when the claimant knew the location of the cultural object and the identity of its possessor.
-
-(5) Notwithstanding the provisions of the preceding paragraph, any Contracting State may declare that a claim is subject to a time limitation of 75 years or such longer period as is provided in its law. A claim made in another Contracting State for restitution of a cultural object displaced from a monument, archaeological site or public collection in a Contracting State making such a declaration shall also be subject to that time limitation.
-
-(6) A declaration referred to in the preceding paragraph shall be made at the time of signature, ratification, acceptance, approval or accession.
-
-(7) For the purposes of this Convention, a “public collection” consists of a group of inventoried or otherwise identified cultural objects owned by:
-
-- (a) a Contracting State
-- (b) a regional or local authority of a Contracting State;
-- (c) a religious institution in a Contracting State; or
-- (d) an institution that is established for an essentially cultural, educational or scientific purpose in a Contracting State and is recognised in that State as serving the public interest.
-
-(8) In addition, a claim for restitution of a sacred or communally important cultural object belonging to and used by a tribal or indigenous community in a Contracting State as part of that community’s traditional or ritual use, shall be subject to the time limitation applicable to public collections.
+- (1) The possessor of a cultural object which has been stolen shall return it.
+- (2) For the purposes of this Convention, a cultural object which has been unlawfully excavated or lawfully excavated but unlawfully retained shall be considered stolen, when consistent with the law of the State where the excavation took place.
+- (3) Any claim for restitution shall be brought within a period of three years from the time when the claimant knew the location of the cultural object and the identity of its possessor, and in any case within a period of fifty years from the time of the theft.
+- (4) However, a claim for restitution of a cultural object forming an integral part of an identified monument or archaeological site, or belonging to a public collection, shall not be subject to time limitations other than a period of three years from the time when the claimant knew the location of the cultural object and the identity of its possessor.
+- (5) Notwithstanding the provisions of the preceding paragraph, any Contracting State may declare that a claim is subject to a time limitation of 75 years or such longer period as is provided in its law. A claim made in another Contracting State for restitution of a cultural object displaced from a monument, archaeological site or public collection in a Contracting State making such a declaration shall also be subject to that time limitation.
+- (6) A declaration referred to in the preceding paragraph shall be made at the time of signature, ratification, acceptance, approval or accession.
+- (7) For the purposes of this Convention, a “public collection” consists of a group of inventoried or otherwise identified cultural objects owned by:
+  - (a) a Contracting State
+  - (b) a regional or local authority of a Contracting State;
+  - (c) a religious institution in a Contracting State; or
+  - (d) an institution that is established for an essentially cultural, educational or scientific purpose in a Contracting State and is recognised in that State as serving the public interest.
+- (8) In addition, a claim for restitution of a sacred or communally important cultural object belonging to and used by a tribal or indigenous community in a Contracting State as part of that community’s traditional or ritual use, shall be subject to the time limitation applicable to public collections.
 
 <a id="DLM1808063"></a>
 
 #### Article 4
 
-(1) The possessor of a stolen cultural object required to return it shall be entitled, at the time of its restitution, to payment of fair and reasonable compensation provided that the possessor neither knew nor ought reasonably to have known that the object was stolen and can prove that it exercised due diligence when acquiring the object.
-
-(2) Without prejudice to the right of the possessor to compensation referred to in the preceding paragraph, reasonable efforts shall be made to have the person who transferred the cultural object to the possessor, or any prior transferor, pay the compensation where to do so would be consistent with the law of the State in which the claim is brought.
-
-(3) Payment of compensation to the possessor by the claimant, when this is required, shall be without prejudice to the right of the claimant to recover it from any other person.
-
-(4) In determining whether the possessor exercised due diligence, regard shall be had to all the circumstances of the acquisition, including the character of the parties, the price paid, whether the possessor consulted any reasonably accessible register of stolen cultural objects, and any other relevant information and documentation which it could reasonably have obtained, and whether the possessor consulted accessible agencies or took any other step that a reasonable person would have taken in the circumstances.
-
-(5) The possessor shall not be in a more favourable position than the person from whom it acquired the cultural object by inheritance or otherwise gratuitously.
+- (1) The possessor of a stolen cultural object required to return it shall be entitled, at the time of its restitution, to payment of fair and reasonable compensation provided that the possessor neither knew nor ought reasonably to have known that the object was stolen and can prove that it exercised due diligence when acquiring the object.
+- (2) Without prejudice to the right of the possessor to compensation referred to in the preceding paragraph, reasonable efforts shall be made to have the person who transferred the cultural object to the possessor, or any prior transferor, pay the compensation where to do so would be consistent with the law of the State in which the claim is brought.
+- (3) Payment of compensation to the possessor by the claimant, when this is required, shall be without prejudice to the right of the claimant to recover it from any other person.
+- (4) In determining whether the possessor exercised due diligence, regard shall be had to all the circumstances of the acquisition, including the character of the parties, the price paid, whether the possessor consulted any reasonably accessible register of stolen cultural objects, and any other relevant information and documentation which it could reasonably have obtained, and whether the possessor consulted accessible agencies or took any other step that a reasonable person would have taken in the circumstances.
+- (5) The possessor shall not be in a more favourable position than the person from whom it acquired the cultural object by inheritance or otherwise gratuitously.
 
 <a id="DLM432596"></a>
 
@@ -1715,50 +1702,39 @@ For the purposes of this Convention, cultural objects are those which, on religi
 
 #### Article 5
 
-(1) A Contracting State may request the court or other competent authority of another Contracting State to order the return of a cultural object illegally exported from the territory of the requesting State.
+- (1) A Contracting State may request the court or other competent authority of another Contracting State to order the return of a cultural object illegally exported from the territory of the requesting State.
+- (2) A cultural object which has been temporarily exported from the territory of the requesting State, for purposes such as exhibition, research or restoration, under a permit issued according to its law regulating its export for the purpose of protecting its cultural heritage and not returned in accordance with the terms of that permit shall be deemed to have been illegally exported.
+- (3) The court or other competent authority of the State addressed shall order the return of an illegally exported cultural object if the requesting State establishes that the removal of the object from its territory significantly impairs one or more of the following interests:
+  - (a) the physical Preservation of the object or of its context;
+  - (b) the integrity of a complex object;
+  - (c) the preservation of information of, for example, a scientific or historical character;
+  - (d) the traditional or ritual use of the object by a tribal or indigenous community,
 
-(2) A cultural object which has been temporarily exported from the territory of the requesting State, for purposes such as exhibition, research or restoration, under a permit issued according to its law regulating its export for the purpose of protecting its cultural heritage and not returned in accordance with the terms of that permit shall be deemed to have been illegally exported.
+  or establishes that the object is of significant cultural importance for the requesting State.
 
-(3) The court or other competent authority of the State addressed shall order the return of an illegally exported cultural object if the requesting State establishes that the removal of the object from its territory significantly impairs one or more of the following interests:
-
-- (a) the physical Preservation of the object or of its context;
-- (b) the integrity of a complex object;
-- (c) the preservation of information of, for example, a scientific or historical character;
-- (d) the traditional or ritual use of the object by a tribal or indigenous community,
-
-or establishes that the object is of significant cultural importance for the requesting State.
-
-(4) Any request made under paragraph 1 of this Article shall contain or be accompanied by such information of a factual or legal nature as may assist the court or other competent authority of the State addressed in determining whether the requirements of paragraphs 1 to 3 have been met.
-
-(5) Any request for return shall be brought within a period of three years from the time when the requesting State knew the location of the cultural object and the identity of its possessor, and in any case within a period of fifty years from the date of the export or from the date on which the object should have been returned under a permit referred to in paragraph 2 of this Article.
+- (4) Any request made under paragraph 1 of this Article shall contain or be accompanied by such information of a factual or legal nature as may assist the court or other competent authority of the State addressed in determining whether the requirements of paragraphs 1 to 3 have been met.
+- (5) Any request for return shall be brought within a period of three years from the time when the requesting State knew the location of the cultural object and the identity of its possessor, and in any case within a period of fifty years from the date of the export or from the date on which the object should have been returned under a permit referred to in paragraph 2 of this Article.
 
 <a id="DLM1808067"></a>
 
 #### Article 6
 
-(1) The possessor of a cultural object who acquired the object after it was illegally exported shall be entitled, at the time of its return, to payment by the requesting State of fair and reasonable compensation, provided that the possessor neither knew nor ought reasonably to have known at the time of acquisition that the object had been illegally exported.
-
-(2) In determining whether the possessor knew or ought reasonably to have known that the cultural object had been illegally exported, regard shall be had to the circumstances of the acquisition, including the absence of an export certificate required under the law of the requesting State.
-
-(3) Instead of compensation, and in agreement with the requesting State, the possessor required to return the cultural object to that State may decide:
-
-- (a) to retain ownership of the object; or
-- (b) to transfer ownership against payment or gratuitously to a person of its choice residing in the requesting State who provides the necessary guarantees.
-
-(4) The cost of returning the cultural object in accordance with this Article shall be borne by the requesting State, without prejudice to the right of that State to recover costs from any other person.
-
-(5) The possessor shall not be in a more favourable position than the person from whom it acquired the cultural object by inheritance or otherwise gratuitously.
+- (1) The possessor of a cultural object who acquired the object after it was illegally exported shall be entitled, at the time of its return, to payment by the requesting State of fair and reasonable compensation, provided that the possessor neither knew nor ought reasonably to have known at the time of acquisition that the object had been illegally exported.
+- (2) In determining whether the possessor knew or ought reasonably to have known that the cultural object had been illegally exported, regard shall be had to the circumstances of the acquisition, including the absence of an export certificate required under the law of the requesting State.
+- (3) Instead of compensation, and in agreement with the requesting State, the possessor required to return the cultural object to that State may decide:
+  - (a) to retain ownership of the object; or
+  - (b) to transfer ownership against payment or gratuitously to a person of its choice residing in the requesting State who provides the necessary guarantees.
+- (4) The cost of returning the cultural object in accordance with this Article shall be borne by the requesting State, without prejudice to the right of that State to recover costs from any other person.
+- (5) The possessor shall not be in a more favourable position than the person from whom it acquired the cultural object by inheritance or otherwise gratuitously.
 
 <a id="DLM1808069"></a>
 
 #### Article 7
 
-(1) The provisions of this Chapter shall not apply where:
-
-- (a) the export of a cultural object is no longer illegal at the time at which the return is requested; or
-- (b) the object was exported during the lifetime of the person who created it or within a period of fifty years following the death of that person.
-
-(2) Notwithstanding the provisions of sub-paragraph (b) of the preceding paragraph, the provisions of this Chapter shall apply where a cultural object was made by a member or members of a tribal or indigenous community for traditional or ritual use by that community and the object will be returned to that community.
+- (1) The provisions of this Chapter shall not apply where:
+  - (a) the export of a cultural object is no longer illegal at the time at which the return is requested; or
+  - (b) the object was exported during the lifetime of the person who created it or within a period of fifty years following the death of that person.
+- (2) Notwithstanding the provisions of sub-paragraph (b) of the preceding paragraph, the provisions of this Chapter shall apply where a cultural object was made by a member or members of a tribal or indigenous community for traditional or ritual use by that community and the object will be returned to that community.
 
 <a id="DLM432600"></a>
 
@@ -1768,32 +1744,26 @@ or establishes that the object is of significant cultural importance for the req
 
 #### Article 8
 
-(1) A claim under [Chapter II](#DLM432592) and a request under [Chapter III](#DLM432596) may be brought before the courts or other competent authorities of the Contracting State where the cultural object is located, in addition to the courts or other competent authorities otherwise having jurisdiction under the rules in force in Contracting States.
-
-(2) The parties may agree to submit the dispute to any court or other competent authority or to arbitration.
-
-(3) Resort may be had to the provisional, including protective, measures available under the law of the Contracting State where the object is located even when the claim for restitution or request for return of the object is brought before the courts or other competent authorities of another Contracting State.
+- (1) A claim under Chapter II and a request under Chapter III may be brought before the courts or other competent authorities of the Contracting State where the cultural object is located, in addition to the courts or other competent authorities otherwise having jurisdiction under the rules in force in Contracting States.
+- (2) The parties may agree to submit the dispute to any court or other competent authority or to arbitration.
+- (3) Resort may be had to the provisional, including protective, measures available under the law of the Contracting State where the object is located even when the claim for restitution or request for return of the object is brought before the courts or other competent authorities of another Contracting State.
 
 <a id="DLM1803219"></a>
 
 #### Article 9
 
-(1) Nothing in this Convention shall prevent a Contracting State from applying any rules more favourable to the restitution or the return of stolen or illegally exported cultural objects than provided for by this Convention.
-
-(2) This Article shall not be interpreted as creating an obligation to recognise or enforce a decision of a court or other competent authority of another Contracting State that departs from the provisions of this Convention.
+- (1) Nothing in this Convention shall prevent a Contracting State from applying any rules more favourable to the restitution or the return of stolen or illegally exported cultural objects than provided for by this Convention.
+- (2) This Article shall not be interpreted as creating an obligation to recognise or enforce a decision of a court or other competent authority of another Contracting State that departs from the provisions of this Convention.
 
 <a id="DLM1808073"></a>
 
 #### Article 10
 
-(1) The provisions of [Chapter II](#DLM432592) shall apply only in respect of a cultural object that is stolen after this Convention enters into force in respect of the State where the claim is brought, provided that:
-
-- (a) the object was stolen from the territory of a Contracting State after the entry into force of this Convention for that State; or
-- (b) the object is located in a Contracting State after the entry into force of the Convention for that State.
-
-(2) The provisions of [Chapter III](#DLM432596) shall apply only in respect of a cultural object that is illegally exported after this Convention enters into force for the requesting State as well as the State where the request is brought.
-
-(3) This Convention does not in any way legitimise any illegal transaction of whatever which has taken place before the entry into force of this Convention or which is excluded under paragraphs (1) or (2) of this Article, nor limit any right of a State or other person to make a claim under remedies available outside the framework of this Convention for the restitution or return of a cultural object stolen or illegally exported before the entry into force of this Convention.
+- (1) The provisions of Chapter II shall apply only in respect of a cultural object that is stolen after this Convention enters into force in respect of the State where the claim is brought, provided that:
+  - (a) the object was stolen from the territory of a Contracting State after the entry into force of this Convention for that State; or
+  - (b) the object is located in a Contracting State after the entry into force of the Convention for that State.
+- (2) The provisions of Chapter III shall apply only in respect of a cultural object that is illegally exported after this Convention enters into force for the requesting State as well as the State where the request is brought.
+- (3) This Convention does not in any way legitimise any illegal transaction of whatever which has taken place before the entry into force of this Convention or which is excluded under paragraphs (1) or (2) of this Article, nor limit any right of a State or other person to make a claim under remedies available outside the framework of this Convention for the restitution or return of a cultural object stolen or illegally exported before the entry into force of this Convention.
 
 <a id="DLM432604"></a>
 
@@ -1803,77 +1773,60 @@ or establishes that the object is of significant cultural importance for the req
 
 #### Article 11
 
-(1) This Convention is open for signature at the concluding meeting of the Diplomatic Conference for the adoption of the draft Unidroit Convention on the International Return of Stolen or Illegally Exported Cultural Objects and will remain open for signature by all States at Rome until June 1996.
-
-(2) This Convention is subject to ratification, acceptance or approval by States which have signed it.
-
-(3) This Convention is open for accession by all States which are not signatory States as from the date it is open for signature.
-
-(4) Ratification, acceptance, approval or accession is subject to the deposit of a formal instrument to that effect with the depositary.
+- (1) This Convention is open for signature at the concluding meeting of the Diplomatic Conference for the adoption of the draft Unidroit Convention on the International Return of Stolen or Illegally Exported Cultural Objects and will remain open for signature by all States at Rome until June 1996.
+- (2) This Convention is subject to ratification, acceptance or approval by States which have signed it.
+- (3) This Convention is open for accession by all States which are not signatory States as from the date it is open for signature.
+- (4) Ratification, acceptance, approval or accession is subject to the deposit of a formal instrument to that effect with the depositary.
 
 <a id="DLM1808077"></a>
 
 #### Article 12
 
-(1) This Convention shall enter into force on the first day of the sixth month following the date of deposit of the fifth instrument of ratification, acceptance, approval or accession.
-
-(2) For each State that ratifies, accepts, approves or accedes to this Convention after the deposit of the fifth instrument of ratification, acceptance, approval or accession, this Convention shall enter into force in respect of that State on the first day of the sixth month following the date of deposit of its instrument of ratification, acceptance, approval or accession.
+- (1) This Convention shall enter into force on the first day of the sixth month following the date of deposit of the fifth instrument of ratification, acceptance, approval or accession.
+- (2) For each State that ratifies, accepts, approves or accedes to this Convention after the deposit of the fifth instrument of ratification, acceptance, approval or accession, this Convention shall enter into force in respect of that State on the first day of the sixth month following the date of deposit of its instrument of ratification, acceptance, approval or accession.
 
 <a id="DLM1803223"></a>
 
 #### Article 13
 
-(1) This Convention does not affect any international instrument by which any Contracting State is legally bound and which contains provisions on matters governed by this Convention, unless a contrary declaration is made by the States bound by such instrument.
-
-(2) Any Contracting State may enter into agreements with one or more Contracting States, with a view to improving the application of this Convention in their mutual relations. The States which have concluded such an agreement shall transmit a copy to the depositary.
-
-(3) In their relations with each other, Contracting States which are Members of organisations of economic integration or regional bodies may declare that they will apply. the internal rules of these organisations or bodies and will not therefore apply as between these States the provisions of this Convention the scope of application of which coincides with that of those rules.
+- (1) This Convention does not affect any international instrument by which any Contracting State is legally bound and which contains provisions on matters governed by this Convention, unless a contrary declaration is made by the States bound by such instrument.
+- (2) Any Contracting State may enter into agreements with one or more Contracting States, with a view to improving the application of this Convention in their mutual relations. The States which have concluded such an agreement shall transmit a copy to the depositary.
+- (3) In their relations with each other, Contracting States which are Members of organisations of economic integration or regional bodies may declare that they will apply. the internal rules of these organisations or bodies and will not therefore apply as between these States the provisions of this Convention the scope of application of which coincides with that of those rules.
 
 <a id="DLM1808080"></a>
 
 #### Article 14
 
-(1) If a Contracting State has two or more territorial units, whether or not possessing different systems of law applicable in relation to the matters dealt with in this Convention, it may, at the time of signature or of the deposit of its instrument of ratification, acceptance, approval or accession, declare that this Convention is to extend to all its territorial units or only to one or more of them, and may substitute for its declaration another declaration at any time.
-
-(2) These declarations are to be notified to the depositary and are to state expressly the territorial units to which the Convention extends.
-
-(3) If, by virtue of a declaration under this Article, this Convention extends to one or more but not all of the territorial units of a Contracting State the reference to:
-
-- (a) the territory of a Contracting State in [Article 1](#DLM1803214) shall be construed as referring to the territory of a territorial unit of that State;
-- (b) a court or other competent authority of the Contracting State or of the State addressed shall be construed as referring to the court or other competent authority of a territorial unit of that State;
-- (c) the Contracting State where the cultural object is located in [Article 8 (1)](#DLM1803216) shall be construed as referring to the territorial unit of that State where the object is located;
-- (d) the law of the Contracting State where the object is located in [Article 8 (3)](#DLM1803216) shall be construed as referring to the law of the territorial unit of that State where the object is located; and
-- (e) a Contracting State in [Article 9](#DLM1803219) shall be construed as referring to a territorial unit of that State.
-
-(4) If a Contracting State makes no declaration under paragraph 1 of this Article, this Convention is to extend to all territorial units of that State.
+- (1) If a Contracting State has two or more territorial units, whether or not possessing different systems of law applicable in relation to the matters dealt with in this Convention, it may, at the time of signature or of the deposit of its instrument of ratification, acceptance, approval or accession, declare that this Convention is to extend to all its territorial units or only to one or more of them, and may substitute for its declaration another declaration at any time.
+- (2) These declarations are to be notified to the depositary and are to state expressly the territorial units to which the Convention extends.
+- (3) If, by virtue of a declaration under this Article, this Convention extends to one or more but not all of the territorial units of a Contracting State the reference to:
+  - (a) the territory of a Contracting State in Article 1 shall be construed as referring to the territory of a territorial unit of that State;
+  - (b) a court or other competent authority of the Contracting State or of the State addressed shall be construed as referring to the court or other competent authority of a territorial unit of that State;
+  - (c) the Contracting State where the cultural object is located in Article 8 (1) shall be construed as referring to the territorial unit of that State where the object is located;
+  - (d) the law of the Contracting State where the object is located in Article 8 (3) shall be construed as referring to the law of the territorial unit of that State where the object is located; and
+  - (e) a Contracting State in Article 9 shall be construed as referring to a territorial unit of that State.
+- (4) If a Contracting State makes no declaration under paragraph 1 of this Article, this Convention is to extend to all territorial units of that State.
 
 <a id="DLM1808082"></a>
 
 #### Article 15
 
-(1) Declarations made under this Convention at the time of signature are subject to confirmation upon ratification, acceptance or approval.
-
-(2) Declarations and confirmations of declarations are to be in writing and to be formally notified to the depositary.
-
-(3) A declaration shall take effect simultaneously with the entry into force of this Convention in respect of the State concerned. However, a declaration of which the depositary receives formal notification after such entry into force shall take effect on the first day of the sixth month following the date of its deposit with the depositary.
-
-(4) Any State which makes a declaration. under this Convention may withdraw it at any time by a formal notification in writing addressed to the depositary. Such withdrawal shall take effect on the first day of the sixth month following the date of the deposit of the notification.
+- (1) Declarations made under this Convention at the time of signature are subject to confirmation upon ratification, acceptance or approval.
+- (2) Declarations and confirmations of declarations are to be in writing and to be formally notified to the depositary.
+- (3) A declaration shall take effect simultaneously with the entry into force of this Convention in respect of the State concerned. However, a declaration of which the depositary receives formal notification after such entry into force shall take effect on the first day of the sixth month following the date of its deposit with the depositary.
+- (4) Any State which makes a declaration. under this Convention may withdraw it at any time by a formal notification in writing addressed to the depositary. Such withdrawal shall take effect on the first day of the sixth month following the date of the deposit of the notification.
 
 <a id="DLM1808084"></a>
 
 #### Article 16
 
-(1) Each Contracting State shall at the time of signature, ratification, acceptance, approval or accession, declare that claims for the restitution, or requests for the return, of cultural objects brought by a State under [Article 8](#DLM1803216) may be submitted to it under one or more of the following procedures:
-
-- (a) directly to the courts or other competent authorities of the declaring State;
-- (b) through an authority or authorities designated by that State to receive such claims or requests and to forward them to the courts or other competent authorities of that State;
-- (c) through diplomatic or consular channels.
-
-(2) Each Contracting State may also designate the courts or other authorities competent to order the restitution or return of cultural objects under the provisions of [Chapters II and III](#DLM432592).
-
-(3) Declarations made under paragraphs 1 and 2 of this Article may be modified at any time by a new declaration.
-
-(4) The provisions of paragraphs 1 to 3 of this Article do not affect bilateral or multilateral agreements on judicial assistance in respect of civil and commercial matters that may exist between Contracting States.
+- (1) Each Contracting State shall at the time of signature, ratification, acceptance, approval or accession, declare that claims for the restitution, or requests for the return, of cultural objects brought by a State under Article 8 may be submitted to it under one or more of the following procedures:
+  - (a) directly to the courts or other competent authorities of the declaring State;
+  - (b) through an authority or authorities designated by that State to receive such claims or requests and to forward them to the courts or other competent authorities of that State;
+  - (c) through diplomatic or consular channels.
+- (2) Each Contracting State may also designate the courts or other authorities competent to order the restitution or return of cultural objects under the provisions of Chapters II and III.
+- (3) Declarations made under paragraphs 1 and 2 of this Article may be modified at any time by a new declaration.
+- (4) The provisions of paragraphs 1 to 3 of this Article do not affect bilateral or multilateral agreements on judicial assistance in respect of civil and commercial matters that may exist between Contracting States.
 
 <a id="DLM1808086"></a>
 
@@ -1891,11 +1844,9 @@ No reservations are permitted except those expressly authorised in this Conventi
 
 #### Article 19
 
-(1) This Convention may be denounced by any State Party, at any time after the date on which it enters into force for that State, by the deposit of an instrument to that effect with the depositary.
-
-(2) A denunciation shall take effect on the first day of the sixth month following the deposit of the instrument of denunciation with the depositary. Where a longer period for the denunciation to take effect is specified in the instrument of denunciation it shall take effect upon the expiration of such longer period after its deposit with the depositary.
-
-(3) Notwithstanding such a denunciation, this Convention shall nevertheless apply to a claim for restitution or a request for return of a cultural object submitted prior to the date on which the denunciation takes effect.
+- (1) This Convention may be denounced by any State Party, at any time after the date on which it enters into force for that State, by the deposit of an instrument to that effect with the depositary.
+- (2) A denunciation shall take effect on the first day of the sixth month following the deposit of the instrument of denunciation with the depositary. Where a longer period for the denunciation to take effect is specified in the instrument of denunciation it shall take effect upon the expiration of such longer period after its deposit with the depositary.
+- (3) Notwithstanding such a denunciation, this Convention shall nevertheless apply to a claim for restitution or a request for return of a cultural object submitted prior to the date on which the denunciation takes effect.
 
 <a id="DLM1808092"></a>
 
@@ -1907,19 +1858,17 @@ The President of the International Institute for the Unification of Private Law 
 
 #### Article 21
 
-(1) This Convention shall be deposited with the Government of the Italian Republic.
-
-(2) The Government of the Italian Republic shall:
-
-- (a) inform all States which have signed or acceded to this Convention and the President of the International Institute for the Unification of Private Law (Unidroit) of:
-  - (i) each new signature or deposit of an instrument of ratification, acceptance approval or accession, together with the date thereof;
-  - (ii) each declaration made in accordance with this Convention;
-  - (iii) the withdrawal of any declaration;
-  - (iv) the date of entry into force of this Convention;
-  - (v) the agreements referred to in [Article 13](#DLM1803223);
-  - (vi) the deposit of an instrument of denunciation of this Convention together with the date of its deposit and the date on which it takes effect;
-- (b) transmit certified true copies of this Convention to all signatory States, to all States acceding to the Convention and to the President of the International Institute for Unification of Private Law (Unidroit);
-- (c) perform such other functions customary for depositaries.
+- (1) This Convention shall be deposited with the Government of the Italian Republic.
+- (2) The Government of the Italian Republic shall:
+  - (a) inform all States which have signed or acceded to this Convention and the President of the International Institute for the Unification of Private Law (Unidroit) of:
+    - (i) each new signature or deposit of an instrument of ratification, acceptance approval or accession, together with the date thereof;
+    - (ii) each declaration made in accordance with this Convention;
+    - (iii) the withdrawal of any declaration;
+    - (iv) the date of entry into force of this Convention;
+    - (v) the agreements referred to in Article 13;
+    - (vi) the deposit of an instrument of denunciation of this Convention together with the date of its deposit and the date on which it takes effect;
+  - (b) transmit certified true copies of this Convention to all signatory States, to all States acceding to the Convention and to the President of the International Institute for Unification of Private Law (Unidroit);
+  - (c) perform such other functions customary for depositaries.
 
 IN WITNESS WHEREOF the undersigned plenipotentiaries, being duly authorised, have signed this Convention.
 
@@ -2187,7 +2136,7 @@ This category consists of any objects, assemblages, scientific samples, and orga
 
 ### 1 General
 
-This is a reprint of the Protected Objects Act 1975. The reprint incorporates all the amendments to the Act as at 1 April 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Protected Objects Act 1975. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2199,7 +2148,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -2227,6 +2176,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3): [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476)
 
