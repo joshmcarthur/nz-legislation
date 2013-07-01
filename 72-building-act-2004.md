@@ -9,9 +9,9 @@ assent: "2004-08-24"
 
 # Building Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2012-03-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 March 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 24 August 2004
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Department of Building and Housing.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 <a id="DLM306039"></a>
 
@@ -1127,7 +1127,13 @@ A person may comply with a compliance document in order to comply with the provi
 
 (2) A person commits an offence if the person fails to comply with subsection (1).
 
-(3) A person who commits an offence under this section is liable to a fine not exceeding $200,000.
+(3) A person who commits an offence under this section is liable on conviction to a fine not exceeding $200,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 27(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM306356"></a>
 
@@ -1616,9 +1622,15 @@ If a project information memorandum contains information previously supplied to 
 
 (2) A person commits an offence if the person fails to comply with this section.
 
-(3) A person who commits an offence under this section is liable to a fine not exceeding $100,000 and, in the case of a continuing offence, to a further fine not exceeding $10,000 for every day or part of a day during which the offence has continued.
+(3) A person who commits an offence under this section is liable on conviction to a fine not exceeding $100,000 and, in the case of a continuing offence, to a further fine not exceeding $10,000 for every day or part of a day during which the offence has continued.
 
 1991 No 150 s 32(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 40(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM306377"></a>
 
@@ -1646,7 +1658,13 @@ If a project information memorandum contains information previously supplied to 
 
 (2) A person commits an offence if the person fails to apply for a certificate of acceptance in accordance with subsection (1).
 
-(3) A person who commits an offence under this section is liable to a fine not exceeding $5,000.
+(3) A person who commits an offence under this section is liable on conviction to a fine not exceeding $5,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 42(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM306379"></a>
 
@@ -1993,13 +2011,14 @@ If a levy has already been paid for building work for which a building consent i
 
 (3) A person commits an offence if the person fails to pay the levy in accordance with this section.
 
-(4) A person who commits an offence under this section is liable to a fine not exceeding $5,000.
+(4) A person who commits an offence under this section is liable on conviction to a fine not exceeding $5,000.
 
 1991 No 150 s 23C(1)
 
 <details><summary>Amendment history</summary>
 
 - Section 58(1): amended, on 14 April 2005, by [section 7(2)(b)](../2005/31-building-amendment-act-2005.md#DLM340854) of the Building Amendment Act 2005 (2005 No 31).
+- Section 58(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2079,9 +2098,15 @@ If a levy has already been paid for building work for which a building consent i
 
 (4) A person commits an offence if the person fails to comply with a requirement to provide information under subsection (1).
 
-(5) A person who commits an offence under this section is liable to a fine not exceeding $5,000.
+(5) A person who commits an offence under this section is liable on conviction to a fine not exceeding $5,000.
 
 1991 No 150 s 23F
+
+<details><summary>Amendment history</summary>
+
+- Section 63(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM306807"></a>
 
@@ -2530,13 +2555,14 @@ All restricted building work must be carried out or supervised by a licensed bui
 
 (1B) This section does not apply in the case of any unpaid friend or family member of an owner-builder who is engaged to assist the owner-builder in carrying out restricted building work.
 
-(2) A person who commits an offence under this section is liable to a fine not exceeding $20,000.
+(2) A person who commits an offence under this section is liable on conviction to a fine not exceeding $20,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 86(1): replaced, on 13 March 2012, by [section 24](../2012/23-building-amendment-act-2012.md#DLM3387839) of the Building Amendment Act 2012 (2012 No 23).
 - Section 86(1A): inserted, on 13 March 2012, by [section 24](../2012/23-building-amendment-act-2012.md#DLM3387839) of the Building Amendment Act 2012 (2012 No 23).
 - Section 86(1B): inserted, on 13 March 2012, by [section 24](../2012/23-building-amendment-act-2012.md#DLM3387839) of the Building Amendment Act 2012 (2012 No 23).
+- Section 86(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3011,7 +3037,13 @@ If a territorial authority refuses to grant an application for a certificate of 
 
 (2) A person commits an offence if the person fails to comply with subsection (1).
 
-(3) A person who commits an offence under this section is liable to a fine not exceeding $20,000 and, in the case of a continuing offence, to a further fine not exceeding $2,000 for every day or part of a day during which the offence has continued.
+(3) A person who commits an offence under this section is liable on conviction to a fine not exceeding $20,000 and, in the case of a continuing offence, to a further fine not exceeding $2,000 for every day or part of a day during which the offence has continued.
+
+<details><summary>Amendment history</summary>
+
+- Section 101(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM306863"></a>
 
@@ -3215,7 +3247,7 @@ An owner of a building for which a compliance schedule has been issued must ensu
 - (b) displays a false or misleading building warrant of fitness; or
 - (c) displays a building warrant of fitness otherwise than in accordance with this section.
 
-(6) A person who commits an offence under this section is liable to a fine not exceeding $20,000.
+(6) A person who commits an offence under this section is liable on conviction to a fine not exceeding $20,000.
 
 (7) In subsection (3)(d), a reference to an independently qualified person is a reference to the independently qualified person or independently qualified persons who carried out or supervised the inspection, maintenance, and reporting procedures stated in the compliance schedule during the previous 12 months.
 
@@ -3227,6 +3259,7 @@ An owner of a building for which a compliance schedule has been issued must ensu
 - Section 108(3)(d): amended, on 13 March 2012, by [section 47(1)](../2012/23-building-amendment-act-2012.md#DLM3387878) of the Building Amendment Act 2012 (2012 No 23).
 - Section 108(4): amended, on 13 March 2012, by [section 47(2)](../2012/23-building-amendment-act-2012.md#DLM3387878) of the Building Amendment Act 2012 (2012 No 23).
 - Section 108(5)(aa): inserted, on 15 March 2008, by [section 24](../2008/4-building-amendment-act-2008.md#DLM1149787) of the Building Amendment Act 2008 (2008 No 4).
+- Section 108(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 108(7): replaced, on 13 March 2012, by [section 47(3)](../2012/23-building-amendment-act-2012.md#DLM3387878) of the Building Amendment Act 2012 (2012 No 23).
 
 </details>
@@ -3360,9 +3393,15 @@ An owner of a building for which a compliance schedule has been issued must—
 
 (3) A person commits an offence if the person fails to comply with subsection (2).
 
-(4) A person who commits an offence under this section is liable to a fine not exceeding $5,000.
+(4) A person who commits an offence under this section is liable on conviction to a fine not exceeding $5,000.
 
 1991 No 150 s 46(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 114(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM306880"></a>
 
@@ -3436,11 +3475,12 @@ A territorial authority must not issue a certificate under [section 224(f)](../1
 
 (2) A person who fails to comply with subsection (1) commits an offence.
 
-(3) A person who commits an offence under this section is liable to a fine not exceeding $100,000 and, in the case of a continuing offence, to a further fine not exceeding $10,000 for every day or part of a day during which the offence has continued.
+(3) A person who commits an offence under this section is liable on conviction to a fine not exceeding $100,000 and, in the case of a continuing offence, to a further fine not exceeding $10,000 for every day or part of a day during which the offence has continued.
 
 <details><summary>Amendment history</summary>
 
 - Section 116B: inserted, on 14 April 2005, by [section 14(1)](../2005/31-building-amendment-act-2005.md#DLM340862) of the Building Amendment Act 2005 (2005 No 31).
+- Section 116B(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3591,9 +3631,15 @@ A building is **insanitary** for the purposes of this Act if the building—
 
 (3) A person commits an offence if the person fails to comply with a notice given under subsection (1)(c).
 
-(4) A person who commits an offence under this section is liable to a fine not exceeding $200,000.
+(4) A person who commits an offence under this section is liable on conviction to a fine not exceeding $200,000.
 
 1991 No 150 s 65(1), (2)
+
+<details><summary>Amendment history</summary>
+
+- Section 124(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM307301"></a>
 
@@ -3655,7 +3701,13 @@ Any work required or authorised to be done under [section 124(1)(c)](#DLM307300)
 
 (2) A person commits an offence if the person fails to comply with this section.
 
-(3) A person who commits an offence under this section is liable to a fine not exceeding $200,000 and, in the case of a continuing offence, to a further fine not exceeding $20,000 for every day or part of a day during which the offence has continued.
+(3) A person who commits an offence under this section is liable on conviction to a fine not exceeding $200,000 and, in the case of a continuing offence, to a further fine not exceeding $20,000 for every day or part of a day during which the offence has continued.
+
+<details><summary>Amendment history</summary>
+
+- Section 128(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM307305"></a>
 
@@ -3786,9 +3838,15 @@ This subpart does not apply to—
 
 (3) A person commits an offence if the person fails to classify a dam in accordance with this section.
 
-(4) A person who commits an offence under this section is liable to a fine not exceeding $20,000.
+(4) A person who commits an offence under this section is liable on conviction to a fine not exceeding $20,000.
 
 (5) For the purposes of this section, the prescribed criteria and standards for dam safety may incorporate, in accordance with [sections 405 to 413](#DLM309074), the standards, requirements, or recommended practices of national or international organisations that are concerned with the operation and safety of dams.
+
+<details><summary>Amendment history</summary>
+
+- Section 134(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM307315"></a>
 
@@ -3849,7 +3907,13 @@ Despite [sections 134 to 136](#DLM307314),—
 
 (4) A person commits an offence if the person fails to comply with a regional authority's direction under subsection (1)(a).
 
-(5) A person who commits an offence under this section is liable to a fine not exceeding $5,000.
+(5) A person who commits an offence under this section is liable on conviction to a fine not exceeding $5,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 138(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM307319"></a>
 
@@ -3885,12 +3949,18 @@ Despite [sections 134 to 136](#DLM307314),—
 
 (3) A person commits an offence if the person fails to comply with subsection (2).
 
-(4) A person who commits an offence under this section is liable to a fine not exceeding $20,000.
+(4) A person who commits an offence under this section is liable on conviction to a fine not exceeding $20,000.
 
 (5) To avoid doubt, a person may do both of the following in respect of the same dam if the person is a recognised engineer:
 
 - (a) prepare the dam safety assurance programme for that dam; and
 - (b) audit the dam safety assurance programme for that dam.
+
+<details><summary>Amendment history</summary>
+
+- Section 140(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM307322"></a>
 
@@ -3960,7 +4030,13 @@ Despite [sections 140 to 143](#DLM307321),—
 
 (4) A person commits an offence if the person fails to comply with a direction under subsection (1)(a).
 
-(5) A person who commits an offence under this section is liable to a fine not exceeding $10,000.
+(5) A person who commits an offence under this section is liable on conviction to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 145(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM307327"></a>
 
@@ -4063,9 +4139,15 @@ An owner of a dam for which a dam safety assurance programme has been approved, 
 - (b) displays a false or misleading dam compliance certificate; or
 - (c) displays a dam compliance certificate otherwise than in accordance with this section.
 
-(5) A person who commits an offence under this section is liable to a fine not exceeding $5,000.
+(5) A person who commits an offence under this section is liable on conviction to a fine not exceeding $5,000.
 
 1991 No 150 s 45(1), (2)
+
+<details><summary>Amendment history</summary>
+
+- Section 150(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1220584"></a>
 
@@ -4147,7 +4229,13 @@ A dam is **dangerous** for the purposes of this Act if the dam—
 
 (3) A person commits an offence if the person fails to comply with a notice given under subsection (1)(c).
 
-(4) A person who commits an offence under this section is liable to a fine not exceeding $200,000.
+(4) A person who commits an offence under this section is liable on conviction to a fine not exceeding $200,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 154(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM307339"></a>
 
@@ -4396,7 +4484,13 @@ In this subpart, unless the context otherwise requires,—
 
 (1) A person commits an offence if the person fails to comply with a notice to fix.
 
-(2) A person who commits an offence under this section is liable to a fine not exceeding $200,000 and, in the case of a continuing offence, to a further fine not exceeding $20,000 for every day or part of a day during which the offence has continued.
+(2) A person who commits an offence under this section is liable on conviction to a fine not exceeding $200,000 and, in the case of a continuing offence, to a further fine not exceeding $20,000 for every day or part of a day during which the offence has continued.
+
+<details><summary>Amendment history</summary>
+
+- Section 168(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM307363"></a>
 
@@ -4976,12 +5070,13 @@ The chief executive must, as soon as practicable after receiving an application 
 - (a) is a building consent authority that is not a territorial authority or a regional authority; and
 - (b) performs any of the functions of a building consent authority that do not correspond with, or are not within, the person's scope of accreditation.
 
-(3) A person who commits an offence under this section is liable to a fine not exceeding $200,000.
+(3) A person who commits an offence under this section is liable on conviction to a fine not exceeding $200,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 199(1): amended, on 14 April 2005, by [section 16(2)(h)](../2005/31-building-amendment-act-2005.md#DLM340868) of the Building Amendment Act 2005 (2005 No 31).
 - Section 199(2)(a): amended, on 14 April 2005, by [section 3(5)](../2005/31-building-amendment-act-2005.md#DLM340844) of the Building Amendment Act 2005 (2005 No 31).
+- Section 199(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -5167,9 +5262,15 @@ The power to enter land or buildings under [section 204(2)](#DLM307842) is subje
 - (a) fails to comply with subsection (2); or
 - (b) impersonates or falsely pretends to be a person named in a warrant supplied under this section.
 
-(4) A person who commits an offence under this section is liable to a fine not exceeding $5,000.
+(4) A person who commits an offence under this section is liable on conviction to a fine not exceeding $5,000.
 
 1991 No 150 s 79(4), (6)
+
+<details><summary>Amendment history</summary>
+
+- Section 206(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM307845"></a>
 
@@ -5586,9 +5687,15 @@ An authorised officer must, on entering private land and when requested at any s
 
 (1) A person commits an offence if the person impersonates or falsely pretends to be an authorised officer named in a warrant referred to in [section 224](#DLM307873).
 
-(2) A person who commits an offence under this section is liable to a fine not exceeding $5,000.
+(2) A person who commits an offence under this section is liable on conviction to a fine not exceeding $5,000.
 
 1991 No 150 s 80(h)
+
+<details><summary>Amendment history</summary>
+
+- Section 225(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM307875"></a>
 
@@ -5665,9 +5772,15 @@ An authorised officer must,—
 
 (1) A person commits an offence if the person impersonates or falsely pretends to be an enforcement officer named in a warrant supplied under [section 229](#DLM307879).
 
-(2) A person who commits an offence under this section is liable to a fine not exceeding $5,000.
+(2) A person who commits an offence under this section is liable on conviction to a fine not exceeding $5,000.
 
 1991 No 150 s 80(h)
+
+<details><summary>Amendment history</summary>
+
+- Section 231(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Delegation of power
 
@@ -5791,13 +5904,14 @@ This subpart applies to a building consent authority that—
 
 (4) A building consent authority commits an offence if it fails to comply with subsection (3).
 
-(5) A building consent authority that commits an offence under this section is liable to a fine not exceeding $5,000 and, in the case of a continuing offence, to a further fine not exceeding $500 for every day or part of a day during which the offence has continued.
+(5) A building consent authority that commits an offence under this section is liable on conviction to a fine not exceeding $5,000 and, in the case of a continuing offence, to a further fine not exceeding $500 for every day or part of a day during which the offence has continued.
 
 <details><summary>Amendment history</summary>
 
-- Section 223(2)(b)(iva): inserted, on 13 March 2012, by [section 62(2)](../2012/23-building-amendment-act-2012.md#DLM3387892) of the Building Amendment Act 2012 (2012 No 23).
-- Section 223(2)(b)(ivb): inserted, on 13 March 2012, by [section 62(2)](../2012/23-building-amendment-act-2012.md#DLM3387892) of the Building Amendment Act 2012 (2012 No 23).
-- Section 223(2)(b)(ivc): inserted, on 13 March 2012, by [section 62(2)](../2012/23-building-amendment-act-2012.md#DLM3387892) of the Building Amendment Act 2012 (2012 No 23).
+- Section 238(2)(b)(iva): inserted, on 13 March 2012, by [section 62(2)](../2012/23-building-amendment-act-2012.md#DLM3387892) of the Building Amendment Act 2012 (2012 No 23).
+- Section 238(2)(b)(ivb): inserted, on 13 March 2012, by [section 62(2)](../2012/23-building-amendment-act-2012.md#DLM3387892) of the Building Amendment Act 2012 (2012 No 23).
+- Section 238(2)(b)(ivc): inserted, on 13 March 2012, by [section 62(2)](../2012/23-building-amendment-act-2012.md#DLM3387892) of the Building Amendment Act 2012 (2012 No 23).
+- Section 238(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -6378,7 +6492,13 @@ An application for accreditation under [section 263](#DLM308242) must—
 
 (4) A person commits an offence if the person fails to provide any information or matter that the product certification body requires under subsection (3).
 
-(5) A person who commits an offence under this section is liable to a fine not exceeding $5,000.
+(5) A person who commits an offence under this section is liable on conviction to a fine not exceeding $5,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 270(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM308251"></a>
 
@@ -7332,18 +7452,20 @@ The functions of the Registrar are—
 
 (1) A person commits an offence if the person holds himself or herself out as a person who is licensed to carry out or supervise building work or building inspection work, or building work or building inspection work of a certain type, while not being so licensed.
 
-(2) A person who commits an offence under subsection (1) is liable to a fine not exceeding $20,000.
+(2) A person who commits an offence under subsection (1) is liable on conviction to a fine not exceeding $20,000.
 
 (3) A person commits an offence if the person—
 
 - (a) fails to produce evidence of being licensed as required by [section 289](#DLM308603); or
 - (b) fails to give written notice of a change in circumstances in accordance with [section 302](#DLM308621).
 
-(4) A person who commits an offence under subsection (3) is liable to a fine not exceeding $5,000.
+(4) A person who commits an offence under subsection (3) is liable on conviction to a fine not exceeding $5,000.
 
 <details><summary>Amendment history</summary>
 
+- Section 314(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 314(3)(a): amended, on 15 March 2008, by [section 78](../2008/4-building-amendment-act-2008.md#DLM1149860) of the Building Amendment Act 2008 (2008 No 4).
+- Section 314(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -7589,11 +7711,17 @@ If money payable by a person under [section 318(1)(f)](#DLM308643) or (4) remain
 
 #### 325 Witnesses' fees, allowances, and expenses
 
-(1) A witness appearing before the Board under a summons is entitled to be paid witnesses' fees, allowances, and expenses in accordance with the scales prescribed by regulations under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
+(1) A witness appearing before the Board under a summons is entitled to be paid witnesses' fees, allowances, and expenses in accordance with the scales prescribed by regulations under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902).
 
 (2) The person requiring attendance of the witness must pay or tender to the witness the fees, allowances, and expenses at the time the summons is served or at some other reasonable time before the hearing.
 
 2002 No 17 [s 31](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144860)
+
+<details><summary>Amendment history</summary>
+
+- Section 325(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM308652"></a>
 
@@ -7607,11 +7735,17 @@ If money payable by a person under [section 318(1)(f)](#DLM308643) or (4) remain
 - (d) does not answer any question that is lawfully asked by the Board; or
 - (e) does not provide any documents, things, or information that the summons requires the person to provide.
 
-(2) A person who commits an offence under this section is liable to a fine not exceeding $2,000.
+(2) A person who commits an offence under this section is liable on conviction to a fine not exceeding $2,000.
 
 (3) A person must not be convicted of an offence under this section if witnesses' fees, allowances, and expenses to which the person is entitled under [section 325](#DLM308651) have not been paid or tendered to him or her.
 
 2002 No 17 [s 32](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144861)
+
+<details><summary>Amendment history</summary>
+
+- Section 326(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM308653"></a>
 
@@ -7766,12 +7900,15 @@ On an appeal under this subpart, the appeal authority may order any party to the
 
 (2) The appeal must be heard and determined in accordance with the appropriate rules of court.
 
-(3) [Part 4](../1957/87-summary-proceedings-act-1957.md#DLM312656) of the Summary Proceedings Act 1957 (together with the other provisions of that Act that are applied in that Part) applies to the appeal—
-
-- (a) so far as it is applicable and with all necessary modifications; but
-- (b) only so far as it relates to appeals on questions of law.
+(3) [Subpart 8](../2011/81-criminal-procedure-act-2011.md#DLM3360482) of Part 6 of the Criminal Procedure Act 2011 applies as far as applicable with the necessary modifications to every appeal under this section.
 
 (4) Subsection (3) overrides subsection (2).
+
+<details><summary>Amendment history</summary>
+
+- Section 340(3): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM308668"></a>
 
@@ -8069,11 +8206,12 @@ The rules are deemed to be regulations for the purpose of the [Regulations (Disa
 
 (3) A person who fails to comply with subsection (1) commits an offence.
 
-(4) A person who commits an offence under this section is liable to a fine not exceeding $200,000 and, in the case of a continuing offence, to a further fine not exceeding $20,000 for every day or part of a day during which the offence has continued.
+(4) A person who commits an offence under this section is liable on conviction to a fine not exceeding $200,000 and, in the case of a continuing offence, to a further fine not exceeding $20,000 for every day or part of a day during which the offence has continued.
 
 <details><summary>Amendment history</summary>
 
 - Section 363: substituted, on 14 April 2005, by [section 22(1)](../2005/31-building-amendment-act-2005.md#DLM340875) of the Building Amendment Act 2005 (2005 No 31).
+- Section 363(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -8145,12 +8283,13 @@ The rules are deemed to be regulations for the purpose of the [Regulations (Disa
 
 (2) Subsection (1) does not apply if the residential property developer and the purchaser of the household unit enter into a written agreement, in the prescribed form, that the residential property developer may do either or both of the things referred to in that subsection before a code compliance certificate is issued in relation to the household unit concerned.
 
-(3) A person who commits an offence under this section is liable to a fine not exceeding $200,000.
+(3) A person who commits an offence under this section is liable on conviction to a fine not exceeding $200,000.
 
 (4) Subsection (1) does not apply if the contract for the sale and purchase of the household unit was entered into before 30 November 2004.
 
 <details><summary>Amendment history</summary>
 
+- Section 364(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 364(4): added, on 14 April 2005, by [section 23](../2005/31-building-amendment-act-2005.md#DLM340881) of the Building Amendment Act 2005 (2005 No 31).
 
 </details>
@@ -8163,9 +8302,15 @@ The rules are deemed to be regulations for the purpose of the [Regulations (Disa
 
 (1) A person commits an offence if the person intentionally fails to comply with a direction given by a person who is authorised to give the direction by this Act or by the regulations.
 
-(2) A person who commits an offence under this section is liable to a fine not exceeding $5,000.
+(2) A person who commits an offence under this section is liable on conviction to a fine not exceeding $5,000.
 
 1991 No 150 s 80(g)
+
+<details><summary>Amendment history</summary>
+
+- Section 365(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM309011"></a>
 
@@ -8176,9 +8321,15 @@ The rules are deemed to be regulations for the purpose of the [Regulations (Disa
 - (a) a building consent authority or regional authority; or
 - (b) an officer or employee of a building consent authority or regional authority.
 
-(2) A person who commits an offence under this section is liable to a fine not exceeding $5,000.
+(2) A person who commits an offence under this section is liable on conviction to a fine not exceeding $5,000.
 
 1991 No 150 s 80(h)
+
+<details><summary>Amendment history</summary>
+
+- Section 366(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM309012"></a>
 
@@ -8186,9 +8337,15 @@ The rules are deemed to be regulations for the purpose of the [Regulations (Disa
 
 (1) A person commits an offence if the person wilfully obstructs, hinders, or resists a person in the execution of powers conferred on that person by this Act or by the regulations.
 
-(2) A person who commits an offence under this section is liable to a fine not exceeding $5,000.
+(2) A person who commits an offence under this section is liable on conviction to a fine not exceeding $5,000.
 
 1991 No 150 s 80(j)
+
+<details><summary>Amendment history</summary>
+
+- Section 367(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Miscellaneous offences
 
@@ -8201,9 +8358,15 @@ The rules are deemed to be regulations for the purpose of the [Regulations (Disa
 - (a) wilfully removes or defaces any notice published under this Act; or
 - (b) incites another person to do so.
 
-(2) A person who commits an offence under this section is liable to a fine not exceeding $5,000.
+(2) A person who commits an offence under this section is liable on conviction to a fine not exceeding $5,000.
 
 1991 No 150 s 80(k)
+
+<details><summary>Amendment history</summary>
+
+- Section 368(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM309015"></a>
 
@@ -8214,7 +8377,13 @@ The rules are deemed to be regulations for the purpose of the [Regulations (Disa
 - (a) knowingly makes a written or oral statement that is false or misleading in a material particular; or
 - (b) knowingly makes a material omission.
 
-(2) A person who commits an offence under this section is liable to a fine not exceeding $5,000.
+(2) A person who commits an offence under this section is liable on conviction to a fine not exceeding $5,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 369(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Proceedings for infringement offences
 
@@ -8234,10 +8403,16 @@ In this section and [sections 371 to 374](#DLM309022),—
 
 (1) A person who is alleged to have committed an infringement offence may either—
 
-- (a) be proceeded against under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742); or
+- (a) be proceeded against by filing a charging document under [section 14](../2011/81-criminal-procedure-act-2011.md#DLM3360057) of the Criminal Procedure Act 2011; or
 - (b) be served with an infringement notice under [section 372](#DLM309023).
 
 (2) If an infringement notice has been issued under [section 372](#DLM309023), proceedings for the offence to which the notice relates may be commenced in accordance with [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, and in that case the provisions of that section apply with all necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 371(1)(a): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM309023"></a>
 
@@ -8253,7 +8428,13 @@ In this section and [sections 371 to 374](#DLM309022),—
 - (a) by an enforcement officer (not necessarily the person who issued the notice) personally delivering it (or a copy of it) to the person alleged to have committed the infringement offence; or
 - (b) by post addressed to the person's last known place of residence or business.
 
-(3) For the purposes of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), an infringement notice sent to a person under subsection (2)(b) must be treated as having been served on that person when it was posted.
+(3) An infringement notice sent to a person under subsection (2)(b) must be treated as having been served on that person when it was posted.
+
+<details><summary>Amendment history</summary>
+
+- Section 372(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM309024"></a>
 
@@ -8292,31 +8473,48 @@ All infringement fees paid in respect of infringement offences must be paid to t
 
 #### 376 Offences punishable on summary conviction
 
-Every offence against this Act is punishable on summary conviction.
+<details><summary>Amendment history</summary>
+
+- Section 376: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM309029"></a>
 
-#### 377 Laying information
+#### 377 Filing charging document
 
-Any of the following persons may lay an information for an offence against this Act:
+Any of the following persons may file a charging document for an offence against this Act:
 
 - (a) the chief executive; or
 - (b) a territorial authority; or
 - (c) a regional authority; or
 - (d) any person referred to in [section 176(g)](#DLM307373).
+
+<details><summary>Amendment history</summary>
+
+- Section 377 heading: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 377: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM309030"></a>
 
-#### 378 Time limit for laying information
+#### 378 Time limit for filing charging document
 
-Despite [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, an information for an offence against this Act may be laid at any time within 6 months after the time when the matter giving rise to the information first became known, or should have become known, to any of the following persons:
+Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this Act ends on the date that is 6 months after the date when the matter giving rise to the charge first became known, or should have become known, to any of the following persons:
 
 - (a) the chief executive; or
 - (b) a territorial authority; or
 - (c) a regional authority; or
 - (d) any person referred to in [section 176(g)](#DLM307373).
 
-1991 No 150 s 80
+<details><summary>Amendment history</summary>
+
+- Section 378: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM309031"></a>
 
@@ -8486,7 +8684,7 @@ On an application under [section 381(1)](#DLM309033), the District Court may dir
 
 #### 389 Fines to be paid to territorial authority or regional authority instituting prosecution
 
-(1) A court must order that a fine imposed on any person in relation to the person's conviction for an offence under this Act be paid to the territorial authority or, as the case may be, the regional authority that laid the information for that offence.
+(1) A court must order that a fine imposed on any person in relation to the person's conviction for an offence under this Act be paid to the territorial authority or, as the case may be, the regional authority that commenced the proceedings for that offence.
 
 (2) However, an amount equal to 10% of every amount payable to the territorial authority or the regional authority under subsection (1) must be credited to a Crown Bank Account nominated by the Minister of Finance for the purposes of this subsection.
 
@@ -8499,9 +8697,16 @@ On an application under [section 381(1)](#DLM309033), the District Court may dir
 
 (5) Nothing in [section 73](../1989/44-public-finance-act-1989.md#DLM163137) of the Public Finance Act 1989 applies to a fine ordered to be paid to a territorial authority or a regional authority under subsection (1).
 
-(6) To avoid doubt, this section does not apply if the information for the offence has been laid by a person other than a territorial authority or a regional authority.
+(6) To avoid doubt, this section does not apply if the proceedings for the offence were commenced by a person other than a territorial authority or a regional authority.
 
 1991 No 150 s 84
+
+<details><summary>Amendment history</summary>
+
+- Section 389(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 389(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM309042"></a>
 
@@ -8630,11 +8835,17 @@ Any civil proceedings against a building consent authority in respect of the per
 
 - (a) by delivering it personally to an employee of the organisation at its head office or principal place of business; or
 - (b) by delivering it at the organisation's head office or principal place of business, including by fax; or
-- (c) in accordance with a method agreed between the informant and the organisation.
+- (c) in accordance with a method agreed with the organisation.
 
 (5) A notice or other document sent by post to a person in accordance with subsection (1)(d) must be treated as having been received by that person at the time at which the letter would have been delivered in the ordinary course of post.
 
 1991 No 150 s 87
+
+<details><summary>Amendment history</summary>
+
+- Section 394(4)(c): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM309059"></a>
 
@@ -10539,13 +10750,13 @@ A meeting of the Board may be held—
 
 **Building Amendment Act 2008**
 
-14 March 2008
+2008-03-14
 
 see section 2
 
 #### 1 Title
 
-This Act is the Building Amendment Act 2008.
+This Act is the [Building Amendment Act 2008](../2008/4-building-amendment-act-2008.md#DLM1149738).
 
 #### 2 Commencement
 
@@ -10555,36 +10766,36 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 #### 92 Validation in respect of levies on estimated value of building work
 
-(1) For the purpose of determining the calculation of any relevant levy on building work, the principal Act must be read as if at all material times it contained the definition of **estimated value** in [section 7](#DLM306054) of the Act, as amended by [section 6](../2008/4-building-amendment-act-2008.md#DLM1149749) of this Act.
+(1) For the purpose of determining the calculation of any relevant levy on building work, the principal Act must be read as if at all material times it contained the definition of **estimated value** in section 7 of the Act, as amended by section 6 of this Act.
 
 (2) In this section, **relevant levy** means a levy—
 
-- (a) imposed under [section 53](#DLM306390) of the principal Act; and
-- (b) calculated in accordance with [section 53(2)(a)](#DLM306390) of the principal Act; and
-- (c) prescribed in the [Building Levy Order 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/33-building-levy-order-2005.md); and
+- (a) imposed under section 53 of the principal Act; and
+- (b) calculated in accordance with section 53(2)(a) of the principal Act; and
+- (c) prescribed in the Building Levy Order 2005; and
 - (d) paid to the chief executive by the applicant for a building consent.
 
 #### 93 Transitional provision for content of project information memorandum
 
-A territorial authority that issues a project information memorandum need not comply with [section 35(1)(i)](#DLM306366) of the principal Act in respect of that project information memorandum, as inserted by this Act, unless 6 months have elapsed since the commencement of this Act.
+A territorial authority that issues a project information memorandum need not comply with section 35(1)(i) of the principal Act in respect of that project information memorandum, as inserted by this Act, unless 6 months have elapsed since the commencement of this Act.
 
 #### 94 Transitional provision for refusal of application for code compliance certificate
 
 (1) This section applies to a code compliance certificate application—
 
-- (a) made under [section 92](#DLM306849) of the principal Act or to which [section 436](#DLM309320) of the principal Act applies; and
-- (b) in respect of which a building consent authority has not made a decision under [section 93](#DLM306850) of the principal Act before the commencement of this Act.
+- (a) made under section 92 of the principal Act or to which section 436 of the principal Act applies; and
+- (b) in respect of which a building consent authority has not made a decision under section 93 of the principal Act before the commencement of this Act.
 
-(2) A building consent authority that refuses to issue a code compliance certificate in respect of an application to which this section applies need not comply with [section 95A](#DLM1220564) of the principal Act, as inserted by this Act, in respect of that refusal unless 3 months have elapsed since the commencement of this Act.
+(2) A building consent authority that refuses to issue a code compliance certificate in respect of an application to which this section applies need not comply with section 95A of the principal Act, as inserted by this Act, in respect of that refusal unless 3 months have elapsed since the commencement of this Act.
 
 #### 95 Transitional provision for refusal of application for certificate of acceptance
 
 (1) This section applies to an application for a certificate of acceptance—
 
-- (a) made under [section 97](#DLM306856) of the principal Act or to which [section 437](#DLM309321) of the principal Act applies; and
+- (a) made under section 97 of the principal Act or to which section 437 of the principal Act applies; and
 - (b) in respect of which a territorial authority has not granted or refused a certificate of acceptance before the commencement of this Act.
 
-(2) A territorial authority that refuses to issue a certificate of acceptance in respect of an application to which this section applies need not comply with [section 99A](#DLM1220566) of the principal Act, as inserted by this Act, in respect of that refusal unless 3 months have elapsed since the commencement of this Act.
+(2) A territorial authority that refuses to issue a certificate of acceptance in respect of an application to which this section applies need not comply with section 99A of the principal Act, as inserted by this Act, in respect of that refusal unless 3 months have elapsed since the commencement of this Act.
 
 **Building (National Multiple-use Approval) Regulations 2011**
 
@@ -10600,19 +10811,13 @@ Pursuant to section 402(1)(ka), (kb), and (w) of the Building Act 2004, His Exce
 
 **Regulations**
 
-<a id="DLM3821900"></a>
-
 #### 1 Title
 
 These regulations are the [Building (National Multiple-use Approval) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/139-building-national-multiple-use-approval-regulations-2011.md#DLM3685930).
 
-<a id="DLM3821901"></a>
-
 #### 2 Commencement
 
 These regulations come into force on 19 May 2011.
-
-<a id="DLM3821902"></a>
 
 #### 6 Revocation and transitional provision
 
@@ -10620,7 +10825,7 @@ These regulations come into force on 19 May 2011.
 
 (2) Any application under section 30B of the Building Act 2004 received by the chief executive before the commencement of these regulations must be considered and determined as if these regulations (other than this regulation) had not been made.
 
-Rebecca Kitteridge, <br>Clerk of the Executive Council.
+Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
 Date of notification in *Gazette*: 19 May 2011.
 
@@ -10628,7 +10833,7 @@ Date of notification in *Gazette*: 19 May 2011.
 
 ### 1 General
 
-This is a reprint of the Building Act 2004. The reprint incorporates all the amendments to the Act as at 13 March 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Building Act 2004. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -10670,6 +10875,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Building Amendment Act 2012](../2012/23-building-amendment-act-2012.md#DLM3387706) (2012 No 23)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033287)
 
