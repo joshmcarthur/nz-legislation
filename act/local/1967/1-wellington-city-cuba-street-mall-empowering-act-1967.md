@@ -9,9 +9,9 @@ assent: "1967-06-23"
 
 # Wellington City (Cuba Street Mall) Empowering Act 1967
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1967/1-wellington-city-cuba-street-mall-empowering-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1967/1-wellington-city-cuba-street-mall-empowering-act-1967.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1967/1-wellington-city-cuba-street-mall-empowering-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/local/1967/1/en/1967-06-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1967/1-wellington-city-cuba-street-mall-empowering-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1967/1-wellington-city-cuba-street-mall-empowering-act-1967.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1967/1-wellington-city-cuba-street-mall-empowering-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/local/1967/1/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 June 1967
+**Version as at:** 1 July 2013
 
 **Assent:** 23 June 1967
 
@@ -67,13 +67,19 @@ provided that where there are more objectors than 1, the Council shall, as far a
 
 #### 4 Offences
 
-Any person who drives or parks any vehicle or causes or permits any vehicle to be driven or parked in contravention of an order made under [section 3](#DLM64621) commits an offence and shall be liable on summary conviction to a fine not exceeding 10 pounds.
+Any person who drives or parks any vehicle or causes or permits any vehicle to be driven or parked in contravention of an order made under [section 3](#DLM64621) commits an offence and shall be liable on conviction to a fine not exceeding 10 pounds.
+
+<details><summary>Amendment history</summary>
+
+- Section 4: amended, on 1 July 2013, by [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Wellington City (Cuba Street Mall) Empowering Act 1967. The reprint incorporates all the amendments to the Act as at 24 June 1967, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Wellington City (Cuba Street Mall) Empowering Act 1967. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -113,3 +119,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
