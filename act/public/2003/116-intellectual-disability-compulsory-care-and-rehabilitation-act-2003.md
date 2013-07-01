@@ -9,9 +9,9 @@ assent: "2003-10-30"
 
 # Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/116/en/2009-05-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/116/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 May 2009
+**Version as at:** 1 July 2013
 
 **Assent:** 30 October 2003
 
@@ -1304,9 +1304,15 @@ For the purposes of this Act, a person's liability to detention under a sentence
 
 (2) The co-ordinator must notify the Chief Executive of the Department of Corrections about a person to whom subsection (1) applies, and the chief executive must arrange for the person to be taken to a prison within 7 days after the date of the notification.
 
-(3) For the purposes of this section, **prison** includes a residence for the time being approved under [section 142A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985.
+(3) For the purposes of this section, **prison** includes a residence for the time being approved under [section 34A](../2004/50-corrections-act-2004.md#DLM5340700) of the Corrections Act 2004.
 
 1992 No 46 [s 47(1), (3)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263409)
+
+<details><summary>Amendment history</summary>
+
+- Section 71(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM225494"></a>
 
@@ -1756,8 +1762,8 @@ After the examination, under [section 102(2)](#DLM225941), of a care recipient n
 
 (2) After examining the accused under [section 102(2)](#DLM225941), the Judge may,—
 
-- (a) if the Judge considers that the accused is capable of being tried or committed for trial on the charge or indictment against the accused, direct that the accused be brought before the appropriate court; or
-- (b) if in the circumstances of the case the Judge considers it proper to do so and the interests of justice so permit, direct that the charge or indictment against the accused be dismissed (whether or not the accused is capable of being tried or committed for trial).
+- (a) if the Judge considers the accused is capable of being tried on the charge, direct that the accused be brought before the appropriate court; or
+- (b) if in the circumstances of the case the Judge considers it proper to do so and the interests of justice so permit, direct that the charge against the accused be dismissed (whether or not the accused is capable of being tried).
 
 (3) If, after examining the accused under [section 102(2)](#DLM225941), the Judge is satisfied that it is no longer necessary, in the accused's own interests or in the interests of the safety of any person, class of person, or the public, that the accused continue to be cared for as a special care recipient, the Judge may order that—
 
@@ -1765,6 +1771,13 @@ After the examination, under [section 102(2)](#DLM225941), of a care recipient n
 - (b) the accused cease to be a care recipient under this Act.
 
 1992 No 46 [s 84(4)–(6)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263809)
+
+<details><summary>Amendment history</summary>
+
+- Section 105(2)(a): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 105(2)(b): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM225945"></a>
 
@@ -2103,11 +2116,17 @@ In a proceeding on an application under this Act, whether at first instance or o
 
 (3) A witness called by the court under this section may be examined and re-examined by the court, and may be cross-examined by or on behalf of any party to the proceeding.
 
-(4) [Sections 20](../1957/87-summary-proceedings-act-1957.md#DLM311316), [38](../1957/87-summary-proceedings-act-1957.md#DLM311638), and [39](../1957/87-summary-proceedings-act-1957.md#DLM311640) of the Summary Proceedings Act 1957, so far as they are applicable and with all necessary modifications, apply with respect to a person called as a witness by the court under this section as if that person had been called by a party to the proceeding.
+(4) [Sections 159](../2011/81-criminal-procedure-act-2011.md#DLM3360276) and [161 to 165](../2011/81-criminal-procedure-act-2011.md#DLM3360278) of the Criminal Procedure Act 2011, so far as they are applicable and with all necessary modifications, apply with respect to a person called as a witness by the court under this section as if that person had been called by a party to the proceeding.
 
 (5) The expenses of a witness called by the court under this section must be met in the first instance, in accordance with the prescribed scale of witnesses' expenses, out of public money appropriated by Parliament for the purpose.
 
 1992 No 46 [s 23](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263041)
+
+<details><summary>Amendment history</summary>
+
+- Section 128(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM225977"></a>
 
@@ -2417,7 +2436,7 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 ### 1 General
 
-This is a reprint of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003. The reprint incorporates all the amendments to the Act as at 18 May 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -2457,6 +2476,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Intellectual Disability (Compulsory Care and Rehabilitation) Amendment Act 2008](../2008/81-intellectual-disability-compulsory-care-and-rehabilitation-amendment-act-2008.md#DLM1303502) (2008 No 81)
 
