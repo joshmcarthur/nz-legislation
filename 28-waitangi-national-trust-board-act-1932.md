@@ -9,9 +9,9 @@ assent: "1932-12-09"
 
 # Waitangi National Trust Board Act 1932
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1932/28-waitangi-national-trust-board-act-1932.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1932/28-waitangi-national-trust-board-act-1932.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1932/28-waitangi-national-trust-board-act-1932.md) · [Official version](https://www.legislation.govt.nz/act/public/1932/28/en/2008-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1932/28-waitangi-national-trust-board-act-1932.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1932/28-waitangi-national-trust-board-act-1932.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1932/28-waitangi-national-trust-board-act-1932.md) · [Official version](https://www.legislation.govt.nz/act/public/1932/28/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 September 2008
+**Version as at:** 1 July 2013
 
 **Assent:** 9 December 1932
 
@@ -114,7 +114,7 @@ This Act may be cited as the Waitangi National Trust Board Act 1932.
 
 #### 6 Offences in relation to lands of Board
 
-(1) Every person is liable on summary conviction to imprisonment for 1 month or to a fine not exceeding $500 who, without being authorised by the Board, does any of the following things upon any lands for the time being vested in the Board, that is to say:
+(1) Every person is liable on conviction to imprisonment for 1 month or to a fine not exceeding $500 who, without being authorised by the Board, does any of the following things upon any lands for the time being vested in the Board, that is to say:
 
 - (a) lights any fire; or
 - (b) wilfully breaks or injures any fence, building, or erection; or
@@ -133,6 +133,7 @@ This Act may be cited as the Waitangi National Trust Board Act 1932.
 
 <details><summary>Amendment history</summary>
 
+- Section 6(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 6(1): amended, on 13 December 1979, by section 3(1) of the Waitangi National Trust Board Amendment Act 1979 (1979 No 117).
 
 </details>
@@ -471,7 +472,7 @@ All that area in the North Auckland Land District, situated in Block IV, Kawakaw
 
 ### 1 General
 
-This is a reprint of the Waitangi National Trust Board Act 1932. The reprint incorporates all the amendments to the Act as at 10 September 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Waitangi National Trust Board Act 1932. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -511,6 +512,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): [section 23](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404074)
 
