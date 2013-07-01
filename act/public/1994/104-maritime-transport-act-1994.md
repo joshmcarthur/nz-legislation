@@ -9,9 +9,9 @@ assent: "1994-11-17"
 
 # Maritime Transport Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 17 November 1994
 
@@ -631,9 +631,15 @@ shall comply with the relevant provisions of this Act and any relevant rules.
 - (b) the operation of a ship by a person who does not hold the appropriate maritime document; or
 - (c) the operation of a ship by a person who does not have authority to operate that ship.
 
-(4) Every master commits an offence and is liable to a fine not exceeding $5,000 who, without reasonable excuse, fails to comply with subsection (1)(d).
+(4) Every master commits an offence and is liable on conviction to a fine not exceeding $5,000 who, without reasonable excuse, fails to comply with subsection (1)(d).
 
 1990 No 98 [s 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 19(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM335659"></a>
 
@@ -765,13 +771,14 @@ Without limiting [section 54](#DLM335733), the Director shall, upon receipt of a
 
 (1) No person shall carry on for pecuniary gain, directly or indirectly, any undertaking in relation to the finding of employment for seafarers (other than persons to be employed or engaged in fishing within the meaning of the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191) and masters) on any ship nor shall any person charge, directly or indirectly, any fees for finding employment for such seafarers on any ship.
 
-(2) Every person commits an offence and is liable to a fine not exceeding $200 who acts in contravention of subsection (1).
+(2) Every person commits an offence and is liable on conviction to a fine not exceeding $200 who acts in contravention of subsection (1).
 
 1952 No 49 s 48
 
 <details><summary>Amendment history</summary>
 
 - Section 27(1): amended, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
+- Section 27(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -860,7 +867,7 @@ shall, where required to do so under maritime rules, notify the accident, incide
 
 (5) The master of a New Zealand ship that is required to carry a logbook shall enter in the logbook a record of every distress signal received and any reason for failing to go to the assistance of persons in distress in accordance with subsection (3)(a).
 
-(6) Every person commits an offence who fails to comply with this section and is liable to—
+(6) Every person commits an offence who fails to comply with this section and is liable on conviction to—
 
 - (a) imprisonment to a term not exceeding 12 months; or
 - (b) a fine not exceeding $100,000; or
@@ -868,15 +875,27 @@ shall, where required to do so under maritime rules, notify the accident, incide
 
 1952 No 49 ss 289(1)(a), (c), 297; 1987 No 184 s 14
 
+<details><summary>Amendment history</summary>
+
+- Section 32(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM335682"></a>
 
 #### 33 Reporting of dangers to navigation
 
 (1) The master of a New Zealand ship and the master of a foreign ship in New Zealand waters shall report to ships in the vicinity, and the nearest radio communication station with which it is possible for the ship to communicate, any danger to navigation, including the failure or displacement of any navigational aid.
 
-(2) Every person commits an offence and is liable to a fine not exceeding $10,000 who fails, without reasonable excuse, to comply with this section.
+(2) Every person commits an offence and is liable on conviction to a fine not exceeding $10,000 who fails, without reasonable excuse, to comply with this section.
 
 1952 No 49 s 294; 1987 No 184 s 14
+
+<details><summary>Amendment history</summary>
+
+- Section 33(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM335683"></a>
 
@@ -1020,12 +1039,18 @@ shall, where required to do so under maritime rules, notify the accident, incide
 
 (1) Every person commits an offence who, without reasonable excuse, acts in contravention of or fails to comply with any emergency maritime rule made under [section 37](#DLM335696).
 
-(2) Every person who commits an offence against subsection (1) is liable,—
+(2) Every person who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000:
 - (b) in the case of a body corporate, to a fine not exceeding $30,000.
 
 1990 No 98 [s 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 38(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Requirements in relation to maritime rules
 
@@ -1471,10 +1496,16 @@ For the purposes of granting or renewing maritime documents in respect of person
 
 (3) Every person commits an offence who, without reasonable excuse, contravenes this section.
 
-(4) Every person who commits an offence against subsection (3) is liable,—
+(4) Every person who commits an offence against subsection (3) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000:
 - (b) in the case of a body corporate, to a fine not exceeding $50,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 53(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Inspection, detention, and rectification
 
@@ -1533,12 +1564,18 @@ to undergo or carry out such inspections and such audits as the Director conside
 
 (9) Every person commits an offence who, without reasonable excuse, acts in contravention of or fails to comply with any prohibition or condition notified under this section.
 
-(10) Every person who commits an offence against subsection (9) is liable,—
+(10) Every person who commits an offence against subsection (9) is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or a fine not exceeding $10,000:
 - (b) in the case of a body corporate, to a fine not exceeding $100,000.
 
 1990 No 98 [s 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 55(10): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM335735"></a>
 
@@ -1613,11 +1650,12 @@ the Director and the other persons investigating the accident, incident, or mish
 - (c) a record, book, graph, or drawing; and
 - (d) a photograph, film, negative, tape, disk, or other device in which 1 or more visual images are embodied or stored so as to be capable (with or without the aid of equipment) of being reproduced.
 
-(5) A person who fails without reasonable cause to comply with a requirement made under subsection (1) commits an offence and is liable to a fine not exceeding $1,000.
+(5) A person who fails without reasonable cause to comply with a requirement made under subsection (1) commits an offence and is liable on conviction to a fine not exceeding $1,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 58: substituted, on 9 June 1999, by [section 7](../1999/68-maritime-transport-amendment-act-1999.md#DLM30553) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 58(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1745,13 +1783,19 @@ Without limiting the powers conferred by [section 58](#DLM335738), for the purpo
 
 (1) Every holder of a maritime document commits an offence who, in respect of any activity or service to which the document relates, does or omits to do any act, or causes or permits any act or omission, if the act or omission causes unnecessary danger or risk to any other person or to any property, irrespective of whether or not in fact any injury or damage occurs.
 
-(2) Every person who commits an offence against subsection (1) is liable,—
+(2) Every person who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or a fine not exceeding $10,000:
 - (b) in the case of a body corporate, to a fine not exceeding $100,000:
 - (c) in any case, to an additional penalty under [section 409](#DLM338367).
 
 1990 No 98 [s 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 64(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM335758"></a>
 
@@ -1771,7 +1815,7 @@ any ship or maritime product in a manner which causes unnecessary danger or risk
 
 in a manner which causes unnecessary danger or risk to any other person or to any property, irrespective of whether or not in fact any injury or damage occurs.
 
-(3) Every person who commits an offence against subsection (1) or subsection (2) is liable,—
+(3) Every person who commits an offence against subsection (1) or subsection (2) is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or a fine not exceeding $10,000:
 - (b) in the case of a body corporate, to a fine not exceeding $100,000:
@@ -1779,11 +1823,17 @@ in a manner which causes unnecessary danger or risk to any other person or to an
 
 1990 No 98 [s 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 65(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM335759"></a>
 
 #### 65A Proceeding without pilot contrary to maritime rules or direction given under section 60A
 
-(1) If a ship proceeds without a pilot in contravention of [section 60A](#DLM335744), the owner and master of the ship each commits an offence and is liable,—
+(1) If a ship proceeds without a pilot in contravention of [section 60A](#DLM335744), the owner and master of the ship each commits an offence and is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or a fine not exceeding $10,000:
 - (b) in the case of a body corporate, to a fine not exceeding $100,000:
@@ -1794,6 +1844,7 @@ in a manner which causes unnecessary danger or risk to any other person or to an
 <details><summary>Amendment history</summary>
 
 - Section 65A: inserted, on 9 June 1999, by [section 9](../1999/68-maritime-transport-amendment-act-1999.md#DLM30556) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 65A(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1811,7 +1862,7 @@ in a manner which causes unnecessary danger or risk to any other person or to an
 
 (1) Every person commits an offence who by any means provides to another person information relating to the safety of a ship, maritime product, or any other facility or product used in or connected with maritime activities, or any person associated therewith, knowing the information to be false or in a manner reckless as to whether it is false.
 
-(2) Every person who commits an offence against subsection (1) is liable,—
+(2) Every person who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or a fine not exceeding $10,000:
 - (b) in the case of a body corporate, to a fine not exceeding $100,000.
@@ -1819,6 +1870,12 @@ in a manner which causes unnecessary danger or risk to any other person or to an
 (3) Where the commission of an offence against subsection (1) causes financial loss to any person and the court imposes a fine under subsection (2) in respect of that offence, the court may order that such part of the fine as it thinks fit, but in any event not more than one-half of the fine, be awarded to that person.
 
 1990 No 98 [s 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 67(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Offences in relation to maritime document
 
@@ -1840,7 +1897,7 @@ any ship or maritime product, without holding the appropriate current maritime d
 
 any ship or maritime product knowing that a current maritime document is required to be held in respect of that ship or product before that act may lawfully be done and knowing that the appropriate document is not held.
 
-(3) Every person who commits an offence against subsection (1) or subsection (2) is liable,—
+(3) Every person who commits an offence against subsection (1) or subsection (2) is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or a fine not exceeding $10,000:
 - (b) in the case of a body corporate, to a fine not exceeding $100,000:
@@ -1855,6 +1912,7 @@ any ship or maritime product knowing that a current maritime document is require
 
 <details><summary>Amendment history</summary>
 
+- Section 68(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 68(4): added, on 9 June 1999, by [section 10](../1999/68-maritime-transport-amendment-act-1999.md#DLM30558) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 
 </details>
@@ -1865,7 +1923,7 @@ any ship or maritime product knowing that a current maritime document is require
 
 (1) Every person commits an offence who applies for or obtains a maritime document while disqualified by an order of a court from obtaining such a document and any such document so obtained shall be of no effect.
 
-(2) Every person who commits an offence against subsection (1) is liable,—
+(2) Every person who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 6 months or a fine not exceeding $2,000:
 - (b) in the case of a body corporate, to a fine not exceeding $20,000;—
@@ -1873,6 +1931,12 @@ any ship or maritime product knowing that a current maritime document is require
 and the court may order the person to be disqualified from holding or obtaining a maritime document for such period not exceeding 12 months as the court thinks fit.
 
 1990 No 98 [s 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 69(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Other offences
 
@@ -1882,7 +1946,7 @@ and the court may order the person to be disqualified from holding or obtaining 
 
 (1) Every person commits an offence who, without reasonable excuse, fails to comply with any requirement of the Director under subsection (1) or subsection (3) of [section 54](#DLM335733).
 
-(2) Every person who commits an offence against subsection (1) is liable,—
+(2) Every person who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $10,000 and, if the offence is a continuing one, to a further fine not exceeding $2,000 for every day or part of a day during which the offence is continued:
 - (b) in the case of a body corporate, to a fine not exceeding $100,000 and, if the offence is a continuing one, to a further fine not exceeding $20,000 for every day or part of a day during which the offence is continued:
@@ -1890,18 +1954,31 @@ and the court may order the person to be disqualified from holding or obtaining 
 
 1990 No 98 [s 44A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md); 1992 No 75 [s 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 70(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM335769"></a>
 
 #### 71 Failure to comply with Part 3
 
 (1) Every person commits an offence who, without reasonable excuse, contravenes or fails to comply with any provision of any of [sections 20](#DLM335659), [21](#DLM335660), [22](#DLM335663), [23](#DLM335668), [25](#DLM335670), [30](#DLM335679), and [31](#DLM335680).
 
-(2) Every person who commits an offence against subsection (1) is liable,—
+(2) Every person who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000:
 - (b) in the case of a body corporate, to a fine not exceeding $30,000.
 
-(3) Every person commits an offence and is liable to a fine not exceeding $1,000 who, without reasonable excuse, contravenes or fails to comply with any provision of [section 26](#DLM335672).
+(3) Every person commits an offence and is liable on conviction to a fine not exceeding $1,000 who, without reasonable excuse, contravenes or fails to comply with any provision of [section 26](#DLM335672).
+
+<details><summary>Amendment history</summary>
+
+- Section 71(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 71(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Penalties
 
@@ -1999,11 +2076,11 @@ Where a court makes an order under [section 73](#DLM335774) or [section 77](#DLM
 
 #### 79 Appeals
 
-(1) For the purposes of [Part 4](../1957/87-summary-proceedings-act-1957.md#DLM312656) of the Summary Proceedings Act 1957, an order of a District Court by which any person is disqualified from holding or obtaining a maritime document shall be deemed to be a sentence or part of a sentence, as the case may be. If a notice of appeal against any such order is filed, the court may, if it thinks fit, defer the operation of the order pending the appeal, but otherwise the order shall have immediate effect.
+(1) For the purposes of [Part 6](../2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Criminal Procedure Act 2011, an order of a District Court by which any person is disqualified from holding or obtaining a maritime document shall be deemed to be a sentence or part of a sentence, as the case may be. If a notice of appeal against any such order is filed, the court may, if it thinks fit, defer the operation of the order pending the appeal, but otherwise the order shall have immediate effect.
 
-(2) Any person whose application under [section 77](#DLM335778) to the District Court is refused may appeal against the refusal to the High Court, and in any such case the provisions of [Part 4](../1957/87-summary-proceedings-act-1957.md#DLM312656) of the Summary Proceedings Act 1957 shall, with the necessary modifications, apply.
+(2) Any person whose application under [section 77](#DLM335778) to the District Court is refused may appeal against the refusal to the High Court in accordance with [Part 6](../2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Criminal Procedure Act 2011 and that Part applies with the necessary modifications as if the refusal were a sentence.
 
-(3) Any person whose application under [section 77](#DLM335778) to the High Court is refused may, with the leave of the Court of Appeal, appeal to the Court of Appeal against the refusal, and in any such case the provisions of subsections (3) to (5) of [section 379A](../1961/43-crimes-act-1961.md#DLM331903) of the Crimes Act 1961 shall, with the necessary modifications, apply as if it were an appeal under that section.
+(3) Any person whose application under [section 77](#DLM335778) to the High Court is refused may appeal to the Court of Appeal against the refusal in accordance with [Part 6](../2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Criminal Procedure Act 2011 and that Part applies with the necessary modifications as if the refusal were a sentence.
 
 (4) Where application is made to the Court of Appeal for leave to appeal to that court against a sentence of the High Court that is or includes an order of disqualification, the High Court may, if it thinks fit, defer the operation of the order pending the application for leave to appeal and, if leave is granted, pending the appeal.
 
@@ -2012,6 +2089,14 @@ Where a court makes an order under [section 73](#DLM335774) or [section 77](#DLM
 (6) In determining the expiration of the period for which a person is disqualified from holding or obtaining a maritime document, any time during which the operation of the relevant order is deferred under this section shall be disregarded.
 
 1990 No 98 [s 64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 79(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 79(2): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 79(3): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Further provisions relating to offences
 
@@ -2908,18 +2993,20 @@ In this Part, unless the context otherwise requires,—
 
 #### 127 Penalties
 
-(1) Every person who commits an offence against [section 100](#DLM336258) or [section 100A](#DLM336267) or [section 101](#DLM336269) is liable,—
+(1) Every person who commits an offence against [section 100](#DLM336258) or [section 100A](#DLM336267) or [section 101](#DLM336269) is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $2,000:
 - (b) in the case of a body corporate, to a fine not exceeding $10,000.
 
-(2) Every person who commits an offence against [section 105](#DLM336279) is liable to a fine not exceeding $5,000 and, if the offence is a continuing one, to a further fine not exceeding $250 for every day or part of a day during which the offence is continued.
+(2) Every person who commits an offence against [section 105](#DLM336279) is liable on conviction to a fine not exceeding $5,000 and, if the offence is a continuing one, to a further fine not exceeding $250 for every day or part of a day during which the offence is continued.
 
 1952 No 49 s 480(2)
 
 <details><summary>Amendment history</summary>
 
+- Section 127(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 127(1): amended, on 9 June 1999, by [section 19(1)](../1999/68-maritime-transport-amendment-act-1999.md#DLM30570) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 127(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 127(2): amended, on 9 June 1999, by [section 19(2)](../1999/68-maritime-transport-amendment-act-1999.md#DLM30570) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 
 </details>
@@ -3694,21 +3781,31 @@ In this Part, unless the context otherwise requires,—
 
 #### 185 Penalties
 
-(1) Every person who commits an offence against any of [sections 131](#DLM336441), [132](#DLM336443), and [171](#DLM336730) shall be liable to a fine not exceeding $5,000 and, if the offence is a continuing one, to a further fine not exceeding $250 for every day or part of a day during which the offence is continued.
+(1) Every person who commits an offence against any of [sections 131](#DLM336441), [132](#DLM336443), and [171](#DLM336730) shall be liable on conviction to a fine not exceeding $5,000 and, if the offence is a continuing one, to a further fine not exceeding $250 for every day or part of a day during which the offence is continued.
 
-(2) Every person who commits an offence against any of [sections 133](#DLM336446), [136](#DLM336453), [144](#DLM336470), [146](#DLM336475), [155](#DLM336494), [161](#DLM336707), and [173](#DLM336734) is liable,—
+(2) Every person who commits an offence against any of [sections 133](#DLM336446), [136](#DLM336453), [144](#DLM336470), [146](#DLM336475), [155](#DLM336494), [161](#DLM336707), and [173](#DLM336734) is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or a fine not exceeding $10,000:
 - (b) in the case of a body corporate, to a fine not exceeding $100,000.
 
-(3) Every person who commits an offence against any of [sections 147](#DLM336477), [170(3)](#DLM336727), [174(5)](#DLM336737), [175(3)](#DLM336739), [176(3)](#DLM336741), [178](#DLM336745), [180](#DLM336749), [181](#DLM336751), [183](#DLM336755), and [184](#DLM336757) is liable,—
+(3) Every person who commits an offence against any of [sections 147](#DLM336477), [170(3)](#DLM336727), [174(5)](#DLM336737), [175(3)](#DLM336739), [176(3)](#DLM336741), [178](#DLM336745), [180](#DLM336749), [181](#DLM336751), [183](#DLM336755), and [184](#DLM336757) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000:
 - (b) in the case of a body corporate, to a fine not exceeding $30,000.
 
-(4) Every person who commits an offence against [section 151](#DLM336485) or [section 164(3)](#DLM336713) is liable to a fine not exceeding $2,000 and, if the offence is a continuing one, to a further fine not exceeding $100 for every day or part of a day during which the offence is continued.
+(4) Every person who commits an offence against [section 151](#DLM336485) or [section 164(3)](#DLM336713) is liable on conviction to a fine not exceeding $2,000 and, if the offence is a continuing one, to a further fine not exceeding $100 for every day or part of a day during which the offence is continued.
 
-(5) Every person who commits an offence against [section 172(2)](#DLM336732) is liable to a fine not exceeding $10,000.
+(5) Every person who commits an offence against [section 172(2)](#DLM336732) is liable on conviction to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 185(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 185(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 185(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 185(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 185(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM336761"></a>
 
@@ -3936,7 +4033,7 @@ the Director or the chief executive of the New Zealand Customs Service may detai
 - (a) carries coastal cargo in contravention of this section; or
 - (b) contravenes or fails to comply with any condition imposed under subsection (2).
 
-(4) Every person who commits an offence against subsection (3) is liable,—
+(4) Every person who commits an offence against subsection (3) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $10,000:
 - (b) in the case of a body corporate, to a fine not exceeding $100,000.
@@ -3959,6 +4056,7 @@ the Director or the chief executive of the New Zealand Customs Service may detai
 - Section 198(1): substituted, on 15 December 2005, by [section 9(1)](../2005/108-maritime-transport-amendment-act-no-2-2005.md#DLM362234) of the Maritime Transport Amendment Act (No 2) 2005 (2005 No 108).
 - Section 198(2): amended, on 15 December 2005, by [section 9(2)](../2005/108-maritime-transport-amendment-act-no-2-2005.md#DLM362234) of the Maritime Transport Amendment Act (No 2) 2005 (2005 No 108).
 - Section 198(2): amended, on 5 May 2003, by [section 35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 198(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -4791,11 +4889,12 @@ Where any notice is given under any of [sections 227](#DLM337286), [228](#DLM337
 - (c) a record, book, graph, or drawing; and
 - (d) a photograph, film, negative, tape, disk, or other device in which 1 or more visual images are embodied or stored so as to be capable (with or without the aid of equipment) of being reproduced.
 
-(6) A person who fails without reasonable cause to comply with a requirement made under subsection (2) commits an offence and is liable to a fine not exceeding $1,000.
+(6) A person who fails without reasonable cause to comply with a requirement made under subsection (2) commits an offence and is liable on conviction to a fine not exceeding $1,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 235: substituted, on 9 June 1999, by [section 25](../1999/68-maritime-transport-amendment-act-1999.md#DLM30578) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 235(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -4900,7 +4999,7 @@ It shall be a defence to proceedings for an offence against [section 237](#DLM33
 
 #### 244 Penalties in respect of sections 237, 238, 239, and 242
 
-(1) Subject to subsection (2), every person who commits an offence against [section 237](#DLM337302) is liable—
+(1) Subject to subsection (2), every person who commits an offence against [section 237](#DLM337302) is liable on conviction—
 
 - (a) to imprisonment for a term not exceeding 2 years or a fine not exceeding $200,000 and, if the offence is a continuing one, to a further fine not exceeding $10,000 for every day or part of a day during which the offence is continued; and
 - (b) to pay such amount as the court may assess in respect of the costs incurred in respect of or associated with removing, containing, rendering harmless, or dispersing any harmful substance discharged as a result of the offence; and
@@ -4916,7 +5015,7 @@ It shall be a defence to proceedings for an offence against [section 237](#DLM33
   - (i) that the person intended to commit the offence, or the offence occurred as a consequence of any reckless act or omission by the person with the knowledge that that act or omission would or would be likely to cause serious damage to the marine environment; and
   - (ii) that the commission of the offence has caused or is likely to cause serious damage to the marine environment.
 
-(3) Every person who commits an offence against [section 238](#DLM337303) or [section 239](#DLM337304) or [section 242](#DLM337307) is liable,—
+(3) Every person who commits an offence against [section 238](#DLM337303) or [section 239](#DLM337304) or [section 242](#DLM337307) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $10,000 and, if the offence is a continuing one, to a further fine not exceeding $2,000 for every day or part of a day during which the offence is continued:
 - (b) in the case of a body corporate, to a fine not exceeding $100,000 and, if the offence is a continuing one, to a further fine not exceeding $20,000 for every day or part of a day during which the offence is continued:
@@ -4926,7 +5025,9 @@ United Nations Convention on the Law of the Sea art 230
 
 <details><summary>Amendment history</summary>
 
+- Section 244(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 244(2): substituted, on 1 August 1996, by section 2 of the Maritime Transport Amendment Act 1996 (1996 No 79).
+- Section 244(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 244 compare note: added, on 1 August 1996, by section 2 of the Maritime Transport Amendment Act 1996 (1996 No 79).
 
 </details>
@@ -4935,10 +5036,16 @@ United Nations Convention on the Law of the Sea art 230
 
 #### 245 Penalties in respect of sections 240 and 241
 
-Every person who commits an offence against [section 240](#DLM337305) or [section 241](#DLM337306) is liable,—
+Every person who commits an offence against [section 240](#DLM337305) or [section 241](#DLM337306) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000 and, if the offence is a continuing one, to a further fine not exceeding $1,000 for every day or part of a day during which the offence is continued:
 - (b) in the case of a body corporate, to a fine not exceeding $50,000 and, if the offence is a continuing one, to a further fine not exceeding $10,000 for every day or part of a day during which the offence is continued.
+
+<details><summary>Amendment history</summary>
+
+- Section 245: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM337314"></a>
 
@@ -5080,7 +5187,7 @@ Every person shall comply with the instructions given by the Director under [sec
 
 (3) It shall be an additional defence to an offence against subsection (1)(a) to prove that the person charged complied as promptly as possible with the instructions.
 
-(4) Every person who commits an offence against this section is liable to imprisonment for a term not exceeding 2 years or to a fine not exceeding $200,000 and, if the offence is a continuing one, to a fine not exceeding $10,000 for every day or part of a day on which the offence is continued.
+(4) Every person who commits an offence against this section is liable on conviction to imprisonment for a term not exceeding 2 years or to a fine not exceeding $200,000 and, if the offence is a continuing one, to a fine not exceeding $10,000 for every day or part of a day on which the offence is continued.
 
 (5) The court shall not sentence to imprisonment any person who commits an offence against this section unless the court is satisfied that—
 
@@ -5088,6 +5195,12 @@ Every person shall comply with the instructions given by the Director under [sec
   - (i) the person intended to commit the offence; or
   - (ii) the offence occurred as a consequence of any reckless act or omission by the person with the knowledge that the act or omission would be likely to cause serious damage to the marine environment; and
 - (b) the commission of the offence has caused or is likely to cause serious damage to the marine environment.
+
+<details><summary>Amendment history</summary>
+
+- Section 253(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM337341"></a>
 
@@ -5384,12 +5497,18 @@ In any prosecution for an offence against [section 264](#DLM337389), it is a def
 
 #### 266 Penalties
 
-Subject to [section 267](#DLM337394), every person who commits an offence against [section 263](#DLM337388) or [section 264](#DLM337389) is liable—
+Subject to [section 267](#DLM337394), every person who commits an offence against [section 263](#DLM337388) or [section 264](#DLM337389) is liable on conviction—
 
 - (a) to a fine not exceeding $200,000; and
 - (b) if the offence is a continuing one, to a further fine not exceeding $10,000 for every day or part of a day during which the offence is continued; and
 - (c) for such amount as the court may assess in respect of the costs of all or any of the following, namely, removing or dispersing, or disposing of, any waste or other matter to which the offence relates; and
 - (d) to an additional penalty under [section 409](#DLM338367).
+
+<details><summary>Amendment history</summary>
+
+- Section 266: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM337394"></a>
 
@@ -5697,19 +5816,31 @@ a ship or marine protection product if the provisions and conditions of the appr
 
 #### 279 Penalties for individuals
 
-Every individual who commits an offence against [section 277](#DLM337610) or [section 278](#DLM337612) is liable—
+Every individual who commits an offence against [section 277](#DLM337610) or [section 278](#DLM337612) is liable on conviction—
 
 - (a) to imprisonment for a term not exceeding 12 months or to a fine not exceeding $10,000; and
 - (b) to an additional penalty under [section 409](#DLM338367).
+
+<details><summary>Amendment history</summary>
+
+- Section 279: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM337616"></a>
 
 #### 280 Penalties for bodies corporate
 
-Every body corporate that commits an offence against [section 277](#DLM337610) or [section 278](#DLM337612) is liable—
+Every body corporate that commits an offence against [section 277](#DLM337610) or [section 278](#DLM337612) is liable on conviction—
 
 - (a) to a fine not exceeding $100,000; and
 - (b) to an additional penalty under [section 409](#DLM338367).
+
+<details><summary>Amendment history</summary>
+
+- Section 280: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM337617"></a>
 
@@ -6191,10 +6322,16 @@ Every person commits an offence who, without reasonable excuse, fails to comply 
 
 #### 317 Penalties
 
-Every person who commits an offence against [section 314](#DLM337801) or [section 315](#DLM337802) or [section 316](#DLM337803) is liable,—
+Every person who commits an offence against [section 314](#DLM337801) or [section 315](#DLM337802) or [section 316](#DLM337803) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $10,000:
 - (b) in any other case, to a fine not exceeding $100,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 317: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Miscellaneous provisions relating to responses to marine oil spills
 
@@ -6566,12 +6703,18 @@ The Authority shall consult the Oil Pollution Advisory Committee before advising
 
 (1) Every person commits an offence who contravenes or fails to comply with any obligation or requirement imposed on him or her by this Part or by any order made under [section 333](#DLM337853).
 
-(2) Every person who commits an offence under this section is liable,—
+(2) Every person who commits an offence under this section is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $10,000:
 - (b) in any other case, to a fine not exceeding $50,000.
 
 1974 No 14 s 29I; 1977 No 130 s 3
+
+<details><summary>Amendment history</summary>
+
+- Section 340(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM337862"></a>
 
@@ -7074,13 +7217,21 @@ is alleged to have incurred liability under any of [sections 344](#DLM338108), [
 
 #### 367 Offences
 
-(1) The owner and the master of a regulated oil tanker or of a regulated ship each commits an offence and is liable to imprisonment for a term not exceeding 2 years or to a fine not exceeding $200,000, if, without reasonable excuse, the regulated oil tanker or regulated ship, as the case may be, enters or leaves, or attempts to enter or leave, a port in New Zealand or in New Zealand marine waters in breach of [section 363](#DLM338160).
+(1) The owner and the master of a regulated oil tanker or of a regulated ship each commits an offence and is liable on conviction to imprisonment for a term not exceeding 2 years or to a fine not exceeding $200,000, if, without reasonable excuse, the regulated oil tanker or regulated ship, as the case may be, enters or leaves, or attempts to enter or leave, a port in New Zealand or in New Zealand marine waters in breach of [section 363](#DLM338160).
 
-(2) The master of a regulated oil tanker or a regulated ship, in New Zealand marine waters, commits an offence and is liable to a fine not exceeding $10,000, if, without reasonable excuse, the regulated oil tanker or the regulated ship fails to carry, or the master fails to produce, the certificate of insurance required by [section 363](#DLM338160) to be carried.
+(2) The master of a regulated oil tanker or a regulated ship, in New Zealand marine waters, commits an offence and is liable on conviction to a fine not exceeding $10,000, if, without reasonable excuse, the regulated oil tanker or the regulated ship fails to carry, or the master fails to produce, the certificate of insurance required by [section 363](#DLM338160) to be carried.
 
-(3) The owner and person in charge of a regulated offshore installation each commits an offence and is liable to imprisonment for a term not exceeding 2 years or to a fine of $200,000, if, without reasonable excuse, a current certificate of insurance issued under the marine protection rules is not for the time being in force in respect of the regulated offshore installation.
+(3) The owner and person in charge of a regulated offshore installation each commits an offence and is liable on conviction to imprisonment for a term not exceeding 2 years or to a fine of $200,000, if, without reasonable excuse, a current certificate of insurance issued under the marine protection rules is not for the time being in force in respect of the regulated offshore installation.
 
 1974 No 14 s 37(8), (9)
+
+<details><summary>Amendment history</summary>
+
+- Section 367(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 367(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 367(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Miscellaneous
 
@@ -7745,25 +7896,38 @@ Every person commits an offence who, without reasonable excuse, acts in contrave
 
 #### 402 Penalties in respect of section 399
 
-Every person who commits an offence against [section 399](#DLM338353) is liable,—
+Every person who commits an offence against [section 399](#DLM338353) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $10,000 and, if the offence is a continuing one, to a further fine not exceeding $2,000 for every day or part of a day during which the offence is continued:
 - (b) in the case of a body corporate, to a fine not exceeding $100,000 and, if the offence is a continuing one, to a further fine not exceeding $20,000 for every day or part of a day during which the offence is continued.
+
+<details><summary>Amendment history</summary>
+
+- Section 402: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM338358"></a>
 
 #### 403 Penalties in respect of sections 400 and 401
 
-(1) Every person who commits an offence against [section 400](#DLM338354) is liable,—
+(1) Every person who commits an offence against [section 400](#DLM338354) is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or to a fine not exceeding $10,000:
 - (b) in the case of a body corporate, to a fine not exceeding $100,000:
 - (c) in any case, to an additional penalty under [section 409](#DLM338367).
 
-(2) Every person who commits an offence against section 401 is liable,—
+(2) Every person who commits an offence against section 401 is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000:
 - (b) in the case of a body corporate, to a fine not exceeding $30,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 403(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 403(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM338359"></a>
 
@@ -7809,20 +7973,28 @@ Every person commits an offence who,—
 
 #### 407 Penalties
 
-(1) Every person who commits an offence against [section 404](#DLM338361) is liable,—
+(1) Every person who commits an offence against [section 404](#DLM338361) is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $2,000:
 - (b) in the case of a body corporate, to a fine not exceeding $10,000.
 
-(2) Every person who commits an offence against [section 405](#DLM338362) is liable,—
+(2) Every person who commits an offence against [section 405](#DLM338362) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000:
 - (b) in the case of a body corporate, to a fine not exceeding $30,000.
 
-(3) Every person who commits an offence against [section 406](#DLM338363) is liable,—
+(3) Every person who commits an offence against [section 406](#DLM338363) is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or to a fine not exceeding $5,000:
 - (b) in the case of a body corporate, to a fine not exceeding $30,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 407(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 407(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 407(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### General provisions in respect of offences
 
@@ -7830,9 +8002,13 @@ Every person commits an offence who,—
 
 #### 408 Offences to be punishable on summary conviction
 
-Subject to [section 422(2)](#DLM338383), every offence against this Act shall be punishable on summary conviction.
+<details><summary>Amendment history</summary>
 
-1990 No 98 [s 65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+- Section 408: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM338367"></a>
 
@@ -7871,19 +8047,31 @@ Subject to [section 422(2)](#DLM338383), every offence against this Act shall be
 
 #### 411 Limitation of proceedings
 
-(1) Subject to subsection (2) and to any special provisions of this Act, no person shall be charged with an offence against this Act unless an information charging that person with that offence is laid within 6 months after the matter arose.
+(1) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this Act ends on the date that is 6 months after the date on which the offence was committed.
 
-(2) Notwithstanding anything in [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, the period of 6 months shall not run while the person charged is beyond the limits and territorial sea of New Zealand.
+(2) The period of 6 months does not run while the person charged is beyond the limits and territorial sea of New Zealand.
 
-1952 No 49 s 481
+(3) Subsection (1) is subject to subsection (2) and to any special provisions of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 411: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM338370"></a>
 
 #### 412 Proof of exemption, etc
 
-Any exception, exemption, proviso, excuse, or qualification in relation to any offence against this Act or any rules or regulations under this Act, whether it does or does not accompany in the same section the description of the offence, may be proved by the defendant, but need not be specified or negatived in any information and, if so specified or negatived, no proof in relation to the matter so specified or negatived shall be required on the part of the informant.
+Any exception, exemption, proviso, excuse, or qualification in relation to any offence against this Act or any rules or regulations under this Act, whether it does or does not accompany in the same section the description of the offence, may be proved by the defendant, but need not be specified or negatived in any charge and, if so specified or negatived, no proof in relation to the matter so specified or negatived shall be required on the part of the prosecutor.
 
 1952 No 49 s 482
+
+<details><summary>Amendment history</summary>
+
+- Section 412: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM338371"></a>
 
@@ -7897,11 +8085,18 @@ For the purpose of giving jurisdiction under this Act, every offence shall be de
 
 #### 414 Presumption as to master of ship
 
-(1) Where, in any proceedings for an offence against this Act or any regulations made under this Act, the informant alleges in any information that any person was, or was not, the master of any ship at any specified time, the allegation shall be presumed to be true in the absence of proof to the contrary.
+(1) Where, in any proceedings for an offence against this Act or any regulations made under this Act, the prosecutor alleges in any charge that any person was, or was not, the master of any ship at any specified time, the allegation shall be presumed to be true in the absence of proof to the contrary.
 
-(2) The presumption in subsection (1) shall apply whether or not separate or further evidence is adduced by or on behalf of the informant in support of the relevant allegation or presumption.
+(2) The presumption in subsection (1) shall apply whether or not separate or further evidence is adduced by or on behalf of the prosecutor in support of the relevant allegation or presumption.
 
 1983 No 14 [ss 106B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), [106C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md); 1990 No 29 [s 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 414(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 414(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM338373"></a>
 
@@ -7949,25 +8144,28 @@ shall, in the absence of proof to the contrary, be sufficient evidence of the ru
 
 #### 418 Mode of service of summons on master or owner
 
-(1) Where the master or owner of a ship is a defendant in any prosecution for an offence against any provision of this Act, then, notwithstanding any enactment, service on the defendant of any summons or other document shall be deemed to be effected for the purposes of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742)—
+(1) Where the master or owner of a ship is a defendant in any prosecution for an offence against any provision of this Act, then, notwithstanding any enactment, service on the defendant of any summons or other document shall be deemed to be effected for the purposes of the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902)—
 
 - (a) by being delivered personally to the agent of the ship on behalf of the defendant or being brought to the notice of that agent if that agent refuses to accept it on behalf of the defendant; or
 - (b) by being sent to the agent of the ship, by registered letter addressed to that agent on behalf of the defendant at that agent’s last known or usual place of residence or that agent’s place of business.
 
-(2) A District Court Judge or Justice or Community Magistrate or the Registrar may direct that the summons or other document shall be served on the defendant in accordance with [section 24](../1957/87-summary-proceedings-act-1957.md#DLM311378) of the Summary Proceedings Act 1957, where he or she is satisfied that it would not be impracticable to do so in the particular circumstances.
+(2) A District Court Judge or Justice or Community Magistrate or the Registrar may direct that the summons or other document shall be served on the defendant in accordance with rules made under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902), where he or she is satisfied that it would not be impracticable to do so in the particular circumstances.
 
 (3) Unless the contrary is shown, the time at which service shall be deemed to have been effected on the defendant shall be,—
 
 - (a) where service is effected in accordance with subsection (1)(a), the time when the summons or other document is personally delivered to the agent of the ship or brought to that agent’s attention, as the case may be; or
 - (b) where service is effected in accordance with subsection (1)(b), the time when the letter would have been delivered to the agent of the ship in the ordinary course of post; and in proving service it shall be sufficient to prove that the letter was properly addressed and posted.
 
-(4) In this section, **District Court Judge**, **Justice**, and **Registrar** have the same meanings as in the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
+(4) *\[Repealed\]*
 
 (5) Nothing in this section limits anything in [section 458](#DLM338884).
 
 <details><summary>Amendment history</summary>
 
+- Section 418(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 418(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 418(2): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 418(4): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -8021,7 +8219,7 @@ Notwithstanding any other enactment, where a person is convicted of an offence a
 
 (2) Where any person is alleged to have committed an infringement offence, that person may either—
 
-- (a) be proceeded against summarily for the alleged offence; or
+- (a) be proceeded against by filing a charging document under [section 14](../2011/81-criminal-procedure-act-2011.md#DLM3360057) of the Criminal Procedure Act 2011; or
 - (b) be served with an infringement notice as provided in [section 423](#DLM338386).
 
 1990 No 98 [s 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
@@ -8029,6 +8227,7 @@ Notwithstanding any other enactment, where a person is convicted of an offence a
 <details><summary>Amendment history</summary>
 
 - Section 422(1): amended, on 19 December 1998, by [section 5](../1998/116-maritime-transport-amendment-act-no-2-1998.md#DLM18080) of the Maritime Transport Amendment Act (No 2) 1998 (1998 No 116).
+- Section 422(2)(a): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -8046,7 +8245,7 @@ Notwithstanding any other enactment, where a person is convicted of an offence a
 - (b) by sending it by post addressed to him or her at his or her last known place of residence or business; or
 - (c) where the person is a holder of a maritime document or marine protection document, by serving it by post on that person at his or her last address for service provided under [section 35](#DLM335688) or [section 269](#DLM337600).
 
-(3) For the purposes of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), an infringement notice sent to a person by post under paragraph (b) or paragraph (c) of subsection (2) shall be deemed to have been served on the person when it would have been delivered in the ordinary course of post.
+(3) An infringement notice sent to a person by post under paragraph (b) or paragraph (c) of subsection (2) shall be deemed to have been served on the person when it would have been delivered in the ordinary course of post.
 
 (4) Every infringement notice shall be in the prescribed form and shall contain the following particulars:
 
@@ -8069,6 +8268,7 @@ Notwithstanding any other enactment, where a person is convicted of an offence a
 
 - Section 423(1A): inserted, on 19 December 1998, by [section 6](../1998/116-maritime-transport-amendment-act-no-2-1998.md#DLM18081) of the Maritime Transport Amendment Act (No 2) 1998 (1998 No 116).
 - Section 423(1A): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 423(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -8886,12 +9086,12 @@ and the person adjudged or ordered to pay the same is the owner or master of a s
 
 #### 460 Enforcing detention of ships
 
-(1) Where under this Act a ship is to be or may be detained, the Director, the chief executive of the New Zealand Customs Service, or any person to whom an order for detention made by any court or Judge under powers conferred by this Act is directed, may detain the ship; and if, after detention or after service on the master of any notice of or order for detention, the ship proceeds to sea before it is released by competent authority, the master and the owner, and also any person who sends the ship to sea if he or she is a party or privy to the offence, each commits an offence and shall be liable,—
+(1) Where under this Act a ship is to be or may be detained, the Director, the chief executive of the New Zealand Customs Service, or any person to whom an order for detention made by any court or Judge under powers conferred by this Act is directed, may detain the ship; and if, after detention or after service on the master of any notice of or order for detention, the ship proceeds to sea before it is released by competent authority, the master and the owner, and also any person who sends the ship to sea if he or she is a party or privy to the offence, each commits an offence and shall be liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or a fine not exceeding $10,000:
 - (b) in the case of a body corporate, to a fine not exceeding $100,000.
 
-(2) If a ship proceeds to sea while there is on board any person who is detaining the ship under this Act, the owner and the master of the ship each commits an offence against this Act and shall, in addition to the liability he or she incurs under subsection (1), be liable in respect of each offence,—
+(2) If a ship proceeds to sea while there is on board any person who is detaining the ship under this Act, the owner and the master of the ship each commits an offence against this Act and shall, in addition to the liability he or she incurs under subsection (1), be liable on conviction in respect of each offence,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or to a fine not exceeding $10,000:
 - (b) in the case of a body corporate, to a fine not exceeding $100,000.
@@ -8902,7 +9102,9 @@ and the person adjudged or ordered to pay the same is the owner or master of a s
 
 <details><summary>Amendment history</summary>
 
+- Section 460(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 460(1): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 460(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 460(3): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 
 </details>
@@ -11134,88 +11336,11 @@ see section 2
 - (a) the proposed rule may be made in accordance with the law in force immediately before that commencement; or
 - (b) if the Minister so directs, a new rule may be prepared, notified, and made in accordance with the law in force on the commencement of this Act.
 
-**Search and Surveillance Act 2012**
-
-2012-04-05
-
-see section 2
-
-<a id="DLM4847320"></a>
-
-#### 1 Title
-
-This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
-
-<a id="DLM4847321"></a>
-
-#### 2 Commencement
-
-(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
-
-(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
-
-(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
-
-(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
-
-<details><summary>Amendment history</summary>
-
-- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
-
-</details>
-
-<a id="DLM4847324"></a>
-
-## Part 1 General provisions
-
-<a id="DLM4847325"></a>
-
-#### 5 Purpose
-
-The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
-
-- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
-- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
-- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
-
-<a id="DLM4847326"></a>
-
-## Part 5 Amendments, repeals, and miscellaneous provisions
-
-<a id="DLM4847327"></a>
-
-### Subpart 4 Regulation-making powers, transitional provisions, and review provision
-
-### Transitional provisions
-
-<a id="DLM4847329"></a>
-
-#### 351 Transitional provision relating to provisions brought into force under section 2
-
-(1) Despite any amendment in Part 5 of this Act,—
-
-- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
-
-(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
-
-(3) In this section,—
-
-**authorising Act** means an Act amended by Part 5
-
-**continuing warrant** means a warrant or other authority issued under an authorising Act—
-
-- (a) before the relevant commencement; or
-- (b) on or after that date on an application made before that date
-
-**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
-
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Maritime Transport Act 1994. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Maritime Transport Act 1994. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -11257,6 +11382,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Search and Surveillance Act 2012 (2012 No 24): [sections 279](../2012/24-search-and-surveillance-act-2012.md#DLM2137031), [280](../2012/24-search-and-surveillance-act-2012.md#DLM2137032)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii), (vii), (d)](../2008/72-policing-act-2008.md#DLM1102349)
 
