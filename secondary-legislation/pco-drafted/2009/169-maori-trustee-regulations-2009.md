@@ -10,7 +10,9 @@ gazetted: "2009-06-18"
 
 # Māori Trustee Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/169-maori-trustee-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/169-maori-trustee-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/169-maori-trustee-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/169/en/2009-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/169-maori-trustee-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/169-maori-trustee-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/169-maori-trustee-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/169/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2013
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -19,6 +21,12 @@ Rt Hon Dame Sian Elias, Administrator of the Government
 At Wellington this 15th day of June 2009
 
 Present:<br>The Hon John Key presiding in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These regulations are administered by Te Puni Kōkiri.
 
 Pursuant to [section 52](../../../act/public/1953/95-maori-trustee-act-1953.md#DLM282962) of the Maori Trustee Act 1953, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, and on the recommendation of the Minister of Māori Affairs, makes the following regulations.
 
@@ -74,11 +82,13 @@ SR 1954/46[r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/second
 
 #### 5 Fees payable by Māori Trustee to High Court
 
-(1) A fee of $7 (inclusive of goods and services tax) is payable by the Māori Trustee to the Registrar of the High Court for the filing of an election under [section 12A](../../../act/public/1953/95-maori-trustee-act-1953.md#DLM282065) or [12B](../../../act/public/1953/95-maori-trustee-act-1953.md#DLM282072) of the Maori Trustee Act 1953.
+<details><summary>Amendment history</summary>
 
-(2) The sealing fee for a copy of an election certified as a correct copy under the seal of the High Court is $3 (inclusive of goods and services tax).
+- Regulation 5: revoked, on 1 July 2013, by [regulation 25](../2013/226-high-court-fees-regulations-2013.md#DLM5196175) of the High Court Fees Regulations 2013 (SR 2013/226).
 
-SR 1954/46 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1954/46-maori-trust-office-regulations-1954.md)
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM2134949"></a>
 
@@ -227,31 +237,53 @@ The [Maori Trust Office Regulations 1954](https://github.com/joshmcarthur/nz-leg
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM2134961"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 July 2009, revoke and replace the [Maori Trust Office Regulations 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1954/46-maori-trust-office-regulations-1954.md) (the **1954 Regulations**). However, [regulations 3 to 5A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1954/46-maori-trust-office-regulations-1954.md) of the 1954 Regulations have not been reviewed. They are carried forward, as described below. [Regulations 7 to 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1954/46-maori-trust-office-regulations-1954.md) of the 1954 Regulations have been superseded by new provisions, reflecting the new structure set up for the Māori Trustee by the [Māori Trustee Amendment Act 2009](../../../act/public/2009/12-maori-trustee-amendment-act-2009.md#DLM1583800).
-
-The new provisions support the requirement for the Māori Trustee to act independently in managing the funds held in the Common Fund for the benefit of the beneficial owners of the funds.
-
-The new provisions are concerned with certain aspects of the management of the Common Fund. They apply to the process of calculating and paying the distributable income into the accounts that comprise the Common Fund; they do not affect the process of making payments out of accounts in the Common Fund, paying funds into individual accounts, or other functions. The new provisions are—
-
-- *[regulation 7](#DLM2134950),* which provides for a reasonable management fee (plus goods and services tax, if any) to be charged by the Māori Trustee for activities relevant to the management of the funds held in the Common Fund and, to the extent that the Māori Trustee has charged a commission or fee in relation to such an activity, a management fee is not able to be charged in addition to any commission or other fee collected for the same activity:
-- *[regulation 8](#DLM2134952),* which requires distributable income for each account to be calculated monthly on the balance held in each account on the last day of the month:
-- *[regulation 9](#DLM2134953),*  which provides for the apportionment of distributable income by requiring income to be paid into each account held in the Common Fund in the same proportion as each account contributes to that Fund; it also requires payments to be made on 1 April in each year, although it does not prevent payments being made at other times as well if the Māori Trustee considers that circumstances make that appropriate, for example, if an account holder wishes permanently to withdraw all the funds in the account at another time, the Māori Trustee may calculate and pay the distributable income relating to that account without waiting until 1 April; this regulation also provides transitionally for the first 9 months of operation after the [Māori Trustee Amendment Act 2009](../../../act/public/2009/12-maori-trustee-amendment-act-2009.md#DLM1583800) and these regulations come into force on 1 July 2009:
-- *[regulation 10](#DLM2134955),* which sets out certain disclosure requirements, the time by which a report on the payment must be made to the holder of each account in the Common Fund, the discretion of the Māori Trustee as to the delivery of the report, and the obligations on the Māori Trustee in relation to account holders who cannot be contacted.
-
-The provisions of the [1954 Regulations](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1954/46-maori-trust-office-regulations-1954.md) that have not been reviewed are being carried forward without change as to their scope and content, but drafting changes have been made to update certain cross-references, simplify their presentation, and better reflect current drafting style. The regulations replicating the regulations retained from the 1954 Regulations are—
-
-- *[regulation 3](#DLM2134940)* (former [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1954/46-maori-trust-office-regulations-1954.md)), which defines “estate”:
-- *[regulation 4](#DLM2134946)* and the *[Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1954/46-maori-trust-office-regulations-1954.md)* (former [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1954/46-maori-trust-office-regulations-1954.md)), which specify the matters for which the Māori Trustee may charge commission and the rate that applies in each case:
-- *[regulations 5](#DLM2134948) and [6](#DLM2134949)* (former [regulations 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1954/46-maori-trust-office-regulations-1954.md) and [5A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1954/46-maori-trust-office-regulations-1954.md)), which set out the fees payable by or to the Māori Trustee in relation to specified matters.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 18 June 2009.
 
-These regulations are administered by Te Puni Kōkiri.
+**Notes**
+
+### 1 General
+
+This is a reprint of the Māori Trustee Regulations 2009. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+High Court Fees Regulations 2013 (SR 2013/226): [regulation 25](../2013/226-high-court-fees-regulations-2013.md#DLM5196175)
