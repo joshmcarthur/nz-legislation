@@ -9,9 +9,9 @@ assent: "1990-03-09"
 
 # Local Restoration Polls Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/4-local-restoration-polls-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/4-local-restoration-polls-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/4-local-restoration-polls-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/4/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/4-local-restoration-polls-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/4-local-restoration-polls-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/4-local-restoration-polls-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/4/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2010
+**Version as at:** 1 July 2013
 
 **Assent:** 9 March 1990
 
@@ -240,9 +240,15 @@ If the result of any local restoration poll is disputed on the ground that the p
 
 (1) No person shall publish or cause or permit to be published in any newspaper, periodical, poster, or handbill, or broadcast or cause or permit to be broadcast over any radio or television station, any advertisement used or appearing to be used to promote one of the proposals in the local restoration poll unless the advertisement contains a statement setting out the true name of the person for whom or at whose direction it is published and the address of his or her place of residence or business.
 
-(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $3,000 who wilfully contravenes subsection (1).
+(2) Every person commits an offence and is liable on conviction to a fine not exceeding $3,000 who wilfully contravenes subsection (1).
 
 (3) Nothing in this section shall restrict the publication of any news or comments relating to the local restoration poll in a newspaper or other periodical or in a radio or television broadcast made by a broadcaster within the meaning of [section 2](../1989/25-broadcasting-act-1989.md#DLM155371) of the Broadcasting Act 1989.
+
+<details><summary>Amendment history</summary>
+
+- Section 21(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM202499"></a>
 
@@ -318,7 +324,7 @@ At the conclusion of the trial of a petition for an inquiry the court shall dete
 
 #### 29 Offences
 
-Every person commits an offence and shall be liable on summary conviction to a fine not exceeding $2,000 who at a local restoration poll—
+Every person commits an offence and shall be liable on conviction to a fine not exceeding $2,000 who at a local restoration poll—
 
 - (a) in any way interferes with any elector, either in the polling booth or while on his or her way thereto, with the intention of influencing the elector or advising him or her as to his or her vote; or
 - (b) prints or distributes or delivers to any person on the day of the poll, or at any time during the 3 days immediately preceding the poll, anything being or purporting to be in imitation of any voting paper to be used at the poll, together with any direction or indication as to how any person should vote, or in any way containing any such direction or indication; or
@@ -328,6 +334,12 @@ Every person commits an offence and shall be liable on summary conviction to a f
 - (f) does or omits to do any act that if done or omitted to be done at an electoral poll would be an offence under the Electoral Act 1956.
 
 1908 No 104 ss 14(2), 35
+
+<details><summary>Amendment history</summary>
+
+- Section 29: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM203509"></a>
 
@@ -495,7 +507,7 @@ Wherefore your petitioners pray that it may be determined that the said proposal
 
 ### 1 General
 
-This is a reprint of the Local Restoration Polls Act 1990. The reprint incorporates all the amendments to the Act as at 1 October 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Restoration Polls Act 1990. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -535,5 +547,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Electoral (Administration) Amendment Act 2010 (2010 No 26): [section 32(2)(b)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790)
