@@ -9,9 +9,9 @@ assent: "1981-09-03"
 
 # Juries Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/23-juries-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/23-juries-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/23-juries-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/23/en/2013-04-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/23-juries-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/23-juries-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/23-juries-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/23/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 April 2013
+**Version as at:** 1 July 2013
 
 **Assent:** 3 September 1981
 
@@ -74,8 +74,6 @@ In this Act, unless the context otherwise requires,—
 
 **prison** has the same meaning as in [section 3(1)](../2004/50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004
 
-**probation officer** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985
-
 **protected particulars**, in relation to a person named on a jury list and on a panel, means the jury list information about the person that is not panel information about the person
 
 **public prosecution** means criminal proceedings against a defendant for an offence and commenced by or on behalf of—
@@ -97,11 +95,11 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 2 **chief executive**: inserted, on 30 July 2000, by [section 3(1)](../2000/2-juries-amendment-act-2000.md#DLM53417) of the Juries Amendment Act 2000 (2000 No 2).
-- Section 2 **chief executive**: amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
+- Section 2 **chief executive**: amended, on 1 October 2003, pursuant to [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 - Section 2 **Chief Registrar of Electors**: repealed, on 1 July 2012, by [section 57(2)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367689) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 2 **disability**: inserted, on 10 September 2008, by [section 5(3)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404032) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Section 2 **Electoral Commission**: inserted, on 1 July 2012, by [section 57(3)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367689) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
-- Section 2 **general electoral district** and **Maori electoral district**: repealed, on 30 July 2000, by [section 3(2)](../2000/2-juries-amendment-act-2000.md#DLM53417) of the Juries Amendment Act 2000 (2000 No 2).
+- Section 2 **General electoral district** and **Maori electoral district**: repealed, on 30 July 2000, by [section 3(2)](../2000/2-juries-amendment-act-2000.md#DLM53417) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 2 **intellectual disability**: inserted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 2 **jury list information**: inserted, on 29 April 2013, by [section 15](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608428) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
 - Section 2 **litigant in person**: inserted, on 29 April 2013, by [section 15](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608428) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
@@ -112,10 +110,10 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **physical disability**: repealed, on 10 September 2008, by [section 5(2)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404032) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Section 2 **pre-release hostel**: repealed, on 1 October 1985, by section 23(1) of the Penal Institutions Amendment Act 1985 (1985 No 123).
 - Section 2 **prison**: inserted, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
-- Section 2 **probation officer**: amended, on 1 October 1985, by [section 150(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985 (1985 No 120).
+- Section 2 **probation officer**: repealed, on 1 July 2013, by [section 7](../2011/90-juries-amendment-act-2011.md#DLM4058510) of the Juries Amendment Act 2011 (2011 No 90).
 - Section 2 **protected particulars**: inserted, on 29 April 2013, by [section 15](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608428) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
 - Section 2 **public prosecution**: inserted, on 29 April 2013, by [section 15](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608428) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
-- Section 2 **traffic officer**: substituted, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
+- Section 2 **traffic officer**: replaced, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
 
 </details>
 
@@ -135,9 +133,9 @@ Except as expressly provided in this Act, the provisions of this Act apply to al
 
 #### 5 Jury districts
 
-(1) For every city or town (in this section referred to as a **court town**) at which sittings of the High Court are held there shall be a jury district (in this section referred to as a High Court jury district).
+(1) For every city or town (in this section referred to as a court town) at which sittings of the High Court are held there shall be a jury district (in this section referred to as a High Court jury district).
 
-(2) For every city or town (in this section also referred to as a **court town**) at which jury trials are held before a District Court there shall be a jury district (in this section referred to as a **District Court jury district**).
+(2) For every city or town (in this section also referred to as a court town) at which jury trials are held before a District Court there shall be a jury district (in this section referred to as a District Court jury district).
 
 (3) Every jury district comprises every place that is within—
 
@@ -161,10 +159,10 @@ Except as expressly provided in this Act, the provisions of this Act apply to al
 
 <details><summary>Amendment history</summary>
 
-- Section 5(1): amended, on 4 October 2010, by [section 4(1AA)](../2008/40-juries-amendment-act-2008.md#DLM1379214) of the Juries Amendment Act 2008 (2008 No 40).
-- Section 5(3): substituted, on 4 October 2010, by [section 4(1)](../2008/40-juries-amendment-act-2008.md#DLM1379214) of the Juries Amendment Act 2008 (2008 No 40).
-- Section 5(3A): repealed, on 4 October 2010, by [section 4(1)](../2008/40-juries-amendment-act-2008.md#DLM1379214) of the Juries Amendment Act 2008 (2008 No 40).
-- Section 5(4): substituted, on 4 October 2010, by [section 4(3)](../2008/40-juries-amendment-act-2008.md#DLM1379214) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 5(1): amended (with effect on 4 April 2010 for the constitution of jury lists and the preparation of new jury lists), on 4 October 2010, by [section 4(1AA)](../2008/40-juries-amendment-act-2008.md#DLM1379214) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 5(3): replaced (with effect on 4 April 2010 for the constitution of jury lists and the preparation of new jury lists), on 4 October 2010, by [section 4(1)](../2008/40-juries-amendment-act-2008.md#DLM1379214) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 5(3A): repealed (with effect on 4 April 2010 for the constitution of jury lists and the preparation of new jury lists), on 4 October 2010, by [section 4(1)](../2008/40-juries-amendment-act-2008.md#DLM1379214) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 5(4): replaced (with effect on 4 April 2010 for the constitution of jury lists and the preparation of new jury lists), on 4 October 2010, by [section 4(3)](../2008/40-juries-amendment-act-2008.md#DLM1379214) of the Juries Amendment Act 2008 (2008 No 40).
 - Section 5(5): amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 - Section 5(5): amended, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 
@@ -180,7 +178,7 @@ Every person who is currently registered as an elector in accordance with the [E
 
 <details><summary>Amendment history</summary>
 
-- Section 6: substituted, on 30 July 2000, by [section 5](../2000/2-juries-amendment-act-2000.md#DLM53423) of the Juries Amendment Act 2000 (2000 No 2).
+- Section 6: replaced, on 30 July 2000, by [section 5](../2000/2-juries-amendment-act-2000.md#DLM53423) of the Juries Amendment Act 2000 (2000 No 2).
 
 </details>
 
@@ -210,7 +208,7 @@ The following persons shall not serve on any jury in any court on any occasion:
 - (aa) the Governor-General:
 - (a) members of the Executive Council of New Zealand:
 - (b) members of the House of Representatives:
-- (c) Judges of the High Court, Masters of the High Court, Judges of the Employment Court, Judges and Commissioners of the Maori Land Court, District Court Judges and Community Magistrates:
+- (c) Judges of the High Court, Masters of the High Court, Judges of the Employment Court, Judges and Commissioners of the Maori Land Court, District Court Judges, and Community Magistrates:
 - (d) visiting Justices under the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848), and members of the Parole Board:
 - (e) Justices who have agreed to make themselves available from time to time to exercise the summary jurisdiction of District Courts:
 - (f) lawyers within the meaning of the [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938):
@@ -237,9 +235,9 @@ The following persons shall not serve on any jury in any court on any occasion:
 - Section 8(c): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
 - Section 8(d): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 8(d): amended, on 1 October 1985, by [section 150(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985 (1985 No 120).
-- Section 8(f): substituted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 8(f): replaced, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 8(g): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
-- Section 8(h): substituted, on 30 July 2000, by [section 6(2)](../2000/2-juries-amendment-act-2000.md#DLM53425) of the Juries Amendment Act 2000 (2000 No 2).
+- Section 8(h): replaced, on 30 July 2000, by [section 6(2)](../2000/2-juries-amendment-act-2000.md#DLM53425) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 8(h)(iii): repealed, on 1 October 2003, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 - Section 8(haa): repealed, on 1 July 2011, by [section 144](../2011/4-legal-services-act-2011.md#DLM3143015) of the Legal Services Act 2011 (2011 No 4).
 - Section 8(ha): inserted, on 30 July 2000, by [section 6(2)](../2000/2-juries-amendment-act-2000.md#DLM53425) of the Juries Amendment Act 2000 (2000 No 2).
@@ -250,7 +248,7 @@ The following persons shall not serve on any jury in any court on any occasion:
 - Section 8(hc): inserted, on 29 April 2013, by [section 6](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608415) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
 - Section 8(i): repealed, on 10 September 2008, by [section 5(4)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404032) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Section 8(j): repealed, on 30 July 2000, by [section 6(3)](../2000/2-juries-amendment-act-2000.md#DLM53425) of the Juries Amendment Act 2000 (2000 No 2).
-- Section 8(k): added, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 8(k): inserted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 
 </details>
 
@@ -276,7 +274,7 @@ The following persons shall not serve on any jury in any court on any occasion:
 
 <details><summary>Amendment history</summary>
 
-- Section 9: substituted, on 30 July 2000, by [section 7](../2000/2-juries-amendment-act-2000.md#DLM53426) of the Juries Amendment Act 2000 (2000 No 2).
+- Section 9: replaced, on 30 July 2000, by [section 7](../2000/2-juries-amendment-act-2000.md#DLM53426) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 9(1): amended, on 1 July 2012, by [section 57(4)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367689) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 9(2): amended, on 1 July 2012, by [section 57(4)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367689) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 9(3): amended, on 1 July 2012, by [section 57(4)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367689) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
@@ -291,7 +289,7 @@ The Electoral Commission must, within the time specified by the chief executive,
 
 <details><summary>Amendment history</summary>
 
-- Section 10: substituted, on 30 July 2000, by [section 7](../2000/2-juries-amendment-act-2000.md#DLM53426) of the Juries Amendment Act 2000 (2000 No 2).
+- Section 10: replaced, on 30 July 2000, by [section 7](../2000/2-juries-amendment-act-2000.md#DLM53426) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 10: amended, on 1 July 2012, by [section 57(5)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367689) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 
 </details>
@@ -304,7 +302,7 @@ A jury list remains current until it is replaced by a new list provided by the E
 
 <details><summary>Amendment history</summary>
 
-- Section 11: substituted, on 30 July 2000, by [section 7](../2000/2-juries-amendment-act-2000.md#DLM53426) of the Juries Amendment Act 2000 (2000 No 2).
+- Section 11: replaced, on 30 July 2000, by [section 7](../2000/2-juries-amendment-act-2000.md#DLM53426) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 11: amended, on 1 July 2012, by [section 57(6)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367689) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 
 </details>
@@ -329,7 +327,7 @@ A jury list remains current until it is replaced by a new list provided by the E
 
 <details><summary>Amendment history</summary>
 
-- Section 12: substituted, on 30 July 2000, by [section 7](../2000/2-juries-amendment-act-2000.md#DLM53426) of the Juries Amendment Act 2000 (2000 No 2).
+- Section 12: replaced, on 30 July 2000, by [section 7](../2000/2-juries-amendment-act-2000.md#DLM53426) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 12(2)(b): amended, on 25 December 2008, by [section 7](../2008/40-juries-amendment-act-2008.md#DLM1379218) of the Juries Amendment Act 2008 (2008 No 40).
 - Section 12(3)(b): amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 
@@ -385,7 +383,7 @@ A jury list remains current until it is replaced by a new list provided by the E
 
 <details><summary>Amendment history</summary>
 
-- Section 13(1): substituted, on 30 July 2000, by [section 8](../2000/2-juries-amendment-act-2000.md#DLM53432) of the Juries Amendment Act 2000 (2000 No 2).
+- Section 13(1): replaced, on 30 July 2000, by [section 8](../2000/2-juries-amendment-act-2000.md#DLM53432) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 13(1A): inserted, on 29 April 2013, by [section 16](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608439) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
 - Section 13(3A): inserted, on 4 October 2010, by [section 11(2)](../2008/40-juries-amendment-act-2008.md#DLM1379226) of the Juries Amendment Act 2008 (2008 No 40).
 - Section 13(3A)(b): amended, on 29 April 2013, by [section 7(1)](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608416) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
@@ -421,7 +419,7 @@ A jury list remains current until it is replaced by a new list provided by the E
 
 <details><summary>Amendment history</summary>
 
-- Section 14(1): substituted, on 25 December 2008, by [section 9(1)](../2008/40-juries-amendment-act-2008.md#DLM1379220) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 14(1): replaced, on 25 December 2008, by [section 9(1)](../2008/40-juries-amendment-act-2008.md#DLM1379220) of the Juries Amendment Act 2008 (2008 No 40).
 - Section 14(1)(b): amended, on 29 April 2013, by [section 17(1)](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608440) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
 - Section 14(1A): inserted, on 25 December 2008, by [section 9(1)](../2008/40-juries-amendment-act-2008.md#DLM1379220) of the Juries Amendment Act 2008 (2008 No 40).
 - Section 14(1A)(b): replaced, on 29 April 2013, by [section 17(2)](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608440) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
@@ -452,7 +450,7 @@ A jury list remains current until it is replaced by a new list provided by the E
 - (b) must not leave the document in the party’s possession; and
 - (c) must take all reasonable steps to ensure that the party does not copy the document.
 
-(4) Every person who, in connection with proceedings that are due to be heard during the week for which the jurors on the panel are summoned to attend for jury service, receives, or makes a copy or copies of, a copy of the panel must return the copy or copies to the Registrar or a member of the court registry staff as soon as practicable after the case is opened or the accused is given in charge.
+(4) Every person who, in connection with proceedings that are due to be heard during the week for which the jurors on the panel are summoned to attend for jury service, receives, or makes a copy or copies of, a copy of the panel must return the copy or copies to the Registrar or a member of the court registry staff as soon as practicable after the case is opened or the defendant is given in charge.
 
 (5) However, subsection (4) does not apply to—
 
@@ -464,6 +462,7 @@ A jury list remains current until it is replaced by a new list provided by the E
 <details><summary>Amendment history</summary>
 
 - Section 14A: inserted, on 25 December 2008, by [section 10](../2008/40-juries-amendment-act-2008.md#DLM1379222) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 14A(4): amended, on 1 July 2013, by [section 7](../2011/90-juries-amendment-act-2011.md#DLM4058510) of the Juries Amendment Act 2011 (2011 No 90).
 
 </details>
 
@@ -648,7 +647,7 @@ A jury list remains current until it is replaced by a new list provided by the E
 
 - Section 15 heading: amended, on 29 April 2013, by [section 10(1)(a)](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608419) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
 - Section 15 heading: amended, on 29 April 2013, by [section 10(1)(b)](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608419) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
-- Section 15(1): substituted, on 4 October 2010, by [section 12(1)](../2008/40-juries-amendment-act-2008.md#DLM1379229) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 15(1): replaced, on 4 October 2010, by [section 12(1)](../2008/40-juries-amendment-act-2008.md#DLM1379229) of the Juries Amendment Act 2008 (2008 No 40).
 - Section 15(1A): inserted, on 4 October 2010, by [section 12(1)](../2008/40-juries-amendment-act-2008.md#DLM1379229) of the Juries Amendment Act 2008 (2008 No 40).
 - Section 15(1B): inserted, on 4 October 2010, by [section 12(1)](../2008/40-juries-amendment-act-2008.md#DLM1379229) of the Juries Amendment Act 2008 (2008 No 40).
 - Section 15(2): amended, on 29 April 2013, by [section 10(2)](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608419) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
@@ -747,7 +746,7 @@ A jury list remains current until it is replaced by a new list provided by the E
 <details><summary>Amendment history</summary>
 
 - Section 16A: inserted, on 17 December 1982, by section 2 of the Juries Amendment Act 1982 (1982 No 174).
-- Section 16A(3): substituted, on 4 October 2010, by [section 4(4)](../2008/40-juries-amendment-act-2008.md#DLM1379214) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 16A(3): replaced (with effect on 4 April 2010 for the constitution of jury lists and the preparation of new jury lists), on 4 October 2010, by [section 4(4)](../2008/40-juries-amendment-act-2008.md#DLM1379214) of the Juries Amendment Act 2008 (2008 No 40).
 
 </details>
 
@@ -769,7 +768,7 @@ Where any case is to be tried by a jury, the persons who are to comprise the jur
 
 <details><summary>Amendment history</summary>
 
-- Section 18: substituted, on 30 July 2000, by [section 11](../2000/2-juries-amendment-act-2000.md#DLM53436) of the Juries Amendment Act 2000 (2000 No 2).
+- Section 18: replaced, on 30 July 2000, by [section 11](../2000/2-juries-amendment-act-2000.md#DLM53436) of the Juries Amendment Act 2000 (2000 No 2).
 
 </details>
 
@@ -785,15 +784,21 @@ Subject to the powers of a Judge to discharge a juror under [section 22](#DLM448
 
 #### 20 Swearing of jurors
 
-After the jury is constituted but before the case is opened or the accused given in charge, the jurors shall be sworn in the form and manner prescribed by the jury rules.
+After the jury is constituted but before the case is opened or the defendant given in charge, the jurors shall be sworn in the form and manner prescribed by the jury rules.
 
 1908 No 90 ss 104, 105; 1976 No 48 s 7(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 20: amended, on 1 July 2013, by [section 7](../2011/90-juries-amendment-act-2011.md#DLM4058510) of the Juries Amendment Act 2011 (2011 No 90).
+
+</details>
 
 <a id="DLM44821"></a>
 
 #### 21 Foreperson
 
-(1) After the jurors have been sworn but before the case is opened or the accused is given in charge, the jury shall retire to choose a foreperson.
+(1) After the jurors have been sworn but before the case is opened or the defendant is given in charge, the jury shall retire to choose a foreperson.
 
 (2) Despite subsection (1) the court may direct that the jury choose a foreperson at a time different from that specified in subsection (1).
 
@@ -801,9 +806,10 @@ After the jury is constituted but before the case is opened or the accused given
 
 <details><summary>Amendment history</summary>
 
-- Section 21 heading: substituted, on 25 December 2008, by [section 14(1)(a)](../2008/40-juries-amendment-act-2008.md#DLM1379231) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 21 heading: replaced, on 25 December 2008, by [section 14(1)(a)](../2008/40-juries-amendment-act-2008.md#DLM1379231) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 21(1): amended, on 1 July 2013, by [section 7](../2011/90-juries-amendment-act-2011.md#DLM4058510) of the Juries Amendment Act 2011 (2011 No 90).
 - Section 21(1): amended, on 25 December 2008, by [section 14(1)(b)](../2008/40-juries-amendment-act-2008.md#DLM1379231) of the Juries Amendment Act 2008 (2008 No 40).
-- Section 21(2): added, on 25 December 2008, by [section 14(2)](../2008/40-juries-amendment-act-2008.md#DLM1379231) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 21(2): inserted, on 25 December 2008, by [section 14(2)](../2008/40-juries-amendment-act-2008.md#DLM1379231) of the Juries Amendment Act 2008 (2008 No 40).
 
 </details>
 
@@ -840,7 +846,7 @@ After the jury is constituted but before the case is opened or the accused given
 
 <details><summary>Amendment history</summary>
 
-- Section 22: substituted, on 25 December 2008, by [section 15(1)](../2008/40-juries-amendment-act-2008.md#DLM1379232) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 22: replaced, on 25 December 2008 (applying only to any trial for which a jury is constituted on or after that date), by [section 15(1)](../2008/40-juries-amendment-act-2008.md#DLM1379232) of the Juries Amendment Act 2008 (2008 No 40).
 - Section 22(1)(b): amended, on 5 March 2012 (applying only to a trial for which a jury is constituted after that date), by [section 5(1)](../2011/90-juries-amendment-act-2011.md#DLM4058508) of the Juries Amendment Act 2011 (2011 No 90).
 - Section 22(1A): inserted, on 5 March 2012 (applying only to a trial for which a jury is constituted after that date), by [section 5(2)](../2011/90-juries-amendment-act-2011.md#DLM4058508) of the Juries Amendment Act 2011 (2011 No 90).
 
@@ -853,7 +859,7 @@ After the jury is constituted but before the case is opened or the accused given
 (1) If a juror is discharged under [section 22(1)(b)](#DLM44822),—
 
 - (a) the discharge of the juror does not affect the juror’s liability to serve on any other jury:
-- (b) the court may, if the discharge occurs before the case is opened or the accused is given in charge, require a further juror to be selected from the panel and sworn under [sections 18](#DLM44817) and [20](#DLM44820):
+- (b) the court may, if the discharge occurs before the case is opened or the defendant is given in charge, require a further juror to be selected from the panel and sworn under [sections 18](#DLM44817) and [20](#DLM44820):
 - (c) the choice of a foreperson is not affected (even if 1 or more replacement jurors are selected and sworn under paragraph (b)) if that choice has already been made and the juror who was chosen as foreperson is not the juror discharged:
 - (d) if the juror has, by the time he or she is discharged, been chosen as foreperson, another foreperson must be chosen under [section 21](#DLM44821) from among the other jurors (including any 1 or more replacement jurors selected and sworn under paragraph (b)).
 
@@ -868,7 +874,8 @@ After the jury is constituted but before the case is opened or the accused given
 
 <details><summary>Amendment history</summary>
 
-- Section 22A: inserted, on 25 December 2008, by [section 15(1)](../2008/40-juries-amendment-act-2008.md#DLM1379232) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 22A: inserted, on 25 December 2008 (applying only to any trial for which a jury is constituted on or after that date), by [section 15(1)](../2008/40-juries-amendment-act-2008.md#DLM1379232) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 22A(1)(b): amended, on 1 July 2013, by [section 7](../2011/90-juries-amendment-act-2011.md#DLM4058510) of the Juries Amendment Act 2011 (2011 No 90).
 - Section 22A(2): repealed, on 5 March 2012 (applying only to a trial for which a jury is constituted after that date), by [section 6(1)](../2011/90-juries-amendment-act-2011.md#DLM4058509) of the Juries Amendment Act 2011 (2011 No 90).
 - Section 22A(3): amended, on 5 March 2012 (applying only to a trial for which a jury is constituted after that date), by [section 6(2)](../2011/90-juries-amendment-act-2011.md#DLM4058509) of the Juries Amendment Act 2011 (2011 No 90).
 
@@ -889,7 +896,7 @@ After the jury is constituted but before the case is opened or the accused given
 
 <details><summary>Amendment history</summary>
 
-- Section 22B: inserted, on 25 December 2008, by [section 15(1)](../2008/40-juries-amendment-act-2008.md#DLM1379232) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 22B: inserted, on 25 December 2008 (applying only to any trial for which a jury is constituted on or after that date), by [section 15(1)](../2008/40-juries-amendment-act-2008.md#DLM1379232) of the Juries Amendment Act 2008 (2008 No 40).
 
 </details>
 
@@ -910,7 +917,7 @@ After the jury is constituted but before the case is opened or the accused given
 
 <details><summary>Amendment history</summary>
 
-- Section 22C: inserted, on 25 December 2008, by [section 15(1)](../2008/40-juries-amendment-act-2008.md#DLM1379232) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 22C: inserted, on 25 December 2008 (applying only to any trial for which a jury is constituted on or after that date), by [section 15(1)](../2008/40-juries-amendment-act-2008.md#DLM1379232) of the Juries Amendment Act 2008 (2008 No 40).
 
 </details>
 
@@ -936,7 +943,7 @@ he may be challenged, and shall be discharged upon such challenge if the court i
 
 (1) In every case to be tried before a jury, each of the parties is entitled to challenge without cause 4 jurors only.
 
-(2) However, if 2 or more accused persons in a criminal case are indicted together, the Crown or other prosecutor is entitled to challenge without cause 8 jurors only.
+(2) However, if 2 or more defendants in a criminal case are charged together, the Crown or other prosecutor is entitled to challenge without cause 8 jurors only.
 
 (3) If a juror is discharged and is to be replaced with another under [section 22A(1)(b)](#DLM1782626), each party is entitled in the selection of the new juror to exercise the number of challenges without cause that the party has not already exercised.
 
@@ -944,7 +951,8 @@ he may be challenged, and shall be discharged upon such challenge if the court i
 
 <details><summary>Amendment history</summary>
 
-- Section 24: substituted, on 25 December 2008, by [section 17](../2008/40-juries-amendment-act-2008.md#DLM1379241) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 24: replaced, on 25 December 2008, by [section 17](../2008/40-juries-amendment-act-2008.md#DLM1379241) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 24(2): amended, on 1 July 2013, by [section 7](../2011/90-juries-amendment-act-2011.md#DLM4058510) of the Juries Amendment Act 2011 (2011 No 90).
 
 </details>
 
@@ -965,7 +973,7 @@ he may be challenged, and shall be discharged upon such challenge if the court i
 
 <details><summary>Amendment history</summary>
 
-- Section 25(1): substituted, on 30 July 2000, by [section 13](../2000/2-juries-amendment-act-2000.md#DLM53439) of the Juries Amendment Act 2000 (2000 No 2).
+- Section 25(1): replaced, on 30 July 2000, by [section 13](../2000/2-juries-amendment-act-2000.md#DLM53439) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 25(1)(b): amended, on 10 September 2008, by [section 5(9)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404032) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Section 25(3): amended, on 17 December 1985, by section 3 of the Juries Amendment Act 1985 (1985 No 181).
 
@@ -983,11 +991,17 @@ Every challenge shall be made before the juror takes a seat.
 
 #### 27 Directions to stand by
 
-(1) In a criminal case, the Judge, on an application made to him by the Crown or other prosecutor with the consent of the accused person or any of the accused persons, or by the accused person or any of the accused persons with the consent of the Crown or other prosecutor, shall direct any number of jurors to stand by until all the jurors have been called who are available for the purpose of trying that indictment.
+(1) In a criminal case, the Judge, on an application made to him by the Crown or other prosecutor with the consent of the defendant or any of the defendants, or by the defendant or any of the defendants with the consent of the Crown or other prosecutor, shall direct any number of jurors to stand by until all the jurors have been called who are available for the purpose of trying that charge.
 
 (2) Notwithstanding subsection (1), a Judge of his own motion may give a direction under that subsection where he is satisfied that it is in the interests of justice to do so.
 
 1966 No 43 s 363(7)
+
+<details><summary>Amendment history</summary>
+
+- Section 27(1): amended, on 1 July 2013, by [section 7](../2011/90-juries-amendment-act-2011.md#DLM4058510) of the Juries Amendment Act 2011 (2011 No 90).
+
+</details>
 
 ### Views
 
@@ -1088,29 +1102,31 @@ Every challenge shall be made before the juror takes a seat.
 
 #### 29C Criminal cases
 
-(1) In this section, **majority verdict** means, in relation to a jury that, at the time of its verdict, consists of a certain number of jurors, a verdict agreed to by all except 1 of them.
+(1) In this section, **majority verdict** means, in relation to a jury that, at the time of its verdict, consists of a certain number of jurors, a verdict agreed to by all except one of them.
 
-(2) The Court may accept a majority verdict in a criminal case if—
+(2) The court may accept a majority verdict in a criminal case if—
 
 - (a) the jury, having retired to consider its verdict, has deliberated for at least 4 hours; and
 - (b) the jurors have not reached a unanimous verdict; and
-- (c) the foreperson of the jury has stated in open Court—
+- (c) the foreperson of the jury has stated in open court—
   - (i) that there is no probability of the jury reaching a unanimous verdict; and
   - (ii) that the jury has reached a majority verdict; and
-- (d) the Court considers that the jury has had a period of time for deliberation that the Court thinks reasonable, having regard to the nature and complexity of the trial.
+- (d) the court considers that the jury has had a period of time for deliberation that the court thinks reasonable, having regard to the nature and complexity of the trial.
 
-(3) If the case involves 2 or more charges, or 2 or more persons charged, the Court may accept a majority verdict in relation to 1 or some of the charges or persons charged, in which case nothing in this section applies to the other charges or the other persons charged.
+(3) If the case involves 2 or more charges, or 2 or more persons charged, the court may accept a majority verdict in relation to 1 or some of the charges or persons charged, in which case nothing in this section applies to the other charges or the other persons charged.
 
 (4) Nothing in this section—
 
-- (a) prevents the Court from taking a poll of the jury; or
-- (b) affects [section 339](../1961/43-crimes-act-1961.md#DLM331425) of the Crimes Act 1961 (which relates to criminal cases where part of the charge is proved).
+- (a) prevents the court from taking a poll of the jury; or
+- (b) affects [section 110](../2011/81-criminal-procedure-act-2011.md#DLM3360189) or [143](../2011/81-criminal-procedure-act-2011.md#DLM3360233) of the Criminal Procedure Act 2011.
 
-(5) If, in terms of [section 339](../1961/43-crimes-act-1961.md#DLM331425) of the Crimes Act 1961, the crime charged, as described in the enactment creating the crime or as charged in the count, includes the commission of any other crime, the Court may accept a majority verdict on the crime charged instead of a unanimous verdict on the included crime.
+(5) If, in terms of [section 110](../2011/81-criminal-procedure-act-2011.md#DLM3360189) or [143](../2011/81-criminal-procedure-act-2011.md#DLM3360233) of the Criminal Procedure Act 2011, the offence charged, as described in the enactment creating the offence or as charged in the charge, includes the commission of any other offence, the court may accept a majority verdict on the offence charged instead of a unanimous verdict on the included offence.
 
 <details><summary>Amendment history</summary>
 
 - Section 29C: inserted, on 29 June 2009, by [section 19](../2008/40-juries-amendment-act-2008.md#DLM1379248) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 29C(4)(b): replaced, on 1 July 2013, by [section 4(1)](../2013/30-juries-amendment-act-2013.md#DLM5189101) of the Juries Amendment Act 2013 (2013 No 30).
+- Section 29C(5): replaced, on 1 July 2013, by [section 4(2)](../2013/30-juries-amendment-act-2013.md#DLM5189101) of the Juries Amendment Act 2013 (2013 No 30).
 
 </details>
 
@@ -1120,19 +1136,19 @@ Every challenge shall be made before the juror takes a seat.
 
 (1) In this section, **majority verdict** means, in relation to a jury that, at the time of its verdict, consists of a certain number of jurors, a verdict agreed to by at least three-fourths of them.
 
-(2) The Court may accept a majority verdict in a civil case if—
+(2) The court may accept a majority verdict in a civil case if—
 
 - (a) the jury, having retired to consider its verdict, has deliberated for at least 4 hours; and
 - (b) the jurors have not reached a unanimous verdict; and
-- (c) the foreperson of the jury has stated in open Court—
+- (c) the foreperson of the jury has stated in open court—
   - (i) that there is no probability of the jury reaching a unanimous verdict; and
   - (ii) that the jury has reached a majority verdict; and
-- (d) the Court considers that the jury has had a period of time for deliberation that the Court thinks reasonable, having regard to the nature and complexity of the trial.
+- (d) the court considers that the jury has had a period of time for deliberation that the court thinks reasonable, having regard to the nature and complexity of the trial.
 
 (3) Nothing in this section—
 
-- (a) prevents the Court from taking a poll of the jury; or
-- (b) affects any practice in civil cases by which a Court may, with the consent of all parties, accept a verdict that is not a unanimous verdict.
+- (a) prevents the court from taking a poll of the jury; or
+- (b) affects any practice in civil cases by which a court may, with the consent of all parties, accept a verdict that is not a unanimous verdict.
 
 1908 No 89 [s 54A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
 
@@ -1156,7 +1172,7 @@ Every challenge shall be made before the juror takes a seat.
 
 <details><summary>Amendment history</summary>
 
-- Section 30(2): added, on 25 December 2008, by [section 20](../2008/40-juries-amendment-act-2008.md#DLM1379254) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 30(2): inserted, on 25 December 2008, by [section 20](../2008/40-juries-amendment-act-2008.md#DLM1379254) of the Juries Amendment Act 2008 (2008 No 40).
 
 </details>
 
@@ -1181,13 +1197,17 @@ Where any party in a civil case requires a jury, that party shall pay to the Reg
 
 (3) If a person who is summoned to appear and serve as a juror fails to answer when called, the court may issue a warrant to secure the attendance of that person before the court.
 
-(4) For the purposes of [Part 4](../1957/87-summary-proceedings-act-1957.md#DLM312656) of the Summary Proceedings Act 1957 and, if the fine is imposed by the High Court, for the purposes of [Part 13](../1961/43-crimes-act-1961.md#DLM331790) of the Crimes Act 1961, the imposition of a fine under subsection (1) is to be treated as a sentence; and those Parts of those Acts apply as if the person on whom the fine has been imposed had been convicted on an information and sentenced.
+(4) For the purposes of [Part 6](../2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Criminal Procedure Act 2011,—
+
+- (a) the imposition of a fine under subsection (1) is to be treated as a sentence; and
+- (b) that Part applies as if the person on whom the fine has been imposed had been convicted on a charge and sentenced.
 
 1908 No 90 ss 162, 163; 1925 No 19 s 3; 1960 No 115 s 4; 1963 No 141 s 6(1)
 
 <details><summary>Amendment history</summary>
 
-- Section 32: substituted, on 25 December 2008, by [section 21](../2008/40-juries-amendment-act-2008.md#DLM1379255) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 32: replaced, on 25 December 2008, by [section 21](../2008/40-juries-amendment-act-2008.md#DLM1379255) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 32(4): replaced, on 1 July 2013, by [section 7](../2011/90-juries-amendment-act-2011.md#DLM4058510) of the Juries Amendment Act 2011 (2011 No 90).
 
 </details>
 
@@ -1195,7 +1215,7 @@ Where any party in a civil case requires a jury, that party shall pay to the Reg
 
 #### 32A Employees absent on jury service not to be prejudiced
 
-(1) An employer commits an offence and is liable on summary conviction to a fine not exceeding $10,000 if the employer does either of the following actions because an employee of the employer is required to be absent from employment on jury service:
+(1) An employer commits an offence and is liable on conviction to a fine not exceeding $10,000 if the employer does either of the following actions because an employee of the employer is required to be absent from employment on jury service:
 
 - (a) dismisses, or threatens to dismiss, the employee without the consent of the employee:
 - (b) otherwise prejudices the position of the employee without the consent of the employee.
@@ -1221,6 +1241,7 @@ Where any party in a civil case requires a jury, that party shall pay to the Reg
 <details><summary>Amendment history</summary>
 
 - Section 32A: inserted, on 25 December 2008, by [section 21](../2008/40-juries-amendment-act-2008.md#DLM1379255) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 32A(1): amended, on 1 July 2013, by [section 7](../2011/90-juries-amendment-act-2011.md#DLM4058510) of the Juries Amendment Act 2011 (2011 No 90).
 
 </details>
 
@@ -1228,7 +1249,7 @@ Where any party in a civil case requires a jury, that party shall pay to the Reg
 
 #### 32B Identity and address of serving or former juror or prospective juror not generally to be disclosed
 
-(1) A person commits an offence and is liable on summary conviction to the penalty stated in subsection (2) if the person wilfully publishes any material, broadcasts any matter, or otherwise discloses any information, that identifies, or that may lead to the identification of, a juror or former juror.
+(1) A person commits an offence and is liable on conviction to the penalty stated in subsection (2) if the person wilfully publishes any material, broadcasts any matter, or otherwise discloses any information, that identifies, or that may lead to the identification of, a juror or former juror.
 
 (2) The penalty is imprisonment for a term not exceeding 3 months, or a fine not exceeding $10,000, or both.
 
@@ -1252,6 +1273,7 @@ Jury Act 1977 s 68 (NSW); Juries Act 2000 s 77 (Vic)
 <details><summary>Amendment history</summary>
 
 - Section 32B: inserted, on 25 December 2008, by [section 21](../2008/40-juries-amendment-act-2008.md#DLM1379255) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 32B(1): amended, on 1 July 2013, by [section 7](../2011/90-juries-amendment-act-2011.md#DLM4058510) of the Juries Amendment Act 2011 (2011 No 90).
 
 </details>
 
@@ -1322,18 +1344,18 @@ Where a jury is directed to be summoned under [Part 2](https://github.com/joshmc
 
 <details><summary>Amendment history</summary>
 
-- Section 35(1)(a): substituted, on 30 July 2000, by [section 15(1)](../2000/2-juries-amendment-act-2000.md#DLM53441) of the Juries Amendment Act 2000 (2000 No 2).
+- Section 35(1)(a): replaced, on 30 July 2000, by [section 15(1)](../2000/2-juries-amendment-act-2000.md#DLM53441) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 35(1)(a)(iii): amended, on 1 July 2012, by [section 57(7)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367689) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
-- Section 35(1)(b): substituted, on 30 July 2000, by [section 15(1)](../2000/2-juries-amendment-act-2000.md#DLM53441) of the Juries Amendment Act 2000 (2000 No 2).
+- Section 35(1)(b): replaced, on 30 July 2000, by [section 15(1)](../2000/2-juries-amendment-act-2000.md#DLM53441) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 35(1)(b)(iii): inserted, on 29 April 2013, by [section 19](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608447) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
-- Section 35(1)(c): substituted, on 30 July 2000, by [section 15(1)](../2000/2-juries-amendment-act-2000.md#DLM53441) of the Juries Amendment Act 2000 (2000 No 2).
-- Section 35(1)(d): substituted, on 4 October 2010, by [section 11(5)](../2008/40-juries-amendment-act-2008.md#DLM1379226) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 35(1)(c): replaced, on 30 July 2000, by [section 15(1)](../2000/2-juries-amendment-act-2000.md#DLM53441) of the Juries Amendment Act 2000 (2000 No 2).
+- Section 35(1)(d): replaced, on 4 October 2010, by [section 11(5)](../2008/40-juries-amendment-act-2008.md#DLM1379226) of the Juries Amendment Act 2008 (2008 No 40).
 - Section 35(1)(d): amended, on 29 April 2013, by [section 12(1)](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608423) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
 - Section 35(1)(d)(ii): amended, on 29 April 2013, by [section 12(2)](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608423) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
 - Section 35(1)(d)(iii): inserted, on 29 April 2013, by [section 12(3)](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608423) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
 - Section 35(1)(da): inserted, on 4 October 2010, by [section 11(5)](../2008/40-juries-amendment-act-2008.md#DLM1379226) of the Juries Amendment Act 2008 (2008 No 40).
-- Section 35(1)(e): substituted, on 30 July 2000, by [section 15(1)](../2000/2-juries-amendment-act-2000.md#DLM53441) of the Juries Amendment Act 2000 (2000 No 2).
-- Section 35(1)(f): substituted, on 30 July 2000, by [section 15(1)](../2000/2-juries-amendment-act-2000.md#DLM53441) of the Juries Amendment Act 2000 (2000 No 2).
+- Section 35(1)(e): replaced, on 30 July 2000, by [section 15(1)](../2000/2-juries-amendment-act-2000.md#DLM53441) of the Juries Amendment Act 2000 (2000 No 2).
+- Section 35(1)(f): replaced, on 30 July 2000, by [section 15(1)](../2000/2-juries-amendment-act-2000.md#DLM53441) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 35(1)(fa): inserted, on 30 July 2000, by [section 15(1)](../2000/2-juries-amendment-act-2000.md#DLM53441) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 35(1A): inserted, on 30 July 2000, by [section 15(2)](../2000/2-juries-amendment-act-2000.md#DLM53441) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 35(1B): inserted, on 30 July 2000, by [section 15(2)](../2000/2-juries-amendment-act-2000.md#DLM53441) of the Juries Amendment Act 2000 (2000 No 2).
@@ -1495,62 +1517,11 @@ Section 25(3)
 
 Section 13
 
-**Juries Amendment Act 2008**
-
-2008-06-25
-
-see section 2
-
-<a id="DLM1782681"></a>
-
-#### 1 Title
-
-This Act is the [Juries Amendment Act 2008](../2008/40-juries-amendment-act-2008.md#DLM1379202).
-
-<a id="DLM1782682"></a>
-
-#### 2 Commencement
-
-(1) This Act (except sections 4, 11, 12, and 19) comes into force on the day that is 6 months after the date on which this Act receives the Royal assent.
-
-(2) Sections 4, 11, 12, and 19 come into force on a date to be appointed by the Governor-General by Order in Council; and 1 or more Orders in Council may be made appointing different dates for different provisions.
-
-<details><summary>Amendment history</summary>
-
-- Section 2(2): section 19 brought into force, on 29 June 2009, by the [Juries Amendment Act 2008 Commencement Order 2009](../../../secondary-legislation/pco-drafted/2009/129-juries-amendment-act-2008-commencement-order-2009.md#DLM1986400) (SR 2009/129).
-- Section 2(2): sections 4, 11, and 12 brought into force, on 4 October 2010, by the [Juries Amendment Act 2008 Commencement Order 2010](../../../secondary-legislation/pco-drafted/2010/229-juries-amendment-act-2008-commencement-order-2010.md#DLM3124614) (SR 2010/229).
-
-</details>
-
-<a id="DLM3298000"></a>
-
-#### 5 Transitional provision
-
-(1) For the following purposes the amendments made by section 4 must be treated as if they are in force on and after the date that is 6 months before the date (the **commencement**) on which section 4 came into force:
-
-- (a) the constitution of jury districts for use on and after the commencement:
-- (b) the preparation of new jury lists for use on and after the commencement.
-
-(2) Nothing in section 4 affects the validity of any of the following:
-
-- (a) a jury list or jury panel that was prepared and in use immediately before the commencement:
-- (b) the composition of any jury that was constituted before the commencement and continued to serve on or after that date:
-- (c) the composition of any jury that was constituted after the commencement from a jury list that was prepared and in use immediately before that date:
-- (d) a summons that was issued under the principal Act before the commencement, and is intended to continue to have effect on or after that date.
-
-<a id="DLM1782683"></a>
-
-#### 15 New sections 22 to 22C substituted
-
-(1) *Amendment incorporated in the principal Act.*
-
-(2) This section and 16 (amendments and repeals consequential on new sections 22 to 22C substituted) apply only to any trial for which a jury is constituted on or after the date on which this section comes into force.
-
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Juries Act 1981. The reprint incorporates all the amendments to the Act as at 29 April 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Juries Act 1981. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1591,6 +1562,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+[Juries Amendment Act 2013](../2013/30-juries-amendment-act-2013.md#DLM5189094) (2013 No 30)
+
 [Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608400) (2012 No 75)
 
 [Juries Amendment Act 2011](../2011/90-juries-amendment-act-2011.md#DLM4058503) (2011 No 90)
@@ -1601,7 +1574,7 @@ Legal Services Act 2011 (2011 No 4): [section 144](../2011/4-legal-services-act-
 
 Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59): [section 8(2)](../2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888329)
 
-Policing Act 2008 (2008 No 72): [sections 116(a)(ii), 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
+Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
 Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): [section 5](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404032)
 
@@ -1615,9 +1588,7 @@ Corrections Act 2004 (2004 No 50): [section 206](../2004/50-corrections-act-2004
 
 Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115): [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534)
 
-State Sector Amendment Act 2003 (2003 No 41): [sections 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md), [14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md)
-
-[Juries Amendment Act 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/69-juries-amendment-act-2001.md) (2001 No 69)
+State Sector Amendment Act 2003 (2003 No 41): [sections 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md), [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md)
 
 [Juries Amendment Act 2000](../2000/2-juries-amendment-act-2000.md#DLM53411) (2000 No 2)
 
@@ -1626,8 +1597,6 @@ Land Transport Act 1998 (1998 No 110): [section 215(1)](../1998/110-land-transpo
 District Courts Amendment Act 1998 (1998 No 76): [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md)
 
 Department of Justice (Restructuring) Act 1995 (1995 No 39): [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md)
-
-Juries Amendment Act 1994 (1994 No 152)
 
 Juries Amendment Act 1985 (1985 No 181)
 
