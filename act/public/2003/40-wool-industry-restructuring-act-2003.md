@@ -9,9 +9,9 @@ assent: "2003-07-07"
 
 # Wool Industry Restructuring Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/40-wool-industry-restructuring-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/40-wool-industry-restructuring-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/40-wool-industry-restructuring-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/40/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/40-wool-industry-restructuring-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/40-wool-industry-restructuring-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/40-wool-industry-restructuring-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/40/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2010
+**Version as at:** 1 July 2013
 
 **Assent:** 7 July 2003
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Agriculture and Forestry.
+This Act is administered by the Ministry for Primary Industries.
 
 <a id="DLM200498"></a>
 
@@ -881,7 +881,7 @@ The following activities are **specified activities** for the purpose of this Ac
 
 #### 54 Offences and self-incrimination
 
-(1) Every person commits an offence, and is liable on summary conviction to a fine not exceeding $20,000, who—
+(1) Every person commits an offence, and is liable on conviction to a fine not exceeding $20,000, who—
 
 - (a) intentionally makes a false or misleading levy return; or
 - (b) intentionally fails or refuses to comply with [sections 44](#DLM201306), [45](#DLM201307), [46(4)](#DLM201308), or [49](#DLM201311); or
@@ -891,6 +891,12 @@ The following activities are **specified activities** for the purpose of this Ac
 (2) A person is not excused from answering a question or giving any information or document under this Act on the ground that to do so may incriminate or tend to incriminate that person.
 
 (3) A self-incriminating statement or document made or given under this Act is not admissible as evidence in criminal proceedings against that person except on the prosecution for an offence against this Act or against [section 108](../1961/43-crimes-act-1961.md#DLM328793) of the Crimes Act 1961 in relation to that statement or document.
+
+<details><summary>Amendment history</summary>
+
+- Section 54(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Database transfer
 
@@ -1002,7 +1008,7 @@ The following regulations and orders are revoked on the restructuring day:
 
 ### 1 General
 
-This is a reprint of the Wool Industry Restructuring Act 2003. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Wool Industry Restructuring Act 2003. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1042,6 +1048,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113)
 
