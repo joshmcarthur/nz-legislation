@@ -10,9 +10,9 @@ gazetted: "2012-06-14"
 
 # Road User Charges (Rates) Regulations 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/142-road-user-charges-rates-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/142-road-user-charges-rates-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/142-road-user-charges-rates-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/142/en/2012-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/142-road-user-charges-rates-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/142-road-user-charges-rates-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/142-road-user-charges-rates-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/142/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 December 2012
+**Version as at:** 1 July 2013
 
 Jerry Mateparae, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 These regulations are administered by the Ministry of Transport.
+
+<details><summary>Amendment history</summary>
+
+- Road User Charges (Rates) Regulations 2012: revoked, on 1 July 2013, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/135-road-user-charges-rates-regulations-2013.md) of the Road User Charges (Rates) Regulations 2013 (SR 2013/135).
+
+</details>
 
 Pursuant to [section 85](../../../act/public/2012/1-road-user-charges-act-2012.md#DLM3395071) of the Road User Charges Act 2012, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -490,7 +496,7 @@ Date of notification in *Gazette*: 14 June 2012.
 
 ### 1 General
 
-This is a reprint of the Road User Charges (Rates) Regulations 2012. The reprint incorporates all the amendments to the regulations as at 12 December 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Road User Charges (Rates) Regulations 2012. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -530,5 +536,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Road User Charges (Rates) Regulations 2013 (SR 2013/135): [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/135-road-user-charges-rates-regulations-2013.md)
 
 Subordinate Legislation (Confirmation and Validation) Act 2012 (2012 No 97): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/97-subordinate-legislation-confirmation-and-validation-act-2012.md)
