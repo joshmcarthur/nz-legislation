@@ -10,9 +10,9 @@ gazetted: "1998-09-03"
 
 # Summary Proceedings (Committals to Tauranga District Court for Trial) Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/258-summary-proceedings-committals-to-tauranga-district-court-for-trial-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/258-summary-proceedings-committals-to-tauranga-district-court-for-trial-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/258-summary-proceedings-committals-to-tauranga-district-court-for-trial-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/258/en/1998-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/258-summary-proceedings-committals-to-tauranga-district-court-for-trial-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/258-summary-proceedings-committals-to-tauranga-district-court-for-trial-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/258-summary-proceedings-committals-to-tauranga-district-court-for-trial-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/258/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 September 1998
+**Version as at:** 1 July 2013
 
 Michael Hardie Boys, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 These regulations are administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Summary Proceedings (Committals to Tauranga District Court for Trial) Regulations 1998: revoked, on 1 July 2013, by [regulation 4](../2013/262-criminal-procedure-place-of-trial-regulations-2013.md#DLM5276413) of the Criminal Procedure (Place of Trial) Regulations 2013 (SR 2013/262).
+
+</details>
 
 Pursuant to [sections 168A(1)(a)(ii)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313533) and [212](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM314098) of the Summary Proceedings Act 1957, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
 
@@ -66,7 +72,7 @@ Date of notification in *Gazette*: 3 September 1998.
 
 ### 1 General
 
-This is a reprint of the Summary Proceedings (Committals to Tauranga District Court for Trial) Regulations 1998. The reprint incorporates all the amendments to the regulations as at 4 September 1998, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Summary Proceedings (Committals to Tauranga District Court for Trial) Regulations 1998. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -106,3 +112,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure (Place of Trial) Regulations 2013 (SR 2013/262): [regulation 4](../2013/262-criminal-procedure-place-of-trial-regulations-2013.md#DLM5276413)
