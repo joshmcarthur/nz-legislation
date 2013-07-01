@@ -10,9 +10,9 @@ gazetted: "1963-06-06"
 
 # Maori Community Development Regulations 1963
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1963/87-maori-community-development-regulations-1963.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1963/87-maori-community-development-regulations-1963.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1963/87-maori-community-development-regulations-1963.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1963/87/en/2005-04-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1963/87-maori-community-development-regulations-1963.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1963/87-maori-community-development-regulations-1963.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1963/87-maori-community-development-regulations-1963.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1963/87/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 April 2005
+**Version as at:** 1 July 2013
 
 **Former title:** Maori Welfare Regulations 1963
 
@@ -169,7 +169,7 @@ provided that the rates and conditions of such payments shall not in any case be
 
 #### 8
 
-(1) Where in the opinion of a Maori Committee there is prima facie evidence of the commission of an offence by a Maori under [sections 30](../../../act/public/1962/133-maori-welfare-act-1962.md#DLM341144), [32](../../../act/public/1962/133-maori-welfare-act-1962.md#DLM341146), [33](../../../act/public/1962/133-maori-welfare-act-1962.md#DLM341147), or [35](../../../act/public/1962/133-maori-welfare-act-1962.md#DLM341158) of the Act and the Committee decides to deal with the matter otherwise than under the [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742), the procedure under this regulation shall apply.
+(1) Where in the opinion of a Maori Committee there is prima facie evidence of the commission of an offence by a Maori under [sections 30](../../../act/public/1962/133-maori-welfare-act-1962.md#DLM341144), [32](../../../act/public/1962/133-maori-welfare-act-1962.md#DLM341146), [33](../../../act/public/1962/133-maori-welfare-act-1962.md#DLM341147), or [35](../../../act/public/1962/133-maori-welfare-act-1962.md#DLM341158) of the Act and the Committee decides to deal with the matter otherwise than under the [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902), the procedure under this regulation shall apply.
 
 (2) The Committee shall serve or cause to be served upon the person concerned either personally or by prepaid registered post a notice of charge worded in accordance with the form of the [Schedule](#DLM18890) or to the like effect.
 
@@ -190,9 +190,9 @@ provided that no penalty shall be imposed unless the members of the Maori Commit
 - (e) the final addresses and submissions. If the person charged has called or given evidence, he or his representative shall be heard first, but if he has not called or given evidence the person prosecuting the charge shall be heard first:
 - (f) deliberation and adjudication by the members of the Committee.
 
-(7) No penalty imposed at a hearing under this regulation shall exceed £10:
+(7) No penalty imposed at a hearing under this regulation shall exceed $20:
 
-provided that if the members of the Committee are not unanimous in their finding, the majority of them may impose a penalty not exceeding £5.
+provided that if the members of the Committee are not unanimous in their finding, the majority of them may impose a penalty not exceeding $10.
 
 (8) If a penalty is imposed in the absence of the person charged, advice of the imposition of the penalty shall be posted to him by prepaid registered post not later than the next working day following the date of the hearing.
 
@@ -200,6 +200,7 @@ provided that if the members of the Committee are not unanimous in their finding
 
 <details><summary>Amendment history</summary>
 
+- Regulation 8(1): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Regulation 8(9): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 
 </details>
@@ -305,7 +306,7 @@ Date of notification in *Gazette*: 6 June 1963.
 
 ### 1 General
 
-This is a reprint of the Maori Community Development Regulations 1963. The reprint incorporates all the amendments to the regulations as at 26 April 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Maori Community Development Regulations 1963. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -345,6 +346,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Relationships (Statutory References) Act 2005 (2005 No 3): [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004)
 
