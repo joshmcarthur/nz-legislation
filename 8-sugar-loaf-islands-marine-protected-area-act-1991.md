@@ -9,9 +9,9 @@ assent: "1991-03-21"
 
 # Sugar Loaf Islands Marine Protected Area Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/8-sugar-loaf-islands-marine-protected-area-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/8-sugar-loaf-islands-marine-protected-area-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/8-sugar-loaf-islands-marine-protected-area-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/8/en/2012-02-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/8-sugar-loaf-islands-marine-protected-area-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/8-sugar-loaf-islands-marine-protected-area-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/8-sugar-loaf-islands-marine-protected-area-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/8/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 February 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 21 March 1991
 
@@ -170,10 +170,16 @@ in respect of the New Plymouth Power Station.
 - (b) carries on mining operations within the meaning of the Petroleum Act 1937 in the petroleum mining exclusion area; or
 - (c) anchors in the Protected Area in contravention of [section 9](#DLM228914).
 
-(2) Every person who commits an offence against subsection (1) is liable on summary conviction,—
+(2) Every person who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of a natural person, to imprisonment for a term not exceeding 1 year, or to a fine not exceeding $10,000:
 - (b) in the case of a body corporate, to a fine not exceeding $80,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 10(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM228916"></a>
 
@@ -209,7 +215,7 @@ in respect of the New Plymouth Power Station.
 
 ### 1 General
 
-This is a reprint of the Sugar Loaf Islands Marine Protected Area Act 1991. The reprint incorporates all the amendments to the Act as at 25 February 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Sugar Loaf Islands Marine Protected Area Act 1991. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -251,6 +257,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Sugar Loaf Islands Marine Protected Area Amendment Act 2012](../2012/19-sugar-loaf-islands-marine-protected-area-amendment-act-2012.md#DLM4015102) (2012 No 19)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Conservation Amendment Act (No 2) 1996 (1996 No 14): section 11
 
