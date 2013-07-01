@@ -9,11 +9,17 @@ assent: "1918-12-10"
 
 # Military Decorations and Distinctive Badges Act 1918
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1918/3-military-decorations-and-distinctive-badges-act-1918.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1918/3-military-decorations-and-distinctive-badges-act-1918.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1918/3-military-decorations-and-distinctive-badges-act-1918.md) · [Official version](https://www.legislation.govt.nz/act/public/1918/3/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1918/3-military-decorations-and-distinctive-badges-act-1918.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1918/3-military-decorations-and-distinctive-badges-act-1918.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1918/3-military-decorations-and-distinctive-badges-act-1918.md) · [Official version](https://www.legislation.govt.nz/act/public/1918/3/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2013
 
 **Assent:** 10 December 1918
 
-This Act is administered in the Ministry of Defence
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+This Act is administered in the Ministry of Defence.
 
 An Act to prohibit the improper use or disposal of military decorations and other insignia
 
@@ -25,11 +31,11 @@ This Act may be cited as the Military Decorations and Distinctive Badges Act 191
 
 <a id="DLM190405"></a>
 
-#### 2
+#### 2 "Military decoration" defined
 
 <details><summary>Amendment history</summary>
 
-- Section 2 was repealed by section 2(1) of the Military Decorations and Distinctive Badges Amendment Act 1974.
+- Section 2: repealed, on 8 November 1974, by section 2(1) of the Military Decorations and Distinctive Badges Amendment Act 1974 (1974 No 105).
 
 </details>
 
@@ -37,11 +43,11 @@ This Act may be cited as the Military Decorations and Distinctive Badges Act 191
 
 <a id="DLM190407"></a>
 
-#### 3
+#### 3 Offences. Penalties
 
 <details><summary>Amendment history</summary>
 
-- Section 3 was repealed by section 2(1) of the Military Decorations and Distinctive Badges Amendment Act 1974.
+- Section 3: repealed, on 8 November 1974, by section 2(1) of the Military Decorations and Distinctive Badges Amendment Act 1974 (1974 No 105).
 
 </details>
 
@@ -51,15 +57,9 @@ This Act may be cited as the Military Decorations and Distinctive Badges Act 191
 
 #### 4 Governor-General may define and assign distinctive badges
 
-(1) The Governor-General may, by Order in Council gazetted, define a badge or badges and assign the same to be worn as a distinctive mark or marks only by the members of a society incorporated under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) of which the membership (other than honorary membership) is limited to persons or classes of persons who have served in Her Majesty's forces during a period when Her Majesty is or was at war, or who have rendered public service, whether civil or military, during such a period.
+(1) The Governor-General may, by Order in Council gazetted, define a badge or badges and assign the same to be worn as a distinctive mark or marks only by the members of a society incorporated under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) of which the membership (other than honorary membership) is limited to persons or classes of persons who have served in His Majesty's Forces during a period when His Majesty is or was at war, or who have rendered public service, whether civil or military, during such a period.
 
 (2) It shall not be lawful for any person other than a member of the incorporated society to which a badge is assigned under the foregoing provisions of this section to wear such badge or any colourable imitation thereof, or to pretend in any manner to be entitled to wear such badge.
-
-<details><summary>Amendment history</summary>
-
-- In subsection (1) the references to “Her Majesty's” and “Her Majesty” have been updated from “His Majesty's” and “His Majesty”
-
-</details>
 
 <a id="DLM190411"></a>
 
@@ -67,13 +67,13 @@ This Act may be cited as the Military Decorations and Distinctive Badges Act 191
 
 (1) In this section the term **military decoration** means any medal, clasp, badge, ribbon, stripe, emblem, or decoration issued, supplied, or authorised, or purporting or reputed to be issued, supplied, or authorised, by a naval, military, or air force authority, whether in New Zealand or in any other Commonwealth country; but does not include an ordinary regimental badge or any brooch or ornament representing such a badge.
 
-(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $500—
+(2) Every person commits an offence and is liable on conviction to a fine not exceeding $500—
 
-- (a) Who represents himself, contrary to the fact, to be a person who is or has been entitled to wear or use any military decoration; or
-- (b) Who wears or uses any medal, clasp, badge, ribbon, stripe, emblem, or decoration that is intended or is likely, by reason of its appearance or in any other manner, to cause any person to believe, contrary to the fact, that it is a military decoration; or
-- (c) Who, without reasonable excuse, supplies or offers to supply—
-  - (i) Any military decoration; or
-  - (ii) Any medal, clasp, badge, ribbon, stripe, emblem, or decoration that is intended or is likely, by reason of its appearance or in any other manner, to cause any person to believe, contrary to the fact, that it is a military decoration—
+- (a) who represents himself, contrary to the fact, to be a person who is or has been entitled to wear or use any military decoration; or
+- (b) who wears or uses any medal, clasp, badge, ribbon, stripe, emblem, or decoration that is intended or is likely, by reason of its appearance or in any other manner, to cause any person to believe, contrary to the fact, that it is a military decoration; or
+- (c) who, without reasonable excuse, supplies or offers to supply—
+  - (i) any military decoration; or
+  - (ii) any medal, clasp, badge, ribbon, stripe, emblem, or decoration that is intended or is likely, by reason of its appearance or in any other manner, to cause any person to believe, contrary to the fact, that it is a military decoration—
 
   to any person who is not authorised to wear or use that military decoration.
 
@@ -81,17 +81,18 @@ This Act may be cited as the Military Decorations and Distinctive Badges Act 191
 
 <details><summary>Amendment history</summary>
 
-- This section was inserted by section [46(1)](../1981/113-summary-offences-act-1981.md#DLM53741) of the Summary Offences Act 1981.
+- Section 4A: inserted, on 1 February 1982, by [section 46(1)](../1981/113-summary-offences-act-1981.md#DLM53741) of the Summary Offences Act 1981 (1981 No 113).
+- Section 4A(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
 <a id="DLM190414"></a>
 
-#### 5
+#### 5 Recognition of Boy Scouts' Association. Offence of unlawfully wearing uniform or badge of Boy Scouts' Association
 
 <details><summary>Amendment history</summary>
 
-- Section 5 was repealed by section 7 of the Scout Association of New Zealand Amendment Act 1967 (P).
+- Section 5: repealed, on 24 November 1967, by section 7 of the Scout Association of New Zealand Amendment Act 1967 (1967 No 3 (P)).
 
 </details>
 
@@ -101,10 +102,27 @@ This Act may be cited as the Military Decorations and Distinctive Badges Act 191
 
 #### 6 Penalties
 
-Every person who commits an offence against section [4](#DLM190409) of this Act is liable on summary conviction to imprisonment for a period not exceeding one month, or to a fine not exceeding $40.
+Every person who commits an offence against [section 4](#DLM190409) is liable on conviction to imprisonment for a period not exceeding 1 month, or to a fine not exceeding 20 pounds.
 
 <details><summary>Amendment history</summary>
 
-- The words “section [4](#DLM190409) of this Act” were substituted for the words “either of the 2 last preceding sections” by section [46(2)](../1981/113-summary-offences-act-1981.md#DLM53741) of the Summary Offences Act 1981, and the expression “$40” was substituted for the words “twenty pounds” by section [7](../1964/27-decimal-currency-act-1964.md#DLM351265) of the Decimal Currency Act 1964.
+- Section 6: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 6: amended, on 1 February 1982, by [section 46(2)](../1981/113-summary-offences-act-1981.md#DLM53741) of the Summary Offences Act 1981 (1981 No 113).
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Military Decorations and Distinctive Badges Act 1918. The eprint incorporates all the amendments to the Act as at 1 July 2013. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
