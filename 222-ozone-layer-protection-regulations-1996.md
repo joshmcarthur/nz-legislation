@@ -10,9 +10,9 @@ gazetted: "1996-08-15"
 
 # Ozone Layer Protection Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/222/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/222/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 1 July 2013
 
 Michael Hardie Boys, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry of Justice.
+These regulations are administered by the Ministry for the Environment.
 
 Pursuant to [Part 3](../../../act/public/1996/40-ozone-layer-protection-act-1996.md#DLM391913) of the Ozone Layer Protection Act 1996, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council and on the recommendation of the Minister for the Environment whose recommendation has been made—
 
@@ -816,10 +816,11 @@ The Minister shall publish, in the annual report required under the Act, a list 
 
 #### 37 Offence to fail to notify importation or exportation of bulk recycled substance
 
-Every person commits an offence, and is liable on summary conviction to a fine not exceeding $5,000 who knowingly or without lawful justification or excuse fails to notify the EPA of the importation or exportation of any bulk recycled substance.
+Every person commits an offence, and is liable on conviction to a fine not exceeding $5,000 who knowingly or without lawful justification or excuse fails to notify the EPA of the importation or exportation of any bulk recycled substance.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 37: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Regulation 37: amended, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
 
 </details>
@@ -1255,9 +1256,7 @@ Where a range of ODPs is indicated, the highest ODP value in that range shall be
 
   I am satisfied, on an application made by \[*full name*\] on \[*date*\] that there are reasonable grounds for believing that there are in or on the premises \[*description of premises*\] the following thing that (or things, each of which) is:
 
-  |  |
-  | --- |
-  | *Select the applicable paragraph(s).* |
+  *Select the applicable paragraph(s).*
 
   - (a) a substance that has been imported, manufactured, or sold in contravention of the [Ozone Layer Protection Act 1996](../../../act/public/1996/40-ozone-layer-protection-act-1996.md#DLM391468) (the **Act**):
   - (b) a document or other record in respect of which there are reasonable grounds to believe that it may be evidence of the commission of an offence against the Act: \[*description of thing(s)*\].
@@ -1981,7 +1980,7 @@ Date of notification in *Gazette*: 15 August 1996.
 
 ### 1 General
 
-This is a reprint of the Ozone Layer Protection Regulations 1996. The reprint incorporates all the amendments to the regulations as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Ozone Layer Protection Regulations 1996. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2023,6 +2022,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Ozone Layer Protection Amendment Regulations 2012](../2012/256-ozone-layer-protection-amendment-regulations-2012.md#DLM4679042) (SR 2012/256)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Environmental Protection Authority Act 2011 (2011 No 14): [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291)
 
