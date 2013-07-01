@@ -10,9 +10,9 @@ gazetted: "2011-05-26"
 
 # Legal Services (Quality Assurance) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/145-legal-services-quality-assurance-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/145-legal-services-quality-assurance-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/145-legal-services-quality-assurance-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/145/en/2012-07-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/145-legal-services-quality-assurance-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/145-legal-services-quality-assurance-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/145-legal-services-quality-assurance-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/145/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 July 2012
+**Version as at:** 1 July 2013
 
 Anand Satyanand, Governor-General
 
@@ -59,6 +59,11 @@ These regulations come into force on 1 July 2011.
 - (a) in relation to [Part 2](#DLM3744304), the chairperson of the selection committee appointed under [section 78(2)(a)](../../../act/public/2011/4-legal-services-act-2011.md#DLM3142913) of the Act:
 - (b) in relation to [Part 3](#DLM3744307), the chairperson of the performance review committee appointed under [section 79(5)](../../../act/public/2011/4-legal-services-act-2011.md#DLM3142914) of the Act
 
+**existing provider** means an applicant who—
+
+- (a) is a provider; or
+- (b) has been a provider and whose approval to provide legal aid services or specified legal services expired no more than 6 months before the date on which the application is made
+
 **prescribed manner** means in the manner prescribed by the Secretary
 
 **provider** means a person who is approved by the Secretary to provide legal aid services, or specified legal services, or both
@@ -67,7 +72,13 @@ These regulations come into force on 1 July 2011.
 
 **Secretary** means the Secretary for Justice.
 
-(2) Any term that is defined in the [Act](../../../act/public/2011/4-legal-services-act-2011.md#DLM3142702) and used, but not defined, in these regulations has the same meaning as in the Act.
+(2) Any term that is defined in the Act and used, but not defined, in these regulations has the same meaning as in the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1) **existing provider**: inserted, on 1 July 2013, by [regulation 4](../2013/187-legal-services-quality-assurance-amendment-regulations-2013.md#DLM5201820) of the Legal Services (Quality Assurance) Amendment Regulations 2013 (SR 2013/187).
+
+</details>
 
 <a id="DLM3744352"></a>
 
@@ -90,7 +101,18 @@ These regulations come into force on 1 July 2011.
 - (a) provide evidence of the applicant's current practising certificate; and
 - (b) include information about any complaints upheld against the applicant under the [Lawyers and Conveyancers Act 2006](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938).
 
+(1A) An applicant need not comply with subclause (1) if the applicant—
+
+- (a) is an existing provider; and
+- (b) has received written notice from the Secretary that compliance with that provision is not required.
+
 (2) If the applicant is applying for approval to provide legal aid services as an employment advocate, the applicant must provide documentary evidence of his or her membership of the Employment Law Institute of New Zealand Inc.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(1A): inserted, on 1 July 2013, by [regulation 5](../2013/187-legal-services-quality-assurance-amendment-regulations-2013.md#DLM5201823) of the Legal Services (Quality Assurance) Amendment Regulations 2013 (SR 2013/187).
+
+</details>
 
 <a id="DLM3744326"></a>
 
@@ -217,6 +239,47 @@ These regulations come into force on 1 July 2011.
 
 </details>
 
+### Fit and proper persons
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2013, by [regulation 6](../2013/187-legal-services-quality-assurance-amendment-regulations-2013.md#DLM5201824) of the Legal Services (Quality Assurance) Amendment Regulations 2013 (SR 2013/187).
+
+</details>
+
+<a id="DLM5452407"></a>
+
+#### 9C Applicant must be fit and proper person
+
+(1) Every applicant must satisfy the Secretary that he or she is a fit and proper person to provide legal aid services or specified legal services.
+
+(2) For the purposes of subclause (1), an applicant must provide to the Secretary—
+
+- (a) details of any conviction of the applicant for an offence punishable by imprisonment; and
+- (b) details of any complaint upheld against the applicant under the Act or the former Act.
+
+(3) In deciding whether an applicant meets the criterion in subclause (1), the Secretary must be satisfied that—
+
+- (a) any convictions of the applicant, when considered individually or together, would not adversely affect—
+  - (i) the applicant's relationship with a client who is an aided person; or
+  - (ii) the integrity of the legal services system; and
+- (b) any complaints upheld against the applicant under the Act or the former Act, when considered individually or together, would not—
+  - (i) adversely affect the integrity of the legal services system; or
+  - (ii) breach any practice standards; and
+- (c) any complaints upheld against the applicant under the [Lawyers and Conveyancers Act 2006](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938), when considered individually or together, would not—
+  - (i) adversely affect the integrity of the legal services system; or
+  - (ii) breach any practice standards.
+
+(4) An applicant need not comply with subclause (2)(b) if the applicant has received written notice from the Secretary that compliance with that provision is not required.
+
+(5) If the Secretary gives notice that an applicant is not required to comply with subclause (2)(b), subclause (3)(b) does not apply.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9C: inserted, on 1 July 2013, by [regulation 6](../2013/187-legal-services-quality-assurance-amendment-regulations-2013.md#DLM5201824) of the Legal Services (Quality Assurance) Amendment Regulations 2013 (SR 2013/187).
+
+</details>
+
 ### Conditions that may be imposed by Secretary
 
 <a id="DLM3744360"></a>
@@ -269,10 +332,10 @@ These regulations come into force on 1 July 2011.
 
 #### 13 Confidentiality
 
-A selection committee must keep confidential all information provided or disclosed to it under the [Act](../../../act/public/2011/4-legal-services-act-2011.md#DLM3142702) or these regulations except to the extent that disclosure is—
+A selection committee must keep confidential all information provided or disclosed to it under the Act or these regulations except to the extent that disclosure is—
 
-- (a) required to enable the committee to carry out its obligations and duties under the [Act](../../../act/public/2011/4-legal-services-act-2011.md#DLM3142702) or these regulations; or
-- (b) otherwise compelled by a law other than the [Act](../../../act/public/2011/4-legal-services-act-2011.md#DLM3142702) or these regulations.
+- (a) required to enable the committee to carry out its obligations and duties under the Act or these regulations; or
+- (b) otherwise compelled by a law other than the Act or these regulations.
 
 <a id="DLM3744364"></a>
 
@@ -342,8 +405,8 @@ The quorum of a selection committee is 3 members.
 
 The performance review committee must keep confidential all information provided or disclosed to it under the Act or these regulations except to the extent that disclosure is—
 
-- (a) required to enable the committee to carry out its obligations and duties under the [Act](../../../act/public/2011/4-legal-services-act-2011.md#DLM3142702) or these regulations; or
-- (b) otherwise compelled by a law other than the [Act](../../../act/public/2011/4-legal-services-act-2011.md#DLM3142702) or these regulations.
+- (a) required to enable the committee to carry out its obligations and duties under the Act or these regulations; or
+- (b) otherwise compelled by a law other than the Act or these regulations.
 
 <a id="DLM3744371"></a>
 
@@ -448,184 +511,183 @@ A person who has made an application for review to the Review Authority may, at 
 
 [r 6](#DLM3744326)
 
+<details><summary>Amendment history</summary>
+
+- Schedule: replaced, on 1 July 2013, by [regulation 7](../2013/187-legal-services-quality-assurance-amendment-regulations-2013.md#DLM5201808) of the Legal Services (Quality Assurance) Amendment Regulations 2013 (SR 2013/187).
+
+</details>
+
 ### Experience and competence requirements for criminal matters
 
-<a id="DLM3744381"></a>
+<a id="DLM5452414"></a>
 
 #### 1 Experience and competence requirements for criminal matters
 
-(1) In this clause and [clauses 2 to 7](#DLM3744328),—
+(1) In this clause and [clauses 2 to 7](#DLM5452423),—
 
-**Category 1 criminal proceedings** means any—
+**approval level 1 criminal proceedings** means—
 
-- (a) proceeding, other than a jury trial or preliminary hearing for an offence, held in a District Court or the High Court; or
-- (b) proceeding in a Youth Court
+- (a) any proceeding—
+  - (i) for which the procedure for trial is the Judge-alone trial procedure; and
+  - (ii) that is not a Crown prosecution; and
+- (b) any proceeding in a Youth Court
 
-**Category 2 criminal proceedings** means any trial or indictment—
+**approval level 2 criminal proceedings** means any proceeding—
 
-- (a) before a jury or before a Judge alone; and
-- (b) where the person charged may be liable to a penalty of up to 10 years' imprisonment
+- (a) that is a Crown prosecution; and
+- (b) where the person charged may be liable to a penalty of no more than 10 years' imprisonment
 
-**Category 3 criminal proceedings** means any trial or indictment—
+**approval level 3 criminal proceedings** means any proceeding—
 
-- (a) before a jury or before a Judge alone; and
-- (b) where the person charged may be liable to a penalty of more than 10 years' imprisonment
+- (a) that is a Crown prosecution; and
+- (b) where the person charged may be liable to a penalty of more than 10 years' imprisonment; and
+- (c) that is not an approval level 4 criminal proceeding
 
-**Category 4 criminal proceedings** means any trial or indictment—
+**approval level 4 criminal proceedings** means any proceeding where the person charged—
 
-- (a) before a jury or before a Judge alone; and
-- (b) where the person charged may be liable to a sentence of—
-  - (i) life imprisonment; or
-  - (ii) preventive detention.
+- (a) is charged with—
+  - (i) an offence listed in [Schedule 1](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360716) of the Criminal Procedure Act 2011; or
+  - (ii) any offence not listed in that schedule that is punishable by imprisonment for life; or
+- (b) may be liable to a sentence of preventive detention; or
+- (c) would, if convicted, be subject to additional consequences under [section 86D](../../../act/public/2002/9-sentencing-act-2002.md#DLM3023017) of the Sentencing Act 2002.
 
-(2) An applicant who has the experience and competence required for a particular category of criminal proceedings has the experience and competence required for any category of criminal proceedings below that category.
+(2) An applicant who has the experience and competence required for a particular level of criminal proceedings has the experience and competence required for any level of criminal proceedings below that level.
 
-<details><summary>Amendment history</summary>
+(3) Any term that is defined in the [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902) and used, but not defined, in this schedule has the same meaning as in that Act.
 
-- Schedule clause 1(2): substituted, on 8 September 2011, by [regulation 7](269-legal-services-quality-assurance-amendment-regulations-2011.md#DLM3920921) of the Legal Services (Quality Assurance) Amendment Regulations 2011 (SR 2011/269).
+<a id="DLM5452423"></a>
 
-</details>
+#### 2 Approval level 1 criminal proceedings
 
-<a id="DLM3744390"></a>
+For approval level 1 criminal proceedings, the applicant must—
 
-#### 2 Category 1 criminal proceedings
+- (a) have at least 12 months' recent experience in criminal law practice; and
+- (b) have appeared as counsel with substantial and active involvement in at least 3 trials in criminal proceedings.
 
-For category 1 criminal proceedings, the applicant must have—
+<a id="DLM5452424"></a>
 
-- (a) at least 12 months' recent experience in criminal law practice; and
-- (b) appeared as counsel with substantial and active involvement in at least 3 defended hearings.
+#### 3 Approval level 2 criminal proceedings
 
-<a id="DLM3744391"></a>
+For approval level 2 criminal proceedings, the applicant must—
 
-#### 3 Category 2 criminal proceedings
+- (a) have at least 24 months' recent experience working on approval level 1 criminal proceedings; and
+- (b) have appeared as counsel with substantial and active involvement in at least 3 trials in proceedings that are Crown prosecutions.
 
-For category 2 criminal proceedings, the applicant must have—
+<a id="DLM5452425"></a>
 
-- (a) at least 24 months' recent experience working on category 1 criminal proceedings; and
-- (b) appeared as counsel with substantial and active involvement in at least 3 trials on indictment before a jury or before a Judge alone.
+#### 4 Approval level 3 criminal proceedings
 
-<a id="DLM3744392"></a>
+For approval level 3 criminal proceedings, the applicant must—
 
-#### 4 Category 3 criminal proceedings
+- (a) have at least 36 months' recent experience working on approval level 2 criminal proceedings; and
+- (b) have appeared as counsel with substantial and active involvement in at least 4 approval level 3 or 4 criminal proceedings where—
+  - (i) at least 1 charge carries a maximum penalty of 10 years’ imprisonment or more; or
+  - (ii) the person charged is likely to face cumulative sentences of more than 10 years' imprisonment.
 
-For category 3 criminal proceedings, the applicant must have—
+<a id="DLM5452426"></a>
 
-- (a) at least 36 months' recent experience working on category 2 criminal proceedings; and
-- (b) appeared as counsel with substantial and active involvement in at least 4 category 3 or 4 criminal proceedings where—
-  - (i) at least 1 charge carries a maximum penalty of more than 10 years’ imprisonment (except life imprisonment or where the defendant, if convicted, is liable to preventive detention); or
-  - (ii) the defendant is likely to face cumulative sentences of more than 10 years' imprisonment.
+#### 5 Approval level 4 criminal proceedings
 
-<a id="DLM3744393"></a>
+For approval level 4 criminal proceedings, the applicant must—
 
-#### 5 Category 4 criminal proceedings
+- (a) have at least 24 months' recent experience working on approval level 3 criminal proceedings; and
+- (b) have appeared as counsel with substantial and active involvement in at least 4 approval level 3 or 4 criminal proceedings where at least 1 of those proceedings is an approval level 4 criminal proceeding.
 
-(1) For category 4 criminal proceedings, the applicant must have—
+<a id="DLM5452427"></a>
 
-- (a) at least 24 months' recent experience working on category 3 criminal proceedings; and
-- (b) appeared as counsel with substantial and active involvement in at least 4 category 3 or 4 criminal proceedings where at least 1 of those proceedings is a category 4 criminal proceeding.
+#### 6 Experience requirements for duty lawyer scheme
 
-(2) *\[Revoked\]*
+For services under the duty lawyer scheme, the applicant must—
 
-<details><summary>Amendment history</summary>
+- (a) have at least 6 months' recent experience in criminal law practice; and
+- (b) have appeared as counsel with substantial and active involvement in at least—
+  - (i) 1 pre-trial hearing; and
+  - (ii) 1 hearing at which an opposed application for bail was made; and
+  - (iii) 1 trial conducted by or on behalf of the New Zealand Police before a Judge alone; and
+  - (iv) 1 sentencing hearing at which a plea in mitigation was made; and
+- (c) have successfully completed a course of training for duty lawyers that is conducted by the New Zealand Law Society, unless the Secretary has given written notice to the applicant that the applicant is not required to complete such a course of training.
 
-- Schedule clause 5(1)(b): substituted, on 20 October 2011, by [regulation 5(1)](319-legal-services-quality-assurance-amendment-regulations-no-2-2011.md#DLM3996108) of the Legal Services (Quality Assurance) Amendment Regulations (No 2) 2011 (SR 2011/319).
-- Schedule clause 5(2): revoked, on 20 October 2011, by [regulation 5(2)](319-legal-services-quality-assurance-amendment-regulations-no-2-2011.md#DLM3996108) of the Legal Services (Quality Assurance) Amendment Regulations (No 2) 2011 (SR 2011/319).
-
-</details>
-
-<a id="DLM3744394"></a>
-
-#### 6 Experience requirements for duty solicitor scheme
-
-For services under the duty solicitor scheme, the applicant must have—
-
-- (a) at least 12 months' recent experience in criminal law practice; and
-- (b) appeared as counsel with substantial and active involvement in at least 3 defended hearings.
-
-<a id="DLM3744395"></a>
+<a id="DLM5452428"></a>
 
 #### 7 Police detention legal assistance scheme
 
-For services under the Police detention legal assistance scheme, the applicant must have—
+For services under the Police detention legal assistance scheme, the applicant must—
 
-- (a) at least 24 months' recent experience working on category 1 criminal proceedings; and
-- (b) appeared as counsel with substantial and active involvement in at least 3 trials on indictment before a jury or before a Judge alone.
+- (a) have at least 24 months' recent experience working on approval level 1 criminal proceedings; and
+- (b) have appeared as counsel with substantial and active involvement in at least 3 trials in proceedings that are Crown prosecutions.
 
 ### Experience and competence requirements for civil matters
 
-<a id="DLM3744397"></a>
+<a id="DLM5452430"></a>
 
 #### 8 Civil
 
-For civil proceedings, the applicant must have—
+For civil proceedings, the applicant must—
 
-- (a) at least 18 months' recent experience working on civil cases; and
-- (b) appeared as counsel with substantial and active involvement in at least 3 civil proceedings; and
-- (c) assisted in the preparation of at least 2 other civil proceedings.
+- (a) have at least 18 months' recent experience working on civil cases; and
+- (b) have appeared as counsel with substantial and active involvement in at least 3 civil proceedings; and
+- (c) have assisted in the preparation of at least 2 other civil proceedings.
 
-<a id="DLM3744398"></a>
+<a id="DLM5452431"></a>
 
 #### 9 Family
 
-For family law proceedings, the applicant must have—
+For family law proceedings, the applicant must—
 
-- (a) at least 18 months' recent experience working on family cases; and
-- (b) had substantial and active involvement in at least 5 family cases of various types including, without limitation, interlocutory hearings, mediation conferences, judicial conferences, and proceedings where witnesses gave oral evidence.
+- (a) have at least 18 months' recent experience working on family cases; and
+- (b) have had substantial and active involvement in at least 5 family cases of various types including, without limitation, interlocutory hearings, mediation conferences, judicial conferences, and proceedings where witnesses gave oral evidence.
 
-<a id="DLM3744399"></a>
+<a id="DLM5452432"></a>
 
-#### 10 Māori Land Court, Māori Appellate Court, or Waitangi Tribunal
+#### 10 Māori Land Court and Māori Appellate Court
 
-For proceedings before the Māori Land Court, Māori Appellate Court, or Waitangi Tribunal, the applicant must have—
+For proceedings before the Māori Land Court or Māori Appellate Court, the applicant must—
 
-- (a) 18 months' recent experience working on Māori Land Court or Waitangi Tribunal cases; and
-- (b) had substantial and active involvement in at least 3 substantial Māori Land Court or Waitangi Tribunal proceedings, where at least 1 proceeding is a Waitangi Tribunal proceeding; and
-- (c) sound knowledge of the Treaty of Waitangi, Waitangi Tribunal jurisprudence and Māori land law; and
-- (d) an understanding of tikanga Māori and basic ability in te reo Māori.
+- (a) have 18 months' recent experience working on Māori Land Court cases; and
+- (b) have had substantial and active involvement in at least 3 substantial Māori Land Court proceedings; and
+- (c) have sound knowledge of the [Treaty of Waitangi](../../../act/public/1976/33-waitangi-day-act-1976.md#DLM439068) and Māori land law; and
+- (d) have an understanding of tikanga Māori and basic ability in te reo Māori.
 
-<a id="DLM3744500"></a>
+<a id="DLM5452433"></a>
 
-#### 11 Mental health
+#### 11 Waitangi Tribunal
 
-For mental health proceedings, the applicant must have—
+For proceedings before the Waitangi Tribunal, the applicant must—
 
-- (a) at least 24 months' recent experience working on family law or criminal law cases; and
-- (b) observed at least 3 completed mental health cases.
+- (a) have 18 months' recent experience working on Waitangi Tribunal cases; and
+- (b) have had substantial and active involvement in at least 3 substantial Waitangi Tribunal proceedings; and
+- (c) have sound knowledge of the [Treaty of Waitangi](../../../act/public/1976/33-waitangi-day-act-1976.md#DLM439068) and Waitangi Tribunal jurisprudence; and
+- (d) have an understanding of tikanga Māori and basic ability in te reo Māori.
 
-<a id="DLM3744501"></a>
+<a id="DLM5452434"></a>
 
-#### 12 Refugees and protected persons
+#### 12 Mental health
 
-For any refugee proceedings, the applicant must have—
+For mental health proceedings, the applicant must—
 
-- (a) at least 18 months' recent experience working on refugee and protected persons cases; and
-- (b) had substantial and active involvement in at least 5 cases at the Refugee Status Branch level; and
-- (c) actively participated in at least 1 proceeding before the Immigration and Protection Tribunal, the Deportation Review Tribunal, the Refugee Status Appeal Authority, or the Removal Review Authority.
+- (a) have at least 24 months' recent experience working on family law or criminal law cases; and
+- (b) have observed at least 3 completed mental health cases.
 
-<details><summary>Amendment history</summary>
+<a id="DLM5452435"></a>
 
-- Schedule clause 12 heading: replaced, on 2 July 2012, by [regulation 7(1)(a)](../2012/96-legal-services-quality-assurance-amendment-regulations-2012.md#DLM4462715) of the Legal Services (Quality Assurance) Amendment Regulations 2012 (SR 2012/96).
-- Schedule clause 12: amended, on 2 July 2012, by [regulation 7(1)(b)](../2012/96-legal-services-quality-assurance-amendment-regulations-2012.md#DLM4462715) of the Legal Services (Quality Assurance) Amendment Regulations 2012 (SR 2012/96).
-- Schedule clause 12(c): amended, on 2 July 2012, by [regulation 7(1)(c)](../2012/96-legal-services-quality-assurance-amendment-regulations-2012.md#DLM4462715) of the Legal Services (Quality Assurance) Amendment Regulations 2012 (SR 2012/96).
+#### 13 Refugees and protected persons
 
-</details>
+For any refugee proceedings, the applicant must—
+
+- (a) have at least 18 months' recent experience working on refugee and protected persons cases; and
+- (b) have had substantial and active involvement in at least 5 cases at the Refugee Status Branch level; and
+- (c) have actively participated in at least 1 proceeding before the Immigration and Protection Tribunal, the Deportation Review Tribunal, the Refugee Status Appeals Authority, or the Removal Review Authority.
 
 ### Experience and competence requirements in relation to appeals (civil or criminal)
 
-<a id="DLM3744503"></a>
+<a id="DLM5452437"></a>
 
-#### 13 Court of Appeal and Supreme Court
+#### 14 Court of Appeal and Supreme Court
 
-For proceedings before the Court of Appeal or Supreme Court, the applicant must have—
+For proceedings before the Court of Appeal or Supreme Court, the applicant must—
 
-- (a) at least 5 years' recent experience in litigation work; and
-- (b) had substantial and active involvement in 5 appeal proceedings of various types (including, without limitation, pre-trial hearings, Solicitor-General's appeal, and appeal by way of case stated), all of which must have been held in the High Court or in another higher court.
-
-<details><summary>Amendment history</summary>
-
-- Schedule clause 13(b): replaced, on 2 July 2012, by [regulation 7(2)](../2012/96-legal-services-quality-assurance-amendment-regulations-2012.md#DLM4462715) of the Legal Services (Quality Assurance) Amendment Regulations 2012 (SR 2012/96).
-
-</details>
+- (a) have at least 5 years' recent experience in litigation work; and
+- (b) have had substantial and active involvement in 5 appeal proceedings of various types (including, without limitation, pre-trial hearings, Solicitor-General's appeal, and appeal by way of case stated), all of which must have been held in the High Court or in another higher court.
 
 Michael Webster,<br>for Clerk of the Executive Council.
 
@@ -637,7 +699,7 @@ Date of notification in *Gazette*: 26 May 2011.
 
 ### 1 General
 
-This is a reprint of the Legal Services (Quality Assurance) Regulations 2011. The reprint incorporates all the amendments to the regulations as at 2 July 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Legal Services (Quality Assurance) Regulations 2011. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -649,7 +711,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -677,6 +739,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Legal Services (Quality Assurance) Amendment Regulations 2013](../2013/187-legal-services-quality-assurance-amendment-regulations-2013.md#DLM5201813) (SR 2013/187)
 
 [Legal Services (Quality Assurance) Amendment Regulations 2012](../2012/96-legal-services-quality-assurance-amendment-regulations-2012.md#DLM4462700) (SR 2012/96)
 
