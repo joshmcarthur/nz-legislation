@@ -9,9 +9,9 @@ assent: "1962-12-14"
 
 # Maori Community Development Act 1962
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/133-maori-welfare-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/133-maori-welfare-act-1962.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1962/133-maori-welfare-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/133/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/133-maori-welfare-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/133-maori-welfare-act-1962.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1962/133-maori-welfare-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/133/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2010
+**Version as at:** 1 July 2013
 
 **Former title:** Maori Welfare Act 1962
 
@@ -598,7 +598,13 @@ With respect to the books of account of Maori Associations, the following provis
 
 commits an offence against this Act.
 
-(2) Nothing in this section shall be construed to prevent a penalty being imposed on any person under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) in respect of an offence committed against section 3 of the Police Offences Act 1927, but no person shall be punished twice for the same offence.
+(2) Nothing in this section shall be construed to prevent a penalty being imposed on any person under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) in respect of an offence committed against section 3 of the Police Offences Act 1927, but no person shall be punished twice for the same offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 30(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM341145"></a>
 
@@ -644,7 +650,7 @@ A Maori Warden may at any reasonable time enter any licensed premises in any are
 
 (8) A Maori Committee for any area in which a meeting place is situated may, in respect of the meeting place, issue a written permit for the introduction of intoxicating liquor into the meeting place for the purpose of being consumed therein at any gathering of Maoris other than a gathering for the purposes of a dance. Any such permit shall prescribe the nature and place of the gathering and may contain such conditions as the Maori Committee thinks fit in respect of the supply and the consumption of liquor. A copy of every such permit shall be supplied to the senior constable for the area and the permit shall not have any effect until the copy is so supplied.
 
-(9) Nothing in this section shall be construed to prevent a penalty being imposed on any person under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) in respect of an offence committed against [section 59](../1939/39-statutes-amendment-act-1939.md#DLM228689) of the Statutes Amendment Act 1939, but no person shall be punished twice for the same offence.
+(9) Nothing in this section shall be construed to prevent a penalty being imposed on any person under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) in respect of an offence committed against [section 59](../1939/39-statutes-amendment-act-1939.md#DLM228689) of the Statutes Amendment Act 1939, but no person shall be punished twice for the same offence.
 
 (10) In subsection (6)(a), **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine.
 
@@ -654,6 +660,7 @@ A Maori Warden may at any reasonable time enter any licensed premises in any are
 - Section 33(6)(a): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 33(7): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 33(8): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 33(9): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 33(10): inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 
 </details>
@@ -690,11 +697,11 @@ provided that no person shall be deemed to have committed an offence under this 
 
 #### 36 Imposition of penalties by Maori Committees
 
-(1) If a Maori Committee is satisfied that an offence has been committed by a Maori against [section 30](#DLM341144), [section 32](#DLM341146), [section 33](#DLM341147), or [section 35](#DLM341158), it may authorise proceedings to be taken in a summary manner under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) in respect of the offence or it may, in its discretion, impose on the offender a penalty in respect thereof of such amount as it thinks fit, not exceeding 10 pounds:
+(1) If a Maori Committee is satisfied that an offence has been committed by a Maori against [section 30](#DLM341144), [section 32](#DLM341146), [section 33](#DLM341147), or [section 35](#DLM341158), it may authorise proceedings to be taken under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) in respect of the offence or it may, in its discretion, impose on the offender a penalty in respect thereof of such amount as it thinks fit, not exceeding 10 pounds:
 
-provided that no penalty shall be imposed by a Maori Committee under this subsection if the person charged elects to be dealt with summarily under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), and before imposing any penalty, the Committee shall make known to the offender his right of election and the nature of the charge against him.
+provided that no penalty shall be imposed by a Maori Committee under this subsection if the person charged elects to be dealt with under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902), and before imposing any penalty, the Committee shall make known to the offender his right of election and the nature of the charge against him.
 
-(2) No person shall have a penalty imposed on him under this section for an offence in respect of which summary proceedings have been taken under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) and no person shall have a penalty imposed on him under the Summary Proceedings Act 1957 for an offence for which a penalty has been imposed under this section.
+(2) No person shall have a penalty imposed on him under this section for an offence in respect of which proceedings have been taken under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) and no person shall have a penalty imposed on him under the Criminal Procedure Act 2011 for an offence for which a penalty has been imposed under this section.
 
 (3) For the purpose of investigating any offence referred to in subsection (1) and determining the amount of the penalty, a Maori Committee may, subject to any directions of the Minister, adopt such form of procedure as it may think suitable:
 
@@ -706,13 +713,17 @@ provided that that person may defend the proceedings, and in any such case the m
 
 (5) The amount of any penalties imposed by a Maori Committee under this section shall be paid to the Committee and shall form part of its funds.
 
-(6) The amount of any penalty imposed under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) pursuant to proceedings authorised in that behalf under this section, and the amount of any penalty so imposed on a person who has elected under this section to be dealt with summarily under that Act, shall be paid into the funds of the Maori Committee of the Maori Committee area within which the offence was committed:
+(6) The amount of any penalty imposed under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) pursuant to proceedings authorised in that behalf under this section, and the amount of any penalty so imposed on a person who has elected under this section to be dealt with under that Act, shall be paid into the funds of the Maori Committee of the Maori Committee area within which the offence was committed:
 
 provided that there shall be deducted from the amount of any such penalty and credited to the Ordinary Revenue Account of the Consolidated Fund an amount equal to 5% of the penalty.
 
 <details><summary>Amendment history</summary>
 
+- Section 36(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 36(1) proviso: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 36(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 36(4): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 36(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -748,7 +759,7 @@ Every Maori Association shall be a body corporate with perpetual succession and 
 
 #### 40 Associations may acquire land
 
-Any Maori Association may,, acquire any land or interest in land, whether by way of purchase, lease, or otherwise, for any communal purposes, and may sell, lease, sublease, mortgage, or otherwise dispose of any such land or interest so acquired.
+Any Maori Association may acquire any land or interest in land, whether by way of purchase, lease, or otherwise, for any communal purposes, and may sell, lease, sublease, mortgage, or otherwise dispose of any such land or interest so acquired.
 
 <details><summary>Amendment history</summary>
 
@@ -782,7 +793,13 @@ No member of a Maori Association shall be personally liable for any act done or 
 
 #### 42 Penalties
 
-Every person who commits an offence against this Act for which no penalty is specifically provided shall be liable on summary conviction to a fine not exceeding 20 pounds.
+Every person who commits an offence against this Act for which no penalty is specifically provided shall be liable on conviction to a fine not exceeding 20 pounds.
+
+<details><summary>Amendment history</summary>
+
+- Section 42: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM341173"></a>
 
@@ -866,7 +883,7 @@ The enactments specified in the [Schedule](#DLM341175) are hereby repealed.
 
 ### 1 General
 
-This is a reprint of the Maori Community Development Act 1962. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Maori Community Development Act 1962. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -906,6 +923,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113)
 
