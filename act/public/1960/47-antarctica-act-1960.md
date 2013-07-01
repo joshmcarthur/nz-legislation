@@ -9,9 +9,9 @@ assent: "1960-10-21"
 
 # Antarctica Act 1960
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/47-antarctica-act-1960.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1960/47-antarctica-act-1960.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1960/47-antarctica-act-1960.md) · [Official version](https://www.legislation.govt.nz/act/public/1960/47/en/1998-01-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/47-antarctica-act-1960.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1960/47-antarctica-act-1960.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1960/47-antarctica-act-1960.md) · [Official version](https://www.legislation.govt.nz/act/public/1960/47/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 January 1998
+**Version as at:** 1 July 2013
 
 **Assent:** 21 October 1960
 
@@ -23,7 +23,7 @@ A general outline of these changes is set out in the notes at the end of this re
 
 This Act is administered by the Ministry of Foreign Affairs and Trade.
 
-An Act to confer jurisdiction on the courts of New Zealand to deal with crimes committed in the Ross Dependency and certain other parts of Antarctica, and to restrict the jurisdiction of the courts in respect of acts or omissions in Antarctica of certain nationals of other countries
+An Act to confer jurisdiction on the courts of New Zealand to deal with offences committed in the Ross Dependency and certain other parts of Antarctica, and to restrict the jurisdiction of the courts in respect of acts or omissions in Antarctica of certain nationals of other countries
 
 <a id="DLM325098"></a>
 
@@ -75,34 +75,52 @@ An Act to confer jurisdiction on the courts of New Zealand to deal with crimes c
 
 <a id="DLM325216"></a>
 
-#### 3 Crimes committed in the Ross Dependency or in certain other parts of Antarctica
+#### 3 Offences committed in the Ross Dependency or in certain other parts of Antarctica
 
 (1) This section applies to any act done or omitted—
 
 - (a) in the Ross Dependency, by any person; or
 - (b) in any part of Antarctica, other than the Ross Dependency, that is not within the jurisdiction of any country, by any person who is a New Zealand citizen or a person ordinarily resident in New Zealand.
 
-(2) Subject to the provisions of this Act, where any person does or omits any act to which this section applies, and that act or omission would, if it occurred in New Zealand, be a crime under any enactment, whether passed before or after the passing of this Act, he commits a crime and is liable to be proceeded against and punished in the same manner in all respects as if the act or omission had occurred in New Zealand; and the courts of New Zealand shall have jurisdiction accordingly.
+(2) Subject to the provisions of this Act, where any person does or omits any act to which this section applies, and that act or omission would, if it occurred in New Zealand, be an offence under any enactment, whether passed before or after the passing of this Act, he commits an offence and is liable to be proceeded against and punished in the same manner in all respects as if the act or omission had occurred in New Zealand; and the courts of New Zealand shall have jurisdiction accordingly.
 
 (3) Notwithstanding anything in any other enactment, proceedings for the trial and punishment of any person who,—
 
-- (a) not being a New Zealand citizen or a person ordinarily resident in New Zealand, is charged with having committed a crime in the Ross Dependency; or
-- (b) being a New Zealand citizen or a person ordinarily resident in New Zealand, is charged with having committed, in the Ross Dependency, a crime on board any ship or aircraft which is not a New Zealand ship or a New Zealand aircraft; or
-- (c) being a New Zealand citizen or a person ordinarily resident in New Zealand, is charged with having committed a crime in any other part of Antarctica, otherwise than on board a New Zealand ship or a New Zealand aircraft—
+- (a) not being a New Zealand citizen or a person ordinarily resident in New Zealand, is charged with having committed an offence in the Ross Dependency; or
+- (b) being a New Zealand citizen or a person ordinarily resident in New Zealand, is charged with having committed, in the Ross Dependency, an offence on board any ship or aircraft which is not a New Zealand ship or a New Zealand aircraft; or
+- (c) being a New Zealand citizen or a person ordinarily resident in New Zealand, is charged with having committed an offence in any other part of Antarctica, otherwise than on board a New Zealand ship or a New Zealand aircraft—
 
 shall not, by virtue only of the provisions of this Act, be instituted in any court except with the consent of the Attorney-General and on his certificate that it is expedient that the proceedings should be instituted:
 
-provided that a person so charged may be arrested, or a warrant for his arrest may be issued and executed, and he may be remanded in custody or on bail, notwithstanding that the consent of the Attorney-General to the institution of a prosecution for the crime has not been obtained; but no further or other proceedings shall be taken until that consent has been obtained.
+provided that a person so charged may be arrested, or a warrant for his arrest may be issued and executed, and he may be remanded in custody or on bail, notwithstanding that the consent of the Attorney-General to the institution of a prosecution for the offence has not been obtained; but no further or other proceedings shall be taken until that consent has been obtained.
+
+<details><summary>Amendment history</summary>
+
+- Section 3 heading: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 3(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 3(3)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 3(3)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 3(3)(c): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 3(3) proviso: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM325217"></a>
 
-#### 4 Crimes committed by certain New Zealand citizens in other parts of Antarctica
+#### 4 Offences committed by certain New Zealand citizens in other parts of Antarctica
 
 (1) This section applies to any act done or omitted in any part of Antarctica, other than the Ross Dependency, that is within the jurisdiction of any country by any New Zealand citizen who is an observer or exchanged scientist or a member of the staff accompanying any observer or exchanged scientist, while he is in that part of Antarctica for the purpose of exercising his functions.
 
-(2) Subject to the provisions of this Act, where any person does or omits any act to which this section applies, and that act or omission would, if it occurred in New Zealand, be a crime under any enactment, whether passed before or after the commencement of this section, he commits a crime and is liable to be proceeded against and punished in the same manner in all respects as if the act or omission had occurred in New Zealand; and the courts of New Zealand shall have jurisdiction accordingly.
+(2) Subject to the provisions of this Act, where any person does or omits any act to which this section applies, and that act or omission would, if it occurred in New Zealand, be an offence under any enactment, whether passed before or after the commencement of this section, he commits an offence and is liable to be proceeded against and punished in the same manner in all respects as if the act or omission had occurred in New Zealand; and the courts of New Zealand shall have jurisdiction accordingly.
 
 (3) The provisions of subsection (3) of [section 3](#DLM325216), so far as they are applicable, shall apply to proceedings for the trial and punishment of any person in respect of any act or omission to which this section applies.
+
+<details><summary>Amendment history</summary>
+
+- Section 4 heading: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 4(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM325218"></a>
 
@@ -314,7 +332,7 @@ Done at Washington this first day of December, one thousand nine hundred and fif
 
 ### 1 General
 
-This is a reprint of the Antarctica Act 1960. The reprint incorporates all the amendments to the Act as at 23 January 1998, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Antarctica Act 1960. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -354,6 +372,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Antarctica (Environmental Protection) Act 1994 (1994 No 119): [section 56(1)](../1994/119-antarctica-environmental-protection-act-1994.md#DLM343623)
 
