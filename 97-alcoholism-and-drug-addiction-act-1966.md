@@ -9,9 +9,9 @@ assent: "1966-10-20"
 
 # Alcoholism and Drug Addiction Act 1966
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md) · [Official version](https://www.legislation.govt.nz/act/public/1966/97/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md) · [Official version](https://www.legislation.govt.nz/act/public/1966/97/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 July 2013
 
 **Assent:** 20 October 1966
 
@@ -35,7 +35,7 @@ An Act to consolidate and amend the Reformatory Institutions Act 1909 and its am
 
 <details><summary>Amendment history</summary>
 
-- Section 1(2): Alcoholism and Drug Addiction Act 1966 brought into force, on 1 January 1969, by the Alcoholism and Drug Addiction Act 1966 Commencement Order 1968 (SR 1968/210).
+- Section 1(2): this Act brought into force, on 1 January 1969, by the Alcoholism and Drug Addiction Act Commencement Order 1968 (SR 1968/210).
 
 </details>
 
@@ -101,12 +101,12 @@ This Act shall apply, in the same way as it applies to an alcoholic, to any pers
 
 (3) Any such Order may at any time be revoked by the Governor-General by Order in Council; and thereupon the institution shall cease to be an institution under this Act as from the date specified in that behalf in the last-mentioned Order.
 
-[1909 No 33](../1909/33-rotoiti-validation-act-1909.md#DLM176917) ss [3](../1909/33-rotoiti-validation-act-1909.md#DLM176927), [4](../1909/33-rotoiti-validation-act-1909.md#DLM176930)
+1909 No 30 ss 3, 4
 
 <details><summary>Amendment history</summary>
 
-- Section 5(1) proviso: repealed, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
-- Section 5(2): repealed, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
+- Section 5(1) proviso: repealed, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Sector (Transfers) Act 1993 (1993 No 23).
+- Section 5(2): repealed, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Sector (Transfers) Act 1993 (1993 No 23).
 
 </details>
 
@@ -114,7 +114,7 @@ This Act shall apply, in the same way as it applies to an alcoholic, to any pers
 
 #### 6 Existing institutions
 
-Every institution which at the commencement of this Act is a certified Inebriates Home under the Reformatory Institutions Act 1909 shall be deemed to be a certified institution under this Act; and all the provisions of this Act shall apply thereto and to all persons received and detained therein, whether before or after the commencement of this Act:
+Every institution which at the commencement of this Act is a certified inebriates home under the Reformatory Institutions Act 1909 shall be deemed to be a certified institution under this Act; and all the provisions of this Act shall apply thereto and to all persons received and detained therein, whether before or after the commencement of this Act:
 
 provided that any person detained in any such institution at the commencement of this Act shall be discharged on the date on which he would have been discharged if this Act had not been passed unless an order is made under this Act for his discharge on an earlier date.
 
@@ -152,12 +152,12 @@ provided that any person detained in any such institution at the commencement of
 
 <details><summary>Amendment history</summary>
 
-- Section 7(1): substituted, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
+- Section 7(1): replaced, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Sector (Transfers) Act 1993 (1993 No 23).
 - Section 7(2): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 7(4): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 7(8): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 7(10): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 7(12): added, on 1 January 1969, by section 2 of the Alcoholism and Drug Addiction Amendment Act 1970 (1970 No 47).
+- Section 7(12): inserted (with effect on 1 January 1969), on 27 November 1970, by section 2 of the Alcoholism and Drug Addiction Amendment Act 1970 (1970 No 47).
 
 </details>
 
@@ -218,10 +218,10 @@ provided that any person detained in any such institution at the commencement of
 - Section 9(3): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 9(4): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 9(5): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 9(5): amended, on 27 November 1970, by section 3 of the Alcoholism and Drug Addiction Amendment Act 1970 (1970 No 47).
+- Section 9(5): amended (with effect on 1 January 1969), on 27 November 1970, by section 3 of the Alcoholism and Drug Addiction Amendment Act 1970 (1970 No 47).
 - Section 9(6): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 9(7): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 9(8): substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 9(8): replaced, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
 
@@ -253,7 +253,7 @@ provided that any person detained in any such institution at the commencement of
 
 (4) Except as provided in this section, the period of detention of any person shall be computed continuously from the date of his actual reception into the institution.
 
-1909 No 30 s 19; [1936 No 58](../1936/58-statutes-amendment-act-1936.md#DLM221336) s [67](../1936/58-statutes-amendment-act-1936.md#DLM221717)
+1909 No 30 s 19; 1936 No 58 [s 67](../1936/58-statutes-amendment-act-1936.md#DLM221717)
 
 <details><summary>Amendment history</summary>
 
@@ -359,7 +359,7 @@ Any patient may at any time while he is absent from the institution without lawf
 
 <details><summary>Amendment history</summary>
 
-- Section 17(1): amended, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
+- Section 17(1): amended, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Sector (Transfers) Act 1993 (1993 No 23).
 - Section 17(2)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -420,9 +420,9 @@ Where a patient is on leave of absence under paragraph (c) of subsection (1) of 
 - Section 20(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 20(2): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 20(3): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 20(5): added, on 9 October 1975, by section 2 of the Alcoholism and Drug Addiction Amendment Act 1975 (1975 No 60).
+- Section 20(5): inserted, on 9 October 1975, by section 2 of the Alcoholism and Drug Addiction Amendment Act 1975 (1975 No 60).
 - Section 20(5): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 20(6): added, on 9 October 1975, by section 2 of the Alcoholism and Drug Addiction Amendment Act 1975 (1975 No 60).
+- Section 20(6): inserted, on 9 October 1975, by section 2 of the Alcoholism and Drug Addiction Amendment Act 1975 (1975 No 60).
 - Section 20(6): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 
 </details>
@@ -472,11 +472,11 @@ Where a patient is on leave of absence under paragraph (c) of subsection (1) of 
 
 (4) Any person removed or absent under this section shall be deemed to remain subject to the order by which he was detained in the institution under this Act, and may at any time be returned to the institution by the managers or superintendent of the institution, or by any constable at the request of the managers or superintendent, or by any officer of any hospital or other institution to which he has been so removed.
 
-1909 No 30 s 20; [1936 No 58](../1936/58-statutes-amendment-act-1936.md#DLM221336) s [66](../1936/58-statutes-amendment-act-1936.md#DLM221716)
+1909 No 30 s 20; 1936 No 58 [s 66](../1936/58-statutes-amendment-act-1936.md#DLM221716)
 
 <details><summary>Amendment history</summary>
 
-- Section 22(1): amended, on 1 October 2002 by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
+- Section 22(1): amended, on 1 October 2002, by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 22(1): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 22(3): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 22(4): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
@@ -502,15 +502,16 @@ Where the managers of an institution where a patient is detained pursuant to an 
 
 #### 23 Appeals against order of District Court Judge
 
-All the provisions of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) in respect of appeals from convictions or orders shall apply, with the necessary modifications, to any order for detention and treatment or any order for the return or removal of a patient to an institution on the revocation of an order for leave of absence, made by a District Court Judge or a District Court under this Act, in the same manner as if the person ordered to be so detained and treated or returned or removed had been sentenced to detention within the meaning of the Summary Proceedings Act 1957:
+All the provisions of [Part 6](../2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Criminal Procedure Act 2011 in respect of appeals against sentence shall apply, with the necessary modifications, to any order for detention and treatment or any order for the return or removal of a patient to an institution on the revocation of an order for leave of absence, made by a District Court Judge or a District Court under this Act, in the same manner as if the person ordered to be so detained and treated or returned or removed had been sentenced to imprisonment:
 
 provided that an appeal under this section may be made at any time within 3 weeks after the date on which the order for detention and treatment or return or removal was signed by the District Court Judge.
 
-1909 No 30 s 30; 1918 No 8 s 13; [1957 No 87](../1957/87-summary-proceedings-act-1957.md#DLM310742) s [213](../1957/87-summary-proceedings-act-1957.md#DLM314305)
+1909 No 30 s 30; 1918 No 8 s 13; 1957 No 87 [s 213](../1957/87-summary-proceedings-act-1957.md#DLM314305)
 
 <details><summary>Amendment history</summary>
 
 - Section 23 heading: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 23: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 23: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 23 proviso: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 
@@ -522,13 +523,13 @@ provided that an appeal under this section may be made at any time within 3 week
 
 #### 24 Unlawful detention in institution
 
-Every person commits an offence against this Act and is liable to imprisonment for a term not exceeding 1 year or to a fine not exceeding $1,000, or to both, who wilfully detains any other person, or wilfully procures the detention of any other person, in an institution under this Act otherwise than in due course of law, or for a longer period than is authorised by law.
+Every person commits an offence against this Act and is liable on conviction to imprisonment for a term not exceeding 1 year or to a fine not exceeding $1,000, or to both, who wilfully detains any other person, or wilfully procures the detention of any other person, in an institution under this Act otherwise than in due course of law, or for a longer period than is authorised by law.
 
 1909 No 30 s 24; 1954 No 50 s 40(1)
 
 <details><summary>Amendment history</summary>
 
-- Section 24: amended, on 10 July 1967, pursuant to [section 7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) of the Decimal Currency Act 1964 (1964 No 27).
+- Section 24: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -648,15 +649,15 @@ Every medical certificate given for the purposes of this Act shall be evidence o
 
 <details><summary>Amendment history</summary>
 
-- Section 32(1)(c): substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 32(2): substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 32(4): substituted, on 1 October 2002 by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
+- Section 32(1)(c): replaced, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 32(2): replaced, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 32(4): replaced, on 1 October 2002 by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 32(4)(a): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 32(4)(b): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 32(5): added, on 1 October 2002 by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
+- Section 32(5): inserted, on 1 October 2002 by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 32(5)(a): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 32(5)(b): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 32(6): added, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 32(6): inserted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
 
@@ -712,11 +713,11 @@ No order, warrant, or other document made or issued in respect of any institutio
 
 #### 36 General penalty
 
-Every person who commits an offence against this Act for which no penalty is provided elsewhere than in this section is liable to imprisonment for a term not exceeding 3 months or to a fine not exceeding $200 or to both.
+Every person who commits an offence against this Act for which no penalty is provided elsewhere than in this section is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $200 or to both.
 
 <details><summary>Amendment history</summary>
 
-- Section 36: amended, on 10 July 1967, pursuant to [section 7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) of the Decimal Currency Act 1964 (1964 No 27).
+- Section 36: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -724,7 +725,13 @@ Every person who commits an offence against this Act for which no penalty is pro
 
 #### 37 Offences to be punishable on summary conviction
 
-Every offence against this Act or against any regulations made under this Act shall be punishable on summary conviction.
+<details><summary>Amendment history</summary>
+
+- Section 37: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
+*\[Repealed\]*
 
 ### Miscellaneous provisions
 
@@ -750,7 +757,7 @@ A person who does any act in pursuance or intended pursuance of any of the provi
 
 <details><summary>Amendment history</summary>
 
-- Section 38 : amended, on 1 April 1970, pursuant to section 129(1) of the Mental Health Act 1969 (1969 No 16).
+- Section 38: amended, on 1 April 1970, pursuant to section 129(1) of the Mental Health Act 1969 (1969 No 16).
 
 </details>
 
@@ -791,7 +798,6 @@ There shall be payable to medical practitioners, out of money appropriated by Pa
 <details><summary>Amendment history</summary>
 
 - Section 39(1)(h): amended, on 9 October 1975, by section 3(2) of the Alcoholism and Drug Addiction Amendment Act 1975 (1975 No 60).
-- Section 39(1)(i): amended, on 10 July 1967, pursuant to [section 7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) of the Decimal Currency Act 1964 (1964 No 27).
 
 </details>
 
@@ -799,7 +805,7 @@ There shall be payable to medical practitioners, out of money appropriated by Pa
 
 #### 40 Repeals and amendments
 
-(1) The enactments specified in the Schedule are hereby repealed.
+(1) The enactments specified in the [Schedule](#DLM1925808) are hereby repealed.
 
 (2) Every reference in any enactment, or in any regulation, order, or warrant, or in any document whatsoever, to a certified inebriates home or an inebriates home shall hereafter, unless the context otherwise requires, be read as a reference to an institution within the meaning of this Act.
 
@@ -821,27 +827,27 @@ There shall be payable to medical practitioners, out of money appropriated by Pa
 
 #### Statutes Amendment Act 1936 (1936 No 58) (1957 Reprint, Vol 13, pp 216, 226)
 
-[Sections 66 to 68](../1936/58-statutes-amendment-act-1936.md#DLM221716).
+*Amendment(s) incorporated in the [Act(s)](../1936/58-statutes-amendment-act-1936.md#DLM221716)*.
 
 <a id="DLM2041905"></a>
 
 #### Statutes Amendment Act 1944 (1944 No 25) (1957 Reprint, Vol 13, p 227)
 
-[Section 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1944/25-statutes-amendment-act-1944.md).
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1944/25-statutes-amendment-act-1944.md)*.
 
 <a id="DLM2041906"></a>
 
 #### Summary Proceedings Act 1957 (1957 No 87) (1957 Reprint, Vol 15, p 406)
 
-So much of [Schedule 3](../1957/87-summary-proceedings-act-1957.md#DLM314549) as relates to the Reformatory Institutions Act 1909.
+*Amendment(s) incorporated in the [Act(s)](../1957/87-summary-proceedings-act-1957.md#DLM314549)*.
 
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Alcoholism and Drug Addiction Act 1966. The reprint incorporates all the amendments to the Act as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Alcoholism and Drug Addiction Act 1966. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -851,7 +857,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -880,6 +886,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
+
 Policing Act 2008 (2008 No 72): [sections 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349), [130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
 Relationships (Statutory References) Act 2005 (2005 No 3): [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795)
@@ -894,7 +902,7 @@ Health and Disability Services (Safety) Act 2001 (2001 No 93): [section 58(1)](.
 
 Department of Justice (Restructuring) Act 1995 (1995 No 39): [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md)
 
-Health Reforms (Transitional Provisions) Act 1993 (1993 No 23): [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182)
+Health Sector (Transfers) Act 1993 (1993 No 23): [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182)
 
 Coroners Act 1988 (1988 No 111): [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
 
@@ -908,6 +916,4 @@ Alcoholism and Drug Addiction Amendment Act 1970 (1970 No 47)
 
 Mental Health Act 1969 (1969 No 16): section 129(1), (6)
 
-Alcoholism and Drug Addiction Act 1966 Commencement Order 1968 (SR 1968/210)
-
-Decimal Currency Act 1964 (1964 No 27): [section 7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265)
+Alcoholism and Drug Addiction Act Commencement Order 1968 (SR 1968/210)
