@@ -9,9 +9,9 @@ assent: "1971-11-12"
 
 # Armed Forces Discipline Act 1971
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/53-armed-forces-discipline-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/53-armed-forces-discipline-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/53-armed-forces-discipline-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/53/en/2012-03-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/53-armed-forces-discipline-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/53-armed-forces-discipline-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/53-armed-forces-discipline-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/53/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 March 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 12 November 1971
 
@@ -97,7 +97,7 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 
 **Chief of Defence Force** means the officer appointed under [section 8](../1990/28-defence-act-1990.md#DLM205885) of the Defence Act 1990
 
-**civil court** in relation to any offence, means a court exercising ordinary criminal jurisdiction in New Zealand; and includes a court of summary jurisdiction
+**civil court** in relation to any offence, means a court exercising ordinary criminal jurisdiction in New Zealand
 
 **civil custody** means the custody of the Police or other civil authority authorised to retain persons in civil custody; and includes confinement in a civil prison
 
@@ -332,6 +332,7 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 - Section 2(1) **cadet forces**: amended, on 28 July 1997, by [section 4](../1997/34-armed-forces-discipline-amendment-act-1997.md#DLM409940) of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
 - Section 2(1) **Chief Judge**: inserted, on 1 July 2009, by [section 4(13)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034015) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 2(1) **Chief of Defence Force**: inserted, on 28 July 1997, by [section 2](../1997/34-armed-forces-discipline-amendment-act-1997.md#DLM409938) of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
+- Section 2(1) **civil court**: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 2(1) **claim of right**: inserted, on 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 2(1) **colour of right**: repealed, on 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 2(1) **commanding officer**: substituted, on 1 July 2009, by [section 4(2)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034015) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
@@ -830,7 +831,7 @@ Army Act 1955 s 131 (UK); Air Force Act 1955 s 131 (UK); Naval Discipline Act 19
 (3) Notwithstanding anything to the contrary in this section, where—
 
 - (a) any person subject to this Act is charged with having committed an offence against [section 74](#DLM402781) in relation to any act or omission which would, if the act or omission had taken place in New Zealand, have constituted a civil offence within the meaning of that section; and
-- (b) the Act constituting that civil offence or, if that Act does not so provide, any other Act provides for a limited period within which an indictment or information may be laid in respect of that offence—
+- (b) the Act constituting that civil offence or, if that Act does not so provide, any other Act provides for a limited period within which a charging document may be filed in respect of that offence—
 
 that period of limitation shall apply in respect of the person charged with having committed an offence against the said [section 74](#DLM402781).
 
@@ -876,6 +877,7 @@ may be tried by the Court Martial at any time after the alleged commission of th
 - Section 20(1): substituted, on 1 July 2009, by [section 12(1)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034072) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 20(1A): inserted, on 1 July 2009, by [section 12(1)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034072) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 20(2): amended, on 1 July 2009, by [section 12(2)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034072) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 20(3)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 20(4): amended, on 1 July 2009, by [section 12(3)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034072) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 20(4)(a): substituted, on 1 July 2009, by [section 12(4)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034072) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 20(5): amended, on 1 July 2009, by [section 12(5)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034072) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
@@ -5227,8 +5229,8 @@ Provision may be made by orders made by the Chief of Defence Force, or by regula
 <details><summary>Amendment history</summary>
 
 - Section 145: substituted, on 1 July 2009, by [section 40](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034250) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 145 heading: amended, on 5 March 2012 (applying in relation to a proceeding for an offence that was committed before that date in accordance with the provisions of sections 397 and 399–401 of the Criminal Procedure Act 2011), by [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 145: amended, on 5 March 2012 (applying in relation to a proceeding for an offence that was committed before that date in accordance with the provisions of sections 397 and 399–401 of the Criminal Procedure Act 2011), by [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 145 heading: amended, on 5 March 2012 (applying in relation to a proceeding for an offence that was commenced before that date), by [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 145: amended, on 5 March 2012 (applying in relation to a proceeding for an offence that was commenced before that date), by [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -6406,7 +6408,7 @@ Army Act 1955 s 142 (UK); Air Force Act 1955 s 142 (UK)
 
 (1A) Subsection (1) does not limit [section 85](#DLM403017).
 
-(2) In every such case, the Registrar of the District Court shall make an appropriate entry in the criminal record book kept there; and on that entry being made, payment of the amount of the fine may be enforced as if the fine had been ordered to be paid by that court at the time of the filing of the certificate; and all enactments relating to fines imposed on summary conviction shall apply accordingly.
+(2) Once a certificate under subsection (1) is filed, the fine may be enforced in accordance with [Part 3](../1957/87-summary-proceedings-act-1957.md#DLM311863) of the Summary Proceedings Act 1957.
 
 1950 No 39 s 156; 1950 No 40 s 156; 1954 No 53 s 56
 
@@ -6415,8 +6417,7 @@ Army Act 1955 s 142 (UK); Air Force Act 1955 s 142 (UK)
 - Section 185 heading: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 185(1): substituted, on 1 July 2009, by [section 56(1)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034306) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 185(1A): inserted, on 1 July 2009, by [section 56(1)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034306) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 185(2): amended, on 1 July 2009, by [section 56(2)(a)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034306) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 185(2): amended, on 1 July 2009, by [section 56(2)(b)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034306) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 185(2): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -6527,9 +6528,9 @@ Subject to [section 186A](#DLM403873) all fines imposed under this Act shall, wh
 
 (3) If the question whether the accused is unfit to stand trial is to be determined before the trial, a special hearing must be held to ascertain whether the Court is satisfied of the matter specified in subsection (2).
 
-(4) If the Court is not satisfied of the matter specified in subsection (2), the Court must record a finding to that effect and discharge the accused.
+(4) If the Court is not satisfied of the matter specified in subsection (2), the Court must record a finding to that effect and dismiss the charge.
 
-(5) A discharge under subsection (4) does not amount to an acquittal.
+(5) *\[Repealed\]*
 
 (6) If the Court is satisfied of the matter specified in subsection (2), the Court must record a finding to that effect, and proceed to determine the matters specified in [section 188A](#DLM404018).
 
@@ -6540,7 +6541,9 @@ Subject to [section 186A](#DLM403873) all fines imposed under this Act shall, wh
 - Section 188(1): amended, on 1 July 2009, by [section 59(2)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034310) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 188(2): amended, on 1 July 2009, by [section 59(1)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034310) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 188(3): amended, on 1 July 2009, by [section 59(1)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034310) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 188(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 188(4): amended, on 1 July 2009, by [section 59(1)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034310) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 188(5): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 188(6): amended, on 1 July 2009, by [section 59(1)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034310) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 
 </details>
@@ -8105,7 +8108,7 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 ### 1 General
 
-This is a reprint of the Armed Forces Discipline Act 1971. The reprint incorporates all the amendments to the Act as at 5 March 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Armed Forces Discipline Act 1971. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -8146,7 +8149,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-Criminal Procedure Act 2011 (2011 No 81): [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810)
+Criminal Procedure Act 2011 (2011 No 81): [sections 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810), [413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Armed Forces Discipline Amendment Act 2010](../2010/48-armed-forces-discipline-amendment-act-2010.md#DLM3039900) (2010 No 48)
 
