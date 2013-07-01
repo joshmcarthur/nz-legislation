@@ -9,9 +9,9 @@ assent: "1990-08-28"
 
 # Smoke-free Environments Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/108-smoke-free-environments-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/108/en/2013-03-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/108-smoke-free-environments-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/108/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 March 2013
+**Version as at:** 1 July 2013
 
 **Assent:** 28 August 1990
 
@@ -782,7 +782,7 @@ This Act applies to a ship if, and only if, it is—
 
 (5) The person investigating the complaint may, on investigation, try to settle the cause of the complaint and obtain a satisfactory assurance against repetition of the cause of the complaint.
 
-(6) Where no such settlement and assurance can be obtained, or if the cause of complaint is in breach of a previously given assurance, a complaint may be laid under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) in respect of the relevant offence.
+(6) Where no such settlement and assurance can be obtained, or if the cause of complaint is in breach of a previously given assurance, a charging document may be filed under [section 14](../2011/81-criminal-procedure-act-2011.md#DLM3360057) of the Criminal Procedure Act 2011 in respect of the relevant offence.
 
 <details><summary>Amendment history</summary>
 
@@ -793,6 +793,7 @@ This Act applies to a ship if, and only if, it is—
 - Section 16(2)(a)(ii): amended, on 11 December 2003, by [section 11](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM235554) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 16(2)(a)(iii): amended, on 29 July 1997, by [section 4](../1997/32-smoke-free-environments-amendment-act-1997.md#DLM409917) of the Smoke-free Environments Amendment Act 1997 (1997 No 32).
 - Section 16(3): amended, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Sector (Transfers) Act 1993 (1993 No 23).
+- Section 16(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -861,9 +862,15 @@ This Act applies to a ship if, and only if, it is—
 
 #### 18 Prosecution of offences
 
-(1) No prosecution for an offence against any provision of this Part shall be commenced except on the information of a person appointed pursuant to [section 14](#DLM223954).
+(1) Every prosecution for an offence against this Part must be commenced by a person appointed under [section 14](#DLM223954).
 
-(2) Notwithstanding anything in [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, any information in respect of any offence against any provision of this Part may be laid at any time within 1 year after the time when the matter of the information arose.
+(2) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this Part ends on the date that is 12 months after the date on which the offence was committed.
+
+<details><summary>Amendment history</summary>
+
+- Section 18: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM223976"></a>
 
@@ -1779,9 +1786,16 @@ commits an offence and is liable to a fine not exceeding $10,000.
 
 (1) It shall be the duty of the Director-General to enforce the provisions of this Part.
 
-(2) No prosecution for an offence against any provision of this Part shall be commenced except on the information of the Director-General or of some other person authorised for that purpose by the Director-General.
+(2) Every prosecution for an offence against this Part must be commenced by the Director-General or a person authorised by the Director-General.
 
-(3) Notwithstanding anything in [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, any information in respect of any offence against any provision of this Part may be laid at any time within 1 year after the time when the matter of the information arose.
+(3) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this Part ends on the date that is 12 months after the date on which the offence was committed.
+
+<details><summary>Amendment history</summary>
+
+- Section 37(2): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 37(3): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM224394"></a>
 
@@ -1849,7 +1863,7 @@ In this section and [sections 38B to 39](#DLM3913931),—
 
 A person who is alleged to have committed an infringement offence may either—
 
-- (a) be proceeded against for the alleged offence by the laying of an information under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742); or
+- (a) be proceeded against for the alleged offence by filing a charging document under [section 14](../2011/81-criminal-procedure-act-2011.md#DLM3360057) of the Criminal Procedure Act 2011; or
 - (b) be served with an infringement notice as provided for in [section 38C](#DLM3913932).
 
 1989 No 63 [s 162B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)
@@ -1857,6 +1871,7 @@ A person who is alleged to have committed an infringement offence may either—
 <details><summary>Amendment history</summary>
 
 - Section 38B: inserted, on 23 July 2011, by [section 16(1)](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3418543) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
+- Section 38B(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1868,7 +1883,7 @@ A person who is alleged to have committed an infringement offence may either—
 
 (2) Any enforcement officer (not necessarily the person who issued the notice) may deliver the infringement notice (or a copy of it) to the person alleged to have committed an infringement offence personally or by post addressed to that person's last known place of residence or business.
 
-(3) For the purposes of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), an infringement notice (or a copy of it) sent to a person under subsection (2) is to be treated as having been served on that person when it was posted.
+(3) An infringement notice (or a copy of it) sent to a person under subsection (2) is to be treated as having been served on that person when it was posted.
 
 (4) Every infringement notice must be in the prescribed form and must contain the following particulars:
 
@@ -1888,6 +1903,7 @@ A person who is alleged to have committed an infringement offence may either—
 <details><summary>Amendment history</summary>
 
 - Section 38C: inserted, on 23 July 2011, by [section 16(1)](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3418543) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
+- Section 38C(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2238,7 +2254,7 @@ All infringement fees paid in respect of infringement offences must be paid into
 
 #### 41E Offences in respect of enforcement officers
 
-Every person commits an offence, and is liable on summary conviction to a fine not exceeding $1,000, who—
+Every person commits an offence, and is liable on conviction to a fine not exceeding $1,000, who—
 
 - (a) intentionally obstructs, hinders, or resists an enforcement officer exercising or attempting to exercise powers under [section 41A](#DLM224718) or [section 41B](#DLM224720); or
 - (b) intentionally fails to comply with a requirement under [section 41B](#DLM224720); or
@@ -2247,6 +2263,7 @@ Every person commits an offence, and is liable on summary conviction to a fine n
 <details><summary>Amendment history</summary>
 
 - Section 41E: inserted, on 10 March 2004, by [section 29](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM235593) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 41E: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2256,15 +2273,18 @@ Every person commits an offence, and is liable on summary conviction to a fine n
 
 (1) It is the Director-General's duty to enforce this Part.
 
-(2) An information in respect of an offence against this Part must be laid by the Director-General or a person authorised by the Director-General.
+(2) Every prosecution for an offence against this Part must be commenced by the Director-General or a person authorised by the Director-General.
 
-(3) An information in respect of an offence against this Part may be laid at any time within 1 year after the time the matter it relates to arose.
+(3) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this Part ends on the date that is 12 months after the date on which the offence was committed.
 
-(4) Subsection (3) overrides [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957.
+(4) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 41F: inserted, on 10 March 2004, by [section 29](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM235593) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 41F(2): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 41F(3): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 41F(4): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2582,7 +2602,7 @@ Every person commits an offence, and is liable on summary conviction to a fine n
 
 ### 1 General
 
-This is a reprint of the Smoke-free Environments Act 1990. The reprint incorporates all the amendments to the Act as at 5 March 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Smoke-free Environments Act 1990. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2626,6 +2646,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 Corrections Amendment Act 2013 (2013 No 5): [section 48](../2013/5-corrections-amendment-act-2013.md#DLM5016205)
 
 New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Smoke-free Environments (Controls and Enforcement) Amendment Act 2011](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3418502) (2011 No 53)
 
