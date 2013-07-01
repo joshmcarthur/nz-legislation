@@ -2,16 +2,16 @@
 title: "Public Bodies Leases Act 1969"
 work: "act/public/1969/141"
 number: "1969 No 141"
-assent: "1969-10-24"
+assent: "1969-10-23"
 ---
 
 <a id="DLM394841"></a>
 
 # Public Bodies Leases Act 1969
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/141-public-bodies-leases-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/141-public-bodies-leases-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/141-public-bodies-leases-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/141/en/2004-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/141-public-bodies-leases-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/141-public-bodies-leases-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/141-public-bodies-leases-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/141/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2004
+**Version as at:** 1 July 2013
 
 **Assent:** 24 October 1969
 
@@ -287,7 +287,13 @@ In every renewable lease of farm land granted or renewed after the commencement 
 
 (1) Any person authorised by the lessor in writing shall, on giving not less than 48 hours' notice in writing to the lessee or his agent, be entitled, at all reasonable times, to enter any farm land held on lease granted or renewed after the commencement of this Act by any lessor that is a leasing authority or a public body, whether the lease is granted or renewed under this Act or any other enactment, for the purpose of inspecting the land in order to ascertain whether the covenants implied on the part of the lessee by [section 15](#DLM394894) have been observed and performed by the lessee.
 
-(2) Every person who obstructs any person authorised as aforesaid in the making of an inspection, or who refuses to answer any reasonable question put to him in writing by any person so authorised, or who makes to him any wilful mis-statement, commits an offence, and is liable on summary conviction to a fine not exceeding $100.
+(2) Every person who obstructs any person authorised as aforesaid in the making of an inspection, or who refuses to answer any reasonable question put to him in writing by any person so authorised, or who makes to him any wilful mis-statement, commits an offence, and is liable on conviction to a fine not exceeding $100.
+
+<details><summary>Amendment history</summary>
+
+- Section 16(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM394896"></a>
 
@@ -812,13 +818,13 @@ The outgoing lessee shall have a right to bid for and to become the purchaser of
 
 #### 20
 
-The lessor shall be bound in all cases to accept at any such auction the highest bid made thereat for the new lease, if that bid is not less than the upset annual ground rent as determined in manner aforesaid.
+The lessor shall be bound in all cases to accept at any such auction the highest bid made thereat for the new lease, if that bid is not less than the upset annual ground rent as determined in the manner aforesaid.
 
 <a id="DLM4340955"></a>
 
 #### 21
 
-If at any auction there is no bid equal to or greater than the upset annual ground rent as determined in manner aforesaid, then, at or (as the case may be) as from the expiry of the term hereby granted, the land hereby leased, with all buildings and improvements thereon (other than fixtures removable by the outgoing lessee before the expiration of the term), shall absolutely revert to the lessor free from any payment or compensation whatever.
+If at any auction there is no bid equal to or greater than the upset annual ground rent as determined in the manner aforesaid, then, at or (as the case may be) as from the expiry of the term hereby granted, the land hereby leased, with all buildings and improvements thereon (other than fixtures removable by the outgoing lessee before the expiration of the term), shall absolutely revert to the lessor free from any payment or compensation whatever.
 
 <a id="DLM4340956"></a>
 
@@ -914,7 +920,7 @@ The expression **lessor** as herein used includes the successors and assigns of 
 
 ### 1 General
 
-This is a reprint of the Public Bodies Leases Act 1969. The reprint incorporates all the amendments to the Act as at 7 July 2004, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Public Bodies Leases Act 1969. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -954,6 +960,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Local Government Act 1974 Amendment Act 2004 (2004 No 64): [section 22](../2004/64-local-government-act-1974-amendment-act-2004.md#DLM304013)
 
