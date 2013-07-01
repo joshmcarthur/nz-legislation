@@ -9,9 +9,9 @@ assent: "2008-09-29"
 
 # Financial Service Providers (Registration and Dispute Resolution) Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/97/en/2011-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/97/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2011
+**Version as at:** 1 July 2013
 
 **Assent:** 29 September 2008
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Economic Development.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 <a id="DLM1109430"></a>
 
@@ -363,7 +363,7 @@ The purpose of this Part is to—
 
 (1) A person to whom this Act applies must not be in the business of providing a financial service unless that person is registered for that service under this Part.
 
-(2) Every person who knowingly breaches subsection (1) commits an offence and is liable on summary conviction,—
+(2) Every person who knowingly breaches subsection (1) commits an offence and is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or to a fine not exceeding $100,000, or to both; or
 - (b) in the case of a person who is not an individual, to a fine not exceeding $300,000.
@@ -373,6 +373,7 @@ The purpose of this Part is to—
 - Section 11: brought into force (in respect of financial services other than financial adviser services), on 1 December 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/231-financial-service-providers-registration-and-dispute-resolution-act.md#DLM3149928) of the Financial Service Providers (Registration and Dispute Resolution) Act Commencement Order 2010 (SR 2010/231).
 - Section 11: brought into force (in respect of financial adviser services), on 1 April 2011, by [clause 4](../../../secondary-legislation/pco-drafted/2010/231-financial-service-providers-registration-and-dispute-resolution-act.md#DLM3149929) of the Financial Service Providers (Registration and Dispute Resolution) Act Commencement Order 2010 (SR 2010/231).
 - Section 11(1): amended, on 1 July 2010, by [section 11](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053644) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 11(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -385,7 +386,7 @@ The purpose of this Part is to—
 - (a) hold out that the person is registered under this Act unless that person is registered under this Part; or
 - (b) hold out that the person is registered in respect of a particular service or entitled, qualified, able, or willing to be in the business of providing a financial service unless that person is registered for that service under this Part.
 
-(2) Every person who knowingly breaches subsection (1) commits an offence and is liable on summary conviction,—
+(2) Every person who knowingly breaches subsection (1) commits an offence and is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or to a fine not exceeding $100,000, or to both; or
 - (b) in the case of a person who is not an individual, to a fine not exceeding $300,000.
@@ -395,6 +396,7 @@ The purpose of this Part is to—
 - Section 12: brought into force (in respect of financial services other than financial adviser services), on 1 December 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/231-financial-service-providers-registration-and-dispute-resolution-act.md#DLM3149928) of the Financial Service Providers (Registration and Dispute Resolution) Act Commencement Order 2010 (SR 2010/231).
 - Section 12: brought into force (in respect of financial adviser services), on 1 April 2011, by [clause 4](../../../secondary-legislation/pco-drafted/2010/231-financial-service-providers-registration-and-dispute-resolution-act.md#DLM3149929) of the Financial Service Providers (Registration and Dispute Resolution) Act Commencement Order 2010 (SR 2010/231).
 - Section 12(1): substituted, on 1 July 2010, by [section 12](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053645) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 12(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -504,14 +506,16 @@ A person is qualified to be registered as a financial service provider if—
 
 (2) The time within which a person must notify the Registrar under subsection (1) is 10 working days from the date the person comes to know about the change.
 
-(3) A financial service provider who breaches subsection (1)(a) commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+(3) A financial service provider who breaches subsection (1)(a) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
-(4) A person who breaches subsection (1)(c) commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+(4) A person who breaches subsection (1)(c) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 17(1)(a): substituted, on 1 July 2010, by [section 16](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053653) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 17(1)(b): substituted, on 1 July 2010, by [section 16](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053653) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 17(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 17(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -836,12 +840,12 @@ A person who searches a public register for personal information for a purpose t
 
 (6) If a registered financial service provider does not comply with a requirement under subsection (2)(a) within 20 working days from the date the requirement was notified to the provider, the Registrar may assume that the provider is no longer in the business of providing a financial service and [sections 18](#DLM1109518) to 20 apply.
 
-(7) A person who knowingly fails to comply with a requirement under subsection (2) commits an offence and is liable on summary conviction,—
+(7) A person who knowingly fails to comply with a requirement under subsection (2) commits an offence and is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $30,000:
 - (b) in the case of a person who is not an individual, to a fine not exceeding $300,000.
 
-(8) A person who breaches subsection (5) commits an offence and is liable on summary conviction,—
+(8) A person who breaches subsection (5) commits an offence and is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $30,000:
 - (b) in the case of a person who is not an individual, to a fine not exceeding $300,000.
@@ -857,6 +861,8 @@ A person who searches a public register for personal information for a purpose t
 
 <details><summary>Amendment history</summary>
 
+- Section 37(7): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 37(8): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 37(9)(a): amended, on 1 July 2010, by [section 23](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053661) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 
 </details>
@@ -879,9 +885,15 @@ A person who searches a public register for personal information for a purpose t
 - (c) subject to the approval of the Registrar, for the purposes of this Act; or
 - (d) to the extent that the information, or information contained in the document or report, is available under any Act or in a public document.
 
-(3) A person who fails to comply with this section commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+(3) A person who fails to comply with this section commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 1993 No 105 [s 366](../1993/105-companies-act-1993.md#DLM323220)
+
+<details><summary>Amendment history</summary>
+
+- Section 38(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1109547"></a>
 
@@ -920,10 +932,16 @@ If any financial service provider that is not an individual commits an offence a
 - (a) makes a representation knowing that it is false or misleading in a material particular; or
 - (b) omits any matter knowing that the omission is false or misleading in a material particular.
 
-(2) A person who is convicted of an offence under subsection (1) is liable on summary conviction,—
+(2) A person who is convicted of an offence under subsection (1) is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 2 years or to a fine not exceeding $100,000, or to both; or
 - (b) in the case of a person who is not an individual, to a fine not exceeding $300,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 41(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1109551"></a>
 
@@ -1215,13 +1233,14 @@ The purpose of this Part is to promote confidence in financial service providers
 
 #### 49G Offence to fail to comply with District Court order
 
-(1) A member of an approved dispute resolution scheme or the reserve scheme who, knowing that the member is subject to an order made under [section 49F](#DLM3080336), fails to comply with the order, or fails to comply with the order within the time or in the manner required by the order, commits an offence and is liable on summary conviction to a fine not exceeding $200,000.
+(1) A member of an approved dispute resolution scheme or the reserve scheme who, knowing that the member is subject to an order made under [section 49F](#DLM3080336), fails to comply with the order, or fails to comply with the order within the time or in the manner required by the order, commits an offence and is liable on conviction to a fine not exceeding $200,000.
 
 (2) Nothing in this section applies to an order or part of an order of a District Court referred to in section [49F(4)](#DLM3080336).
 
 <details><summary>Amendment history</summary>
 
 - Section 49G: inserted, on 1 July 2010, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 49G(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1906,7 +1925,7 @@ This schedule identifies—
 
 ### 1 General
 
-This is a reprint of the Financial Service Providers (Registration and Dispute Resolution) Act 2008. The reprint incorporates all the amendments to the Act as at 1 October 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Financial Service Providers (Registration and Dispute Resolution) Act 2008. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1918,7 +1937,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1946,6 +1965,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10): [section 61](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651293)
 
