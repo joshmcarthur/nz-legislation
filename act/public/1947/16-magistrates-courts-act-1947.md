@@ -9,9 +9,9 @@ assent: "1947-10-24"
 
 # District Courts Act 1947
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/16/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/16/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 24 October 1947
 
@@ -23,13 +23,13 @@ A general outline of these changes is set out in the notes at the end of this re
 
 This Act is administered by the Ministry of Justice.
 
-An Act to consolidate and amend certain enactments of the Parliament of New Zealand relating to District Courts and the jurisdiction of District Court Judges in civil proceedings, and to make provision for the exercise of criminal jurisdiction under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) in District Courts
+An Act to consolidate and amend certain enactments of the Parliament of New Zealand relating to District Courts and the jurisdiction of District Court Judges in civil proceedings, and to make provision for the exercise of criminal jurisdiction under the Criminal Procedure Act 2011 in District Courts
 
 <details><summary>Amendment history</summary>
 
+- Title: amended, on 1 July 2013, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
 - Title: amended, on 1 January 1987, pursuant to [section 29(2)](../1986/114-constitution-act-1986.md#DLM94263) of the Constitution Act 1986 (1986 No 114).
 - Title: amended, on 1 April 1980, pursuant to [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Title: amended, on 1 April 1958, pursuant to [section 214(1)](../1957/87-summary-proceedings-act-1957.md#DLM314306) of the Summary Proceedings Act 1957 (1957 No 87).
 
 </details>
 
@@ -87,7 +87,7 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 
 **trial Judge** means a Judge appointed under [section 28B](#DLM243281) to exercise the criminal jurisdiction of the courts under [Part 2A](#DLM243272).
 
-(2) Except as expressly provided in this Act, nothing in this Act shall be deemed to relate to any court in respect of the exercise of the criminal jurisdiction referred to in the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) and every reference to a court shall be deemed to relate to a court in which civil proceedings may be taken.
+(2) Except as expressly provided in this Act, nothing in this Act shall be deemed to relate to any court in respect of the exercise of the criminal jurisdiction referred to in the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) and every reference to a court shall be deemed to relate to a court in which civil proceedings may be taken.
 
 1928 No 14 s 2; County Courts Act 1934 s 191 (UK)
 
@@ -103,11 +103,11 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 - Section 2(1) **Magistrate**: repealed, on 1 April 1980, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 2(1) **matter**: repealed, on 1 July 1992, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/61-district-courts-amendment-act-1991.md) of the District Courts Amendment Act 1991 (1991 No 61).
 - Section 2(1) **party**: substituted, on 1 July 1992, by [section 2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/61-district-courts-amendment-act-1991.md) of the District Courts Amendment Act 1991 (1991 No 61).
-- Section 2(1)  **proceeding**: inserted, on 1 July 1992, by [section 2(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/61-district-courts-amendment-act-1991.md) of the District Courts Amendment Act 1991 (1991 No 61).
+- Section 2(1) **proceeding**: inserted, on 1 July 1992, by [section 2(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/61-district-courts-amendment-act-1991.md) of the District Courts Amendment Act 1991 (1991 No 61).
 - Section 2(1) **proceedings**: repealed, on 1 July 1992, by [section 2(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/61-district-courts-amendment-act-1991.md) of the District Courts Amendment Act 1991 (1991 No 61).
 - Section 2(1) **rules**: amended, on 1 April 1980, pursuant to [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 2(1) **trial Judge**: added, on 1 October 1991, by [section 2(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/61-district-courts-amendment-act-1991.md) of the District Courts Amendment Act 1991 (1991 No 61).
-- Section 2(2): amended, on 1 April 1958, pursuant to [section 214(1)](../1957/87-summary-proceedings-act-1957.md#DLM314306) of the Summary Proceedings Act 1957 (1957 No 87).
+- Section 2(2): amended, on 1 July 2013, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
 
 </details>
 
@@ -143,9 +143,9 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 
 (1) The Governor-General may from time to time appoint cities, boroughs, or other places in which courts may be held for the exercise of civil jurisdiction.
 
-(2) The Governor-General may from time to time appoint cities, boroughs, or other places in which courts may be held for the exercise of summary criminal jurisdiction under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
+(2) The Governor-General may from time to time appoint cities, boroughs, or other places in which courts may be held for the exercise of jurisdiction to conduct Judge-alone trials in accordance with the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902).
 
-(2A) The Governor-General may from time to time appoint cities, boroughs, or other places in which courts may be held for the exercise of criminal jurisdiction in respect of indictable offences under [Part 2A](#DLM243272).
+(2A) The Governor-General may from time to time appoint cities, boroughs, or other places in which courts may be held for the exercise of jurisdiction to conduct jury trials in accordance with the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902).
 
 (3) The Governor-General may from time to time authorize any court held in any city, borough, or other place appointed under the last preceding subsection to deal with any specified class of matters not within the criminal jurisdiction of the court.
 
@@ -158,8 +158,8 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 <details><summary>Amendment history</summary>
 
 - Section 4 heading: substituted, on 1 May 1981, by section 2 of the District Courts Amendment Act 1980 (1980 No 83).
-- Section 4(2): amended, on 1 May 1981, by section 2(1) of the District Courts Amendment Act 1980 (1980 No 83).
-- Section 4(2A): inserted, on 1 May 1981, by section 2(2) of the District Courts Amendment Act 1980 (1980 No 83).
+- Section 4(2): amended, on 1 July 2013, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
+- Section 4(2A): replaced, on 1 July 2013, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
 - Section 4(4): amended, on 1 April 1980, pursuant to [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 
 </details>
@@ -168,7 +168,7 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 
 #### 4A Sittings of court at other places
 
-(1) Where any civil or summary criminal proceedings are pending in any court the party issuing the proceedings may, or if the proceedings are to be defended, or if a Judge has directed either generally or specifically that the attendance of a party is required, then any party may, apply to the court for the proceedings to be heard at any other convenient place. A further application may, from time to time, be made for the hearing to be continued or completed in any other place.
+(1) Where any civil or Judge-alone criminal proceedings are pending in any court the party issuing the proceedings may, or if the proceedings are to be defended, or if a Judge has directed either generally or specifically that the attendance of a party is required, then any party may, apply to the court for the proceedings to be heard at any other convenient place. A further application may, from time to time, be made for the hearing to be continued or completed in any other place.
 
 (2) If a Judge is satisfied that in all the circumstances as between the parties the proceedings could be more conveniently or fairly heard or continued to be heard at some place, other than in a court appointed under this Act, and that suitable accommodation for a hearing at such place is available the Judge shall, unless for special reasons relating to the particular proceedings he directs otherwise, make an order, upon such terms and conditions as he thinks fit, that the proceedings be heard or be continued to be heard at a sitting of the court held at that other place and may at that time, or at any subsequent time, fix a date and time for any such hearing.
 
@@ -181,7 +181,7 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 <details><summary>Amendment history</summary>
 
 - Section 4A: inserted, on 29 June 1974, by section 2(1) of the District Courts Amendment Act 1974 (1974 No 20).
-- Section 4A(1): amended, on 1 May 1981, by section 3 of the District Courts Amendment Act 1980 (1980 No 83).
+- Section 4A(1): amended, on 1 July 2013, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
 - Section 4A(1): amended, on 1 April 1980, pursuant to [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 4A(2): amended, on 1 April 1980, pursuant to [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 
@@ -228,7 +228,7 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 (3) No person shall be appointed a Judge unless—
 
 - (a) he has held a practising certificate as a barrister or solicitor for at least 7 years; or
-- (b) he has been continuously employed as an officer of the responsible department  or Ministry of Justice for a period of at least 10 years, and during that period has been employed for not less than 7 years as the Clerk or Registrar of a court, and is a barrister or solicitor who has been qualified for admission, or admitted, as such for not less than 7 years.
+- (b) he has been continuously employed as an officer of the responsible department or Ministry of Justice for a period of at least 10 years, and during that period has been employed for not less than 7 years as the Clerk or Registrar of a court, and is a barrister or solicitor who has been qualified for admission, or admitted, as such for not less than 7 years.
 
 (4) A Judge must not undertake any other paid employment or hold any other office (whether paid or not) unless the Chief District Court Judge is satisfied that the employment or other office is compatible with judicial office.
 
@@ -243,7 +243,7 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 - Section 5(2B): inserted, on 20 May 2004, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/42-district-courts-amendment-act-2004.md) of the District Courts Amendment Act 2004 (2004 No 42).
 - Section 5(3)(b): amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 - Section 5(3)(b): amended, on 1 July 1995, by [section 3(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
-- Section 5(4): substituted, on  20 May 2004, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/42-district-courts-amendment-act-2004.md) of the District Courts Amendment Act 2004 (2004 No 42).
+- Section 5(4): substituted, on 20 May 2004, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/42-district-courts-amendment-act-2004.md) of the District Courts Amendment Act 2004 (2004 No 42).
 
 </details>
 
@@ -292,6 +292,22 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 
 - Section 5A: inserted, on 1 April 1980, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 5A(4): amended, on 1 May 1981, by section 5 of the District Courts Amendment Act 1980 (1980 No 83).
+
+</details>
+
+<a id="DLM5420900"></a>
+
+#### 5B Appointment of jury trial Judges
+
+(1) The Governor-General must, by warrant, appoint sufficient Judges to exercise the criminal jurisdiction of the courts in respect of jury trials under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902).
+
+(2) The fact that a Judge is appointed under this section does not limit or affect the power of that Judge to exercise any other jurisdiction of the court or the powers of a Judge.
+
+1947 No 16 s 28B
+
+<details><summary>Amendment history</summary>
+
+- Section 5B: inserted, on 1 July 2013, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
 
 </details>
 
@@ -357,7 +373,7 @@ Every Judge, by virtue of his office,—
 
 - (a) shall be a Justice of the Peace for New Zealand:
 - (b) shall, though sitting alone, have all such powers, functions, and discretions, unless otherwise specially provided, as now are or hereafter may be exercised by 2 Justices:
-- (c) shall have full power to do alone whatever is authorized to be done by 2 Justices under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), or under any other Act now or hereafter in force in New Zealand:
+- (c) shall have full power to do alone whatever is authorized to be done by 2 Justices under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902), or under any other Act now or hereafter in force in New Zealand:
 - (d) shall be a Coroner for New Zealand.
 
 1928 No 14 s 14
@@ -366,7 +382,7 @@ Every Judge, by virtue of his office,—
 
 - Section 8 heading: amended, on 1 April 1980, pursuant to [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 8: amended, on 1 April 1980, pursuant to [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 8(c): amended, on 1 April 1958, pursuant to [section 214(1)](../1957/87-summary-proceedings-act-1957.md#DLM314306) of the Summary Proceedings Act 1957 (1957 No 87).
+- Section 8(c): amended, on 1 July 2013, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
 
 </details>
 
@@ -536,7 +552,7 @@ that, in the opinion of the Governor-General, will not impair the proper dischar
 
 (1) The functions and powers of Community Magistrates are to carry out such functions and powers as are conferred on Community Magistrates—
 
-- (a) by the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742); or
+- (a) by the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902); or
 - (b) by the [Summary Offences Act 1981](../1981/113-summary-offences-act-1981.md#DLM53347); or
 - (c) by any other enactment.
 
@@ -550,6 +566,102 @@ that, in the opinion of the Governor-General, will not impair the proper dischar
 <details><summary>Amendment history</summary>
 
 - Section 11C: inserted, on 30 June 1998, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 11C(1)(a): replaced, on 1 July 2013, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
+
+</details>
+
+<a id="DLM5420905"></a>
+
+#### 11CA No proceeding against Community Magistrate unless he or she acted without jurisdiction
+
+(1) No proceeding may be commenced against any Community Magistrate for any act done by him or her, unless he or she has exceeded his or her jurisdiction or has acted without jurisdiction.
+
+(2) If a warrant to seize property or warrant of commitment is granted by a Community Magistrate in good faith in reliance on a conviction or order entered or made by 1 or more Justices or 1 or more Community Magistrates, no proceeding may be commenced against the Community Magistrate who granted the warrant by reason of any defect in the conviction or order, or by reason of any want of jurisdiction in the Justice or Justices or Community Magistrate or Community Magistrates who entered or made it.
+
+1927 No 37 ss 341, 344, 345, 348; 1957 No 87 [s 193](../1957/87-summary-proceedings-act-1957.md#DLM313782)
+
+<details><summary>Amendment history</summary>
+
+- Section 11CA: inserted, on 1 July 2013, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
+
+</details>
+
+<a id="DLM5420906"></a>
+
+#### 11CB No proceeding against Community Magistrate to be commenced in District Court
+
+No proceeding against any Community Magistrate by any person claiming to have been injured by an act done by the Community Magistrate in excess of jurisdiction or without jurisdiction may be commenced in a District Court.
+
+1927 No 37 s 353; 1957 No 87 [s 194](../1957/87-summary-proceedings-act-1957.md#DLM313791)
+
+<details><summary>Amendment history</summary>
+
+- Section 11CB: inserted, on 1 July 2013, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
+
+</details>
+
+<a id="DLM5420907"></a>
+
+#### 11CC Onus of proof
+
+In any proceeding commenced against a Community Magistrate by a person claiming to have been injured by an act done by the Community Magistrate in excess of jurisdiction or without jurisdiction, the onus of proving the excess or want of jurisdiction lies on the person alleging it.
+
+1927 No 37 s 365; 1957 No 87 [s 195](../1957/87-summary-proceedings-act-1957.md#DLM313795)
+
+<details><summary>Amendment history</summary>
+
+- Section 11CC: inserted, on 1 July 2013, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
+
+</details>
+
+<a id="DLM5420908"></a>
+
+#### 11CD Plaintiff may be ordered to give security for costs
+
+(1) This section applies to any proceeding commenced against a Community Magistrate by a person claiming to have been injured by an act done by the Community Magistrate in excess of jurisdiction or without jurisdiction.
+
+(2) The High Court or any Judge of that court, on application by the Community Magistrate at any time before the day fixed for the trial of the proceeding, may order the plaintiff to give security for the costs of the proceeding to the satisfaction of the Registrar of the High Court in a sum not exceeding $500.
+
+(3) If security is ordered to be given, the court or Judge may direct that in the meantime all proceedings are stayed.
+
+1927 No 37 ss 357, 359; 1957 No 87 [s 196](../1957/87-summary-proceedings-act-1957.md#DLM313798)
+
+<details><summary>Amendment history</summary>
+
+- Section 11CD: inserted, on 1 July 2013, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
+
+</details>
+
+<a id="DLM5420909"></a>
+
+#### 11CE Indemnity to Community Magistrate
+
+(1) Subsection (2) applies to any Community Magistrate against whom a judgment has been entered to pay damages or costs to any person injured as a result of any act done by the Community Magistrate in excess of jurisdiction or without jurisdiction.
+
+(2) The Community Magistrate must be indemnified by the Crown to the full amount of the judgment if he or she produces a certificate signed by a Judge of the High Court stating that, in the Judge's opinion,—
+
+- (a) the Community Magistrate acted in good faith under the belief that he or she had in fact jurisdiction; and
+- (b) in all the circumstances the Community Magistrate ought fairly and reasonably to be excused.
+
+(3) Subsections (4) and (5) apply if a Community Magistrate settles a claim against him or her by paying or agreeing to pay an agreed amount of damages or costs before proceedings are commenced, or before or during trial of the proceeding.
+
+(4) The Community Magistrate must be indemnified by the Crown to the full amount of the amount paid or agreed to be paid if he or she produces a certificate signed by a Judge of the High Court stating that, in the Judge's opinion,—
+
+- (a) the Community Magistrate acted in good faith under the belief that he or she had in fact jurisdiction; and
+- (b) in all the circumstances the Community Magistrate ought fairly and reasonably to be excused; and
+- (c) the amount paid or agreed to be paid was fair and reasonable.
+
+(5) If the High Court Judge is not satisfied of the matter in subsection (4)(c), the Judge may issue the certificate in respect of any lesser sum that in the Judge's opinion is adequate to settle the plaintiff's claim, and in that case the Community Magistrate must be indemnified by the Crown to the amount specified in the certificate.
+
+(6) Application for a certificate under any of subsections (2), (4), or (5) may be made by a Community Magistrate at any time to a Judge in chambers, and the Judge has power to grant the certificate after considering all evidence that is given before him or her either orally or in the form of affidavits.
+
+(7) A copy of the application must be served by the Community Magistrate on the Attorney-General, who is entitled to appear and oppose it.
+
+1957 No 87 [s 197](../1957/87-summary-proceedings-act-1957.md#DLM314005)
+
+<details><summary>Amendment history</summary>
+
+- Section 11CE: inserted, on 1 July 2013, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
 
 </details>
 
@@ -853,7 +965,7 @@ provided that nothing in this section shall be deemed to prevent proceedings in 
 - (a) with extortion or misconduct while acting under colour or pretence of the process of the court; or
 - (b) with not duly paying or accounting for any money levied or received by him under the authority of this Act,—
 
-it shall be lawful for a Judge to inquire into the matter in a summary way.
+it shall be lawful for a Judge to inquire into the matter.
 
 (2) For the purpose of any such inquiry as aforesaid, the Judge may summon and enforce the attendance of all necessary parties in like manner as the attendance of witnesses in any action may be enforced.
 
@@ -863,6 +975,7 @@ it shall be lawful for a Judge to inquire into the matter in a summary way.
 
 <details><summary>Amendment history</summary>
 
+- Section 19(1): amended, on 1 July 2013, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
 - Section 19(1): amended, on 1 April 1980, pursuant to [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 19(2): amended, on 1 April 1980, pursuant to [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 19(3): amended, on 1 May 1981, by section 16 of the District Courts Amendment Act 1980 (1980 No 83).
@@ -876,12 +989,13 @@ it shall be lawful for a Judge to inquire into the matter in a summary way.
 
 (1) Except as provided by this Act or the rules or by any other enactment, no officer of a court shall be directly or indirectly engaged as solicitor or agent for any party in any proceedings in any court.
 
-(2) Every person who contravenes the provisions of this section shall, for each offence, be liable on summary conviction to a fine not exceeding $150.
+(2) Every person who contravenes the provisions of this section shall, for each offence, be liable on conviction to a fine not exceeding $150.
 
 County Courts Act 1934 s 30 (UK)
 
 <details><summary>Amendment history</summary>
 
+- Section 20(2): amended, on 1 July 2013, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
 - Section 20(2): amended, on 1 May 1981, by section 16 of the District Courts Amendment Act 1980 (1980 No 83).
 
 </details>
@@ -896,17 +1010,18 @@ County Courts Act 1934 s 30 (UK)
 
 (2) Special or adjourned sittings for the despatch of civil business may be held in any such courthouse as aforesaid or in any other place wheresoever which the Judge deems convenient.
 
-(3) Sittings for the despatch of summary criminal business by the courts may be held in the courthouse in any city, borough, or place appointed under subsection (2) of [section 4](#DLM242938), or in any other place wheresoever which the Judge or the Justice or Justices or the Community Magistrate or Community Magistrates constituting the court deem convenient.
+(3) Sittings for the despatch of Judge-alone criminal business by the courts may be held in the courthouse in any city, borough, or place appointed under subsection (2) of [section 4](#DLM242938), or in any other place wheresoever which the Judge or the Justice or Justices or the Community Magistrate or Community Magistrates constituting the court deem convenient.
 
-(4) Sittings for the conduct of trials on indictment may be held in a courthouse in any city, borough, or place appointed for the purpose under [section 4(2A)](#DLM242938).
+(4) Sittings for the conduct of jury trials may be held in a courthouse in any city, borough, or place appointed for the purpose under [section 4(2A)](#DLM242938).
 
 <details><summary>Amendment history</summary>
 
 - Section 21(2): amended, on 1 April 1980, pursuant to [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 21(3): amended, on 1 July 2013, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
 - Section 21(3): amended, on 30 June 1998, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
-- Section 21(3): amended, on 1 May 1981, by section 8(1) of the District Courts Amendment Act 1980 (1980 No 83).
 - Section 21(3): amended, on 1 April 1980, pursuant to [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 21(4): added, on 1 May 1981, by section 8(2) of the District Courts Amendment Act 1980 (1980 No 83).
+- Section 21(4): amended, on 1 July 2013, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
 
 </details>
 
@@ -958,64 +1073,6 @@ provided that the days appointed for regular sittings shall be subject to the ap
 
 </details>
 
-<a id="DLM243262"></a>
-
-#### 24 Criminal jurisdiction
-
-<details><summary>Amendment history</summary>
-
-- Section 24: repealed, on 1 April 1958, by [section 214(1)](../1957/87-summary-proceedings-act-1957.md#DLM314306) of the Summary Proceedings Act 1957 (1957 No 87).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM243264"></a>
-
-#### 25 Jurisdiction as to fugitive offenders
-
-<details><summary>Amendment history</summary>
-
-- Section 25: repealed, on 1 April 1958, by [section 214(1)](../1957/87-summary-proceedings-act-1957.md#DLM314306) of the Summary Proceedings Act 1957 (1957 No 87).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM243266"></a>
-
-#### 26 Informations and complaints to be filed in nearest court
-
-<details><summary>Amendment history</summary>
-
-- Section 26: repealed, on 1 April 1958, by [section 214(1)](../1957/87-summary-proceedings-act-1957.md#DLM314306) of the Summary Proceedings Act 1957 (1957 No 87).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM243268"></a>
-
-#### 27 Place of hearing of informations and complaints
-
-<details><summary>Amendment history</summary>
-
-- Section 27: repealed, on 1 April 1958, by [section 214(1)](../1957/87-summary-proceedings-act-1957.md#DLM314306) of the Summary Proceedings Act 1957 (1957 No 87).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM243270"></a>
-
-#### 28 Criminal Record Book
-
-<details><summary>Amendment history</summary>
-
-- Section 28: repealed, on 1 April 1958, by [section 214(1)](../1957/87-summary-proceedings-act-1957.md#DLM314306) of the Summary Proceedings Act 1957 (1957 No 87).
-
-</details>
-
 *\[Repealed\]*
 
 <a id="DLM243272"></a>
@@ -1024,234 +1081,11 @@ provided that the days appointed for regular sittings shall be subject to the ap
 
 <details><summary>Amendment history</summary>
 
-- Part 2A: inserted, on 1 May 1981, by section 9 of the District Courts Amendment Act 1980 (1980 No 83).
-
-</details>
-
-<a id="DLM243274"></a>
-
-#### 28A Extent of jurisdiction under Part 2A
-
-(1) A court that is sitting at a place appointed under [section 4(2A)](#DLM242938) and is presided over by a trial Judge has jurisdiction under this Part in respect of the following offences:
-
-- (a) any offence for which the accused elects under [section 66](../1957/87-summary-proceedings-act-1957.md#DLM311786) of the Summary Proceedings Act 1957 to be tried by a jury:
-- (b) all indictable offences under any enactment (other than the offences referred to in [Parts 1 and 2](#DLM244490) of Schedule 1A):
-- (c) the indictable offences referred to in [Part 1](#DLM244490) of Schedule 1A, in any case where—
-  - (i) the proceedings are transferred to the court under section 184Q of the Summary Proceedings Act 1957; or
-  - (ii) a person pleads guilty under [section 160](../1957/87-summary-proceedings-act-1957.md#DLM313192)  or 184J of the Summary Proceedings Act 1957, before he or she is committed for trial or sentence for any such offence:
-- (d) conspiring to commit an indictable offence to which paragraph (b) or (c) applies:
-- (e) attempting to commit an indictable offence to which paragraph (b) or (c) applies, or inciting or counselling or attempting to procure any person to commit any such offence, which is not committed:
-- (f) being an accessory after the fact to any indictable offence to which paragraph (b) or (c) applies.
-
-(2) Notwithstanding anything in any of paragraphs (c) to (f) of subsection (1), a court shall not have jurisdiction under this Part to try a person charged with an offence against any of [sections 109](../1961/43-crimes-act-1961.md#DLM328796), [113](../1961/43-crimes-act-1961.md#DLM329001), [115](../1961/43-crimes-act-1961.md#DLM329003), [116](../1961/43-crimes-act-1961.md#DLM329005), and [117](../1961/43-crimes-act-1961.md#DLM329007) of the Crimes Act 1961 if the charge relates to proceedings that were held in the High Court.
-
-(3) Despite subsection (1), a court does not have jurisdiction to try a person charged with a stage-3 offence (within the meaning of [section 86A](../2002/9-sentencing-act-2002.md#DLM3023002) of the Sentencing Act 2002).
-
-<details><summary>Amendment history</summary>
-
-- Section 28A: substituted, on 1 October 1991, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/61-district-courts-amendment-act-1991.md) of the District Courts Amendment Act 1991 (1991 No 61).
-- Section 28A(1): substituted, on 26 June 2008, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/39-district-courts-amendment-act-no-2-2008.md) of the District Courts Amendment Act (No 2) 2008 (2008 No 39).
-- Section 28A(1)(c)(i): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
-- Section 28A(1)(c)(ii): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
-- Section 28A(2): amended, on 26 June 2008, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/39-district-courts-amendment-act-no-2-2008.md) of the District Courts Amendment Act (No 2) 2008 (2008 No 39).
-- Section 28A(2): amended, on 1 March 1996, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/65-district-courts-amendment-act-1995.md) of the District Courts Amendment Act 1995 (1995 No 65).
-- Section 28A(3): added, on 1 June 2010, by [section 13](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM2836314) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
-
-</details>
-
-<a id="DLM243281"></a>
-
-#### 28B Appointment of trial Judges
-
-(1) The Governor-General shall from time to time, by warrant under his hand, appoint sufficient trial Judges to exercise the criminal jurisdiction of the courts under this Part.
-
-(2) Nothing in this Part shall limit or affect the power of a trial Judge to exercise any of the other jurisdictions of the courts or the powers of a Judge.
-
-<details><summary>Amendment history</summary>
-
-- Section 28B: inserted, on 1 May 1981, by section 9 of the District Courts Amendment Act 1980 (1980 No 83).
-- Section 28B(2): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
-
-</details>
-
-<a id="DLM243283"></a>
-
-#### 28C Trial Judge not to act in certain cases
-
-<details><summary>Amendment history</summary>
-
-- Section 28C: repealed, on 29 June 2009, by [section 16](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380048) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Part 2A: repealed, on 1 July 2013, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
 
 </details>
 
 *\[Repealed\]*
-
-<a id="DLM243285"></a>
-
-#### 28D Constitution and procedure of court
-
-(1) Subject to [sections 361B to 361E](../1961/43-crimes-act-1961.md#DLM331722) of the Crimes Act 1961, every trial upon indictment under this Part shall be held before a trial Judge and a jury of 12 persons.
-
-(2) The provisions of the [Juries Act 1981](../1981/23-juries-act-1981.md#DLM44098), so far as they are applicable and with the necessary modifications, shall apply to every such trial.
-
-(3) Where any person is committed to a District Court for trial, the provisions of [Parts 12](../1961/43-crimes-act-1961.md#DLM331214) and [13](../1961/43-crimes-act-1961.md#DLM331790) of the Crimes Act 1961, so far as they are applicable and with the necessary modifications, shall apply until the matter is finally disposed of.
-
-<details><summary>Amendment history</summary>
-
-- Section 28D: inserted, on 1 May 1981, by section 9 of the District Courts Amendment Act 1980 (1980 No 83).
-- Section 28D(1): amended, on 25 December 2008, by [section 4(5)(a)](../2008/37-crimes-amendment-act-no-2-2008.md#DLM1378602) of the Crimes Amendment Act (No 2) 2008 (2008 No 37).
-- Section 28D(1): amended, on 1 March 1996, by [section 4(2)](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371234) of the Crimes Amendment Act (No 2) 1995 (1995 No 68).
-- Section 28D(2): amended, on 25 December 2008, by [section 4(5)(b)](../2008/37-crimes-amendment-act-no-2-2008.md#DLM1378602) of the Crimes Amendment Act (No 2) 2008 (2008 No 37).
-
-</details>
-
-<a id="DLM243289"></a>
-
-#### 28E Powers of court
-
-(1) Any court exercising jurisdiction under this Part may summons witnesses; and [sections 20](../1957/87-summary-proceedings-act-1957.md#DLM311316) and [26 to 29](../1957/87-summary-proceedings-act-1957.md#DLM311397) of the Summary Proceedings Act 1957, with any necessary modifications, shall apply.
-
-(2) Any court exercising jurisdiction under this Part may adjourn any trial and grant the accused person bail; and [section 46](../1957/87-summary-proceedings-act-1957.md#DLM311662) of the Summary Proceedings Act 1957 and [sections 28 to 34](../2000/38-bail-act-2000.md#DLM68942) of the Bail Act 2000, with any necessary modifications, shall apply.
-
-(2A) Where, by virtue of subsection (2) or of any of the provisions applied by that subsection, an accused person is granted or refused bail, or any District Court Judge varies or revokes or substitutes or imposes any condition of bail, or refuses to vary or revoke or substitute or impose any condition of bail, the provisions of [sections 41](../2000/38-bail-act-2000.md#DLM68973) and [42](../2000/38-bail-act-2000.md#DLM68975) of the Bail Act 2000, as far as they are applicable and with all necessary modifications, shall apply accordingly.
-
-(2B) Where a court makes an order under [section 200](../2011/81-criminal-procedure-act-2011.md#DLM3360346), [202](../2011/81-criminal-procedure-act-2011.md#DLM3360349), or [205](../2011/81-criminal-procedure-act-2011.md#DLM3360354) of the Criminal Procedure Act 2011 or refuses to make any such order, either the prosecutor or the applicant may appeal to the High Court against the making of that order or refusal; and the provisions of [section 115C](../1957/87-summary-proceedings-act-1957.md#DLM312687) of the Summary Proceedings Act 1957, as far as they are applicable and with all necessary modifications, shall apply accordingly.
-
-(3) Any court exercising jurisdiction under this Part may grant leave to the defendant to withdraw a plea of guilty at any time before he has been sentenced or otherwise dealt with.
-
-<details><summary>Amendment history</summary>
-
-- Section 28E: inserted, on 1 May 1981, by section 9 of the District Courts Amendment Act 1980 (1980 No 83).
-- Section 28E(2): substituted, on 1 December 1991, by section 2 of the District Courts Amendment Act (No 2) 1991 (1991 No 107).
-- Section 28E(2): amended, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
-- Section 28E(2A): inserted, on 1 December 1991, by section 2 of the District Courts Amendment Act (No 2) 1991 (1991 No 107).
-- Section 28E(2A): amended, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
-- Section 28E(2B): inserted, on 1 September 1993, by section 5(1) of the Crimes Amendment Act (No 2) 1993 (1993 No 46).
-- Section 28E(2B): amended, on 5 March 2012 (applying in relation to a proceeding for an offence that was committed before that date in accordance with the provisions of sections 397 and 399–401 of the Criminal Procedure Act 2011), by [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810) of the Criminal Procedure Act 2011 (2011 No 81).
-
-</details>
-
-<a id="DLM243295"></a>
-
-#### 28F Maximum sentences
-
-(1) This subsection applies to any case where—
-
-- (a) a person is found guilty on indictment in a District Court; or
-- (b) a person who has been committed to a District Court for trial, or whose trial has been transferred to a District Court by order made under [section 184Q](../1957/87-summary-proceedings-act-1957.md#DLM2185871) of the Summary Proceedings Act 1957, pleads guilty—
-  - (i) under [section 321](../1961/43-crimes-act-1961.md#DLM331286) of the Crimes Act 1961, at any time before the commencement of the trial; or
-  - (ii) under [section 356](../1961/43-crimes-act-1961.md#DLM331705) of that Act, either when called upon to plead or subsequently during the trial.
-
-(2) In any case to which subsection (1) applies, the court may sentence the person to imprisonment or a fine or both, not exceeding,—
-
-- (a) in the case of imprisonment, the maximum term prescribed by law; or
-- (b) in the case of a fine, the maximum amount prescribed by law or, if no maximum amount is so prescribed, $10,000.
-
-(3) This subsection applies to any case where—
-
-- (a) a person pleads guilty under [section 160](../1957/87-summary-proceedings-act-1957.md#DLM313192) or [184J](../1957/87-summary-proceedings-act-1957.md#DLM2185863) of the Summary Proceedings Act 1957, to—
-  - (i) any offence for which the accused elects trial by jury under [section 66](../1957/87-summary-proceedings-act-1957.md#DLM311786) of the Summary Proceedings Act 1957; or
-  - (ii) any indictable offence under any enactment (other than the offences referred to in [Part 2](#DLM244490) of Schedule 1A); or
-  - (iii) any offence to which [section 28A(1)(d), (e), or (f)](#DLM243274) applies; and
-- (b) the court accepts jurisdiction.
-
-(4) In any case to which subsection (3) applies,—
-
-- (a) any trial Judge may sentence the person to imprisonment or a fine or both, not exceeding,—
-  - (i) in the case of imprisonment, the maximum term prescribed by law; or
-  - (ii) in the case of a fine, the maximum amount prescribed by law or, if no maximum amount is so prescribed, $10,000:
-- (b) any Judge who is not a trial Judge may sentence the person to imprisonment or a fine or both, not exceeding the maximum term or amount prescribed by [section 7](../1957/87-summary-proceedings-act-1957.md#DLM311150) of the Summary Proceedings Act 1957.
-
-(5) Despite subsections (1) to (4), a court does not have jurisdiction to impose a sentence in respect of a stage-3 offence (within the meaning of [section 86A](../2002/9-sentencing-act-2002.md#DLM3023002) of the Sentencing Act 2002).
-
-<details><summary>Amendment history</summary>
-
-- Section 28F: substituted, on 1 October 1991, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/61-district-courts-amendment-act-1991.md) of the District Courts Amendment Act 1991 (1991 No 61).
-- Section 28F(1)(b): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
-- Section 28F(3): substituted, on 2 September 1996, by section 5 of the District Courts Amendment Act 1996 (1996 No 119).
-- Section 28F(3)(a): substituted, on 26 June 2008, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/39-district-courts-amendment-act-no-2-2008.md) of the District Courts Amendment Act (No 2) 2008 (2008 No 39).
-- Section 28F(3)(a): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
-- Section 28F(4): substituted, on 2 September 1996, by section 5 of the District Courts Amendment Act 1996 (1996 No 119).
-- Section 28F(5): added, on 1 June 2010, by [section 13](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM2836314) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
-
-</details>
-
-<a id="DLM243299"></a>
-
-#### 28G Judge may decline to sentence
-
-Notwithstanding [section 28F](#DLM243295), in any case to which that section would otherwise apply, the Judge may decline to sentence the offender under that section and instead commit him to the High Court for sentence; and [sections 184K](../1957/87-summary-proceedings-act-1957.md#DLM2185864), [184L](../1957/87-summary-proceedings-act-1957.md#DLM2185865), and [184T](../1957/87-summary-proceedings-act-1957.md#DLM2185875) of the Summary Proceedings Act 1957, with any necessary modifications, shall apply.
-
-<details><summary>Amendment history</summary>
-
-- Section 28G: inserted, on 1 May 1981, by section 9 of the District Courts Amendment Act 1980 (1980 No 83).
-- Section 28G: amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
-
-</details>
-
-<a id="DLM243601"></a>
-
-#### 28H Appeal against sentence
-
-(1) This section applies in any case where a sentence is imposed under [section 28F(4)](#DLM243295).
-
-(2) If this section applies, then,—
-
-- (a) in any case where the sentence imposed exceeds the maximum term of imprisonment or the maximum fine that may be imposed by a District Court Judge under [section 7](../1957/87-summary-proceedings-act-1957.md#DLM311150) of the Summary Proceedings Act 1957 (which is a term of imprisonment not exceeding 5 years or a fine not exceeding $10,000 or both),—
-  - (i) the person sentenced may appeal to the Court of Appeal under [section 383(1A)](../1961/43-crimes-act-1961.md#DLM331956) of the Crimes Act 1961; and
-  - (ii) the Solicitor-General may appeal, with the leave of the Court of Appeal, to the Court of Appeal under [section 383(2A)](../1961/43-crimes-act-1961.md#DLM331956) of the Crimes Act 1961; and
-- (b) in any other case,—
-  - (i) the person sentenced may appeal to the High Court under [section 115(2A)](../1957/87-summary-proceedings-act-1957.md#DLM312674) of the Summary Proceedings Act 1957; and
-  - (ii) the informant, with the consent of the Solicitor-General given under [section 115A(2)](../1957/87-summary-proceedings-act-1957.md#DLM312674) of the Summary Proceedings Act 1957, may appeal against the sentence to the High Court under section 115A(1A) of the Summary Proceedings Act 1957.
-
-(2A) This section is subject to [section 384A](../1961/43-crimes-act-1961.md#DLM1402138) of the Crimes Act 1961.
-
-<details><summary>Amendment history</summary>
-
-- Section 28H: substituted, on 2 September 1996, by section 6(1) of the District Courts Amendment Act 1996 (1996 No 119).
-- Section 28H(2): substituted, on 26 June 2008, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/39-district-courts-amendment-act-no-2-2008.md) of the District Courts Amendment Act (No 2) 2008 (2008 No 39).
-- Section 28H(2A): added, on 26 June 2008, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/39-district-courts-amendment-act-no-2-2008.md) of the District Courts Amendment Act (No 2) 2008 (2008 No 39).
-
-</details>
-
-<a id="DLM243605"></a>
-
-#### 28I Enforcement of fines
-
-(1) If a court exercising jurisdiction under this Part imposes 1 or more fines, Part 3 of the Summary Proceedings Act 1957 applies subject to any necessary modifications and subject to the modification in subsection (2).
-
-(2) Despite section 90 of the Summary Proceedings Act 1957, the period of imprisonment that the court may impose on the offender for the non-payment of the fine or fines must not exceed, for each fine, the lesser of—
-
-- (a) the maximum term of imprisonment to which the offender was liable on conviction; or
-- (b) a period of 2 years.
-
-(3) In this section, **fine** has the meaning given to it in section 79 of the Summary Proceedings Act 1957.
-
-<details><summary>Amendment history</summary>
-
-- Section 28I: replaced, on 13 February 2012, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
-
-</details>
-
-<a id="DLM243607"></a>
-
-#### 28J Transfer of proceedings
-
-(1) Where any person is committed under section 184N of the Summary Proceedings Act 1957 to a District Court for trial, or where proceedings have been transferred to a District Court for trial by order made under [section 184Q](../1957/87-summary-proceedings-act-1957.md#DLM2185871) of that Act, the accused person or the prosecutor may, either before or after an indictment is presented, apply to a Judge of the High Court for an order directing that the person be tried in the High Court.
-
-(2) If it appears to the Judge, after giving the accused person and the prosecutor reasonable opportunity to be heard on the matter, that the accused person should be tried in the High Court, he may order that the proceedings be transferred to the High Court for the trial of the accused person at the place specified in the order.
-
-(3) Notwithstanding subsections (1) and (2), if a Judge of the High Court is satisfied that an indictment pending in a District Court in any city, borough, or other place is ready for trial and that it may be more expeditiously dealt with at a sitting of the High Court at that city, borough, or place, he may, with the consent of the accused person and the prosecutor, order that the proceedings be transferred to the High Court for the trial of the accused person at the place specified in the order.
-
-(4) Where an order is made under this section, [sections 322 to 326](../1961/43-crimes-act-1961.md#DLM331291) of the Crimes Act 1961, with any necessary modifications, shall apply as if the District Court were the court of committal and the High Court were the substituted court.
-
-<details><summary>Amendment history</summary>
-
-- Section 28J: inserted, on 1 May 1981, by section 9 of the District Courts Amendment Act 1980 (1980 No 83).
-- Section 28J(1): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
-- Section 28J(1): amended, on 1 October 1991, by section 8(2) of the Summary Proceedings Amendment Act 1991 (1991 No 62).
-
-</details>
 
 <a id="DLM243610"></a>
 
@@ -1293,11 +1127,12 @@ provided that the courts shall not, except as in this Act provided, have jurisdi
 - (a) it is not expressly provided by that or any other enactment that the demand shall be recoverable only in some other court; and
 - (b) the amount claimed in the proceeding does not exceed the sum of $200,000.
 
-(2) For the purposes of this section the expression **penalty** shall not include a fine to which any person is liable on conviction on indictment or on summary conviction.
+(2) For the purposes of this section the expression **penalty** shall not include a fine to which any person is liable on conviction.
 
 <details><summary>Amendment history</summary>
 
 - Section 30: substituted, on 1 July 1992, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/61-district-courts-amendment-act-1991.md) of the District Courts Amendment Act 1991 (1991 No 61).
+- Section 30(2): amended, on 1 July 2013, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
 
 </details>
 
@@ -1492,7 +1327,7 @@ County Courts Act 1934 s 71 (UK)
 
 #### 42 Ancillary powers of Judge
 
-(1) A Judge shall have jurisdiction in any proceeding pending to make any order or to exercise any authority or jurisdiction which, if it related to a proceeding pending in the High Court, might be made or exercised by a Judge of the High Court in Chambers.
+(1) A Judge shall have jurisdiction in any proceeding pending to make any order or to exercise any authority or jurisdiction which, if it related to a proceeding pending in the High Court, might be made or exercised by a Judge of the High Court in chambers.
 
 (2) Notwithstanding subsection (1), an interlocutory injunction restraining a party to a proceeding (whether domiciled, resident or present in New Zealand) from removing from New Zealand, or otherwise dealing with, assets in New Zealand is the only interlocutory injunction in the nature of a Mareva injunction that a Judge may grant.
 
@@ -2282,7 +2117,7 @@ and for any fees and costs paid or allowed in connection with the obtaining and 
 
 #### 70A Application of rules
 
-If, in any civil proceeding, any question arises as to the application of any provision of rules made under [section 122](#DLM244468) or the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), the Court may, either on the application of a party or on its own initiative, determine the question and give any directions it thinks fit in the interests of justice.
+If, in any civil proceeding, any question arises as to the application of any provision of rules made under [section 122](#DLM244468) or the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), the court may, either on the application of a party or on its own initiative, determine the question and give any directions it thinks fit in the interests of justice.
 
 <details><summary>Amendment history</summary>
 
@@ -2457,18 +2292,13 @@ For the purposes of enforcement proceedings, a judgment or order of the High Cou
 
 #### 78A Right of appeal in respect of contempt of court
 
-(1) This subsection applies to any order under [section 112](#DLM244431) other than an order to the effect only that a person be taken into custody and detained until the rising of the court.
-
-(2) A person against whom an order to which subsection (1) applies has been made may appeal to the High Court against it.
-
-(3) [Sections 116 to 144](../1957/87-summary-proceedings-act-1957.md#DLM312699) of the Summary Proceedings Act 1957 apply to the appeal (as far as they are applicable, and with all necessary modifications) as if the person were a defendant who had been convicted on an information and sentenced.
-
 <details><summary>Amendment history</summary>
 
-- Section 78A: substituted, as section 79, on 24 November 2003, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
-- Section 78A section number: substituted, on 15 December 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/101-district-courts-amendment-act-2005.md) of the District Courts Amendment Act 2005 (2005 No 101).
+- Section 78A: repealed, on 1 July 2013, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM243931"></a>
 
@@ -2647,8 +2477,8 @@ the order shall not be enforced by committal, but a Judge or a Registrar may iss
 
 - (a) the judgment debtor shall be brought before a Judge or a Registrar as soon as possible for the purpose of commencing or continuing the examination:
 - (b) the judgment debtor shall be bailable as of right:
-- (c) [section 46](../1957/87-summary-proceedings-act-1957.md#DLM311662) of the Summary Proceedings Act 1957 and [Parts 1 to 3](../2000/38-bail-act-2000.md#DLM68901) of the Bail Act 2000 shall apply with any necessary modifications as if any such appearance at the examination before a Judge or Registrar constituted part of the hearing of a charge, and as if references in those provisions to a court included references to a Judge or Registrar:
-- (d) if the judgment debtor cannot practicably be brought immediately before a Judge or a Registrar, any constable or any bailiff may take the bail bond of the judgment debtor, and [Parts 1 to 3](../2000/38-bail-act-2000.md#DLM68901) of the Bail Act 2000 apply with any necessary modifications as if the bail bond were taken by a constable under [section 21(1)](../2000/38-bail-act-2000.md#DLM68931) of that Act.
+- (c) [section 168](../2011/81-criminal-procedure-act-2011.md#DLM3360288) of the Criminal Procedure Act 2011 and [Parts 1 to 3](../2000/38-bail-act-2000.md#DLM68901) of the Bail Act 2000 shall apply with any necessary modifications as if any such appearance at the examination before a Judge or Registrar constituted part of the hearing of a charge, and as if references in those provisions to a court included references to a Judge or Registrar:
+- (d) if the judgment debtor cannot practicably be brought immediately before a Judge or a Registrar, any Police employee or any bailiff may take the bail bond of the judgment debtor, and [Parts 1 to 3](../2000/38-bail-act-2000.md#DLM68901) of the Bail Act 2000 apply with any necessary modifications as if the bail bond were taken by a constable under [section 21(1)](../2000/38-bail-act-2000.md#DLM68931) of that Act.
 
 1957 No 87 [s 88](../1957/87-summary-proceedings-act-1957.md#DLM312264); 1987 No 165 [s 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235)
 
@@ -2656,9 +2486,10 @@ the order shall not be enforced by committal, but a Judge or a Registrar may iss
 
 - Section 84C: inserted, on 1 January 1990, by section 9 of the District Courts Amendment Act 1989 (1989 No 107).
 - Section 84C(1): amended, on 10 April 2006, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/8-district-courts-amendment-act-2006.md) of the District Courts Amendment Act 2006 (2006 No 8).
+- Section 84C(2)(c): amended, on 1 July 2013, by [section 6(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
 - Section 84C(2)(c): amended, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
 - Section 84C(2)(d): substituted, on 10 April 2006, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/8-district-courts-amendment-act-2006.md) of the District Courts Amendment Act 2006 (2006 No 8).
-- Section 84C(2)(d): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 84C(2)(d): amended, on 1 July 2013, by [section 7(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
 
 </details>
 
@@ -2864,13 +2695,14 @@ the net earnings or any benefit of the judgment debtor are reduced below the pro
 
 (5) Where the employer makes default in the payment of any money in satisfaction of any such charge, that money shall become a debt due by the employer to the judgment creditor, and may be recovered by the judgment creditor by action in any court of competent jurisdiction.
 
-(6) Every employer commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who fails without reasonable excuse to comply with paragraph (a) or paragraph (b) of subsection (1).
+(6) Every employer commits an offence and is liable on conviction to a fine not exceeding $1,000 who fails without reasonable excuse to comply with paragraph (a) or paragraph (b) of subsection (1).
 
 1957 No 87 [s 106](../1957/87-summary-proceedings-act-1957.md#DLM312616); 1980 No 94 [s 116](../1980/94-family-proceedings-act-1980.md#DLM41277); 1987 No 165 [s 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235)
 
 <details><summary>Amendment history</summary>
 
 - Section 84J: inserted, on 1 January 1990, by section 9 of the District Courts Amendment Act 1989 (1989 No 107).
+- Section 84J(6): amended, on 1 July 2013, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
 
 </details>
 
@@ -2878,7 +2710,7 @@ the net earnings or any benefit of the judgment debtor are reduced below the pro
 
 #### 84K Wrongful treatment of employee
 
-(1) Every employer commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who dismisses any employee or alters any employee's position in the employer's business or undertaking to the employee's prejudice by reason of an attachment order having been served on the employer.
+(1) Every employer commits an offence and is liable on conviction to a fine not exceeding $1,000 who dismisses any employee or alters any employee's position in the employer's business or undertaking to the employee's prejudice by reason of an attachment order having been served on the employer.
 
 (2) In the prosecution for an offence against subsection (1) in which it is proved that the employer, within 6 months after the serving on the employer of an attachment order in respect of any employee, dismissed the employee or altered the employee's position in the employer's business or undertaking to the employee's prejudice, it shall be deemed to be proved that the action was taken by reason of the order having been served on the employer unless the employer proves to the contrary.
 
@@ -2889,6 +2721,7 @@ the net earnings or any benefit of the judgment debtor are reduced below the pro
 <details><summary>Amendment history</summary>
 
 - Section 84K: inserted, on 1 January 1990, by section 9 of the District Courts Amendment Act 1989 (1989 No 107).
+- Section 84K(1): amended, on 1 July 2013, by [section 8(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
 - Section 84K(3): added, on 1 February 2009, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md) of the Judicature (High Court Rules) Amendment Act 2008 (2008 No 90).
 
 </details>
@@ -3021,12 +2854,12 @@ the court may, on the application of the judgment creditor, order the respondent
 (6) Where a judgment debtor is arrested under a warrant issued under subsection (4), the following provisions shall apply:
 
 - (a) the judgment debtor shall be bailable as of right:
-- (b) [section 46](../1957/87-summary-proceedings-act-1957.md#DLM311662) of the Summary Proceedings Act 1957 and [Parts 1 to 3](../2000/38-bail-act-2000.md#DLM68901) of the Bail Act 2000 shall apply, with such modifications as may be necessary, as if the application under subsection (1) was the hearing of a charge:
-- (c) if the judgment debtor cannot practicably be brought immediately before a Judge or a Registrar, any constable or any bailiff may take the bail bond of the judgment debtor, and [Parts 1 to 3](../2000/38-bail-act-2000.md#DLM68901) of the Bail Act 2000 apply with any necessary modifications as if the bail bond were taken by a constable under [section 21(1)](../2000/38-bail-act-2000.md#DLM68931) of that Act.
+- (b) [section 168](../2011/81-criminal-procedure-act-2011.md#DLM3360288) of the Criminal Procedure Act 2011 and [Parts 1 to 3](../2000/38-bail-act-2000.md#DLM68901) of the Bail Act 2000 shall apply, with such modifications as may be necessary, as if the application under subsection (1) was the hearing of a charge:
+- (c) if the judgment debtor cannot practicably be brought immediately before a Judge or a Registrar, any Police employee or any bailiff may take the bail bond of the judgment debtor, and [Parts 1 to 3](../2000/38-bail-act-2000.md#DLM68901) of the Bail Act 2000 apply with any necessary modifications as if the bail bond were taken by a Police employee under [section 21(1)](../2000/38-bail-act-2000.md#DLM68931) of that Act.
 
-(7) An order made under subsection (1) shall have effect as if the judgment debtor, following conviction on an information, had been sentenced to community work, and the relevant provisions of [Part 2](../2002/9-sentencing-act-2002.md#DLM135593) of the Sentencing Act 2002, with any necessary modifications, shall apply accordingly.
+(7) An order made under subsection (1) shall have effect as if the judgment debtor, following conviction, had been sentenced to community work, and the relevant provisions of [Part 2](../2002/9-sentencing-act-2002.md#DLM135593) of the Sentencing Act 2002, with any necessary modifications, shall apply accordingly.
 
-(8) Where a District Court, acting under this section, orders a respondent to do community work, the judgment debtor shall have the same right of appeal to the High Court against the order as the judgment debtor would have had if the judgment debtor had been convicted and sentenced by the District Court on an information.
+(8) Where a District Court, acting under this section, orders a respondent to do community work, the judgment debtor shall have the same right of appeal to the High Court against the order as the judgment debtor would have had if the judgment debtor had been convicted and sentenced by the District Court.
 
 (9) Detention pursuant to this section shall not operate to extinguish or affect the liability of the judgment debtor to pay the judgment debt.
 
@@ -3038,10 +2871,13 @@ the court may, on the application of the judgment creditor, order the respondent
 
 - Section 84O: inserted, on 1 January 1990, by section 9 of the District Courts Amendment Act 1989 (1989 No 107).
 - Section 84O(1): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
+- Section 84O(6)(b): amended, on 1 July 2013, by [section 9(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
 - Section 84O(6)(b): amended, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
 - Section 84O(6)(c): substituted, on 10 April 2006, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/8-district-courts-amendment-act-2006.md) of the District Courts Amendment Act 2006 (2006 No 8).
-- Section 84O(6)(c): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 84O(6)(c): amended, on 1 July 2013, by [section 10(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
+- Section 84O(7): amended, on 1 July 2013, by [section 11(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
 - Section 84O(7): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
+- Section 84O(8): amended, on 1 July 2013, by [section 11(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
 - Section 84O(8): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
 - Section 84O(10): substituted, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
 
@@ -3120,11 +2956,12 @@ the court may, on the application of the judgment creditor, order the respondent
 
 (4) A person commits an offence if, without reasonable excuse, he or she tampers with, removes, or attempts to remove a device attached to a vehicle under subsection (1).
 
-(5) A person who commits an offence under subsection (4) is liable on summary conviction to a fine not exceeding $1,000.
+(5) A person who commits an offence under subsection (4) is liable on conviction to a fine not exceeding $1,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 85A: inserted, on 5 March 1999, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/4-district-courts-amendment-act-1999.md) of the District Courts Amendment Act 1999 (1999 No 4).
+- Section 85A(5): amended, on 1 July 2013, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
 
 </details>
 
@@ -3142,12 +2979,13 @@ the court may, on the application of the judgment creditor, order the respondent
 
 #### 87 Penalty for rescue of goods seized
 
-If any person rescues or attempts to rescue any goods seized in execution under a warrant of distress, he shall be liable, either on an order made by the Judge in that behalf or on summary conviction, to a fine not exceeding $300, and any bailiff of the court or constable may take him into custody, with or without warrant, and bring him before the Judge.
+If any person rescues or attempts to rescue any goods seized in execution under a warrant of distress, he shall be liable, either on an order made by the Judge in that behalf or on conviction, to a fine not exceeding $300, and any bailiff of the court or constable may take him into custody, with or without warrant, and bring him before the Judge.
 
 1928 No 14 s 23
 
 <details><summary>Amendment history</summary>
 
+- Section 87: amended, on 1 July 2013, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
 - Section 87: amended, on 1 May 1981, by section 16 of the District Courts Amendment Act 1980 (1980 No 83).
 - Section 87: amended, on 1 April 1980, pursuant to [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 
@@ -3187,7 +3025,7 @@ No goods seized in execution under a distress warrant shall be sold for the purp
 
 (2) Nothing in this section shall affect the right of any claimant, who may prove that at the time of sale he had a title to any goods so seized, to any remedy to which he may be entitled against any person other than the bailiff.
 
-(3) The provisions of this section shall have effect subject to the  [sections 108 to 112](../2006/55-insolvency-act-2006.md#DLM386412) of the Insolvency Act 2006 and [sections 251](../1993/105-companies-act-1993.md#DLM321901) and [252](../1993/105-companies-act-1993.md#DLM321902) of the Companies Act 1993.
+(3) The provisions of this section shall have effect subject to the [sections 108 to 112](../2006/55-insolvency-act-2006.md#DLM386412) of the Insolvency Act 2006 and [sections 251](../1993/105-companies-act-1993.md#DLM321901) and [252](../1993/105-companies-act-1993.md#DLM321902) of the Companies Act 1993.
 
 County Courts Act 1934 s 130 (UK)
 
@@ -3724,12 +3562,13 @@ any officer of the court, with or without the assistance of any constable or oth
 
 #### 114 Enforcement of fines
 
-The payment of any fine imposed by a court under this Act may be enforced, upon the order of a Judge, in like manner as the payment of any fine imposed on summary conviction may be enforced under the provisions of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
+The payment of any fine imposed by a court under this Act may be enforced, upon the order of a Judge, in like manner as the payment of any fine imposed on conviction may be enforced under the provisions of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
 
 1928 No 14 s 201
 
 <details><summary>Amendment history</summary>
 
+- Section 114: amended, on 1 July 2013, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
 - Section 114: amended, on 1 April 1980, pursuant to [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 114: amended, on 1 April 1958, pursuant to [section 214(1)](../1957/87-summary-proceedings-act-1957.md#DLM314306) of the Summary Proceedings Act 1957 (1957 No 87).
 
@@ -3778,7 +3617,7 @@ provided that fees in respect of keeping possession, and of storing, removing, a
 
 (1) Where any summons or any other document is served by any officer of a court or by any constable, the service may be proved either by an endorsement on a copy of the document showing the fact and the time and mode of service or in any other manner prescribed by the rules. Any such endorsement shall be signed by the person who served the summons or document.
 
-(2) Every officer or constable who wilfully endorses any false statement on a copy of any summons or document commits an offence and is liable on conviction on indictment to imprisonment for a term not exceeding 2 years or to a fine not exceeding $2,000, or to both.
+(2) Every officer or constable who wilfully endorses any false statement on a copy of any summons or document commits an offence and is liable on conviction to imprisonment for a term not exceeding 2 years or to a fine not exceeding $2,000, or to both.
 
 (3) *\[Repealed\]*
 
@@ -3788,6 +3627,7 @@ County Courts Act 1934 s 175 (UK)
 
 - Section 116A: inserted, on 12 May 1955, by section 2 of the District Courts Amendment Act 1955 (1955 No 13).
 - Section 116A(1): amended, on 1 July 1992, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/61-district-courts-amendment-act-1991.md) of the District Courts Amendment Act 1991 (1991 No 61).
+- Section 116A(2): amended, on 1 July 2013, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
 - Section 116A(2): amended, on 1 May 1981, by section 16 of the District Courts Amendment Act 1980 (1980 No 83).
 - Section 116A(3): repealed, on 1 April 1958, by [section 214(1)](../1957/87-summary-proceedings-act-1957.md#DLM314306) of the Summary Proceedings Act 1957 (1957 No 87).
 
@@ -3843,7 +3683,7 @@ No privilege shall be allowed to any solicitor to exempt him from the jurisdicti
 
 #### 121 Constables, etc, to assist
 
-(1) All constables shall aid and assist any court or Judge in the execution of all and any of the duties imposed upon the court or Judge by this or any other Act; and if any constable neglects or refuses so to do he shall be liable on summary conviction, where no other penalty is provided, to a fine not exceeding $75.
+(1) All constables shall aid and assist any court or Judge in the execution of all and any of the duties imposed upon the court or Judge by this or any other Act; and if any constable neglects or refuses so to do he shall be liable on conviction, where no other penalty is provided, to a fine not exceeding $75.
 
 (2) It shall be the duty of the keeper of every prison or lock-up on the request of the bailiff or constable to whom a warrant of committal or a writ of arrest has been issued to hold the prisoner or defendant in the custody of the bailiff or constable until the prisoner or defendant may, by the most convenient means of transport, be conducted to the place of imprisonment named in the warrant or brought before the court named in the writ, as the case may be.
 
@@ -3851,6 +3691,7 @@ No privilege shall be allowed to any solicitor to exempt him from the jurisdicti
 
 <details><summary>Amendment history</summary>
 
+- Section 121(1): amended, on 1 July 2013, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
 - Section 121(1): amended, on 1 May 1981, by section 16 of the District Courts Amendment Act 1980 (1980 No 83).
 - Section 121(1): amended, on 1 April 1980, pursuant to [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 
@@ -4040,285 +3881,9 @@ Where under any Act any power, authority, or jurisdiction is given to Judges, th
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1A: substituted, on 26 June 2008, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/39-district-courts-amendment-act-no-2-2008.md) of the  District Courts Amendment Act (No 2) 2008 (2008 No 39).
+- Schedule 1A: repealed, on 1 July 2013, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
 
 </details>
-
-<a id="DLM1404528"></a>
-
-### Part 1 Offences triable in either District Court or High Court (middle band offences)
-
-<a id="DLM1404529"></a>
-
-##### *Part A—Offences against Crimes Act 1961*
-
-| **Section** | **Offence** |
-| --- | --- |
-| [Section 104](../1961/43-crimes-act-1961.md#DLM328751) | Corruption and bribery of law enforcement officer |
-| [Section 105](../1961/43-crimes-act-1961.md#DLM328753) | Corruption and bribery of official |
-| [Section 105A](../1961/43-crimes-act-1961.md#DLM328755) | Corrupt use of official information |
-| [Section 105B](../1961/43-crimes-act-1961.md#DLM328758) | Use or disclosure of personal information disclosed in breach of [section 105A](../1961/43-crimes-act-1961.md#DLM328755) |
-| [Section 105C](../1961/43-crimes-act-1961.md#DLM328761) | Bribery of foreign public official |
-| [Section 105D](../1961/43-crimes-act-1961.md#DLM328779) | Bribery outside New Zealand of foreign public official |
-| [Section 128](../1961/43-crimes-act-1961.md#DLM329051)‡ | Sexual violation |
-| Section 128\* | Rape |
-| Sections 128, [128B](../1961/43-crimes-act-1961.md#DLM329064) | Sexual violation |
-| [Section 129](../1961/43-crimes-act-1961.md#DLM329070)‡ | Attempt to commit sexual violation |
-| Section 129(1) | Attempted sexual violation |
-| Section 129(2) | Attempted assault with intent to commit sexual violation |
-| [Section 129A](../1961/43-crimes-act-1961.md#DLM329075)‡ | Inducing sexual connection by coercion |
-| Section 129A(1) | Inducing sexual connection by threat |
-| [Section 132(1)](../1961/43-crimes-act-1961.md#DLM329203)‡ | Sexual intercourse with girl under 12 |
-| Section 132(1) | Sexual connection with child under 12 |
-| Section 132(2) | Attempted sexual connection with child under 12 |
-| Section 132(3) | Indecent act on child under 12 |
-| [Section 142](../1961/43-crimes-act-1961.md#DLM329251)‡ | Anal intercourse |
-| Section 142\*\* | Sodomy |
-| [Section 142A](../1961/43-crimes-act-1961.md#DLM329256) | Compelling indecent act with animal |
-| [Section 144A](../1961/43-crimes-act-1961.md#DLM329264) | Sexual conduct with children outside New Zealand |
-| [Section 144C](../1961/43-crimes-act-1961.md#DLM329270) | Organising or promoting child sex tours |
-| [Section 188](../1961/43-crimes-act-1961.md#DLM329371) | Wounding with intent |
-| [Section 191](../1961/43-crimes-act-1961.md#DLM329378) | Aggravated wounding or injury |
-| [Section 198](../1961/43-crimes-act-1961.md#DLM329389) | Discharging firearm or doing dangerous act with intent |
-| [Section 198A(1)](../1961/43-crimes-act-1961.md#DLM329392) | Using firearm against law enforcement officer, etc |
-| [Section 199](../1961/43-crimes-act-1961.md#DLM329398) | Acid throwing |
-| [Section 200(1)](../1961/43-crimes-act-1961.md#DLM329701) | Poisoning with intent |
-| [Section 201](../1961/43-crimes-act-1961.md#DLM329704) | Infecting with disease |
-| [Section 203(1)](../1961/43-crimes-act-1961.md#DLM329729)† | Endangering transport |
-| [Section 204](../1961/43-crimes-act-1961.md#DLM329731) | Impeding rescue |
-| [Section 208](../1961/43-crimes-act-1961.md#DLM329771)‡ | Abduction of woman or girl |
-| Section 208 | Abduction for purposes of marriage or sexual connection |
-| [Section 209](../1961/43-crimes-act-1961.md#DLM329775) | Kidnapping |
-| [Section 232(1)](../1961/43-crimes-act-1961.md#DLM330245) | Aggravated burglary |
-| [Section 235(1)(a) and (c)](../1961/43-crimes-act-1961.md#DLM330254)† | Aggravated robbery (causing grievous bodily harm) |
-| Section 235 | Aggravated robbery |
-| Section 235(1)(b)† | Aggravated robbery (with other person or persons) |
-| [Section 236(1)](../1961/43-crimes-act-1961.md#DLM330259) | Assault with intent to rob |
-| [Section 239(1)](../1961/43-crimes-act-1961.md#DLM330270) | Demanding with intent to steal, etc |
-| [Section 240A](../1961/43-crimes-act-1961.md#DLM330278)† | Aggravated burglary |
-| [Section 267(1)](../1961/43-crimes-act-1961.md#DLM330497) | Arson |
-| [Section 269(1)](../1961/43-crimes-act-1961.md#DLM330702) | Intentional damage |
-| [Section 270](../1961/43-crimes-act-1961.md#DLM330704) | Endangering transport |
-| [Section 294](../1961/43-crimes-act-1961.md#DLM330756)† | Arson |
-| [Section 298(1)](../1961/43-crimes-act-1961.md#DLM330764)† | Wilful damage |
-| \*as it read before 1 February 1986 |  |
-| \*\*as it read before 8 August 1986 |  |
-| †as it read before 1 October 2003 |  |
-| ‡as it read before 20 May 2005 |  |
-
-<a id="DLM1404531"></a>
-
-##### *Part B—Offences against Misuse of Drugs Act 1975*
-
-|  |  |
-| --- | --- |
-| **Section** | **Offence** |
-| [Section 6](../1975/116-misuse-of-drugs-act-1975.md#DLM436222) | Dealing with controlled drugs (where the charge relates to a class A or class B controlled drug) |
-| [Section 10(1)](../1975/116-misuse-of-drugs-act-1975.md#DLM436266) | Aiding offences against corresponding law of another country |
-| [Section 12C](../1975/116-misuse-of-drugs-act-1975.md#DLM436404) | Commission of offences outside New Zealand |
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1A Part 1 Part B section 6: amended, on 18 July 2008, by [regulation 3(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/211-district-courts-categorisation-of-offences-regulations-2008.md) of the District Courts (Categorisation of Offences) Regulations 2008 (SR 2008/211).
-- Schedule 1A Part 1 Part B section 10(1): inserted, on 18 July 2008, by [regulation 3(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/211-district-courts-categorisation-of-offences-regulations-2008.md) of the District Courts (Categorisation of Offences) Regulations 2008 (SR 2008/211).
-- Schedule 1A Part 1 Part B section 12C: amended, on 18 July 2008, by [regulation 3(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/211-district-courts-categorisation-of-offences-regulations-2008.md) of the District Courts (Categorisation of Offences) Regulations 2008 (SR 2008/211).
-
-</details>
-
-<a id="DLM1404533"></a>
-
-##### *Part C—Offences against Prostitution Reform Act 2003*
-
-| **Section** | **Offence** |
-| --- | --- |
-| [Section 16](../2003/28-prostitution-reform-act-2003.md#DLM197866) | Inducing or compelling persons to provide commercial sexual services or earnings from prostitution |
-
-<a id="DLM1404535"></a>
-
-##### *Part D—Offences against Securities Act 1978*
-
-|  |  |
-| --- | --- |
-| **Section** | **Offence** |
-| [Section 58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) | Misstatement in advertisement or registered prospectus |
-
-<a id="DLM1404537"></a>
-
-### Part 2 Offences triable only in High Court
-
-<a id="DLM1404538"></a>
-
-##### *Part A—Offences against Crimes Act 1961*
-
-| **Section** | **Offence** |
-| --- | --- |
-| [Section 68(1)](../1961/43-crimes-act-1961.md#DLM328509) | Party to murder outside New Zealand |
-| Section 68(2) | Inciting murder outside New Zealand (not committed) |
-| [Section 69(1)](../1961/43-crimes-act-1961.md#DLM328511) | Party to any other crime outside New Zealand |
-| Section 69(2) | Inciting treason outside New Zealand (not committed) |
-| Section 69(3) | Aiding and abetting crime outside New Zealand |
-| [Section 73](../1961/43-crimes-act-1961.md#DLM328520) | Treason (or conspiracy to commit treason) |
-| [Section 74(3)](../1961/43-crimes-act-1961.md#DLM328521) | Attempted treason |
-| [Section 76](../1961/43-crimes-act-1961.md#DLM328524) | Accessory to, or failure to prevent, treason |
-| [Section 77](../1961/43-crimes-act-1961.md#DLM328525) | Inciting to mutiny |
-| [Section 78](../1961/43-crimes-act-1961.md#DLM328526) | Espionage |
-| [Section 79(1)](../1961/43-crimes-act-1961.md#DLM328546) | Sabotage |
-| [Section 92(1)](../1961/43-crimes-act-1961.md#DLM328572) | Piracy |
-| [Sections 93](../1961/43-crimes-act-1961.md#DLM328573), [94](../1961/43-crimes-act-1961.md#DLM328574) | Piratical acts |
-| [Section 95](../1961/43-crimes-act-1961.md#DLM328575) | Attempts to commit piracy |
-| [Section 96](../1961/43-crimes-act-1961.md#DLM328576) | Conspiring to commit piracy |
-| [Section 97](../1961/43-crimes-act-1961.md#DLM328577) | Accessory after the fact to piracy |
-| [Section 98(1)](../1961/43-crimes-act-1961.md#DLM328579) | Dealing in slaves |
-| [Section 98C](../1961/43-crimes-act-1961.md#DLM328720) | Smuggling migrants |
-| [Section 98D](../1961/43-crimes-act-1961.md#DLM328722) | Trafficking in people by means of coercion or deception |
-| [Section 100](../1961/43-crimes-act-1961.md#DLM328743) | Judicial corruption |
-| [Section 101](../1961/43-crimes-act-1961.md#DLM328744) | Bribery of judicial officer, etc |
-| [Section 102](../1961/43-crimes-act-1961.md#DLM328746) | Corruption and bribery of Minister of the Crown |
-| [Section 103](../1961/43-crimes-act-1961.md#DLM328748) | Corruption and bribery of member of Parliament |
-| [Section 172](../1961/43-crimes-act-1961.md#DLM329320) | Murder |
-| [Section 173](../1961/43-crimes-act-1961.md#DLM329322) | Attempted murder |
-| [Section 174](../1961/43-crimes-act-1961.md#DLM329325) | Attempting to procure murder (not committed) |
-| [Section 175](../1961/43-crimes-act-1961.md#DLM329326) | Conspiracy to murder |
-| [Section 176](../1961/43-crimes-act-1961.md#DLM329328) | Accessory after the fact to murder |
-| [Section 177](../1961/43-crimes-act-1961.md#DLM329329) | Manslaughter |
-| [Section 178](../1961/43-crimes-act-1961.md#DLM329332) | Infanticide |
-| [Section 179](../1961/43-crimes-act-1961.md#DLM329347) | Aiding and abetting suicide |
-| [Section 180(2)](../1961/43-crimes-act-1961.md#DLM329348) | Surviving party of suicide pact |
-| [Section 182](../1961/43-crimes-act-1961.md#DLM329352) | Killing unborn child |
-| [Section 183(1)](../1961/43-crimes-act-1961.md#DLM329356) | Procuring abortion |
-| [Section 237](../1961/43-crimes-act-1961.md#DLM330263) | Blackmail |
-| [Section 238(1)](../1961/43-crimes-act-1961.md#DLM330268)† | Extortion by certain threats |
-| [Section 301](../1961/43-crimes-act-1961.md#DLM330774)† | Wrecking |
-| †as it read before 1 October 2003 |  |
-
-<a id="DLM1404540"></a>
-
-##### *Part B—Offences against Anti-Personnel Mines Prohibition Act 1998*
-
-|  |  |
-| --- | --- |
-| **Section** | **Offence** |
-| [Section 7](../1998/111-anti-personnel-mines-prohibition-act-1998.md#DLM17844) | Using, etc, an anti-personnel mine |
-
-<a id="DLM1404542"></a>
-
-##### *Part C—Offences against Aviation Crimes Act 1972*
-
-|  |  |
-| --- | --- |
-| **Section** | **Offence** |
-| [Section 3](../1972/137-aviation-crimes-act-1972.md#DLM409172) | Hijacking |
-| [Section 5](../1972/137-aviation-crimes-act-1972.md#DLM409174) | Other crimes relating to aircraft |
-| [Section 5A](../1972/137-aviation-crimes-act-1972.md#DLM409176) | Crimes relating to international airports |
-
-<a id="DLM1404544"></a>
-
-##### *Part D—Offences against Chemical Weapons (Prohibition) Act 1996*
-
-|  |  |
-| --- | --- |
-| **Section** | **Offence** |
-| [Section 6](../1996/37-chemical-weapons-prohibition-act-1996.md#DLM386883) | Chemical weapons |
-| [Section 8](../1996/37-chemical-weapons-prohibition-act-1996.md#DLM386885) | Riot control agents |
-
-<a id="DLM1404546"></a>
-
-##### *Part E—Offences against Crimes (Internationally Protected Persons, United Nations and Associated Personnel, and Hostages) Act 1980*
-
-| **Section** | **Offence** |
-| --- | --- |
-| [Section 3](../1980/44-crimes-internationally-protected-persons-and-hostages-act-1980.md#DLM36721) | Crimes against persons |
-| [Section 4](../1980/44-crimes-internationally-protected-persons-and-hostages-act-1980.md#DLM36723) | Crimes against premises or vehicles |
-| [Section 5](../1980/44-crimes-internationally-protected-persons-and-hostages-act-1980.md#DLM36725) | Threats against persons |
-| [Section 6](../1980/44-crimes-internationally-protected-persons-and-hostages-act-1980.md#DLM36728) | Threats against premises or vehicles |
-| [Section 8(1)](../1980/44-crimes-internationally-protected-persons-and-hostages-act-1980.md#DLM36736) | Hostage-taking |
-
-<a id="DLM1404548"></a>
-
-##### *Part F—Crimes against Crimes of Torture Act 1989*
-
-| **Section** | **Offence** |
-| --- | --- |
-| [Section 3](../1989/106-crimes-of-torture-act-1989.md#DLM192846) | Acts of torture |
-
-<a id="DLM1404550"></a>
-
-##### *Part G—Crimes against Geneva Conventions Act 1958*
-
-| **Section** | **Offence** |
-| --- | --- |
-| [Section 3(4)](../1958/19-geneva-conventions-act-1958.md#DLM318045) | Grave breaches of Conventions or First Protocol |
-
-<a id="DLM1404552"></a>
-
-##### *Part H—Crimes against Judicature Act 1908*
-
-|  |  |
-| --- | --- |
-| **Section** | **Offence** |
-| [Section 56C(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) | Contempt of court |
-| [Section 56O](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) | Contempt of Federal Court of Australia |
-
-<a id="DLM1404554"></a>
-
-##### *Part I—Offences against Maritime Crimes Act 1999*
-
-|  |  |
-| --- | --- |
-| **Section** | **Offence** |
-| [Section 4(1)(a)–(h)](../1999/56-maritime-crimes-act-1999.md#DLM28233) | Crimes relating to ships |
-| Section 4(2)(a), (b) | Crimes relating to ships |
-| Section 4(3)(a), (b) | Crimes relating to ships |
-| [Section 5(1)(a)–(e)](../1999/56-maritime-crimes-act-1999.md#DLM28234) | Crimes relating to fixed platforms |
-| Section 5(2)(a), (b) | Crimes relating to fixed platforms |
-| Section 5(3)(a), (b) | Crimes relating to fixed platforms |
-
-<a id="DLM1404556"></a>
-
-##### *Part J—Crimes against Misuse of Drugs Act 1975*
-
-*\[Repealed\]*
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1A Part 2 Part J: repealed, on 18 July 2008, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/211-district-courts-categorisation-of-offences-regulations-2008.md) of the District Courts (Categorisation of Offences) Regulations 2008 (SR 2008/211).
-
-</details>
-
-<a id="DLM1404558"></a>
-
-##### *Part K—Crimes against New Zealand Nuclear Free Zone, Disarmament, and Arms Control Act 1987*
-
-|  |  |
-| --- | --- |
-| **Section** | **Offence** |
-| [Sections 5–8](../1987/86-new-zealand-nuclear-free-zone-disarmament-and-arms-control-act-1987.md#DLM115141), [14](../1987/86-new-zealand-nuclear-free-zone-disarmament-and-arms-control-act-1987.md#DLM115152) | Offences against Act |
-
-<a id="DLM1404560"></a>
-
-##### *Part L—Crimes against Nuclear-Test-Ban Act 1999*
-
-|  |  |
-| --- | --- |
-| **Section** | **Offence** |
-| [Section 5](../1999/10-nuclear-test-ban-act-1999.md#DLM20105) | Nuclear explosions prohibited |
-
-<a id="DLM1404562"></a>
-
-##### *Part M—Terrorism Suppression Act 2002*
-
-| **Section** | **Offence** |
-| --- | --- |
-| [Section 7(1)](../2002/34-terrorism-suppression-act-2002.md#DLM152707) | Terrorist bombing |
-| [Section 8(1), (2A)](../2002/34-terrorism-suppression-act-2002.md#DLM152710) | Financing of terrorism |
-| [Section 9(1)](../2002/34-terrorism-suppression-act-2002.md#DLM152713) | Prohibition on dealing with property of, or derived or generated from property of, terrorist and associated entities |
-| [Section 10(1)](../2002/34-terrorism-suppression-act-2002.md#DLM152716) | Prohibition on making property, or financial or related services, available to terrorist and associated entities |
-| [Section 12(1)](../2002/34-terrorism-suppression-act-2002.md#DLM152721) | Recruiting members of terrorist groups |
-| [Section 13(1)](../2002/34-terrorism-suppression-act-2002.md#DLM152723) | Participating in terrorist groups |
-| [Section 13A](../2002/34-terrorism-suppression-act-2002.md#DLM152726) | Harbouring or concealing terrorists |
-| [Section 13B](../2002/34-terrorism-suppression-act-2002.md#DLM152730) | Offences involving use and movement of unmarked plastic explosives |
-| [Section 13C](../2002/34-terrorism-suppression-act-2002.md#DLM152732) | Offences involving physical protection of nuclear material |
-| [Section 13D](../2002/34-terrorism-suppression-act-2002.md#DLM152736) | Importation, acquisition, etc, of radioactive material |
 
 <a id="DLM244612"></a>
 
@@ -4328,19 +3893,19 @@ Where under any Act any power, authority, or jurisdiction is given to Judges, th
 
 <a id="DLM1923957"></a>
 
-#### Magistrates' Courts Act 1928
+###### Magistrates' Courts Act 1928
 
 Sections 4, 34, 41, 45, 46, 49 to 52, 55, 57 to 66, 68, 70 to 80, 82 to 88, 91, 92, 94 to 98, 101 to 115, 118, 120, 122, 123(2), 127, 129(b) and (c), 132, 133, 139 to 141, 144, 146 to 150, 159 to 161, 172 to 174, 176(4), 177, 179, 180(3), 184(2), 185, and 198, and the proviso to section 116.
 
 <a id="DLM1923958"></a>
 
-#### Statutes Amendment Act 1936
+###### Statutes Amendment Act 1936
 
 [Sections 49 to 52](../1936/58-statutes-amendment-act-1936.md#DLM221398).
 
 <a id="DLM1923959"></a>
 
-#### Statutes Amendment Act 1938
+###### Statutes Amendment Act 1938
 
 [Section 36](../1938/20-statutes-amendment-act-1938.md#DLM226376).
 
@@ -4475,88 +4040,11 @@ This Act is the [District Courts Amendment Act 2011](https://github.com/joshmcar
 
 (4) If, before the commencement of section 23 of this Act, a judgment debtor was examined under section 84B of the principal Act (as it read immediately before that commencement) as to the judgment debtor's means for satisfying the judgment debt, a judgment creditor may, on and after that commencement, apply for an order of community work under section 84O(1) of the principal Act (as it read immediately before that commencement) as if this Act had not been enacted.
 
-**Search and Surveillance Act 2012**
-
-2012-04-05
-
-see section 2
-
-<a id="DLM4851554"></a>
-
-#### 1 Title
-
-This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
-
-<a id="DLM4851555"></a>
-
-#### 2 Commencement
-
-(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
-
-(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
-
-(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
-
-(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
-
-<details><summary>Amendment history</summary>
-
-- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
-
-</details>
-
-<a id="DLM4851558"></a>
-
-## Part 1 General provisions
-
-<a id="DLM4851559"></a>
-
-#### 5 Purpose
-
-The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
-
-- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
-- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
-- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
-
-<a id="DLM4851560"></a>
-
-## Part 5 Amendments, repeals, and miscellaneous provisions
-
-<a id="DLM4851561"></a>
-
-### Subpart 4 Regulation-making powers, transitional provisions, and review provision
-
-### Transitional provisions
-
-<a id="DLM4851563"></a>
-
-#### 351 Transitional provision relating to provisions brought into force under section 2
-
-(1) Despite any amendment in Part 5 of this Act,—
-
-- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
-
-(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
-
-(3) In this section,—
-
-**authorising Act** means an Act amended by Part 5
-
-**continuing warrant** means a warrant or other authority issued under an authorising Act—
-
-- (a) before the relevant commencement; or
-- (b) on or after that date on an application made before that date
-
-**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
-
 **Notes**
 
 ### 1 General
 
-This is a reprint of the District Courts Act 1947. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the District Courts Act 1947. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -4599,6 +4087,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 Search and Surveillance Act 2012 (2012 No 24): [section 329](../2012/24-search-and-surveillance-act-2012.md#DLM2137125)
 
+[District Courts Amendment Act (No 2) 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md) (2011 No 88)
+
 Criminal Procedure Act 2011 (2011 No 81): [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810)
 
 Student Loan Scheme Act 2011 (2011 No 62): [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446)
@@ -4617,8 +4107,6 @@ Judicature (High Court Rules) Amendment Act 2008 (2008 No 90): [section 10](http
 
 Policing Act 2008 (2008 No 72): [sections 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349), [118](../2008/72-policing-act-2008.md#DLM1351225)
 
-[District Courts (Categorisation of Offences) Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/211-district-courts-categorisation-of-offences-regulations-2008.md) (SR 2008/211)
-
 Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41): [sections 16](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380048), [18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050)
 
 [District Courts Amendment Act (No 2) 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/39-district-courts-amendment-act-no-2-2008.md) (2008 No 39)
@@ -4634,8 +4122,6 @@ Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.m
 Coroners Act 2006 (2006 No 38): [section 146](../2006/38-coroners-act-2006.md#DLM378303)
 
 [District Courts Amendment Act 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/8-district-courts-amendment-act-2006.md) (2006 No 8)
-
-[District Courts Amendment Act 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/101-district-courts-amendment-act-2005.md) (2005 No 101)
 
 Relationships (Statutory References) Act 2005 (2005 No 3): [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795)
 
