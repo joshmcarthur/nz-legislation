@@ -10,9 +10,9 @@ gazetted: "1996-05-09"
 
 # Electoral Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/93/en/2011-08-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/93/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 August 2011
+**Version as at:** 1 July 2013
 
 Michael Hardie Boys, Governor-General
 
@@ -1147,7 +1147,7 @@ the Overseas Returning Officer or Overseas Issuing Officer may, subject to [regu
 
 (4) A person to whom subclause (3) applies shall be deemed to have complied with the requirements of that subclause if that person's name is included in a certificate in the required terms that is delivered to the Issuing Officer by the officer commanding that person's unit.
 
-(5) Every person who knowingly and wilfully makes a false statement for the purpose of voting under [section 60(f)](../../../act/public/1993/87-electoral-act-1993.md#DLM308564) of the Act, or who votes under that provision when that person has already received a ballot paper for the same election, shall be liable on summary conviction or on conviction by the Court Martial to a fine not exceeding $1,000.
+(5) Every person who knowingly and wilfully makes a false statement for the purpose of voting under [section 60(f)](../../../act/public/1993/87-electoral-act-1993.md#DLM308564) of the Act, or who votes under that provision when that person has already received a ballot paper for the same election, shall be liable on conviction or on conviction by the Court Martial to a fine not exceeding $1,000.
 
 (6) Every Issuing Officer shall, where possible, be supplied with a sufficient number of ballot papers, envelopes, forms and all other materials for taking the votes of any members of the Defence Force who apply to that Issuing Officer.
 
@@ -1163,6 +1163,7 @@ the votes of members of the Defence Force comprised in any unit may be cast at a
 <details><summary>Amendment history</summary>
 
 - Regulation 46(3): revoked, on 16 May 2002, by [regulation 24](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120242) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Regulation 46(5): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Regulation 46(5): amended, on 1 July 2009, by [section 87](../../../act/public/2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
 
 </details>
@@ -1688,7 +1689,7 @@ Where any form prescribed by or referred to in these regulations is not availabl
 
 #### 68 Offences
 
-Every person commits an offence and shall be liable on summary conviction to a fine not exceeding $1,000 or to imprisonment for a term not exceeding 3 months who—
+Every person commits an offence and shall be liable on conviction to a fine not exceeding $1,000 or to imprisonment for a term not exceeding 3 months who—
 
 - (a) improperly obtains or retains a special ballot paper or voting paper, or makes a false statement for the purpose of obtaining a special ballot paper or voting paper or who persuades or induces, or associates himself or herself with any person in persuading or inducing, any person to make such a false statement; or
 - (b) being a person to whom an envelope containing or purporting to contain a special ballot paper is entrusted by a voter for the purpose of posting or delivering it to a Returning Officer or Issuing Officer, fails forthwith to post or deliver the envelope; or
@@ -1698,6 +1699,7 @@ Every person commits an offence and shall be liable on summary conviction to a f
 
 <details><summary>Amendment history</summary>
 
+- Regulation 68: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Regulation 68(b): amended, on 16 May 2002, by [regulation 32](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120268) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
 
 </details>
@@ -2100,7 +2102,7 @@ Date of notification in *Gazette*: 9 May 1996.
 
 ### 1 General
 
-This is a reprint of the Electoral Regulations 1996. The reprint incorporates all the amendments to the regulations as at 17 August 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Electoral Regulations 1996. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2140,6 +2142,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Electoral (Administration) Amendment Act 2011 (2011 No 57): [section 37(2)](../../../act/public/2011/57-electoral-administration-amendment-act-2011.md#DLM3367655)
 
