@@ -9,9 +9,9 @@ assent: "2000-12-14"
 
 # New Zealand Public Health and Disability Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/91/en/2013-05-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/91/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 May 2013
+**Version as at:** 1 July 2013
 
 **Assent:** 14 December 2000
 
@@ -1646,15 +1646,17 @@ The board of HQSC consists of at least 7 members appointed under [section 28](..
 
 (4) The provisions of [Schedule 5](#DLM82811) apply in relation to a mortality review committee.
 
-(5) Every person who fails, without reasonable excuse, to comply with a requirement imposed under [Schedule 5](#DLM82811) by the chairperson of a mortality review committee commits an offence and is liable to a fine not exceeding $10,000.
+(5) Every person who fails, without reasonable excuse, to comply with a requirement imposed under [Schedule 5](#DLM82811) by the chairperson of a mortality review committee commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
-(6) Every person who discloses information contrary to [Schedule 5](#DLM82811) commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+(6) Every person who discloses information contrary to [Schedule 5](#DLM82811) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 (7) Any member of a registered occupational profession who commits an offence under subsection (5) or (6) is liable to any disciplinary proceedings of that profession in respect of the offence, whether or not he or she is fined under that subsection.
 
 <details><summary>Amendment history</summary>
 
 - Section 59E: inserted, on 9 November 2010, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
+- Section 59E(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 59E(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2292,7 +2294,7 @@ In any inquiry, the inquiry board may adopt further procedures for the inquiry t
 - (a) attend and give evidence; and
 - (b) produce any books, papers, documents, records, or things in the person's possession or control that are relevant to the subject of the inquiry.
 
-(2) A witness is not required to attend and give evidence or produce any things in accordance with a summons issued under subsection (1) unless, at the time of the service of the summons or at some other reasonable time before the day on which the attendance of the witness would, apart from this subsection, be required, there is tendered or paid to the witness a sum in respect of the witness' allowances and travelling expenses in accordance with the scale prescribed for the time being by regulations made under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
+(2) A witness is not required to attend and give evidence or produce any things in accordance with a summons issued under subsection (1) unless, at the time of the service of the summons or at some other reasonable time before the day on which the attendance of the witness would, apart from this subsection, be required, there is tendered or paid to the witness a sum in respect of the witness' allowances and travelling expenses in accordance with the scale prescribed for the time being by regulations made under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902).
 
 (3) The summons must be in writing and state the place and time at which the witness is required to attend.
 
@@ -2304,6 +2306,12 @@ In any inquiry, the inquiry board may adopt further procedures for the inquiry t
 - (b) any other member of the inquiry board purporting to act by direction or with the authority of the principal member of the inquiry board.
 
 1908 No 25 [s 4D](../1908/25-commissions-of-inquiry-act-1908.md#DLM139157)
+
+<details><summary>Amendment history</summary>
+
+- Section 83(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM81281"></a>
 
@@ -2348,9 +2356,15 @@ Every witness giving evidence, and every counsel or agent or other person appear
 
 (4) Every person commits an offence who wilfully interrupts or obstructs any hearing conducted by an inquiry board.
 
-(5) Every person who commits an offence against this section is liable on summary conviction to a fine not exceeding $10,000.
+(5) Every person who commits an offence against this section is liable on conviction to a fine not exceeding $10,000.
 
 1908 No 25 [s 9(1)–(3)](../1908/25-commissions-of-inquiry-act-1908.md#DLM139167)
+
+<details><summary>Amendment history</summary>
+
+- Section 86(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM81284"></a>
 
@@ -6198,7 +6212,7 @@ The Governor-General may, by Order in Council, provide for savings and transitio
 
 ### 1 General
 
-This is a reprint of the New Zealand Public Health and Disability Act 2000. The reprint incorporates all the amendments to the Act as at 21 May 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the New Zealand Public Health and Disability Act 2000. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -6242,6 +6256,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 [New Zealand Public Health and Disability Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/22-new-zealand-public-health-and-disability-amendment-act-2013.md) (2013 No 22)
 
 [New Zealand Public Health and Disability Amendment Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) (2012 No 41)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [New Zealand Public Health and Disability Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) (2010 No 118)
 
