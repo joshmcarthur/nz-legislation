@@ -2,18 +2,26 @@
 title: "Bylaws Act 1910"
 work: "act/public/1910/28"
 number: "1910 No 28"
-assent: "1910-11-21"
+assent: "1910-11-20"
 ---
 
 <a id="DLM176981"></a>
 
 # Bylaws Act 1910
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1910/28-by-laws-act-1910.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1910/28-by-laws-act-1910.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1910/28-by-laws-act-1910.md) · [Official version](https://www.legislation.govt.nz/act/public/1910/28/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1910/28-by-laws-act-1910.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1910/28-by-laws-act-1910.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1910/28-by-laws-act-1910.md) · [Official version](https://www.legislation.govt.nz/act/public/1910/28/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2013
 
 **Assent:** 21 November 1910
 
-This Act is administered by the Department of Internal Affairs
+**Commencement:** 1 January 1911
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Department of Internal Affairs.
 
 An Act to make better provision for the validity of bylaws
 
@@ -21,32 +29,35 @@ An Act to make better provision for the validity of bylaws
 
 #### 1 Short Title and commencement
 
-This Act may be cited as the Bylaws Act 1910, and shall come into operation on the 1st day of January 1911.
+This Act may be cited as the Bylaws Act 1910, and shall come into operation on 1 January 1911.
 
 <a id="DLM176987"></a>
 
 #### 2 Interpretation
 
-In this Act, unless a different intention appears from the context or subject-matter,—
+In this Act, unless a different intention appears from the context or subject matter,—
 
-**Bylaw** means any rule or regulation which is made by any local authority by virtue of any Act now or hereafter to be in force, and which is termed a bylaw in the Act by virtue of which it is so made
+**bylaw** means any rule or regulation which is made by any local authority by virtue of any Act now or hereafter to be in force, and which is termed a bylaw in the Act by virtue of which it is so made
 
-**Local authority** means—
+**local authority** means—
 
-- (a) any local authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872); or.
-- (b) Any body corporate of any kind whatsoever having authority, under any Act now or hereafter to be in force, to make any rules or regulations which are in that Act termed bylaws; or
-- (c) Any Board, Council, Trustees, or other body of persons being the governing body of any corporation of any kind whatsoever and having authority, under any Act now or hereafter to be in force, to make any rules or regulations which are in that Act termed bylaws, or (where the context or subject-matter so requires) the corporation of any such governing body.
+- (a) any local authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872); or
+- (b) any body corporate of any kind whatsoever having authority, under any Act now or hereafter to be in force, to make any rules or regulations which are in that Act termed bylaws; or
+- (c) any Board, Council, Trustees, or other body of persons being the governing body of any corporation of any kind whatsoever and having authority, under any Act now or hereafter to be in force, to make any rules or regulations which are in that Act termed bylaws, or (where the context or subject matter so requires) the corporation of any such governing body.
 
 <details><summary>Amendment history</summary>
 
-- Local authority: paragraph (a) of this definition was amended by section 413(6), 1954 No 76 and section [7(3)](../1977/122-local-government-amendment-act-no-3-1977.md#DLM18559) Local Government Amendment Act (No 3) 1977 (1977 No 122).
-- Local authority: paragraph (a) of this definition was substituted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Section 2 **local authority** paragraph (a): replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
 </details>
 
-<a id="DLM176994"></a>
+### Confirmation of bylaws
 
-## Part Confirmation of bylaws
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 3 June 1998, pursuant to [section 3](../1998/29-bylaws-amendment-act-1998.md#DLM426253) of the Bylaws Amendment Act 1998 (1998 No 29).
+
+</details>
 
 <a id="DLM176995"></a>
 
@@ -54,9 +65,7 @@ In this Act, unless a different intention appears from the context or subject-ma
 
 <details><summary>Amendment history</summary>
 
-- A reference in subsections (1) and (4) to the “Minister of Local Government” replaced, as from 21 September 1972, a reference to the “Minister of Internal Affairs” pursuant to section 5(a) Minister of Local Government Act 1972 (1972 No 10).
-- Subsection (4) was amended, as from 10 December 1976, by section 2 Bylaws Amendment Act 1976 (1976 No 78) by substituting the expression “3 years” for the expression “twelve months”.
-- Sections 3 to 11 were repealed, as from 3 June 1998, by section [3](../1998/29-bylaws-amendment-act-1998.md#DLM426253) Bylaws Amendment Act 1998 (1998 No 29). *See* section [4](../1998/29-bylaws-amendment-act-1998.md#DLM426254) of that Act as to the continuation of certificates of confirmation.
+- Section 3: repealed, on 3 June 1998, by [section 3](../1998/29-bylaws-amendment-act-1998.md#DLM426253) of the Bylaws Amendment Act 1998 (1998 No 29).
 
 </details>
 
@@ -68,8 +77,7 @@ In this Act, unless a different intention appears from the context or subject-ma
 
 <details><summary>Amendment history</summary>
 
-- A reference to the “Minister of Local Government” replaced, as from 21 September 1972, a reference to the “Minister of Internal Affairs” pursuant to section 5(a) Minister of Local Government Act 1972 (1972 No 10).
-- Sections 3 to 11 were repealed, as from 3 June 1998, by section [3](../1998/29-bylaws-amendment-act-1998.md#DLM426253) Bylaws Amendment Act 1998 (1998 No 29). *See* section [4](../1998/29-bylaws-amendment-act-1998.md#DLM426254) of that Act as to the continuation of certificates of confirmation.
+- Section 4: repealed, on 3 June 1998, by [section 3](../1998/29-bylaws-amendment-act-1998.md#DLM426253) of the Bylaws Amendment Act 1998 (1998 No 29).
 
 </details>
 
@@ -77,11 +85,11 @@ In this Act, unless a different intention appears from the context or subject-ma
 
 <a id="DLM177602"></a>
 
-#### 5 Confirmation of bylaw where immaterial error or defect
+#### 5 Confirmation of bylaw notwithstanding immaterial error or defect
 
 <details><summary>Amendment history</summary>
 
-- Sections 3 to 11 were repealed, as from 3 June 1998, by section [3](../1998/29-bylaws-amendment-act-1998.md#DLM426253) Bylaws Amendment Act 1998 (1998 No 29). *See* section [4](../1998/29-bylaws-amendment-act-1998.md#DLM426254) of that Act as to the continuation of certificates of confirmation.
+- Section 5: repealed, on 3 June 1998, by [section 3](../1998/29-bylaws-amendment-act-1998.md#DLM426253) of the Bylaws Amendment Act 1998 (1998 No 29).
 
 </details>
 
@@ -93,8 +101,7 @@ In this Act, unless a different intention appears from the context or subject-ma
 
 <details><summary>Amendment history</summary>
 
-- A reference to the “Minister of Local Government” replaced, as from 21 September 1972, a reference to the “Minister of Internal Affairs” pursuant to section 5(a) Minister of Local Government Act 1972 (1972 No 10).
-- Sections 3 to 11 were repealed, as from 3 June 1998, by section [3](../1998/29-bylaws-amendment-act-1998.md#DLM426253) Bylaws Amendment Act 1998 (1998 No 29). *See* section [4](../1998/29-bylaws-amendment-act-1998.md#DLM426254) of that Act as to the continuation of certificates of confirmation.
+- Section 6: repealed, on 3 June 1998, by [section 3](../1998/29-bylaws-amendment-act-1998.md#DLM426253) of the Bylaws Amendment Act 1998 (1998 No 29).
 
 </details>
 
@@ -106,7 +113,7 @@ In this Act, unless a different intention appears from the context or subject-ma
 
 <details><summary>Amendment history</summary>
 
-- Sections 3 to 11 were repealed, as from 3 June 1998, by section [3](../1998/29-bylaws-amendment-act-1998.md#DLM426253) Bylaws Amendment Act 1998 (1998 No 29). *See* section [4](../1998/29-bylaws-amendment-act-1998.md#DLM426254) of that Act as to the continuation of certificates of confirmation.
+- Section 7: repealed, on 3 June 1998, by [section 3](../1998/29-bylaws-amendment-act-1998.md#DLM426253) of the Bylaws Amendment Act 1998 (1998 No 29).
 
 </details>
 
@@ -118,8 +125,7 @@ In this Act, unless a different intention appears from the context or subject-ma
 
 <details><summary>Amendment history</summary>
 
-- A reference in subsection (3) to the “Minister of Local Government” replaced, as from 21 September 1972, a reference to the “Minister of Internal Affairs” pursuant to section 5(a) Minister of Local Government Act 1972 (1972 No 10).
-- Sections 3 to 11 were repealed, as from 3 June 1998, by section [3](../1998/29-bylaws-amendment-act-1998.md#DLM426253) Bylaws Amendment Act 1998 (1998 No 29). *See* section [4](../1998/29-bylaws-amendment-act-1998.md#DLM426254) of that Act as to the continuation of certificates of confirmation.
+- Section 8: repealed, on 3 June 1998, by [section 3](../1998/29-bylaws-amendment-act-1998.md#DLM426253) of the Bylaws Amendment Act 1998 (1998 No 29).
 
 </details>
 
@@ -127,11 +133,11 @@ In this Act, unless a different intention appears from the context or subject-ma
 
 <a id="DLM177612"></a>
 
-#### 9 Certificate not to be questioned in Court
+#### 9 Certificate not to be questioned in court
 
 <details><summary>Amendment history</summary>
 
-- Sections 3 to 11 were repealed, as from 3 June 1998, by section [3](../1998/29-bylaws-amendment-act-1998.md#DLM426253) Bylaws Amendment Act 1998 (1998 No 29). *See* section [4](../1998/29-bylaws-amendment-act-1998.md#DLM426254) of that Act as to the continuation of certificates of confirmation.
+- Section 9: repealed, on 3 June 1998, by [section 3](../1998/29-bylaws-amendment-act-1998.md#DLM426253) of the Bylaws Amendment Act 1998 (1998 No 29).
 
 </details>
 
@@ -143,7 +149,7 @@ In this Act, unless a different intention appears from the context or subject-ma
 
 <details><summary>Amendment history</summary>
 
-- Sections 3 to 11 were repealed, as from 3 June 1998, by section [3](../1998/29-bylaws-amendment-act-1998.md#DLM426253) Bylaws Amendment Act 1998 (1998 No 29). *See* section [4](../1998/29-bylaws-amendment-act-1998.md#DLM426254) of that Act as to the continuation of certificates of confirmation.
+- Section 10: repealed, on 3 June 1998, by [section 3](../1998/29-bylaws-amendment-act-1998.md#DLM426253) of the Bylaws Amendment Act 1998 (1998 No 29).
 
 </details>
 
@@ -155,30 +161,27 @@ In this Act, unless a different intention appears from the context or subject-ma
 
 <details><summary>Amendment history</summary>
 
-- Subsection (4) was amended, as from 1 April 1978, by section 114(6) Public Finance Act 1977 by substituting the words “Consolidated Account” for the words “Consolidated Revenue Account” (as substituted for a reference to the “Consolidated Fund”). The words “Public Account, and shall form part of the Consolidated Account” should now be read as “Crown Bank Account” pursuant to section [83](../1989/44-public-finance-act-1989.md#DLM163167) Public Finance Act 1989.
-- Sections 3 to 11 were repealed, as from 3 June 1998, by section [3](../1998/29-bylaws-amendment-act-1998.md#DLM426253) Bylaws Amendment Act 1998 (1998 No 29). *See* section [4](../1998/29-bylaws-amendment-act-1998.md#DLM426254) of that Act as to the continuation of certificates of confirmation.
+- Section 11: repealed, on 3 June 1998, by [section 3](../1998/29-bylaws-amendment-act-1998.md#DLM426253) of the Bylaws Amendment Act 1998 (1998 No 29).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM177619"></a>
-
-## Part Quashing or amending of bylaws by the High Court
+### Quashing or amending of bylaws by the Supreme Court
 
 <a id="DLM177620"></a>
 
-#### 12 Order by High Court to quash or amend invalid bylaw
+#### 12 Order by Supreme Court to quash or amend invalid bylaw
 
-(1) At any time before or after the coming into operation of any bylaw any person may by motion apply to the High Court for an order quashing the bylaw, or any part thereof, on the ground that the bylaw or such part thereof is for any reason invalid, and if the Court is of opinion that the same is invalid an order may be made quashing the same accordingly.
+(1) At any time before or after the coming into operation of any bylaw any person may by motion apply to the Supreme Court for an order quashing the bylaw, or any part thereof, on the ground that the bylaw or such part thereof is for any reason invalid, and if the court is of opinion that the same is invalid an order may be made quashing the same accordingly.
 
-(2) Notice of any such application to the High Court, and of the grounds thereof, shall be given by the applicant to the local authority by which the bylaw was made, and that local authority shall be heard in support of the bylaw.
+(2) Notice of any such application to the Supreme Court, and of the grounds thereof, shall be given by the applicant to the local authority by which the bylaw was made, and that local authority shall be heard in support of the bylaw.
 
-(3) Every person making any such application to the High Court shall, at the time of filing the notice of motion, pay into Court the sum of $10 as security for the costs of the application.
+(3) Every person making any such application to the Supreme Court shall, at the time of filing the notice of motion, pay into court the sum of £5 as security for the costs of the application.
 
-(4) The costs of any such application shall, as between the applicant and the local authority, whether the local authority appears in support of the bylaw or not, be in the discretion of the Court, and the Court may make an order accordingly.
+(4) The costs of any such application shall, as between the applicant and the local authority, whether the local authority appears in support of the bylaw or not, be in the discretion of the court, and the court may make an order accordingly.
 
-(5) On any such application the High Court may by order, if it thinks fit, instead of quashing the bylaw or any part thereof, amend the same in such manner as the Court thinks necessary in order to render valid the provisions thereof.
+(5) On any such application the Supreme Court may by order, if it thinks fit, instead of quashing the bylaw or any part thereof, amend the same in such manner as the court thinks necessary in order to render valid the provisions thereof.
 
 (6) Any amendment so made shall take effect from the making thereof, as if it had been duly made by the local authority by which the bylaw was made, and as if all conditions of the validity and operation of such an amendment, if made by the local authority, had been duly fulfilled.
 
@@ -186,19 +189,17 @@ In this Act, unless a different intention appears from the context or subject-ma
 
 (8) If any bylaw is quashed in part or amended under the provisions of this section, the local authority by which the bylaw was made shall give public notice thereof, and shall in any subsequent publication of the bylaw, or in any copy thereof subsequently issued under the seal of the local authority, set forth the bylaw in the form in which it stands after being so quashed in part or amended.
 
-(9) Every Court, District Court Judge, Justice of the Peace, or Community Magistrate must take judicial notice of every order so made by the High Court quashing or amending a bylaw or any part thereof.
+(9) Every court, District Court Judge, Justice of the Peace, or Community Magistrate must take judicial notice of every order so made by the High Court quashing or amending a bylaw or any part thereof.
 
-(10) The quashing or amending of a bylaw under this section shall not affect any conviction, order, or judgment theretofore made or given, or any judicial proceedings then pending, in any Court.
+(10) The quashing or amending of a bylaw under this section shall not affect any conviction, order, or judgment theretofore made or given, or any judicial proceedings then pending, in any court.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (9) was substituted, as from 30 June 1998, by section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) District Courts Amendment Act 1998 (1998 No 76).
+- Section 12(9): replaced, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
 
 </details>
 
-<a id="DLM177622"></a>
-
-## Part Validity of bylaws
+### Validity of bylaws
 
 <a id="DLM177623"></a>
 
@@ -210,7 +211,7 @@ In this Act, unless a different intention appears from the context or subject-ma
 
 <a id="DLM177624"></a>
 
-#### 14 Bylaw not invalid because subject-matter dealt with by statute
+#### 14 Bylaw not invalid because subject matter dealt with by statute
 
 No bylaw shall be invalid merely because it deals with a matter already dealt with by the laws of New Zealand, unless it is repugnant to the provisions of those laws.
 
@@ -222,65 +223,64 @@ No bylaw shall be invalid as being repugnant to the laws of New Zealand merely b
 
 <a id="DLM177626"></a>
 
-#### 16 Bylaw may apply to certain parts of district
+#### 16 Bylaw may be limited in application to certain parts of district
 
 No bylaw shall be invalid because it extends and applies to a part or parts only of the district or region within the jurisdiction of the local authority making the same.
 
 <details><summary>Amendment history</summary>
 
-- Section 16 was amended, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84) by inserting the words “or region” after the word “district”. *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Section 16: amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
 </details>
 
 <a id="DLM177628"></a>
 
-#### 17 Part of bylaw only may be deemed invalid
+#### 17 In certain cases part of bylaw only to be deemed invalid
 
-If any bylaw contains any provisions which are invalid because they are *ultra vires* of the local authority, or repugnant to the laws of New Zealand, or unreasonable, or for any other cause whatever, the bylaw shall be invalid to the extent of those provisions and any others which cannot be severed therefrom.
+If any bylaw contains any provisions which are invalid because they are ultra vires of the local authority, or repugnant to the laws of New Zealand, or unreasonable, or for any other cause whatever, the bylaw shall be invalid to the extent of those provisions and any others which cannot be severed therefrom.
 
-<a id="DLM177629"></a>
-
-## Part Operation and proof of bylaws
+### Operation and proof of bylaws
 
 <a id="DLM177630"></a>
 
 #### 18 Bylaw not deemed to relieve from other liability
 
-Nothing in any bylaw shall be deemed to relieve any person from any penalty, fine, punishment, action, or liability to which he would otherwise be subject in respect of anything done or omitted by him in breach of the bylaw.
+Nothing in any bylaw shall be deemed to relieve any person from any penalty, fine, punishment, action, or liability to which he or she would otherwise be subject in respect of anything done or omitted by him or her in breach of the bylaw.
 
 <a id="DLM177631"></a>
 
-#### 19 Fines recoverable summarily
+#### 19 Procedure for recovery of fines
 
-All fines which by virtue of any bylaw are authorised or directed to be imposed on any person for a breach thereof may, when no other form or mode of procedure is prescribed by the Act under which the bylaw is made, be recovered on summary conviction in the manner provided by the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
+All fines which by virtue of any bylaw are authorised or directed to be imposed on any person for a breach thereof may, when no other form or mode of procedure is prescribed by the Act under which the bylaw is made, be recovered on conviction in the manner provided by the Justices of the Peace Act 1908.
 
 <details><summary>Amendment history</summary>
 
-- The reference to the “Summary Proceedings Act 1957” was substituted, as from 1 April 1958, for a reference to the “Justices of the Peace Act 1908”.
+- Section 19 heading: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 19: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
 <a id="DLM177633"></a>
 
-#### 20 Bylaw may provide fine for breach thereof
+#### 20 Bylaw may provide fine for breach thereof in certain cases
 
 Where any Act passed after the passing of this Act authorises the making of bylaws, and contains no provision imposing any penalty for the breach of bylaws made thereunder, or authorising the local authority to impose any penalty therefor, then the local authority making any such bylaw may provide a fine for any breach thereof of an amount not exceeding $500.
 
 <details><summary>Amendment history</summary>
 
-- This section was amended, as from 3 June 1998, by section [3](../1998/29-bylaws-amendment-act-1998.md#DLM426253) Bylaws Amendment Act 1998 (1998 No 29) by substituting the expression “$500” for the expression “$40”.
+- Section 20: amended, on 3 June 1998, by [section 2](../1998/29-bylaws-amendment-act-1998.md#DLM426252) of the Bylaws Amendment Act 1998 (1998 No 29).
 
 </details>
 
 <a id="DLM177635"></a>
 
-#### 21 Fines to be in the discretion of the Court
+#### 21 Fines to be in the discretion of the court
 
-When by any bylaw a person is made liable to a fine of any amount, he may be sentenced to pay a fine of any less amount.
+When by any bylaw a person is made liable to a fine of any amount, he or she may be sentenced to pay a fine of any less amount.
 
 <a id="DLM177636"></a>
 
-#### 22 Evidence of bylaws
+#### 22 *Gazette* to be evidence of bylaw
 
 (1) The production of a copy of the *Gazette* purporting to contain a copy of any bylaw shall be sufficient evidence, until the contrary is proved, of the existence, publication, validity, and provisions of the bylaw, and of the date of its coming into operation.
 
@@ -294,24 +294,46 @@ When by any bylaw a person is made liable to a fine of any amount, he may be sen
 
 #### 23 Application of Act
 
-The provisions of this Act shall apply to all bylaws whether made before or after the commencement of this Act, save that nothing herein contained shall have the effect of imposing any liability upon any person in respect of any thing done or omitted by him before the commencement of this Act.
+The provisions of this Act shall apply to all bylaws whether made before or after the commencement of this Act, save that nothing herein contained shall have the effect of imposing any liability upon any person in respect of any thing done or omitted by him or her before the commencement of this Act.
 
 <a id="DLM177638"></a>
 
 #### 24 Repeal
 
-Section 353 of the Municipal Corporations Act 1908 (relating to the quashing and amendment of bylaws by the High Court) is hereby repealed.
+Section 353 of the Municipal Corporations Act 1908 (relating to the quashing and amendment of bylaws by the Supreme Court) is hereby repealed.
 
 <a id="DLM177639"></a>
 
 ## Schedule Certificate of confirmation
 
-Section [6](#DLM177604)
+[s 6](#DLM177604)
 
 <details><summary>Amendment history</summary>
 
-- The reference to the “Minister of Local Government” was substituted for a reference to the “Minister of Internal Affairs” by section 5(a) Minister of Local Government Act 1972.
+- Schedule: repealed, on 3 June 1998, pursuant to [section 3](../1998/29-bylaws-amendment-act-1998.md#DLM426253) of the Bylaws Amendment Act 1998 (1998 No 29).
 
 </details>
 
-![Image](28-by-laws-act-1910/act_nzl_pub.1910_028_end_sch_frm.36_gph.37_v1.jpg) IN pursuance of the Bylaws Act 1910, I hereby confirm the above-written bylaw \[or bylaws\], and declare that the same shall come into force \[or came into force\] on the day of 19 Dated this .............. day of ............................. 19 ............ Signature \[Minister of Local Government\]
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Bylaws Act 1910 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
+
+Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
+
+District Courts Amendment Act 1998 (1998 No 76): [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md)
+
+[Bylaws Amendment Act 1998](../1998/29-bylaws-amendment-act-1998.md#DLM426246) (1998 No 29)
