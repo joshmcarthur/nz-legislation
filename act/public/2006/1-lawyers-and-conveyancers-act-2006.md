@@ -9,9 +9,9 @@ assent: "2006-03-20"
 
 # Lawyers and Conveyancers Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/1/en/2012-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/1/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 December 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 20 March 2006
 
@@ -906,10 +906,10 @@ unless the first-mentioned person or, as the case requires, that other person is
 
 #### 28 Proceedings in respect of offences against any provision of sections 21 to 24
 
-(1) An information in respect of an offence against any provision of [sections 21 to 24](#DLM365726) may be laid only—
+(1) A charging document in respect of an offence against any provision of [sections 21 to 24](#DLM365726) may be filed only—
 
 - (a) by the President of the New Zealand Law Society; or
-- (b) by a person authorised by the Council of the New Zealand Law Society to lay that information.
+- (b) by a person authorised by the Council of the New Zealand Law Society to file that charging document.
 
 (2) In any proceedings for an offence against any provision of [sections 21 to 24](#DLM365726), a certificate purporting to be signed by the executive director of the New Zealand Law Society or a person authorised by the Council of the New Zealand Law Society to sign that certificate and stating that at any time or during any period specified in the certificate any person was not, and was not deemed to be, the holder of a current practising certificate as a barrister, or as a barrister and solicitor, as the case may require,—
 
@@ -919,6 +919,12 @@ unless the first-mentioned person or, as the case requires, that other person is
 (3) The production of a certificate for the purposes of subsection (2) purporting to be signed by the executive director of the New Zealand Law Society or a person authorised by the Council of the New Zealand Law Society to sign that certificate is prima facie evidence of the certificate without proof of the signature of the person purporting to have signed it.
 
 1982 No 123 [s 56(5), (6)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 28(1): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM365738"></a>
 
@@ -1003,11 +1009,11 @@ that lawyer is not entitled to practise on his or her own account as a barrister
 
 #### 34 Proceedings in respect of offence against section 32 or section 33
 
-(1) An information in respect of an offence against [section 32](#DLM365742) or [section 33](#DLM365743) may be laid only—
+(1) A charging document in respect of an offence against [section 32](#DLM365742) or [33](#DLM365743) may be filed only—
 
 - (a) by the President of the New Zealand Law Society; or
 - (b) by the President of the New Zealand Society of Conveyancers; or
-- (c) by a person authorised by the Council of the New Zealand Law Society or the Council of the New Zealand Society of Conveyancers to lay that information.
+- (c) by a person authorised by the Council of the New Zealand Law Society or the Council of the New Zealand Society of Conveyancers to file that charging document.
 
 (2) In any proceedings for an offence against [section 32](#DLM365742) or [section 33](#DLM365743), a certificate of any of the following kinds is admissible in evidence and is, in the absence of proof to the contrary, sufficient evidence of the matters stated in it:
 
@@ -1017,6 +1023,12 @@ that lawyer is not entitled to practise on his or her own account as a barrister
 (3) The production of a certificate for the purposes of subsection (2) purporting to be signed by the executive director of the New Zealand Law Society or by a person authorised by the Council of the New Zealand Law Society to sign that certificate or by the executive director of the New Zealand Society of Conveyancers or by a person authorised by the Council of the New Zealand Society of Conveyancers to sign that certificate is prima facie evidence of the certificate without proof of the signature of the person purporting to have signed it.
 
 1982 No 123 [s 56(5), (6)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 34(1): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM365745"></a>
 
@@ -1252,10 +1264,16 @@ Without prejudice to [Schedule 1](#DLM368106) or any of the provisions of this P
 
 #### 46 Penalty
 
-A person who commits an offence against [section 21](#DLM365726) or [section 22](#DLM365727) or [section 23](#DLM365728) or [section 24](#DLM365729) or [section 26](#DLM365731) or [section 30(6)](#DLM365739) or [section 32](#DLM365742) or [section 33](#DLM365743) or [section 35](#DLM365745) or [section 37(6)](#DLM365748) or [section 45](#DLM365760) is liable on summary conviction,—
+A person who commits an offence against [section 21](#DLM365726) or [section 22](#DLM365727) or [section 23](#DLM365728) or [section 24](#DLM365729) or [section 26](#DLM365731) or [section 30(6)](#DLM365739) or [section 32](#DLM365742) or [section 33](#DLM365743) or [section 35](#DLM365745) or [section 37(6)](#DLM365748) or [section 45](#DLM365760) is liable on conviction,—
 
 - (a) in the case of a natural person, to a fine not exceeding $50,000:
 - (b) in the case of a corporation, to a fine not exceeding $150,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 46: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Provisions not affected
 
@@ -1275,12 +1293,13 @@ This Part does not limit or affect—
 - (h) [section 236](../2000/24-employment-relations-act-2000.md#DLM61477) of the Employment Relations Act 2000; or
 - (i) [section 108(3)](../1993/82-human-rights-act-1993.md#DLM305414) of the Human Rights Act 1993; or
 - (j) [section 101](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Patents Act 1953; or
-- (k) [section 37](../1957/87-summary-proceedings-act-1957.md#DLM311635) of the Summary Proceedings Act 1957; or
+- (k) [section 10](../2011/81-criminal-procedure-act-2011.md#DLM3360053) of the Criminal Procedure Act 2011; or
 - (l) [section 190](../2002/49-trade-marks-act-2002.md#DLM165237) of the Trade Marks Act 2002.
 
 <details><summary>Amendment history</summary>
 
 - Section 47(b): substituted, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
+- Section 47(k): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2307,9 +2326,15 @@ The rules to which [section 100](#DLM366128) applies and amendments to any such 
   - (ii) a person who, or body that, is, in relation to the practitioner, a related person or entity; or
 - (b) the practitioner or incorporated firm takes control of money belonging to that person.
 
-(4) A person commits an offence against this Act and is liable on summary conviction to a fine not exceeding $25,000 who knowingly acts in contravention of subsection (1) or subsection (2).
+(4) A person commits an offence against this Act and is liable on conviction to a fine not exceeding $25,000 who knowingly acts in contravention of subsection (1) or subsection (2).
 
 1982 No 123 [s 89(1), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 110(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM366141"></a>
 
@@ -2317,9 +2342,15 @@ The rules to which [section 100](#DLM366128) applies and amendments to any such 
 
 (1) If, in the course of the practice of a practitioner or an incorporated firm, the practitioner, a related person or entity, or the incorporated firm receives or holds money or other valuable property on behalf of any person, the practitioner, related person or entity, or incorporated firm must account properly for the money or other valuable property to the person on whose behalf the money or other valuable property is held.
 
-(2) A person commits an offence against this Act and is liable on summary conviction to a fine not exceeding $25,000 who knowingly acts in contravention of subsection (1).
+(2) A person commits an offence against this Act and is liable on conviction to a fine not exceeding $25,000 who knowingly acts in contravention of subsection (1).
 
 SR 1998/17 [r 3(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/17-solicitors-trust-account-regulations-1998.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 111(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM366142"></a>
 
@@ -2343,9 +2374,15 @@ SR 1998/17 [r 3(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide
   - (iii) have a trust account:
   - (iv) receive fees or disbursements in advance of an invoice being issued.
 
-(3) A person commits an offence against this Act and is liable on summary conviction to a fine not exceeding $25,000 who knowingly acts in contravention of subsection (1).
+(3) A person commits an offence against this Act and is liable on conviction to a fine not exceeding $25,000 who knowingly acts in contravention of subsection (1).
 
 SR 1998/17 [r 3(1)(b), (2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/17-solicitors-trust-account-regulations-1998.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 112(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM366143"></a>
 
@@ -3535,9 +3572,15 @@ A Standards Committee may take possession of any money or other property entrust
 
 (1) Every person commits an offence against this Act who, having possession or control of any records or documents belonging to a practitioner or former practitioner or any related person or entity or held in a practitioner's or former practitioner's or related person's or entity's possession or under a practitioner's or former practitioner's or related person's or entity's control in the course of the practitioner's or former practitioner's or related person's or entity's practice, refuses or fails without lawful justification or excuse to deliver them or cause them to be delivered to a Standards Committee forthwith on demand made by that Standards Committee for the purposes of [section 169](#DLM366712) or [section 170](#DLM366713).
 
-(2) Every person who commits an offence against this section is liable on summary conviction to a fine not exceeding $25,000.
+(2) Every person who commits an offence against this section is liable on conviction to a fine not exceeding $25,000.
 
 1982 No 123 [s 87(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 171(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM366715"></a>
 
@@ -4875,7 +4918,7 @@ The Disciplinary Tribunal may, from time to time, make rules, not inconsistent w
 
 #### 251 Contempt of Disciplinary Tribunal
 
-(1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $5,000 who—
+(1) Every person commits an offence and is liable on conviction to a fine not exceeding $5,000 who—
 
 - (a) assaults, threatens, intimidates, or wilfully insults any person, being a member of the Disciplinary Tribunal, an officer of the Disciplinary Tribunal, or any witness, during that person's sitting or attendance in the Disciplinary Tribunal, or in going to or returning from the Disciplinary Tribunal; or
 - (b) wilfully interrupts or obstructs the proceedings of the Disciplinary Tribunal or otherwise misbehaves in the Disciplinary Tribunal; or
@@ -4885,6 +4928,7 @@ The Disciplinary Tribunal may, from time to time, make rules, not inconsistent w
 
 <details><summary>Amendment history</summary>
 
+- Section 251(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 251(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -5101,9 +5145,15 @@ The provisions of [Schedule 4](#DLM368163) have effect in relation to the Discip
 
 (2) A person summoned to attend a hearing of the Disciplinary Tribunal is not to be convicted of an offence against subsection (1) unless witnesses' expenses are paid or tendered to that person in accordance with [clause 7(4)](#DLM368170) of Schedule 4.
 
-(3) Every person who commits an offence against this section is liable on summary conviction to a fine not exceeding $25,000.
+(3) Every person who commits an offence against this section is liable on conviction to a fine not exceeding $25,000.
 
 1996 No 39 [s 16](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391417)
+
+<details><summary>Amendment history</summary>
+
+- Section 261(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM367321"></a>
 
@@ -5113,7 +5163,13 @@ The provisions of [Schedule 4](#DLM368163) have effect in relation to the Discip
 
 (2) Every person commits an offence who wilfully obstructs, hinders, resists, or deceives the Legal Complaints Review Officer, or any person to whom any of the functions and powers of the Legal Complaints Review Officer have been delegated under this Act, in the performance of any of the functions, or the exercise of any of the powers, conferred on the Legal Complaints Review Officer or any such delegate by this Act.
 
-(3) Every person who commits an offence against this section is liable on summary conviction to a fine not exceeding $25,000.
+(3) Every person who commits an offence against this section is liable on conviction to a fine not exceeding $25,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 262(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM367322"></a>
 
@@ -5121,9 +5177,15 @@ The provisions of [Schedule 4](#DLM368163) have effect in relation to the Discip
 
 (1) Every person commits an offence who, without lawful excuse, acts in contravention of any order made by the Disciplinary Tribunal under any of paragraphs (a) to (c) of [section 240(1)](#DLM366795).
 
-(2) Every person who commits an offence against this section is liable on summary conviction to a fine not exceeding $25,000.
+(2) Every person who commits an offence against this section is liable on conviction to a fine not exceeding $25,000.
 
 1982 No 123 [s 111(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 263(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM367323"></a>
 
@@ -5137,11 +5199,15 @@ The provisions of [Schedule 4](#DLM368163) have effect in relation to the Discip
 
 <a id="DLM367324"></a>
 
-#### 265 Time for laying information
+#### 265 Time for filing charging document
 
-Despite [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, an information in respect of an offence against any provision of [sections 261 to 263](#DLM367320) may be laid at any time within 2 years after the time when the matter of the information arose.
+Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against any provision of [sections 261 to 263](#DLM367320) ends on the date that is 2 years after the date on which the offence was committed.
 
-1982 No 123 [s 191(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+<details><summary>Amendment history</summary>
+
+- Section 265: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Jurisdiction of High Court and Court of Appeal
 
@@ -6067,7 +6133,13 @@ Contributions required, by a resolution made under [section 312(1)](#DLM367389) 
 
 #### 319 Offence
 
-A practitioner commits an offence and is liable on summary conviction to a fine not exceeding $25,000 who, at a time when both an election made by that practitioner under [section 317(1)](#DLM367394) and the practising certificate to which that election relates are in force, receives, in the course of providing regulated services to the public, any money or other valuable property in trust for another person.
+A practitioner commits an offence and is liable on conviction to a fine not exceeding $25,000 who, at a time when both an election made by that practitioner under [section 317(1)](#DLM367394) and the practising certificate to which that election relates are in force, receives, in the course of providing regulated services to the public, any money or other valuable property in trust for another person.
+
+<details><summary>Amendment history</summary>
+
+- Section 319: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM367397"></a>
 
@@ -6394,9 +6466,15 @@ Courts and Legal Services Act 1990 s 58A(3) (UK)
 
 (4) Where a person has paid any money to the Commissioner of Inland Revenue under this section, the Commissioner may at any time require that person or any other person to give to the Commissioner all such information as the Commissioner may require in relation to the ownership of the money, including information as to the steps taken to trace the person on whose behalf the money was held.
 
-(5) Every person commits an offence against this Act and is liable on summary conviction to a fine not exceeding $25,000 who refuses or wilfully neglects to give any such information that is in that person's possession or control when so required, or wilfully gives any false information in answer to any such requisition.
+(5) Every person commits an offence against this Act and is liable on conviction to a fine not exceeding $25,000 who refuses or wilfully neglects to give any such information that is in that person's possession or control when so required, or wilfully gives any false information in answer to any such requisition.
 
 1982 No 123 [s 90](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 337(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Protection of Councils of New Zealand Law Society and New Zealand Society of Conveyancers and other persons
 
@@ -7887,9 +7965,15 @@ No person holding office as the chairperson or deputy chairperson of the Discipl
 
 (3) A summons that is posted is to be treated as having been served when it would have been served in the ordinary course of post.
 
-(4) The person requiring attendance of the witness must pay or tender to the witness at the time the summons is served, or at some other reasonable time before the hearing, the sum estimated to be payable to that witness for fees, allowances, and expenses in accordance with the scale prescribed by regulations made under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
+(4) The person requiring attendance of the witness must pay or tender to the witness at the time the summons is served, or at some other reasonable time before the hearing, the sum estimated to be payable to that witness for fees, allowances, and expenses in accordance with the scale prescribed by regulations made under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902).
 
 1996 No 39 [s 11(6)–(9)](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391411)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 7(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM368171"></a>
 
@@ -8511,7 +8595,7 @@ The purpose of this Part is to amend the principal Act to—
 
 ### 1 General
 
-This is a reprint of the Lawyers and Conveyancers Act 2006. The reprint incorporates all the amendments to the Act as at 12 December 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Lawyers and Conveyancers Act 2006. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -8555,6 +8639,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 [Lawyers and Conveyancers Amendment Act (No 2) 2012](../2012/105-lawyers-and-conveyancers-amendment-act-no-2-2012.md#DLM4990615) (2012 No 105)
 
 [Lawyers and Conveyancers Amendment Act 2012](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM2765200) (2012 No 92)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Legal Services Act 2011 (2011 No 4): [sections 139](../2011/4-legal-services-act-2011.md#DLM3143009), [140](../2011/4-legal-services-act-2011.md#DLM3143010), [141](../2011/4-legal-services-act-2011.md#DLM3143011), [142](../2011/4-legal-services-act-2011.md#DLM3143012), [143](../2011/4-legal-services-act-2011.md#DLM3143013), [144](../2011/4-legal-services-act-2011.md#DLM3143015)
 
