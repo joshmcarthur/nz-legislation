@@ -10,9 +10,9 @@ gazetted: "2000-04-13"
 
 # Fisheries (Toothfish Catch Documentation Scheme) Regulations 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/57-fisheries-toothfish-catch-documentation-scheme-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/57-fisheries-toothfish-catch-documentation-scheme-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/57-fisheries-toothfish-catch-documentation-scheme-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/57/en/2005-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/57-fisheries-toothfish-catch-documentation-scheme-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/57-fisheries-toothfish-catch-documentation-scheme-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/57-fisheries-toothfish-catch-documentation-scheme-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/57/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 September 2005
+**Version as at:** 1 July 2013
 
 Michael Hardie Boys, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry of Fisheries.
+These regulations are administered by the Ministry for Primary Industries.
 
 Pursuant to [section 297(1)(o)](../../../act/public/1996/88-fisheries-act-1996.md#DLM399599) of the Fisheries Act 1996, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -151,10 +151,11 @@ The master of a vessel not registered under the [Ship Registration Act 1992](../
 
 (3) The master of a vessel not registered under the [Ship Registration Act 1992](../../../act/public/1992/89-ship-registration-act-1992.md#DLM275026) commits an offence if the master contravenes [regulation 8](#DLM4152) (which relates to the requirement that, when landing toothfish in New Zealand, a catch document issued by a Party other than New Zealand must be completed).
 
-(4) A master who commits an offence against this regulation is liable on summary conviction to a fine not exceeding $100,000.
+(4) A master who commits an offence against this regulation is liable on conviction to a fine not exceeding $100,000.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 9(4): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Regulation 9(4): amended, on 1 October 2001, by [regulation 3](../2001/263-fisheries-toothfish-catch-documentation-scheme-amendment-regulations-2001.md#DLM82164) of the Fisheries (Toothfish Catch Documentation Scheme) Amendment Regulations 2001 (SR 2001/263).
 
 </details>
@@ -169,7 +170,7 @@ Date of notification in *Gazette*: 13 April 2000.
 
 ### 1 General
 
-This is a reprint of the Fisheries (Toothfish Catch Documentation Scheme) Regulations 2000. The reprint incorporates all the amendments to the regulations as at 8 September 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (Toothfish Catch Documentation Scheme) Regulations 2000. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -209,6 +210,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Fisheries (Toothfish Catch Documentation Scheme) Amendment Regulations 2005](../2005/234-fisheries-toothfish-catch-documentation-scheme-amendment-regulations-2005.md#DLM344112) (SR 2005/234)
 
