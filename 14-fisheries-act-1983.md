@@ -9,9 +9,9 @@ assent: "1983-09-23"
 
 # Fisheries Act 1983
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/14-fisheries-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/14-fisheries-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/14/en/2005-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/14-fisheries-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/14-fisheries-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/14/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2005
+**Version as at:** 1 July 2013
 
 **Assent:** 23 September 1983
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Agriculture and Forestry.
+This Act is administered by the Ministry for Primary Industries.
 
 An Act to consolidate and reform the law relating to the management and conservation of fisheries and fishery resources within New Zealand and New Zealand fisheries waters
 
@@ -226,12 +226,12 @@ and **to farm** has a corresponding meaning which includes any operation in supp
 - Section 2(1) **acclimatisation society**: repealed, on 10 April 1990, by [section 129(1)](../1990/31-conservation-law-reform-act-1990.md#DLM209426) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) **acclimatised fish**: repealed, on 10 April 1990, by [section 129(1)](../1990/31-conservation-law-reform-act-1990.md#DLM209426) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) **annual allowable catch**: inserted, on 1 October 1992, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/90-fisheries-amendment-act-no-2-1992.md) of the Fisheries Amendment Act (No 2) 1992 (1992 No 90).
-- Section 2(1) **area within the jurisdiction of the local Fish and Game Council**: inserted, on 10 April 1990, pursuant to [section 3(3)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 2(1) **area within the jurisdiction of the local Fish and Game Council**: amended, on 10 April 1990, pursuant to [section 3(4)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) **area within the jurisdiction of the local Fish and Game Council**: inserted, on 10 April 1990, pursuant to [section 3(4)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) **area within the jurisdiction of the local Fish and Game Council**: amended, on 10 April 1990, pursuant to [section 3(3)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) **beach cast seaweed**: inserted, on 9 September 1999, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/102-fisheries-act-1983-amendment-act-1999.md) of the Fisheries Act 1983 Amendment Act 1999 (1999 No 102).
 - Section 2(1) **commercial fisherman**: substituted, on 1 August 1986, by section 2(1) of the Fisheries Amendment Act 1986 (1986 No 34).
 - Section 2(1)  **Commission**: inserted, on 23 December 1992, by [section 22](../1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md#DLM281486) of the Treaty of Waitangi (Fisheries Claims) Settlement Act 1992 (1992 No 121).
-- Section 2(1)  **Director General**: amended, on 1 July 1995, pursuant to [section 6(1)(a)](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366838) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
+- Section 2(1)  **Director-General**: amended, on 1 July 1995, pursuant to [section 6(1)(a)](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366838) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
 - Section 2(1)  **district anglers notice**: repealed, on 10 April 1990, by [section 129(1)](../1990/31-conservation-law-reform-act-1990.md#DLM209426) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1)  **dredge oyster**: inserted, on 1 April 1988, by [section 16](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424431) of the Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 - Section 2(1)  **Environment Court**: inserted, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
@@ -245,7 +245,7 @@ and **to farm** has a corresponding meaning which includes any operation in supp
 - Section 2(1) **foreign owned New Zealand fishing vessel**: inserted, on 1 August 1986, by section 2(3) of the Fisheries Amendment Act 1986 (1986 No 34).
 - Section 2(1) **Foveaux Strait dredge oyster**: inserted, on 1 April 1998, by [section 16](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424431) of the Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 - Section 2(1)  **Foveaux Strait dredge oyster fishery**: inserted, on 1 April 1998, by [section 16](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424431) of the Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
-- Section 2(1) **freshwater eel**: inserted, on 9 September 1999, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/105-fisheries-act-1983-amendment-act-no-2-1999.md) of the Fisheries Act 1993 Amendment Act (No 2) 1999 (1999 No 105).
+- Section 2(1) **freshwater eel**: inserted, on 9 September 1999, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/105-fisheries-act-1983-amendment-act-no-2-1999.md) of the Fisheries Act 1983 Amendment Act (No 2) 1999 (1999 No 105).
 - Section 2(1)  **internal waters**: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 2(1)  **lease**: substituted, on 1 April 1990, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md) of the Fisheries Amendment Act 1990 (1990 No 29).
 - Section 2(1)  **marine farming**: inserted, on 7 July 1993, by section 2(1) of the Fisheries Amendment Act 1993 (1993 No 67).
@@ -301,7 +301,7 @@ This Act shall bind the Crown.
 
 (2) Nothing in [Part 3](#DLM69129) or [section 60](#DLM69454) shall apply to fishing by foreign fishing craft within the exclusive economic zone.
 
-(3) Where, but for the provisions of subsection (1), a person would be liable to suffer imprisonment for the commission of any offence, he shall instead of such imprisonment be liable on summary conviction to a fine not exceeding in the case of any licensee, owner, or master of the foreign fishing craft $10,000, and not exceeding in the case of any other crew member of the foreign fishing craft $1,000.
+(3) Where, but for the provisions of subsection (1), a person would be liable to suffer imprisonment for the commission of any offence, he shall instead of such imprisonment be liable on conviction to a fine not exceeding in the case of any licensee, owner, or master of the foreign fishing craft $10,000, and not exceeding in the case of any other crew member of the foreign fishing craft $1,000.
 
 (4) Any offence against this Act that is committed within the exclusive economic zone of New Zealand shall be deemed to have been committed in New Zealand.
 
@@ -309,6 +309,7 @@ This Act shall bind the Crown.
 
 - Section 3(1)(b): amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 3(2): amended, on 1 August 1986, by section 13(3) of the Fisheries Amendment Act 1986 (1986 No 34).
+- Section 3(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2558,7 +2559,7 @@ This Act shall bind the Crown.
 
 <details><summary>Amendment history</summary>
 
-- Heading: repealed, on 1 October 2001, pursuant to [section 314(1)(w)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+- Heading: repealed, on 1 October 2000, pursuant to [section 314(1)(w)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
 </details>
 
@@ -4093,7 +4094,7 @@ see section 1(2)–(3)
 <details><summary>Amendment history</summary>
 
 - Section 1(2): section 314(1)(e) brought into force for all purposes, on 11 July 2002, by the [Fisheries Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/167-fisheries-act-commencement-order-2002.md#DLM130973) (SR 2002/167).
-- Section 1(2): sections 17, 20–24, 42, 43, 50, 59–61, 66, 67, 68, 72, 74, 76, 80–89, 91–93, 94, 96–98, 102–108, 110–113, 124, 127–130, 132–138, 139, 140, 141–152, 153–166, 168–173, 191, 192, 193–198, 199–217, 219–222, 229–239, 241, 244, 245, 247–254, 256–260, 314(1)(d), (f), (g), (j)–(n), (q), (r), (t)–(v), (y)–(zd), (zf)–(zj), (zl), (zn), (2), (4), 319–321,323, 325, 326, 328, 331(1)–(3), 336, 339, 344, 345, 347, 348–352, 357, 359, Schedules 5, 6, and 7, and Parts 4–6 and 8 of Schedule 12 brought into force, on 1 October 2001, by the [Fisheries Act Commencement Order (No 2) 2001](../../../secondary-legislation/pco-drafted/2001/179-fisheries-act-commencement-order-no-2-2001.md#DLM60513) (SR 2001/179).
+- Section 1(2): sections 17, 20–24, 42, 43, 50, 59–61, 66, 67, 68, 72, 74, 76, 80–89, 91–93, 94, 96–98, 102–108, 110–113, 124, 127–130, 132–138, 139, 140, 141–152, 153–166, 168–173, 191, 192, 193–198, 199–217, 219–222, 229–239, 241, 244, 245, 247–254, 256–260, 314(1)(d), (f), (g), (j)–(n), (q), (r), (t)–(v), (y)–(zd), (zf)–(zj), (zl), (zn), (2), (4), 319–321, 323, 325, 326, 328, 331(1)–(3), 336, 339, 344, 345, 347, 348–352, 357, 359, Schedules 5, 6, and 7, and Parts 4–6 and 8 of Schedule 12 brought into force, on 1 October 2001, by the [Fisheries Act Commencement Order (No 2) 2001](../../../secondary-legislation/pco-drafted/2001/179-fisheries-act-commencement-order-no-2-2001.md#DLM60513) (SR 2001/179).
 - Section 1(2): section 337 brought into force, on 30 September 2001, by the [Fisheries Act Commencement Order (No 2) 2001](../../../secondary-legislation/pco-drafted/2001/179-fisheries-act-commencement-order-no-2-2001.md#DLM60513) (SR 2001/179).
 - Section 1(2): section 343 brought into force, on 30 September 2001, by the [Fisheries Act Commencement Order 2001](../../../secondary-legislation/pco-drafted/2001/38-fisheries-act-commencement-order-2001.md#DLM23106) (SR 2001/38).
 - Section 1(2): section 342 brought into force, on 1 September 2001, by the [Fisheries Act Commencement Order 2001](../../../secondary-legislation/pco-drafted/2001/38-fisheries-act-commencement-order-2001.md#DLM23106) (SR 2001/38).
@@ -4174,7 +4175,7 @@ see section 1(2)–(3)
 
 ### 1 General
 
-This is a reprint of the Fisheries Act 1983. The reprint incorporates all the amendments to the Act as at 1 January 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries Act 1983. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -4215,13 +4216,15 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
+
 Aquaculture Reform (Repeals and Transitional Provisions) Act 2004 (2004 No 109): [section 19(1)](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324771)
 
 Resource Management (Aquaculture Moratorium) Amendment Act 2002 (2002 No 5): [section 15](../2002/5-resource-management-aquaculture-moratorium-amendment-act-2002.md#DLM131388)
 
 Fisheries Amendment Act 2000 (2000 No 20): [section 31(1)](../2000/20-fisheries-amendment-act-2000.md#DLM56955)
 
-Fisheries Act 1993 Amendment Act (No 2) 1999 (1999 No 105)
+[Fisheries Act 1983 Amendment Act (No 2) 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/105-fisheries-act-1983-amendment-act-no-2-1999.md) (1999 No 105)
 
 Fisheries Act 1983 Amendment Act 1999 (1999 No 102)
 
