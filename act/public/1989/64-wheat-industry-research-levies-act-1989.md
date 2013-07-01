@@ -9,9 +9,9 @@ assent: "1989-08-17"
 
 # Wheat Industry Research Levies Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/64-wheat-industry-research-levies-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/64-wheat-industry-research-levies-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/64-wheat-industry-research-levies-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/64/en/1997-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/64-wheat-industry-research-levies-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/64-wheat-industry-research-levies-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/64-wheat-industry-research-levies-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/64/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 1997
+**Version as at:** 1 July 2013
 
 **Assent:** 17 August 1989
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Science and Innovation.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 An Act to provide money for research into the growing of wheat and the manufacture of wheat into flour, bread, and other products by imposing levies on persons and organisations engaged in wheat growing, flourmilling, baking, and related industries
 
@@ -535,7 +535,7 @@ The operating expenses of the Committee shall be met, in accordance with such te
 
 #### 35 Offences
 
-(1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $5,000 who—
+(1) Every person commits an offence and is liable on conviction to a fine not exceeding $5,000 who—
 
 - (a) fraudulently avoids or attempts to avoid paying any levy payable by that person under [section 4](#DLM167967); or
 - (b) refuses or fails, without reasonable excuse, to collect any levy required to be collected by that person under [section 12](#DLM167975); or
@@ -548,7 +548,7 @@ The operating expenses of the Committee shall be met, in accordance with such te
 - (f) knowingly makes any material omission from any information or particulars so furnished; or
 - (g) refuses or fails, without reasonable excuse, to comply with any requirement made under paragraph (a) or paragraph (b) of [section 22(1)](#DLM167988).
 
-(2) Every person commits an offence and is liable on summary conviction—
+(2) Every person commits an offence and is liable on conviction—
 
 - (a) in the case of an individual, to a fine not exceeding $1,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $5,000—
@@ -558,6 +558,13 @@ who acts in contravention of [section 14(2)](#DLM167978) or [section 24(1)](#DLM
 (3) Any offence against this section committed by any employee or agent in the course of employment or agency shall be deemed to have been also committed by the employee's or agent's employer or principal if it is proved that the act or omission constituting the offence occurred with that employer's or principal's authority, permission, or consent.
 
 1974 No 5 s 4(5)
+
+<details><summary>Amendment history</summary>
+
+- Section 35(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 35(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Repeals, revocation, and transitional provisions
 
@@ -847,7 +854,7 @@ The rate of the levy under [section 4(1)](#DLM167967)(*b or c*) of the Wheat Ind
 
 ### 1 General
 
-This is a reprint of the Wheat Industry Research Levies Act 1989. The reprint incorporates all the amendments to the Act as at 1 October 1997, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Wheat Industry Research Levies Act 1989. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -887,6 +894,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Financial Reporting Amendment Act 1997 (1997 No 17): [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960)
 
