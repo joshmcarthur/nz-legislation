@@ -9,9 +9,9 @@ assent: "1996-08-13"
 
 # Fisheries Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2013-06-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 June 2013
+**Version as at:** 1 July 2013
 
 **Assent:** 13 August 1996
 
@@ -4286,7 +4286,7 @@ No exercise or purported exercise by the Minister of any power conferred on the 
 (1) This section—
 
 - (a) applies in respect of any offence that carries a penalty of a fine not exceeding $250,000 and is an offence against this Act or against any other New Zealand law that relates to fishing; but
-- (b) does not apply in respect of any alleged offence if any information or charge has been laid in respect of the alleged offence.
+- (b) does not apply in respect of any alleged offence if any charge has been filed in respect of the alleged offence.
 
 (2) If the Minister has reasonable cause to believe that—
 
@@ -4306,7 +4306,7 @@ and shall be endorsed with a statement setting out the provisions of this sectio
 (4) Any person on whom a notice under subsection (2) is served may, within 28 days after the notice is served on the person, by a notice in writing in the approved form served on the chief executive, require that any proceedings in respect of the alleged offence shall be dealt with before a court, in which case the following provisions shall apply:
 
 - (a) no further proceedings shall be taken under this section by the Minister:
-- (b) nothing in this section shall be construed to prevent the subsequent laying of any information or charge in respect of the alleged offence, or the conviction of the person of the offence by a court, or the imposition of any penalty under any enactment or forfeiture under this Act on such a conviction.
+- (b) nothing in this section shall be construed to prevent the subsequent filing of any charging document in respect of the alleged offence, or the conviction of the person of the offence by a court, or the imposition of any penalty under any enactment or forfeiture under this Act on such a conviction.
 
 (5) Any person on whom a notice under subsection (2) is served who does not require that any proceedings in respect of the alleged offence be dealt with before a court may, by notice in writing served on the chief executive,—
 
@@ -4326,11 +4326,20 @@ the person shall on the expiration of that period be deemed to have admitted the
 
 (9) A person on whom a penalty is imposed under this section shall pay the amount of the penalty to the Crown within 28 days after the notice of the penalty is served on the person in accordance with subsection (8).
 
-(10) Notwithstanding the provisions of subsection (9) or [section 86(1)](#DLM396904), a penalty that has been imposed under this section shall be recoverable by the Crown, from the person on whom it has been imposed, in the same manner as a fine is recoverable on summary conviction for any offence.
+(10) Notwithstanding the provisions of subsection (9) or [section 86(1)](#DLM396904), a penalty that has been imposed under this section shall be recoverable by the Crown, from the person on whom it has been imposed, in the same manner as a fine is recoverable on conviction for any offence.
 
-(11) Notwithstanding the provisions of this Act, or any other enactment, where any offence has been admitted or deemed to have been admitted under this section, no information or charge may be laid in respect of the offence against the person by whom it is admitted.
+(11) Notwithstanding the provisions of this Act, or any other enactment, where any offence has been admitted or deemed to have been admitted under this section, no charging document may be filed in respect of the offence against the person by whom it is admitted.
 
 1977 No 28 [s 26](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442728).
+
+<details><summary>Amendment history</summary>
+
+- Section 88(1)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 88(4)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 88(10): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 88(11): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM396907"></a>
 
@@ -4911,12 +4920,18 @@ The High Seas Permit Register must contain all the particulars required by regul
 
 (6) Every person commits an offence and is liable to the penalty set out in [section 252(5)](#DLM398820) who contravenes subsection (1).
 
+(7) In proceedings for an offence relating to a contravention of subsection (1),—
+
+- (a) the prosecutor need not assert in the charging document that the exceptions set out in paragraphs (b) to (d) do not apply; and
+- (b) the burden of proving that any of the exceptions set out in paragraphs (b) to (d) applies lies on the defendant.
+
 <details><summary>Amendment history</summary>
 
 - Section 105(1)(a)(i): amended, on 1 October 2001, by [section 10](../2001/33-fisheries-remedial-issues-amendment-act-2001.md#DLM92733) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
 - Section 105(2)(b): amended, on 9 September 1999, pursuant to [section 90(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM41015) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 105(3): amended, on 9 September 1999, pursuant to [section 90(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM41015) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 105(5)(a): substituted, on 1 October 2001, by [section 13](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41096) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 105(7): inserted, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -5102,7 +5117,18 @@ the operator's successors, representatives, or assigns shall, as soon as practic
 
 (4) Every person commits an offence and is liable to the penalty set out in [section 252(3)](#DLM398820) who contravenes subsection (1).
 
+(5) In proceedings for an offence relating to a contravention of subsection (1),—
+
+- (a) the prosecutor need not assert in the charging document that the exceptions set out in paragraphs (a) to (c) do not apply; and
+- (b) the burden of proving that any of the exceptions set out in paragraphs (a) to (c) applies lies on the defendant.
+
 1983 No 14 [s 61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md); 1986 No 34 s 1(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 113(5): inserted, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM397304"></a>
 
@@ -5823,13 +5849,14 @@ For the purposes of the administration and enforcement of this Part, a high seas
 
 (3) Nothing in this section prevents—
 
-- (a) the subsequent laying of an information or charge in respect of the alleged offence; or
+- (a) the subsequent filing of a charging document in respect of the alleged offence; or
 - (b) the conviction of the person of the offence by a court; or
 - (c) the imposition of a penalty under an enactment, or forfeiture under this Act, on such a conviction.
 
 <details><summary>Amendment history</summary>
 
 - Section 113ZA: inserted, on 1 May 2001, by [section 16](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41901) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 113ZA(3)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -5858,13 +5885,15 @@ A person on whom a notice under [section 113Z](#DLM397386) is served who does no
 
 (3) A person on whom a penalty is imposed under this section must pay the amount of the penalty to the Crown within 28 days after the notice of the penalty is served on the person in accordance with subsection (2).
 
-(4) Despite subsection (3), a penalty that has been imposed under this section is recoverable by the Crown, from the person on whom it has been imposed, in the same manner as a fine is recoverable on summary conviction for an offence.
+(4) Despite subsection (3), a penalty that has been imposed under this section is recoverable by the Crown, from the person on whom it has been imposed, in the same manner as a fine is recoverable on conviction for an offence.
 
-(5) Despite the provisions of this Act, or any other enactment, where a person admits an offence under [section 113ZB](#DLM397390), no information or charge may be laid against that person in respect of the offence.
+(5) Despite the provisions of this Act, or any other enactment, where a person admits an offence under [section 113ZB](#DLM397390), no charging document may be filed against that person in respect of the offence.
 
 <details><summary>Amendment history</summary>
 
 - Section 113ZC: inserted, on 1 May 2001, by [section 16](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41901) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 113ZC(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 113ZC(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -8803,6 +8832,11 @@ taken by the commercial fisher to any person who is not a licensed fish receiver
 
 (6) Every commercial fisher commits an offence and is liable to the penalty set out in [section 252(3)](#DLM398820) who contravenes any provision of this section.
 
+(7) In proceedings for an offence relating to a contravention of subsection (1),—
+
+- (a) the prosecutor need not assert in the charging document that any exception or excuse in subsection (2) or (5) does not apply; and
+- (b) the burden of proving that the exception set out in subsection (5)(d) applies lies on the defendant.
+
 1983 No 14 [s 67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md); 1986 No 34 s 13(1); 1990 No 29 [s 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md)
 
 <details><summary>Amendment history</summary>
@@ -8814,6 +8848,7 @@ taken by the commercial fisher to any person who is not a licensed fish receiver
 - Section 191(5)(d): added, on 1 October 2001, by [section 18(3)](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41959) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 - Section 191(5)(d): amended, on 1 October 2001, by [section 22](../2001/33-fisheries-remedial-issues-amendment-act-2001.md#DLM92748) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
 - Section 191(5)(e): added, on 1 October 2001, by [section 18(3)](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41959) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 191(7): inserted, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -8849,6 +8884,11 @@ taken by the commercial fisher to any person who is not a licensed fish receiver
 
 (6) Every person commits an offence and is liable to the penalty set out in [section 252(3)](#DLM398820) who contravenes any provision of subsections (1) to (5).
 
+(6A) In proceedings for an offence relating to a contravention of any of subsections (1) to (5),—
+
+- (a) the prosecutor need not assert in the charging document that any exception or excuse in those subsections does not apply; and
+- (b) the burden of proving that any exception or excuse applies lies on the defendant.
+
 (7) For the purposes of subsection (2)(c), fish, aquatic life, or seaweed is acquired or possessed by a licensed fish receiver in accordance with this subsection if the fish, aquatic life, or seaweed—
 
 - (a) is held by the licensed fish receiver for a person for storage or processing; and
@@ -8876,6 +8916,7 @@ taken by the commercial fisher to any person who is not a licensed fish receiver
 <details><summary>Amendment history</summary>
 
 - Section 192(3): repealed, on 1 January 2005, by [section 9](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324307) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 192(6A): inserted, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 192(10)(b): amended, on 1 October 2001, by [section 23](../2001/33-fisheries-remedial-issues-amendment-act-2001.md#DLM92749) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
 
 </details>
@@ -8911,9 +8952,15 @@ taken by the commercial fisher to any person who is not a licensed fish receiver
 
 (5) Every person who contravenes subsection (1) commits an offence and is liable to the penalty set out in [section 252(3)](#DLM398820).
 
+(6) In proceedings for an offence relating to a contravention of subsection (1),—
+
+- (a) the prosecutor need not assert in the charging document that the exceptions set out in paragraphs (a) to (c) do not apply; and
+- (b) the burden of proving that any of the exceptions set out in paragraphs (a) to (c) applies lies on the defendant.
+
 <details><summary>Amendment history</summary>
 
 - Section 192A: inserted, on 1 January 2005, by [section 10](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324308) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 192A(6): inserted, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -9179,7 +9226,7 @@ a fishery officer may, with the leave of the court, exercise all or any of the f
 (5) If a fishery officer arrests a person under subsection (4),—
 
 - (a) the fishery officer shall cause the person to be delivered into the custody of a constable as soon as practicable; and
-- (b) if the person so delivered into custody is released by a constable without bail pursuant to [section 19A](../1957/87-summary-proceedings-act-1957.md#DLM311305) of the Summary Proceedings Act 1957, the duties under subsections (3) to (5) of that section relating to the laying and filing of an information shall be carried out by a fishery officer and not a constable.
+- (b) if the person so delivered into custody is issued with a summons pursuant to [sections 28](../2011/81-criminal-procedure-act-2011.md#DLM3360071) and [30](../2011/81-criminal-procedure-act-2011.md#DLM3360073) of the Criminal Procedure Act 2011, the duties under [section 31](../2011/81-criminal-procedure-act-2011.md#DLM3360074) of that Act must be carried out by a fishery officer and not a constable.
 
 1983 No 14 [s 79(1)(d), (5A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md); 1990 No 29 [s 37(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md)
 
@@ -9187,7 +9234,7 @@ a fishery officer may, with the leave of the court, exercise all or any of the f
 
 - Section 203(2): amended, on 1 October 2004, by [section 46](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310924) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 203(5)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 203(5)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 203(5)(b): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -9337,13 +9384,14 @@ If, in the opinion of the chief executive, any fish, aquatic life, seaweed, or o
 
 (1) The Crown shall not be liable to any person for any spoilage or deterioration in the quality of any fish, aquatic life, seaweed, or other thing detained under [section 199](#DLM398609) or [199A](#DLM4428301), or seized under [section 207](#DLM398625), or for any loss caused by its disposal under [section 212](#DLM398632).
 
-(2) Notwithstanding any other provisions in this Part, a fishery officer who at the time of seizure returns to the water any fish, aquatic life, or seaweed seized under [section 207](#DLM398625) that he or she believes to be alive, shall not be under any civil or criminal liability to the person from whom the fish, aquatic life, or seaweed was seized, or to any other person, in the event of a decision being made not to lay an information or charge in respect of the fish, aquatic life, or seaweed or of the person being acquitted of the charge.
+(2) Notwithstanding any other provisions in this Part, a fishery officer who at the time of seizure returns to the water any fish, aquatic life, or seaweed seized under [section 207](#DLM398625) that he or she believes to be alive, shall not be under any civil or criminal liability to the person from whom the fish, aquatic life, or seaweed was seized, or to any other person, in the event of a decision being made not to file a charging document in respect of the fish, aquatic life, or seaweed or of the person being acquitted of the charge.
 
 1983 No 14 [s 80(8), (10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 213(1): amended, on 18 April 2012, by [section 251(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2136987) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 213(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -9372,7 +9420,7 @@ the chief executive may direct that a caveat be registered under this Act in res
 
 (7) No application under subsection (5) shall be heard by the court unless it is satisfied that notice of the application has been served on any owner of quota, in respect of which quota a caveat has been registered in accordance with a direction to which subsection (1)(b) applies, at least 7 days before the hearing of the application.
 
-(8) On any decision being made not to lay an information or charge against the person, the chief executive must immediately arrange for any caveat registered in accordance with a direction under subsection (1) to be cancelled.
+(8) On any decision being made not to file a charging document against the person, the chief executive must immediately arrange for any caveat registered in accordance with a direction under subsection (1) to be cancelled.
 
 (9) In this section, except for subsection (1), the terms **quota** and **quota shares** include associated quota as defined in [section 255](#DLM398847).
 
@@ -9385,6 +9433,7 @@ the chief executive may direct that a caveat be registered under this Act in res
 - Section 214(1)(a): amended, on 1 October 2001, by [section 50(1)(a)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39969) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 214(2): amended, on 1 October 2001, by [section 21(2)](../2001/65-fisheries-amendment-act-2001.md#DLM112717) of the Fisheries Amendment Act 2001 (2001 No 65).
 - Section 214(8): substituted, on 1 October 2001, by [section 50(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39969) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 214(8): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 214(9): added, on 1 October 2001, by [section 21(3)](../2001/65-fisheries-amendment-act-2001.md#DLM112717) of the Fisheries Amendment Act 2001 (2001 No 65).
 
 </details>
@@ -9806,10 +9855,10 @@ any false communication, application, record, or return prescribed by or in acco
 
 (1) Any offence against this Act shall be deemed to have been committed in New Zealand.
 
-(2) An information in respect of any offence against this Act may, notwithstanding [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, be laid,—
+(2) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this Act—
 
-- (a) in the case of an offence for which the maximum fine does not exceed $10,000, within 12 months from the time it is alleged the offence occurred:
-- (b) in the case of an offence for which the maximum fine exceeds $10,000, within 2 years from the time it is alleged the offence occurred.
+- (a) ends on the date that is 12 months after the date on which the offence was committed if the offence is one for which the maximum fine does not exceed $10,000:
+- (b) ends on the date that is 2 years after the date on which the offence was committed if the offence is one for which the maximum fine exceeds $10,000.
 
 (3) No prosecution for an offence against this Act may be commenced except by—
 
@@ -9820,6 +9869,7 @@ any false communication, application, record, or return prescribed by or in acco
 
 <details><summary>Amendment history</summary>
 
+- Section 236(2): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 236(3): added, on 1 October 2001, by [section 53](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39972) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 
 </details>
@@ -9828,7 +9878,7 @@ any false communication, application, record, or return prescribed by or in acco
 
 #### 237 Summons may be served on agent of foreign vessel
 
-(1) Any summons in respect of an offence against this Act that relates to any foreign fishing vessel or foreign-owned New Zealand fishing vessel or foreign-operated fish carrier shall be deemed to have been served on the defendant in accordance with [section 24](../1957/87-summary-proceedings-act-1957.md#DLM311378) of the Summary Proceedings Act 1957 if the summons is served, in any one of the ways specified in subsection (1) of that section, on the authorised agent of—
+(1) Any summons in respect of an offence against this Act that relates to any foreign fishing vessel or foreign-owned New Zealand fishing vessel or foreign-operated fish carrier shall be deemed to have been served on the defendant in accordance with rules made under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) if the summons is served, in any one of the ways permitted by those rules, on the authorised agent of—
 
 - (a) the operator of any foreign-owned New Zealand fishing vessel or any foreign-operated fish carrier; or
 - (b) the foreign charterparty of any foreign-owned New Zealand fishing vessel; or
@@ -9838,34 +9888,57 @@ any false communication, application, record, or return prescribed by or in acco
 
 1983 No 14 [s 104(1), (2), (3), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md); 1987 No 117 s 11(1)
 
+<details><summary>Amendment history</summary>
+
+- Section 237(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM398690"></a>
 
-#### 238 Informations relating to certain offences may be heard together
+#### 238 Charges relating to certain offences may be heard together
 
-(1) If 2 or more informations charging a defendant with any offence against this Act have been laid, the court may, notwithstanding any other enactment or rule of law, order that any specified informations be heard together, if satisfied that—
+(1) If 2 or more charging documents charging a defendant with any offence against this Act have been filed, the court may, despite any other enactment or rule of law, order that any specified charges be tried together, if satisfied that—
 
 - (a) either—
   - (i) the offences are founded on the same set of facts; or
   - (ii) the offences form, or are part of, a series of offences of the same character or similar character; and
-- (b) it is in the interests of justice that the informations be heard together.
+- (b) it is in the interests of justice that the charges be tried together.
 
-(2) If the court has made an order under subsection (1), the court may, at any subsequent time, direct that any information subject to that order be heard separately if satisfied that to do so is in the interests of justice.
+(2) If the court has made an order under subsection (1), the court may, at any subsequent time, direct that any charge subject to that order be heard separately if satisfied that to do so is in the interests of justice.
 
-(3) For the purposes of this section, in considering whether it is in the interests of justice to hear any informations together or separately, the court shall have regard to the likelihood of prejudice to the defendant if any particular information, or combination of informations, is heard together with any other information or combination of informations.
+(3) For the purposes of this section, in considering whether it is in the interests of justice to hear any charges together or separately, the court shall have regard to the likelihood of prejudice to the defendant if any particular charge, or combination of charges, is heard together with any other charge or combination of charges.
 
 1983 No 14 [s 104A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md); 1992 No 90 [s 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/90-fisheries-amendment-act-no-2-1992.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 238 heading: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 238(1): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 238(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 238(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM398691"></a>
 
-#### 239 Information may charge defendant with any number of offences
+#### 239 Charging document may charge defendant with any number of offences
 
-(1) Any information may, notwithstanding [section 16](../1957/87-summary-proceedings-act-1957.md#DLM311194) of the Summary Proceedings Act 1957, charge the defendant with any number of offences against this Act, if the offences are founded on the same set of facts, or form, or are part of, a series of offences of the same or similar character.
+(1) Any charging document may, notwithstanding [section 17](../2011/81-criminal-procedure-act-2011.md#DLM3360059) of the Criminal Procedure Act 2011, charge the defendant with any number of offences against this Act, if the offences are founded on the same set of facts, or form, or are part of, a series of offences of the same or similar character.
 
-(2) If any information charges more than 1 such offence, particulars of each offence charged shall be set out in the information.
+(2) If any charging document charges more than 1 such offence, particulars of each offence charged shall be set out in the charging document.
 
 (3) All such charges shall be heard together unless the court, either before or at any time during the hearing, considers it just that any charge should be heard separately and makes an order to that effect.
 
 1992 No 13 s 166(5)–(7)
+
+<details><summary>Amendment history</summary>
+
+- Section 239 heading: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 239(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 239(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM398692"></a>
 
@@ -9894,7 +9967,7 @@ In any proceedings for an offence against this Act it is not necessary for the p
 
 (2) *\[Repealed\]*
 
-(3) A defendant is not, without leave of the court, entitled as part of a defence provided by this section to rely on any of the matters specified in subsection (1)(a) unless the defendant has, not later than 7 days before the date on which the hearing of the proceedings commences, served on the informant a notice in writing identifying the person or the nature of the accident or cause relied on by the defendant.
+(3) A defendant is not, without leave of the court, entitled as part of a defence provided by this section to rely on any of the matters specified in subsection (1)(a) unless the defendant has, not later than 7 days before the date on which the hearing of the proceedings commences, served on the prosecutor a notice in writing identifying the person or the nature of the accident or cause relied on by the defendant.
 
 <details><summary>Amendment history</summary>
 
@@ -9902,6 +9975,7 @@ In any proceedings for an offence against this Act it is not necessary for the p
 - Section 241(1)(b): amended, on 1 October 2001, by [section 55(1)(b)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39974) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 241(1)(b)(ii): amended, on 1 October 2001, by [section 55(1)(c)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39974) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 241(2): repealed, on 1 October 2001, by [section 55(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39974) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 241(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -10083,17 +10157,29 @@ shall be admissible in evidence and shall, in the absence of proof to the contra
 
 #### 250 Presumption as to master of vessel
 
-In any proceedings for an offence against this Act, an allegation made in an information or indictment about the identity of the master of any vessel, at any specified time, shall be presumed to be true in the absence of proof to the contrary.
+In any proceedings for an offence against this Act, an allegation made in a charge about the identity of the master of any vessel, at any specified time, shall be presumed to be true in the absence of proof to the contrary.
 
 1983 No 14 [s 106B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md); 1990 No 29 [s 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 250: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM398818"></a>
 
 #### 251 Presumptions to apply whether or not separate or further evidence adduced in support
 
-If it is provided in this Act that any presumption is to apply in respect of any matter, the presumption shall apply, whether or not separate or further evidence is adduced by or on behalf of the informant in support of the relevant presumption.
+If it is provided in this Act that any presumption is to apply in respect of any matter, the presumption shall apply, whether or not separate or further evidence is adduced by or on behalf of the prosecutor in support of the relevant presumption.
 
 1983 No 14 [s 106C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md); 1990 No 29 [s 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 251: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Penalties
 
@@ -10101,7 +10187,7 @@ If it is provided in this Act that any presumption is to apply in respect of any
 
 #### 252 Penalties
 
-(1) Every person convicted on indictment of an offence against any of the following provisions of this Act is liable to imprisonment for a term not exceeding 5 years or to a fine not exceeding $250,000, or to both:
+(1) Every person convicted of an offence against any of the following provisions of this Act is liable to imprisonment for a term not exceeding 5 years or to a fine not exceeding $250,000, or to both:
 
 - (a) [section 231(1)](#DLM398678) (knowingly making a false or misleading statement, etc):
 - (b) [section 231(2)](#DLM398678) (using a false communication, etc to obtain a benefit):
@@ -10181,6 +10267,7 @@ If it is provided in this Act that any presumption is to apply in respect of any
 
 <details><summary>Amendment history</summary>
 
+- Section 252(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 252(1)(c): substituted, on 19 March 2004, by [section 7](../2004/6-fisheries-amendment-act-2004.md#DLM238673) of the Fisheries Amendment Act 2004 (2004 No 6).
 - Section 252(1)(d): added, on 1 October 2001, by [section 58(1)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39978) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 252(1)(e): added, on 1 October 2001, by [section 58(1)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39978) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
@@ -10225,7 +10312,13 @@ If it is provided in this Act that any presumption is to apply in respect of any
 
 (1) In the absence of an agreement to the contrary made between the Government of New Zealand and the Government of another country, nothing in this Act shall be construed as authorising the imposition of a term of imprisonment on any person (other than a New Zealand citizen or a person entitled to reside in New Zealand indefinitely) who is convicted of an offence against this Act in respect of a foreign fishing vessel.
 
-(2) If, but for subsection (1), a person would be liable to suffer imprisonment for the commission of any offence, the person shall instead of such imprisonment be liable on summary conviction to a fine not exceeding $500,000.
+(2) If, but for subsection (1), a person would be liable to suffer imprisonment for the commission of any offence, the person shall instead of such imprisonment be liable on conviction to a fine not exceeding $500,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 253(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM398846"></a>
 
@@ -10326,7 +10419,9 @@ and those interests, rights, powers, or privileges may be determined without reg
 (1) Subsection (2) applies in the following cases:
 
 - (a) *\[Repealed\]*
-- (b) where a person is proceeded against summarily (other than by way of an infringement notice) in respect of an infringement offence against this Act and is found guilty of, or pleads guilty to, the offence:
+- (b) where—
+  - (i) a person is charged with an infringement offence against this Act and proceedings in respect of that offence are commenced under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) (not by way of an infringement notice); and
+  - (ii) the person is found guilty of, or pleads guilty to, that offence:
 - (c) on conviction for an offence against this Act for which the person is liable to a fine not exceeding $10,000 (other than an offence referred to in [section 255C](#DLM398874)):
 - (d) on conviction for an offence against this Act (other than an offence referred to in section 255C) for which the person is liable to a maximum fine exceeding $10,000 but less than $100,000.
 
@@ -10343,6 +10438,7 @@ and those interests, rights, powers, or privileges may be determined without reg
 - Section 255B heading: amended, on 1 October 2004, by [section 48(a)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310926) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 255B heading: amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
 - Section 255B(1)(a): repealed, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
+- Section 255B(1)(b): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 255B(1)(d): amended, on 1 October 2004, by [section 48(b)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310926) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 
 </details>
@@ -10644,13 +10740,23 @@ in respect of the taking of any fish, aquatic life, or seaweed subject to the qu
 
 ### Minor offence procedure
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM399317"></a>
 
 #### 260 Minor offences
 
-(1) If a charge is brought against any person for an offence against this Act which carries a fine not exceeding $1,000, a summons to that person shall not be issued unless the chief executive or a fishery officer satisfies the District Court Registrar that a summons should be issued.
+<details><summary>Amendment history</summary>
 
-(2) Except where a summons is issued under subsection (1), all proceedings brought in respect of such an offence shall be commenced by the chief executive, or a fishery officer, by filing a notice of prosecution in the form prescribed for the purposes of [section 20A](../1957/87-summary-proceedings-act-1957.md#DLM311328) of the Summary Proceedings Act 1957; and the provisions of that section (except subsection (12)), with any necessary modifications, shall apply accordingly.
+- Section 260: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
+*\[Repealed\]*
 
 ### Infringement offences
 
@@ -10666,10 +10772,10 @@ in respect of the taking of any fish, aquatic life, or seaweed subject to the qu
 
 (1) If a fishery officer has reason to believe that a person has committed an infringement offence, the fishery officer may—
 
-- (a) commence proceedings against the person for the alleged offence by laying an information under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742); or
+- (a) commence proceedings against the person for the alleged offence by filing a charging document under [section 14](../2011/81-criminal-procedure-act-2011.md#DLM3360057) of the Criminal Procedure Act 2011; or
 - (b) issue an infringement notice in respect of the alleged offence.
 
-(2) Despite anything in [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, leave of a District Court Judge or Registrar to lay an information is not necessary if a fishery officer proceeds with an infringement offence summarily.
+(2) Despite [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, leave of a District Court Judge or Registrar to file a charging document is not necessary if a fishery officer proceeds with an infringement offence by filing a charging document under [section 14](../2011/81-criminal-procedure-act-2011.md#DLM3360057) of the Criminal Procedure Act 2011.
 
 (3) If an infringement notice is issued, a fishery officer may do 1 or more of the following with the infringement notice:
 
@@ -10677,11 +10783,14 @@ in respect of the taking of any fish, aquatic life, or seaweed subject to the qu
 - (b) fix it (or a copy of it) to a conspicuous part of a fishing vessel relating to the commission of the offence:
 - (c) send it (or a copy of it) to the person by post addressed to the person's last known place of residence or business.
 
-(4) If the notice was fixed or sent in accordance with subsection (3), it is deemed to have been served on the person for the purposes of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
+(4) If the notice was fixed or sent in accordance with subsection (3), it is deemed to have been served on the person.
 
 <details><summary>Amendment history</summary>
 
 - Section 260A: inserted, on 1 October 2001, by [section 62](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39996) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 260A(1)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 260A(2): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 260A(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -18542,7 +18651,7 @@ Any recognition of a person as a notified user under section 104(2) of the princ
 
 ### 1 General
 
-This is a reprint of the Fisheries Act 1996. The reprint incorporates all the amendments to the Act as at 28 June 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries Act 1996. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -18592,6 +18701,8 @@ Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (
 Search and Surveillance Act 2012 (2012 No 24): [sections 248–252](../2012/24-search-and-surveillance-act-2012.md#DLM4356307)
 
 [Fisheries (Schedule 6) Order 2012](../../../secondary-legislation/pco-drafted/2012/53-fisheries-schedule-6-order-2012.md#DLM4362141) (SR 2012/53)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Fisheries Amendment Act 2011](../2011/68-fisheries-amendment-act-2011.md#DLM3960721) (2011 No 68)
 
