@@ -9,9 +9,9 @@ assent: "1987-03-31"
 
 # Conservation Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2013-05-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 May 2013
+**Version as at:** 1 July 2013
 
 **Assent:** 31 March 1987
 
@@ -4766,7 +4766,7 @@ requests, for any lawful purpose, any information of the kind described in subse
 
 #### 26ZZP Offences
 
-Every person commits an offence against this Act and is liable on summary conviction to imprisonment for a term not exceeding 12 months or to a fine not exceeding $10,000 or to both who,—
+Every person commits an offence against this Act and is liable on conviction to imprisonment for a term not exceeding 12 months or to a fine not exceeding $10,000 or to both who,—
 
 - (a) being the owner of a dog or a person in charge of a dog, allows that dog, in contravention of [section 26ZZG](#DLM106073), to enter or remain in any part of a controlled dog area; or
 - (b) being the holder of a dog control permit issued to that person under [section 26ZZH(1)](#DLM106075), takes any dog to which that permit relates into any part of the controlled dog area otherwise than in accordance with the conditions of that permit; or
@@ -4776,6 +4776,7 @@ Every person commits an offence against this Act and is liable on summary convic
 <details><summary>Amendment history</summary>
 
 - Section 26ZZP: inserted, on 2 May 1996, by section 3 of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
+- Section 26ZZP: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -4788,13 +4789,14 @@ Every person commits an offence against this Act and is liable on summary convic
 - (a) the death of protected wildlife; or
 - (b) injury to protected wildlife so that it becomes necessary to destroy the wildlife to end its suffering.
 
-(2) The person is liable on summary conviction to imprisonment for a term not exceeding 12 months or a fine not exceeding $10,000, or both.
+(2) The person is liable on conviction to imprisonment for a term not exceeding 12 months or a fine not exceeding $10,000, or both.
 
 (3) The court must, on convicting the person, make an order for the destruction of the dog unless satisfied that the circumstances of the attack were exceptional and do not justify destruction.
 
 <details><summary>Amendment history</summary>
 
 - Section 26ZZQ: substituted, on 7 July 2010, by [section 6](../2010/54-conservation-amendment-act-no-2-2010.md#DLM3040707) of the Conservation Amendment Act (No 2) 2010 (2010 No 54).
+- Section 26ZZQ(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -4804,7 +4806,7 @@ Every person commits an offence against this Act and is liable on summary convic
 
 (1) Any warranted officer may, for the purposes of dog control in any controlled dog area, request any person who is in that controlled dog area and who appears to be in charge of any dog to state his or her own name, address, and date of birth, and, where that person claims not to be the owner of the dog, to state the name and address of the owner of the dog.
 
-(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,500 who, without reasonable excuse, fails or refuses to comply with any lawful request under subsection (1), or wilfully states a false name or address or date of birth in response to such a request.
+(2) Every person commits an offence and is liable on conviction to a fine not exceeding $1,500 who, without reasonable excuse, fails or refuses to comply with any lawful request under subsection (1), or wilfully states a false name or address or date of birth in response to such a request.
 
 (3) Any warranted officer who is a constable and who—
 
@@ -4817,6 +4819,7 @@ may arrest that person without a warrant.
 <details><summary>Amendment history</summary>
 
 - Section 26ZZR: inserted, on 2 May 1996, by section 3 of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
+- Section 26ZZR(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -5250,9 +5253,9 @@ A person who does any act in pursuance or intended pursuance of any of the funct
 
 #### 43 Proceedings for offences
 
-(1) Subject to subsection (2), all proceedings in respect of offences against this Act shall be under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
+(1) Subject to subsection (2), all proceedings in respect of offences against this Act shall be under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902).
 
-(2) Notwithstanding [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, an information in respect of an offence against this Act may be laid at any time within 1 year of the time when the alleged offence was committed.
+(2) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this Act ends on the date that is 12 months after the date on which the offence was committed.
 
 (3) Prosecutions and proceedings in respect of offences under this Act may be commenced and taken in the name of the Director-General.
 
@@ -5269,6 +5272,8 @@ the thing shall be presumed to be the property of the Crown unless the contrary 
 
 <details><summary>Amendment history</summary>
 
+- Section 43(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 43(2): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 43(3): amended, on 10 April 1990, by [section 24](../1990/31-conservation-law-reform-act-1990.md#DLM208729) of the Conservation Law Reform Act 1990 (1990 No 31).
 
 </details>
@@ -5356,7 +5361,7 @@ Every person who commits an offence against this Act for which no penalty is pre
 
 (7) Any person whose property has been forfeited to the Crown under this section or any person having a legal or equitable interest in any such property (being, in neither case, a person convicted of an offence out of which the forfeiture arose) may apply to the Minister within 30 days of the conviction concerned for the release of the property forfeited; and the Minister may order the release of the property on payment to the Crown of any amount the Minister thinks appropriate, being an amount not exceeding the amount the items forfeited are estimated by the Director-General to be likely to realise if sold by public auction in New Zealand.
 
-(7A) Notwithstanding anything in this section, the following provisions shall apply where a prosecution is commenced on the information of an officer of a Fish and Game Council:
+(7A) Notwithstanding anything in this section, the following provisions shall apply where a prosecution is commenced by an officer of a Fish and Game Council:
 
 - (a) the forfeited property shall be disposed of by the Minister to that Council for the purposes of sale and may be sold by that Council, and the proceeds of sale shall be paid into its funds and applied for the purposes of the Council:
 - (b) subject to [section 73(2)](../1989/44-public-finance-act-1989.md#DLM163137) of the Public Finance Act 1989, all fines imposed and recovered in proceedings taken by a Fish and Game Council for any breach of this Act or any regulations or notice made under this Act shall be paid to the Council of the region or district in which the fines were received, for the purpose of the distribution, rearing, cultivation, and protection of fish in the region or district of that Council.
@@ -5374,6 +5379,7 @@ Every person who commits an offence against this Act for which no penalty is pre
 - Section 46(6)(b): amended, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 46(6)(b)(ii): amended, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 46(7A): inserted, on 10 April 1990, by [section 26(2)](../1990/31-conservation-law-reform-act-1990.md#DLM208733) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 46(7A): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 46(7A)(b): amended, on 13 March 1996, by [section 35](../1996/1-conservation-amendment-act-1996.md#DLM373325) of the Conservation Amendment Act 1996 (1996 No 1).
 
 </details>
@@ -7041,88 +7047,11 @@ This Act amends the Conservation Act 1987.
 
 (2) The principal Act, as amended by this Act, applies to the process, and any application for a concession to which the process relates, which is made or proposed to be made on or after the commencement of this Act, must be dealt with accordingly.
 
-**Search and Surveillance Act 2012**
-
-2012-04-05
-
-see section 2
-
-<a id="DLM4841220"></a>
-
-#### 1 Title
-
-This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
-
-<a id="DLM4841221"></a>
-
-#### 2 Commencement
-
-(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
-
-(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
-
-(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
-
-(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
-
-<details><summary>Amendment history</summary>
-
-- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
-
-</details>
-
-<a id="DLM4841224"></a>
-
-## Part 1 General provisions
-
-<a id="DLM4841225"></a>
-
-#### 5 Purpose
-
-The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
-
-- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
-- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
-- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
-
-<a id="DLM4841226"></a>
-
-## Part 5 Amendments, repeals, and miscellaneous provisions
-
-<a id="DLM4841227"></a>
-
-### Subpart 4 Regulation-making powers, transitional provisions, and review provision
-
-### Transitional provisions
-
-<a id="DLM4841229"></a>
-
-#### 351 Transitional provision relating to provisions brought into force under section 2
-
-(1) Despite any amendment in Part 5 of this Act,—
-
-- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
-
-(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
-
-(3) In this section,—
-
-**authorising Act** means an Act amended by Part 5
-
-**continuing warrant** means a warrant or other authority issued under an authorising Act—
-
-- (a) before the relevant commencement; or
-- (b) on or after that date on an application made before that date
-
-**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
-
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Conservation Act 1987. The reprint incorporates all the amendments to the Act as at 24 May 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Conservation Act 1987. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -7168,6 +7097,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 [Conservation Amendment Act 2012](../2012/61-conservation-amendment-act-2012.md#DLM4444000) (2012 No 61)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 212](../2012/24-search-and-surveillance-act-2012.md#DLM2136944)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3): [sections 127(2)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3597422), [128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476)
 
