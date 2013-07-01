@@ -10,9 +10,9 @@ gazetted: "1998-07-23"
 
 # Marine Protection (Offences) Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/205-marine-protection-offences-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/205-marine-protection-offences-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/205-marine-protection-offences-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/205/en/2007-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/205-marine-protection-offences-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/205-marine-protection-offences-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/205-marine-protection-offences-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/205/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2007
+**Version as at:** 1 July 2013
 
 Michael Hardie Boys, Governor-General
 
@@ -60,14 +60,21 @@ Pursuant to [section 394](../../../act/public/1994/104-maritime-transport-act-19
 
 <a id="DLM252975"></a>
 
-#### 3 Summary offences and penalties
+#### 3 Offences and penalties
 
 (1) A breach of a provision specified in the first column of [Schedule 1](#DLM252981) is an offence against the Act.
 
-(2) A person who commits an offence referred to in subclause (1) is liable on summary conviction,—
+(2) A person who commits an offence referred to in subclause (1) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding the amount specified in relation to that offence in the third column of [Schedule 1](#DLM252981):
 - (b) in the case of a person other than an individual, to a fine not exceeding the amount specified in relation to that offence in the fourth column of [Schedule 1](#DLM252981).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 heading: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Regulation 3(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM252976"></a>
 
@@ -110,7 +117,7 @@ Every infringement offence reminder notice must be in the form set out in [Sched
 
 [rr 3](#DLM252975), [4](#DLM252976)
 
-| **Provision** | **Brief description** | **Maximum penalty on summary conviction for individual**<br>**($)** | **Maximum penalty on summary conviction for person other than individual**<br>**($)** | **Infringement fee for individual**<br>**($)** | **Infringement fee for person other than individual**<br>**($)** |
+| **Provision** | **Brief description** | **Maximum penalty on conviction for individual**<br>**($)** | **Maximum penalty on conviction for person other than individual**<br>**($)** | **Infringement fee for individual**<br>**($)** | **Infringement fee for person other than individual**<br>**($)** |
 | --- | --- | --- | --- | --- | --- |
 | *Part 101A* | *Surveys and inspections—oil* |  |  |  |  |
 | Rule 101A.6(1) | Owner and master of ship must ensure condition of ship and equipment maintained after survey | 5,000 | 30,000 | — | — |
@@ -278,6 +285,7 @@ Every infringement offence reminder notice must be in the form set out in [Sched
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Schedule 1: amended, on 14 December 2006, by [regulation 4](../2006/342-marine-protection-offences-amendment-regulations-no-2-2006.md#DLM416305) of the Marine Protection (Offences) Amendment Regulations (No 2) 2006 (SR 2006/342).
 - Schedule 1: amended, on 8 September 2005, by [regulation 3](../2005/237-marine-protection-offences-amendment-regulations-2005.md#DLM344181) of the Marine Protection (Offences) Amendment Regulations 2005 (SR 2005/237).
 
@@ -567,7 +575,7 @@ Date of notification in *Gazette*: 23 July 1998.
 
 ### 1 General
 
-This is a reprint of the Marine Protection (Offences) Regulations 1998. The reprint incorporates all the amendments to the regulations as at 1 March 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Marine Protection (Offences) Regulations 1998. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -607,6 +615,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Marine Protection (Offences) Amendment Regulations (No 3) 2006](../2006/392-marine-protection-offences-amendment-regulations-no-3-2006.md#DLM423466) (SR 2006/392)
 
