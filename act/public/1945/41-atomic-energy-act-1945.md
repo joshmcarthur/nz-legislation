@@ -9,9 +9,9 @@ assent: "1945-12-07"
 
 # Atomic Energy Act 1945
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1945/41-atomic-energy-act-1945.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1945/41-atomic-energy-act-1945.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1945/41-atomic-energy-act-1945.md) · [Official version](https://www.legislation.govt.nz/act/public/1945/41/en/2011-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1945/41-atomic-energy-act-1945.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1945/41-atomic-energy-act-1945.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1945/41-atomic-energy-act-1945.md) · [Official version](https://www.legislation.govt.nz/act/public/1945/41/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2011
+**Version as at:** 1 July 2013
 
 **Assent:** 7 December 1945
 
@@ -264,7 +264,7 @@ provided that samples of any minerals containing any prescribed substance may be
 
 provided that the Minister of Research, Science, and Technology may from time to time by notice in the *Gazette* increase or reduce the amounts that may be possessed and used as aforesaid.
 
-(3) Notwithstanding anything to the contrary in the foregoing provisions of this Act any constituent institution of the University of New Zealand, any laboratory under the control of any Department of State, and any laboratory for the time being approved by the Minister of Research, Science, and Technology, may import, purchase, construct, have possession and control of, and operate any machine, pile, or apparatus capable of the production of atomic energy at a rate not exceeding 1 000 watts, or at such other rate and under such conditions as may from time to time be fixed by the Minister of Research, Science, and Technology by notice in the *Gazette*, and may retain and use for experimental purposes the products produced thereby.
+(3) Notwithstanding anything to the contrary in the foregoing provisions of this Act any university in New Zealand, any laboratory under the control of any Department of State, and any laboratory for the time being approved by the Minister of Research, Science, and Technology, may import, purchase, construct, have possession and control of, and operate any machine, pile, or apparatus capable of the production of atomic energy at a rate not exceeding 1 000 watts, or at such other rate and under such conditions as may from time to time be fixed by the Minister of Research, Science, and Technology by notice in the *Gazette*, and may retain and use for experimental purposes the products produced thereby.
 
 <details><summary>Amendment history</summary>
 
@@ -273,7 +273,7 @@ provided that the Minister of Research, Science, and Technology may from time to
 - Section 13(1): amended, on 1 January 1962, by section 59(1) of the Universities Act 1961 (1961 No 54).
 - Section 13(2) proviso: amended, on 1 July 1992, by [section 46(1)](../1992/47-crown-research-institutes-act-1992.md#DLM265666) of the Crown Research Institutes Act 1992 (1992 No 47).
 - Section 13(3): amended, on 1 July 1992, by [section 46(1)](../1992/47-crown-research-institutes-act-1992.md#DLM265666) of the Crown Research Institutes Act 1992 (1992 No 47).
-- Section 13(3): amended, on 16 October 1957, pursuant to section 3(1) of the New Zealand University Amendment Act 1957 (1957 No 23).
+- Section 13(3): amended, on 1 January 1962, pursuant to section 59(1) of the Universities Act 1961 (1961 No 54).
 
 </details>
 
@@ -295,12 +295,13 @@ No person shall, without the prior written consent of the Minister of Research, 
 
 (1) Without prejudice to the provisions of section 4 of the Mining Amendment Act 1934, it is hereby declared that any person authorised either specially or generally by the Minister may enter on any premises on which any mining operations are carried on or on which the person or officer so authorised has reasonable grounds to suspect that there may be found minerals, concentrates, or other materials which have been mined, extracted, isolated, or concentrated and which contain any prescribed substance, for the purpose of ascertaining whether or not there is any prescribed substance on the premises or in any minerals, concentrates, or other materials thereon, and for that purpose the person or officer so authorised as aforesaid may make observations and tests and may extract and remove samples for further testing.
 
-(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $100 or to imprisonment for a term not exceeding 3 months who wilfully obstructs or interferes with any person exercising or attempting to exercise his powers under this section.
+(2) Every person commits an offence and is liable on conviction to a fine not exceeding $100 or to imprisonment for a term not exceeding 3 months who wilfully obstructs or interferes with any person exercising or attempting to exercise his powers under this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 15(1): amended, on 4 October 1957, by section 2(4)(d) of the Atomic Energy Amendment Act 1957 (1957 No 12).
 - Section 15(1): amended, on 4 October 1957, by section 10 of the Atomic Energy Amendment Act 1957 (1957 No 12).
+- Section 15(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -328,10 +329,11 @@ In granting any consent or approval or imposing any requirement under this Act, 
 
 #### 18 Offences
 
-Any person who fails to comply with, or contravenes, any provision, prohibition, condition, or requirement contained in or imposed under this Act commits an offence and, where no specific penalty is elsewhere provided, shall be liable on summary conviction to a fine not exceeding $1,000, or to imprisonment for a term not exceeding 6 months, or to both such fine and such imprisonment.
+Any person who fails to comply with, or contravenes, any provision, prohibition, condition, or requirement contained in or imposed under this Act commits an offence and, where no specific penalty is elsewhere provided, shall be liable on conviction to a fine not exceeding $1,000, or to imprisonment for a term not exceeding 6 months, or to both such fine and such imprisonment.
 
 <details><summary>Amendment history</summary>
 
+- Section 18: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 18: amended, on 4 October 1957, by section 12(1) of the Atomic Energy Amendment Act 1957 (1957 No 12).
 
 </details>
@@ -346,7 +348,7 @@ The Governor-General may from time to time, by Order in Council, make all such r
 
 ### 1 General
 
-This is a reprint of the Atomic Energy Act 1945. The reprint incorporates all the amendments to the Act as at 1 February 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Atomic Energy Act 1945. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -386,6 +388,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Research, Science, and Technology Act 2010 (2010 No 131): [section 18](../2010/131-research-science-and-technology-act-2010.md#DLM3431046)
 
