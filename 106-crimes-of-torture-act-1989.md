@@ -9,9 +9,9 @@ assent: "1989-11-13"
 
 # Crimes of Torture Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/106-crimes-of-torture-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/106-crimes-of-torture-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/106-crimes-of-torture-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/106/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/106-crimes-of-torture-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/106-crimes-of-torture-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/106-crimes-of-torture-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/106/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2010
+**Version as at:** 1 July 2013
 
 **Assent:** 13 November 1989
 
@@ -55,8 +55,6 @@ but does not include any act or omission arising only from, or inherent in, or i
 
 **the Convention** means the Convention Against Torture and Other Cruel, Inhuman, or Degrading Treatment or Punishment, adopted by the General Assembly of the United Nations on 10 December 1984, a copy of the English text of which is set out in [Schedule 1](#DLM193235)
 
-**conviction on indictment** has the same meaning as in [section 3](../1961/43-crimes-act-1961.md#DLM328016) of the Crimes Act 1961
-
 **New Zealand** includes all waters within the outer limits of the territorial sea of New Zealand (as defined by [section 3](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442665) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977)
 
 **public official** means—
@@ -74,6 +72,7 @@ but does not include any act or omission arising only from, or inherent in, or i
 <details><summary>Amendment history</summary>
 
 - Section 2(1) **the Convention**: amended, on 5 December 2006, by [section 5](../2006/68-crimes-of-torture-amendment-act-2006.md#DLM392796) of the Crimes of Torture Amendment Act 2006 (2006 No 68).
+- Section 2(1) **conviction on indictment**: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 2(1) **Fugitive Offenders Act 1881**: repealed, on 1 September 1999, by [section 111](../1999/55-extradition-act-1999.md#DLM27330) of the Extradition Act 1999 (1999 No 55).
 - Section 2(1) **New Zealand**: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 2(1) **public official** paragraph (a)(iii): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
@@ -108,20 +107,27 @@ The purpose of this Part is to enable New Zealand to meet its international obli
 
 #### 3 Acts of torture
 
-(1) Every person is liable upon conviction on indictment to imprisonment for a term not exceeding 14 years who, being a person to whom this section applies or acting at the instigation or with the consent or acquiescence of such a person, whether in or outside New Zealand,—
+(1) Every person is liable upon conviction to imprisonment for a term not exceeding 14 years who, being a person to whom this section applies or acting at the instigation or with the consent or acquiescence of such a person, whether in or outside New Zealand,—
 
 - (a) commits an act of torture; or
 - (b) does or omits an act for the purpose of aiding any person to commit an act of torture; or
 - (c) abets any person in the commission of an act of torture; or
 - (d) incites, counsels, or procures any person to commit an act of torture.
 
-(2) Every person is liable upon conviction on indictment to imprisonment for a term not exceeding 10 years who, being a person to whom this section applies or acting at the instigation or with the consent or acquiescence of such a person, whether in or outside New Zealand,—
+(2) Every person is liable upon conviction to imprisonment for a term not exceeding 10 years who, being a person to whom this section applies or acting at the instigation or with the consent or acquiescence of such a person, whether in or outside New Zealand,—
 
 - (a) attempts to commit an act of torture; or
 - (b) conspires with any other person to commit an act of torture; or
 - (c) is an accessory after the fact to an act of torture.
 
 (3) This section applies to any person who is a public official or who is acting in an official capacity.
+
+<details><summary>Amendment history</summary>
+
+- Section 3(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 3(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM192847"></a>
 
@@ -1420,7 +1426,7 @@ When visiting a State Party, the members of the Subcommittee on Prevention shall
 
 ### 1 General
 
-This is a reprint of the Crimes of Torture Act 1989. The reprint incorporates all the amendments to the Act as at 29 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Crimes of Torture Act 1989. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1460,6 +1466,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
