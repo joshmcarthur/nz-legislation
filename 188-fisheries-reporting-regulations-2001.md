@@ -10,9 +10,9 @@ gazetted: "2001-07-26"
 
 # Fisheries (Reporting) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/188/en/2013-01-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/188/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 January 2013
+**Version as at:** 1 July 2013
 
 Silvia Cartwright, Governor-General
 
@@ -1745,13 +1745,16 @@ Every person commits an offence who—
 
 Every person who commits an offence—
 
-- (a) against [regulation 42(a)](#DLM62907) is liable on summary conviction to a fine not exceeding $10,000:
-- (b) against [regulation 42(b)](#DLM62907) is liable on summary conviction to a fine not exceeding $20,000:
-- (c) against [regulation 42(c), (d), or (e)](#DLM62907) is liable on summary conviction to a fine not exceeding $100,000.
+- (a) against [regulation 42(a)](#DLM62907) is liable on conviction to a fine not exceeding $10,000:
+- (b) against [regulation 42(b)](#DLM62907) is liable on conviction to a fine not exceeding $20,000:
+- (c) against [regulation 42(c), (d), or (e)](#DLM62907) is liable on conviction to a fine not exceeding $100,000.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 43: substituted, on 1 October 2001, by [regulation 12](255-fisheries-reporting-offences-and-other-matters-amendment-regulations-2001.md#DLM79648) of the Fisheries (Reporting Offences and Other Matters) Amendment Regulations 2001 (SR 2001/255).
+- Regulation 43(a): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Regulation 43(b): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Regulation 43(c): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -4106,7 +4109,7 @@ Date of notification in *Gazette*: 26 July 2001.
 
 ### 1 General
 
-This is a reprint of the Fisheries (Reporting) Regulations 2001. The reprint incorporates all the amendments to the regulations as at 3 January 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (Reporting) Regulations 2001. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -4148,6 +4151,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Fisheries (Reporting) Amendment Regulations 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/354-fisheries-reporting-amendment-regulations-2012.md) (SR 2012/354)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Fisheries (Reporting) Amendment Regulations (No 2) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/406-fisheries-reporting-amendment-regulations-no-2-2010.md) (SR 2010/406)
 
