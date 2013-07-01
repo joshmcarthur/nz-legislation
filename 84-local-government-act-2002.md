@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2012-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 December 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 24 December 2002
 
@@ -4253,11 +4253,17 @@ A person who wilfully or negligently destroys, damages, stops, obstructs, or oth
 
 (1) A person who has been convicted of an offence against a bylaw is liable to pay to the local authority concerned the costs of remedying any damage caused in the course of committing the offence.
 
-(2) The costs must be assessed by a District Court Judge and are recoverable summarily as if they were a fine.
+(2) The costs must be assessed by a District Court Judge and are recoverable as if they were a fine.
 
 (3) Costs recoverable under this section are in addition to any penalty for which the person who committed the offence is liable.
 
 1974 No 66 [s 493(2)–(4)](../1974/66-local-government-act-1974.md#DLM421376)
+
+<details><summary>Amendment history</summary>
+
+- Section 176(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Administration of enforcement functions
 
@@ -4989,7 +4995,7 @@ In [sections 215 to 221](#DLM173891) and [Schedule 14](#DLM176093), unless the c
 **unauthorised weapon**—
 
 - (a) means an article made or altered for use, or capable of being used, for causing bodily injury; and
-- (b) includes, in respect of an offence against the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) or an indictable offence committed or about to be committed,—
+- (b) includes, in respect of an offence against the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) or an imprisonable offence committed or about to be committed,—
   - (i) a firearm, airgun, pistol, restricted weapon, or explosive, as those terms are defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983:
   - (ii) any ammunition.
 
@@ -4998,6 +5004,7 @@ In [sections 215 to 221](#DLM173891) and [Schedule 14](#DLM176093), unless the c
 <details><summary>Amendment history</summary>
 
 - Section 212 **applicant**: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 212 **unauthorised weapon** paragraph (b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -5241,15 +5248,21 @@ Except as otherwise provided in this subpart or in [Schedule 14](#DLM176093), [s
 
 #### 224 Offence relating to water wastage
 
-Every person who contravenes [section 192](#DLM173489) and continues to waste water or allow it to be wasted after receiving a written warning from the local authority commits an offence and is liable on summary conviction to the penalty set out in [section 242(2)](#DLM174049).
+Every person who contravenes [section 192](#DLM173489) and continues to waste water or allow it to be wasted after receiving a written warning from the local authority commits an offence and is liable on conviction to the penalty set out in [section 242(2)](#DLM174049).
 
 1974 No 66 [s 382](../1974/66-local-government-act-1974.md#DLM420842)
+
+<details><summary>Amendment history</summary>
+
+- Section 224: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM174012"></a>
 
 #### 225 Offences relating to waterworks
 
-(1) Every person commits an offence and is liable on summary conviction to the penalty set out in [section 242(1)](#DLM174049) who, wilfully or negligently,—
+(1) Every person commits an offence and is liable on conviction to the penalty set out in [section 242(1)](#DLM174049) who, wilfully or negligently,—
 
 - (a) takes water from the supply provided to another person without having entered into an agreement to be supplied with water from a waterworks; or
 - (b) having been supplied with water from a waterworks,—
@@ -5276,6 +5289,7 @@ Every person who contravenes [section 192](#DLM173489) and continues to waste wa
 <details><summary>Amendment history</summary>
 
 - Section 225 heading: amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 225(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 225(1)(d)(ii): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 225(1)(e): repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 225(2): amended, on 20 September 2007, by [section 6(3)](../2007/69-local-government-act-2002-amendment-act-2007.md#DLM968413) of the Local Government Act 2002 Amendment Act 2007 (2007 No 69).
@@ -5304,12 +5318,18 @@ A person who commits an offence under [section 225](#DLM174012) may, in addition
 
 #### 227 Offences relating to water meters
 
-Every person commits an offence and is liable on summary conviction to the penalty set out in [section 242(1)](#DLM174049) who, without the prior written authorisation of the local authority,—
+Every person commits an offence and is liable on conviction to the penalty set out in [section 242(1)](#DLM174049) who, without the prior written authorisation of the local authority,—
 
 - (a) alters the index of, or in any other manner tampers with, a water meter being used in association with the water services of a local government organisation; or
 - (b) alters the position of such a water meter.
 
 1974 No 66 [s 396](../1974/66-local-government-act-1974.md#DLM420890)
+
+<details><summary>Amendment history</summary>
+
+- Section 227: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Offences relating to water races and private drains
 
@@ -5317,7 +5337,7 @@ Every person commits an offence and is liable on summary conviction to the penal
 
 #### 228 Offences relating to water races
 
-Every person commits an offence and is liable on summary conviction to the penalty specified in [section 242(1)](#DLM174049) who—
+Every person commits an offence and is liable on conviction to the penalty specified in [section 242(1)](#DLM174049) who—
 
 - (a) commits a nuisance in or near a water race; or
 - (b) without being authorised to be supplied with water from a water race, takes water from the supply provided to another person; or
@@ -5347,6 +5367,7 @@ Every person commits an offence and is liable on summary conviction to the penal
 
 <details><summary>Amendment history</summary>
 
+- Section 228: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 228(b): substituted, on 7 July 2004, by [section 20](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303923) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
 - Section 228(c): substituted, on 7 July 2004, by [section 20](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303923) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
 
@@ -5358,7 +5379,7 @@ Every person commits an offence and is liable on summary conviction to the penal
 
 #### 229 Obstruction of enforcement officers or agents of local authority
 
-Every person commits an offence and is liable on summary conviction to the penalty specified in [section 242(2)](#DLM174049) who intentionally—
+Every person commits an offence and is liable on conviction to the penalty specified in [section 242(2)](#DLM174049) who intentionally—
 
 - (a) prevents the following persons from carrying out their statutory functions or duties:
   - (i) an enforcement officer; or
@@ -5374,6 +5395,7 @@ Every person commits an offence and is liable on summary conviction to the penal
 
 <details><summary>Amendment history</summary>
 
+- Section 229: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 229(a)(iii): amended, on 27 November 2010, by [section 36](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922459) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 
 </details>
@@ -5384,7 +5406,7 @@ Every person commits an offence and is liable on summary conviction to the penal
 
 #### 230 Offences by occupiers
 
-(1) Every occupier of premises commits an offence and is liable on summary conviction to the penalty specified in [section 242(2)](#DLM174049) who—
+(1) Every occupier of premises commits an offence and is liable on conviction to the penalty specified in [section 242(2)](#DLM174049) who—
 
 - (a) refuses or wilfully omits to disclose or wilfully misstates the name or address of the owner of the premises when requested to do so by an officer of the local authority or by a person acting under the authority of the local authority for the purpose of giving effect to the provisions of this Act or of any other enactment in relation to the premises; or
 - (b) refuses or neglects to allow the owner of the premises to give effect to the provisions of this Act or of any other enactment in respect of the premises.
@@ -5393,11 +5415,23 @@ Every person commits an offence and is liable on summary conviction to the penal
 
 1974 No 66 [s 671](../1974/66-local-government-act-1974.md#DLM423646)
 
+<details><summary>Amendment history</summary>
+
+- Section 230(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM174024"></a>
 
 #### 231 Offences in relation to notices sent to occupiers or owners
 
-Every person who fails to comply with a notice referred to in [section 184(1)](#DLM173475) commits an offence and is liable on summary conviction to the penalty set out in [section 242(2)](#DLM174049).
+Every person who fails to comply with a notice referred to in [section 184(1)](#DLM173475) commits an offence and is liable on conviction to the penalty set out in [section 242(2)](#DLM174049).
+
+<details><summary>Amendment history</summary>
+
+- Section 231: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Offences relating to property damage
 
@@ -5413,9 +5447,9 @@ Every person who fails to comply with a notice referred to in [section 184(1)](#
 - (d) a drainage work; or
 - (e) anything forming part of, or connected with, any works or property not referred to in paragraphs (a) to (d).
 
-(2) Every person commits an offence who wilfully or maliciously destroys, damages, stops, obstructs, or interferes with the works or property referred to in subsection (1) and is liable on conviction on indictment to the penalty set out in [section 242(3)](#DLM174049).
+(2) Every person commits an offence who wilfully or maliciously destroys, damages, stops, obstructs, or interferes with the works or property referred to in subsection (1) and is liable on conviction to the penalty set out in [section 242(3)](#DLM174049).
 
-(3) Every person commits an offence who negligently destroys, damages, stops, obstructs, or interferes with the works or property referred to in subsection (1) and is liable on summary conviction to the penalty set out in [section 242(1)](#DLM174049).
+(3) Every person commits an offence who negligently destroys, damages, stops, obstructs, or interferes with the works or property referred to in subsection (1) and is liable on conviction to the penalty set out in [section 242(1)](#DLM174049).
 
 1974 No 66 [s 694](../1974/66-local-government-act-1974.md#DLM424254)
 
@@ -5423,6 +5457,8 @@ Every person who fails to comply with a notice referred to in [section 184(1)](#
 
 - Section 232(1)(d): substituted, on 28 June 2006, by [section 24](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373961) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
 - Section 232(1)(e): added, on 28 June 2006, by [section 24](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373961) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
+- Section 232(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 232(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -5432,20 +5468,32 @@ Every person who fails to comply with a notice referred to in [section 184(1)](#
 
 #### 233 Offence relating to advertising
 
-Every person who wilfully contravenes clause 58 of [Schedule 3](#DLM174270) (which relates to the authorisation of advertising) commits an offence and is liable on summary conviction to the penalty specified in [section 242(2)](#DLM174049).
+Every person who wilfully contravenes clause 58 of [Schedule 3](#DLM174270) (which relates to the authorisation of advertising) commits an offence and is liable on conviction to the penalty specified in [section 242(2)](#DLM174049).
 
 1974 No 66 [s 37ZZZIF(2)](../1974/66-local-government-act-1974.md#DLM417205)
+
+<details><summary>Amendment history</summary>
+
+- Section 233: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM174031"></a>
 
 #### 234 Unauthorised use of coat of arms
 
-Every person commits an offence and is liable on summary conviction to the penalty specified in [section 242(2)](#DLM174049) who, without prior written authority of the relevant local authority,—
+Every person commits an offence and is liable on conviction to the penalty specified in [section 242(2)](#DLM174049) who, without prior written authority of the relevant local authority,—
 
 - (a) for the purposes of sale, applies or permits to be applied to an article the coat of arms of the local authority or an imitation of that coat of arms; or
 - (b) sells or offers the article for sale, or permits it to be sold or offered for sale, knowing that the coat of arms or an imitation of it has been applied to the article.
 
 1974 No 66 [s 696](../1974/66-local-government-act-1974.md#DLM424264)
+
+<details><summary>Amendment history</summary>
+
+- Section 234: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Offences committed by members and officers of local authorities
 
@@ -5453,7 +5501,7 @@ Every person commits an offence and is liable on summary conviction to the penal
 
 #### 235 Offences by members of local authorities
 
-(1) Every person who contravenes [clause 1(3)](#DLM175646), [clause 2(6)](#DLM175647), or [clause 14(1)](#DLM175666) of Schedule 7 commits an offence and is liable on summary conviction to the penalty set out in [section 242(2)](#DLM174049).
+(1) Every person who contravenes [clause 1(3)](#DLM175646), [clause 2(6)](#DLM175647), or [clause 14(1)](#DLM175666) of Schedule 7 commits an offence and is liable on conviction to the penalty set out in [section 242(2)](#DLM174049).
 
 (2) Fines recovered by the Secretary in proceedings instituted under [clause 1(3)](#DLM175646), [clause 2(6)](#DLM175647), or [clause 14(1)](#DLM175666) of Schedule 7 must be paid into a Crown Bank Account.
 
@@ -5463,6 +5511,7 @@ Every person commits an offence and is liable on summary conviction to the penal
 
 <details><summary>Amendment history</summary>
 
+- Section 235(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 235(2): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
 
 </details>
@@ -5471,7 +5520,7 @@ Every person commits an offence and is liable on summary conviction to the penal
 
 #### 236 Penalty for acting without warrant
 
-Every person commits an offence and is liable on summary conviction to the penalty set out in [section 242(2)](#DLM174049) who—
+Every person commits an offence and is liable on conviction to the penalty set out in [section 242(2)](#DLM174049) who—
 
 - (a) does not have a warrant of the kind referred to in [section 174](#DLM173449), but represents himself or herself to be the holder of a warrant under that section; or
 - (b) acts under a warrant after the termination, as the case may be, of—
@@ -5479,6 +5528,12 @@ Every person commits an offence and is liable on summary conviction to the penal
   - (ii) his or her authority to act on behalf of the local authority.
 
 1974 No 66 [s 711](../1974/66-local-government-act-1974.md#DLM425252)
+
+<details><summary>Amendment history</summary>
+
+- Section 236: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Offences committed by members and officers of Remuneration Authority
 
@@ -5489,7 +5544,13 @@ Every person commits an offence and is liable on summary conviction to the penal
 Every person who wilfully contravenes [clause 11(2)](#DLM175661) of Schedule 7—
 
 - (a) commits an offence; and
-- (b) is liable on summary conviction to the penalty set out in [section 242(2)](#DLM174049).
+- (b) is liable on conviction to the penalty set out in [section 242(2)](#DLM174049).
+
+<details><summary>Amendment history</summary>
+
+- Section 237(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Offences against Act
 
@@ -5497,7 +5558,7 @@ Every person who wilfully contravenes [clause 11(2)](#DLM175661) of Schedule 7�
 
 #### 238 Offence of failing to comply with Act
 
-(1) Every person who acts contrary to, or fails to comply with, a direction or prohibition given under this Act, or under an authority given to a local authority or to a member or officer of a local authority, commits an offence and is liable on summary conviction to the penalty specified in [section 242(2)](#DLM174049).
+(1) Every person who acts contrary to, or fails to comply with, a direction or prohibition given under this Act, or under an authority given to a local authority or to a member or officer of a local authority, commits an offence and is liable on conviction to the penalty specified in [section 242(2)](#DLM174049).
 
 (2) An offence or penalty prescribed by this Act, or by regulations or bylaws made under this Act, must not be treated as repealing or otherwise affecting the provisions of any other Act under which the same act or default is also prescribed as an offence or for which a penalty is prescribed.
 
@@ -5513,6 +5574,7 @@ Every person who wilfully contravenes [clause 11(2)](#DLM175661) of Schedule 7�
 
 <details><summary>Amendment history</summary>
 
+- Section 238(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 238(4): added, on 7 July 2004, by [section 21](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303924) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
 - Section 238(4): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
@@ -5522,15 +5584,18 @@ Every person who wilfully contravenes [clause 11(2)](#DLM175661) of Schedule 7�
 
 <a id="DLM174042"></a>
 
-#### 239 Offences punishable on summary conviction
+#### 239 Breach of bylaw
 
-(1) Every person commits an offence and is liable on summary conviction to the penalty set out in [section 242(4) or (5)](#DLM174049), as the case may be, who breaches a bylaw made under [Part 8](#DLM172973).
+(1) Every person commits an offence and is liable on conviction to the penalty set out in [section 242(4) or (5)](#DLM174049), as the case may be, who breaches a bylaw made under [Part 8](#DLM172973).
 
-(2) A District Court presided over by 2 or more Justices has jurisdiction in respect of any summary offence that is a breach of a bylaw made under [section 147](#DLM172980).
+(2) A District Court presided over by 2 or more Justices has jurisdiction in respect of any offence that is a breach of a bylaw made under [section 147](#DLM172980).
 
 <details><summary>Amendment history</summary>
 
+- Section 239 heading: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 239(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 239(2): added, on 28 June 2006, by [section 25](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373962) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
+- Section 239(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -5553,13 +5618,25 @@ It is a defence to any offence under this Act or under bylaws made under this Ac
   - (i) the action or event could not reasonably have been foreseen or prevented by the defendant; and
   - (ii) the effects of the act or omission of the defendant were adequately remedied or mitigated by the defendant after the offence occurred.
 
-### Information laid by local authority
+### Time for filing charging document
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM174047"></a>
 
-#### 241 Laying of information
+#### 241 Time for filing charging document
 
-Despite the provisions of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), a local authority may lay an information for a summary offence under this Act within 6 months after the time when the matter giving rise to the information first became known, or should have become known, to the local authority.
+Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, a local authority may file a charging document in respect of an offence against this Act within 6 months after the time when the matter giving rise to the charge first became known, or should have become known, to the local authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 241: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM174048"></a>
 
@@ -5608,10 +5685,16 @@ In this subpart,—
 
 A person who is alleged to have committed an infringement offence may either—
 
-- (a) be proceeded against under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742); or
+- (a) be proceeded against by filing a charging document under [section 14](../2011/81-criminal-procedure-act-2011.md#DLM3360057) of the Criminal Procedure Act 2011; or
 - (b) be served with an infringement notice under [section 245](#DLM174057).
 
 1974 No 66 [s 699B](../1974/66-local-government-act-1974.md#DLM424281)
+
+<details><summary>Amendment history</summary>
+
+- Section 244(a): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM174057"></a>
 
@@ -5627,7 +5710,7 @@ A person who is alleged to have committed an infringement offence may either—
 - (a) by an enforcement officer (not necessarily the person who issued the notice) personally delivering it (or a copy of it) to the person alleged to have committed the infringement offence; or
 - (b) by post addressed to that person's last known place of residence or business.
 
-(3) For the purposes of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), an infringement notice sent to a person under subsection (2)(b) must be treated as having been served on that person when it was posted.
+(3) An infringement notice sent to a person under subsection (2)(b) must be treated as having been served on that person when it was posted.
 
 (4) An infringement notice must be in the prescribed form and must contain the following particulars:
 
@@ -5646,6 +5729,12 @@ A person who is alleged to have committed an infringement offence may either—
 - (b) the provisions of that section apply with all necessary modifications.
 
 1974 No 66 [s 699C](../1974/66-local-government-act-1974.md#DLM424283)
+
+<details><summary>Amendment history</summary>
+
+- Section 245(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM174058"></a>
 
@@ -16446,7 +16535,7 @@ A Commissioner appointed under section 255 or a commission appointed under claus
 
 ### 1 General
 
-This is a reprint of the Local Government Act 2002. The reprint incorporates all the amendments to the Act as at 12 December 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Government Act 2002. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -16494,6 +16583,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 Search and Surveillance Act 2012 (2012 No 24): [sections 270](../2012/24-search-and-surveillance-act-2012.md#DLM2137016), [271](../2012/24-search-and-surveillance-act-2012.md#DLM2137017)
 
 Building Amendment Act 2012 (2012 No 23): [section 91](../2012/23-building-amendment-act-2012.md#DLM4330820)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Financial Reporting Amendment Act 2011 (2011 No 22): [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759)
 
