@@ -9,9 +9,9 @@ assent: "1973-06-13"
 
 # Rates Rebate Act 1973
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/5-rates-rebate-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/5-rates-rebate-act-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1973/5-rates-rebate-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/5/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/5-rates-rebate-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/5-rates-rebate-act-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1973/5-rates-rebate-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/5/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 13 June 1973
 
@@ -146,8 +146,8 @@ An Act to make provision for the granting of rebates of rates payable in respect
 
 - (a) so much of the rates payable for that rating year in respect of the property as represents—
   - (i) two-thirds of the amount by which those rates exceed $160, reduced by
-  - (ii) $1 for each $8 by which the ratepayer's income for the preceding tax year exceeded $23,650, that last-mentioned amount being increased by $500 in respect of each person who was a dependant of the ratepayer at the commencement of the rating year in respect of which the application is made; or
-- (b) $590,—
+  - (ii) $1 for each $8 by which the ratepayer's income for the preceding tax year exceeded $23,870, that last-mentioned amount being increased by $500 in respect of each person who was a dependant of the ratepayer at the commencement of the rating year in respect of which the application is made; or
+- (b) $595,—
 
 whichever amount is the less.
 
@@ -160,11 +160,11 @@ whichever amount is the less.
 - Section 3(1): replaced, on 1 April 1979, by [section 3(1)](../1978/35-rates-rebate-amendment-act-1978.md#DLM21213) of the Rates Rebate Amendment Act 1978 (1978 No 35).
 - Section 3(1): amended, on 1 July 2003, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 - Section 3(1)(a)(i): amended, on 6 May 1982, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1982/100-rates-rebate-order-1982.md) of the Rates Rebate Order 1982 (SR 1982/100).
-- Section 3(1)(a)(ii): amended (not applying to a determination of a ratepayer’s entitlement to a rebate for a rating year ending on or before the commencement of the Rates Rebate (Specified Amounts) Order 2012 and the amount (if any) of that rebate), on 1 July 2012, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/103-rates-rebate-specified-amounts-order-2012.md) of the Rates Rebate (Specified Amounts) Order 2012 (SR 2012/103).
+- Section 3(1)(a)(ii): amended, on 1 July 2013 (but a ratepayer’s entitlement to a rebate for a rating year ending on or before this date, and the amount (if any) of that rebate, must be determined as if this order had not been made), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/146-rates-rebate-specified-amounts-order-2013.md) of the Rates Rebate (Specified Amounts) Order 2013 (SR 2013/146).
 - Section 3(1)(a)(ii): amended, on 1 July 2006, by [clause 3(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/60-rates-rebate-order-2006.md) of the Rates Rebate Order 2006 (SR 2006/60).
 - Section 3(1)(a)(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1)(a)(ii): amended, on 1 July 1994, by [section 3](../1994/58-rates-rebate-amendment-act-1994.md#DLM332318) of the Rates Rebate Amendment Act 1994 (1994 No 58).
-- Section 3(1)(b): amended (not applying to a determination of a ratepayer’s entitlement to a rebate for a rating year ending on or before the commencement of the Rates Rebate (Specified Amounts) Order 2012 and the amount (if any) of that rebate), on 1 July 2012, by [clause 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/103-rates-rebate-specified-amounts-order-2012.md) of the Rates Rebate (Specified Amounts) Order 2012 (SR 2012/103).
+- Section 3(1)(b): amended, on 1 July 2013 (but a ratepayer’s entitlement to a rebate for a rating year ending on or before this date, and the amount (if any) of that rebate, must be determined as if this order had not been made), by [clause 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/146-rates-rebate-specified-amounts-order-2013.md) of the Rates Rebate (Specified Amounts) Order 2013 (SR 2013/146).
 - Section 3(1A): replaced, on 1 July 2003, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 
 </details>
@@ -423,16 +423,18 @@ Except for the purposes of this Act or the [Public Finance Act 1989](../1989/44-
 - (a) for the purpose of obtaining any rates rebate under this Act, for himself or for any other person, makes any statement or declaration knowing it to be false in any particular, or wilfully misleads or attempts to mislead any person concerned in the administration of this Act or any other person whatsoever; or
 - (b) refuses or fails to comply with any requirement under [section 11](#DLM409729), or refuses or fails to answer any question put to him pursuant to that section, or knowingly gives any false or misleading answer to any such question.
 
-(2) Every person who commits an offence against this Act is liable on summary conviction before a District Court Judge to imprisonment for a term not exceeding 12 months or to a fine not exceeding $500, or to both.
+(2) Every person who commits an offence against this Act is liable on conviction before a District Court Judge to imprisonment for a term not exceeding 12 months or to a fine not exceeding $500, or to both.
 
-(3) Notwithstanding anything in [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, any information for an offence against this Act may be laid at any time within 12 months after the facts alleged in the information have been brought to the knowledge of any officer of the Department of Internal Affairs concerned in the administration of this Act.
+(3) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this Act ends on the date that is 12 months after the date on which the facts alleged in the charging document are brought to the knowledge of any officer of the Department of Internal Affairs concerned in the administration of this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 14(1): amended, on 1 April 1977, by section 4(1)(a) of the Rates Rebate Amendment Act 1976 (1976 No 32).
 - Section 14(1)(a): amended, on 1 April 1977, by section 4(1)(b) of the Rates Rebate Amendment Act 1976 (1976 No 32).
 - Section 14(2): replaced, on 1 April 1977, by section 4(2) of the Rates Rebate Amendment Act 1976 (1976 No 32).
+- Section 14(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 14(2): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 14(3): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -440,7 +442,7 @@ Except for the purposes of this Act or the [Public Finance Act 1989](../1989/44-
 
 ### 1 General
 
-This is a reprint of the Rates Rebate Act 1973. The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Rates Rebate Act 1973. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -481,7 +483,9 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-[Rates Rebate (Specified Amounts) Order 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/103-rates-rebate-specified-amounts-order-2012.md) (SR 2012/103)
+[Rates Rebate (Specified Amounts) Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/146-rates-rebate-specified-amounts-order-2013.md) (SR 2013/146)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Rates Rebate Amendment Act 2010](../2010/81-rates-rebate-amendment-act-2010.md#DLM3043800) (2010 No 81)
 
