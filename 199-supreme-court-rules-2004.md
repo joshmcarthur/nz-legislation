@@ -10,9 +10,9 @@ gazetted: "2004-06-30"
 
 # Supreme Court Rules 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/199-supreme-court-rules-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/199-supreme-court-rules-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/199-supreme-court-rules-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/199/en/2009-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/199-supreme-court-rules-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/199-supreme-court-rules-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/199-supreme-court-rules-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/199/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2009
+**Version as at:** 1 July 2013
 
 Dame Sian Elias, Administrator of the Government
 
@@ -62,9 +62,11 @@ In these rules, unless the context otherwise requires,—
 
 **court appealed from** means the court from which an appeal is brought to the Supreme Court
 
-**criminal appeal** means an appeal to the Court against a decision given in a criminal proceeding or in a proceeding under the [Bail Act 2000](../../../act/public/2000/38-bail-act-2000.md#DLM68379)
+**criminal appeal** means an appeal to the Court against a decision given in a criminal proceeding or in a proceeding under the [Bail Act 2000](../../../act/public/2000/38-bail-act-2000.md#DLM68379) and includes a Solicitor-General’s reference under [subpart 11](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360502) of Part 6 of the Criminal Procedure Act 2011
 
 **decision** means a judgment, decree, order, direction, or determination
+
+**electronic address** includes an email or a fax address
 
 **permanent Judge** has the same meaning as in the [Supreme Court Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md)
 
@@ -81,6 +83,13 @@ In these rules, unless the context otherwise requires,—
 - (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, or Waitangi Day; or
 - (b) the day observed as anniversary day in Wellington; or
 - (c) a day in the period commencing on 25 December in one year and ending with 15 January in the next year.
+
+<details><summary>Amendment history</summary>
+
+- Rule 3 **criminal appeal**: amended, on 1 July 2013, by [rule 4(1)](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186942) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
+- Rule 3 **electronic address**: inserted, on 1 July 2013, by [rule 4(2)](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186942) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
+
+</details>
 
 <a id="DLM270837"></a>
 
@@ -123,7 +132,15 @@ Unless these rules provide otherwise, these rules apply to every application or 
 
 (4) Subclause (1) is subject to subclause (3).
 
+(5) This rule is subject to [section 338](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360540) of the Criminal Procedure Act 2011.
+
 1908 No 89 Schedule 2 [r 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 1997/180 r 27; SR 2001/371 [r 44(2)](../2001/371-court-of-appeal-criminal-rules-2001.md#DLM96253)
+
+<details><summary>Amendment history</summary>
+
+- Rule 6(5): inserted, on 1 July 2013, by [rule 5](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186946) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
+
+</details>
 
 <a id="DLM270840"></a>
 
@@ -172,29 +189,43 @@ SR 2001/371 [r 40](../2001/371-court-of-appeal-criminal-rules-2001.md#DLM96249)
 - (a) by delivering it to the Registry by hand; or
 - (b) by sending it to the Registry—
   - (i) by mail to a postal address published by the Registrar; or
-  - (ii) by fax to a fax number published by the Registrar; or
-  - (iii) by email to an email address published by the Registrar.
+  - (ii) electronically to an electronic address published by the Registrar.
+  - (iii) *\[Revoked\]*
 
 (2) A document may be served on a party—
 
 - (a) by delivering it to the party by hand; or
 - (b) at the address for service notified by the party in the proceeding in the court appealed from, or at an address for service notified by the party for the purposes of the appeal; or
 - (c) by sending it by mail to a postal address supplied by the party for the purposes of the appeal; or
-- (d) by fax to a fax number supplied by the party for the purposes of the appeal; or
-- (e) by email to an email address supplied by the party for the purposes of the appeal.
+- (d) by sending it electronically to an electronic address supplied by the party for the purposes of the appeal.
+- (e) *\[Revoked\]*
 
 (3) In any case where a document is, in accordance with this rule, filed or served by sending it by mail to a postal address, the document is filed or served on the earlier of—
 
 - (a) the fifth working day after the day on which it is sent by mail; or
 - (b) the day on which it is received.
 
-(4) In any case where a document is, in accordance with this rule, filed or served by sending it to a fax number or to an email address, the document is filed or served at the time it is received by the relevant fax or email system.
+(4) In any case where a document is, in accordance with this rule, filed or served by sending it to an electronic address, the document is filed or served at the time it is received by the relevant electronic system.
 
-(5) However, if the document is received by the relevant fax or email system on a day that is not a working day or at a time that is not between 9 am and 5 pm, the document is filed or served at 9 am on the first working day after that receipt.
+(5) However, if the document is received by the relevant electronic system on a day that is not a working day or at a time that is not between 9 am and 5 pm, the document is filed or served at 9 am on the first working day after that receipt.
 
 (6) Despite subclause (1), an application for leave to appeal must be filed in accordance with [rule 13(1)(a)](#DLM270847) or [rule 14(1)](#DLM270848).
 
 SR 2001/371 [rr 41](../2001/371-court-of-appeal-criminal-rules-2001.md#DLM96250), [42](../2001/371-court-of-appeal-criminal-rules-2001.md#DLM96251)
+
+<details><summary>Amendment history</summary>
+
+- Rule 10(1)(b)(ii): amended, on 1 July 2013, by [rule 6(1)(a)](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186947) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
+- Rule 10(1)(b)(ii): amended, on 1 July 2013, by [rule 6(1)(b)](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186947) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
+- Rule 10(1)(b)(iii): revoked, on 1 July 2013, by [rule 6(2)](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186947) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
+- Rule 10(2)(d): amended, on 1 July 2013, by [rule 6(3)(a)](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186947) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
+- Rule 10(2)(d): amended, on 1 July 2013, by [rule 6(3)(b)](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186947) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
+- Rule 10(2)(e): revoked, on 1 July 2013, by [rule 6(4)](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186947) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
+- Rule 10(4): amended, on 1 July 2013, by [rule 6(5)(a)](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186947) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
+- Rule 10(4): amended, on 1 July 2013, by [rule 6(5)(b)](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186947) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
+- Rule 10(5): amended, on 1 July 2013, by [rule 6(6)](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186947) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
+
+</details>
 
 <a id="DLM270844"></a>
 
@@ -284,30 +315,51 @@ An application for leave to appeal must be in [form 1](#DLM270890) or [form 2](#
 
 <a id="DLM270851"></a>
 
-#### 17 Documents to be supplied where leave sought for appeal under section 383A(1) of Crimes Act 1961
+#### 17 Documents to be supplied where leave sought for appeal under section 237(1) or 253(1) of Criminal Procedure Act 2011
 
-Promptly after receiving a copy of an application for leave to appeal under [section 383A(1)](../../../act/public/1961/43-crimes-act-1961.md#DLM331965) of the Crimes Act 1961, the Registrar of the Court of Appeal must supply the Supreme Court with—
+Promptly after receiving a copy of an application for leave to appeal under [section 237(1)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360410) or [253(1)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360429) of the Criminal Procedure Act 2011 (or both), the Registrar of the Court of Appeal must supply the Supreme Court with—
 
 - (a) 3 copies of the final case on appeal prepared under [rule 13](../2001/371-court-of-appeal-criminal-rules-2001.md#DLM95794) of the Court of Appeal (Criminal) Rules 2001; and
 - (b) 3 copies of the decision to which the appeal relates; and
 - (c) 3 copies of any separate reasons for the decision.
 
+<details><summary>Amendment history</summary>
+
+- Rule 17 heading: amended, on 1 July 2013, by [rule 7(1)](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186948) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
+- Rule 17: amended, on 1 July 2013, by [rule 7(2)](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186948) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
+
+</details>
+
 <a id="DLM270852"></a>
 
-#### 18 Documents to be supplied where leave sought under section 383(1) of Crimes Act 1961 (direct appeal)
+#### 18 Documents to be supplied where leave sought under section 229(1) or 244(1) of Criminal Procedure Act 2011 (direct appeal)
 
-Promptly after receiving a copy of an application for leave to appeal under [section 383(1)](../../../act/public/1961/43-crimes-act-1961.md#DLM331956) of the Crimes Act 1961, the Registrar of the court appealed from must supply the Supreme Court with 3 copies of the documents required by [section 392(1A)](../../../act/public/1961/43-crimes-act-1961.md#DLM332104) of that Act (which include the trial transcript, the trial Judge's summing up to the jury (if that Registrar considers it relevant to the grounds of the appeal), and the other documents, exhibits, and things connected with the proceeding that are, by that Registrar, considered to be relevant to the grounds of the appeal).
+Promptly after receiving a copy of an application for leave to appeal under [section 229(1)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360397) or [244(1)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360419) of the Criminal Procedure Act 2011 (or both), the Registrar of the court appealed from must supply the Supreme Court with 3 copies of the documents required by [section 323(2)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360518) of that Act (which include the trial transcript, the trial Judge's summing up to the jury (if that Registrar considers it relevant to the grounds of the appeal), and the other documents, exhibits, and things connected with the proceeding that are, by that Registrar, considered to be relevant to the grounds of the appeal).
+
+<details><summary>Amendment history</summary>
+
+- Rule 18 heading: amended, on 1 July 2013, by [rule 8(1)](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186949) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
+- Rule 18: amended, on 1 July 2013, by [rule 8(2)(a)](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186949) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
+- Rule 18: amended, on 1 July 2013, by [rule 8(2)(b)](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186949) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
+
+</details>
 
 <a id="DLM270853"></a>
 
 #### 19 Documents to be supplied in case of other application for leave for criminal appeal
 
-Promptly after receiving a copy of an application for leave to bring a criminal appeal, under an enactment other than [section 383(1)](../../../act/public/1961/43-crimes-act-1961.md#DLM331956) or [section 383A(1)](../../../act/public/1961/43-crimes-act-1961.md#DLM331965) of the Crimes Act 1961, the Registrar of the court appealed from must supply the Supreme Court with the material that is relevant to the decision to which the appeal relates, including—
+Promptly after receiving a copy of an application for leave to bring a criminal appeal, under an enactment other than [section 229(1)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360397), [237(1)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360410), [244(1)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360419), or [253(1)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360429) of the Criminal Procedure Act 2011, the Registrar of the court appealed from must supply the Supreme Court with the material that is relevant to the decision to which the appeal relates, including—
 
 - (a) 3 copies of the decision; and
 - (b) 3 copies of any separate reasons for the decision; and
 - (c) if that decision was given on appeal, 3 copies of every decision previously given in the proceeding on matters of relevance to the appeal; and
 - (d) 3 copies of any separate reasons for every decision referred to in paragraph (c).
+
+<details><summary>Amendment history</summary>
+
+- Rule 19: amended, on 1 July 2013, by [rule 9](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186950) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
+
+</details>
 
 <a id="DLM270854"></a>
 
@@ -506,9 +558,9 @@ The Court may, on an application or on its own initiative, fix a timetable for a
 
 <a id="DLM270872"></a>
 
-#### 34 Obligations of parties in preparing draft case on appeal
+#### 34 Obligations of parties in preparing draft case on appeal in civil appeals
 
-(1) The appellant must prepare the draft case on appeal in consultation with the respondent.
+(1) The appellant in a civil appeal must prepare the draft case on appeal in consultation with the respondent.
 
 (2) The parties may not include in the case on appeal any document that is not relevant to the grounds to be argued in accordance with the leave given by the Court.
 
@@ -525,13 +577,15 @@ The Court may, on an application or on its own initiative, fix a timetable for a
 
 <details><summary>Amendment history</summary>
 
+- Rule 34 heading: amended, on 1 July 2013, by [rule 10(1)](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186951) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
+- Rule 34(1): amended, on 1 July 2013, by [rule 10(2)](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186951) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
 - Rule 34(5): substituted, on 1 May 2009, by [rule 8](../2009/63-supreme-court-amendment-rules-2009.md#DLM1922313) of the Supreme Court Amendment Rules 2009 (SR 2009/63).
 
 </details>
 
 <a id="DLM270873"></a>
 
-#### 35 Filing and form of case on appeal
+#### 35 Filing and form of case on appeal in civil appeals
 
 (1) The appellant must, within 10 working days after receipt of the Registrar's advice under [rule 34(6)](#DLM270872), file in the Registry 6 copies of the case on appeal, which must—
 
@@ -570,6 +624,38 @@ The Court may, on an application or on its own initiative, fix a timetable for a
 - (g) all relevant orders made in the proceeding.
 
 (7) So far as possible and subject to subclause (6), all documents must be arranged in chronological order.
+
+<details><summary>Amendment history</summary>
+
+- Rule 35 heading: amended, on 1 July 2013, by [rule 11](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186952) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
+
+</details>
+
+<a id="DLM5444770"></a>
+
+#### 35A Case on appeal in criminal appeals
+
+(1) The Registrar must prepare a draft index for the case on appeal in a criminal appeal.
+
+(2) The Registrar must provide a copy of the draft index to each party.
+
+(3) The parties must check the draft index and endeavour to agree whether any additional documents should be included.
+
+(4) Within 20 working days after the date on which the Registrar has provided the draft index to the parties, each party must advise the Registrar of—
+
+- (a) any proposed changes to the draft index; and
+- (b) any additional documents to be included in the draft index; and
+- (c) any objection to the inclusion of a document in the draft index.
+
+(5) After considering the parties' advice, the Registrar must prepare the case on appeal.
+
+(6) The case on appeal must not include any document that is irrelevant to the grounds to be argued in accordance with the leave given by the Court.
+
+<details><summary>Amendment history</summary>
+
+- Rule 35A: inserted, on 1 July 2013, by [rule 12](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186953) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
+
+</details>
 
 <a id="DLM270874"></a>
 
@@ -635,33 +721,39 @@ SR 2001/371 [r 27](../2001/371-court-of-appeal-criminal-rules-2001.md#DLM96214)
 
 (3) An application for the grant of an extension may be made before the expiry of the period to which the application relates or within 3 months after that expiry; but no extension may be granted on an application that is made later than 3 months after that expiry.
 
-(4) If the appellant in a criminal appeal fails to comply with a timetable that the Court has, under [rule 33](#DLM270871), fixed for the appeal, the Court may treat the appeal as having been abandoned.
+(4) *\[Revoked\]*
 
 (5) This rule overrides [rule 6](#DLM270839).
 
 SR 1997/180 r 10
 
+<details><summary>Amendment history</summary>
+
+- Rule 38(4): revoked, on 1 July 2013, by [rule 13](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186955) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
+
+</details>
+
 <a id="DLM270878"></a>
 
-#### 39 Abandonment of appeal by party
+#### 39 Abandonment of civil appeal by party
 
-(1) A party may, at any time, abandon an appeal brought by the party by filing in the Registry a notice advising that the party—
+(1) A party may, at any time, abandon a civil appeal brought by the party by filing in the Registry a notice advising that the party—
 
 - (a) does not intend further to prosecute the appeal; and
 - (b) abandons all further proceedings concerning that appeal.
 
-(2) The notice must be signed by—
+(2) The notice must be authenticated by—
 
 - (a) the party personally; or
-- (b) the party's solicitor or counsel.
+- (b) the party's lawyer.
 
-(3) If, in a criminal appeal, the notice is signed by the appellant personally, the appellant's signature must be witnessed and the witness must add the witness's address and description after the witness's signature.
+(3) The abandonment of the appeal does not affect the power of the Court to make any order as to costs in respect of the appeal.
 
-(4) A notice of abandonment for a criminal appeal may be in [form 3](#DLM270896) of the Schedule.
+<details><summary>Amendment history</summary>
 
-(5) The abandonment of a civil appeal does not affect the power of the Court to make any order as to costs in respect of the appeal.
+- Rule 39: replaced, on 1 July 2013, by [rule 14](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186956) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
 
-SR 2001/371 [r 35](../2001/371-court-of-appeal-criminal-rules-2001.md#DLM96241)
+</details>
 
 ### Matters of evidence and information
 
@@ -673,28 +765,29 @@ SR 2001/371 [r 35](../2001/371-court-of-appeal-criminal-rules-2001.md#DLM96241)
 
 - (a) oral examination in Court; or
 - (b) affidavit; or
-- (c) depositions taken before an examiner or examiners in accordance with [rules 369 to 376](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules.
+- (c) depositions taken before an examiner or examiners in accordance with [rules 9.17 to 9.26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules.
 
 (2) The parties and their counsel are entitled to be present at, and take part in, the examination of any witness.
 
 SR 1997/180 r 24
 
+<details><summary>Amendment history</summary>
+
+- Rule 40(1)(c): amended, on 1 July 2013, by [rule 15](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186958) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
+
+</details>
+
 <a id="DLM270881"></a>
 
 #### 41 Court may call for exhibits, etc, and request report from court or tribunal of first instance
 
-(1) The Court may require the court or tribunal of first instance or the court appealed from to provide the Court with any document, exhibit, or thing produced in or connected with the proceeding.
+*\[Revoked\]*
 
-(2) The Registrar must, if the Court so directs, request the Judge of the court of first instance or the presiding officer of the tribunal to provide the Court with any report in writing requested by the Court.
+<details><summary>Amendment history</summary>
 
-(3) The Registrar must disclose the report—
+- Rule 41: revoked, on 1 July 2013, by [rule 16](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186959) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
 
-- (a) to any party who requests a copy of it unless the Court directs otherwise; and
-- (b) to any other person on the direction of the Court.
-
-(4) To enable the Judge or presiding officer to prepare the report, the Registrar must provide the Judge or presiding officer with any document concerning the proceeding and in the Registrar's possession if the Judge or presiding officer requests the document or the Court directs the Registrar to provide the document.
-
-SR 2001/371 [r 17](../2001/371-court-of-appeal-criminal-rules-2001.md#DLM96201)
+</details>
 
 <a id="DLM270882"></a>
 
@@ -749,9 +842,13 @@ SR 1997/180 r 22
 
 #### 46 Successful appellant entitled to return of amount paid under sentence
 
-An appellant who has paid a fine or other monetary amount in accordance with a sentence and is successful on appeal is entitled, subject to the order of the Court, to the return of the amount paid or part of the amount paid, as the case may be.
+*\[Revoked\]*
 
-SR 2001/371 [r 38](../2001/371-court-of-appeal-criminal-rules-2001.md#DLM96247)
+<details><summary>Amendment history</summary>
+
+- Rule 46: revoked, on 1 July 2013, by [rule 17](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186960) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
+
+</details>
 
 <a id="DLM270889"></a>
 
@@ -823,11 +920,11 @@ I, \[*full name*\], the \[*state your role in the proceeding, eg, defendant, pro
 |  |  |  |
 | --- | --- | --- |
 | 6 | (a) | Is any lawyer now acting for you? |
-|  | (b) | If so, give his or her name and address and fax number: |
-|  | (c) | Have you applied, or do you intend to apply, to the Legal Services Agency for a grant of legal aid? |
+|  | (b) | If so, give his or her name and address and electronic address, if any (such as an email address, or a fax address, or both): |
+|  | (c) | Have you applied, or do you intend to apply, to the Legal Services Commissioner for a grant of legal aid? |
 
-- 7 If you are currently in a penal institution, which one?
-- 8 If you do not currently have a lawyer, what is your current postal address and fax number (if any)?
+- 7 If you are currently in a prison, which one?
+- 8 If you do not currently have a lawyer, what is your current postal address and electronic address, if any (such as an email address, or a fax address, or both)?
 
 Dated this \[*date*\] day of \[*month*\] \[*year*\].
 
@@ -846,32 +943,26 @@ Dated this \[*date*\] day of \[*month*\] \[*year*\].
 | (4) | The Supreme Court must not give leave to appeal to it against an order made by the Court of Appeal on an interlocutory application unless satisfied that it is necessary in the interests of justice for the Supreme Court to hear and determine the proposed appeal before the proceeding concerned is concluded. |
 | (5) | Subsection (2) does not limit the generality of subsection (1); and subsection (3) does not limit the generality of subsection (2)(a). |
 
+<details><summary>Amendment history</summary>
+
+- Schedule form 2 question 6(b): amended, on 1 July 2013, by [rule 18(1)](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186961) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
+- Schedule form 2 question 6(c): amended, on 1 July 2013, by [rule 18(2)](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186961) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
+- Schedule form 2 question 7: amended, on 1 July 2013, by [rule 18(3)](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186961) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
+- Schedule form 2 question 8: amended, on 1 July 2013, by [rule 18(4)](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186961) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
+
+</details>
+
 <a id="DLM1843702"></a>
 
 ### 3 Notice of abandonment of appeal
 
 [r 39](#DLM270878)
 
-###### *In the Supreme Court of New Zealand*
+<details><summary>Amendment history</summary>
 
-###### *R v ....*
+- Schedule form 3: revoked, on 1 July 2013, by [rule 18(5)](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186961) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
 
-###### To the Registrar of the Supreme Court
-
-I, \[*full name*\], having sent to the Supreme Court an application for leave to appeal against \[*set out the decision against which you are appealing*\], now give you notice that—
-
-- 1 I do not intend further to prosecute my appeal or application; and
-- 2 as from the date of this notice, I abandon all further proceedings concerning that appeal or application.
-
-Dated this \[*date*\] day of \[*month*\] \[*year*\].
-
-\_\_\_\_ <br>Signature
-
-\*Witness to signature of \[*full name*\]—<br>Signature of witness:<br>Address:<br>Description:
-
-|  |
-| --- |
-| \*Signature of the appellant or applicant must be witnessed only if the appellant or applicant signs the notice in person. |
+</details>
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
@@ -879,51 +970,13 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in *Gazette*: 30 June 2004.
 
-**Supreme Court Amendment Rules 2009**
-
-Anand Satyanand, Governor-General
-
-**Order in Council**
-
-At Wellington this 30th day of March 2009
-
-Present:<br>His Excellency the Governor-General in Council
-
-Pursuant to [section 51C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Right Honourable the Chief Justice and at least 2 other members of the Rules Committee (of whom at least 1 was a Judge of the High Court), makes the following rules.
-
-**Rules**
-
-<a id="DLM2016201"></a>
-
-#### 1 Title
-
-These rules are the [Supreme Court Amendment Rules 2009](../2009/63-supreme-court-amendment-rules-2009.md#DLM1922300).
-
-<a id="DLM2016202"></a>
-
-#### 2 Commencement
-
-These rules come into force on 1 May 2009.
-
-<a id="DLM2016203"></a>
-
-#### 10 Transitional provision
-
-The principal rules as in force immediately before the commencement of these rules continue to apply to any appeal for which leave has been given before that commencement as if these rules (other than this rule) had not been made.
-
-Michael Webster,<br>for Clerk of the Executive Council.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
-
-Date of notification in *Gazette*: 2 April 2009.
-
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Supreme Court Rules 2004. The reprint incorporates all the amendments to the rules as at 1 May 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Supreme Court Rules 2004. The reprint incorporates all the amendments to the rules as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -933,7 +986,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -961,5 +1014,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Supreme Court Amendment Rules 2013](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186935) (SR 2013/185)
 
 [Supreme Court Amendment Rules 2009](../2009/63-supreme-court-amendment-rules-2009.md#DLM1922300) (SR 2009/63)
