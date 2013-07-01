@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Sentencing Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2012-09-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 September 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 5 May 2002
 
@@ -68,7 +68,7 @@ The purposes of this Act are—
 
 **community-based sentence** has the meaning given to it in [section 44](#DLM136015)
 
-**community work centre** means a community work centre established under [section 126](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985
+**community work centre** means a community work centre established under [section 30](../2004/50-corrections-act-2004.md#DLM295433) of the Corrections Act 2004
 
 **counsel**, in relation to any person, means a person enrolled as a barrister and solicitor of the High Court of New Zealand who is representing that person in any proceedings
 
@@ -142,7 +142,7 @@ The purposes of this Act are—
 
 **probation area** means an area designated by the chief executive of the Department of Corrections for the administration of release conditions, community-based sentences, sentences of home detention, or orders
 
-**probation officer** means a person appointed to be, or designated as, a probation officer under [section 124](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985; and includes a person exercising only some of the functions or powers of a probation officer under that Act
+**probation officer** means a person appointed to be, or designated as, a probation officer under [section 24](../2004/50-corrections-act-2004.md#DLM295423) of the Corrections Act 2004; and includes a person exercising only some of the functions or powers of a probation officer under that Act
 
 **qualifying instrument forfeiture offence**—
 
@@ -167,7 +167,7 @@ The purposes of this Act are—
 
 **tainted property** has the same meaning as in [section 5(1)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451012) of the Criminal Proceeds (Recovery) Act 2009
 
-**Trial Judge**, in relation to a District Court, means a Judge who holds a warrant under [section 28B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 to conduct trials on indictment
+**trial Judge**, in relation to a District Court, means a Judge who holds a warrant under section 5B of the District Courts Act 1947 to conduct jury trials
 
 **victim**—
 
@@ -197,6 +197,7 @@ The purposes of this Act are—
 
 <details><summary>Amendment history</summary>
 
+- Section 4(1) **community work centre**: amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
 - Section 4(1) **Crown organisation**: inserted, on 18 October 2002, by [section 28(1)](37-crown-organisations-criminal-liability-act-2002.md#DLM157104) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
 - Section 4(1) **curfew address**: inserted, on 1 October 2007, by [section 4(3)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 4(1) **curfew period**: inserted, on 1 October 2007, by [section 4(3)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
@@ -220,6 +221,7 @@ The purposes of this Act are—
 - Section 4(1) **prison**: inserted, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 4(1) **prison officer**: inserted, on 18 September 2012, by [section 4](../2012/74-sentencing-aggravating-factors-amendment-act-2012.md#DLM3251040) of the Sentencing (Aggravating Factors) Amendment Act 2012 (2012 No 74).
 - Section 4(1) **probation area**: substituted, on 1 October 2007, by [section 4(2)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 4(1) **probation officer**: amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
 - Section 4(1) **qualifying instrument forfeiture offence**: inserted, on 1 December 2009, by [section 6](../2009/10-sentencing-amendment-act-2009.md#DLM1936309) of the Sentencing Amendment Act 2009 (2009 No 10).
 - Section 4(1) **sentence term**: inserted, on 1 October 2007, by [section 4(3)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 4(1) **sentencing guidelines**: inserted, on 1 October 2007, by [section 4(3)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
@@ -227,6 +229,7 @@ The purposes of this Act are—
 - Section 4(1) **staff member of a penal institution**: repealed, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 4(1) **staff member of a prison**: inserted, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 4(1) **tainted property**: inserted, on 1 December 2009, by [section 6](../2009/10-sentencing-amendment-act-2009.md#DLM1936309) of the Sentencing Amendment Act 2009 (2009 No 10).
+- Section 4(1) **trial Judge**: replaced, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
 - Section 4(1) **victim** paragraph (a): substituted, on 17 December 2002, by [section 53](39-victims-rights-act-2002.md#DLM158562) of the Victims' Rights Act 2002 (2002 No 39).
 - Section 4(2)(ab): inserted, on 1 October 2007, by [section 4(4)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 4(2)(b): amended, on 1 October 2007, by [section 4(5)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
@@ -325,7 +328,10 @@ In sentencing or otherwise dealing with an offender the court—
   - (i) participation in an organised criminal group (within the meaning of [section 98A](../1961/43-crimes-act-1961.md#DLM328596) of the Crimes Act 1961); or
   - (ii) involvement in any other form of organised criminal association:
 - (i) premeditation on the part of the offender and, if so, the level of premeditation involved:
-- (j) the number, seriousness, date, relevance, and nature of any previous convictions of the offender and of any convictions for which the offender is being sentenced or otherwise dealt with at the same time.
+- (j) the number, seriousness, date, relevance, and nature of any previous convictions of the offender and of any convictions for which the offender is being sentenced or otherwise dealt with at the same time:
+- (k) any failure by the offender personally (or failure by the offender's lawyer arising out of the offender's instructions to, or failure or refusal to co-operate with, his or her lawyer) to comply with a procedural requirement that, in the court's opinion, has done either or both of the following:
+  - (i) caused a delay in the disposition of the proceedings:
+  - (ii) had an adverse effect on a victim or witness.
 
 (2) In sentencing or otherwise dealing with an offender the court must take into account the following mitigating factors to the extent that they are applicable in the case:
 
@@ -335,6 +341,8 @@ In sentencing or otherwise dealing with an offender the court—
 - (d) that there was a limited involvement in the offence on the offender's part:
 - (e) that the offender has, or had at the time the offence was committed, diminished intellectual capacity or understanding:
 - (f) any remorse shown by the offender, or anything as described in [section 10](#DLM135548):
+- (fa) that the offender has taken steps during the proceedings (other than steps to comply with procedural requirements) to shorten the proceedings or reduce their cost:
+- (fb) any adverse effects on the offender of a delay in the disposition of the proceedings caused by a failure by the prosecutor to comply with a procedural requirement:
 - (g) any evidence of the offender's previous good character.
 
 (3) Despite subsection (2)(e), the court must not take into account by way of mitigation the fact that the offender was, at the time of committing the offence, affected by the voluntary consumption or use of alcohol or any drug or other substance (other than a drug or other substance used for bona fide medical purposes).
@@ -349,6 +357,12 @@ In sentencing or otherwise dealing with an offender the court—
 - (a) ambulance services, first aid, or medical or paramedical care:
 - (b) services provided by or on behalf of a fire brigade (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Fire Service Act 1975) to save life or property.
 
+(5) In this section, **procedural requirement** means a requirement imposed by or under—
+
+- (a) the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902); or
+- (b) any rules of court or regulations made under that Act; or
+- (c) the [Criminal Disclosure Act 2008](../2008/38-criminal-disclosure-act-2008.md#DLM1378802) or any regulations made under that Act.
+
 1985 No 120 [s 12A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
 <details><summary>Amendment history</summary>
@@ -357,7 +371,11 @@ In sentencing or otherwise dealing with an offender the court—
 - Section 9(1)(fb): inserted, on 18 September 2012, by [section 5(1)](../2012/74-sentencing-aggravating-factors-amendment-act-2012.md#DLM3251043) of the Sentencing (Aggravating Factors) Amendment Act 2012 (2012 No 74).
 - Section 9(1)(ha): inserted, on 31 October 2003, by [section 3](../2003/109-sentencing-amendment-act-2003.md#DLM220309) of the Sentencing Amendment Act 2003 (2003 No 109).
 - Section 9(1)(hb): inserted, on 1 December 2009, by [section 4](../2009/49-sentencing-amendment-act-no-3-2009.md#DLM2491605) of the Sentencing Amendment Act (No 3) 2009 (2009 No 49).
+- Section 9(1)(k): inserted, on 1 July 2013, by [section 4(1)](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058809) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
+- Section 9(2)(fa): inserted, on 1 July 2013, by [section 4(2)](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058809) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
+- Section 9(2)(fb): inserted, on 1 July 2013, by [section 4(2)](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058809) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
 - Section 9(4A): inserted, on 18 September 2012, by [section 5(2)](../2012/74-sentencing-aggravating-factors-amendment-act-2012.md#DLM3251043) of the Sentencing (Aggravating Factors) Amendment Act 2012 (2012 No 74).
+- Section 9(5): inserted, on 1 July 2013, by [section 4(3)](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058809) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
 
 </details>
 
@@ -603,13 +621,15 @@ If a court is lawfully entitled under this or any other enactment to impose a fi
 
 #### 15B Limitation on sentence of home detention for person under 17 years
 
-(1) No court may impose a sentence of home detention on an offender in respect of a particular offence, other than a purely indictable offence, if, at the time of the commission of the offence, the offender was under the age of 17 years.
+(1) No court may impose a sentence of home detention on an offender in respect of a particular offence, other than a category 4 offence, or a category 3 offence for which the maximum penalty available is or includes imprisonment for life or for at least 14 years, if, at the time of the commission of the offence, the offender was under the age of 17 years.
 
-(2) In subsection (1), **purely indictable offence** means any indictable offence within the meaning of [section 2(1)](../1957/87-summary-proceedings-act-1957.md#DLM310749) of the Summary Proceedings Act 1957, other than an offence for which, under [section 6](../1957/87-summary-proceedings-act-1957.md#DLM311147) of that Act, proceedings may be taken in a summary way in accordance with that Act.
+(2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 15B: inserted, on 1 October 2007, by [section 10](../2007/27-sentencing-amendment-act-2007.md#DLM410266) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 15B(1): amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
+- Section 15B(2): repealed, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
 
 </details>
 
@@ -644,11 +664,18 @@ Nothing in this Part limits the discretion of a court to impose a sentence of im
 
 #### 18 Limitation on imprisonment of person under 17 years
 
-(1) No court may impose a sentence of imprisonment on an offender in respect of a particular offence, other than a purely indictable offence, if, at the time of the commission of the offence, the offender was under the age of 17 years.
+(1) No court may impose a sentence of imprisonment on an offender in respect of a particular offence, other than a category 4 offence, or a category 3 offence for which the maximum penalty available is or includes imprisonment for life or for at least 14 years, if, at the time of the commission of the offence, the offender was under the age of 17 years.
 
-(2) In subsection (1), **purely indictable offence** means any indictable offence within the meaning of [section 2(1)](../1957/87-summary-proceedings-act-1957.md#DLM310749) of the Summary Proceedings Act 1957, other than an offence for which, under [section 6](../1957/87-summary-proceedings-act-1957.md#DLM311147) of that Act, proceedings may be taken in a summary way in accordance with that Act.
+(2) *\[Repealed\]*
 
 1985 No 120 [s 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 18(1): amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
+- Section 18(2): repealed, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
+
+</details>
 
 ### Permitted combinations of sentences
 
@@ -735,13 +762,13 @@ No sentence of any kind may be imposed cumulatively on an indeterminate sentence
 
 (1) In determining a sentence or other disposition of the case, a court—
 
-- (a) may accept as proved any fact that was disclosed by evidence at the hearing or trial and any facts agreed on by the prosecutor and the offender; and
+- (a) may accept as proved any fact that was disclosed by evidence at the trial and any facts agreed on by the prosecutor and the offender; and
 - (b) must accept as proved all facts, express or implied, that are essential to a plea of guilty or a finding of guilt.
 
 (2) If a fact that is relevant to the determination of a sentence or other disposition of the case is asserted by one party and disputed by the other,—
 
 - (a) the court must indicate to the parties the weight that it would be likely to attach to the disputed fact if it were found to exist, and its significance to the sentence or other disposition of the case:
-- (b) if a party wishes the court to rely on that fact, the parties may adduce evidence as to its existence unless the court is satisfied that sufficient evidence was adduced at the hearing or trial:
+- (b) if a party wishes the court to rely on that fact, the parties may adduce evidence as to its existence unless the court is satisfied that sufficient evidence was adduced at the trial:
 - (c) the prosecutor must prove beyond a reasonable doubt the existence of any disputed aggravating fact, and must negate beyond a reasonable doubt any disputed mitigating fact raised by the defence (other than a mitigating fact referred to in paragraph (d)) that is not wholly implausible or manifestly false:
 - (d) the offender must prove on the balance of probabilities the existence of any disputed mitigating fact that is not related to the nature of the offence or to the offender's part in the offence:
 - (e) either party may cross-examine any witness called by the other party.
@@ -760,6 +787,8 @@ No sentence of any kind may be imposed cumulatively on an indeterminate sentence
 
 <details><summary>Amendment history</summary>
 
+- Section 24(1)(a): amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
+- Section 24(2)(b): amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
 - Section 24(2)(c): amended, on 7 July 2004, by [section 3](../2004/68-sentencing-amendment-act-2004.md#DLM304579) of the Sentencing Amendment Act 2004 (2004 No 68).
 
 </details>
@@ -953,7 +982,7 @@ No sentence of any kind may be imposed cumulatively on an indeterminate sentence
 (3) If, on any appeal against sentence, a court finds that a sentence was imposed in contravention of subsection (1), the court must either—
 
 - (a) quash the sentence imposed and impose in substitution for it any other lawful sentence that the court thinks ought to have been imposed; or
-- (b) quash the conviction and direct a new hearing or trial, or make any other order that justice requires.
+- (b) quash the conviction and direct a new trial, or make any other order that justice requires.
 
 (4) For the purposes of this section, an offender refuses or fails to exercise his or her rights relating to legal representation if the offender—
 
@@ -961,6 +990,12 @@ No sentence of any kind may be imposed cumulatively on an indeterminate sentence
 - (b) refuses or fails to engage counsel by other means.
 
 1985 No 120 [s 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 30(3)(b): amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
+
+</details>
 
 <a id="DLM135592"></a>
 
@@ -1159,7 +1194,7 @@ No sentence of any kind may be imposed cumulatively on an indeterminate sentence
   - (ii) is unable to be found despite reasonable efforts made by the Registrar; and
 - (b) the court is satisfied that—
   - (i) the ground in subsection (2) or (3) has been established; and
-  - (ii) enforcement of the original sentence of reparation under [Part 3](../1957/87-summary-proceedings-act-1957.md#DLM311863) of the Summary Proceedings Act 1957 (or, if applicable, under [section 19](../1961/43-crimes-act-1961.md#DLM328088) of the Crimes Act 1961 or [section 28I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947) is unlikely to be effective.
+  - (ii) enforcement of the original sentence of reparation under [Part 3](../1957/87-summary-proceedings-act-1957.md#DLM311863) of the Summary Proceedings Act 1957 (or, if applicable, under [section 19](../1961/43-crimes-act-1961.md#DLM328088) of the Crimes Act 1961) is unlikely to be effective.
 
 (5) If the court is considering a substitute sentence,—
 
@@ -1175,6 +1210,7 @@ No sentence of any kind may be imposed cumulatively on an indeterminate sentence
 <details><summary>Amendment history</summary>
 
 - Section 38A: inserted, on 1 August 2012, by [section 7](../2011/47-sentencing-amendment-act-2011.md#DLM3558506) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 38A(4)(b)(ii): amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
 
 </details>
 
@@ -1192,10 +1228,7 @@ No sentence of any kind may be imposed cumulatively on an indeterminate sentence
 
 (3) Subsections (1), (2), and (2A) are subject to any express provision to the contrary in the relevant enactment.
 
-(4) No person may, except as provided by [section 28F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, be sentenced by a District Court in accordance with this section to pay a fine exceeding—
-
-- (a) $10,000, if the court is presided over by a Judge; or
-- (b) $400, if the court is presided over by a Justice or 1 or more Community Magistrates.
+(4) *\[Repealed\]*
 
 1985 No 120 [s 26(1), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
@@ -1204,6 +1237,7 @@ No sentence of any kind may be imposed cumulatively on an indeterminate sentence
 - Section 39 heading: amended, on 1 October 2007, by [section 16(1)](../2007/27-sentencing-amendment-act-2007.md#DLM410281) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 39(2A): inserted, on 1 October 2007, by [section 16(2)](../2007/27-sentencing-amendment-act-2007.md#DLM410281) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 39(3): amended, on 1 October 2007, by [section 16(3)](../2007/27-sentencing-amendment-act-2007.md#DLM410281) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 39(4): repealed, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
 
 </details>
 
@@ -1290,9 +1324,15 @@ A court may direct that an offender be detained in the custody of the court for 
 
 #### 43 Offence of providing false or misleading information
 
-Every person is liable on summary conviction to imprisonment for a period not exceeding 3 months or to a fine not exceeding $1,000 who provides false or misleading information in a declaration of financial capacity provided in accordance with [section 42](#DLM136012).
+Every person is liable on conviction to imprisonment for a period not exceeding 3 months or to a fine not exceeding $1,000 who provides false or misleading information in a declaration of financial capacity provided in accordance with [section 42](#DLM136012).
 
 Criminal Justice Act 1991 s 20(3) (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 43: amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
+
+</details>
 
 <a id="DLM136014"></a>
 
@@ -2253,7 +2293,7 @@ If a probation officer is satisfied that the offender has a good record of compl
 
 #### 69G Offence to breach conditions of community detention
 
-An offender commits an offence, and is liable on summary conviction to imprisonment for a term not exceeding 6 months or to a fine not exceeding $1,500, who—
+An offender commits an offence, and is liable on conviction to imprisonment for a term not exceeding 6 months or to a fine not exceeding $1,500, who—
 
 - (a) fails, without reasonable excuse, to comply with any condition of a sentence of community detention; or
 - (b) fails, without reasonable excuse, to report when required to do so under [section 78](#DLM136097) or [80](#DLM136099).
@@ -2261,6 +2301,7 @@ An offender commits an offence, and is liable on summary conviction to imprisonm
 <details><summary>Amendment history</summary>
 
 - Section 69G: inserted, on 1 October 2007, by [section 33](../2007/27-sentencing-amendment-act-2007.md#DLM410618) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 69G: amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
 
 </details>
 
@@ -2268,9 +2309,9 @@ An offender commits an offence, and is liable on summary conviction to imprisonm
 
 #### 69H Offence to refuse entry to community detention curfew address
 
-(1) Every person commits an offence, and is liable on summary conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $5,000, who refuses or fails, without reasonable excuse, to allow a probation officer, who has identified himself or herself, to enter into the curfew address if the offender is required to be at the address at the time that the probation officer seeks entry.
+(1) Every person commits an offence, and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $5,000, who refuses or fails, without reasonable excuse, to allow a probation officer, who has identified himself or herself, to enter into the curfew address if the offender is required to be at the address at the time that the probation officer seeks entry.
 
-(2) Every person commits an offence, and is liable on summary conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $5,000, who refuses or fails, without reasonable excuse, to allow an authorised person to enter into the curfew address for the purpose of servicing or inspecting any equipment used in the electronic monitoring of the offender's compliance with the condition that the offender remain at the curfew address during the curfew period (whether or not the offender is required to be at the curfew address at the time).
+(2) Every person commits an offence, and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $5,000, who refuses or fails, without reasonable excuse, to allow an authorised person to enter into the curfew address for the purpose of servicing or inspecting any equipment used in the electronic monitoring of the offender's compliance with the condition that the offender remain at the curfew address during the curfew period (whether or not the offender is required to be at the curfew address at the time).
 
 (3) For the purposes of subsection (2), an **authorised person** is a person who—
 
@@ -2281,6 +2322,8 @@ An offender commits an offence, and is liable on summary conviction to imprisonm
 <details><summary>Amendment history</summary>
 
 - Section 69H: inserted, on 1 October 2007, by [section 33](../2007/27-sentencing-amendment-act-2007.md#DLM410618) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 69H(1): amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
+- Section 69H(2): amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
 
 </details>
 
@@ -2390,18 +2433,24 @@ The fact that a person is serving a sentence of community detention does not, of
 
 #### 70 Offences related to breach of conditions of supervision
 
-An offender commits an offence, and is liable on summary conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000, who—
+An offender commits an offence, and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000, who—
 
 - (a) fails, without reasonable excuse, to comply with any condition of a sentence of supervision; or
 - (b) fails, without reasonable excuse, to report when required to do so under [section 78](#DLM136097) or [section 80](#DLM136099).
 
 1985 No 120 [s 52(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 70: amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
+
+</details>
+
 <a id="DLM136083"></a>
 
 #### 70A Offence to breach conditions of intensive supervision
 
-An offender commits an offence, and is liable on summary conviction to imprisonment for a term not exceeding 6 months or to a fine not exceeding $1,500, who—
+An offender commits an offence, and is liable on conviction to imprisonment for a term not exceeding 6 months or to a fine not exceeding $1,500, who—
 
 - (a) fails, without reasonable excuse, to comply with any condition of a sentence of intensive supervision; or
 - (b) fails, without reasonable excuse, to report when required to do so under [section 78](#DLM136097) or [80](#DLM136099).
@@ -2409,6 +2458,7 @@ An offender commits an offence, and is liable on summary conviction to imprisonm
 <details><summary>Amendment history</summary>
 
 - Section 70A: inserted, on 1 October 2007, by [section 34](../2007/27-sentencing-amendment-act-2007.md#DLM410633) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 70A: amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
 
 </details>
 
@@ -2416,7 +2466,7 @@ An offender commits an offence, and is liable on summary conviction to imprisonm
 
 #### 71 Offences relating to breach of sentence of community work
 
-(1) An offender who is sentenced to community work commits an offence, and is liable on summary conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000, who—
+(1) An offender who is sentenced to community work commits an offence, and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000, who—
 
 - (a) fails, without reasonable excuse, to report to a probation officer in accordance with [section 59](#DLM136049) or [section 78](#DLM136097) or [section 80](#DLM136099); or
 - (b) fails, without reasonable excuse, to notify a probation officer of any new residential address in accordance with [section 60](#DLM136050); or
@@ -2431,13 +2481,15 @@ An offender commits an offence, and is liable on summary conviction to imprisonm
 - (i) refuses to work, or fails to work in the manner reasonably required of the offender, or neglects or intentionally mismanages his or her work, while under the supervision of a probation officer under [section 65](#DLM136055); or
 - (j) behaves in an offensive, threatening, insolent, insulting, disorderly, or indecent manner while under the supervision of a probation officer under [section 65](#DLM136055).
 
-(2) A person commits an offence, and is liable on summary conviction to a fine not exceeding $500, who, without lawful justification or excuse, loiters about any community work centre or any place where persons sentenced to community work are placed, and refuses or neglects to depart after being warned by a constable or by a probation officer.
+(2) A person commits an offence, and is liable on conviction to a fine not exceeding $500, who, without lawful justification or excuse, loiters about any community work centre or any place where persons sentenced to community work are placed, and refuses or neglects to depart after being warned by a constable or by a probation officer.
 
 1985 No 120 [ss 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md), [45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 71(1): amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
 - Section 71(1)(d): amended, on 1 October 2007, by [section 35](../2007/27-sentencing-amendment-act-2007.md#DLM410635) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 71(2): amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
 - Section 71(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -2463,7 +2515,7 @@ An offender commits an offence, and is liable on summary conviction to imprisonm
 - (b) to a District Court presided over by a trial Judge, if the sentence was passed—
   - (ia) by the Supreme Court on appeal against a sentence imposed by a District Court presided over by a trial Judge, or imposed by the Court of Appeal on appeal from a District Court presided over by a trial Judge; or
   - (i) by the Court of Appeal on appeal from a District Court presided over by a trial Judge; or
-  - (ii) by a District Court Judge on conviction on indictment; or
+  - (ii) by a District Court Judge on conviction following a jury trial; or
 - (c) to a District Court presided over by any Judge, in any other case.
 
 (2) A copy of the application must, either before or as soon as practicable after the application is lodged in the office of the court, be served—
@@ -2484,7 +2536,7 @@ An offender commits an offence, and is liable on summary conviction to imprisonm
 
 (4) No warrant issued under subsection (3) may be executed otherwise than by a constable.
 
-(5) If an offender is arrested under a warrant issued under subsection (3), [sections 45 to 47](../1957/87-summary-proceedings-act-1957.md#DLM311655) of the Summary Proceedings Act 1957, so far as they are applicable and with any necessary modifications, apply as if the application were an information.
+(5) If an offender is arrested under a warrant issued under subsection (3), [sections 167 to 170](../2011/81-criminal-procedure-act-2011.md#DLM3360287), [206](../2011/81-criminal-procedure-act-2011.md#DLM3360356), and [385](../2011/81-criminal-procedure-act-2011.md#DLM3360601) of the Criminal Procedure Act 2011, so far as they are applicable and with any necessary modifications, apply as if the application were a charging document.
 
 1985 No 120 [s 65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
@@ -2494,6 +2546,7 @@ An offender commits an offence, and is liable on summary conviction to imprisonm
 - Section 72(1): amended, on 1 October 2007, by [section 36(1)](../2007/27-sentencing-amendment-act-2007.md#DLM410636) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 72(1)(a)(ia): inserted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 72(1)(b)(ia): inserted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 72(1)(b)(ii): amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
 - Section 72(2)(b): replaced, on 1 August 2012, by [section 10(3)](../2011/47-sentencing-amendment-act-2011.md#DLM3558511) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 72(2)(c): inserted, on 1 August 2012, by [section 10(3)](../2011/47-sentencing-amendment-act-2011.md#DLM3558511) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 72(2A): inserted, on 1 August 2012, by [section 10(4)](../2011/47-sentencing-amendment-act-2011.md#DLM3558511) of the Sentencing Amendment Act 2011 (2011 No 47).
@@ -2503,6 +2556,7 @@ An offender commits an offence, and is liable on summary conviction to imprisonm
 - Section 72(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 72(3): amended, on 1 October 2007, by [section 36(2)](../2007/27-sentencing-amendment-act-2007.md#DLM410636) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 72(4): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 72(5): amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
 
 </details>
 
@@ -2510,12 +2564,13 @@ An offender commits an offence, and is liable on summary conviction to imprisonm
 
 #### 73 Appeal in respect of substituted sentence
 
-For the purposes of any appeal or application for leave to appeal,—
+For the purposes of any appeal or application for leave to appeal, a sentence substituted for a community-based sentence imposed on the conviction of the offender on a charge is deemed to be a sentence imposed on the conviction of the offender on that charge.
 
-- (a) a sentence substituted for a community-based sentence imposed on the conviction of the offender on indictment is deemed to be a sentence imposed on the conviction of the offender on indictment; and
-- (b) a sentence substituted for a community-based sentence imposed on the offender on the determination of an information in a District Court is deemed to be a sentence imposed on the determination of an information against the offender in a District Court.
+<details><summary>Amendment history</summary>
 
-1985 No 120 [s 67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
+- Section 73: replaced, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
+
+</details>
 
 ### Miscellaneous provisions
 
@@ -2564,7 +2619,7 @@ For the purposes of any appeal or application for leave to appeal,—
 
 (2) Subsection (1) applies—
 
-- (a) subject to [sections 75A](#DLM136093) and [75B](#DLM136094) and to [section 137](../1957/87-summary-proceedings-act-1957.md#DLM312983) of the Summary Proceedings Act 1957; and
+- (a) subject to [sections 75A](#DLM136093) and [75B](#DLM136094) and to [sections 345](../2011/81-criminal-procedure-act-2011.md#DLM3360550) and[346](../2011/81-criminal-procedure-act-2011.md#DLM3360551) of the Criminal Procedure Act 2011; and
 - (b) regardless of whether or not the sentence is imposed in substitution for another sentence.
 
 (2A) If the commencement date of a sentence of community work is deferred under [section 57A](#DLM136047), the sentence commences on the date specified in the order of the court.
@@ -2583,6 +2638,7 @@ For the purposes of any appeal or application for leave to appeal,—
 
 <details><summary>Amendment history</summary>
 
+- Section 75(2)(a): amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
 - Section 75(2)(a): amended, on 1 October 2007, by [section 38(1)](../2007/27-sentencing-amendment-act-2007.md#DLM410638) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 75(2A): inserted, on 1 October 2007, by [section 38(2)](../2007/27-sentencing-amendment-act-2007.md#DLM410638) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 75(3): repealed, on 1 October 2007, by [section 38(3)](../2007/27-sentencing-amendment-act-2007.md#DLM410638) of the Sentencing Amendment Act 2007 (2007 No 27).
@@ -3056,11 +3112,12 @@ When an offender performs any service or does any work or attends any course or 
 
 (1) This section applies for the purposes of filing and determining any appeal against an order granting leave, or a refusal of the court to grant leave, under [section 80I](#DLM136409) or [80K(7)](#DLM136411).
 
-(2) For the purposes of [Part 4](../1957/87-summary-proceedings-act-1957.md#DLM312656) of the Summary Proceedings Act 1957 and [Part 13](../1961/43-crimes-act-1961.md#DLM331790) of the Crimes Act 1961, an order under [section 80I](#DLM136409) or [80K(7)](#DLM136411) is a sentence.
+(2) For the purposes of [Part 6](../2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Criminal Procedure Act 2011, an order under [section 80I](#DLM136409) or [80K(7)](#DLM136411) is a sentence.
 
 <details><summary>Amendment history</summary>
 
 - Section 80J: inserted, on 1 October 2007, by [section 44](../2007/27-sentencing-amendment-act-2007.md#DLM410646) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 80J(2): amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
 
 </details>
 
@@ -3116,14 +3173,12 @@ When an offender performs any service or does any work or attends any course or 
 - (a) cancellation of a sentence of home detention and substitution of another sentence under [section 80F](#DLM136406); or
 - (b) cancellation of a sentence of imprisonment and substitution of a sentence of home detention under [section 80K](#DLM136411).
 
-(2) For the purposes of any appeal or application for leave to appeal against the substituted sentence,—
-
-- (a) a sentence substituted for a sentence imposed on the conviction of the offender on indictment is deemed to be a sentence imposed on the conviction of the offender on indictment; and
-- (b) a sentence substituted for a sentence imposed on the offender on the determination of an information in a District Court is deemed to be a sentence imposed on the determination of an information against the offender in a District Court.
+(2) For the purposes of any appeal or application for leave to appeal against the substituted sentence, a sentence substituted for a sentence imposed on the conviction of the offender on a charge is deemed to be a sentence imposed on the conviction of the offender on that charge.
 
 <details><summary>Amendment history</summary>
 
 - Section 80M: inserted, on 1 October 2007, by [section 44](../2007/27-sentencing-amendment-act-2007.md#DLM410646) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 80M(2): replaced, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
 
 </details>
 
@@ -3254,7 +3309,7 @@ The standard post-detention conditions of a sentence of home detention are the f
 
 #### 80S Offence to breach detention conditions
 
-An offender commits an offence, and is liable on summary conviction to imprisonment for a term not exceeding 1 year or to a fine not exceeding $2,000, who—
+An offender commits an offence, and is liable on conviction to imprisonment for a term not exceeding 1 year or to a fine not exceeding $2,000, who—
 
 - (a) breaches, without reasonable excuse, any detention conditions of a sentence of home detention; or
 - (b) fails to report when required to do so under [section 80ZG](#DLM136433).
@@ -3262,6 +3317,7 @@ An offender commits an offence, and is liable on summary conviction to imprisonm
 <details><summary>Amendment history</summary>
 
 - Section 80S: inserted, on 1 October 2007, by [section 44](../2007/27-sentencing-amendment-act-2007.md#DLM410646) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 80S: amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
 
 </details>
 
@@ -3269,9 +3325,9 @@ An offender commits an offence, and is liable on summary conviction to imprisonm
 
 #### 80T Offence to refuse entry to home detention residence
 
-(1) Every person commits an offence, and is liable on summary conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $5,000, who refuses or fails, without reasonable excuse, to allow a probation officer, who has identified himself or herself, to enter into the home detention residence if the offender is required to be at the residence at the time that the probation officer seeks entry.
+(1) Every person commits an offence, and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $5,000, who refuses or fails, without reasonable excuse, to allow a probation officer, who has identified himself or herself, to enter into the home detention residence if the offender is required to be at the residence at the time that the probation officer seeks entry.
 
-(2) Every person commits an offence, and is liable on summary conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $5,000, who refuses or fails, without reasonable excuse, to allow an authorised person to enter into the home detention residence for the purpose of servicing or inspecting any equipment used in the electronic monitoring of the offender's compliance with the sentence of home detention (whether or not the offender is required to be at the home detention residence at the time).
+(2) Every person commits an offence, and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $5,000, who refuses or fails, without reasonable excuse, to allow an authorised person to enter into the home detention residence for the purpose of servicing or inspecting any equipment used in the electronic monitoring of the offender's compliance with the sentence of home detention (whether or not the offender is required to be at the home detention residence at the time).
 
 (3) For the purposes of subsection (2), an **authorised person** is a person who—
 
@@ -3282,6 +3338,8 @@ An offender commits an offence, and is liable on summary conviction to imprisonm
 <details><summary>Amendment history</summary>
 
 - Section 80T: inserted, on 1 October 2007, by [section 44](../2007/27-sentencing-amendment-act-2007.md#DLM410646) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 80T(1): amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
+- Section 80T(2): amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
 
 </details>
 
@@ -3289,13 +3347,14 @@ An offender commits an offence, and is liable on summary conviction to imprisonm
 
 #### 80U Offence to breach post-detention conditions
 
-(1) An offender commits an offence, and is liable on summary conviction to imprisonment for a term not exceeding 6 months or to a fine not exceeding $1,500, who breaches, without reasonable excuse, any post-detention conditions imposed under [section 80N](#DLM136414) or [80R](#DLM136418).
+(1) An offender commits an offence, and is liable on conviction to imprisonment for a term not exceeding 6 months or to a fine not exceeding $1,500, who breaches, without reasonable excuse, any post-detention conditions imposed under [section 80N](#DLM136414) or [80R](#DLM136418).
 
 (2) In the case of a condition of the kind referred to in [section 80P(2)(b)](#DLM136416) (which involves prescription medication), an offender does not breach his or her conditions for the purposes of this section if he or she withdraws consent to taking prescription medication.
 
 <details><summary>Amendment history</summary>
 
 - Section 80U: inserted, on 1 October 2007, by [section 44](../2007/27-sentencing-amendment-act-2007.md#DLM410646) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 80U(1): amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
 
 </details>
 
@@ -3667,6 +3726,21 @@ If under any enactment an offender is liable to imprisonment for life or for any
 
 1985 No 120 [s 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
+<a id="DLM5342916"></a>
+
+#### 81B Procedure if offender convicted in District Court and court believes offender could be sentenced to life imprisonment
+
+(1) This section applies if a person is convicted by a District Court of an offence with a maximum penalty of life imprisonment, and the court has reason to believe that a sentence of life imprisonment may be appropriate.
+
+(2) The court must transfer the offender to the High Court for sentence and make an entry in the permanent court record to the effect that the court has declined jurisdiction on the ground that it has reason to believe that the offender should be considered for a sentence of life imprisonment.
+
+<details><summary>Amendment history</summary>
+
+- Section 81B: inserted, on 1 July 2013, by [section 5](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058811) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
+- Section 81B(2): amended, on 1 July 2013, by [section 4](../2013/32-sentencing-amendment-act-2013.md#DLM5189124) of the Sentencing Amendment Act 2013 (2013 No 32).
+
+</details>
+
 <a id="DLM136444"></a>
 
 #### 82 Pre-sentence detention must not be taken into account in determining length of sentence
@@ -3750,12 +3824,13 @@ In determining the length of any sentence of imprisonment to be imposed, the cou
 - (a) two-thirds of the full term of the sentence; or
 - (b) 10 years.
 
-(5) For the purposes of [Part 4](../1957/87-summary-proceedings-act-1957.md#DLM312656) of the Summary Proceedings Act 1957 and [Part 13](../1961/43-crimes-act-1961.md#DLM331790) of the Crimes Act 1961, an order under this section is a sentence.
+(5) For the purposes of [Part 6](../2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Criminal Procedure Act 2011, an order under this section is a sentence.
 
 <details><summary>Amendment history</summary>
 
 - Section 86(2): substituted, on 7 July 2004, by [section 7](../2004/68-sentencing-amendment-act-2004.md#DLM304583) of the Sentencing Amendment Act 2004 (2004 No 68).
 - Section 86(3): repealed, on 7 July 2004, by [section 7](../2004/68-sentencing-amendment-act-2004.md#DLM304583) of the Sentencing Amendment Act 2004 (2004 No 68).
+- Section 86(5): amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
 
 </details>
 
@@ -3906,7 +3981,7 @@ Subsection (6) of this section expires and repeals on the commencement of s 46 o
 
 (1) Despite any other enactment,—
 
-- (a) a defendant who is committed for trial for a stage-3 offence must be committed to the High Court for that trial; and
+- (a) a proceeding against a defendant charged with a stage-3 offence must be transferred to the High Court when the proceeding is adjourned for trial or trial callover under [section 57](../2011/81-criminal-procedure-act-2011.md#DLM3865730) of the Criminal Procedure Act 2011 or, as the case may be, in accordance with [section 36](../2011/81-criminal-procedure-act-2011.md#DLM3865717) of that Act, and the proceeding from that point, including the trial, must be in the High Court; and
 - (b) no court other than the High Court, or the Court of Appeal or the Supreme Court on an appeal, may sentence an offender for a stage-3 offence.
 
 (2) Despite any other enactment, if, on any occasion, an offender is convicted of 1 or more stage-3 offences other than murder, the High Court must sentence the offender to the maximum term of imprisonment prescribed for each offence.
@@ -3929,6 +4004,7 @@ Subsection (6) of this section expires and repeals on the commencement of s 46 o
 <details><summary>Amendment history</summary>
 
 - Section 86D: inserted, on 1 June 2010, by [section 6(1)](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845322) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
+- Section 86D(1)(a): replaced, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
 
 </details>
 
@@ -4053,11 +4129,12 @@ Subsection (4)(b) of this section expires and repeals on the commencement of s 4
 
 #### 86H Appeal against orders relating to imprisonment
 
-For the purposes of [Part 13](../1961/43-crimes-act-1961.md#DLM331790) of the Crimes Act 1961, an order under [section 86D(3) or (4)](#DLM3023017), or [86E(2)(b) or (4)(a)](#DLM3023018), is a sentence.
+For the purposes of [Part 6](../2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Criminal Procedure Act 2011, an order under [section 86D(3) or (4)](#DLM3023017), or [86E(2)(b) or (4)(a)](#DLM3023018), is a sentence.
 
 <details><summary>Amendment history</summary>
 
 - Section 86H: inserted, on 1 June 2010, by [section 6(1)](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845322) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
+- Section 86H: amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
 
 </details>
 
@@ -4146,11 +4223,12 @@ A provision contained in [sections 86B to 86E](#DLM3023015) that is inconsistent
 
 (2A) In any case where a sentence of preventive detention is imposed for a stage-3 offence (within the meaning of [section 86A](#DLM3023002)), subsections (1) and (2) are subject to [section 86D(7)](#DLM3023017).
 
-(3) For the purposes of [Part 13](../1961/43-crimes-act-1961.md#DLM331790) of the Crimes Act 1961, an order under subsection (1) is a sentence.
+(3) For the purposes of [Part 6](../2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Criminal Procedure Act 2011, an order under subsection (1) is a sentence.
 
 <details><summary>Amendment history</summary>
 
 - Section 89(2A): inserted, on 1 June 2010, by [section 7](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM2836312) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
+- Section 89(3): amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
 
 </details>
 
@@ -4160,7 +4238,13 @@ A provision contained in [sections 86B to 86E](#DLM3023015) that is inconsistent
 
 (1) This section applies if a person is convicted by a District Court of a qualifying sexual or violent offence, and the court has reason to believe, from a report of a probation officer or otherwise, that a sentence of preventive detention may be appropriate.
 
-(2) [Section 44](../1957/87-summary-proceedings-act-1957.md#DLM311650) of the Summary Proceedings Act 1957 or (as the case may require) [section 28G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 applies, and the court must endorse on the information a statement to the effect that the court has declined jurisdiction on the ground that it has reason to believe that the offender should be considered for a sentence of preventive detention.
+(2) The court must transfer the offender to the High Court for sentence and make an entry in the permanent court record to the effect that the court has declined jurisdiction on the ground that it has reason to believe that the offender should be considered for a sentence of preventive detention.
+
+<details><summary>Amendment history</summary>
+
+- Section 90(2): replaced, on 1 July 2013, by [section 5](../2013/32-sentencing-amendment-act-2013.md#DLM5189125) of the Sentencing Amendment Act 2013 (2013 No 32).
+
+</details>
 
 ### Warrant of commitment for sentence of imprisonment
 
@@ -4314,9 +4398,15 @@ A provision contained in [sections 86B to 86E](#DLM3023015) that is inconsistent
 
 #### 96 Offence to breach conditions
 
-(1) Every offender commits an offence, and is liable on summary conviction to imprisonment for a term not exceeding 1 year or to a fine not exceeding $2,000, who breaches, without reasonable excuse, any conditions imposed under [section 93](#DLM136469) or [section 94](#DLM136479).
+(1) Every offender commits an offence, and is liable on conviction to imprisonment for a term not exceeding 1 year or to a fine not exceeding $2,000, who breaches, without reasonable excuse, any conditions imposed under [section 93](#DLM136469) or [section 94](#DLM136479).
 
 (2) In the case of a condition of a kind referred to in [section 93(4)](#DLM136469) (which involves prescription medication) an offender does not breach his or her conditions for the purposes of this section if he or she withdraws consent to taking prescription medication.
+
+<details><summary>Amendment history</summary>
+
+- Section 96(1): amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
+
+</details>
 
 ### Home detention
 
@@ -4517,7 +4607,13 @@ A provision contained in [sections 86B to 86E](#DLM3023015) that is inconsistent
 
 #### 105 Appeal against imposition of minimum period of imprisonment
 
-For the purposes of [Part 13](../1961/43-crimes-act-1961.md#DLM331790) of the Crimes Act 1961, an order under [section 103](#DLM136499) is a sentence.
+For the purposes of [Part 6](../2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Criminal Procedure Act 2011, an order under [section 103](#DLM136499) is a sentence.
+
+<details><summary>Amendment history</summary>
+
+- Section 105: amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
+
+</details>
 
 <a id="DLM3051104"></a>
 
@@ -4828,7 +4924,7 @@ The court must not convict and discharge an offender unless it is satisfied that
 - (b) if the offender fails to appear before the court in answer to the summons issued under paragraph (a), issue a warrant to arrest the offender and bring him or her before the court; or
 - (c) issue an arrest warrant without first issuing a summons.
 
-(4) If an application is made under subsection (2), [sections 45 to 47](../1957/87-summary-proceedings-act-1957.md#DLM311655) of the Summary Proceedings Act 1957 apply, with any necessary modifications, as if the application were an information.
+(4) If an application is made under subsection (2), [sections 167 to 170](../2011/81-criminal-procedure-act-2011.md#DLM3360287), [206](../2011/81-criminal-procedure-act-2011.md#DLM3360356), and [385](../2011/81-criminal-procedure-act-2011.md#DLM3360601) of the Criminal Procedure Act 2011 apply, with any necessary modifications, as if the application were a charging document.
 
 (5) If a person appears before a court under this section and the court is satisfied of any of the matters specified in subsection (1), the court—
 
@@ -4841,6 +4937,7 @@ The court must not convict and discharge an offender unless it is satisfied that
 
 - Section 111(2)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 111(2)(d): amended, on 1 October 2003, pursuant to [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
+- Section 111(4): replaced, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
 
 </details>
 
@@ -4920,9 +5017,15 @@ The court must not convict and discharge an offender unless it is satisfied that
 
 #### 116 Right of appeal against non-association order
 
-For the purposes of [Part 4](../1957/87-summary-proceedings-act-1957.md#DLM312656) of the Summary Proceedings Act 1957 and [Part 13](../1961/43-crimes-act-1961.md#DLM331790) of the Crimes Act 1961, a non-association order is a sentence.
+For the purposes of [Part 6](../2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Criminal Procedure Act 2011, a non-association order is a sentence.
 
 1985 No 120 [s 28D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 116: amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
+
+</details>
 
 <a id="DLM136823"></a>
 
@@ -4940,9 +5043,15 @@ For the purposes of [Part 4](../1957/87-summary-proceedings-act-1957.md#DLM31265
 
 (1) An offender who is subject to a non-association order commits an offence who, without reasonable excuse, associates with any person in contravention of the order.
 
-(2) A person who commits an offence against this section is liable on summary conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $1,000.
+(2) A person who commits an offence against this section is liable on conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $1,000.
 
 1985 No 120 [s 28F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 118(2): amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
+
+</details>
 
 <a id="DLM136825"></a>
 
@@ -5751,11 +5860,12 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 - (a) is subject to an order under any of [sections 128(3)](#DLM136850), [129(3)](#DLM136853), [129A(3)](#DLM2602502), and [136(4)](#DLM136865); but
 - (b) has not yet been surrendered to, or seized by, a Registrar, bailiff, or constable.
 
-(2) Every person commits an offence, and is liable on summary conviction to a fine not exceeding $2,000, who sells or disposes of the motor vehicle or any part of the motor vehicle.
+(2) Every person commits an offence, and is liable on conviction to a fine not exceeding $2,000, who sells or disposes of the motor vehicle or any part of the motor vehicle.
 
 <details><summary>Amendment history</summary>
 
 - Section 132A: inserted, on 1 December 2009, by [section 12](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470230) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
+- Section 132A(2): amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
 
 </details>
 
@@ -5765,9 +5875,15 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 
 (1) A person commits an offence who removes or attempts to remove any motor vehicle surrendered to or seized by any bailiff or constable under [section 132](#DLM136861) from the custody of that bailiff or constable, or from the custody of the Registrar of the court, without the approval of the Registrar.
 
-(2) A person who commits an offence under this section is liable on summary conviction to a fine not exceeding $200.
+(2) A person who commits an offence under this section is liable on conviction to a fine not exceeding $200.
 
 1985 No 120 [s 84(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 133(2): amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
+
+</details>
 
 <a id="DLM136863"></a>
 
@@ -5808,7 +5924,7 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 
 (2) The offender must not, within 12 months after the date of the order, acquire any interest in any motor vehicle.
 
-(3) A person commits an offence and is liable on summary conviction to a fine not exceeding $500 who acquires any interest in a motor vehicle in contravention of subsection (2).
+(3) A person commits an offence and is liable on conviction to a fine not exceeding $500 who acquires any interest in a motor vehicle in contravention of subsection (2).
 
 (4) If a court convicts a person of an offence against this section, then instead of, or in addition to, imposing a fine, the court may order that the motor vehicle concerned be confiscated and, where this section applies because of an order under [section 129A](#DLM2602502), may also order that the motor vehicle be destroyed.
 
@@ -5819,6 +5935,7 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 <details><summary>Amendment history</summary>
 
 - Section 136(1)(a): amended, on 1 December 2009, by [section 13(1)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470232) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
+- Section 136(3): amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
 - Section 136(4): substituted, on 1 December 2009, by [section 13(2)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470232) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
 - Section 136(5): substituted, on 1 December 2009, by [section 13(2)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470232) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
 - Section 136(5): amended, on 1 August 2012, by [section 25](../2011/47-sentencing-amendment-act-2011.md#DLM3558538) of the Sentencing Amendment Act 2011 (2011 No 47).
@@ -5989,7 +6106,7 @@ If, under [section 129A](#DLM2602502) or [136(4)](#DLM136865), the court orders 
 
 (3) Subsection (1) applies regardless of whether the offender owned or had an interest in the motor vehicle.
 
-(4) Part 3 (except [section 84](../1957/87-summary-proceedings-act-1957.md#DLM312202)) of the Summary Proceedings Act 1957 (or, if applicable, [section 19](../1961/43-crimes-act-1961.md#DLM328088) of the Crimes Act 1961 or [section 28I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947) applies with any necessary modifications to any amount the offender is liable to pay under subsection (1) as if it were a fine.
+(4) Part 3 (except [section 84](../1957/87-summary-proceedings-act-1957.md#DLM312202)) of the Summary Proceedings Act 1957 (or, if applicable, [section 19](../1961/43-crimes-act-1961.md#DLM328088) of the Crimes Act 1961) applies with any necessary modifications to any amount the offender is liable to pay under subsection (1) as if it were a fine.
 
 (5) A certificate issued by the Registrar that, following the sale or disposal of a motor vehicle, the offender is liable to pay a sum under subsection (1) is, in the absence of proof to the contrary, sufficient evidence of the facts certified.
 
@@ -5997,6 +6114,7 @@ If, under [section 129A](#DLM2602502) or [136(4)](#DLM136865), the court orders 
 
 - Section 138A: inserted, on 1 December 2009, by [section 18](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470241) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
 - Section 138A(4): replaced, on 13 February 2012, by [section 31(1)](../2011/47-sentencing-amendment-act-2011.md#DLM3558540) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 138A(4): amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
 - Section 138A(5): amended, on 13 February 2012, by [section 31(2)(a)](../2011/47-sentencing-amendment-act-2011.md#DLM3558540) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 138A(5): amended, on 13 February 2012, by [section 31(2)(b)](../2011/47-sentencing-amendment-act-2011.md#DLM3558540) of the Sentencing Amendment Act 2011 (2011 No 47).
 
@@ -6500,11 +6618,12 @@ For the purpose of determining the nature and extent of any person’s interest 
 
 #### 142O Offence of providing false or misleading information under section 142F
 
-Every person is liable on summary conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 who provides false or misleading information to a court in response to a direction under [section 142F](#DLM2601253).
+Every person is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 who provides false or misleading information to a court in response to a direction under [section 142F](#DLM2601253).
 
 <details><summary>Amendment history</summary>
 
 - Section 142O: inserted, on 1 December 2009, by [section 10](../2009/10-sentencing-amendment-act-2009.md#DLM1936325) of the Sentencing Amendment Act 2009 (2009 No 10).
+- Section 142O: amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
 
 </details>
 
@@ -6560,7 +6679,7 @@ Nothing in [sections 142A to 142P](#DLM2601243) affects [sections 127 to 142](#D
 - (b) to a District Court presided over by a trial Judge, if the sentence was passed—
   - (ia) by the Supreme Court on appeal against a sentence imposed by a District Court presided over by a trial Judge, or imposed by the Court of Appeal on appeal from a District Court presided over by a trial Judge; or
   - (i) by the Court of Appeal on appeal from a District Court presided over by a trial Judge; or
-  - (ii) by a District Court Judge upon conviction on indictment; or
+  - (ii) by a District Court Judge upon conviction following a jury trial; or
 - (c) to a District Court presided over by any Judge, in any other case.
 
 (4) The Judge to whom the application is made, after inquiry into the circumstances of the case, may impose in substitution for the original sentence any sentence that could have been imposed on the offender at the time of conviction.
@@ -6578,6 +6697,21 @@ Nothing in [sections 142A to 142P](#DLM2601243) affects [sections 127 to 142](#D
 - Section 143(2): substituted, on 7 July 2004, by [section 18](../2004/68-sentencing-amendment-act-2004.md#DLM304800) of the Sentencing Amendment Act 2004 (2004 No 68).
 - Section 143(3)(a)(ia): inserted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 143(3)(b)(ia): inserted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 143(3)(b)(ii): amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
+
+</details>
+
+<a id="DLM5342920"></a>
+
+#### 143A Sentencing following finding or verdict of guilt on more than 1 charge
+
+If 1 sentence is imposed following a finding of guilt or verdict of guilty on more than 1 charge, the sentence is lawful if any of those charges would have justified the sentence.
+
+1961 No 43 [s 340(7)](../1961/43-crimes-act-1961.md#DLM331428)
+
+<details><summary>Amendment history</summary>
+
+- Section 143A: inserted, on 1 July 2013, by [section 6](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058813) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
 
 </details>
 
@@ -6692,11 +6826,12 @@ Nothing in this Act limits or affects the Royal prerogative of mercy.
 
 (1) On or at any time after sentencing a person for an offence against any Act of unlawfully killing another person or child that has not become a person, a court may certify that for the purposes of the [Succession (Homicide) Act 2007](../2007/95-succession-homicide-act-2007.md#DLM970267) the person convicted is guilty of homicide of that other person or child that has not become a person.
 
-(2) A court may issue a certificate under this section on the application of the informant, any interested person, or on its own initiative.
+(2) A court may issue a certificate under this section on the application of the prosecutor, any interested person, or on its own initiative.
 
 <details><summary>Amendment history</summary>
 
 - Section 146A: inserted, on 17 November 2007, by [section 17](../2007/95-succession-homicide-act-2007.md#DLM970309) of the Succession (Homicide) Act 2007 (2007 No 95).
+- Section 146A(2): amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
 
 </details>
 
@@ -6752,34 +6887,25 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 #### 150 Community-based sentences imposed under Criminal Justice Act 1985
 
-(1) This section applies to an offender who, immediately before the commencement date, was subject to a community-based sentence imposed under the [Criminal Justice Act 1985](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md).
+<details><summary>Amendment history</summary>
 
-(2) Except as provided in [section 151](#DLM137200) and subsection (3),—
+- Section 150: repealed, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
 
-- (a) the offender must continue to serve that sentence as if this Act had not been passed; and
-- (b) the provisions of the [Criminal Justice Act 1985](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) and any other enactment applicable to community-based sentences (including the provisions prescribing offences for the breach of those sentences) apply as if they had not been amended or repealed by this Act, subject to the following modifications:
-  - (i) every reference to a warden must be read as a reference to a probation officer; and
-  - (ii) every reference to a periodic detention centre must be read as a reference to a community work centre; and
-  - (iii) every reference to a Manager Community Corrections must be read as a reference to a controlling officer of a probation area.
+</details>
 
-(3) If the offender is subsequently sentenced to imprisonment for another offence, [sections 78](#DLM136097) and [79](#DLM136098) apply.
+*\[Repealed\]*
 
 <a id="DLM137200"></a>
 
 #### 151 Offender subject to community-based sentence under Criminal Justice Act 1985 sentenced to further community-based sentence after commencement date
 
-(1) This section applies if—
+<details><summary>Amendment history</summary>
 
-- (a) an offender was, immediately before the commencement date, subject to a community-based sentence imposed under the [Criminal Justice Act 1985](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) (the **old sentence**); and
-- (b) on or after the commencement date the court wishes to impose a community-based sentence on the offender—
-  - (i) for another offence (the **subsequent offence**); or
-  - (ii) in substitution for the old sentence; or
-  - (iii) to replace a suspended sentence of imprisonment as provided for in [section 155](#DLM137206).
+- Section 151: repealed, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
 
-(2) The court must cancel the old sentence and impose a community-based sentence or sentences under [subpart 2](#DLM136014) that takes into account,—
+</details>
 
-- (a) if subsection (1)(b)(i) applies, the subsequent offence:
-- (b) if subsection (1)(b)(i) or (ii) or (iii) applies, the portion of the old sentence that remains unserved at the time of sentencing.
+*\[Repealed\]*
 
 <a id="DLM137203"></a>
 
@@ -7559,7 +7685,7 @@ The purpose of this Act is to—
 
 ### 1 General
 
-This is a reprint of the Sentencing Act 2002. The reprint incorporates all the amendments to the Act as at 18 September 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Sentencing Act 2002. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -7600,7 +7726,11 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+[Sentencing Amendment Act 2013](../2013/32-sentencing-amendment-act-2013.md#DLM5189117) (2013 No 32)
+
 [Sentencing (Aggravating Factors) Amendment Act 2012](../2012/74-sentencing-aggravating-factors-amendment-act-2012.md#DLM3251032) (2012 No 74)
+
+[Sentencing Amendment Act (No 2) 2011](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058805) (2011 No 93)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810)
 
