@@ -9,9 +9,9 @@ assent: "1994-12-15"
 
 # Copyright Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2011-10-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 October 2011
+**Version as at:** 1 July 2013
 
 **Assent:** 15 December 1994
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Economic Development.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 An Act to consolidate and amend the law relating to copyright
 
@@ -4633,13 +4633,13 @@ knowing that copyright in the work or, as the case requires, the sound recording
 
 #### 131A Time for laying information
 
-Despite [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, an information in respect of an offence against [section 131](#DLM346602) may be laid at any time within 3 years of the time when the matter of the information arose.
-
 <details><summary>Amendment history</summary>
 
-- Section 131A: inserted, on 20 August 2003, by [section 201](../2002/49-trade-marks-act-2002.md#DLM165256) of the Trade Marks Act 2002 (2002 No 49).
+- Section 131A: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM346610"></a>
 
@@ -7319,7 +7319,7 @@ a recording that is, and that the person knows is, an illicit recording.
 - (b) if the copy is made for purposes different from those for which the performer gave his or her consent, and the person knows that the performer has not consented to the copying of the recording for different purposes; or
 - (c) if the original recording was made in accordance with any of the exemptions contained in any of [sections 175 to 179](#DLM346831) or [sections 181 to 191](#DLM346838), and the copy is made for different purposes, and the person knows that the performer has not consented to the copying of the recording for those different purposes.
 
-(4) Every person who commits an offence against subsection (1) or subsection (2) or subsection (3) is liable on summary conviction,—
+(4) Every person who commits an offence against subsection (1) or subsection (2) or subsection (3) is liable on conviction,—
 
 - (a) in the case of an offence against subsection (1), to a fine not exceeding $5,000 for every illicit recording to which the offence relates, but not exceeding $50,000 in respect of the same transaction, or to imprisonment for a term not exceeding 3 months:
 - (b) in the case of an offence against subsection (2) or subsection (3), to a fine not exceeding $50,000 or to imprisonment for a term not exceeding 3 months.
@@ -7331,6 +7331,7 @@ Copyright, Designs and Patents Act 1988 s 198(1), (2), (3)(a), (5), (6) (UK)
 <details><summary>Amendment history</summary>
 
 - Section 198(2)(b): substituted, on 31 October 2008, by [section 89](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122721) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 198(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 198(5): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
 
 </details>
@@ -7353,9 +7354,15 @@ Copyright, Designs and Patents Act 1988 s 199(1), (3), (5) (UK)
 
 (1) Every person commits an offence against this section who represents falsely that he or she is authorised by any person to give consent for the purposes of this Part in relation to a performance, unless he or she believes on reasonable grounds that he or she is entitled to do so.
 
-(2) A person who commits an offence against this section is liable on summary conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $10,000.
+(2) A person who commits an offence against this section is liable on conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $10,000.
 
 Copyright, Designs and Patents Act 1988 s 201 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 200(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM346864"></a>
 
@@ -7581,7 +7588,7 @@ The Tribunal shall have such functions as are conferred on it by this Act or any
 
 (5) The Tribunal may make an order prohibiting the publication of any report or description of the proceedings or of any part of the proceedings.
 
-(6) Every person commits an offence and is liable on summary conviction to a fine not exceeding $3,000 who acts in contravention of any order made by the Tribunal under subsection (5).
+(6) Every person commits an offence and is liable on conviction to a fine not exceeding $3,000 who acts in contravention of any order made by the Tribunal under subsection (5).
 
 (7) Any sitting of the Tribunal may be adjourned from time to time and from place to place.
 
@@ -7590,6 +7597,7 @@ The Tribunal shall have such functions as are conferred on it by this Act or any
 <details><summary>Amendment history</summary>
 
 - Section 213(2): amended, on 1 September 2011, by [section 9](../2011/11-copyright-infringing-file-sharing-amendment-act-2011.md#DLM3663208) of the Copyright (Infringing File Sharing) Amendment Act 2011 (2011 No 11).
+- Section 213(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -7669,7 +7677,7 @@ The Tribunal shall have such functions as are conferred on it by this Act or any
 
 #### 218 Witnesses' allowances
 
-(1) Every witness attending before the Tribunal to give evidence pursuant to a summons shall be entitled to be paid witnesses' fees, allowances, and travelling expenses according to the scales for the time being prescribed by regulations made under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), and those regulations shall apply accordingly.
+(1) Every witness attending before the Tribunal to give evidence pursuant to a summons shall be entitled to be paid witnesses' fees, allowances, and travelling expenses according to the scales for the time being prescribed by regulations made under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902), and those regulations shall apply accordingly.
 
 (2) On each occasion on which the Tribunal issues a summons under [section 216](#DLM346887), the Tribunal, or the person exercising the power of the Tribunal under subsection (3) of that section, shall fix an amount that, on the service of the summons, or at some other reasonable time before the date on which the witness is required to attend, shall be paid or tendered to the witness.
 
@@ -7683,6 +7691,12 @@ The Tribunal shall have such functions as are conferred on it by this Act or any
 - (b) be paid from money appropriated by Parliament for the purpose.
 
 1993 No 82 [s 111](../1993/82-human-rights-act-1993.md#DLM305423)
+
+<details><summary>Amendment history</summary>
+
+- Section 218(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM346890"></a>
 
@@ -7704,17 +7718,23 @@ The Tribunal shall have such functions as are conferred on it by this Act or any
 - (b) refuses to be sworn or to give evidence, or, having been sworn, refuses to answer any question that the person is lawfully required by the Tribunal or any member of it to answer concerning the proceedings; or
 - (c) fails to produce any such paper, document, record, or thing.
 
-(2) Every person who commits an offence against subsection (1) is liable on summary conviction to a fine not exceeding $1,500.
+(2) Every person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding $1,500.
 
 (3) No person summoned to attend before the Tribunal shall be convicted of an offence against subsection (1) unless there was tendered or paid to that person travelling expenses in accordance with [section 218](#DLM346889).
 
 1993 No 82 [s 113](../1993/82-human-rights-act-1993.md#DLM305425)
 
+<details><summary>Amendment history</summary>
+
+- Section 220(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM346892"></a>
 
 #### 221 Contempt of Tribunal
 
-(1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who—
+(1) Every person commits an offence and is liable on conviction to a fine not exceeding $1,000 who—
 
 - (a) assaults, threatens, or intimidates, or intentionally insults, the Tribunal or any member of it or any special adviser to or officer of the Tribunal, during a sitting of the Tribunal, or in going to, or returning from, any sitting; or
 - (b) intentionally interrupts the proceedings of the Tribunal or otherwise misbehaves while the Tribunal is sitting; or
@@ -7724,6 +7744,7 @@ The Tribunal shall have such functions as are conferred on it by this Act or any
 
 <details><summary>Amendment history</summary>
 
+- Section 221(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 221(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -7874,11 +7895,12 @@ In [sections 226A to 226E](#DLM1705876), unless the context otherwise requires,�
 
 (3) A person (**A**) commits an offence who, in the course of business, publishes information enabling or assisting another person to circumvent a technological protection measure if A intends that the information will be used to infringe copyright in a TPM work.
 
-(4) A person who commits an offence under this section is liable on conviction on indictment to a fine not exceeding $150,000 or a term of imprisonment not exceeding 5 years or both.
+(4) A person who commits an offence under this section is liable on conviction to a fine not exceeding $150,000 or a term of imprisonment not exceeding 5 years or both.
 
 <details><summary>Amendment history</summary>
 
 - Section 226C: inserted, on 31 October 2008, by [section 90](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122722) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 226C(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -8029,11 +8051,12 @@ A copyright owner or licensee of a work has the same rights in relation to a con
 - (a) A knows that the copyright management information has been removed or modified without the authority of the copyright owner or exclusive licensee; and
 - (b) A knows that dealing in the work will induce, enable, facilitate, or conceal an infringement of the copyright in the work.
 
-(2) A person who commits an offence under subsection (1) is liable on conviction on indictment to a fine not exceeding $150,000 or a term of imprisonment not exceeding 5 years or both.
+(2) A person who commits an offence under subsection (1) is liable on conviction to a fine not exceeding $150,000 or a term of imprisonment not exceeding 5 years or both.
 
 <details><summary>Amendment history</summary>
 
 - Section 226J: inserted, on 31 October 2008, by [section 90](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122722) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 226J(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -8041,7 +8064,7 @@ A copyright owner or licensee of a work has the same rights in relation to a con
 
 #### 227 Offence of fraudulently receiving programmes
 
-(1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $5,000 who, with intent to avoid payment of any charge applicable to the reception of a programme included in a communication work provided from a place in New Zealand, receives such a programme.
+(1) Every person commits an offence and is liable on conviction to a fine not exceeding $5,000 who, with intent to avoid payment of any charge applicable to the reception of a programme included in a communication work provided from a place in New Zealand, receives such a programme.
 
 (2) Where any body corporate is convicted of an offence against this section, every director and every person concerned in the management of the body corporate shall be guilty of the offence if it is proved—
 
@@ -8054,6 +8077,7 @@ A copyright owner or licensee of a work has the same rights in relation to a con
 
 <details><summary>Amendment history</summary>
 
+- Section 227(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 227(1): amended, on 31 October 2008, by [section 91](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122777) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
 
 </details>
@@ -8272,7 +8296,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
   without the consent of the owner of the copyright in the work:
 
 - (p) regulating the making, importation, sale, hire, or use of decoding equipment:
-- (q) prescribing offences in respect of the contravention of or non-compliance with any provision of any regulations made under paragraph (p), and prescribing fines, not exceeding $5,000, that may, on summary conviction, be imposed in respect of any such offences:
+- (q) prescribing offences in respect of the contravention of or non-compliance with any provision of any regulations made under paragraph (p), and prescribing fines, not exceeding $5,000, that may, on conviction, be imposed in respect of any such offences:
 - (r) providing for such matters as are contemplated by or necessary for giving full effect to this Act and for its due administration.
 
 1962 No 33 ss 29(4), (5), 66
@@ -8290,6 +8314,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - Section 234(eh): inserted, on 1 September 2011, by [section 10](../2011/11-copyright-infringing-file-sharing-amendment-act-2011.md#DLM2764376) of the Copyright (Infringing File Sharing) Amendment Act 2011 (2011 No 11).
 - Section 234(i): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 234(m): substituted, on 16 September 2011, by [section 14](../2011/72-copyright-amendment-act-2011.md#DLM3987502) of the Copyright Amendment Act 2011 (2011 No 72).
+- Section 234(q): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -9204,7 +9229,7 @@ that are in force immediately before commencement shall continue to apply for th
 
 ### 1 General
 
-This is a reprint of the Copyright Act 1994. The reprint incorporates all the amendments to the Act as at 7 October 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Copyright Act 1994. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -9244,6 +9269,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Copyright Amendment Act 2011](../2011/72-copyright-amendment-act-2011.md#DLM3987402) (2011 No 72)
 
