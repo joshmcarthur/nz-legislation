@@ -9,11 +9,19 @@ assent: "2011-10-17"
 
 # Children, Young Persons, and Their Families Amendment Act (No 2) 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/83/en/2011-10-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/83/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2013
 
 **Assent:** 17 October 2011
 
 **Commencement:** see section 2
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by Oranga Tamariki—Ministry for Children.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -28,6 +36,12 @@ This Act is the Children, Young Persons, and Their Families Amendment Act (No 2)
 #### 2 Commencement
 
 This Act comes into force on the day that is 2 years after the date on which this Act receives the Royal assent unless it is brought into force on an earlier date appointed by the Governor-General by Order in Council.
+
+<details><summary>Amendment history</summary>
+
+- Section 2: this Act brought into force, on 1 July 2013, by the [Children, Young Persons, and Their Families Amendment Act (No 2) 2011 Commencement Order 2013](../../../secondary-legislation/pco-drafted/2013/158-children-young-persons-and-their-families-amendment-act-no-2-2011-commencement.md#DLM5193536) (SR 2013/158).
+
+</details>
 
 <a id="DLM4057502"></a>
 
@@ -45,7 +59,7 @@ This amendment brought into force on 1 July 2013 by SR 2013/158, as per section 
 
 #### 4 Amendments to principal Act
 
-The principal [Act](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) is amended in the manner set out in the [Schedule](#DLM4057509).
+The principal Act is amended in the manner set out in the [Schedule](#DLM4057509).
 
 <a id="DLM4057508"></a>
 
@@ -61,7 +75,7 @@ The amendments made by [section 4](#DLM4057507) apply in relation to a proceedin
 
 <a id="DLM4057510"></a>
 
-#### [Section 2](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094)
+#### Section 2
 
 Definition of **indictable offence** in subsection (1): repeal.
 
@@ -75,103 +89,103 @@ Subsection (3): omit “information is laid” and substitute “charging docume
 
 <a id="DLM4057514"></a>
 
-#### [Section 38(4)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150000)
+#### Section 38(4)
 
 Omit “summary”.
 
 <a id="DLM4057515"></a>
 
-#### [Section 61(3)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150044)
+#### Section 61(3)
 
 Omit “summary”.
 
 <a id="DLM4057516"></a>
 
-#### [Section 64(2)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150047)
+#### Section 64(2)
 
 Omit “summary”.
 
 <a id="DLM4057517"></a>
 
-#### [Section 77(2)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150066)
+#### Section 77(2)
 
 Omit “summary”.
 
 <a id="DLM4057518"></a>
 
-#### [Section 89](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150098)
+#### Section 89
 
 Omit “summary”.
 
 <a id="DLM4057519"></a>
 
-#### [Section 156(3)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151071)
+#### Section 156(3)
 
 Omit “summary”.
 
 <a id="DLM4057520"></a>
 
-#### [Section 157(4)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151074)
+#### Section 157(4)
 
 Omit “summary”.
 
 <a id="DLM4057521"></a>
 
-#### [Section 175(2)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151610)
+#### Section 175(2)
 
 Omit “Subsections (1) to (3) and (5) of section 20 of the Summary Proceedings Act 1957 shall apply” and substitute “Section 159 of the Criminal Procedure Act 2011 applies”.
 
 <a id="DLM4057522"></a>
 
-#### [Section 198(1)(a)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151653)
+#### Section 198(1)(a)
 
 Omit “an information laid under the Summary Proceedings Act 1957” and substitute “a charging document filed under the Criminal Procedure Act 2011”.
 
 <a id="DLM4057523"></a>
 
-#### [Section 199(5)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151654)
+#### Section 199(5)
 
 Omit “Sections 20, 38, and 39 of the Summary Proceedings Act 1957” and substitute “Sections 159 and 161 to 165 of the Criminal Procedure Act 2011”.
 
 <a id="DLM4057524"></a>
 
-#### [Section 206(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151670)
+#### Section 206(1)
 
 Omit “summary”.
 
 <a id="DLM4057525"></a>
 
-#### [Section 207D(1)(g)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152107)
+#### Section 207D(1)(g)
 
 Omit “information laid” and substitute “charging document filed”.
 
 <a id="DLM4057526"></a>
 
-#### [Section 207K(1)(f)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152124)
+#### Section 207K(1)(f)
 
 Omit “information laid” and substitute “charging document filed”.
 
 <a id="DLM4057527"></a>
 
-#### [Section 207Q(1)(d)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152138)
+#### Section 207Q(1)(d)
 
 Omit “information laid” and substitute “charging document filed”.
 
 <a id="DLM4057528"></a>
 
-#### [Section 214(2)(a)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152901)
+#### Section 214(2)(a)
 
 Omit “purely indictable offence” and substitute “category 4 offence or category 3 offence for which the maximum penalty available is or includes imprisonment for life or for at least 14 years”.
 
 <a id="DLM4057529"></a>
 
-#### [Section 240(2)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152960)
+#### Section 240(2)
 
 Omit “section 31” and substitute “section 30”.
 
 <a id="DLM4057530"></a>
 
-#### [Section 245](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152969)
+#### Section 245
 
 Subsection (1): omit “no information in respect of that offence shall be laid” and substitute “no charging document in respect of that offence may be filed”.
 
@@ -187,25 +201,25 @@ Subsection (2): omit “informant” in both places where it appears and substit
 
 <a id="DLM4057531"></a>
 
-#### [Section 247(b)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152971)
+#### Section 247(b)
 
 Omit “intended informant” and substitute “person intending to commence the proceedings”.
 
 <a id="DLM4057532"></a>
 
-#### [Section 250(2)(b)(ii)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152977)
+#### Section 250(2)(b)(ii)
 
 Omit “informant or intended informant in” and substitute “prosecutor of, or the person intending to commence”.
 
 <a id="DLM4057533"></a>
 
-#### [Section 251(1)(d) and (e)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152979)
+#### Section 251(1)(d) and (e)
 
 Omit “informant or intended informant in” and substitute in each case “prosecutor or the person intending to commence”.
 
 <a id="DLM4057534"></a>
 
-#### [Section 263(1)(b)(i)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153404)
+#### Section 263(1)(b)(i)
 
 Omit “informant or intended informant in” and substitute “prosecutor or the person intending to commence”.
 
@@ -213,13 +227,13 @@ Omit “informant or intended informant” and substitute “person”.
 
 <a id="DLM4057535"></a>
 
-#### [Section 265(1)(d) and (e)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153406)
+#### Section 265(1)(d) and (e)
 
 Omit “informant or intended informant in” and substitute in each case “prosecutor or the person intending to commence”.
 
 <a id="DLM4057536"></a>
 
-#### [Section 272](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153418)
+#### Section 272
 
 Subsection (1): omit “Summary Proceedings Act 1957” and substitute “Criminal Procedure Act 2011”.
 
@@ -241,7 +255,7 @@ Subsection (5): omit “the information for that offence” and substitute “th
 
 <a id="DLM4057537"></a>
 
-#### [Section 272A](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM3274461)
+#### Section 272A
 
 Subsection (1)(b): repeal and substitute:
 
@@ -259,7 +273,7 @@ Subsections (4) to (6): repeal.
 
 <a id="DLM4057538"></a>
 
-#### [Sections 273 to 276](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153419)
+#### Sections 273 to 276
 
 Repeal and substitute:
 
@@ -326,7 +340,7 @@ Repeal and substitute:
 
 <a id="DLM4057543"></a>
 
-#### [Section 277](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153424)
+#### Section 277
 
 Repeal and substitute:
 
@@ -371,7 +385,7 @@ Repeal and substitute:
 
 #### New section 277A
 
-Insert after [section 277](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153424):
+Insert after section 277:
 
 > #### 277A Place and level of trial court for jury trial
 >
@@ -394,7 +408,7 @@ Insert after [section 277](../1989/24-children-young-persons-and-their-families-
 
 <a id="DLM4057547"></a>
 
-#### [Section 278](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153425)
+#### Section 278
 
 Subsection (1): omit “an information is laid” and substitute “a charging document is filed”.
 
@@ -402,7 +416,7 @@ Subsection (3): omit “summary”.
 
 <a id="DLM4057548"></a>
 
-#### [Section 279](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153427)
+#### Section 279
 
 Omit “information laid” and substitute “charging document filed”.
 
@@ -410,7 +424,7 @@ Omit “that information” and substitute “the charge”.
 
 <a id="DLM4057549"></a>
 
-#### [Section 280(2)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153428)
+#### Section 280(2)
 
 Omit “information laid” and substitute “charging document filed”.
 
@@ -418,7 +432,7 @@ Omit “information” and substitute “charge”.
 
 <a id="DLM4057550"></a>
 
-#### [Section 280A](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM3275227)
+#### Section 280A
 
 Heading: omit “**informant**” and substitute “**person who commenced proceeding**”.
 
@@ -436,13 +450,13 @@ Subsection (5): omit “informant in” and substitute “person who commenced�
 
 <a id="DLM4057551"></a>
 
-#### [Section 281A(a)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153431)
+#### Section 281A(a)
 
 Omit “information” and substitute “charge”.
 
 <a id="DLM4057552"></a>
 
-#### [Section 282](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153435)
+#### Section 282
 
 Repeal and substitute:
 
@@ -461,7 +475,7 @@ Repeal and substitute:
 
 <a id="DLM4057554"></a>
 
-#### [Section 283](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436)
+#### Section 283
 
 Paragraph (d): omit “summary hearing” and substitute “trial”.
 
@@ -477,7 +491,7 @@ Paragraph (o): repeal and substitute:
 
 <a id="DLM4057555"></a>
 
-#### [Section 285(6)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153442)
+#### Section 285(6)
 
 Insert “or the High Court” after “District Court”.
 
@@ -485,19 +499,19 @@ Omit “purely indictable offence” and substitute “category 4 offence or cat
 
 <a id="DLM4057556"></a>
 
-#### [Section 291](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153453)
+#### Section 291
 
 Heading: insert “**or High Court**” after “**District Court**”.
 
 <a id="DLM4057557"></a>
 
-#### [Section 294](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153468)
+#### Section 294
 
 Omit “information” and substitute “charge”.
 
 <a id="DLM4057558"></a>
 
-#### [Section 321](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154029)
+#### Section 321
 
 Heading: repeal and substitute:
 
@@ -509,19 +523,19 @@ Subsection (3): repeal and substitute:
 
 <a id="DLM4057562"></a>
 
-#### [Section 322](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154033)
+#### Section 322
 
 Omit “information” and substitute “charge”.
 
 <a id="DLM4057563"></a>
 
-#### [Section 329(1)(c)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154045)
+#### Section 329(1)(c)
 
 Omit “informant” and substitute “prosecutor”.
 
 <a id="DLM4057564"></a>
 
-#### [Section 354](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154096)
+#### Section 354
 
 Subsection (1): omit “by way of case stated for the opinion of the High Court”.
 
@@ -531,7 +545,7 @@ Subsection (2): omit “by way of case stated for the opinion of the High Court�
 
 <a id="DLM4057565"></a>
 
-#### [Section 355](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154097)
+#### Section 355
 
 Repeal and substitute:
 
@@ -552,7 +566,7 @@ Repeal and substitute:
 
 <a id="DLM4057567"></a>
 
-#### [Section 360(3) and (4)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154305)
+#### Section 360(3) and (4)
 
 Repeal and substitute:
 
@@ -560,25 +574,25 @@ Repeal and substitute:
 
 <a id="DLM4057568"></a>
 
-#### [Section 376(5)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154347)
+#### Section 376(5)
 
 Omit “subsection (4B) or (5A) of section 142 of the Criminal Justice Act 1985” and substitute “section 173(2), 174(1), or 175(2) of the Criminal Procedure Act 2011”.
 
 <a id="DLM4057569"></a>
 
-#### [Section 385(3)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154514)
+#### Section 385(3)
 
 Omit “section 142A of the Criminal Justice Act 1985” and substitute “section 34A of the Corrections Act 2004”.
 
 <a id="DLM4057570"></a>
 
-#### [Section 438(5)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM155054)
+#### Section 438(5)
 
 Omit “summary”.
 
 <a id="DLM4057571"></a>
 
-#### [Section 439(2)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM155055)
+#### Section 439(2)
 
 Repeal and substitute:
 
@@ -590,31 +604,31 @@ Repeal and substitute:
 
 <a id="DLM4057572"></a>
 
-#### [Section 440](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM155056)
+#### Section 440
 
 Omit “information” and substitute “charging document”.
 
 <a id="DLM4057573"></a>
 
-#### [Section 445](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM155061)
+#### Section 445
 
 Omit “Summary Proceedings Act 1957” and substitute “Criminal Procedure Act 2011”.
 
 <a id="DLM4057574"></a>
 
-#### [Section 446(1) and (2)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM155073)
+#### Section 446(1) and (2)
 
 Omit “summary”.
 
 <a id="DLM4057575"></a>
 
-#### [Section 456A(1)(a), (1)(b), and (5)(b)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM3278601)
+#### Section 456A(1)(a), (1)(b), and (5)(b)
 
 Insert “or the Criminal Procedure Act 2011” after “Summary Proceedings Act 1957” in each place where it appears.
 
 <a id="DLM4057576"></a>
 
-#### [Schedule 1](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM155340)
+#### Schedule 1
 
 Repeal and substitute:
 
@@ -663,12 +677,49 @@ Repeal and substitute:
 >
 > The Criminal Disclosure Act 2008.
 
-**Legislative history**
+**Notes**
 
-2011-09-29 Divided from Criminal Procedure (Reform and Modernisation) Bill (Bill 243–2) by committee of the whole House as Bill 243–3C
+### 1 General
 
-2011-10-04 Third reading
+This is a reprint of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
-2011-10-17 Royal assent
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-This Act is administered by the Ministry of Social Development.
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Children, Young Persons, and Their Families Amendment Act (No 2) 2011 Commencement Order 2013](../../../secondary-legislation/pco-drafted/2013/158-children-young-persons-and-their-families-amendment-act-no-2-2011-commencement.md#DLM5193536) (SR 2013/158)
