@@ -9,9 +9,9 @@ assent: "1931-11-09"
 
 # Hawke's Bay Earthquake Relief Funds Act 1931
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1931/29-hawkes-bay-earthquake-relief-funds-act-1931.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1931/29-hawkes-bay-earthquake-relief-funds-act-1931.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1931/29-hawkes-bay-earthquake-relief-funds-act-1931.md) · [Official version](https://www.legislation.govt.nz/act/public/1931/29/en/1931-11-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1931/29-hawkes-bay-earthquake-relief-funds-act-1931.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1931/29-hawkes-bay-earthquake-relief-funds-act-1931.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1931/29-hawkes-bay-earthquake-relief-funds-act-1931.md) · [Official version](https://www.legislation.govt.nz/act/public/1931/29/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 November 1931
+**Version as at:** 1 July 2013
 
 **Assent:** 9 November 1931
 
@@ -95,9 +95,15 @@ The Committee shall at the request in writing of the trustees of any Earthquake 
 
 (1) The Minister may direct the trustees of any Earthquake Relief Fund to transfer such fund and the administration thereof to the Committee.
 
-(2) Any person who refuses or fails to comply with such direction within the time limited thereby or within such extended time as the Minister may allow shall be liable on summary conviction to a fine not exceeding 100 pounds.
+(2) Any person who refuses or fails to comply with such direction within the time limited thereby or within such extended time as the Minister may allow shall be liable on conviction to a fine not exceeding 100 pounds.
 
 (3) The transfer of any such fund as aforesaid shall not operate to exempt any trustee from liability under this Act or otherwise for any breach of trust, or other unlawful act, whether of commission or omission, for which he was legally responsible before such transfer.
+
+<details><summary>Amendment history</summary>
+
+- Section 7(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM209894"></a>
 
@@ -147,7 +153,13 @@ In addition to the particulars required to be supplied pursuant to the last prec
 
 #### 12 Penalties for failure to furnish particulars or for furnishing false particulars
 
-Any person, being required to furnish particulars pursuant to [section 10](#DLM209896) or [section 11](#DLM209897), who wilfully fails to furnish such particulars, or who wilfully furnishes any statement that is to his knowledge false in any material particular, shall be liable on summary conviction before a Magistrate to a fine of not less than 5 pounds and not exceeding 100 pounds, and to a further fine not exceeding 5 pounds for every day during which the failure to supply correct particulars continues.
+Any person, being required to furnish particulars pursuant to [section 10](#DLM209896) or [section 11](#DLM209897), who wilfully fails to furnish such particulars, or who wilfully furnishes any statement that is to his knowledge false in any material particular, shall be liable on conviction before a Magistrate to a fine of not less than 5 pounds and not exceeding 100 pounds, and to a further fine not exceeding 5 pounds for every day during which the failure to supply correct particulars continues.
+
+<details><summary>Amendment history</summary>
+
+- Section 12: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM210301"></a>
 
@@ -211,7 +223,7 @@ The Committee shall have and may exercise the following further powers and autho
 
 ### 1 General
 
-This is a reprint of the Hawke's Bay Earthquake Relief Funds Act 1931. The reprint incorporates all the amendments to the Act as at 10 November 1931, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Hawke's Bay Earthquake Relief Funds Act 1931. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -251,3 +263,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
