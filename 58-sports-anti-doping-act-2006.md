@@ -9,9 +9,9 @@ assent: "2006-11-07"
 
 # Sports Anti-Doping Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/58-sports-anti-doping-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/58-sports-anti-doping-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/58-sports-anti-doping-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/58/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/58-sports-anti-doping-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/58-sports-anti-doping-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/58-sports-anti-doping-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/58/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 July 2013
 
 **Assent:** 7 November 2006
 
@@ -548,7 +548,7 @@ The functions of the Tribunal are to—
 
 #### 43 Witnesses’ allowances
 
-(1) Every witness attending before the Tribunal to give evidence pursuant to a summons is entitled to be paid witnesses’ fees, allowances, and travelling expenses according to the scales for the time being prescribed by regulations made under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), and those regulations apply accordingly.
+(1) Every witness attending before the Tribunal to give evidence pursuant to a summons is entitled to be paid witnesses’ fees, allowances, and travelling expenses according to the scales for the time being prescribed by regulations made under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902), and those regulations apply accordingly.
 
 (2) On each occasion on which the Tribunal issues a summons under [section 41](#DLM390176), the Tribunal, or the person exercising the power of the Tribunal under subsection (3) of that section, must fix an amount that, on the service of the summons, or at some other reasonable time before the date on which the witness is required to attend, must be paid or tendered to the witness.
 
@@ -560,6 +560,12 @@ The functions of the Tribunal are to—
 
 - (a) form part of the costs of the proceedings; or
 - (b) be paid from money appropriated by Parliament for the purpose.
+
+<details><summary>Amendment history</summary>
+
+- Section 43(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM390179"></a>
 
@@ -579,21 +585,33 @@ The functions of the Tribunal are to—
 - (b) refuses to be sworn or to give evidence, or, having been sworn, refuses to answer any question that the person is lawfully required by the Tribunal or any member of it to answer concerning the proceedings; or
 - (c) fails to produce that paper, document, record, or thing.
 
-(2) Every person who commits an offence against subsection (1) is liable on summary conviction to a fine not exceeding $1,500.
+(2) Every person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding $1,500.
 
 (3) No person summoned to attend before the Tribunal may be convicted of an offence against subsection (1) unless travelling expenses were tendered or paid to that person in accordance with [section 43](#DLM390178).
+
+<details><summary>Amendment history</summary>
+
+- Section 45(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM390181"></a>
 
 #### 46 Contempt of Tribunal
 
-(1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who—
+(1) Every person commits an offence and is liable on conviction to a fine not exceeding $1,000 who—
 
 - (a) threatens, intimidates, or intentionally insults the Tribunal or any member of it or any special adviser to or officer of the Tribunal, during a sitting of the Tribunal, or in going to, or returning from, any sitting; or
 - (b) intentionally interrupts the proceedings of the Tribunal or otherwise misbehaves while the Tribunal is sitting; or
 - (c) intentionally and without lawful excuse disobeys an order or direction of a member of the Tribunal in the course of any proceedings before the Tribunal.
 
 (2) A member of the Tribunal may order the exclusion from a sitting of the Tribunal of any person whose behaviour, in that member’s opinion, constitutes an offence against subsection (1), whether or not that person is charged with the offence; and any member of the police may take the steps reasonably necessary to enforce that exclusion.
+
+<details><summary>Amendment history</summary>
+
+- Section 46(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM390182"></a>
 
@@ -778,7 +796,7 @@ The Acts specified in [Schedule 2](#DLM390406) are amended in the manner indicat
 
 ### 1 General
 
-This is a reprint of the Sports Anti-Doping Act 2006. The reprint incorporates all the amendments to the Sports Anti-Doping Act 2006 as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Sports Anti-Doping Act 2006. The reprint incorporates all the amendments to the Sports Anti-Doping Act 2006 as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -818,5 +836,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
