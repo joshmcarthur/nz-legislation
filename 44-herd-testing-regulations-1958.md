@@ -10,9 +10,9 @@ gazetted: "1958-04-02"
 
 # Herd Testing Regulations 1958
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1958/44-herd-testing-regulations-1958.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1958/44-herd-testing-regulations-1958.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1958/44-herd-testing-regulations-1958.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1958/44/en/2002-01-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1958/44-herd-testing-regulations-1958.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1958/44-herd-testing-regulations-1958.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1958/44-herd-testing-regulations-1958.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1958/44/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 January 2002
+**Version as at:** 1 July 2013
 
 Cobham, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry of Agriculture and Foresty.
+These regulations are administered by the Ministry for Primary Industries.
 
 Pursuant to the Dairy Board Act 1953, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -79,7 +79,13 @@ For the purpose of regulating and controlling the conduct of herd testing the Bo
 
 #### 5
 
-Every company, society, and association that, and every person who, acts in contravention of or fails to comply in any respect with any provision of these regulations commits an offence and shall be liable on summary conviction to a fine not exceeding £50.
+Every company, society, and association that, and every person who, acts in contravention of or fails to comply in any respect with any provision of these regulations commits an offence and shall be liable on conviction to a fine not exceeding £50.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM12156"></a>
 
@@ -97,7 +103,7 @@ Date of notification in *Gazette*: 2 April 1958.
 
 ### 1 General
 
-This is a reprint of the Herd Testing Regulations 1958. The reprint incorporates all the amendments to the regulations as at 3 January 2002, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Herd Testing Regulations 1958. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -137,5 +143,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Regulations 2001 (SR 2001/373): [regulation 30(2)](../2001/373-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-regulations-2001.md#DLM97157)
