@@ -9,9 +9,9 @@ assent: "1969-09-11"
 
 # Building Research Levy Act 1969
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/23-building-research-levy-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/23-building-research-levy-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/23-building-research-levy-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/23/en/2011-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/23-building-research-levy-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/23-building-research-levy-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/23-building-research-levy-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/23/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2011
+**Version as at:** 1 July 2013
 
 **Assent:** 11 September 1969
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Science and Innovation.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 An Act to authorise the levying of building contractors to provide money for research into improved techniques and materials for use in the building industry
 
@@ -186,20 +186,22 @@ This Act shall bind the Crown.
 - (a) to the disclosure of information in the form of a summary of similar information provided by or obtained from a number of builders, local authorities, or employers, if the summary is so framed as not to enable particulars relating to any particular business to be ascertained from it; or
 - (b) to any disclosure of information made for the purpose of any legal proceedings pursuant to this Act or any other Act, or for the purposes of any report of any such proceedings.
 
-(5) If any person wilfully fails to comply with any requirements made under subsection (1) or subsection (2), he commits an offence and is liable on summary conviction to a fine not exceeding $200, or on a second or subsequent conviction $400.
+(5) If any person wilfully fails to comply with any requirements made under subsection (1) or subsection (2), he commits an offence and is liable on conviction to a fine not exceeding $200, or on a second or subsequent conviction $400.
 
 (6) If any person—
 
 - (a) knowingly or recklessly provides, pursuant to any requirement made under subsection (1) or subsection (2), any information which is false in a material particular; or
 - (b) wilfully discloses any information in contravention of subsection (3)—
 
-he commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $200 or to both.
+he commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $200 or to both.
 
 (7) Where an offence under this section committed by a body corporate is proved to have been committed with the consent or connivance of, or to be attributable to any neglect on the part of, any director, manager, secretary, or other similar officer of the body corporate, or any person who was purporting to act in any such capacity, he, as well as the body corporate, shall be guilty of that offence and shall be liable to be proceeded against and punished accordingly.
 
 <details><summary>Amendment history</summary>
 
 - Section 7(2): amended, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
+- Section 7(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 7(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -287,13 +289,14 @@ provided that no person who is an officer, member, or servant of the association
 
 (5) All the provisions of section 166 of the Companies Act 1955 (which section relates to auditors' reports and auditors' rights of access to books of account and to attend and be heard at general meetings), so far as they are applicable and with the necessary modifications, shall apply to the association as if it were a company registered under the Companies Act 1955. For the purposes of this subsection the term **profit and loss account** in the said section 166 shall be construed as meaning income and expenditure account.
 
-(6) Any unqualified person who acts as auditor of the association commits an offence and is liable on summary conviction to a fine not exceeding $200.
+(6) Any unqualified person who acts as auditor of the association commits an offence and is liable on conviction to a fine not exceeding $200.
 
 <details><summary>Amendment history</summary>
 
 - Section 12(1): amended, on 7 July 2010, by [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
 - Section 12(1): amended, on 1 October 1996, by [section 23](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391427) of the Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39).
 - Section 12(4): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 12(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -337,18 +340,24 @@ The provisions of [sections 11 to 14](#DLM391292) shall apply to the association
 
 #### 16 Offences by officers of the association
 
-(1) Every officer of the association commits an offence, and is liable on summary conviction to a fine not exceeding $200, who—
+(1) Every officer of the association commits an offence, and is liable on conviction to a fine not exceeding $200, who—
 
 - (a) fails, without reasonable excuse, to take all reasonable steps to secure compliance by the association with any requirement imposed on it by this Act; or
 - (b) wilfully does any act in contravention of the provisions of this Act, or, in any case where the association contravenes any such provision, connives at the contravention.
 
 (2) For the purposes of this section, the term **officer** means any member of the board of the association and any paid secretary thereof.
 
+<details><summary>Amendment history</summary>
+
+- Section 16(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Building Research Levy Act 1969. The reprint incorporates all the amendments to the Act as at 1 February 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Building Research Levy Act 1969. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -388,6 +397,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Research, Science, and Technology Act 2010 (2010 No 131): [section 18](../2010/131-research-science-and-technology-act-2010.md#DLM3431046)
 
