@@ -9,9 +9,9 @@ assent: "1977-12-16"
 
 # Contraception, Sterilisation, and Abortion Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/112-contraception-sterilisation-and-abortion-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/112-contraception-sterilisation-and-abortion-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/112-contraception-sterilisation-and-abortion-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/112/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/112-contraception-sterilisation-and-abortion-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/112-contraception-sterilisation-and-abortion-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/112-contraception-sterilisation-and-abortion-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/112/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 July 2013
 
 **Assent:** 16 December 1977
 
@@ -59,7 +59,7 @@ In this Act, unless the context otherwise requires,—
 
 **holder**, in relation to a licence issued under this Act, means,—
 
-- (a) in the case of a hospital the person who is for the time being in charge of the hospital, whether or not that person was in charge of it when the licence was issued:
+- (a) in the case of a hospital, the person who is for the time being in charge of the hospital, whether or not that person was in charge of it when the licence was issued:
 - (b) in the case of any other institution, the person who is for the time being in charge of the institution, whether or not that person was in charge of it when the licence was issued
 
 **hospital** means a hospital care institution within the meaning of [section 58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001
@@ -170,9 +170,15 @@ In this Act, unless the context otherwise requires,—
 
 (1) No person shall manufacture for sale or sell any condom or other contraceptive device that does not comply with a standard for the time being approved for the purposes of this section by the Minister of Health by notice in the *Gazette*.
 
-(2) Every person who manufactures for sale or sells any condom or other contraceptive device in contravention of subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
+(2) Every person who manufactures for sale or sells any condom or other contraceptive device in contravention of subsection (1) commits an offence and is liable on conviction to a fine not exceeding $5,000.
 
 (3) For the purposes of this section the term **condom** includes a prophylactic sheath.
+
+<details><summary>Amendment history</summary>
+
+- Section 6(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Sterilisation
 
@@ -195,12 +201,13 @@ Notwithstanding anything in any enactment or rule of law to the contrary, no per
 
 (2) No such report shall give the name or address of the patient.
 
-(3) Every medical practitioner who fails to comply with subsection (1), or contravenes subsection (2), commits an offence and is liable on summary conviction to a fine not exceeding $100.
+(3) Every medical practitioner who fails to comply with subsection (1), or contravenes subsection (2), commits an offence and is liable on conviction to a fine not exceeding $100.
 
 <details><summary>Amendment history</summary>
 
 - Section 8(1): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 8(1)(b): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 8(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 8(3): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 
 </details>
@@ -735,11 +742,17 @@ When the certifying consultants have made a decision in any case (whether they h
 - (a) performs an abortion elsewhere than in a licensed institution; or
 - (b) performs an abortion otherwise than in pursuance of a certificate issued by 2 certifying consultants under [section 33](#DLM18516),—
 
-commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 6 months or a fine not exceeding $1,000.
+commits an offence and is liable on conviction to imprisonment for a term not exceeding 6 months or a fine not exceeding $1,000.
 
 (2) Nothing in subsection (1) shall apply to the performance of an abortion by a medical practitioner who believes that abortion is immediately necessary to save the life of the patient or to prevent serious permanent injury to her physical or mental health.
 
 (3) It shall be a defence to a charge brought under subsection (1)(b) if the defendant shows that he believed that a certificate had been issued in respect of the patient.
+
+<details><summary>Amendment history</summary>
+
+- Section 37(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM18528"></a>
 
@@ -796,7 +809,7 @@ The Governor-General may from time to time by Order in Council make regulations 
 
 #### 44 Female procuring her own miscarriage
 
-(1) Every female commits an offence and is liable on summary conviction to a fine not exceeding $200 who, with intent to procure miscarriage, whether she is pregnant or not,—
+(1) Every female commits an offence and is liable on conviction to a fine not exceeding $200 who, with intent to procure miscarriage, whether she is pregnant or not,—
 
 - (a) unlawfully administers to herself, or permits to be administered to her, any poison or any drug or any noxious thing; or
 - (b) unlawfully uses on herself, or permits to be used on her, any instrument; or
@@ -810,6 +823,12 @@ The Governor-General may from time to time by Order in Council make regulations 
 (3) For the purpose of determining whether any act referred to in subsection (1) is or is not done unlawfully the provisions of [section 187A](../1961/43-crimes-act-1961.md#DLM329364) of the Crimes Act 1961, so far as they are applicable and with the necessary modifications, shall apply.
 
 (4) The provisions of subsection (1) shall apply whether or not the poison, drug, thing, instrument, or means administered or used was in fact capable of procuring miscarriage.
+
+<details><summary>Amendment history</summary>
+
+- Section 44(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM18537"></a>
 
@@ -852,7 +871,7 @@ if he objects to doing so on grounds of conscience.
 
 ### 1 General
 
-This is a reprint of the Contraception, Sterilisation, and Abortion Act 1977. The reprint incorporates all the amendments to the Act as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Contraception, Sterilisation, and Abortion Act 1977. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -892,6 +911,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
 
