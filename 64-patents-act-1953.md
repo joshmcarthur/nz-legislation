@@ -9,9 +9,9 @@ assent: "1953-11-26"
 
 # Patents Act 1953
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/64-patents-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/64-patents-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/64/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/64-patents-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/64-patents-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/64/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2011
+**Version as at:** 1 July 2013
 
 **Assent:** 26 November 1953
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Business, Innovation and Employment.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 An Act to consolidate and amend certain enactments relating to patents
 
@@ -228,13 +228,20 @@ An Act to consolidate and amend certain enactments relating to patents
 
 (1) Every officer and employee of the Patent Office shall be incapable, during the period for which he holds his appointment and for 1 year thereafter, of applying in New Zealand for a patent or of acquiring directly or indirectly, except under a will or on an intestacy, any right or interest in any patent granted or to be granted in New Zealand.
 
-(2) Every officer and employee of the Patent Office commits an offence, and shall be liable on summary conviction to a fine not exceeding 50 pounds, if, during the period for which he holds his appointment and for 1 year thereafter, he applies in any country other than New Zealand for a patent or acquires directly or indirectly, except under a will or on an intestacy, any right or interest in any patent granted or to be granted in any country other than New Zealand.
+(2) Every officer and employee of the Patent Office commits an offence, and shall be liable on conviction to a fine not exceeding $100, if, during the period for which he holds his appointment and for 1 year thereafter, he applies in any country other than New Zealand for a patent or acquires directly or indirectly, except under a will or on an intestacy, any right or interest in any patent granted or to be granted in any country other than New Zealand.
 
-(3) Every officer and employee of the Patent Office commits an offence, and shall be liable on summary conviction to a fine not exceeding 20 pounds, if, outside the scope of his official duties, he drafts or prepares a specification or drawing or any part of a specification or drawing or makes a search of the records of the Patent Office for the use or information of any applicant or intending applicant for a patent under this Act.
+(3) Every officer and employee of the Patent Office commits an offence, and shall be liable on conviction to a fine not exceeding $40, if, outside the scope of his official duties, he drafts or prepares a specification or drawing or any part of a specification or drawing or makes a search of the records of the Patent Office for the use or information of any applicant or intending applicant for a patent under this Act.
 
 (4) Nothing in subsections (1) and (2) shall prevent any former officer or employee of the Patent Office who is practising as a solicitor or patent attorney from lawfully carrying out, within the period of 1 year specified in those subsections, any function that is merely incidental to that practice.
 
 1947 No 37 s 4
+
+<details><summary>Amendment history</summary>
+
+- Section 6(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 6(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Application, investigation, opposition, etc
 
@@ -681,9 +688,18 @@ Patents Act 1949 s 17 (UK)
 
 provided that this subsection shall not apply in relation to an invention for which an application for protection has first been filed in a country outside New Zealand by a person resident outside New Zealand.
 
-(6) If any person fails to comply with any direction given under this section or makes or causes to be made an application for the grant of a patent in contravention of this section, he shall be guilty of an offence and shall be liable on conviction on indictment, to imprisonment for a term not exceeding 2 years or to a fine not exceeding 500 pounds, or to both such imprisonment and such fine.
+(6) If any person fails to comply with any direction given under this section or makes or causes to be made an application for the grant of a patent in contravention of this section, he shall be guilty of an offence and shall be liable on conviction to imprisonment for a term not exceeding 2 years or to a fine not exceeding $1,000, or to both such imprisonment and such fine.
+
+(7) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, a charging document may be filed at any time in respect of an offence against subsection (1).
 
 1921–22 No 18 s 33; Patents Act 1949 s 18 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 25(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 25(7): inserted, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM280449"></a>
 
@@ -705,9 +721,18 @@ provided that, if a notice is subsequently served by the Minister of Defence und
 
 (7) The power of a government department and persons authorised by a government department under [section 55](#DLM280722) shall include power to make, use, exercise, or vend an invention for such purposes relating to the production or use of atomic energy or research into matters connected therewith as the Minister of Defence thinks necessary or expedient, and any reference in that section or in [sections 56](#DLM280724) and [57](#DLM280727) to the services of the Crown shall be construed as including a reference to those purposes.
 
-(8) Every person who commits an offence against this section shall be liable on conviction on indictment, to imprisonment for a term not exceeding 2 years or to a fine not exceeding 500 pounds, or to both such imprisonment and such fine.
+(8) Every person who commits an offence against this section shall be liable on conviction to imprisonment for a term not exceeding 2 years or to a fine not exceeding $1,000, or to both such imprisonment and such fine.
+
+(9) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, a charging document may be filed at any time in respect of an offence against subsection (8).
 
 1947 No 37 s 6; Patents Act 1949 s 106(3) (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 26(8): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 26(9): inserted, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Treaty application
 
@@ -2212,7 +2237,7 @@ Without prejudice to any provisions of this Act requiring the Commissioner to he
 - (a) prescribing the manner in which statutory declarations in respect of proceedings under this Act may be made and subscribed:
 - (b) prescribing the manner in which witnesses may be required to attend and to give evidence in any proceedings before the Commissioner:
 - (c) making provision for the payment of the expenses of witnesses:
-- (d) imposing fines not exceeding 20 pounds for failure or refusal of any person so to attend and give evidence.
+- (d) imposing fines not exceeding $40 for failure or refusal of any person so to attend and give evidence.
 
 1921–22 No 18 s 129; Patents Act 1949 s 83 (UK)
 
@@ -2357,7 +2382,7 @@ provided that this subsection shall not apply in the case of any company which w
 
 shall be deemed to carry on business as a patent attorney.
 
-(4) Any person who or company which fails to comply with or acts in contravention of the provisions of this section commits an offence, and shall be liable on summary conviction to a fine not exceeding 100 pounds.
+(4) Any person who or company which fails to comply with or acts in contravention of the provisions of this section commits an offence, and shall be liable on conviction to a fine not exceeding $200.
 
 (5) Nothing in this section shall be construed as prohibiting barristers or solicitors of the High Court of New Zealand from giving professional advice or taking such part in proceedings under this Act as has heretofore been taken by them.
 
@@ -2367,6 +2392,7 @@ shall be deemed to carry on business as a patent attorney.
 
 <details><summary>Amendment history</summary>
 
+- Section 103(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 103(5): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
@@ -2387,17 +2413,26 @@ shall be deemed to carry on business as a patent attorney.
 
 #### 105 Falsification of register, etc
 
-Every person who makes or causes to be made a false entry in any register kept under this Act, or a writing falsely purporting to be a copy of an entry in any such register, or produces or tenders or causes to be produced or tendered in evidence any such writing, knowing the entry or writing to be false, commits an offence, and shall be liable on conviction on indictment to imprisonment for any term not exceeding 2 years.
+(1) Every person who makes or causes to be made a false entry in any register kept under this Act, or a writing falsely purporting to be a copy of an entry in any such register, or produces or tenders or causes to be produced or tendered in evidence any such writing, knowing the entry or writing to be false, commits an offence, and shall be liable on conviction to imprisonment for any term not exceeding 2 years.
+
+(2) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, a charging document may be filed at any time in respect of an offence against subsection (1).
 
 1921–22 No 18 s 143; Patents Act 1949 s 90 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 105(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 105(2): inserted, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM281016"></a>
 
 #### 106 Unauthorised claim of patent rights
 
-(1) Every person who falsely represents that he or another person is the patentee of an invention or that he or another person has applied for a patent for an invention commits an offence and shall be liable on summary conviction to a fine not exceeding 100 pounds.
+(1) Every person who falsely represents that he or another person is the patentee of an invention or that he or another person has applied for a patent for an invention commits an offence and shall be liable on conviction to a fine not exceeding $200.
 
-(2) Every person who falsely represents that an article sold by him is patented in New Zealand or is the subject of an application for a patent in New Zealand commits an offence and shall be liable on summary conviction to a fine not exceeding 50 pounds.
+(2) Every person who falsely represents that an article sold by him is patented in New Zealand or is the subject of an application for a patent in New Zealand commits an offence and shall be liable on conviction to a fine not exceeding $100.
 
 (3) For the purposes of this section—
 
@@ -2406,9 +2441,17 @@ Every person who makes or causes to be made a false entry in any register kept u
 
 provided that it shall be sufficient defence to any prosecution under this subsection to show that the article was patented or was the subject of an application for a patent at the time when and in the country where the words were stamped, engraved, or impressed on or otherwise applied to it.
 
-(4) Every person who uses on his place of business or on any document issued by him or otherwise the words “Patent Office”, or any other words suggesting that his place of business is or is officially connected with the Patent Office, commits an offence and shall be liable on summary conviction to a fine not exceeding 50 pounds.
+(4) Every person who uses on his place of business or on any document issued by him or otherwise the words “Patent Office”, or any other words suggesting that his place of business is or is officially connected with the Patent Office, commits an offence and shall be liable on conviction to a fine not exceeding $100.
 
 1921–22 No 18 s 143; Patents Act 1949 s 91 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 106(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 106(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 106(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM281017"></a>
 
@@ -5839,7 +5882,7 @@ and any such proceedings, licences, applications, or references to the court sha
 
 ### 1 General
 
-This is a reprint of the Patents Act 1953. The reprint incorporates all the amendments to the Act as at 1 January 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Patents Act 1953. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5879,6 +5922,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033287)
 
