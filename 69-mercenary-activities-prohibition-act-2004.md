@@ -9,9 +9,9 @@ assent: "2004-07-06"
 
 # Mercenary Activities (Prohibition) Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/69-mercenary-activities-prohibition-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/69-mercenary-activities-prohibition-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/69-mercenary-activities-prohibition-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/69/en/2004-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/69-mercenary-activities-prohibition-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/69-mercenary-activities-prohibition-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/69-mercenary-activities-prohibition-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/69/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 October 2004
+**Version as at:** 1 July 2013
 
 **Assent:** 6 July 2004
 
@@ -125,7 +125,7 @@ This Act binds the Crown.
 
 #### 7 Recruiting person to be mercenary
 
-(1) Every person commits an offence, and is liable on conviction on indictment to imprisonment for a term not exceeding 14 years, who recruits, within New Zealand or elsewhere, a person for the purpose of taking part in hostilities in an armed conflict—
+(1) Every person commits an offence, and is liable on conviction to imprisonment for a term not exceeding 14 years, who recruits, within New Zealand or elsewhere, a person for the purpose of taking part in hostilities in an armed conflict—
 
 - (a) with the intention that the person being recruited make private gain from taking part in hostilities in the armed conflict; and
 - (b) knowing that the person being recruited has been or is being promised by, or on behalf of, a party to the armed conflict, material compensation substantially in excess of that promised or paid to combatants of similar rank and functions in the armed forces of that party.
@@ -136,7 +136,7 @@ This Act binds the Crown.
 - (b) is, or once recruited will be, a member of the armed forces of a party to the armed conflict; or
 - (c) will be sent by a State that is not a party to the armed conflict on official duty as a member of its armed forces.
 
-(3) Every person commits an offence, and is liable on conviction on indictment to imprisonment for a term not exceeding 14 years, who recruits, within New Zealand or elsewhere, a person for the purpose of taking part in a concerted act of violence—
+(3) Every person commits an offence, and is liable on conviction to imprisonment for a term not exceeding 14 years, who recruits, within New Zealand or elsewhere, a person for the purpose of taking part in a concerted act of violence—
 
 - (a) with the intention that the person being recruited make significant private gain from taking part in the concerted act of violence; and
 - (b) knowing that the person being recruited has been or is being promised material compensation to take part in the concerted act of violence.
@@ -147,20 +147,33 @@ This Act binds the Crown.
 - (b) will be sent by a State on the official duty of that State; or
 - (c) is, or once recruited will be, a member of the armed forces of the State on whose territory the concerted act of violence is undertaken.
 
+<details><summary>Amendment history</summary>
+
+- Section 7(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 7(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM304846"></a>
 
 #### 8 Using mercenary
 
-Every person commits an offence, and is liable on conviction on indictment to imprisonment for a term not exceeding 14 years, who,—
+Every person commits an offence, and is liable on conviction to imprisonment for a term not exceeding 14 years, who,—
 
 - (a) knowing that a person is a mercenary of the kind described in [section 5(1)(a)](#DLM304840), uses that person to take part in hostilities in an armed conflict; or
 - (b) knowing that a person is a mercenary of the kind described in [section 5(1)(b)](#DLM304840), uses that person to take part in a concerted act of violence.
+
+<details><summary>Amendment history</summary>
+
+- Section 8: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM304847"></a>
 
 #### 9 Financing mercenary
 
-(1) Every person commits an offence, and is liable on conviction on indictment to imprisonment for a term not exceeding 14 years, who, without lawful justification or reasonable excuse, provides funds intending that those funds be used, or knowing that they are to be used, in full or in part,—
+(1) Every person commits an offence, and is liable on conviction to imprisonment for a term not exceeding 14 years, who, without lawful justification or reasonable excuse, provides funds intending that those funds be used, or knowing that they are to be used, in full or in part,—
 
 - (a) to enable a person who is a mercenary of the kind described in [section 5(1)(a)](#DLM304840) to take part in hostilities in an armed conflict; or
 - (b) to enable a person who is a mercenary of the kind described in [section 5(1)(b)](#DLM304840) to take part in a concerted act of violence.
@@ -172,28 +185,47 @@ Every person commits an offence, and is liable on conviction on indictment to im
 
 (3) In a prosecution for financing a mercenary, it is not necessary for the prosecutor to prove that the funds provided were actually used, in full or in part, to enable a mercenary to take part in hostilities in an armed conflict or take part in a concerted act of violence.
 
+<details><summary>Amendment history</summary>
+
+- Section 9(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM304849"></a>
 
 #### 10 Training prospective mercenary
 
-(1) Every person commits an offence, and is liable on conviction on indictment to imprisonment for a term not exceeding 14 years, who trains a person to take part in hostilities in an armed conflict—
+(1) Every person commits an offence, and is liable on conviction to imprisonment for a term not exceeding 14 years, who trains a person to take part in hostilities in an armed conflict—
 
 - (a) with the intention that the person being trained be recruited as a mercenary of the kind described in [section 5(1)(a)](#DLM304840) once the person has completed the training; or
 - (b) knowing that the person being trained is likely to be recruited as a mercenary of the kind described in [section 5(1)(a)](#DLM304840) once the person has completed the training.
 
-(2) Every person commits an offence, and is liable on conviction on indictment to imprisonment for a term not exceeding 14 years, who trains a person to take part in a concerted act of violence—
+(2) Every person commits an offence, and is liable on conviction to imprisonment for a term not exceeding 14 years, who trains a person to take part in a concerted act of violence—
 
 - (a) with the intention that the person being trained be recruited as a mercenary of the kind described in [section 5(1)(b)](#DLM304840) once the person has completed the training; or
 - (b) knowing that the person being trained is likely to be recruited as a mercenary of the kind described in [section 5(1)(b)](#DLM304840) once the person has completed the training.
+
+<details><summary>Amendment history</summary>
+
+- Section 10(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 10(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM304850"></a>
 
 #### 11 Training mercenary
 
-Every person commits an offence, and is liable on conviction on indictment to imprisonment for a term not exceeding 14 years, who,—
+Every person commits an offence, and is liable on conviction to imprisonment for a term not exceeding 14 years, who,—
 
 - (a) knowing that a person is a mercenary of the kind described in [section 5(1)(a)](#DLM304840), trains that person to take part in hostilities in an armed conflict; or
 - (b) knowing that a person is a mercenary of the kind described in [section 5(1)(b)](#DLM304840), trains that person to take part in a concerted act of violence.
+
+<details><summary>Amendment history</summary>
+
+- Section 11: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Mercenary taking part in hostilities or concerted act of violence
 
@@ -201,9 +233,16 @@ Every person commits an offence, and is liable on conviction on indictment to im
 
 #### 12 Mercenary taking part in hostilities or concerted act of violence
 
-(1) Every person commits an offence, and is liable on conviction on indictment to imprisonment for a term not exceeding 14 years, who, being a mercenary of the kind described in [section 5(1)(a)](#DLM304840), intentionally takes part directly in hostilities in an armed conflict.
+(1) Every person commits an offence, and is liable on conviction to imprisonment for a term not exceeding 14 years, who, being a mercenary of the kind described in [section 5(1)(a)](#DLM304840), intentionally takes part directly in hostilities in an armed conflict.
 
-(2) Every person commits an offence, and is liable on conviction on indictment to imprisonment for a term not exceeding 14 years, who, being a mercenary of the kind described in [section 5(1)(b)](#DLM304840), intentionally takes part directly in a concerted act of violence.
+(2) Every person commits an offence, and is liable on conviction to imprisonment for a term not exceeding 14 years, who, being a mercenary of the kind described in [section 5(1)(b)](#DLM304840), intentionally takes part directly in a concerted act of violence.
+
+<details><summary>Amendment history</summary>
+
+- Section 12(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 12(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Extraterritorial jurisdiction
 
@@ -561,7 +600,7 @@ IN WITNESS WHEREOF the undersigned, being duly authorized thereto by their respe
 
 ### 1 General
 
-This is a reprint of the Mercenary Activities (Prohibition) Act 2004. The reprint incorporates all the amendments to the Act as at 22 October 2004, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Mercenary Activities (Prohibition) Act 2004. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -601,5 +640,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Mercenary Activities (Prohibition) Act Commencement Order 2004 (SR 2004/270): clause 2
