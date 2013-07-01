@@ -9,9 +9,9 @@ assent: "1948-12-03"
 
 # Finance Act (No 2) 1948
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1948/78-finance-act-no-2-1948.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1948/78-finance-act-no-2-1948.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1948/78-finance-act-no-2-1948.md) · [Official version](https://www.legislation.govt.nz/act/public/1948/78/en/2003-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1948/78-finance-act-no-2-1948.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1948/78-finance-act-no-2-1948.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1948/78-finance-act-no-2-1948.md) · [Official version](https://www.legislation.govt.nz/act/public/1948/78/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2003
+**Version as at:** 1 July 2013
 
 **Assent:** 3 December 1948
 
@@ -784,13 +784,14 @@ The provisions of the Legislature Act 1908, or of the Electoral Act 1927, or of 
 (2) The [Industrial and Provident Societies Act 1908](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144405) shall extend to and be in force in the Cook Islands with the following modifications:
 
 - (a) every reference in that Act to a District Court shall be read as a reference to the High Court of the Cook Islands:
-- (b) offences punishable on summary conviction under that Act shall, if committed in the Cook Islands, be punishable by the High Court of the Cook Islands in the ordinary course of its criminal jurisdiction.
+- (b) offences under that Act, other than offences against [sections 7](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144462), [10](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144490), and [15](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144633), shall, if committed in the Cook Islands, be punishable by the High Court of the Cook Islands in the ordinary course of its criminal jurisdiction.
 
 <details><summary>Amendment history</summary>
 
 - Section 57 heading: amended, on 19 October 1965, pursuant to [section 45(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
 - Section 57(1): repealed, on 19 October 1965, by [section 45(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
 - Section 57(2)(a): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 57(2)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -832,7 +833,7 @@ Be it therefore enacted as follows:
 
 ### 1 General
 
-This is a reprint of the Finance Act (No 2) 1948. The reprint incorporates all the amendments to the Act as at 1 July 2003, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Finance Act (No 2) 1948. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -872,6 +873,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
 
