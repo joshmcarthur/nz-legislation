@@ -10,9 +10,9 @@ gazetted: "2008-07-03"
 
 # Lawyers and Conveyancers Act (Disciplinary Tribunal) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/184-lawyers-and-conveyancers-act-disciplinary-tribunal-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/184-lawyers-and-conveyancers-act-disciplinary-tribunal-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/184-lawyers-and-conveyancers-act-disciplinary-tribunal-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/184/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/184-lawyers-and-conveyancers-act-disciplinary-tribunal-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/184-lawyers-and-conveyancers-act-disciplinary-tribunal-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/184-lawyers-and-conveyancers-act-disciplinary-tribunal-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/184/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 1 July 2013
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -520,7 +520,7 @@ SR 1984/224 [r 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 37 Fees
 
-A fee of $316.70 (inclusive of goods and services tax) is payable to the Disciplinary Tribunal for—
+A fee of $320 (inclusive of goods and services tax) is payable to the Disciplinary Tribunal for—
 
 - (a) an appeal to the Disciplinary Tribunal under [section 42](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM365755) of the Act:
 - (b) an application by a person for restoration of his or her name to the roll under [section 246(1)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM367301) of the Act:
@@ -530,6 +530,7 @@ A fee of $316.70 (inclusive of goods and services tax) is payable to the Discipl
 
 <details><summary>Amendment history</summary>
 
+- Regulation 37: amended, on 1 July 2013, by [regulation 4](../2013/217-lawyers-and-conveyancers-act-disciplinary-tribunal-fees-amendment-regulations.md#DLM5182908) of the Lawyers and Conveyancers Act (Disciplinary Tribunal) (Fees) Amendment Regulations 2013 (SR 2013/217).
 - Regulation 37: amended, on 1 July 2011, by [regulation 4](../2011/165-lawyers-and-conveyancers-act-disciplinary-tribunal-fees-amendment-regulations.md#DLM3736872) of the Lawyers and Conveyancers Act (Disciplinary Tribunal) (Fees) Amendment Regulations 2011 (SR 2011/165).
 
 </details>
@@ -935,7 +936,7 @@ Date of notification in *Gazette*: 3 July 2008.
 
 ### 1 General
 
-This is a reprint of the Lawyers and Conveyancers Act (Disciplinary Tribunal) Regulations 2008. The reprint incorporates all the amendments to the regulations as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Lawyers and Conveyancers Act (Disciplinary Tribunal) Regulations 2008. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -975,5 +976,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Lawyers and Conveyancers Act (Disciplinary Tribunal) (Fees) Amendment Regulations 2013](../2013/217-lawyers-and-conveyancers-act-disciplinary-tribunal-fees-amendment-regulations.md#DLM5182900) (SR 2013/217)
 
 [Lawyers and Conveyancers Act (Disciplinary Tribunal) (Fees) Amendment Regulations 2011](../2011/165-lawyers-and-conveyancers-act-disciplinary-tribunal-fees-amendment-regulations.md#DLM3736865) (SR 2011/165)
