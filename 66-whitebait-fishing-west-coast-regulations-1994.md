@@ -10,9 +10,9 @@ gazetted: "1994-04-28"
 
 # Whitebait Fishing (West Coast) Regulations 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/66-whitebait-fishing-west-coast-regulations-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/66-whitebait-fishing-west-coast-regulations-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/66-whitebait-fishing-west-coast-regulations-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/66/en/2000-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/66-whitebait-fishing-west-coast-regulations-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/66-whitebait-fishing-west-coast-regulations-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/66-whitebait-fishing-west-coast-regulations-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/66/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2000
+**Version as at:** 1 July 2013
 
 Thomas Eichelbaum, Administrator of the Government
 
@@ -284,7 +284,7 @@ Nothing in these regulations shall be construed so as to permit any person fishi
 
 #### 19 Offences
 
-Every person commits an offence and is liable on summary conviction to a fine not exceeding $5,000 who—
+Every person commits an offence and is liable on conviction to a fine not exceeding $5,000 who—
 
 - (a) contravenes, or fails to comply with, any of [regulations 4 to 17](#DLM189614); or
 - (b) removes any back-peg placed pursuant to these regulations; or
@@ -292,6 +292,7 @@ Every person commits an offence and is liable on summary conviction to a fine no
 
 <details><summary>Amendment history</summary>
 
+- Regulation 19: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Regulation 19 (c): substituted, on 24 August 2000, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/132-whitebait-fishing-west-coast-amendment-regulations-2000.md) of the Whitebait Fishing (West Coast) Amendment Regulations 2000 (SR 2000/132).
 
 </details>
@@ -422,7 +423,7 @@ Date of notification in *Gazette*: 28 April 1994.
 
 ### 1 General
 
-This is a reprint of the Whitebait Fishing (West Coast) Regulations 1994. The reprint incorporates all the amendments to the regulations as at 24 August 2000, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Whitebait Fishing (West Coast) Regulations 1994. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -462,6 +463,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Whitebait Fishing (West Coast) Amendment Regulations 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/132-whitebait-fishing-west-coast-amendment-regulations-2000.md) (SR 2000/132)
 
