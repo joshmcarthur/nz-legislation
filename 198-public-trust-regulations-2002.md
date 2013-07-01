@@ -10,9 +10,9 @@ gazetted: "2002-06-27"
 
 # Public Trust Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/198-public-trust-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/198-public-trust-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/198-public-trust-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/198/en/2002-06-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/198-public-trust-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/198-public-trust-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/198-public-trust-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/198/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 June 2002
+**Version as at:** 1 July 2013
 
 Silvia Cartwright, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Public Trust.
+These regulations are administered by Public Trust.
 
 Pursuant to [section 147](../../../act/public/2001/100-public-trust-act-2001.md#DLM124081) of the Public Trust Act 2001, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -231,11 +231,13 @@ The declaration of fidelity and secrecy to be made under [section 34(b)](../../.
 
 #### 17 Court fees on election to administer
 
-(1) The fee payable to the Registrar of the High Court for the filing of an election to administer under [Part 6](../../../act/public/2001/100-public-trust-act-2001.md#DLM124015) of the Act is $10.
+<details><summary>Amendment history</summary>
 
-(2) The fee payable to the Registrar of the High Court for certifying as a correct copy under the seal of the court a copy of any election under [Part 6](../../../act/public/2001/100-public-trust-act-2001.md#DLM124015) of the Act is $4.
+- Regulation 17: revoked, on 1 July 2013, by [regulation 27](../2013/226-high-court-fees-regulations-2013.md#DLM5196177) of the High Court Fees Regulations 2013 (SR 2013/226).
 
-(3) The fees prescribed by this regulation are inclusive of goods and services tax.
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM135761"></a>
 
@@ -267,19 +269,6 @@ Signature  \_\_\_\_
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-<a id="DLM135765"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on the day after the date of their notification in the *Gazette*,—
-
-- prescribe disclosure requirements for funds invested in a group investment fund kept by Public Trust. Subject to certain exemptions, disclosure of expenses and management fees must be made before Public Trust can charge and recover those expenses and fees:
-- provide for the form of a declaration of fidelity and secrecy for the purposes of [section 34](../../../act/public/2001/100-public-trust-act-2001.md#DLM123730) of the Public Trust Act 2001:
-- prescribe fees payable to the Registrar of the High Court for matters under [Part 6](../../../act/public/2001/100-public-trust-act-2001.md#DLM124015) of the Public Trust Act 2001:
-- consequentially revoke regulations 4 and 8 and Schedule 1 of the Public Trust Office Regulations 1958.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 27 June 2002.
@@ -288,7 +277,7 @@ Date of notification in *Gazette*: 27 June 2002.
 
 ### 1 General
 
-This is a reprint of the Public Trust Regulations 2002. The reprint incorporates all the amendments to the regulations as at 28 June 2002, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Public Trust Regulations 2002. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -328,3 +317,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+High Court Fees Regulations 2013 (SR 2013/226): [regulation 27](../2013/226-high-court-fees-regulations-2013.md#DLM5196177)
