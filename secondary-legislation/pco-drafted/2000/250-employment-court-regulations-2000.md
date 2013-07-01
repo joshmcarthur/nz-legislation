@@ -10,9 +10,9 @@ gazetted: "2000-11-23"
 
 # Employment Court Regulations 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/250/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/250/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2011
+**Version as at:** 1 July 2013
 
 Michael Hardie Boys, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Department of Labour.
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [section 237](../../../act/public/2000/24-employment-relations-act-2000.md#DLM61481) of the Employment Relations Act 2000, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -1344,13 +1344,20 @@ SR 1991/226 r 44
 
 (1) The provisions of [Schedule 2](#DLM2034882) have effect in relation to prosecutions for offences.
 
-(2) Every information in respect of an offence must be in [form 16](#DLM2034879).
+(2) Every charging document in respect of an offence must be in [form 16](#DLM2034879).
 
-(3) Every information for an offence must be laid within 6 months from the time when the matter of the information arose.
+(3) Every charging document for an offence must be filed within 6 months after the date on which the offence was committed.
 
 (4) Every summons to a defendant that is issued in respect of an offence must be in [form 17](#DLM2034881).
 
 (5) In this regulation and in [regulation 72](#DLM2034840) and in [Schedule 2](#DLM2034882), **offence** means an offence against [section 30](../../../act/public/2000/24-employment-relations-act-2000.md#DLM58657) or [section 195(1)](../../../act/public/2000/24-employment-relations-act-2000.md#DLM60994) or [section 235(1)](../../../act/public/2000/24-employment-relations-act-2000.md#DLM61475) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 71(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Regulation 71(3): replaced, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2034840"></a>
 
@@ -1358,7 +1365,7 @@ SR 1991/226 r 44
 
 (1) The Registrar of the court must keep Criminal Records of all proceedings of the court in respect of offences.
 
-(2) Subject to the necessary modifications, the Criminal Records kept under subclause (1) must be kept in the form prescribed for the purposes of [section 71](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311813) of the Summary Proceedings Act 1957.
+(2) Subject to the necessary modifications, the Criminal Records kept under subclause (1) must be kept in the form prescribed for the purposes of [section 184](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360317) of the Criminal Procedure Act 2011.
 
 (3) There must be entered in those records a minute or memorandum of all proceedings of the court in respect of offences.
 
@@ -1369,6 +1376,12 @@ SR 1991/226 r 44
 (6) Any such copy of any entry in the records kept under subclause (1) or any such extract from any such entry may be given to any person whom the Registrar of the court is satisfied has a genuine and proper interest in obtaining the copy or extract. In case of doubt or difficulty, the Registrar of the court may refer the matter to a Judge, whose decision is to be final.
 
 1957 No 87 [s 71(1), (3), (4)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311813)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 72(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Miscellaneous provisions
 
@@ -1471,7 +1484,7 @@ Nothing in these regulations limits the powers of the court under [section 221](
 | Form 13 | [Application for rehearing](#DLM2034876) |
 | Form 14 | [Application for stay of proceedings](#DLM2034877) |
 | Form 15 | [Certificate of judgment](#DLM2034878) |
-| Form 16 | [Information](#DLM2034879) |
+| Form 16 | [Charging document](#DLM2034879) |
 | Form 17 | [Summons to defendant](#DLM2034881) |
 
 <a id="DLM3662907"></a>
@@ -2728,25 +2741,28 @@ Costs: $ \_\_\_\_
 
 <a id="DLM2034879"></a>
 
-### 16 Information
+### 16 Charging document
 
 [r 71(2)](#DLM2034839)
 
 Under the [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md#DLM58316)
 
-I, \[*full name*\], of \[*address, occupation*\] say on oath that I have just cause to suspect, and do suspect, that on the  \_\_\_\_  day of  \_\_\_\_  20 \_\_\_\_ , at  \_\_\_\_ , \[*full name*\] of \[*address, occupation*\], \*who was born on the  \_\_\_\_  day of  \_\_\_\_  20 \_\_\_\_ , \[*here set out the substance of the offence*\] \[*here add section of the [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md#DLM58316) applicable*\].
+I, \[*full name*\], of \[*address, occupation*\] have just cause to suspect, and do suspect, that on the  \_\_\_\_  day of  \_\_\_\_  20 \_\_\_\_ , at  \_\_\_\_ , \[*full name*\] of \[*address, occupation*\], \*who was born on the  \_\_\_\_  day of  \_\_\_\_  20 \_\_\_\_ , \[*here set out the substance of the offence*\] \[*here add section of the [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md#DLM58316) applicable*\].
 
-\_\_\_\_ <br>\[*Signature of informant*\]
+\_\_\_\_ <br>\[*Signature of prosecutor*\]
 
 \_\_\_\_
-
-Sworn before me at  \_\_\_\_  this  \_\_\_\_  day of  \_\_\_\_  20 \_\_\_\_
-
-\_\_\_\_ <br>Judge of the Employment Court<br> *or* Justice of the Peace *or*<br> Registrar of the Employment<br>Court
 
 |  |
 | --- |
 | \*Delete if inapplicable. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 16 heading: replaced, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Schedule 1 form 16: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2034881"></a>
 
@@ -2760,15 +2776,21 @@ Under the [Employment Relations Act 2000](../../../act/public/2000/24-employment
 
 To \[*full name*\], of \[*address, occupation*\].
 
-\[*Full name*\], of \[*address, occupation*\] has stated on oath that he (*or* she) has just cause to suspect, and does suspect, that you, the said \[*full name*\], on the  \_\_\_\_  day of  \_\_\_\_  20 \_\_\_\_ , at  \_\_\_\_ , \[*here set out the substance of the offence*\] \[*here add section of the [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md#DLM58316) applicable*\].
+\[*Full name*\], of \[*address, occupation*\] has stated that he (*or* she) has just cause to suspect, and does suspect, that you, the said \[*full name*\], on the  \_\_\_\_  day of  \_\_\_\_  20 \_\_\_\_ , at  \_\_\_\_ , \[*here set out the substance of the offence*\] \[*here add section of the [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md#DLM58316) applicable*\].
 
-You are summoned to appear on  \_\_\_\_  day, the  \_\_\_\_  day of  \_\_\_\_  20 \_\_\_\_ , at  \_\_\_\_  am (*or* pm), at the Employment Court at \[*address*\], to answer to the information.
+You are summoned to appear on  \_\_\_\_  day, the  \_\_\_\_  day of  \_\_\_\_  20 \_\_\_\_ , at  \_\_\_\_  am (*or* pm), at the Employment Court at \[*address*\], to answer to the charging document.
 
 \_\_\_\_
 
 Dated at  \_\_\_\_  this  \_\_\_\_  day of  \_\_\_\_  20 \_\_\_\_
 
 \_\_\_\_ <br>Judge of the Employment Court<br> (*or* Registrar of the Employment<br>Court)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 17: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2034882"></a>
 
@@ -2780,55 +2802,98 @@ Dated at  \_\_\_\_  this  \_\_\_\_  day of  \_\_\_\_  20 \_\_\_\_
 
 #### 1 Commencement of prosecution
 
-(1) Every prosecution for an offence must be commenced by the filing of an information in [form 16](#DLM2034879).
+(1) Every prosecution for an offence must be commenced by the filing of a charge in [form 16](#DLM2034879).
 
-(2) Every information must be substantiated on oath or by affirmation before a Judge of the Employment Court or Justice of the Peace or before a Registrar of the Employment Court.
+(2) Every charge must be substantiated on oath or by affirmation before a Judge of the Employment Court or Justice of the Peace or before a Registrar of the Employment Court.
 
-(3) Without limiting any provision of the Act or of these regulations or any other enactment, no information is invalid by reason only that it does not contain the date of birth of the defendant or does not correctly describe the defendant’s date of birth, and no amendment will be required to remedy that omission or error before the hearing of the information.
+(3) Without limiting any provision of the Act or of these regulations or any other enactment, no charge is invalid by reason only that it does not contain the date of birth of the defendant or does not correctly describe the defendant’s date of birth, and no amendment will be required to remedy that omission or error before the hearing of the charge.
 
 1957 No 87 [s 15](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311192)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 1(1): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Schedule 2 clause 1(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Schedule 2 clause 1(3): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM2034884"></a>
 
-#### 2 Information may be for more than 1 offence
+#### 2 Charge may be for more than 1 offence
 
-An information may allege more than 1 offence, either cumulatively or in the alternative.
+A charge may allege more than 1 offence, either cumulatively or in the alternative.
 
 1957 No 87 [s 16(1)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311194)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 2 heading: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Schedule 2 clause 2: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM2034885"></a>
 
-#### 3 Information to contain sufficient particulars
+#### 3 Charge to contain sufficient particulars
 
-Every information must contain such particulars as will fairly inform the defendant of the substance of the offence or offences with which he or she is charged.
+Every charge must contain such particulars as will fairly inform the defendant of the substance of the offence or offences with which he or she is charged.
 
 1957 No 87 [s 17](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311195)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 3 heading: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Schedule 2 clause 3: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM2034886"></a>
 
-#### 4 Information to be filed in nearest court
+#### 4 Charge to be filed in nearest court
 
-As soon as practicable after an information is substantiated on oath or by affirmation, that information must be filed by the informant in such office of the court as the informant considers to be nearest by the most convenient route to the place at which the offence was alleged to have been committed.
+As soon as practicable after a charge is substantiated on oath or by affirmation, that charge must be filed by the prosecutor in such office of the court as the prosecutor considers to be nearest by the most convenient route to the place at which the offence was alleged to have been committed.
 
 1957 No 87 [s 18(1)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311198)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 4 heading: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Schedule 2 clause 4: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2034887"></a>
 
 #### 5 Issue of summons to defendant
 
-When an information has been substantiated on oath or by affirmation, any Judge or the Registrar of the court may issue a summons to the defendant in [form 17](#DLM2034881).
+When a charging document has been filed, any Judge or the Registrar of the court may issue a summons to the defendant in [form 17](#DLM2034881).
 
 1957 No 87 [s 19(1)(a)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311300)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 5: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM2034888"></a>
 
-#### 6 Withdrawal of information by informant
+#### 6 Withdrawal of charge by prosecutor
 
-(1) Any information may by leave of the court be withdrawn by the informant before the defendant has been convicted or the information has been dismissed or, in any case where the defendant has pleaded guilty, before he or she has been sentenced or otherwise dealt with.
+(1) Any charge may by leave of the court be withdrawn by the prosecutor before the defendant has been convicted or the charge has been dismissed or, in any case where the defendant has pleaded guilty, before he or she has been sentenced or otherwise dealt with.
 
-(2) The withdrawal of an information does not operate as a bar to any other proceedings in the same matter.
+(2) The withdrawal of a charge does not operate as a bar to any other proceedings in the same matter.
 
 1957 No 87 [s 36(1), (3)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311631)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 6 heading: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Schedule 2 clause 6(1): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Schedule 2 clause 6(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2034889"></a>
 
@@ -2846,9 +2911,15 @@ When an information has been substantiated on oath or by affirmation, any Judge 
 
 (1) Any person charged with an offence may in writing addressed to the Registrar of the court give notice that he or she pleads guilty, and the court then has the same power to deal with him or her as if he or she had appeared before it and pleaded guilty.
 
-(2) As soon as practicable after receiving any such notice from the defendant, the Registrar of the court must give notice of it to the informant.
+(2) As soon as practicable after receiving any such notice from the defendant, the Registrar of the court must give notice of it to the prosecutor.
 
 1957 No 87 [s 41](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311642)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 8(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2034891"></a>
 
@@ -2860,13 +2931,13 @@ A plea of guilty may, by leave of the court, be withdrawn at any time before the
 
 <a id="DLM2034892"></a>
 
-#### 10 Amendment of information where defendant appears
+#### 10 Amendment of charge where defendant appears
 
-(1) Subject to this clause, where the defendant appears to answer a charge, the court may amend the information in any way at any time during the hearing.
+(1) Subject to this clause, where the defendant appears to answer a charge, the court may amend the charge in any way at any time during the hearing.
 
-(2) Without limiting the generality of the powers conferred by subclause (1), it is declared that those powers include power to amend an information by substituting one offence for another offence.
+(2) Without limiting the generality of the powers conferred by subclause (1), it is declared that those powers include power to amend a charge by substituting one offence for another offence.
 
-(3) Where under subclause (2) any information is amended by substituting one offence for another, then the following provisions apply:
+(3) Where under subclause (2) any charge is amended by substituting one offence for another, then the following provisions apply:
 
 - (a) subject to paragraphs (b) and (c), the hearing will be continued as if the defendant had originally been charged with the substituted offence:
 - (b) before the hearing is continued, the substance of the charge as amended must be stated to the defendant and he or she will be asked how he or she pleads; and, if he or she pleads guilty, the court may convict him or her or deal with him or her in any other manner authorised by law:
@@ -2874,47 +2945,87 @@ A plea of guilty may, by leave of the court, be withdrawn at any time before the
 
 1957 No 87 [s 43(1), (2), (3)(a), (b), (d)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311647)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 10 heading: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Schedule 2 clause 10(1): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Schedule 2 clause 10(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Schedule 2 clause 10(3): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM2034893"></a>
 
 #### 11 Powers of court when defendant does not appear
 
-In any case where a summons has been served on the defendant a reasonable time before the hearing, and at the hearing only the informant appears, evidence of a fact or opinion which would be admissible if given by direct oral evidence is also admissible if given by way of an affidavit.
+In any case where a summons has been served on the defendant a reasonable time before the hearing, and at the hearing only the prosecutor appears, evidence of a fact or opinion which would be admissible if given by direct oral evidence is also admissible if given by way of an affidavit.
 
 1957 No 87 [s 61(c)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311776)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 11: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM2034894"></a>
 
-#### 12 Powers of court when informant does not appear
+#### 12 Powers of court when prosecutor does not appear
 
-Where at the hearing of any charge only the defendant appears, the court may dismiss the information for want of prosecution or adjourn the hearing to such time and place and on such conditions as the court thinks fit.
+Where at the hearing of any charge only the defendant appears, the court may dismiss the charge for want of prosecution or adjourn the hearing to such time and place and on such conditions as the court thinks fit.
 
 1957 No 87 [s 62(b)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311782)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 12 heading: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Schedule 2 clause 12: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2034895"></a>
 
 #### 13 Powers of court when neither party appears
 
-Where at the hearing of any charge neither the informant nor the defendant appears, the court may dismiss the information for want of prosecution or adjourn the hearing to such time and place and on such conditions as the court thinks fit.
+Where at the hearing of any charge neither the prosecutor nor the defendant appears, the court may dismiss the charge for want of prosecution or adjourn the hearing to such time and place and on such conditions as the court thinks fit.
 
 1957 No 87 [s 63](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311783)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 13: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2034896"></a>
 
 #### 14 Dismissal for want of prosecution not to operate as bar to other proceedings
 
-The dismissal of an information for want of prosecution does not operate as a bar to any other proceedings in the same matter.
+The dismissal of a charge for want of prosecution does not operate as a bar to any other proceedings in the same matter.
 
 1957 No 87 [s 64](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311784)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 14: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2034897"></a>
 
 #### 15 Court to proceed when both parties appear
 
-(1) Where at the hearing of any charge both the informant and the defendant appear, the court must proceed with the hearing.
+(1) Where at the hearing of any charge both the prosecutor and the defendant appear, the court must proceed with the hearing.
 
 (2) Despite subclause (1), if the defendant is not personally present, the court may, if it thinks fit, adjourn the hearing to such time and place and on such conditions as it thinks fit to enable the defendant to be present.
 
 1957 No 87 [s 65](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311785)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 15(1): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2034898"></a>
 
@@ -2926,19 +3037,22 @@ The dismissal of an information for want of prosecution does not operate as a ba
 
 (3) If the defendant does not plead guilty, the hearing must be conducted in accordance with this clause.
 
-(4) The court must first hear the informant and such evidence as he or she may adduce, and must then hear the defendant and such evidence as he or she may adduce. It will then hear such evidence as the informant may adduce in rebuttal of any evidence given by or on behalf of the defendant.
+(4) The court must first hear the prosecutor and such evidence as he or she may adduce, and must then hear the defendant and such evidence as he or she may adduce. It will then hear such evidence as the prosecutor may adduce in rebuttal of any evidence given by or on behalf of the defendant.
 
-(5) If the defendant refrains from giving evidence, or from calling his or her spouse or civil union partner, as the case may be, as a witness, no comment adverse to the defendant may be made in that regard by the informant.
+(5) If the defendant refrains from giving evidence, or from calling his or her spouse or civil union partner, as the case may be, as a witness, no comment adverse to the defendant may be made in that regard by the prosecutor.
 
 (6) The parties may examine, cross-examine, and re-examine witnesses.
 
-(7) Any exception, exemption, proviso, excuse, or qualification, whether it does or does not accompany the description of the offence in the Act, may be proved by the defendant, but need not be negatived in the information, and, whether or not it is so negatived, no proof in relation to the matter can be required on the part of the informant.
+(7) Any exception, exemption, proviso, excuse, or qualification, whether it does or does not accompany the description of the offence in the Act, may be proved by the defendant, but need not be negatived in the charge, and, whether or not it is so negatived, no proof in relation to the matter can be required on the part of the prosecutor.
 
 1957 No 87 [s 67(1)–(6), (8)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311798)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 clause 16(4): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Schedule 2 clause 16(5): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Schedule 2 clause 16(5): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Schedule 2 clause 16(7): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2946,7 +3060,7 @@ The dismissal of an information for want of prosecution does not operate as a ba
 
 #### 17 Decision of court
 
-(1) The court, having heard what each party has to say and the evidence adduced by each, must consider the matter and may convict the defendant or dismiss the information, either on the merits or without prejudice to its again being laid, or deal with the defendant in any other manner authorised by law.
+(1) The court, having heard what each party has to say and the evidence adduced by each, must consider the matter and may convict the defendant or dismiss the charge, either on the merits or without prejudice to its again being laid, or deal with the defendant in any other manner authorised by law.
 
 (2) The court may, if it thinks fit, reserve its decision, and in that case may give it at any adjourned or subsequent sitting of the court or may draw up the decision in writing, sign it, and send it to the Registrar of the court.
 
@@ -2956,11 +3070,17 @@ The dismissal of an information for want of prosecution does not operate as a ba
 
 1957 No 87 [s 68](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311803)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 17(1): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM2034901"></a>
 
 #### 18 Proof of previous convictions
 
-(1) Where any person is charged with an offence, the informant may serve on the defendant a notice in writing specifying any alleged previous conviction proposed to be brought to the notice of the court in the event of his or her conviction of the offence charged.
+(1) Where any person is charged with an offence, the prosecutor may serve on the defendant a notice in writing specifying any alleged previous conviction proposed to be brought to the notice of the court in the event of his or her conviction of the offence charged.
 
 (2) Any such notice must specify—
 
@@ -2973,6 +3093,12 @@ The dismissal of an information for want of prosecution does not operate as a ba
 (3) In the event of the conviction of the defendant and upon proof that the notice was served on him or her not less than 7 clear days previously, the court may, if the defendant is not present in person before the court and has not notified the court in writing that he or she disputes the conviction or any material details in connection with the conviction, take into account any conviction specified in the notice and the particulars concerning it as specified in the notice, as if the defendant had been present in person and admitted it.
 
 1957 No 87 [s 69A](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311809)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 18(1): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2034902"></a>
 
@@ -3009,7 +3135,7 @@ Date of notification in *Gazette*: 23 November 2000.
 
 ### 1 General
 
-This is a reprint of the Employment Court Regulations 2000. The reprint incorporates all the amendments to the regulations as at 1 April 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Employment Court Regulations 2000. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3049,6 +3175,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Employment Court Amendment Regulations 2011](../2011/25-employment-court-amendment-regulations-2011.md#DLM3548000) (SR 2011/25)
 
