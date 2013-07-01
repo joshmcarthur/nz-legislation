@@ -9,9 +9,9 @@ assent: "1989-03-22"
 
 # Superannuation Schemes Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/10-superannuation-schemes-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/10-superannuation-schemes-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/10/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/10-superannuation-schemes-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/10-superannuation-schemes-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/10/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 22 March 1989
 
@@ -929,7 +929,7 @@ Pensions Act 1995 ss 23, 25 (UK)
 
 #### 25 Offences
 
-(1) Every person commits an offence against this Act, and is liable on summary conviction to a fine not exceeding $500, who refuses or fails—
+(1) Every person commits an offence against this Act, and is liable on conviction to a fine not exceeding $500, who refuses or fails—
 
 - (a) to deliver any document or statement or report or copy or certificate; or
 - (ab) to allow a person to look at a document or report or copy; or
@@ -955,6 +955,7 @@ as and when required by this Act or any regulations made under this Act.
 
 <details><summary>Amendment history</summary>
 
+- Section 25(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 25(1)(ab): inserted, on 15 April 2004, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/33-superannuation-schemes-amendment-act-2004.md) of the Superannuation Schemes Amendment Act 2004 (2004 No 33).
 - Section 25(1A): inserted, on 15 April 2004, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/33-superannuation-schemes-amendment-act-2004.md) of the Superannuation Schemes Amendment Act 2004 (2004 No 33).
 - Section 25(2)(a): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
@@ -2000,7 +2001,7 @@ This Act is the [Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007](
 
 ### 1 General
 
-This is a reprint of the Superannuation Schemes Act 1989. The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Superannuation Schemes Act 1989. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2040,6 +2041,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Auditor Regulation Act 2011 (2011 No 21): [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525)
 
