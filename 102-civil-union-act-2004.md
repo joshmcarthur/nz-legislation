@@ -9,9 +9,9 @@ assent: "2004-12-13"
 
 # Civil Union Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/102-civil-union-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/102-civil-union-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/102-civil-union-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/102/en/2009-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/102-civil-union-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/102-civil-union-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/102-civil-union-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/102/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 January 2009
+**Version as at:** 1 July 2013
 
 **Assent:** 13 December 2004
 
@@ -494,31 +494,50 @@ The purpose of [section 18](#DLM323429) is to allow couples who are married or i
 
 (2) A Registrar or civil union celebrant who knowingly and wilfully solemnises a civil union contrary to [section 14](#DLM323424) or [section 15](#DLM323425) commits an offence.
 
-(3) A person is liable, on conviction on indictment for an offence against subsection (1) or subsection (2), to imprisonment for a term not exceeding 5 years, or to a fine not exceeding $10,000, or to both.
+(3) A person is liable, on conviction for an offence against subsection (1) or subsection (2), to imprisonment for a term not exceeding 5 years, or to a fine not exceeding $10,000, or to both.
 
-(4) An exempt body that knowingly and wilfully solemnises a civil union otherwise than in accordance with its rules and procedures as most recently notified to the Registrar-General commits an offence and is liable on conviction on indictment to a fine not exceeding $10,000.
+(4) An exempt body that knowingly and wilfully solemnises a civil union otherwise than in accordance with its rules and procedures as most recently notified to the Registrar-General commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 1955 No 92 [s 58](../1955/92-marriage-act-1955.md#DLM292617)
+
+<details><summary>Amendment history</summary>
+
+- Section 30(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 30(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM323449"></a>
 
 #### 31 Offence to purport to solemnise civil union
 
-Every person commits an offence, and is liable on conviction on indictment to imprisonment for a term not exceeding 5 years, if he or she purports to solemnise a civil union as a civil union celebrant knowing that he or she is not a civil union celebrant.
+Every person commits an offence, and is liable on conviction to imprisonment for a term not exceeding 5 years, if he or she purports to solemnise a civil union as a civil union celebrant knowing that he or she is not a civil union celebrant.
 
 1955 No 92 [s 59](../1955/92-marriage-act-1955.md#DLM292618)
+
+<details><summary>Amendment history</summary>
+
+- Section 31: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM323450"></a>
 
 #### 32 Offences in connection with false statements relating to civil union
 
-Every person commits an offence and is liable on conviction on indictment to imprisonment for a term not exceeding 2 years, or to a fine not exceeding $5,000, or to both, who knowingly and wilfully—
+Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 2 years, or to a fine not exceeding $5,000, or to both, who knowingly and wilfully—
 
 - (a) makes or causes to be made any false declaration for the purposes of this Act; or
 - (b) makes or causes to be made, for the purpose of being inserted in any register, a false statement of any particular required to be known and registered; or
 - (c) gives a Registrar a document that purports to be a copy of a notice of objection when it is not in fact a copy of a notice of objection.
 
 1955 No 92 [s 60](../1955/92-marriage-act-1955.md#DLM292619)
+
+<details><summary>Amendment history</summary>
+
+- Section 32: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM323451"></a>
 
@@ -837,9 +856,9 @@ In this schedule, **spouse** and **civil union partner** includes a former spous
 
 ### 1 General
 
-This is a reprint of the Civil Union Act 2004. The reprint incorporates all the amendments to the Act as at 24 January 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Civil Union Act 2004. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -849,7 +868,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -877,6 +896,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
 
