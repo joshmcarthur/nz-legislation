@@ -9,9 +9,9 @@ assent: "2003-03-10"
 
 # Racing Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/3-racing-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/3-racing-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/3/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/3-racing-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/3-racing-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/3/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2010
+**Version as at:** 1 July 2013
 
 **Assent:** 10 March 2003
 
@@ -711,13 +711,14 @@ Every racing club must, when holding a race or race meeting, comply with the rel
 
 (2) Every person who commits a breach of any rule made under [section 34](#DLM184490) also commits an offence.
 
-(3) Every person who commits an offence under subsection (2) is liable on summary conviction to a fine not exceeding $1,000.
+(3) Every person who commits an offence under subsection (2) is liable on conviction to a fine not exceeding $1,000.
 
 1971 No 155 s 101
 
 <details><summary>Amendment history</summary>
 
 - Section 35(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 35(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -907,9 +908,15 @@ A betting licence must not be issued for races on Easter Sunday, Christmas Day, 
 - (b) wilfully refuses, except on the grounds of self-incrimination, to comply with the requirement to provide information that a government inspector has lawfully demanded from him or her under [section 48(2)(a)](#DLM185010); or
 - (c) otherwise wilfully hinders or attempts to hinder a government inspector in the execution of any power or duty.
 
-(2) Every person who commits an offence against subsection (1) is liable on summary conviction to a fine not exceeding $1,000.
+(2) Every person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding $1,000.
 
 1971 No 155 s 61
+
+<details><summary>Amendment history</summary>
+
+- Section 49(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM185012"></a>
 
@@ -939,7 +946,7 @@ The Board may conduct, either by itself or by means of racing clubs or other age
 
 (4) Every racing club, or member, officer, agent, or employee of a racing club commits an offence who knowingly makes, authorises, or permits any payment from money received by way of equalisator betting except in accordance with subsections (2) or (3).
 
-(5) Every person who commits an offence against subsection (4) is liable on summary conviction,—
+(5) Every person who commits an offence against subsection (4) is liable on conviction,—
 
 - (a) in the case of a racing club, to a fine not exceeding $3,000:
 - (b) in the case of a member, officer, agent, or employee of a racing club, to a fine not exceeding $1,500.
@@ -949,6 +956,7 @@ The Board may conduct, either by itself or by means of racing clubs or other age
 <details><summary>Amendment history</summary>
 
 - Section 51(3): amended, on 1 November 2006, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/52-racing-amendment-act-2006.md) of the Racing Amendment Act 2006 (2006 No 52).
+- Section 51(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1148,7 +1156,7 @@ The Board is authorised to amalgamate the amount available for an event or event
 
 (4) Without limiting subsection (3), reasonable grounds exist for the purposes of that subsection if the defendant proves that he or she had sighted an evidence of age document of the person to whom the charge relates, indicating that the person was 18 years or over.
 
-(5) Every person who commits an offence against this section is liable on summary conviction to,—
+(5) Every person who commits an offence against this section is liable on conviction to,—
 
 - (a) in the case of an offence against subsection (1)(a), a fine not exceeding $500:
 - (b) in the case of an offence against subsection (1)(b), a fine not exceeding $1,000:
@@ -1166,6 +1174,7 @@ The Board is authorised to amalgamate the amount available for an event or event
 <details><summary>Amendment history</summary>
 
 - Section 63: substituted, on 19 September 2003, by [section 374](51-gambling-act-2003.md#DLM210735) of the Gambling Act 2003 (2003 No 51).
+- Section 63(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1177,7 +1186,7 @@ The Board is authorised to amalgamate the amount available for an event or event
 
 (2) Every person commits an offence who, being required under subsection (1) to give information regarding his or her age, fails to give that information, or supplies any false information relating to his or her age.
 
-(3) Every person who commits an offence against subsection (2) is liable on summary conviction to a fine not exceeding $500.
+(3) Every person who commits an offence against subsection (2) is liable on conviction to a fine not exceeding $500.
 
 1971 No 155 s 100(4), (5)
 
@@ -1185,6 +1194,7 @@ The Board is authorised to amalgamate the amount available for an event or event
 
 - Section 63A: inserted, on 19 September 2003, by [section 374](51-gambling-act-2003.md#DLM210735) of the Gambling Act 2003 (2003 No 51).
 - Section 63A(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)of the Policing Act 2008 (2008 No 72).
+- Section 63A(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2498,7 +2508,7 @@ Rebecca Kitteridge,<br> Clerk of the Executive Council.
 
 ### 1 General
 
-This is a reprint of the Racing Act 2003. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Racing Act 2003. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2538,6 +2548,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113)
 
