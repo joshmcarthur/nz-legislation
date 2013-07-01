@@ -9,9 +9,9 @@ assent: "1985-08-20"
 
 # Criminal Justice Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/120-criminal-justice-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/120-criminal-justice-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/120/en/2012-03-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/120-criminal-justice-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/120-criminal-justice-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/120/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 March 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 20 August 1985
 
@@ -22,6 +22,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This Act is administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Criminal Justice Act 1985: repealed, on 1 July 2013, by [section 411](../2011/81-criminal-procedure-act-2011.md#DLM3360662) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 An Act to reform and revise the law relating to criminal justice, and to repeal and replace the Criminal Justice Act 1954 and its amendments
 
@@ -3089,7 +3095,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 ### 1 General
 
-This is a reprint of the Criminal Justice Act 1985. The reprint incorporates all the amendments to the Act as at 5 March 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Criminal Justice Act 1985. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3130,21 +3136,15 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-Criminal Procedure Act 2011 (2011 No 81): [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810)
+Criminal Procedure Act 2011 (2011 No 81): [sections 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810), [411](../2011/81-criminal-procedure-act-2011.md#DLM3360662)
 
 Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2): [section 56(2)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839118)
-
-Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
 Corrections Act 2004 (2004 No 50): [sections 206](../2004/50-corrections-act-2004.md#DLM297136), [208(1)](../2004/50-corrections-act-2004.md#DLM297138)
 
 Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115): [sections 48](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224530), [51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534)
 
 Health Practitioners Competence Assurance Act 2003 (2003 No 48): [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009)
-
-State Sector Amendment Act 2003 (2003 No 41): [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md)
-
-Victims' Rights Act 2002 (2002 No 39): [section 53](../2002/39-victims-rights-act-2002.md#DLM158562)
 
 Sentencing Act 2002 (2002 No 9): [sections 166](../2002/9-sentencing-act-2002.md#DLM137223), [177–179](../2002/9-sentencing-act-2002.md#DLM137244)
 
@@ -3153,8 +3153,6 @@ Bail Act 2000 (2000 No 38): [section 74(2)](../2000/38-bail-act-2000.md#DLM69643
 Department of Child, Youth and Family Services Act 1999 (1999 No 82): [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416)
 
 Criminal Justice Amendment Act 1999 (1999 No 9)
-
-Crimes Amendment Act 1995 (1995 No 49): section 12
 
 Department of Justice (Restructuring) Act 1995 (1995 No 39): [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md)
 
