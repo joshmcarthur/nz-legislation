@@ -9,9 +9,9 @@ assent: "1981-07-09"
 
 # Music Teachers Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/3-music-teachers-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/3-music-teachers-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/3-music-teachers-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/3/en/2002-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/3-music-teachers-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/3-music-teachers-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/3-music-teachers-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/3/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2002
+**Version as at:** 1 July 2013
 
 **Assent:** 9 July 1981
 
@@ -435,10 +435,16 @@ Until the council is first constituted in accordance with the rules of the insti
 
 #### 31 Offences
 
-Every person commits an offence and is liable on summary conviction to a fine not exceeding $500 who—
+Every person commits an offence and is liable on conviction to a fine not exceeding $500 who—
 
 - (a) supplies any information to the board or Registrar in relation to an application for registration knowing that the information is misleading or incorrect; or
 - (b) not being currently registered under this Act, uses or causes to be used or exhibited any certificate, words, titles, or initials that might reasonably cause any other person to believe that he is so registered.
+
+<details><summary>Amendment history</summary>
+
+- Section 31: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM43571"></a>
 
@@ -476,7 +482,7 @@ Every person commits an offence and is liable on summary conviction to a fine no
 
 ### 1 General
 
-This is a reprint of the Music Teachers Act 1981. The reprint incorporates all the amendments to the Act as at 1 January 2002, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Music Teachers Act 1981. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -516,6 +522,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Human Rights Amendment Act 2001 (2001 No 96): [section 70(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122579)
 
