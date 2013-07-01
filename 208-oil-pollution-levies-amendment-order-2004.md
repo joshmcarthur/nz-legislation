@@ -2,6 +2,7 @@
 title: "Oil Pollution Levies Amendment Order 2004"
 work: "secondary-legislation/pco-drafted/2004/208"
 number: "SR 2004/208"
+made: "2004-07-04"
 gazetted: "2004-07-08"
 ---
 
@@ -9,9 +10,17 @@ gazetted: "2004-07-08"
 
 # Oil Pollution Levies Amendment Order 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/208-oil-pollution-levies-amendment-order-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/208-oil-pollution-levies-amendment-order-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/208-oil-pollution-levies-amendment-order-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/208/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/208-oil-pollution-levies-amendment-order-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/208-oil-pollution-levies-amendment-order-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/208-oil-pollution-levies-amendment-order-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/208/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
 This order is administered in the Ministry of Transport.
+
+<details><summary>Amendment history</summary>
+
+- Oil Pollution Levies Amendment Order 2004: revoked, on 1 July 2013, pursuant to [clause 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/154-maritime-transport-oil-pollution-levies-order-2013.md) of the Maritime Transport (Oil Pollution Levies) Order 2013 (SR 2013/154).
+
+</details>
 
 Pursuant to section [333(1)](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM337853) of the [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM334659), Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, and on the recommendation of the Minister of Transport whose recommendation has been made at the request and with the concurrence of the Maritime Safety Authority and who is satisfied that—
 
@@ -71,7 +80,7 @@ This order comes into force on 15 July 2004.
 
 <a id="DLM272564"></a>
 
-#### 6 New clause [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/356-oil-pollution-levies-order-1998.md) substituted
+#### 6 New clause 5 substituted
 
 The principal order is amended by revoking clause [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/356-oil-pollution-levies-order-1998.md), and substituting the following clause:
 
@@ -130,7 +139,7 @@ Clause [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-
 
 <a id="DLM272571"></a>
 
-#### 10 New clauses [15A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/356-oil-pollution-levies-order-1998.md) and [15B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/356-oil-pollution-levies-order-1998.md) inserted
+#### 10 New clauses 15A and 15B inserted
 
 The principal order is amended by inserting, after clause [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/356-oil-pollution-levies-order-1998.md), the following clauses:
 
@@ -167,10 +176,10 @@ This order, which comes into force on 15 July 2004, amends the [Oil Pollution Le
 
 The amendments in this order—
 
-- • clarify the meaning of the term **out of commission**, in relation to ships; and
-- • clarify the dates on which a levy is imposed; and
-- • clarify how a levy is to be calculated in situations where liability for a levy arises after 1 July in any year; and
-- • clarify, in new clause [15A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/356-oil-pollution-levies-order-1998.md), when and to whom levies are payable.
+- clarify the meaning of the term **out of commission**, in relation to ships; and
+- clarify the dates on which a levy is imposed; and
+- clarify how a levy is to be calculated in situations where liability for a levy arises after 1 July in any year; and
+- clarify, in new clause [15A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/356-oil-pollution-levies-order-1998.md), when and to whom levies are payable.
 
 In addition, new clause [15B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/356-oil-pollution-levies-order-1998.md) is inserted into the principal order. New clause [15B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/356-oil-pollution-levies-order-1998.md) allows any person who is required to pay a total of not less than $50,000 in levies under the principal order and charges under the [Marine Safety Charges Regulations 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/268-marine-safety-charges-regulations-2000.md), in any particular year, to apply to the Director of Maritime Safety to pay the levies and charges jointly, by monthly or quarterly instalments. Currently these levies and charges are payable (generally) only as a lump sum in advance of the start of the year to which the levies and charges apply.
 
@@ -179,3 +188,17 @@ If a person does wish to pay the levies and charges by instalment, new clause [1
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 8 July 2004.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Oil Pollution Levies Amendment Order 2004 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Maritime Transport (Oil Pollution Levies) Order 2013 (SR 2013/154): [clause 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/154-maritime-transport-oil-pollution-levies-order-2013.md)
