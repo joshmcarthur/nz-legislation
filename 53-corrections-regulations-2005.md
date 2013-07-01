@@ -10,9 +10,9 @@ gazetted: "2005-03-10"
 
 # Corrections Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/53/en/2013-06-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/53/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 June 2013
+**Version as at:** 1 July 2013
 
 Silvia Cartwright, Governor-General
 
@@ -550,11 +550,24 @@ SR 2000/81 r 41
 - (d) every prisoner whose release is required for the purpose specified in [regulation 27(u)](#DLM315823) and who consents to being released for that purpose:
 - (e) every prisoner whose release is required for the purpose specified in [regulation 27(v)](#DLM315823).
 
-(2) In this regulation **serious violent offence** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985.
+(2) In this regulation, **serious violent offence** means an offence against any of the following provisions of the [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md#DLM327381) in respect of which a determinate sentence of more than 2 years' imprisonment is imposed on the offender:
+
+- (a) [section 128](../../../act/public/1961/43-crimes-act-1961.md#DLM329051) (sexual violation):
+- (b) [section 171](../../../act/public/1961/43-crimes-act-1961.md#DLM329319) (manslaughter):
+- (c) [section 173](../../../act/public/1961/43-crimes-act-1961.md#DLM329322) (attempt to murder):
+- (d) [section 188(1)](../../../act/public/1961/43-crimes-act-1961.md#DLM329371) (wounding with intent to cause grievous bodily harm):
+- (e) [section 188(2)](../../../act/public/1961/43-crimes-act-1961.md#DLM329371) (wounding with intent to injure):
+- (f) [section 189(1)](../../../act/public/1961/43-crimes-act-1961.md#DLM329374) (injuring with intent to cause grievous bodily harm):
+- (g) [section 189(2)](../../../act/public/1961/43-crimes-act-1961.md#DLM329374) (injuring with intent to injure):
+- (h) [section 198A](../../../act/public/1961/43-crimes-act-1961.md#DLM329392) (using a firearm against law enforcement officer, etc):
+- (i) [section 198B](../../../act/public/1961/43-crimes-act-1961.md#DLM329394) (commission of crime with firearm):
+- (j) [section 234](../../../act/public/1961/43-crimes-act-1961.md#DLM330250) (robbery):
+- (k) [section 235](../../../act/public/1961/43-crimes-act-1961.md#DLM330254) (aggravated robbery).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 26(1)(a)(ii): amended, on 22 September 2011, by [regulation 6](../2011/284-corrections-amendment-regulations-2011.md#DLM3952114) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+- Regulation 26(2): replaced, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -5723,7 +5736,7 @@ Date of notification in *Gazette*: 10 March 2005.
 
 ### 1 General
 
-This is a reprint of the Corrections Regulations 2005. The reprint incorporates all the amendments to the regulations as at 4 June 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Corrections Regulations 2005. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5767,6 +5780,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 [Corrections Amendment Regulations 2013](../2013/197-corrections-amendment-regulations-2013.md#DLM5191500) (SR 2013/197)
 
 [Corrections Amendment Regulations 2012](../2012/310-corrections-amendment-regulations-2012.md#DLM4770200) (SR 2012/310)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Corrections Amendment Regulations 2011](../2011/284-corrections-amendment-regulations-2011.md#DLM3952100) (SR 2011/284)
 
