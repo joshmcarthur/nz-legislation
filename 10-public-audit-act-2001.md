@@ -9,9 +9,9 @@ assent: "2001-04-06"
 
 # Public Audit Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/10-public-audit-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/10-public-audit-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/10-public-audit-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/10/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/10-public-audit-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/10-public-audit-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/10-public-audit-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/10/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 6 April 2001
 
@@ -635,18 +635,31 @@ When appointing an auditor under [section 32](#DLM88919) or [section 33](#DLM889
 - (c) makes a statement or gives information to the Auditor-General or any other person exercising powers under this Act, knowing that the statement or information is false or misleading:
 - (d) represents directly or indirectly that the person holds any authority under this Act when that person knowingly does not hold that authority.
 
-(2) A person who commits an offence against subsection (1) is liable on summary conviction,—
+(2) A person who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $2,000:
 - (b) in the case of a person or organisation other than an individual, to a fine not exceeding $5,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 39(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM88934"></a>
 
 #### 40 Time for commencing proceedings
 
-(1) Despite [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, any information in respect of any offence against this Act may be laid at any time within 2 years from the time when the matter of the information arose.
+(1) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this Act ends on the date that is 2 years after the date on which the offence was committed.
 
-(2) Despite the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) or any other Act, proceedings against any member of a local authority, as such, under any Act may be commenced at any time within 2 years after the commission of the act in respect of which the proceedings are taken.
+(2) Despite the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) or any other Act, proceedings against any member of a local authority, as such, under any Act may be commenced at any time within 2 years after the commission of the act in respect of which the proceedings are taken.
+
+<details><summary>Amendment history</summary>
+
+- Section 40(1): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 40(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM88935"></a>
 
@@ -1867,7 +1880,7 @@ The Auditor-General must not do any of the following without the written approva
 
 ### 1 General
 
-This is a reprint of the Public Audit Act 2001. The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Public Audit Act 2001. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1909,6 +1922,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45): [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Maori Trust Boards Amendment Act 2011 (2011 No 75): [section 8(2)](../2011/75-maori-trust-boards-amendment-act-2011.md#DLM4009727)
 
