@@ -9,9 +9,9 @@ assent: "2010-09-07"
 
 # Insurance (Prudential Supervision) Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/111/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/111/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 7 September 2010
 
@@ -526,10 +526,16 @@ This Act binds the Crown.
 
 (1) Every person who carries on insurance business in New Zealand must hold a licence.
 
-(2) A person who carries on insurance business in New Zealand without holding a licence commits an offence and is liable on summary conviction,—
+(2) A person who carries on insurance business in New Zealand without holding a licence commits an offence and is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $200,000 (or both):
 - (b) in the case of a body corporate, to a fine not exceeding $1,000,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 15(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2478279"></a>
 
@@ -540,10 +546,16 @@ This Act binds the Crown.
 - (a) is not a licensed insurer; and
 - (b) uses any name, title, trade mark, style, designation, or description that represents or implies that the person is a licensed insurer.
 
-(2) Every person who commits an offence under this section is liable on summary conviction,—
+(2) Every person who commits an offence under this section is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $200,000 (or both):
 - (b) in the case of a body corporate, to a fine not exceeding $1,000,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 16(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Process for obtaining licence
 
@@ -560,7 +572,13 @@ This Act binds the Crown.
 
 (3) Every applicant must provide to the Bank the information that is required by the Bank to assist it in determining the application.
 
-(4) An applicant commits an offence if it provides false or misleading information to the Bank for the purposes of an application and is liable, on summary conviction, to a fine not exceeding $1,000,000.
+(4) An applicant commits an offence if it provides false or misleading information to the Bank for the purposes of an application and is liable, on conviction, to a fine not exceeding $1,000,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 17(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2478282"></a>
 
@@ -689,7 +707,13 @@ This Act binds the Crown.
 
 #### 23 Offence to fail to comply with conditions of licence
 
-A licensed insurer commits an offence if it fails to comply with a condition of its licence and is liable, on summary conviction, to a fine not exceeding $500,000.
+A licensed insurer commits an offence if it fails to comply with a condition of its licence and is liable, on conviction, to a fine not exceeding $500,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 23: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM3005115"></a>
 
@@ -697,7 +721,13 @@ A licensed insurer commits an offence if it fails to comply with a condition of 
 
 (1) If a licensed insurer has reasonable grounds to believe that a failure to maintain a solvency margin is likely to occur at any time within the next 3 years, the insurer must report the likely failure to the Bank as soon as is reasonably practicable.
 
-(2) A licensed insurer that fails to comply with subsection (1) commits an offence and is liable, on summary conviction, to a fine not exceeding $500,000.
+(2) A licensed insurer that fails to comply with subsection (1) commits an offence and is liable, on conviction, to a fine not exceeding $500,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 24(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Notification of decision
 
@@ -767,7 +797,13 @@ If a licensed insurer intends or proposes to change its corporate form (for exam
 
 #### 29 Offence to fail to notify or provide information
 
-A licensed insurer or other person that fails to comply with [section 26](#DLM3005116), [27](#DLM3005121), or [28(2)](#DLM3005122) commits an offence and is liable, on summary conviction, to a fine not exceeding $500,000.
+A licensed insurer or other person that fails to comply with [section 26](#DLM3005116), [27](#DLM3005121), or [28(2)](#DLM3005122) commits an offence and is liable, on conviction, to a fine not exceeding $500,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 29: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Cancellation of licence
 
@@ -822,7 +858,13 @@ A licensed insurer or other person that fails to comply with [section 26](#DLM30
 
 (4) The licensed insurer may, in connection with an assignment under this section, assign any rights or benefits in connection with contracts of insurance in respect of the insurance business carried on in New Zealand by the insurer (subject to any conditions specified by the Bank in the direction).
 
-(5) A licensed insurer commits an offence if it fails to comply with this section and is liable, on summary conviction, to a fine not exceeding $500,000.
+(5) A licensed insurer commits an offence if it fails to comply with this section and is liable, on conviction, to a fine not exceeding $500,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 31(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2478302"></a>
 
@@ -878,7 +920,13 @@ If a licensed insurer (the **first insurer**) accepts an assignment of liabiliti
 
 (5) A licensed insurer must obtain the Bank's approval before its fit and proper policy is amended in a material way.
 
-(6) A licensed insurer that fails to comply with this section commits an offence and is liable, on summary conviction, to a fine not exceeding $500,000.
+(6) A licensed insurer that fails to comply with this section commits an offence and is liable, on conviction, to a fine not exceeding $500,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 34(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2478310"></a>
 
@@ -932,7 +980,13 @@ If a licensed insurer (the **first insurer**) accepts an assignment of liabiliti
 
 (5) Every licensed insurer that is required to provide a certificate to the Bank under this section must provide to the Bank any further information that is required by the Bank to assist it in considering whether the director or relevant officer is a fit and proper person to hold the relevant position.
 
-(6) A licensed insurer commits an offence if the insurer fails to comply with this section and is liable, on summary conviction, to a fine not exceeding $500,000.
+(6) A licensed insurer commits an offence if the insurer fails to comply with this section and is liable, on conviction, to a fine not exceeding $500,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 37(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2478314"></a>
 
@@ -996,7 +1050,13 @@ If a licensed insurer (the **first insurer**) accepts an assignment of liabiliti
 
 (1) If a person has been removed from a particular position under [section 39](#DLM2478315), the person may not accept reappointment to the position in breach of a direction given under section 39(3).
 
-(2) A person commits an offence if the person fails to comply with subsection (1) and is liable, on summary conviction, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $200,000 (or both).
+(2) A person commits an offence if the person fails to comply with subsection (1) and is liable, on conviction, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $200,000 (or both).
+
+<details><summary>Amendment history</summary>
+
+- Section 41(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1794600"></a>
 
@@ -1044,9 +1104,15 @@ If a licensed insurer (the **first insurer**) accepts an assignment of liabiliti
 - (a) the insurer fails to comply with subsection (1); or
 - (b) in the case of the Bank refusing to give its approval under subsection (1), the insurer takes any further steps after the refusal under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) or any other enactment to give effect to the proposed transfer or amalgamation.
 
-(4) Every licensed insurer that commits an offence under subsection (3) is liable, on summary conviction, to a fine not exceeding $1,000,000.
+(4) Every licensed insurer that commits an offence under subsection (3) is liable, on conviction, to a fine not exceeding $1,000,000.
 
 (5) This section does not apply in respect of a transfer or amalgamation under [section 31](#DLM2478301), [sections 164 to 167](#DLM2478522), [subpart 4](#DLM2478529) of Part 4, or [section 207(5)](#DLM3005135).
+
+<details><summary>Amendment history</summary>
+
+- Section 44(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2478325"></a>
 
@@ -1114,7 +1180,13 @@ In considering a request made under [section 45](#DLM2478325), the Bank must hav
 
 #### 50 Offence to fail to comply with conditions of approval
 
-A licensed insurer commits an offence if it fails to comply with a condition of the approval imposed under [section 49](#DLM2478329) and is liable, on summary conviction, to a fine not exceeding $500,000.
+A licensed insurer commits an offence if it fails to comply with a condition of the approval imposed under [section 49](#DLM2478329) and is liable, on conviction, to a fine not exceeding $500,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 50: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2478331"></a>
 
@@ -1215,7 +1287,13 @@ A solvency standard may prescribe 1 or more of the following matters:
 
 #### 57 Offence to fail to comply with reporting and disclosure requirements
 
-A licensed insurer commits an offence if it fails to comply with any of the requirements of a solvency standard under [section 56(d) or (g)](#DLM2478344) that apply to the insurer and is liable, on summary conviction, to a fine not exceeding $500,000.
+A licensed insurer commits an offence if it fails to comply with any of the requirements of a solvency standard under [section 56(d) or (g)](#DLM2478344) that apply to the insurer and is liable, on conviction, to a fine not exceeding $500,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 57: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2478346"></a>
 
@@ -1264,7 +1342,13 @@ A licensed insurer commits an offence if it fails to comply with any of the requ
 - (a) a reinsurer in respect of its reinsurance business; or
 - (b) a captive insurer.
 
-(4) A licensed insurer commits an offence if it fails to comply with this section and is liable, on summary conviction, to a fine not exceeding $1,000,000.
+(4) A licensed insurer commits an offence if it fails to comply with this section and is liable, on conviction, to a fine not exceeding $1,000,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 60(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM3005125"></a>
 
@@ -1326,7 +1410,13 @@ A licensed insurer commits an offence if it fails to comply with any of the requ
 
 (4) For the purposes of this section, a matter is not to be taken as having been disclosed unless it is disclosed clearly and prominently.
 
-(5) A licensed insurer commits an offence if it fails to comply with this section and is liable, on summary conviction, to a fine not exceeding $100,000.
+(5) A licensed insurer commits an offence if it fails to comply with this section and is liable, on conviction, to a fine not exceeding $100,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 64(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2478354"></a>
 
@@ -1346,7 +1436,13 @@ A licensed insurer commits an offence if it fails to comply with any of the requ
 
 (4) For the purposes of this section, a matter is not to be taken as having been disclosed unless it is disclosed clearly and prominently.
 
-(5) A licensed insurer commits an offence if it fails to comply with this section and is liable, on summary conviction, to a fine not exceeding $100,000.
+(5) A licensed insurer commits an offence if it fails to comply with this section and is liable, on conviction, to a fine not exceeding $100,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 65(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2478355"></a>
 
@@ -1417,7 +1513,13 @@ A licensed insurer commits an offence if it fails to comply with any of the requ
 
 #### 71 Offence to fail to comply with disclosure obligations
 
-A licensed insurer commits an offence if it fails to comply with any of [sections 63](#DLM2478351) and [67 to 70](#DLM2478356) and is liable, on summary conviction, to a fine not exceeding $500,000.
+A licensed insurer commits an offence if it fails to comply with any of [sections 63](#DLM2478351) and [67 to 70](#DLM2478356) and is liable, on conviction, to a fine not exceeding $500,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 71: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Disclosure of overseas policyholder preference
 
@@ -1427,7 +1529,13 @@ A licensed insurer commits an offence if it fails to comply with any of [section
 
 (1) If an overseas policyholder preference may apply in respect of a licensed insurer that is an overseas insurer, the insurer must disclose the nature and the extent of the overseas policyholder preference in the circumstances and in the manner that is prescribed.
 
-(2) An overseas insurer commits an offence if it fails to comply with this section and is liable, on summary conviction, to a fine not exceeding $500,000.
+(2) An overseas insurer commits an offence if it fails to comply with this section and is liable, on conviction, to a fine not exceeding $500,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 72(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Risk management
 
@@ -1474,7 +1582,13 @@ A licensed insurer commits an offence if it fails to comply with any of [section
 
 #### 75 Offence to fail to comply with risk management requirements
 
-A licensed insurer commits an offence if it fails to comply with [section 73](#DLM1797501) and is liable, on summary conviction, to a fine not exceeding $500,000.
+A licensed insurer commits an offence if it fails to comply with [section 73](#DLM1797501) and is liable, on conviction, to a fine not exceeding $500,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 75: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Appointment of actuary and actuarial review
 
@@ -1508,7 +1622,13 @@ A licensed insurer commits an offence if it fails to comply with [section 73](#D
 - (b) information relating to assessments of the probability of uncertain future events occurring and the financial implications for the insurer if those events do occur; and
 - (c) information specified in an applicable solvency standard as being actuarial information for the purposes of this section.
 
-(5) A licensed insurer commits an offence if it fails to comply with this section and is liable, on summary conviction, to a fine not exceeding $500,000.
+(5) A licensed insurer commits an offence if it fails to comply with this section and is liable, on conviction, to a fine not exceeding $500,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 77(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2478371"></a>
 
@@ -1542,11 +1662,11 @@ A licensed insurer must ensure that the auditor's report that is prepared under 
 
 (1) A licensed insurer must ensure that any specified actuary has reasonable access to the accounting records and other documents of the insurer.
 
-(2) A licensed insurer commits an offence if it fails to comply with subsection (1) and is liable, on summary conviction, to a fine not exceeding $1,000,000.
+(2) A licensed insurer commits an offence if it fails to comply with subsection (1) and is liable, on conviction, to a fine not exceeding $1,000,000.
 
 (3) A specified actuary is entitled to require from a director or an employee of the insurer such information and explanations as he or she thinks necessary for the performance of his or her duties as an actuary.
 
-(4) A director or an employee commits an offence if he or she fails to comply with subsection (3) and is liable, on summary conviction, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $200,000 (or both).
+(4) A director or an employee commits an offence if he or she fails to comply with subsection (3) and is liable, on conviction, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $200,000 (or both).
 
 (5) It is a defence to a director or an employee charged with an offence under subsection (4) if he or she proves that—
 
@@ -1557,6 +1677,13 @@ A licensed insurer must ensure that the auditor's report that is prepared under 
 
 - (a) the appointed actuary; or
 - (b) an actuary that is appointed by or under any of the provisions of this Act to perform or exercise any function, duty, or power in respect of the insurer.
+
+<details><summary>Amendment history</summary>
+
+- Section 80(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 80(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Supply of financial statements
 
@@ -1586,7 +1713,13 @@ A licensed insurer must ensure that the auditor's report that is prepared under 
 
 (5) This section is subject to any exemption under [section 238(1)(a)(iii)](#DLM3005141) in respect of any provision of this section.
 
-(6) A licensed insurer commits an offence if it fails to comply with this section and is liable, on summary conviction, to a fine not exceeding $100,000.
+(6) A licensed insurer commits an offence if it fails to comply with this section and is liable, on conviction, to a fine not exceeding $100,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 81(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2478377"></a>
 
@@ -2255,9 +2388,15 @@ A distribution of shareholders’ or members' capital in relation to a statutory
 
 #### 118 Offence to fail to comply with subpart
 
-(1) A life insurer commits an offence if it fails to comply with this subpart and is liable, on summary conviction, to a fine not exceeding $500,000.
+(1) A life insurer commits an offence if it fails to comply with this subpart and is liable, on conviction, to a fine not exceeding $500,000.
 
 (2) [Section 216](#DLM2478579) (which relates to the liability of directors) does not apply in respect of an offence under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 118(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Exemptions
 
@@ -2311,7 +2450,13 @@ The Bank must in accordance with this Part undertake prudential supervision of l
 
 (5) The Bank may, by a subsequent notice, vary, revoke, or amend a notice.
 
-(6) A licensed insurer commits an offence if the insurer fails to comply with any requirements of the Bank under this section and is liable, on summary conviction, to a fine not exceeding $500,000.
+(6) A licensed insurer commits an offence if the insurer fails to comply with any requirements of the Bank under this section and is liable, on conviction, to a fine not exceeding $500,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 121(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2478460"></a>
 
@@ -2325,10 +2470,16 @@ The Bank may, by notice under [section 121](#DLM2478459), require a licensed ins
 
 (1) An associated person of a licensed insurer must, on being required by the insurer to do so, supply the insurer with information, data, or forecasts relating to the person in order to enable the insurer to comply with a notice under [section 121](#DLM2478459).
 
-(2) A person commits an offence if the person fails to comply with this section and is liable, on summary conviction,—
+(2) A person commits an offence if the person fails to comply with this section and is liable, on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $200,000 (or both):
 - (b) in the case of a body corporate, to a fine not exceeding $500,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 123(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2478462"></a>
 
@@ -2343,10 +2494,16 @@ The Bank may, by notice under [section 121](#DLM2478459), require a licensed ins
 
 (3) The Bank may, by a subsequent notice, vary, revoke, or amend a notice.
 
-(4) A person commits an offence if the person fails to comply with any requirements of the Bank under this section and is liable, on summary conviction,—
+(4) A person commits an offence if the person fails to comply with any requirements of the Bank under this section and is liable, on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $50,000:
 - (b) in the case of a body corporate, to a fine not exceeding $100,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 124(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2478463"></a>
 
@@ -2354,10 +2511,16 @@ The Bank may, by notice under [section 121](#DLM2478459), require a licensed ins
 
 (1) The Bank may, by notice in writing, require a licensed insurer or other person to obtain an audit or a review, by an auditor, actuary, or other person approved by the Bank, of any information, data, or forecasts that the insurer or other person, as the case may be, is required to supply under [section 121](#DLM2478459) or [124](#DLM2478462).
 
-(2) A licensed insurer or other person commits an offence if the insurer or person fails to comply with this section and is liable, on summary conviction,—
+(2) A licensed insurer or other person commits an offence if the insurer or person fails to comply with this section and is liable, on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $50,000:
 - (b) in the case of a body corporate, to a fine not exceeding $100,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 125(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2478464"></a>
 
@@ -2372,10 +2535,16 @@ The Bank may, by notice under [section 121](#DLM2478459), require a licensed ins
 
 (3) An associated person of the licensed insurer must, if required to do so by the insurer, supply information relating to the person in order to enable the insurer to comply with a notice under this section.
 
-(4) A licensed insurer or an associated person of the insurer commits an offence if the insurer or person fails to comply with this section and is liable, on summary conviction,—
+(4) A licensed insurer or an associated person of the insurer commits an offence if the insurer or person fails to comply with this section and is liable, on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $200,000 (or both):
 - (b) in the case of a body corporate, to a fine not exceeding $500,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 126(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2478465"></a>
 
@@ -2426,10 +2595,16 @@ Every auditor or actuary must, before disclosing any information to the Bank und
 - (a) by notice in writing to the licensed insurer or associated person, require the insurer or person to supply to the Bank, within the time specified in the notice, the information or data specified in the notice:
 - (b) appoint, in writing, any suitably qualified person (an **investigator**) to carry out an investigation of the affairs of the licensed insurer or associated person.
 
-(3) A licensed insurer or an associated person commits an offence if the insurer or person fails to comply with any requirement of the Bank under subsection (2)(a) and is liable, on summary conviction,—
+(3) A licensed insurer or an associated person commits an offence if the insurer or person fails to comply with any requirement of the Bank under subsection (2)(a) and is liable, on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $200,000 (or both):
 - (b) in the case of a body corporate, to a fine not exceeding $500,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 130(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2478471"></a>
 
@@ -2478,10 +2653,16 @@ Every auditor or actuary must, before disclosing any information to the Bank und
 - (a) hinders, obstructs, or delays an investigator in the carrying out of an investigation under this Act; or
 - (b) fails to comply with any lawful requirement of an investigator.
 
-(2) A person who commits an offence under this section is liable on summary conviction,—
+(2) A person who commits an offence under this section is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $200,000 (or both):
 - (b) in the case of a body corporate, to a fine not exceeding $500,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 133(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2478474"></a>
 
@@ -2524,7 +2705,13 @@ In any case where it is declared in a final decision given in any proceedings in
 
 (4) An officer or employee of the Bank or an investigator must not publish or disclose any information, data, document, or forecast to which this section applies except for the purposes of, or in connection with, the performance or exercise of any function or power conferred by this Act or any other enactment.
 
-(5) An officer or employee of the Bank or an investigator commits an offence if the officer, employee, or investigator fails to comply with this section and is liable, on summary conviction, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $200,000 (or both).
+(5) An officer or employee of the Bank or an investigator commits an offence if the officer, employee, or investigator fails to comply with this section and is liable, on conviction, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $200,000 (or both).
+
+<details><summary>Amendment history</summary>
+
+- Section 135(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2478477"></a>
 
@@ -2540,10 +2727,16 @@ In any case where it is declared in a final decision given in any proceedings in
   - (ii) necessary or desirable for the performance or exercise of any function or power conferred by any enactment:
 - (c) in the case of a publication or disclosure under [section 135(2)(f)](#DLM2478476), in accordance with the terms and conditions of the consent referred to in that paragraph.
 
-(2) A person commits an offence if the person fails to comply with this section and is liable, on summary conviction,—
+(2) A person commits an offence if the person fails to comply with this section and is liable, on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $200,000 (or both):
 - (b) in the case of a body corporate, to a fine not exceeding $500,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 136(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2478478"></a>
 
@@ -2622,7 +2815,13 @@ The licensed insurer must, after the recovery plan has been approved by the Bank
 
 #### 142 Offence to fail to comply with recovery plan requirements
 
-A licensed insurer commits an offence if it fails to comply with any of [sections 138 to 141](#DLM2478481) and is liable, on summary conviction, to a fine not exceeding $500,000.
+A licensed insurer commits an offence if it fails to comply with any of [sections 138 to 141](#DLM2478481) and is liable, on conviction, to a fine not exceeding $500,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 142: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2478486"></a>
 
@@ -2711,10 +2910,16 @@ A direction given under [section 145](#DLM2478490) may require an associated per
 
 (2) Every person commits an offence who, being an officer or employee of a licensed insurer or of an associated person of a licensed insurer, obstructs, hinders, or prevents the insurer or associated person from giving effect to a direction under this subpart.
 
-(3) Every person who commits an offence under this section is liable on summary conviction,—
+(3) Every person who commits an offence under this section is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $200,000 (or both):
 - (b) in the case of a body corporate, to a fine not exceeding $500,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 148(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2478494"></a>
 
@@ -2766,10 +2971,16 @@ A direction given under [section 145](#DLM2478490) may require an associated per
 
 (4) Nothing in subsection (1) applies to the disclosure or publication of the fact that a direction has been given requiring the actions set out in [section 144(1)(f)](#DLM2478489) or [146(c)](#DLM2478491) for the purpose of giving effect to that direction.
 
-(5) Every person who commits an offence under this section is liable on summary conviction,—
+(5) Every person who commits an offence under this section is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $200,000 (or both):
 - (b) in the case of a body corporate, to a fine not exceeding $500,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 150(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2478496"></a>
 
@@ -2858,9 +3069,15 @@ The Bank may apply under [section 239L](../1993/105-companies-act-1993.md#DLM321
 
 (1) If a compromise under [section 228(1)](../1993/105-companies-act-1993.md#DLM321171) of the Companies Act 1993 has been proposed in respect of a licensed insurer, the insurer must send to the Bank a copy of the notice, statement, and lists referred to in [section 229(2)](../1993/105-companies-act-1993.md#DLM321172) of that Act as soon as practicable after those documents are delivered for registration under that subsection.
 
-(2) A licensed insurer that fails to comply with subsection (1) commits an offence and is liable, on summary conviction, to a fine not exceeding $100,000.
+(2) A licensed insurer that fails to comply with subsection (1) commits an offence and is liable, on conviction, to a fine not exceeding $100,000.
 
 (3) If a person makes an application under [section 232](../1993/105-companies-act-1993.md#DLM321175), [233](../1993/105-companies-act-1993.md#DLM321176), or [236](../1993/105-companies-act-1993.md#DLM321187) of the Companies Act 1993 in respect of a licensed insurer, the Bank may appear and be heard in relation to the application.
+
+<details><summary>Amendment history</summary>
+
+- Section 156(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2478506"></a>
 
@@ -2872,7 +3089,13 @@ The Bank may apply under [section 239L](../1993/105-companies-act-1993.md#DLM321
 - (b) if the insurer is in voluntary administration or liquidation or subject to a deed of company arrangement, the administrator, liquidator, or deed administrator (as the case may be):
 - (c) the Registrar of the High Court in which the application is made.
 
-(2) A licensed insurer commits an offence if it fails to comply with subsection (1) and is liable, on summary conviction, to a fine not exceeding $100,000.
+(2) A licensed insurer commits an offence if it fails to comply with subsection (1) and is liable, on conviction, to a fine not exceeding $100,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 157(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2478507"></a>
 
@@ -3200,7 +3423,7 @@ The Bank must, as soon as practicable after the making of an Order in Council un
 The following provisions of the [Corporations (Investigation and Management) Act 1989](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144263) apply for the purposes of this subpart with all necessary modifications as if a person declared to be subject to statutory management under this subpart were a corporation declared to be subject to statutory management under that Act:
 
 - (a) [section 42](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144948) (which relates to a moratorium):
-- (b) [section 43](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144953) (which contains a prohibition against the removal of assets), except that a person who commits an offence under section 43(2) is liable on summary conviction,—
+- (b) [section 43](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144953) (which contains a prohibition against the removal of assets), except that a person who commits an offence under section 43(2) is liable on conviction,—
   - (i) in the case of an individual, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $200,000 (or both):
   - (ii) in the case of a body corporate, to a fine not exceeding $500,000:
 - (c) [section 44](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144954) (which relates to the statutory manager suspending payment of money owing):
@@ -3224,6 +3447,12 @@ The following provisions of the [Corporations (Investigation and Management) Act
 - (u) [sections 67](../1989/11-corporations-investigation-and-management-act-1989.md#DLM145325) and [68](../1989/11-corporations-investigation-and-management-act-1989.md#DLM145326) (which relate to a duty to deliver books and property to the statutory manager and an offence to destroy, alter, or conceal records):
 - (v) [section 69](../1989/11-corporations-investigation-and-management-act-1989.md#DLM145328) (which relates to a duty to report offences):
 - (w) [sections 71](../1989/11-corporations-investigation-and-management-act-1989.md#DLM145330) and [71A](../1989/11-corporations-investigation-and-management-act-1989.md#DLM145336) (which relates to the application of other Acts).
+
+<details><summary>Amendment history</summary>
+
+- Section 180(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2478539"></a>
 
@@ -3454,7 +3683,13 @@ A licensed insurer, an associated person of a licensed insurer, or a subsidiary 
 
 (1) A Lloyd's underwriter must not carry on business in New Zealand that involves entering into contracts of insurance as an insurer with New Zealand policyholders unless Lloyd's holds a licence issued under [section 203](#DLM3005134) or [205](#DLM2478566).
 
-(2) A Lloyd's underwriter who fails to comply with subsection (1) commits an offence and is liable, on summary conviction, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $200,000 (or both).
+(2) A Lloyd's underwriter who fails to comply with subsection (1) commits an offence and is liable, on conviction, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $200,000 (or both).
+
+<details><summary>Amendment history</summary>
+
+- Section 200(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2478560"></a>
 
@@ -3469,7 +3704,13 @@ A licensed insurer, an associated person of a licensed insurer, or a subsidiary 
 
 (3) Lloyd's must provide to the Bank the information that is required by the Bank to assist it in determining the application.
 
-(4) Lloyd's commits an offence if it provides false or misleading information to the Bank for the purposes of the application and is liable, on summary conviction, to a fine not exceeding $1,000,000.
+(4) Lloyd's commits an offence if it provides false or misleading information to the Bank for the purposes of the application and is liable, on conviction, to a fine not exceeding $1,000,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 201(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2478561"></a>
 
@@ -3571,11 +3812,17 @@ A licensed insurer, an associated person of a licensed insurer, or a subsidiary 
 - (c) the conditions of the licence:
 - (d) the directions given under section 209.
 
-(3) Lloyd's commits an offence and is liable, on summary conviction, to a fine not exceeding $500,000 if Lloyd's fails to comply with subsection (1) or (2).
+(3) Lloyd's commits an offence and is liable, on conviction, to a fine not exceeding $500,000 if Lloyd's fails to comply with subsection (1) or (2).
 
 (4) If the Bank is satisfied that Lloyd's has persistently or seriously failed to comply with subsection (1) or (2) or [section 210](#DLM2478571) or [211](#DLM2478572), the Bank may, by written notice to Lloyd's, cancel its licence.
 
 (5) The Bank may, for the purpose of facilitating a cancellation under subsection (4), direct a Lloyd's underwriter to arrange, subject to the Bank’s approval, to assign the underwriter's liabilities under contracts of insurance with New Zealand policyholders to 1 or more licensed insurers (and for that purpose, [sections 31(2) to (5)](#DLM2478301), [32](#DLM2478302), and [33](#DLM2478303) apply with any necessary modifications).
+
+<details><summary>Amendment history</summary>
+
+- Section 207(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2478569"></a>
 
@@ -3662,7 +3909,13 @@ Nothing in this Act authorises the carrying on by a Lloyd's underwriter of any b
 - (a) permitting the overseas supervisor to conduct an inspection of that person; or
 - (b) supplying the overseas supervisor with the required information, data, or forecasts within the time, and at the place, specified in the notice.
 
-(2) A licensed insurer that is an overseas person commits an offence if the person fails to comply in any respect with any requirements notified by the Bank under [section 213](#DLM2478575) and is liable, on summary conviction, to a fine not exceeding $500,000.
+(2) A licensed insurer that is an overseas person commits an offence if the person fails to comply in any respect with any requirements notified by the Bank under [section 213](#DLM2478575) and is liable, on conviction, to a fine not exceeding $500,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 214(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Offences
 
@@ -3676,12 +3929,18 @@ Nothing in this Act authorises the carrying on by a Lloyd's underwriter of any b
 - (b) supplies to the Bank or an investigator any document knowing it to contain any declaration or representation of that kind; or
 - (c) supplies to the Bank or an investigator a document knowing that it is not genuine.
 
-(2) Every person who commits an offence under this section is liable on summary conviction,—
+(2) Every person who commits an offence under this section is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $200,000:
 - (b) in the case of a body corporate, to a fine not exceeding $500,000.
 
 (3) This section does not apply in the case of [section 17(4)](#DLM2478281) or [201(4)](#DLM2478560).
+
+<details><summary>Amendment history</summary>
+
+- Section 215(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2478579"></a>
 
@@ -3724,10 +3983,16 @@ If a body corporate is convicted of an offence under this Act, every director of
 
 **overseas company** means an overseas company that is required to be registered or deemed to be registered under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
 
-(3) A New Zealand person or an overseas company that fails to comply with this section commits an offence and is liable, on summary conviction,—
+(3) A New Zealand person or an overseas company that fails to comply with this section commits an offence and is liable, on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $50,000:
 - (b) in the case of a body corporate, to a fine not exceeding $200,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 218(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2478588"></a>
 
@@ -3747,10 +4012,16 @@ If a body corporate is convicted of an offence under this Act, every director of
 - (d) reinsurance:
 - (e) any term whose meaning is the same as, or similar to, that of any term in paragraphs (a) to (d).
 
-(3) A New Zealand person or an overseas company that fails to comply with this section commits an offence and is liable, on summary conviction,—
+(3) A New Zealand person or an overseas company that fails to comply with this section commits an offence and is liable, on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $50,000:
 - (b) in the case of a body corporate, to a fine not exceeding $200,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 219(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2478589"></a>
 
@@ -3918,10 +4189,16 @@ If a body corporate is convicted of an offence under this Act, every director of
 
 #### 228 Offence for banned person to participate in insurance business in breach of order
 
-A person commits an offence if the person fails to comply with an order under [section 222](#DLM1886301) and is liable, on summary conviction,—
+A person commits an offence if the person fails to comply with an order under [section 222](#DLM1886301) and is liable, on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $200,000 (or both):
 - (b) in the case of a body corporate, to a fine not exceeding $1,000,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 228: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Notice and service
 
@@ -4881,88 +5158,11 @@ Item relating to the Life Insurance Act 1908 in [Part 2](../1957/87-summary-proc
 
 [Clause 13(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of Schedule 5: omit “actuarial” and substitute “appointed actuary's”.
 
-**Search and Surveillance Act 2012**
-
-2012-04-05
-
-see section 2
-
-<a id="DLM4844304"></a>
-
-#### 1 Title
-
-This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
-
-<a id="DLM4844305"></a>
-
-#### 2 Commencement
-
-(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
-
-(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
-
-(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
-
-(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
-
-<details><summary>Amendment history</summary>
-
-- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
-
-</details>
-
-<a id="DLM4844308"></a>
-
-## Part 1 General provisions
-
-<a id="DLM4844309"></a>
-
-#### 5 Purpose
-
-The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
-
-- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
-- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
-- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
-
-<a id="DLM4844310"></a>
-
-## Part 5 Amendments, repeals, and miscellaneous provisions
-
-<a id="DLM4844311"></a>
-
-### Subpart 4 Regulation-making powers, transitional provisions, and review provision
-
-### Transitional provisions
-
-<a id="DLM4844313"></a>
-
-#### 351 Transitional provision relating to provisions brought into force under section 2
-
-(1) Despite any amendment in Part 5 of this Act,—
-
-- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
-
-(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
-
-(3) In this section,—
-
-**authorising Act** means an Act amended by Part 5
-
-**continuing warrant** means a warrant or other authority issued under an authorising Act—
-
-- (a) before the relevant commencement; or
-- (b) on or after that date on an application made before that date
-
-**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
-
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Insurance (Prudential Supervision) Act 2010. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Insurance (Prudential Supervision) Act 2010. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5004,6 +5204,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 265](../2012/24-search-and-surveillance-act-2012.md#DLM4356321)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Insurance (Prudential Supervision) Act Commencement Order (No 2) 2010](../../../secondary-legislation/pco-drafted/2010/446-insurance-prudential-supervision-act-commencement-order-no-2-2010.md#DLM3380900) (SR 2010/446)
 
