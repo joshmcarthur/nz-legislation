@@ -9,9 +9,9 @@ assent: "1986-04-28"
 
 # Commerce Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2013-06-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 June 2013
+**Version as at:** 1 July 2013
 
 **Assent:** 28 April 1986
 
@@ -558,7 +558,7 @@ Trade Practices Act 1974 s 4M (Aust)
 
 (1A) Subsection (1) applies despite [section 28(1)(b)](../2004/115-crown-entities-act-2004.md#DLM329954) of the Crown Entities Act 2004.
 
-(2) An associate member shall be appointed only in relation to a matter or a class of matters to be specified in that member's notice of appointment, and for such period, not exceeding 5 years, as is specified in that instrument.
+(2) An associate member shall be appointed only in relation to a matter or a class of matters to be specified in that member's notice of appointment, and for such period, not exceeding 5 years, as is specified in that notice.
 
 (3) Subject to subsection (4), an associate member shall be deemed to be a member of the Commission for the purposes of the performance or exercise of any function, duty, or power of a member of the Commission under this Act or any other Act; and except where this section or the context otherwise requires, a reference in this Act or in any other Act to a member of the Commission must be construed as including a reference to an associate member.
 
@@ -5085,7 +5085,7 @@ Trade Practices Act 1974 s 90A(1), (2), (5), (6), (13) (Aust)
 - (c) a person participating in the conference in accordance with paragraph (b) is entitled to have another person or other persons present to assist him:
 - (d) no other person is entitled to be present.
 
-(2) The Commission may require any employee of the Commission to attend a conference called under [section 62](#DLM89050) where in the opinion of the Commission that officer may assist the Commission in the determination of the application.
+(2) The Commission may require any employee of the Commission to attend a conference called under [section 62](#DLM89050) where in the opinion of the Commission that employee may assist the Commission in the determination of the application.
 
 (3) At every conference called under [section 62](#DLM89050) the Commission shall provide for as little formality and technicality as the requirements of this Act and a proper consideration of the application permits.
 
@@ -5919,11 +5919,12 @@ The court may make an order that a person must not, without the leave of the cou
 
 (2) A person who commits an offence against subsection (1) is liable on conviction to imprisonment for a term not exceeding 5 years or to a fine not exceeding $200,000.
 
-(3) The offence is triable on indictment.
+(3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 80E: inserted, on 26 May 2001, by [section 18](../2001/32-commerce-amendment-act-2001.md#DLM92288) of the Commerce Amendment Act 2001 (2001 No 32).
+- Section 80E(3): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -6246,13 +6247,15 @@ For the purposes of [sections 85A](#DLM1688003) and [85B](#DLM1688004), the cour
 - (a) the person, knowing that particular goods or services are subject to information disclosure regulation, intentionally contravenes any information disclosure requirement relating to those goods or services; or
 - (b) the person is subject to an order under [section 86A](#DLM1688026) and fails to comply with the order by the date, or within the period, specified.
 
-(2) A person who commits an offence under subsection (1) is liable on summary conviction to a fine not exceeding $200,000 in the case of an individual, or $1,000,000 in the case of a body corporate.
+(2) A person who commits an offence under subsection (1) is liable on conviction to a fine not exceeding $200,000 in the case of an individual, or $1,000,000 in the case of a body corporate.
 
-(3) Despite [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, proceedings for an offence under subsection (1)(a) may be commenced at any time within 3 years after the contravention occurred.
+(3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 86B: inserted, on 14 October 2008, by [section 15](../2008/70-commerce-amendment-act-2008.md#DLM1432018) of the Commerce Amendment Act 2008 (2008 No 70).
+- Section 86B(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 86B(3): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -6347,13 +6350,15 @@ For the purposes of [sections 85A](#DLM1688003) and [85B](#DLM1688004), the cour
 - (a) the person, knowing that particular goods or services are subject to price-quality regulation, intentionally contravenes a price-quality requirement in respect of the goods or services; or
 - (b) the person is subject to an order under [section 87C(1)(b)](#DLM1688043) and fails to comply with the order.
 
-(2) A person who commits an offence under subsection (1) is liable on summary conviction to a fine not exceeding $200,000 in the case of an individual, or $1,000,000 in the case of a body corporate.
+(2) A person who commits an offence under subsection (1) is liable on conviction to a fine not exceeding $200,000 in the case of an individual, or $1,000,000 in the case of a body corporate.
 
-(3) Despite [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, proceedings for an offence under subsection (1)(a) may be commenced at any time within 3 years after the contravention occurred.
+(3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 87B: inserted, on 14 October 2008, by [section 15](../2008/70-commerce-amendment-act-2008.md#DLM1432018) of the Commerce Amendment Act 2008 (2008 No 70).
+- Section 87B(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 87B(3): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -6796,7 +6801,7 @@ The Commission may exercise any power under [sections 98](#DLM89917) and [98A](#
 - (a) refuses or fails, without reasonable excuse, to comply with a requirement referred to in subsection (1); or
 - (b) in purported compliance with such a requirement, furnishes information or produces a document knowing it to be false or misleading—
 
-commits an offence and is liable on summary conviction to a fine not exceeding $10,000 in the case of an individual, or $30,000 in the case of a body corporate.
+commits an offence and is liable on conviction to a fine not exceeding $10,000 in the case of an individual, or $30,000 in the case of a body corporate.
 
 <details><summary>Amendment history</summary>
 
@@ -6804,6 +6809,7 @@ commits an offence and is liable on summary conviction to a fine not exceeding $
 - Section 99A heading: amended, on 2 September 1996, by section 9 of the Commerce Amendment Act 1996 (1996 No 113).
 - Section 99A(1): amended, on 2 September 1996, by section 9 of the Commerce Amendment Act 1996 (1996 No 113).
 - Section 99A(2): amended, on 2 September 1996, by section 9 of the Commerce Amendment Act 1996 (1996 No 113).
+- Section 99A(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -7116,11 +7122,12 @@ The Commission must not provide information to an overseas regulator that the Co
 
 (3) On the expiry of any order made under subsection (1), the provisions of the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) shall apply in respect of any information, document, or evidence that was the subject of that order.
 
-(4) Every person who, contrary to any order made by the Commission under subsection (1), publishes or communicates any information or document or evidence commits an offence and is liable, on summary conviction, to a fine not exceeding $4,000 in the case of a person not being a body corporate, and $12,000 in the case of a body corporate.
+(4) Every person who, contrary to any order made by the Commission under subsection (1), publishes or communicates any information or document or evidence commits an offence and is liable, on conviction, to a fine not exceeding $4,000 in the case of a person not being a body corporate, and $12,000 in the case of a body corporate.
 
 <details><summary>Amendment history</summary>
 
 - Section 100: substituted, on 1 April 1987, by [section 25(1)](../1987/8-official-information-amendment-act-1987.md#DLM101353) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 100(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -7187,7 +7194,7 @@ The Commission must not provide information to an overseas regulator that the Co
 - (c) refuse to answer any question; or
 - (d) refuse to produce to the Commission any book or document that that person is required to produce.
 
-(4) Any person who contravenes subsection (1) or subsection (2) or subsection (3) commits an offence and is liable on summary conviction to a fine not exceeding $10,000 in the case of an individual, or $30,000 in the case of a body corporate.
+(4) Any person who contravenes subsection (1) or subsection (2) or subsection (3) commits an offence and is liable on conviction to a fine not exceeding $10,000 in the case of an individual, or $30,000 in the case of a body corporate.
 
 (5) Proceedings for an offence against subsection (4) may be commenced within 6 months after the matter giving rise to the contravention was discovered or ought reasonably to have been discovered.
 
@@ -7195,6 +7202,7 @@ The Commission must not provide information to an overseas regulator that the Co
 
 - Section 103: substituted, on 1 July 1990, by [section 37](../1990/41-commerce-amendment-act-1990.md#DLM210491) of the Commerce Amendment Act 1990 (1990 No 41).
 - Section 103(1)(a): amended, on 14 October 2008, by [section 23](../2008/70-commerce-amendment-act-2008.md#DLM1432039) of the Commerce Amendment Act 2008 (2008 No 70).
+- Section 103(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 103(5): added, on 26 May 2001, by [section 25](../2001/32-commerce-amendment-act-2001.md#DLM92711) of the Commerce Amendment Act 2001 (2001 No 32).
 
 </details>
@@ -7940,7 +7948,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 ### 1 General
 
-This is a reprint of the Commerce Act 1986. The reprint incorporates all the amendments to the Act as at 13 June 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Commerce Act 1986. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -7987,6 +7995,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 Search and Surveillance Act 2012 (2012 No 24): [section 313](../2012/24-search-and-surveillance-act-2012.md#DLM2137099)
 
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
+
 [Commerce (Part 4 Regulation—Gas Pipeline Services) Order 2011](../../../secondary-legislation/pco-drafted/2011/274-commerce-part-4-regulationgas-pipeline-services-order-2011.md#DLM3893410) (SR 2011/274)
 
 Electricity Industry Act 2010 (2010 No 116): [sections 146–156](../2010/116-electricity-industry-act-2010.md#DLM2634577)
@@ -8015,8 +8025,6 @@ Commerce Amendment Act 2001 (2001 No 32)
 
 New Zealand Public Health and Disability Act 2000 (2000 No 91): [section 107](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md)
 
-District Courts Amendment Act 1998 (1998 No 76): [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md)
-
 Commerce Amendment Act 1996 (1996 No 113)
 
 Copyright Act 1994 (1994 No 143): [section 236(1)](../1994/143-copyright-act-1994.md#DLM347117)
@@ -8037,7 +8045,7 @@ Port Companies Amendment Act 1990 (1990 No 120): section 11(1)
 
 Commerce Amendment Act 1990 (1990 No 41)
 
-Civil Aviation Amendment Act 1987 (1987 No 12): sections 2(3), [43(1)](../1990/41-commerce-amendment-act-1990.md#DLM210497)
+Civil Aviation Amendment Act 1987 (1987 No 12): section 2(3)
 
 Official Information Amendment Act 1987 (1987 No 8): [section 25(1)](../1987/8-official-information-amendment-act-1987.md#DLM101353)
 
