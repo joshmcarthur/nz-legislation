@@ -9,11 +9,17 @@ assent: "2009-08-22"
 
 # Eden Park Trust Amendment Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2009/1-eden-park-trust-amendment-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/2009/1-eden-park-trust-amendment-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/2009/1-eden-park-trust-amendment-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/private/2009/1/en/2009-08-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2009/1-eden-park-trust-amendment-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/2009/1-eden-park-trust-amendment-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/2009/1-eden-park-trust-amendment-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/private/2009/1/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2013
 
 **Assent:** 22 August 2009
 
 **Commencement:** see section 2
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 <a id="DLM1919714"></a>
 
@@ -53,7 +59,7 @@ This Act comes into force on the 30th day after the date on which it receives th
 
 #### 3 Principal Act amended
 
-This [Part](#DLM1919719) amends the [Eden Park Trust Act 1955](../1955/3-eden-park-trust-act-1955.md#DLM102009).
+This Part amends the [Eden Park Trust Act 1955](../1955/3-eden-park-trust-act-1955.md#DLM102009).
 
 2009-09-21
 
@@ -139,7 +145,7 @@ This [Part](#DLM1919719) amends the [Eden Park Trust Act 1955](../1955/3-eden-pa
 
 #### 11 New Schedule substituted
 
-[Schedules 1 to 3](../1955/3-eden-park-trust-act-1955.md#DLM102063) are repealed and the Schedule set out in the Schedule of this Act is substituted.
+[Schedules 1 to 3](../1955/3-eden-park-trust-act-1955.md#DLM102063) are repealed and the Schedule set out in the [Schedule](#DLM1919750) of this Act is substituted.
 
 <a id="DLM1919741"></a>
 
@@ -165,9 +171,15 @@ This [Part](#DLM1919719) amends the [Eden Park Trust Act 1955](../1955/3-eden-pa
 
 **former trustees** means any person who held office as a trustee under the principal Act before the commencement of this Act
 
-**offence** means any act or omission for which anyone can be punished under the [Crimes Act 1961](../../public/1961/43-crimes-act-1961.md#DLM327381) or under any other enactment, whether on conviction on indictment or on summary conviction
+**offence** means any act or omission for which anyone can be punished on conviction under the [Crimes Act 1961](../../public/1961/43-crimes-act-1961.md#DLM327381) or any other enactment
 
 **Trust Board** has the same meaning as in [section 2(1)](../1955/3-eden-park-trust-act-1955.md#DLM102017) of the principal Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 12(4) **offence**: replaced, on 1 July 2013, by [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1919749"></a>
 
@@ -192,8 +204,8 @@ This [Part](#DLM1919719) amends the [Eden Park Trust Act 1955](../1955/3-eden-pa
 >
 > ###### INTRODUCTION
 >
-> - A The Eden Park Trust Board is constituted under the [Eden Park Trust Act 1955](../1955/3-eden-park-trust-act-1955.md#DLM102009) and amended by the Eden Park Trust Amendment Act 2009.
-> - B The Trustees are those persons named in [Section 21](#DLM1923876) of the Deed.
+> - A The Eden Park Trust Board is constituted under the Eden Park Trust Act 1955 and amended by the Eden Park Trust Amendment Act 2009.
+> - B The Trustees are those persons named in Section 21 of the Deed.
 > - C In 1912 ACA purchased land from the Eden Cricket Club comprising most of Eden Park through the support of a number of cricket enthusiasts who acted as guarantors for the necessary loan and became trustees of Eden Park. The land was then leased to ARU for the winter period from 1 January 1914. ARU financed the grandstand built in 1913 and ACA financed the Members Stand built in 1914.
 > - D In 1926 a deed of agreement vested control of Eden Park in a Board of Control, comprising three members each from the trustees of Eden Park, ACA and ARU. In 1955 the Eden Park Trust Act was enacted setting down the legal ownership of Eden Park and the rules by which it was administered.
 > - E In 2007 an agreement was made between the Crown, the Eden Park Trust Board and the Eden Park Board of Control whereby the Crown undertook to underwrite an amount not exceeding $190 million for the redevelopment of Eden Park with the proviso that the redevelopment be under the control of a Redevelopment Board, and that new governance arrangements for Eden Park be agreed.
@@ -215,9 +227,9 @@ This [Part](#DLM1919719) amends the [Eden Park Trust Act 1955](../1955/3-eden-pa
 >
 > **Eden Park** means the multi-purpose sporting and cultural venue located on the Primary Land, together with such other lands from time to time comprised in the Trust Assets and the grandstands, buildings, structures, fences, and appointments from time to time within, upon, or about such lands;
 >
-> **GST** means goods and services tax charged under the [Goods and Services Tax Act 1985](../../public/1985/141-goods-and-services-tax-act-1985.md#DLM81034) and any tax imposed in substitution for that tax;
+> **GST** means goods and services tax charged under the Goods and Services Tax Act 1985 and any tax imposed in substitution for that tax;
 >
-> **Financial Year** means the period referred to in [clause 15.1](#DLM1923870);
+> **Financial Year** means the period referred to in clause 15.1;
 >
 > **Force Majeure Event** means any major event or circumstance beyond the control of the Trustees which could potentially jeopardise the solvency of Eden Park including any:
 >
@@ -239,11 +251,11 @@ This [Part](#DLM1919719) amends the [Eden Park Trust Act 1955](../1955/3-eden-pa
 >
 > **No. 2 Ground** means the outer and westernmost playing area and includes all surrounding grandstands and other spectator facilities and all associated player and media facilities;
 >
-> **Objects** means the objects of the Trust as set out at [clause 4.1](#DLM1923859);
+> **Objects** means the objects of the Trust as set out at clause 4.1;
 >
 > **Permanent Associated Facilities** means the office space and associated technology infrastructure for ACA executive, staff and management, six portable pitch trays, the ACA High Performance Centre and the outdoor turf net training centre and associated car parking;
 >
-> **Preferential Use Right** means the first right to use the relevant part of the Trust Assets over the period specified within this deed unless written confirmation has been given by the right holder to the Trust in accordance with [clause 6.6(c)](#DLM1923861) that a booking may be accepted from another party;
+> **Preferential Use Right** means the first right to use the relevant part of the Trust Assets over the period specified within this deed unless written confirmation has been given by the right holder to the Trust in accordance with clause 6.6(c) that a booking may be accepted from another party;
 >
 > **Primary Land** means all that parcel of land more particularly described in the Schedule to this deed;
 >
@@ -254,8 +266,8 @@ This [Part](#DLM1919719) amends the [Eden Park Trust Act 1955](../1955/3-eden-pa
 > - (a) the Crown or any Minister or employee of the Crown or any company or other entity owned or controlled by the Crown;
 > - (b) the ARU and the ACA and any employee or officer of either of them;
 > - (c) any of the Trustees from time to time;
-> - (d) any spouse or partner (as defined in the [Property (Relationships) Act 1976](../../public/1976/166-matrimonial-property-act-1976.md#DLM440944)) or child of a Trustee; or
-> - (e) any company, partnership, trust, or other entity in which a Trustee or any spouse or partner (as defined in the [Property (Relationships) Act 1976](../../public/1976/166-matrimonial-property-act-1976.md#DLM440944)) or child of a Trustee is financially interested, whether as a shareholder, partner, director, employee, beneficiary or otherwise;
+> - (d) any spouse or partner (as defined in the Property (Relationships) Act 1976) or child of a Trustee; or
+> - (e) any company, partnership, trust, or other entity in which a Trustee or any spouse or partner (as defined in the Property (Relationships) Act 1976) or child of a Trustee is financially interested, whether as a shareholder, partner, director, employee, beneficiary or otherwise;
 >
 > **Seasonal Associated Facilities** means the player and lounge facilities in the West Stand on the No. 2 Ground, the Cricket Society Lounge and Grandstand, the electronic Score Board, the Indoor School Grandstand including the spectator facilities on the Western side of the West Stand and the associated car parking;
 >
@@ -281,11 +293,11 @@ This [Part](#DLM1919719) amends the [Eden Park Trust Act 1955](../1955/3-eden-pa
 >
 > #### 2 DECLARATION OF THE TRUST
 >
-> (2.1) The Trustees declare and acknowledge that the Trustees shall continue to stand possessed of the Trust Assets upon the trusts, and with and subject to the powers and discretions, contained or implied in this deed, as varied from the initial trusts, powers and discretions pursuant to the [Eden Park Trust Act 1955](../1955/3-eden-park-trust-act-1955.md#DLM102009).
+> (2.1) The Trustees declare and acknowledge that the Trustees shall continue to stand possessed of the Trust Assets upon the trusts, and with and subject to the powers and discretions, contained or implied in this deed, as varied from the initial trusts, powers and discretions pursuant to the Eden Park Trust Act 1955.
 >
 > (2.2) The Trust Assets shall be held on trust by the Trustees and shall be managed and administered on the terms contained in this deed.
 >
-> (2.3) The Trust shall continue until terminated under [clause 17](#DLM1923872).
+> (2.3) The Trust shall continue until terminated under clause 17.
 >
 > (3) **NAME OF THE TRUST**
 >
@@ -308,10 +320,10 @@ This [Part](#DLM1919719) amends the [Eden Park Trust Act 1955](../1955/3-eden-pa
 >
 > (5.1) In addition to the powers conferred on the Trustees by law, the Trustees shall, subject to any restrictions in this deed, have the widest possible powers and discretions to achieve the Objects of the Trust and shall be empowered to exercise all the rights, powers and privileges in relation to the Trust Assets and may incur all the liabilities and obligations of a natural person of full age and capacity.
 >
-> (5.2) Without in any way limiting the wide powers conferred by [clause 5.1](#DLM1923860) the Trustees shall:
+> (5.2) Without in any way limiting the wide powers conferred by clause 5.1 the Trustees shall:
 >
 > - (a) have power to invest the Trust Assets and the income from the Trust Assets not immediately required for the Objects of the Trust;
-> - (b) in making any investment exercise the care, diligence and skill required of a prudent trustee as set out in the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md), provided that no Trustee shall be liable for any breach of trust merely because the investments of the Trust Assets are not diversified;
+> - (b) in making any investment exercise the care, diligence and skill required of a prudent trustee as set out in the Trustee Act 1956, provided that no Trustee shall be liable for any breach of trust merely because the investments of the Trust Assets are not diversified;
 > - (c) have power to sell, lease, or licence the whole or any part of the Trust Assets provided that any sale or lease (other than a lease in the ordinary course of business) of Primary Land shall require High Court approval unless the Trustees have unanimously agreed otherwise. If High Court approval is required, notice of the application to the High Court shall be given to ACA, ARU and such other person or bodies as the High Court shall direct shall be entitled to be heard on any such application;
 > - (d) have the power to employ or otherwise contract with any person or entity on such terms as the Trustees consider appropriate to do any act of whatever nature relating to the Trust and its administration;
 > - (e) have the power to determine all questions and matters of doubt which arise in the course of the administration of the Trust; and
@@ -323,7 +335,7 @@ This [Part](#DLM1919719) amends the [Eden Park Trust Act 1955](../1955/3-eden-pa
 >
 > #### 6 TRUSTEES’ RESPONSIBILITIES
 >
-> (6.1) The Trustees shall have overall control of and responsibility for the governance of the Trust. The Trustees will perform all of their responsibilities under this deed in a prudent manner and shall exercise the care, diligence and skill that a prudent person of business would exercise in managing the affairs of others, subject to [clause 5.2(b)](#DLM1923860).
+> (6.1) The Trustees shall have overall control of and responsibility for the governance of the Trust. The Trustees will perform all of their responsibilities under this deed in a prudent manner and shall exercise the care, diligence and skill that a prudent person of business would exercise in managing the affairs of others, subject to clause 5.2(b).
 >
 > (6.2) The Trustees shall devote adequate and sufficient time, attention and resources to carry out their obligations under this deed to ensure that the Trust achieves its Objects.
 >
@@ -373,7 +385,7 @@ This [Part](#DLM1919719) amends the [Eden Park Trust Act 1955](../1955/3-eden-pa
 >
 > (8) **TRUSTS OF CAPITAL**
 >
-> (8.1) At any time the Trustees may or may decide to (subject to [clause 5.2(c)](#DLM1923860)), pay, apply or appropriate as much of the capital of the Trust Assets as they think fit for or towards one or more of the Objects of the Trust having taken into account the Trustees' obligations under [clauses 6](#DLM1923861) and [7.1](#DLM1923862). If the Trustees provide for more than one such Object they need not treat each Object equally. Any payment, application or appropriation of capital may be made either in addition to or in place of any payment, application or appropriation of income.
+> (8.1) At any time the Trustees may or may decide to (subject to clause 5.2(c)), pay, apply or appropriate as much of the capital of the Trust Assets as they think fit for or towards one or more of the Objects of the Trust having taken into account the Trustees' obligations under clauses 6 and 7.1. If the Trustees provide for more than one such Object they need not treat each Object equally. Any payment, application or appropriation of capital may be made either in addition to or in place of any payment, application or appropriation of income.
 >
 > (9) **CONTROLS ON EXERCISE OF POWERS**
 >
@@ -427,13 +439,13 @@ This [Part](#DLM1919719) amends the [Eden Park Trust Act 1955](../1955/3-eden-pa
 >
 > (15.1) The Trustees shall ensure that full and correct accounts of all the financial transactions of the Trust and the Trust Assets, liabilities and funds are kept giving a true and fair view of the financial position of the Trust. The Financial Year for the Trust shall commence on the 1st day of November in each year and end on the 31st day of October in the following year.
 >
-> (15.2) At the end of each Financial Year the Trustees shall prepare accounts for the Trust which comply with the requirements of the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md), or any other generally accepted accounting practices which may from time to time replace that Act. The Trustees will have those accounts audited by a chartered accountant firm appointed for that purpose.
+> (15.2) At the end of each Financial Year the Trustees shall prepare accounts for the Trust which comply with the requirements of the Financial Reporting Act 1993, or any other generally accepted accounting practices which may from time to time replace that Act. The Trustees will have those accounts audited by a chartered accountant firm appointed for that purpose.
 >
 > (15.3) The Trustees shall ensure that within three months of the end of each Financial Year an annual report including financial statements and audit report is prepared on the activities of the Trust for the past Financial Year, including a comparison of performance of the Trust with its objectives. The report shall be copied to the ARU and ACA.
 >
 > #### 16 ALTERATION TO THE DEED
 >
-> (16.1) The Trustees may alter, rescind or add to the provisions of this deed by Special Resolution of the Trustees provided however no change can be made to [sections 4](#DLM1923859), [5](#DLM1923860), [6](#DLM1923861), [16](#DLM1923871), [17](#DLM1923872), [20](#DLM1923875) or the definitions of "Primary Land" or "Special Resolution" unless made by unanimous resolution of the Trustees.
+> (16.1) The Trustees may alter, rescind or add to the provisions of this deed by Special Resolution of the Trustees provided however no change can be made to sections 4, 5, 6, 16, 17, 20 or the definitions of "Primary Land" or "Special Resolution" unless made by unanimous resolution of the Trustees.
 >
 > (16.2) At least 28 days’ notice of intention to make any amendment to this deed must be given to all Trustees.
 >
@@ -528,9 +540,9 @@ This [Part](#DLM1919719) amends the [Eden Park Trust Act 1955](../1955/3-eden-pa
 >
 > #### 22 PROCEEDINGS OF TRUSTEES
 >
-> (22.1) Subject to this deed the Trustees may meet together for the dispatch of business and may adjourn or otherwise regulate their meetings as they think fit. With the exception of the Annual Meeting under [clause 23.4](#DLM1923878), meetings of Trustees shall not be open to the public.
+> (22.1) Subject to this deed the Trustees may meet together for the dispatch of business and may adjourn or otherwise regulate their meetings as they think fit. With the exception of the Annual Meeting under clause 23.4, meetings of Trustees shall not be open to the public.
 >
-> (22.2) At any meeting of the Trustees the chairperson of the Trust shall preside or in the absence of the chairperson of the Trust (including in the circumstances contemplated by [clause 11.2](#DLM1923866)) the Trustees may elect one of the Trustees to preside.
+> (22.2) At any meeting of the Trustees the chairperson of the Trust shall preside or in the absence of the chairperson of the Trust (including in the circumstances contemplated by clause 11.2) the Trustees may elect one of the Trustees to preside.
 >
 > (22.3) In the event of an equality of votes, the chairperson shall have a second or casting vote.
 >
@@ -642,14 +654,49 @@ This [Part](#DLM1919719) amends the [Eden Park Trust Act 1955](../1955/3-eden-pa
 | 663m² | Lot 127 Deposited Plan 3513 being all the land contained in NA 161/288. |
 | 701m² | Lot 126 and Part Lot 125 Deposited Plan 3513 being all the land contained in NA 413/2. |
 
-**Legislative history**
+**Notes**
 
-2009-03-26 Introduction (Bill 23–1)
+### 1 General
 
-2009-05-06 First reading and referral to Government Administration Committee
+This is a reprint of the Eden Park Trust Amendment Act 2009. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
-2009-07-27 Reported from Government Administration Committee (Bill 23–2)
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-2009-08-19 Second reading, third reading
+### 2 Status of reprints
 
-2009-08-22 Royal assent
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
