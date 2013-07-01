@@ -9,9 +9,9 @@ assent: "1965-09-17"
 
 # Building Societies Act 1965
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/22-building-societies-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1965/22-building-societies-act-1965.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1965/22-building-societies-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/public/1965/22/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/22-building-societies-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1965/22-building-societies-act-1965.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1965/22-building-societies-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/public/1965/22/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 17 September 1965
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Economic Development.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 An Act to consolidate and amend certain enactments of the General Assembly relating to building societies
 
@@ -124,7 +124,7 @@ An Act to consolidate and amend certain enactments of the General Assembly relat
 
 (2) For the purposes of [Part 7A](#DLM372307), **conversion date** means the date shown on the certificate of incorporation of a society as a company under the Companies Act 1955 or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), as the case may be, issued pursuant to [section 113D](#DLM372317).
 
-(3) For the purposes of any enactment in this Act which provides that an officer of a society who is in default shall be liable to imprisonment or to a fine, the expression **officer who is in default** means any officer of the society who knowingly and wilfully authorises or permits the default, refusal, or contravention mentioned in the enactment.
+(3) For the purposes of any enactment in this Act which provides that an officer of a society who is in default shall be liable on conviction to imprisonment or to a fine, the expression **officer who is in default** means any officer of the society who knowingly and wilfully authorises or permits the default, refusal, or contravention mentioned in the enactment.
 
 (4) *\[Repealed\]*
 
@@ -141,6 +141,7 @@ An Act to consolidate and amend certain enactments of the General Assembly relat
 - Section 2(1) **registered audit firm**: inserted, on 1 July 2012, by [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
 - Section 2(1) **security**: amended, on 1 May 2002, by [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) of the Personal Property Securities Act 1999 (1999 No 126).
 - Section 2(2): amended, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 2(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 2(4): repealed, on 20 November 1989, by section 2(1) of the Building Societies Amendment Act 1989 (1989 No 111).
 
 </details>
@@ -657,9 +658,15 @@ provided that any society that does issue shares not expressly authorised by its
 
 (2) The society shall be entitled to charge a sum not exceeding 5 shillings for every such copy of its rules.
 
-(3) If any society fails to comply with the requirements of subsection (1), the society, and every officer of the society who is in default, shall be guilty of an offence and shall be liable to a fine not exceeding 50 pounds.
+(3) If any society fails to comply with the requirements of subsection (1), the society, and every officer of the society who is in default, shall be guilty of an offence and shall be liable on conviction to a fine not exceeding 50 pounds.
 
 1908 No 18 s 17; Building Societies Act 1962 s 107 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 20(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Name of society
 
@@ -698,9 +705,15 @@ provided that any society that does issue shares not expressly authorised by its
 
 provided that the Registrar may from time to time, by writing, authorise any society to use for any specified purpose or purposes any abbreviation of that name approved by him in that behalf.
 
-(2) If any society contravenes the provisions of subsection (1), the society, and every director of the society who is a party to the contravention, shall be guilty of an offence and shall be liable to a fine not exceeding 10 pounds and, if the offence is a continuing one, to a further fine not exceeding 10 pounds for every day during which the offence has continued.
+(2) If any society contravenes the provisions of subsection (1), the society, and every director of the society who is a party to the contravention, shall be guilty of an offence and shall be liable on conviction to a fine not exceeding 10 pounds and, if the offence is a continuing one, to a further fine not exceeding 10 pounds for every day during which the offence has continued.
 
 Building Societies Act 1962 s 15 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 22(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM371610"></a>
 
@@ -868,13 +881,16 @@ Any person under the age of 20 years may, if the rules do not otherwise provide,
 
 (1) No society, and no persons representing themselves to be a society, shall commence business without first obtaining a certificate of incorporation under this Act.
 
-(2) Every society or person who acts in contravention of this section commits an offence and is liable, on information laid by the FMA, to a fine not exceeding 5 pounds for every day during which business has been carried on without a certificate of incorporation having been obtained.
+(2) Every society or person who acts in contravention of this section commits an offence and is liable on conviction to a fine not exceeding $10 for every day during which business has been carried on without a certificate of incorporation having been obtained.
+
+(3) Proceedings for an offence against this section must be commenced by the FMA.
 
 1908 No 18 s 49; Building Societies Act 1962 s 12(1) (UK)
 
 <details><summary>Amendment history</summary>
 
-- Section 28(2): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 28(2): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 28(3): inserted, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -896,7 +912,7 @@ and that the Registrar has issued to the society his certificate that the requis
 
 (4) The provisions of [Schedule 2](#DLM372514) shall have effect in respect of shares issued in conformity with subsection (1), for the purpose of ensuring that the conditions attaching to the shares are observed until the end of the period of 5 years beginning with the date on which the Registrar issued his certificate to the society under that subsection.
 
-(5) If any society commences business or borrows any money in contravention of this section, the society shall be guilty of an offence and shall be liable on conviction on indictment to a fine not exceeding 500 pounds; and every officer of the society who is in default shall be guilty of an offence and shall be liable on conviction on indictment to imprisonment for a term not exceeding 2 years or to a fine not exceeding 500 pounds, or to both.
+(5) If any society commences business or borrows any money in contravention of this section, the society shall be guilty of an offence and shall be liable on conviction to a fine not exceeding 500 pounds; and every officer of the society who is in default shall be guilty of an offence and shall be liable on conviction to imprisonment for a term not exceeding 2 years or to a fine not exceeding 500 pounds, or to both.
 
 Building Societies Act 1962 s 13 (UK)
 
@@ -905,6 +921,7 @@ Building Societies Act 1962 s 13 (UK)
 - Section 29(1): replaced, on 22 December 1980, by [section 8(1)](../1980/92-building-societies-amendment-act-1980.md#DLM39710) of the Building Societies Amendment Act 1980 (1980 No 92).
 - Section 29(1): amended, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
 - Section 29(3): amended, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 29(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2017,16 +2034,19 @@ Building Societies Act 1962 s 73 (UK)
 
 (2) If any director or other officer contravenes any of the foregoing provisions of this section—
 
-- (a) that director or other officer commits an offence and shall be liable to imprisonment for a term not exceeding 6 months or to a fine not exceeding $100, or to both; and
-- (b) if, having been convicted of an offence against subsection (1), that director or other officer fails to pay to the society the amount or value of the commission referred to in that subsection, as and when directed to do so by the convicting court, that director or other officer commits a further offence and shall be liable to imprisonment for a term not exceeding 6 months or to a fine not exceeding $100, or to both.
+- (a) that director or other officer commits an offence and shall be liable on conviction to imprisonment for a term not exceeding 6 months or to a fine not exceeding $100, or to both; and
+- (b) if, having been convicted of an offence against subsection (1), that director or other officer fails to pay to the society the amount or value of the commission referred to in that subsection, as and when directed to do so by the convicting court, that director or other officer commits a further offence and shall be liable on conviction to imprisonment for a term not exceeding 6 months or to a fine not exceeding $100, or to both.
 
-(3) If any person pays to any director or other officer any commission to which this section applies, that person commits an offence and shall be liable to imprisonment for a term not exceeding 6 months or to a fine not exceeding $100, or to both.
+(3) If any person pays to any director or other officer any commission to which this section applies, that person commits an offence and shall be liable on conviction to imprisonment for a term not exceeding 6 months or to a fine not exceeding $100, or to both.
 
 (4) In this section, **commission** includes any gift, bonus, or benefit.
 
 <details><summary>Amendment history</summary>
 
 - Section 87: replaced, on 1 September 1987, by [section 19](../1987/175-building-societies-amendment-act-1987.md#DLM123683) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 87(2)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 87(2)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 87(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2067,11 +2087,17 @@ Building Societies Act 1962 s 75 (UK)
 - (a) fails to take all reasonable steps to ensure compliance by the society with this section; or
 - (b) has by his own wilful act been the cause of any default by the society thereunder—
 
-he commits an offence and shall be liable to imprisonment for a term not exceeding 6 months or to a fine not exceeding 200 pounds, or to both.
+he commits an offence and shall be liable on conviction to imprisonment for a term not exceeding 6 months or to a fine not exceeding 200 pounds, or to both.
 
 (4) It shall be a defence to a charge of an offence against paragraph (a) of subsection (3) to prove that the person charged had reasonable grounds to believe, and did believe, that a competent and reliable person was charged with the duty of seeing that the requirements of this section were complied with and was in a position to discharge that duty.
 
 Building Societies Act 1962 ss 76(3)–(5), 79(1) (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 89(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Accounts and audit
 
@@ -2199,7 +2225,7 @@ the financial year to which they relate; and
 
 #### 94 Offences under sections 90 to 93
 
-(1) Every director of a society commits an offence, and shall be liable on summary conviction to imprisonment for a term not exceeding 6 months or to a fine not exceeding $400, who—
+(1) Every director of a society commits an offence, and shall be liable on conviction to imprisonment for a term not exceeding 6 months or to a fine not exceeding $400, who—
 
 - (a) fails to take all reasonable steps to comply or, as the case may require, to ensure compliance by the society, with the requirements of any of the provisions of [sections 90 to 93](#DLM372035); or
 - (b) has by any wilful act been the cause of any default by the society under any such provision.
@@ -2209,6 +2235,7 @@ the financial year to which they relate; and
 <details><summary>Amendment history</summary>
 
 - Section 94: replaced, on 1 September 1987, by [section 20](../1987/175-building-societies-amendment-act-1987.md#DLM123684) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 94(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3109,7 +3136,7 @@ Where a society becomes converted into a company pursuant to this Part and that 
 
 (2) Every company that, at any time after its conversion from a society pursuant to this Part, is under a liability to any person to hold ballots for the purpose of ascertaining the entitlement of any person to receive prizes shall, before the expiry of 3 years from the conversion date, except to the extent that such liabilities may have been otherwise discharged, discharge those liabilities in accordance with regulations made under [section 113Q](#DLM372350).
 
-(3) Every company, and every person acting on behalf of a company, commits an offence and is liable to a fine not exceeding $1,000 who—
+(3) Every company, and every person acting on behalf of a company, commits an offence and is liable on conviction to a fine not exceeding $1,000 who—
 
 - (a) conducts any ballot in contravention of subsection (1); or
 - (b) fails to comply with the provisions of subsection (2).
@@ -3117,6 +3144,7 @@ Where a society becomes converted into a company pursuant to this Part and that 
 <details><summary>Amendment history</summary>
 
 - Section 113P: inserted, on 1 September 1987, by [section 26](../1987/175-building-societies-amendment-act-1987.md#DLM123690) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 113P(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3222,7 +3250,7 @@ A society may be dissolved in the manner prescribed by its rules.
 
 (2) The provisions of this Act shall continue to apply in relation to the society as if the liquidators or other persons conducting its dissolution, or, as the case may be, the trustees appointed under the instrument of dissolution, were the board of directors of the society.
 
-(3) Such liquidators, trustees, or other persons as aforesaid shall, within 28 days from the termination of the dissolution, send to the Registrar for registration an account and statement of financial position signed and certified by them as correct, and showing the assets and liabilities of the society at the commencement of the dissolution and the way in which those assets and liabilities have been applied and discharged; and if they fail to do so each of them shall be guilty of an offence and shall be liable to a fine not exceeding 5 pounds for every day during which the default has continued.
+(3) Such liquidators, trustees, or other persons as aforesaid shall, within 28 days from the termination of the dissolution, send to the Registrar for registration an account and statement of financial position signed and certified by them as correct, and showing the assets and liabilities of the society at the commencement of the dissolution and the way in which those assets and liabilities have been applied and discharged; and if they fail to do so each of them shall be guilty of an offence and shall be liable on conviction to a fine not exceeding 5 pounds for every day during which the default has continued.
 
 (4) *\[Repealed\]*
 
@@ -3239,6 +3267,7 @@ Building Societies Act 1962 s 102 (UK)
 
 <details><summary>Amendment history</summary>
 
+- Section 116(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 116(3): amended, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
 - Section 116(3): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
 - Section 116(4): repealed, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
@@ -3528,11 +3557,11 @@ must not issue from the court without the leave of the court and, if it does, it
 
 (6) The Minister or the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act may, by written notice to that person, require a person for the time being holding the office of Registrar or Deputy Registrar to give a direction under subsection (5); and that person shall comply with any such requirement.
 
-(7) If any society refuses or fails to produce for inspection to the Registrar, or to any person authorised by the Registrar for the purposes of subsection (1), any document that the Registrar or authorised person has under that subsection required it to produce, the society commits an offence and shall be liable to a fine not exceeding $1,000.
+(7) If any society refuses or fails to produce for inspection to the Registrar, or to any person authorised by the Registrar for the purposes of subsection (1), any document that the Registrar or authorised person has under that subsection required it to produce, the society commits an offence and shall be liable on conviction to a fine not exceeding $1,000.
 
-(8) If any officer of a society or other person refuses or fails to produce for inspection to the Registrar, or to any person authorised by the Registrar for the purposes of subsection (1), any document within the power or control of that officer or person that the Registrar or authorised person has under that subsection required that officer or person to produce, that officer or person commits an offence and shall be liable to a fine not exceeding $1,000.
+(8) If any officer of a society or other person refuses or fails to produce for inspection to the Registrar, or to any person authorised by the Registrar for the purposes of subsection (1), any document within the power or control of that officer or person that the Registrar or authorised person has under that subsection required that officer or person to produce, that officer or person commits an offence and shall be liable on conviction to a fine not exceeding $1,000.
 
-(9) Any person who wilfully obstructs or hinders the Registrar, or any person authorised by the Registrar for the purposes of subsection (1), while the Registrar or authorised person is making an inspection, or a record, or taking possession of, or removing any documents pursuant to that subsection, commits an offence and shall be liable to a fine not exceeding $1,000.
+(9) Any person who wilfully obstructs or hinders the Registrar, or any person authorised by the Registrar for the purposes of subsection (1), while the Registrar or authorised person is making an inspection, or a record, or taking possession of, or removing any documents pursuant to that subsection, commits an offence and shall be liable on conviction to a fine not exceeding $1,000.
 
 (10) Nothing in this section limits or affects legal professional privilege.
 
@@ -3543,6 +3572,9 @@ must not issue from the court without the leave of the court and, if it does, it
 - Section 122A(4)(b): amended, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
 - Section 122A(5)(b): replaced, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 122A(6): replaced, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 122A(7): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 122A(8): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 122A(9): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3797,19 +3829,26 @@ Building Societies Act 1962 s 122 (UK)
 - (a) by false representation or imposition obtains possession of any money, securities, books, papers, or other effects of a society; or
 - (b) having any of the same in his possession, withholds or misapplies them, or wilfully applies any part of them to purposes other than those authorised by the society's rules or by this Act.
 
-(2) Every person who commits an offence against this section shall be liable on conviction on indictment to imprisonment for a term not exceeding 2 years or to a fine not exceeding 500 pounds, or to both.
+(2) Every person who commits an offence against this section shall be liable on conviction to imprisonment for a term not exceeding 2 years or to a fine not exceeding 500 pounds, or to both.
 
 (3) The court by which any person is convicted of an offence against this section may order him to deliver up or repay to the society any money, securities, books, papers, or other effects in respect of which he is so convicted.
 
-(4) An information in respect of an offence against this section may not be laid by a member of the society, unless he is authorised to do so by the society or the board of directors or the Registrar.
+(4) Proceedings in respect of an offence against this section may not be commenced by a member of the society, unless he is authorised to do so by the society or the board of directors or the Registrar.
 
 1908 No 18 s 32; Building Societies Act 1962 s 111 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 132(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 132(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM372501"></a>
 
 #### 133 False statements in documents
 
-(1) If any person wilfully makes, or orders or allows to be made, any false statement in any document to which this section applies, or by erasure, omission, or otherwise wilfully falsifies any such document, he commits an offence and shall be liable on conviction on indictment to imprisonment for a term not exceeding 2 years or to a fine not exceeding 500 pounds or to both.
+(1) If any person wilfully makes, or orders or allows to be made, any false statement in any document to which this section applies, or by erasure, omission, or otherwise wilfully falsifies any such document, he commits an offence and shall be liable on conviction to imprisonment for a term not exceeding 2 years or to a fine not exceeding 500 pounds or to both.
 
 (2) This section applies—
 
@@ -3818,27 +3857,40 @@ Building Societies Act 1962 s 122 (UK)
 
 1908 No 18 s 49(1)(c); Building Societies Act 1962 s 112 (UK)
 
+<details><summary>Amendment history</summary>
+
+- Section 133(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM372502"></a>
 
 #### 134 Summary jurisdiction in respect of indictable offences
 
-[Part 2](../1957/87-summary-proceedings-act-1957.md#DLM311185) of Schedule 1 of the Summary Proceedings Act 1957 is hereby amended in the manner indicated in [Schedule 5](#DLM372534).
+<details><summary>Amendment history</summary>
+
+- Section 134: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM372503"></a>
 
-#### 135 Offences punishable on summary conviction
+#### 135 Time for filing charging document
 
-(1) Except where this Act otherwise provides, every offence against this Act, or against any regulations made under this Act, shall be punishable on summary conviction.
+(1) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011,—
 
-(2) Notwithstanding anything in [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, any information laid by the Registrar in respect of any offence against this Act to which that section applies may, subject to subsection (3), be laid at any time within 2 years beginning from the date on which evidence, sufficient in the opinion of the Registrar to justify a prosecution for the offence, comes to his knowledge.
+- (a) a charging document may be filed at any time in respect of an offence against [section 29(5)](#DLM371632), [132(2)](#DLM372500), or [133(1)](#DLM372501); and
+- (b) the limitation period in respect of any other offence against this Act ends on the date that is 2 years after the date on which evidence, sufficient in the opinion of the Registrar to justify a prosecution for the offence, comes to the Registrar's knowledge.
 
-(3) Nothing in subsection (2) shall authorise the laying of an information in respect of any such offence at a time more than 3 years after the date on which the offence was committed.
+(2) Nothing in subsection (1)(b) authorises the filing of a charging document in respect of an offence at a time more than 3 years after the date on which the offence was committed.
 
-Building Societies Act 1962 s 120 (UK)
+(3) Subsection (1) is subject to subsection (2).
 
 <details><summary>Amendment history</summary>
 
-- Section 135(2): amended, on 22 December 1980, by [section 18](../1980/92-building-societies-amendment-act-1980.md#DLM39720) of the Building Societies Amendment Act 1980 (1980 No 92).
+- Section 135: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3846,7 +3898,13 @@ Building Societies Act 1962 s 120 (UK)
 
 #### 136 General penalty for offences
 
-Every society or person who commits an offence against this Act, or against any regulations made under this Act, for which no penalty is provided elsewhere than in this section is liable to a fine not exceeding 500 pounds.
+Every society or person who commits an offence against this Act, or against any regulations made under this Act, for which no penalty is provided elsewhere than in this section is liable on conviction to a fine not exceeding 500 pounds.
+
+<details><summary>Amendment history</summary>
+
+- Section 136: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM372506"></a>
 
@@ -4229,7 +4287,7 @@ All documents registered under the principal Act and sent to the appropriate Dis
 
 ### 1 General
 
-This is a reprint of the Building Societies Act 1965. The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Building Societies Act 1965. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -4269,6 +4327,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Auditor Regulation Act 2011 (2011 No 21): [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525)
 
