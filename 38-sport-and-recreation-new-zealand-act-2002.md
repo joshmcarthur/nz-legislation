@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Sport and Recreation New Zealand Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/38-sport-and-recreation-new-zealand-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/38-sport-and-recreation-new-zealand-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/38-sport-and-recreation-new-zealand-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/38/en/2005-01-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/38-sport-and-recreation-new-zealand-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/38-sport-and-recreation-new-zealand-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/38-sport-and-recreation-new-zealand-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/38/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 January 2005
+**Version as at:** 1 July 2013
 
 **Assent:** 17 October 2002
 
@@ -173,7 +173,7 @@ The functions of the Agency are to—
 
 #### 10 Restriction on directions
 
-The Minister may not give a direction to the Agency under [section 103](../2004/115-crown-entities-act-2004.md#DLM330351) of the Crown Entities Act 2004 in relation to the allocation of funds to, or for the benefit of, any persons, or in relation to a policy, practice, procedure, or decision, of the Agency regarding the allocation of funds to, or for the benefit of, any person.
+The Minister may not give a direction to the Agency under [section 103](../2004/115-crown-entities-act-2004.md#DLM330351) of the Crown Entities Act 2004 in relation to the allocation of funds to, or for the benefit of, any persons, or in relation to a policy, practice, procedure, or decision of the Agency regarding the allocation of funds to, or for the benefit of, any person.
 
 <details><summary>Amendment history</summary>
 
@@ -207,9 +207,15 @@ The Minister may not give a direction to the Agency under [section 103](../2004/
 - (a) trade or carry on business under the name “Sport and Recreation New Zealand”; or
 - (b) trade or carry on business under any other name, knowing that the name so resembles the name of the Agency as to be likely to mislead any person.
 
-(3) Every person who contravenes subsection (2) commits an offence and is liable on summary conviction to a fine not exceeding $1,000 and, in the case of a continuing offence, to a further fine not exceeding $100 for every day or part of a day during which the offence continues.
+(3) Every person who contravenes subsection (2) commits an offence and is liable on conviction to a fine not exceeding $1,000 and, in the case of a continuing offence, to a further fine not exceeding $100 for every day or part of a day during which the offence continues.
 
 (4) It is a defence in any prosecution for an offence against subsection (3) if the defendant proves that, either alone or with any other person or persons, the defendant has carried on business continuously under the name to which the prosecution relates from any date before the commencement of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 12(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Key provisions about board
 
@@ -682,7 +688,7 @@ In addition to the matters in [section 118(2)](../2004/115-crown-entities-act-20
 
 #### 48 Loans and endowments
 
-(1) In the exercise of its powers the Agency may—
+(1) In the exercise of its powers, the Agency may—
 
 - (a) make advances, with or without security, at rates of interest or free of interest, as determined by it; and
 - (b) *\[Repealed\]*
@@ -971,9 +977,9 @@ The [Sport, Fitness, and Leisure Act 1987](https://github.com/joshmcarthur/nz-le
 
 ### 1 General
 
-This is a reprint of the Sport and Recreation New Zealand Act 2002. The reprint incorporates all the amendments to the Act as at 25 January 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Sport and Recreation New Zealand Act 2002. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -983,7 +989,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1011,6 +1017,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Crown Entities Act 2004 (2004 No 115): [section 200](../2004/115-crown-entities-act-2004.md#DLM331111)
 
