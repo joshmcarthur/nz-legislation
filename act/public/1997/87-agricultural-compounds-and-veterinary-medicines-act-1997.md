@@ -9,9 +9,9 @@ assent: "1997-11-21"
 
 # Agricultural Compounds and Veterinary Medicines Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/87/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/87/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 21 November 1997
 
@@ -2510,7 +2510,13 @@ the appeal is ready for hearing and the Registrar must arrange a hearing date as
 
 #### 54 Appeals to Court of Appeal
 
-[Section 144](../1957/87-summary-proceedings-act-1957.md#DLM313122) of the Summary Proceedings Act 1957 applies in respect of a decision of the High Court under [section 46](#DLM415119) of this Act as if the decision had been made under [section 107](../1957/87-summary-proceedings-act-1957.md#DLM312658) of the Summary Proceedings Act 1957.
+[Subpart 8](../2011/81-criminal-procedure-act-2011.md#DLM3360482) of Part 6 of the Criminal Procedure Act 2011 applies as far as applicable with the necessary modifications to a decision of the High Court on an appeal under [section 46](#DLM415119) as if the decision had been made under [section 300](../2011/81-criminal-procedure-act-2011.md#DLM3360489) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 54: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM415128"></a>
 
@@ -2559,7 +2565,7 @@ the appeal is ready for hearing and the Registrar must arrange a hearing date as
 - (a) contravenes any provision of any regulations made under this Act:
 - (b) contravenes any provision of [sections 98](#DLM415431), [99](#DLM415433), [100](#DLM415434), [102](#DLM415436), [114](#DLM415449), [116](#DLM415451), and [117](#DLM415452).
 
-(5) Notwithstanding anything in the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), any information in respect of any offence against this section may be laid by any person at any time within 4 years after the time when the matter of the information arose.
+(5) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this section ends on the date that is 4 years after the date on which the offence was committed.
 
 <details><summary>Amendment history</summary>
 
@@ -2583,7 +2589,7 @@ the appeal is ready for hearing and the Registrar must arrange a hearing date as
 - Section 55(2)(d): amended, on 31 August 2012, by [section 12(2)(b)](../2012/58-agricultural-compounds-and-veterinary-medicines-amendment-act-2012.md#DLM3453111) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
 - Section 55(2)(d): amended, on 18 October 2007, by [section 30(5)(b)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970137) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 55(3): amended, on 1 November 1999, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
-- Section 55(5): amended, on 18 October 2007, by [section 30(6)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970137) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 55(5): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2591,19 +2597,19 @@ the appeal is ready for hearing and the Registrar must arrange a hearing date as
 
 #### 56 Penalties
 
-(1) Every person who commits an offence against subsection (1) of [section 55](#DLM415129) is liable on summary conviction,—
+(1) Every person who commits an offence against subsection (1) of [section 55](#DLM415129) is liable on conviction,—
 
 - (a) in the case of a natural person, to a term of imprisonment not exceeding 2 years or a fine not exceeding $30,000, or both:
 - (b) in the case of a corporation, to a fine not exceeding $150,000.
 
-(1A) Every person who commits an offence against [section 55(1A)](#DLM415129) is liable on summary conviction to a term of imprisonment not exceeding 2 years or a fine not exceeding $60,000, or both.
+(1A) Every person who commits an offence against [section 55(1A)](#DLM415129) is liable on conviction to a term of imprisonment not exceeding 2 years or a fine not exceeding $60,000, or both.
 
-(2) Every person who commits an offence against any provision of subsections (2) and (3) of [section 55](#DLM415129) is liable on summary conviction,—
+(2) Every person who commits an offence against any provision of subsections (2) and (3) of [section 55](#DLM415129) is liable on conviction,—
 
 - (a) in the case of a natural person, to a fine not exceeding $15,000:
 - (b) in the case of a corporation, to a fine not exceeding $75,000.
 
-(3) Subject to subsection (4), every person who commits an offence against subsection (4) of [section 55](#DLM415129) is liable on summary conviction to a fine not exceeding $5,000.
+(3) Subject to subsection (4), every person who commits an offence against subsection (4) of [section 55](#DLM415129) is liable on conviction to a fine not exceeding $5,000.
 
 (4) Where a fine is prescribed by any regulations continued in force by [section 110](#DLM415444) or [section 122](#DLM415457) as the penalty that may be imposed for any offence, the fine so prescribed and not the fine prescribed by subsection (3) is the penalty that may be imposed for the offence.
 
@@ -2611,8 +2617,12 @@ the appeal is ready for hearing and the Registrar must arrange a hearing date as
 
 <details><summary>Amendment history</summary>
 
+- Section 56(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 56(1)(a): substituted, on 18 October 2007, by [section 31(1)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970138) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 56(1A): inserted, on 18 October 2007, by [section 31(2)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970138) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 56(1A): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 56(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 56(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -4381,88 +4391,11 @@ This Act amends the Agricultural Compounds and Veterinary Medicines Act 1997.
 
 A person who, immediately before the commencement of this Act, was recognised to carry out specified functions under section 62 of the principal Act is deemed to have been recognised to carry out those specified functions under Part 3A of the principal Act, and anything evidencing the recognition is valid as a notice of recognition under Part 3A of the principal Act until it expires or is suspended or revoked.
 
-**Search and Surveillance Act 2012**
-
-2012-04-05
-
-see section 2
-
-<a id="DLM4837300"></a>
-
-#### 1 Title
-
-This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
-
-<a id="DLM4837301"></a>
-
-#### 2 Commencement
-
-(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
-
-(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
-
-(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
-
-(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
-
-<details><summary>Amendment history</summary>
-
-- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
-
-</details>
-
-<a id="DLM4837304"></a>
-
-## Part 1 General provisions
-
-<a id="DLM4837305"></a>
-
-#### 5 Purpose
-
-The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
-
-- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
-- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
-- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
-
-<a id="DLM4837306"></a>
-
-## Part 5 Amendments, repeals, and miscellaneous provisions
-
-<a id="DLM4837307"></a>
-
-### Subpart 4 Regulation-making powers, transitional provisions, and review provision
-
-### Transitional provisions
-
-<a id="DLM4837309"></a>
-
-#### 351 Transitional provision relating to provisions brought into force under section 2
-
-(1) Despite any amendment in Part 5 of this Act,—
-
-- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
-
-(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
-
-(3) In this section,—
-
-**authorising Act** means an Act amended by Part 5
-
-**continuing warrant** means a warrant or other authority issued under an authorising Act—
-
-- (a) before the relevant commencement; or
-- (b) on or after that date on an application made before that date
-
-**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
-
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Agricultural Compounds and Veterinary Medicines Act 1997. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Agricultural Compounds and Veterinary Medicines Act 1997. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -4506,6 +4439,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 [Agricultural Compounds and Veterinary Medicines Amendment Act 2012](../2012/58-agricultural-compounds-and-veterinary-medicines-amendment-act-2012.md#DLM3453000) (2012 No 58)
 
 Search and Surveillance Act 2012 (2012 No 24): [sections 183–188](../2012/24-search-and-surveillance-act-2012.md#DLM2136904)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Environmental Protection Authority Act 2011 (2011 No 14): [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997)
 
