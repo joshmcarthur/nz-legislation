@@ -10,9 +10,9 @@ gazetted: "1956-02-02"
 
 # War Pensions Regulations 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1956/7/en/2013-06-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1956/7/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 June 2013
+**Version as at:** 1 July 2013
 
 C W M Norrie, Governor-General
 
@@ -22,9 +22,9 @@ At the Government Buildings at Wellington this 31st day of January 1956
 
 Present:<br>The Right Hon S G Holland presiding in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the New Zealand Defence Force.
 
@@ -103,7 +103,7 @@ Part 1—Preliminary. (Regulations 1 and [2](#DLM60017).)
 
 **Secretary** means the Secretary for War Pensions; and includes any person for the time being authorised to exercise or perform any of the powers, duties, or functions of the Secretary.
 
-(2) References in [Part 5](#DLM60436), [Part 6](#DLM60464), and [Part 9](#DLM60731) to a person in receipt of a pension under the Act in respect of his own disablement shall be deemed to include a person who in the opinion of the Secretary is disqualified from receiving a pension under [section 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) or [section 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the Act in respect of his own disablement by reason only that the pension received by him from an overseas Government is not less than the pension that would be payable to him under the Act.
+(2) References in [Part 5](#DLM60436), [Part 6](#DLM60464), and [Part 9](#DLM60731) to a person in receipt of a pension under the Act in respect of his or her own disablement shall be deemed to include a person who in the opinion of the Secretary is disqualified from receiving a pension under [section 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) or [section 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the Act in respect of his or her own disablement by reason only that the pension received by him or her from an overseas Government is not less than the pension that would be payable to him or her under the Act.
 
 (3) References in these regulations to a person in receipt of an economic pension or a war veteran's allowance or a war service pension include a person in receipt of a veteran's pension.
 
@@ -136,7 +136,7 @@ provided that nothing in this subclause shall apply with respect to returns of l
 
 (3) It shall be the duty of all officers employed in any government department, or in any bank, insurance company, or other corporation carrying on business in New Zealand, and of all other persons whomsoever, to furnish all such information as they may be reasonably required to furnish to an Appeal Board or the Secretary, or to any other person acting under the authority of subclause (2).
 
-(4) If any person obstructs an Appeal Board or the Secretary or any other person in the exercise of its or his powers under this regulation, or refuses or fails to produce any books or documents or to furnish any information required of him or furnishes any information that to his knowledge is false or misleading in any material respect, he shall be guilty of an offence against these regulations and shall be liable accordingly.
+(4) If any person obstructs an Appeal Board or the Secretary or any other person in the exercise of its or his or her powers under this regulation, or refuses or fails to produce any books or documents or to furnish any information required of him or her or furnishes any information that to his or her knowledge is false or misleading in any material respect, he or she shall be guilty of an offence against these regulations and shall be liable accordingly.
 
 (5) *\[Revoked\]*
 
@@ -174,7 +174,7 @@ Any declaration that may be required for the purposes of the Act or these regula
 
 #### 5 Notification of death of pensioner
 
-(1) It shall be the duty of every Registrar (within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995) to notify the Secretary in writing of the death of every person whom he believes to have been a pensioner under the Act.
+(1) It shall be the duty of every Registrar (within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995) to notify the Secretary in writing of the death of every person whom he or she believes to have been a pensioner under the Act.
 
 (2) It shall be the duty of constables to render such services as may, with the concurrence of the Commissioner of Police, be required by the Secretary in connection with the investigation of any claim or an inquiry under the Act. Prior authority to incur expenditure by any such officer on any occasion must be obtained from the Secretary.
 
@@ -190,7 +190,13 @@ Any declaration that may be required for the purposes of the Act or these regula
 
 #### 6 Penalty for breach of regulations
 
-Every person commits an offence and shall be liable on summary conviction to a fine not exceeding £5 who refuses or fails, without lawful justification or excuse, to comply with any obligation imposed on him by these regulations or who commits a breach of any of these regulations.
+Every person commits an offence and shall be liable on conviction to a fine not exceeding $10 who refuses or fails, without lawful justification or excuse, to comply with any obligation imposed on him or her by these regulations or who commits a breach of any of these regulations.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM60066"></a>
 
@@ -307,20 +313,20 @@ provided that any instalment which falls due or which will fall due during the a
 
 (2) A pension order or an order book issued to any person under these regulations shall remain the property of the Department and shall be returned to the Department on demand in writing by the Secretary or any other officer of the Department authorised by the Secretary.
 
-(3) For the purpose of identification, a pensioner shall sign the order book with his usual signature:
+(3) For the purpose of identification, a pensioner shall sign the order book with his or her usual signature:
 
-provided that, where an agent is appointed by the Secretary under [regulation 17(2)](#DLM60090) to receive payment of the pension, the agent shall sign the order book with his usual signature.
+provided that, where an agent is appointed by the Secretary under [regulation 17(2)](#DLM60090) to receive payment of the pension, the agent shall sign the order book with his or her usual signature.
 
 (4) When receiving payment of an instalment of a pension, the payee shall give a receipt in such manner and form as the Secretary may require. Payment may be refused if—
 
 - (a) the signature on the order does not correspond with the signature on the order book; or
 - (b) the signature on the order or the order bears any erasure or alteration or is defaced or mutilated.
 
-(5) Any person who receives a pension order shall acquire no better title to it than that of the person from whom he received it.
+(5) Any person who receives a pension order shall acquire no better title to it than that of the person from whom he or she received it.
 
 (6) If the sum mentioned in an order has been received by a person not entitled thereto, the amount may be recovered from that person in any court of competent jurisdiction as a debt due to the Crown, at the suit of the Secretary or the Deputy Secretary for War Pensions.
 
-(7) If a pension order or an order book has been lost, destroyed, or mutilated, the pensioner to whom the order or order book was issued, or his duly authorised agent, may apply for a duplicate order or order book. Every such application shall be in writing and the circumstances under which the order or order book became lost, destroyed, or mutilated, shall be declared by the applicant.
+(7) If a pension order or an order book has been lost, destroyed, or mutilated, the pensioner to whom the order or order book was issued, or his or her duly authorised agent, may apply for a duplicate order or order book. Every such application shall be in writing and the circumstances under which the order or order book became lost, destroyed, or mutilated, shall be declared by the applicant.
 
 <details><summary>Amendment history</summary>
 
@@ -348,7 +354,7 @@ provided that in any case where the Secretary is satisfied that there were good 
 
 #### 17 Authorising payment of pension to agent
 
-(1) If it appears to the Secretary, on application in writing made by or on behalf of any pensioner, that the pensioner, by reason of infirmity or for any other sufficient cause, is unable to collect any instalment or instalments of his pension personally or cannot conveniently collect any such instalment or instalments, the Secretary may, in accordance with these regulations, authorise payment of the pension to an agent of the pensioner nominated in that behalf in the application.
+(1) If it appears to the Secretary, on application in writing made by or on behalf of any pensioner, that the pensioner, by reason of infirmity or for any other sufficient cause, is unable to collect any instalment or instalments of his or her pension personally or cannot conveniently collect any such instalment or instalments, the Secretary may, in accordance with these regulations, authorise payment of the pension to an agent of the pensioner nominated in that behalf in the application.
 
 (2) The Secretary shall also arrange for payment of the pension to an agent in any case where a direction is given by the Secretary pursuant to the proviso to subsection (1) of [section 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the Act.
 
@@ -364,7 +370,7 @@ provided that in any case where the Secretary is satisfied that there were good 
 
 #### 18 Secretary may decline or revoke agency
 
-(1) The Secretary may decline to authorise payment of a pension to an agent nominated by or on behalf of a pensioner if, in his opinion, the person so nominated is not a suitable person to act as the agent of the pensioner for the purposes of these regulations.
+(1) The Secretary may decline to authorise payment of a pension to an agent nominated by or on behalf of a pensioner if, in his or her opinion, the person so nominated is not a suitable person to act as the agent of the pensioner for the purposes of these regulations.
 
 (2) The appointment of an agent under these regulations may be at any time revoked by the Secretary.
 
@@ -374,11 +380,11 @@ provided that in any case where the Secretary is satisfied that there were good 
 
 #### 19 Pensioner may be required to have medical examination
 
-(1) Any person in receipt of a pension in respect of his own disablement may at any time be required to submit himself for medical examination by a duly qualified medical practitioner nominated by the Secretary. Any such examination may be for the purpose of determining an application for the renewal or variation of a pension, or may be for the purpose of determining the nature of the medical or other treatment that the pensioner may require.
+(1) Any person in receipt of a pension in respect of his or her own disablement may at any time be required to submit himself or herself for medical examination by a duly qualified medical practitioner nominated by the Secretary. Any such examination may be for the purpose of determining an application for the renewal or variation of a pension, or may be for the purpose of determining the nature of the medical or other treatment that the pensioner may require.
 
-(2) If any person who is required to submit himself for examination in accordance with subclause (1) fails without reasonable excuse to attend for examination at the time and place specified in a notice given to him in that behalf, the Secretary may forfeit, in whole or in part, any instalment or instalments becoming payable to the pensioner while his default continues.
+(2) If any person who is required to submit himself or herself for examination in accordance with subclause (1) fails without reasonable excuse to attend for examination at the time and place specified in a notice given to him or her in that behalf, the Secretary may forfeit, in whole or in part, any instalment or instalments becoming payable to the pensioner while his or her default continues.
 
-(3) If the Secretary after inquiry is satisfied with respect to any person who is in receipt of a pension in respect of his own disablement that, while undergoing treatment as an inpatient or an outpatient of any hospital or other institution, he has wilfully committed a serious breach of the rules of the institution or has wilfully behaved in a manner likely to prejudice his recovery, the Secretary may forfeit, in whole or in part, any instalment or instalments of the pension that become payable while the person concerned remains a patient of the institution or that become payable at any time within 1 month after he has ceased to be a patient of the institution.
+(3) If the Secretary after inquiry is satisfied with respect to any person who is in receipt of a pension in respect of his or her own disablement that, while undergoing treatment as an inpatient or an outpatient of any hospital or other institution, he or she has wilfully committed a serious breach of the rules of the institution or has wilfully behaved in a manner likely to prejudice his or her recovery, the Secretary may forfeit, in whole or in part, any instalment or instalments of the pension that become payable while the person concerned remains a patient of the institution or that become payable at any time within 1 month after he or she has ceased to be a patient of the institution.
 
 <details><summary>Amendment history</summary>
 
@@ -412,13 +418,13 @@ provided that in any case where the Secretary is satisfied that there were good 
 
 #### 21 Secretary to determine maximum pension for pensioner in hospital
 
-(1) The maximum amount of the pension, not being a war veteran's allowance or a war service pension, that may be paid to any pensioner in respect of any period during which he is maintained in any public hospital, or in any hospital or other institution under the Mental Health Act 1911, shall be determined by the Secretary.
+(1) The maximum amount of the pension, not being a war veteran's allowance or a war service pension, that may be paid to any pensioner in respect of any period during which he or she is maintained in any public hospital, or in any hospital or other institution under the Mental Health Act 1911, shall be determined by the Secretary.
 
 (2) The residue (if any) of the pension payable in respect of any period as aforesaid may, in accordance with the general or special direction of the Secretary, be paid in whole or in part to the wife of the pensioner or to any other person approved by the Secretary.
 
-(3) On the discharge of the pensioner from the hospital or other institution the residue (if any) of the pension accumulated during the period of his maintenance therein shall be paid to or on account of the pensioner in a lump sum or in such instalments as the Secretary may determine.
+(3) On the discharge of the pensioner from the hospital or other institution the residue (if any) of the pension accumulated during the period of his or her maintenance therein shall be paid to or on account of the pensioner in a lump sum or in such instalments as the Secretary may determine.
 
-(4) In the event of the death of the pensioner while he is being maintained in any hospital or other institution as aforesaid, any accumulation of his pension in accordance with this regulation shall be dealt with in accordance with [section 85](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the Act.
+(4) In the event of the death of the pensioner while he or she is being maintained in any hospital or other institution as aforesaid, any accumulation of his or her pension in accordance with this regulation shall be dealt with in accordance with [section 85](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the Act.
 
 (5) In this regulation the term **public hospital** means a hospital under the control of a district health board established by or under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md), not being a maternity hospital or a convalescent home.
 
@@ -438,7 +444,7 @@ provided that in any case where the Secretary is satisfied that there were good 
 
 #### 22 Pension determined by rank or rating of deceased member of forces
 
-Where the rate of the pension payable to any person in respect of the death of a member of the forces or of the mercantile marine is affected by the rank or rating of the member, the rank or rating of the member shall be deemed to be his paid rank or rating (whether permanent or temporary) on the date of his reported death or the date of his being reported “missing”.
+Where the rate of the pension payable to any person in respect of the death of a member of the forces or of the mercantile marine is affected by the rank or rating of the member, the rank or rating of the member shall be deemed to be his or her paid rank or rating (whether permanent or temporary) on the date of his or her reported death or the date of his or her being reported “missing”.
 
 <a id="DLM60410"></a>
 
@@ -461,7 +467,7 @@ Where the rate of the pension payable to any person in respect of the death of a
 
 #### 24 Allowance payable in respect of attendant
 
-Where an allowance is payable to or in respect of the services of an attendant, pursuant to [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the Act, the Secretary may at any time, before payment of any instalment of the allowance, require the attendant to make a declaration to the effect that he is in fact engaged as an attendant, and to disclose in the declaration his rate of pay and any other relevant terms of his engagement or contract of service.
+Where an allowance is payable to or in respect of the services of an attendant, pursuant to [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the Act, the Secretary may at any time, before payment of any instalment of the allowance, require the attendant to make a declaration to the effect that he or she is in fact engaged as an attendant, and to disclose in the declaration his or her rate of pay and any other relevant terms of his or her engagement or contract of service.
 
 <a id="DLM60413"></a>
 
@@ -491,7 +497,7 @@ Where an allowance is payable to or in respect of the services of an attendant, 
 
 (2) Forms of appeal, when completed by the appellant, may be lodged by delivering or posting them to the office of the Department of the district wherein the applicant ordinarily resides.
 
-(3) The appellant may with his appeal furnish such medical certificates or other written evidence in support thereof as he thinks fit, and all such certificates or other documents shall, if he so requires, be returned to him after the hearing of the appeal.
+(3) The appellant may with his or her appeal furnish such medical certificates or other written evidence in support thereof as he or she thinks fit, and all such certificates or other documents shall, if he or she so requires, be returned to him or her after the hearing of the appeal.
 
 (4) On receipt of any appeal the relevant district office of the Department shall forward it, and all certificates and other documents lodged with the appeal, to the Secretary for submission to an Appeal Board.
 
@@ -516,15 +522,15 @@ Every Appeal Board shall sit at such times and places as the Secretary from time
 
 #### 28 Notice of hearing of appeal
 
-(1) The appellant shall be given not less than 14 days' notice in writing of the time and place fixed for the hearing of his appeal and shall be notified that he is required to attend at the time and place so fixed, and that he is entitled, at his own expense, to call evidence or to produce such certificates or other evidence in support of the appeal as he thinks fit.
+(1) The appellant shall be given not less than 14 days' notice in writing of the time and place fixed for the hearing of his or her appeal and shall be notified that he or she is required to attend at the time and place so fixed, and that he or she is entitled, at his or her own expense, to call evidence or to produce such certificates or other evidence in support of the appeal as he or she thinks fit.
 
-(2) If the appellant fails to attend at the time and place fixed for the hearing of the appeal and does not within 1 month thereafter furnish to the Secretary a satisfactory explanation of his absence, the appeal shall be deemed to have lapsed, but may at any time be revived by the Appeal Board on the application of the appellant, or a new appeal may be lodged by the appellant unless the time allowed by the Act for lodging appeals has expired.
+(2) If the appellant fails to attend at the time and place fixed for the hearing of the appeal and does not within 1 month thereafter furnish to the Secretary a satisfactory explanation of his or her absence, the appeal shall be deemed to have lapsed, but may at any time be revived by the Appeal Board on the application of the appellant, or a new appeal may be lodged by the appellant unless the time allowed by the Act for lodging appeals has expired.
 
 <a id="DLM60425"></a>
 
 #### 29 Reference of appeal back to Secretary or national review officer
 
-(1) If any material evidence that has not been submitted to the Secretary or a national review officer is submitted by the appellant with his appeal or at the hearing of the appeal, the Appeal Board may refer the matter back to the Secretary or a national review officer for further consideration.
+(1) If any material evidence that has not been submitted to the Secretary or a national review officer is submitted by the appellant with his or her appeal or at the hearing of the appeal, the Appeal Board may refer the matter back to the Secretary or a national review officer for further consideration.
 
 (2) If the decision of the Secretary or a national review officer, after consideration of the new evidence, is not in favour of the appellant, the appeal shall proceed. In any other case the appellant may withdraw the appeal or may require that the appeal be proceeded with.
 
@@ -542,9 +548,9 @@ Every Appeal Board shall sit at such times and places as the Secretary from time
 
 (1) At the hearing of any appeal the Secretary or national review officer may be represented by any person appointed in that behalf by the Secretary.
 
-(2) At any such hearing the appellant may appear in person and, with the consent of the chairman, but not otherwise, may be represented by counsel or by any other person:
+(2) At any such hearing the appellant may appear in person and, with the consent of the chairperson, but not otherwise, may be represented by counsel or by any other person:
 
-provided that where the Appeal Board is satisfied that the appellant is unable to be present by reason of his physical disability or for any other sufficient reason, the appellant shall be entitled to be represented by any person whom the Board deems suitable in the circumstances.
+provided that where the Appeal Board is satisfied that the appellant is unable to be present by reason of his or her physical disability or for any other sufficient reason, the appellant shall be entitled to be represented by any person whom the Board deems suitable in the circumstances.
 
 <details><summary>Amendment history</summary>
 
@@ -557,7 +563,7 @@ provided that where the Appeal Board is satisfied that the appellant is unable t
 
 #### 31 Appeal to continue on death of appellant
 
-If an appellant dies before his appeal has been determined by an Appeal Board, the appeal may be continued and the personal representative of the appellant or any other suitable person may attend before the Appeal Board and may produce or call evidence in support of the appeal.
+If an appellant dies before his or her appeal has been determined by an Appeal Board, the appeal may be continued and the personal representative of the appellant or any other suitable person may attend before the Appeal Board and may produce or call evidence in support of the appeal.
 
 <a id="DLM60432"></a>
 
@@ -569,7 +575,7 @@ If an appellant dies before his appeal has been determined by an Appeal Board, t
 
 (3) In giving its decision on any appeal the Appeal Board may include any recommendations it thinks fit to make with respect to the medical or other treatment of the appellant, but, except by direction of the Appeal Board, it shall not be necessary for the Secretary to communicate any such recommendations to the appellant.
 
-### Appeals to Stipendiary Magistrate
+### Appeals to District Court Judge
 
 <details><summary>Amendment history</summary>
 
@@ -599,11 +605,11 @@ If an appellant dies before his appeal has been determined by an Appeal Board, t
 
 #### 34 Medical and surgical treatment for disablement
 
-(1) Medical and surgical treatment (including the provision of surgical and other appliances) and other equipment and benefits shall be available under this Part to or in respect of any person who is in receipt of or is entitled to claim a pension under the Act in respect of his own disablement.
+(1) Medical and surgical treatment (including the provision of surgical and other appliances) and other equipment and benefits shall be available under this Part to or in respect of any person who is in receipt of or is entitled to claim a pension under the Act in respect of his or her own disablement.
 
 (2) Treatment and appliances in accordance with the terms of this Part shall be available only in respect of disablements that are attributable to or have been aggravated by service within the scope of the Act or that in the opinion of the Secretary are incidental to any such disablement or service.
 
-(3) Persons entitled to services or other benefits in accordance with this Part are hereinafter referred to as **service patients**.
+(3) Persons entitled to services or other benefits in accordance with this Part are hereinafter referred to as service patients.
 
 ### Applications for treatment or the provision of appliances
 
@@ -613,7 +619,7 @@ If an appellant dies before his appeal has been determined by an Appeal Board, t
 
 (1) Applications for treatment or otherwise under this Part should be made in the first instance to the office of the Department of the district in which the applicant resides. On receipt of any such application the relevant district office of the Department shall deal with it in accordance with instructions to be issued by the Secretary.
 
-(2) Any such application may be made by or on behalf of the service patient concerned, or may be made by any medical practitioner to whom the service patient has applied for medical treatment or from whom he is receiving any such treatment, or by the Medical Superintendent or other medical officer of a hospital in which the service patient is receiving or has received treatment.
+(2) Any such application may be made by or on behalf of the service patient concerned, or may be made by any medical practitioner to whom the service patient has applied for medical treatment or from whom he or she is receiving any such treatment, or by the Medical Superintendent or other medical officer of a hospital in which the service patient is receiving or has received treatment.
 
 (3) Payment in accordance with this regulation shall not be made to any medical practitioner or district health board established by or under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) unless application for treatment has been made to and approved by the Secretary.
 
@@ -643,9 +649,9 @@ If an appellant dies before his appeal has been determined by an Appeal Board, t
 
 (1) A service patient who has lost a limb or part of a limb may be supplied with an artificial limb and a duplicate.
 
-(2) A service patient who has lost part of a leg may, at his option, be supplied with 1 peg leg instead of a duplicate artificial limb; and a service patient who has lost part of an arm may, at his option, be supplied with a working arm instead of a duplicate artificial limb.
+(2) A service patient who has lost part of a leg may, at his or her option, be supplied with 1 peg leg instead of a duplicate artificial limb; and a service patient who has lost part of an arm may, at his or her option, be supplied with a working arm instead of a duplicate artificial limb.
 
-(3) In the case of legs, 1 pair of light boots or shoes, and in the case of arms, 1 pair of gloves, shall be supplied with each issue or replacement of limbs. In addition, the Secretary may at any time in his discretion supply a new glove for use with an artificial arm.
+(3) In the case of legs, 1 pair of light boots or shoes, and in the case of arms, 1 pair of gloves, shall be supplied with each issue or replacement of limbs. In addition, the Secretary may at any time in his or her discretion supply a new glove for use with an artificial arm.
 
 (4) One wrench shall be supplied with each artificial leg for the purpose of tightening bolts.
 
@@ -720,7 +726,7 @@ The awards for gallantry specified in the first column of [Schedule 10](#DLM6101
 
 - Regulation 39B: inserted (with effect on 1 July 1966), on 28 March 1967, by regulation 2 of the War Pensions Regulations 1956, Amendment No 8 (SR 1967/66).
 - Regulation 39B(1): amended, on 1 April 2000, by regulation 4 of the War Pensions Amendment Regulations 2000 (SR 2000/45).
-- Regulation 39B(1): amended, on 20 May 1996, by regulation 2 of the War Pensions Regulations 1956, Amendment No 38 (SR 1996/104).
+- Regulation 39B(1): amended, on 24 May 1996, by regulation 2 of the War Pensions Regulations 1956, Amendment No 38 (SR 1996/104).
 - Regulation 39B(1): amended, on 1 June 1989, by regulation 5(1)(d) of the War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
 - Regulation 39B(1): amended, on 1 June 1989, by regulation 5(1)(h) of the War Pensions Regulations 1956, Amendment No 29 (SR 1989/99).
 
@@ -760,13 +766,13 @@ Where the Government of the United Kingdom has paid or is paying or has agreed t
 
 #### 40 Warrant or refund for fares for medical treatment or examination
 
-(1) Any person who is obliged to travel for the purpose of undergoing medical or surgical treatment in accordance with these regulations or to be medically examined in connection with any claim for or the renewal of a pension or for the purpose of any appeal to an Appeal Board against the decision of the Secretary or a national review officer may be provided with a warrant for his fares or may be granted a refund of the cost of transit reasonably incurred. Where practicable, public transport facilities should be utilised.
+(1) Any person who is obliged to travel for the purpose of undergoing medical or surgical treatment in accordance with these regulations or to be medically examined in connection with any claim for or the renewal of a pension or for the purpose of any appeal to an Appeal Board against the decision of the Secretary or a national review officer may be provided with a warrant for his or her fares or may be granted a refund of the cost of transit reasonably incurred. Where practicable, public transport facilities should be utilised.
 
 (2) In the discretion of the Secretary, warrants may also be issued for meals and accommodation during the period of necessary absence or a refund may be allowed of actual and reasonable out of pocket expenses for the period of necessary absence.
 
 (3) The Secretary may authorise payment of a reasonable amount by way of compensation for loss of earnings where any person is required to report for medical examination or treatment, or for attendance before an Appeal Board or a claims panel. Where any claim under this subclause relates to wages, it must be accompanied by a certificate from the claimant's employer.
 
-(4) A claim for any item of out of pocket expenses in excess of 10s (other than train fares) must be supported by a receipt furnished by the person to whom payment was made.
+(4) A claim for any item of out of pocket expenses in excess of $1 (other than train fares) must be supported by a receipt furnished by the person to whom payment was made.
 
 (5) No claim for expenses shall be recognised unless it is lodged within 1 month after the date on which the expenses were incurred or within such extended time as the Secretary in any special circumstances may deem reasonable.
 
@@ -786,7 +792,7 @@ Where the Government of the United Kingdom has paid or is paying or has agreed t
 
 (1) For the purpose of enabling service patients in hospitals to visit their homes, a free railway return ticket may, on the recommendation of the Medical Superintendent of the institution, be granted to such patients as have been receiving medical treatment for not less than 1 month, and thereafter 1 free railway return ticket may be granted every 3 months. If travel by railway is not readily available, a free ticket for travel by any other service operated by the New Zealand Railways Corporation may be issued.
 
-(2) In the event of a service patient in hospital being medically unfit to travel, a free railway return ticket or a free ticket for travel by any other service operated by the New Zealand Railways Corporation may be issued to permit his next of kin or other person nominated by the patient to visit him in hospital.
+(2) In the event of a service patient in hospital being medically unfit to travel, a free railway return ticket or a free ticket for travel by any other service operated by the New Zealand Railways Corporation may be issued to permit his or her next of kin or other person nominated by the patient to visit him or her in hospital.
 
 <details><summary>Amendment history</summary>
 
@@ -799,7 +805,7 @@ Where the Government of the United Kingdom has paid or is paying or has agreed t
 
 #### 42 Allowances for travel escort of hospital patient
 
-In the case of a service patient who is certified by a medical practitioner or by a senior medical officer of a hospital to be unable or unfit to travel alone, the Secretary may authorise him to be accompanied by an escort who may be paid the cost of transit incurred, actual and reasonable out of pocket expenses for board and lodging, and compensation for loss of wages, at rates not exceeding the rates applicable for the service patient.
+In the case of a service patient who is certified by a medical practitioner or by a senior medical officer of a hospital to be unable or unfit to travel alone, the Secretary may authorise him or her to be accompanied by an escort who may be paid the cost of transit incurred, actual and reasonable out of pocket expenses for board and lodging, and compensation for loss of wages, at rates not exceeding the rates applicable for the service patient.
 
 ### Permanent travelling concessions
 
@@ -938,16 +944,16 @@ The journeys for which refunds are available to people entitled to, or granted, 
 
 Any person who is in receipt of—
 
-- (a) a permanent pension in respect of his total disablement; or
-- (b) a temporary pension in respect of his total disablement and who has been continuously in receipt of that pension during the immediately preceding period of 3 years—
+- (a) a permanent pension in respect of his or her total disablement; or
+- (b) a temporary pension in respect of his or her total disablement and who has been continuously in receipt of that pension during the immediately preceding period of 3 years—
 
 and who in either case—
 
 - (c) is totally blind; or
-- (d) receives all or part of his disablement pension in respect of the amputation of all or part of a limb; or
+- (d) receives all or part of his or her disablement pension in respect of the amputation of all or part of a limb; or
 - (e) is otherwise unfit to travel alone—
 
-may, at the Secretary's discretion, be granted a travelling allowance or allowances in respect of the combined personal expenses of himself and his escort (if any) not exceeding $24.66 a week.
+may, at the Secretary's discretion, be granted a travelling allowance or allowances in respect of the combined personal expenses of himself or herself and his or her escort (if any) not exceeding $24.66 a week.
 
 <details><summary>Amendment history</summary>
 
@@ -966,11 +972,11 @@ may, at the Secretary's discretion, be granted a travelling allowance or allowan
 
 (1) The Secretary may authorise payment of a reasonable amount in respect of the funeral of any person whose death has been accepted by the Secretary as attributable to service.
 
-(2) If a service patient dies in hospital and the relatives desire that the burial should take place in the locality from which he was admitted to hospital, the reasonable cost of transport of the body shall be borne by the Department. If the relatives desire the burial to take place elsewhere, the Department shall pay the reasonable cost of transport of the body to the place desired or an amount equivalent to the reasonable cost of transport to the locality from which the deceased was admitted to hospital, whichever is the less.
+(2) If a service patient dies in hospital and the relatives desire that the burial should take place in the locality from which he or she was admitted to hospital, the reasonable cost of transport of the body shall be borne by the Department. If the relatives desire the burial to take place elsewhere, the Department shall pay the reasonable cost of transport of the body to the place desired or an amount equivalent to the reasonable cost of transport to the locality from which the deceased was admitted to hospital, whichever is the less.
 
 (3) The Secretary may authorise payment of a reasonable amount in respect of the funeral of any ex-serviceman whose death has not been accepted as attributable to service if—
 
-- (a) the deceased ex-serviceman was, at the time of his death, in receipt of an economic pension, a war service pension, a war veteran's allowance, or an invalid's benefit or national superannuation payable under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) if, in the case of national superannuation, the income of the ex-serviceman immediately before his death was such that it would not have prevented the payment of an invalid's benefit under that Act; and
+- (a) the deceased ex-serviceman was, at the time of his or her death, in receipt of an economic pension, a war service pension, a war veteran's allowance, or an invalid's benefit or national superannuation payable under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) if, in the case of national superannuation, the income of the ex-serviceman immediately before his or her death was such that it would not have prevented the payment of an invalid's benefit under that Act; and
 - (b) the deceased ex-serviceman leaves a widow, or a dependent child or children, who will, in the opinion of the Secretary, be entitled to a pension in terms of [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the Act.
 
 <details><summary>Amendment history</summary>
@@ -996,10 +1002,10 @@ may, at the Secretary's discretion, be granted a travelling allowance or allowan
 - (b) members of the forces in receipt of an economic pension under the Act;
 - (c) members of the forces in respect of whose death a pension has been granted under the Act;
 - (d) veterans who are for the time being in receipt of a war veteran's allowance under the Act;
-- (e) any deceased veteran who, at the time of his death, was in receipt of a war veteran's allowance under the Act;
+- (e) any deceased veteran who, at the time of his or her death, was in receipt of a war veteran's allowance under the Act;
 - (f) any person who has at any time served in any forces established in any country of the Commonwealth (other than New Zealand) and in respect of whose death or permanent disablement a pension could be granted at a rate of not less than 70% of the rate that would be payable in respect of total disablement if a pension equivalent to the maximum amount payable under the Act had not already been granted by the Government of any country within the Commonwealth;
 - (g) servicemen in receipt of a war service pension under the Act; or
-- (h) any deceased serviceman who, at the time of his death, was in receipt of a war service pension under the Act.
+- (h) any deceased serviceman who, at the time of his or her death, was in receipt of a war service pension under the Act.
 
 (2) No child of a member or a veteran or a serviceman shall be deemed to be ineligible for a bursary by reason only of his or her adoption by any other person after the death of the member or veteran or serviceman as the case may be.
 
@@ -1023,12 +1029,12 @@ may, at the Secretary's discretion, be granted a travelling allowance or allowan
 
 Any child who is qualified in accordance with [regulation 46](#DLM60709) to receive a war bursary may apply for and be granted a war bursary under these regulations if—
 
-- (a) he is enrolled as a pupil at a school regarded by the Secretary for the purposes of these regulations as a secondary school and is receiving at the school a full-time course of instruction of a standard higher than the standard prescribed for Form II in the Syllabus of Instruction for Public Schools; or
-- (b) he is enrolled as a pupil and is receiving instruction at any technical class recognised as such in accordance with the Education Act 1914; or
-- (c) he is enrolled as a student of any constituent college of the University of New Zealand or of a university college of agriculture:
-- (d) he is enrolled as a student of a teachers college and has chosen to receive a tertiary bursary under the Tertiary Bursaries Regulations 1976:
+- (a) he or she is enrolled as a pupil at a school regarded by the Secretary for the purposes of these regulations as a secondary school and is receiving at the school a full-time course of instruction of a standard higher than the standard prescribed for Form II in the Syllabus of Instruction for Public Schools; or
+- (b) he or she is enrolled as a pupil and is receiving instruction at any technical class recognised as such in accordance with the Education Act 1914; or
+- (c) he or she is enrolled as a student of any constituent college of the University of New Zealand or of a university college of agriculture:
+- (d) he or she is enrolled as a student of a teachers college and has chosen to receive a tertiary bursary under the Tertiary Bursaries Regulations 1976:
 
-provided that the Secretary may in his discretion refuse to grant a bursary under these regulations in any case where the student is entitled to a grant for educational purposes under the Rehabilitation Act 1941 or any regulations thereunder.
+provided that the Secretary may in his or her discretion refuse to grant a bursary under these regulations in any case where the student is entitled to a grant for educational purposes under the Rehabilitation Act 1941 or any regulations thereunder.
 
 <details><summary>Amendment history</summary>
 
@@ -1053,7 +1059,7 @@ Applications for war bursaries shall be made on forms provided for the purpose a
 
 #### 49 Award of bursaries
 
-Every war bursary under these regulations shall be awarded by the Secretary in his discretion.
+Every war bursary under these regulations shall be awarded by the Secretary in his or her discretion.
 
 <a id="DLM60722"></a>
 
@@ -1063,9 +1069,9 @@ The rate of any war bursary granted under these regulations shall not exceed—
 
 - (a) in any case where the child is in receipt of a pension under [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the Act and in any case where the father or mother of the child is in receipt of an economic pension or a war veteran's allowance or a war service pension under the Act, the appropriate rate specified in paragraph 1 of [Schedule 6](#DLM60769):
 
-  provided that the Secretary may, in his discretion, grant a bursary under this paragraph in any other case where, in his opinion, the cost of educating the child is causing hardship to the parent or guardian of the child:
+  provided that the Secretary may, in his or her discretion, grant a bursary under this paragraph in any other case where, in his or her opinion, the cost of educating the child is causing hardship to the parent or guardian of the child:
 
-  provided also that the Secretary may, in his discretion, refuse to grant a bursary under this paragraph if, in his opinion, the child is in regular employment:
+  provided also that the Secretary may, in his or her discretion, refuse to grant a bursary under this paragraph if, in his or her opinion, the child is in regular employment:
 
 - (b) in any other case where a child is qualified to receive a bursary under these regulations, the appropriate rate specified in paragraph 2 of [Schedule 6](#DLM60769).
 
@@ -1083,12 +1089,12 @@ The rate of any war bursary granted under these regulations shall not exceed—
 
 (1) Where any child to whom these regulations apply is a full-time student at a university college there may be paid on behalf of that student tuition fees for a course approved by the Secretary of Education.
 
-(2) All fees under this regulation shall be awarded by the Secretary of Education  in his discretion.
+(2) All fees under this regulation shall be awarded by the Secretary of Education  in his or her discretion.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 51(1): amended, on 1 October 1989, pursuant to [section 144(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
-- Regulation 51(1): amended, on 1 October 1989, pursuant to [section 144(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
+- Regulation 51(2): amended, on 1 October 1989, pursuant to [section 144(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -1098,23 +1104,23 @@ The rate of any war bursary granted under these regulations shall not exceed—
 
 (1) Allowances payable in respect of war bursaries under these regulations shall be paid in such instalments in arrear or in advance as the Secretary thinks fit.
 
-(2) Every such allowance may in the discretion of the Secretary be paid to the holder of the bursary or his or her parent or guardian or to the controlling authority of the school or the Registrar of the college at which the holder is enrolled or to any other person or organization for the benefit of the holder of the bursary.
+(2) Every such allowance may in the discretion of the Secretary be paid to the holder of the bursary or his or her parent or guardian or to the controlling authority of the school or the Registrar of the college at which the holder is enrolled or to any other person or organisation for the benefit of the holder of the bursary.
 
 <a id="DLM60728"></a>
 
-#### 53 Tenure of bursaries
+#### 53 Tenure of war bursaries
 
 (1) No bursary awarded under these regulations shall be tenable after the end of the school year in which the holder has attained the age of 23 years.
 
-(2) Any bursary awarded under these regulations may be forfeited by the Secretary if the holder fails to attend regularly the classes appropriate to his course of study, or if he fails to make satisfactory progress therein, or if he commits any grave breach of the rules of the school or college or is guilty of any grave misconduct.
+(2) Any bursary awarded under these regulations may be forfeited by the Secretary if the holder fails to attend regularly the classes appropriate to his or her course of study, or if he or she fails to make satisfactory progress therein, or if he or she commits any grave breach of the rules of the school or college or is guilty of any grave misconduct.
 
 <a id="DLM60729"></a>
 
 #### 54 Boarding allowances
 
-(1) If, in the opinion of the Secretary of Education, any student who has been granted a war bursary under the provisions of these regulations is obliged to live away from home for the purpose of pursuing his studies, there may, in the discretion of the Secretary of Education, be paid in respect of that student a boarding allowance at a rate not exceeding that specified in the regulations administered by the Ministry of Education governing the payment of boarding allowances in respect of students attending secondary school, university, or a technical institute:
+(1) If, in the opinion of the Secretary of Education, any student who has been granted a war bursary under the provisions of these regulations is obliged to live away from home for the purpose of pursuing his or her studies, there may, in the discretion of the Secretary of Education, be paid in respect of that student a boarding allowance at a rate not exceeding that specified in the regulations administered by the Ministry of Education governing the payment of boarding allowances in respect of students attending secondary school, university, or a technical institute:
 
-provided that the Secretary of Education may, in his discretion, withhold payment of a boarding allowance granted under this regulation in respect of any period during which the student is in regular employment.
+provided that the Secretary of Education may, in his or her discretion, withhold payment of a boarding allowance granted under this regulation in respect of any period during which the student is in regular employment.
 
 (2) Applications for boarding allowances under this regulation shall be made to the Secretary of Education.
 
@@ -1156,7 +1162,7 @@ This Part shall apply to any person who is in receipt of a pension under the Act
 
 #### 56 Financial assistance for motor vehicle
 
-Any person to whom this Part applies may, in the discretion of the Secretary, be granted financial assistance as hereinafter provided towards the cost of a motor vehicle owned by or purchased by him for his personal transport.
+Any person to whom this Part applies may, in the discretion of the Secretary, be granted financial assistance as hereinafter provided towards the cost of a motor vehicle owned by or purchased by him or her for his or her personal transport.
 
 <a id="DLM60739"></a>
 
@@ -1179,7 +1185,7 @@ All applications for financial assistance under this Part shall be made on forms
 - (a) a loan on the security of the motor vehicle as hereinafter provided; and
 - (b) where it is necessary to fit special controls to the motor vehicle to enable the applicant to drive the vehicle, a grant towards the cost of fitting those controls.
 
-(2) In the case of an applicant to whom paragraph 1 of [Schedule 8](#DLM60794) applies, a loan may be granted under these regulations whenever in the opinion of the Secretary it is necessary for the applicant to purchase a motor vehicle for his personal transport.
+(2) In the case of an applicant to whom paragraph 1 of [Schedule 8](#DLM60794) applies, a loan may be granted under these regulations whenever in the opinion of the Secretary it is necessary for the applicant to purchase a motor vehicle for his or her personal transport.
 
 (3) In the case of an applicant to whom paragraph 2 of [Schedule 8](#DLM60794) applies, a loan may be granted in respect of the purchase of 1 vehicle only, but if the applicant receives by way of loan less than the appropriate maximum amount specified in that schedule, the balance of that amount may be made available by way of loan on the purchase of another vehicle.
 
@@ -1222,7 +1228,7 @@ Every applicant who is granted financial assistance by way of a loan shall execu
 
 provided that no interest shall be payable on the loan while in the opinion of the Secretary the grantor of the instrument remains the legal and equitable owner of the vehicle and faithfully carries out all the covenants and stipulations in the instrument:
 
-provided also that on the death of the grantor, or on the sale of the motor vehicle, or at the expiration of the appropriate period set out in [Schedule 8](#DLM60794) calculated from the date of the execution of the instrument, the Secretary may in his discretion waive repayment in whole or in part of the principal money secured by the instrument and deliver to the grantor, or his personal representative in the case of his death, a memorandum of satisfaction of the instrument signed by the Secretary on behalf of the Crown.
+provided also that on the death of the grantor, or on the sale of the motor vehicle, or at the expiration of the appropriate period set out in [Schedule 8](#DLM60794) calculated from the date of the execution of the instrument, the Secretary may in his or her discretion waive repayment in whole or in part of the principal money secured by the instrument and deliver to the grantor, or his or her personal representative in the case of his or her death, a memorandum of satisfaction of the instrument signed by the Secretary on behalf of the Crown.
 
 <details><summary>Amendment history</summary>
 
@@ -1295,9 +1301,9 @@ Any notice, notification, demand, direction, or consent pursuant to or arising o
 |  |  | - for first visit | 90.00 |
 |  |  | - subsequent visits | 45.00 |
 |  | (d) | completion of a medical report form (on form War 11) by a specialist physician, psychiatrist, neurologist, or neurosurgeon, whether or not the report includes an opinion as to attributability of any disability to service | 200.00 |
-|  |  | (A complete examination is required.) |  |
+|  |  | (A complete examination is required) |  |
 |  | (e) | completion of a medical report form (on form War 11) by other specialists, whether or not the report includes an opinion as to attributability of any disability to service | 150.00 |
-|  |  | (A complete examination is required.) |  |
+|  |  | (A complete examination is required) |  |
 | 3 | Additional fees— |  |  |
 |  |  | Additional fee for the use of such special methods or tests as the Secretary considers would justify payment of an additional fee | no specified fee |
 |  |  | (In the event of a disagreement between any medical practitioner and the Secretary as to whether any method or test justifies the payment of the additional fee, the Secretary shall refer the matter to the appropriate Divisional Medical Practitioners Disciplinary Committee for its opinion.) |  |
@@ -1505,54 +1511,27 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in *Gazette*: 2 February 1956.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the War Pensions Regulations 1956. The reprint incorporates all the amendments to the regulations as at 13 June 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the War Pensions Regulations 1956 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
-
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+### 4 Amendments incorporated in this reprint
 
 Land Transport Management Amendment Act 2013 (2013 No 35): [section 72](../../../act/public/2013/35-land-transport-management-amendment-act-2013.md#DLM4663359)
 
 [War Pensions Amendment Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/31-war-pensions-amendment-regulations-2013.md) (SR 2013/31)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [War Pensions Amendment Regulations (No 2) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/86-war-pensions-amendment-regulations-no-2-2010.md) (SR 2010/86)
 
