@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # Industrial and Provident Societies Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/81/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/81/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 4 August 1908
 
@@ -197,13 +197,14 @@ With respect to the registry of societies the following provisions shall have ef
 
 the society shall, within a period of 6 weeks from the date of its being required by the Registrar to do so, or such longer period as he may allow, change its name in accordance with [section 7](#DLM144462) to a name that is not in contravention as aforesaid and is not, in the opinion of the Registrar, undesirable.
 
-(2) If a society makes default in complying with the requirements of subsection (1), it commits an offence and shall be liable on summary conviction to a fine not exceeding $10 for every day on which the offence has continued.
+(2) If a society makes default in complying with the requirements of subsection (1), it commits an offence and shall be liable on conviction to a fine not exceeding $10 for every day on which the offence has continued.
 
 (3) No fee shall be payable in respect of an alteration of the rules of a society if the alteration only changes the society's name pursuant to the requirements of subsection (1).
 
 <details><summary>Amendment history</summary>
 
 - This section was inserted, as from 14 October 1981, by section 3 Industrial and Provident Societies Amendment Act 1981 (1981 No 42).
+- Section 5A(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -235,14 +236,16 @@ With respect to the cancelling or suspension of registry the following provision
 
 #### 7 Rules and amendments
 
-With respect to the rules of societies the following provisions shall have effect:
+(1) With respect to the rules of societies the following provisions shall have effect:
 
 - (a) the rules of every society sent for registry shall contain provisions in respect of the several matters mentioned in [Schedule 2](#DLM144669):
 - (b) no amendment of a rule made by a registered society shall be valid until the same has been registered under this Act, for which purpose a copy of the same, signed by 3 members and the secretary, shall be sent to the Registrar:
 - (c) the provisions herein contained as to appeals from a refusal of registry shall apply to amendments of rules:
 - (d) the Registrar shall, on being satisfied that any amendment of a rule is not contrary to the provisions of this Act, issue to the society an acknowledgment of registry of the same in the [form numbered (2)](#DLM144690) in Schedule 4, which shall be conclusive evidence that the same is duly registered:
 - (e) a copy of the rules of a registered society shall be delivered by the society to every person, on demand, on payment of a sum not exceeding 10c:
-- (f) if any person, with intent to mislead or defraud, gives to any other person a copy of any rules, or other documents, other than rules for the time being registered under this Act, on the pretence that the same are existing rules of a registered society, or that there are no other rules of such society, or gives to any person a copy of any rules on the pretence that such rules are the rules of a registered society when the society is not registered, the person so offending commits an indictable offence, and is liable on conviction to a fine not exceeding $100, or to imprisonment for any term not exceeding 2 years.
+- (f) if any person, with intent to mislead or defraud, gives to any other person a copy of any rules, or other documents, other than rules for the time being registered under this Act, on the pretence that the same are existing rules of a registered society, or that there are no other rules of such society, or gives to any person a copy of any rules on the pretence that such rules are the rules of a registered society when the society is not registered, the person so offending commits an offence, and is liable on conviction to a fine not exceeding $100, or to imprisonment for any term not exceeding 2 years.
+
+(2) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, a charging document may be filed at any time in respect of an offence under this section.
 
 1877 No 11 s 8
 
@@ -250,7 +253,9 @@ With respect to the rules of societies the following provisions shall have effec
 
 - Section 7(b): amended, on 20 September 2007, by [section 5](../2007/65-industrial-and-provident-societies-amendment-act-2007.md#DLM968365) of the Industrial and Provident Societies Amendment Act 2007 (2007 No 65).
 - Paragraph (b) was amended, as from 16 October 1957, by section 7(2)(b) Industrial and Provident Societies Amendment Act 1957 (1957 No 28) by inserting the figure “3”.
+- Section 7(1)(f): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Paragraph (f) was amended, as from 1 January 1955, by section 40(1) Criminal Justice Act 1954 (1954 No 50) by omitting the words “with or without hard labour”.
+- Section 7(2): inserted, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -369,7 +374,7 @@ With respect to the property and funds of registered societies the following pro
 - (f) the profits of the society may be applied to any lawful purpose:
 - (g) a receipt under the hands of 3 members of the committee, countersigned by the secretary, in the [form numbered (2)](#DLM144685) in Schedule 3, or in any form specified by the rules of the society or any schedule thereto, for all money secured to the society by any mortgage or other assurance shall vacate the same, and vest the property therein comprised in the persons entitled to the equity of redemption of the same without reconveyance or resurrender:
 - (h) every society shall from time to time forward to the District Land Registrar of any district to which its operations extend a return setting forth the names of every member of the committee and of the secretary; and also notice in writing of the death, resignation, or removal of existing, and the appointment of new, members and secretary respectively; also a copy of the rules and of every amendment thereof. Every such return and notice shall be accompanied by a statutory declaration made by the secretary or a member of the committee stating that the declarant is the secretary or a member of the committee and verifying the statement contained in such return or notice. When any instrument is presented for registration affecting the land included in any mortgage or encumbrance registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), and purports to be signed by 4 persons, 3 of whom appear to the District Land Registrar to be members of the committee and the other the secretary of the society at the time of the execution of such instrument, he shall register the same, and no person claiming under any such instrument shall be affected by notice, direct or constructive, that the persons signing the same were not such members or secretary respectively, nor that such instrument was executed in contravention of the rules of the society or the terms of the mortgage or encumbrance, and no claim on the assurance fund shall arise from the fact that such persons were not members of the committee or secretary respectively:
-- (i) if any person obtains possession by false representation or imposition of any property of a society, or, having the same in his possession, withholds or misapplies the same, or wilfully applies any part thereof to purposes other than those expressed or directed in the rules of the society and authorised by this Act, he shall, on the complaint of the society, or of any member authorised by the society or committee, or of the Registrar, be liable, on summary conviction, to a fine not exceeding $100 and costs, and to be ordered to deliver up all such property or to repay all money applied improperly, and in default of such delivery or repayment, or of the payment of such fine and costs aforesaid, to be imprisoned for any term not exceeding 6 months; but nothing herein shall prevent any such person from being proceeded against by way of indictment if not previously convicted of the same offence under the provisions of this Act.
+- (i) *\[Repealed\]*
 
 1877 No 11 s 11
 
@@ -378,7 +383,29 @@ With respect to the property and funds of registered societies the following pro
 - Paragraph (a)(ii) was substituted, as from 21 November 1973, by section 2 Industrial and Provident Societies Amendment Act 1973 (1973 No 68).
 - Paragraph (c) was substituted, as from 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Paragraph (h) was amended, as from 1 January 1953, by substituting the Land Transfer Act 1952 (1952 No 52) for the repealed Land Transfer Act 1908.
-- In paragraph (i) the words “with or without hard labour” were omitted, as from 1 January 1955, pursuant to section 40(1) Criminal Justice Act 1954.
+- Section 10(i): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
+<a id="DLM5380712"></a>
+
+#### 10AA Offences in relation to property of societies
+
+(1) A person commits an offence and is liable on conviction to imprisonment for a term not exceeding 6 months or a fine not exceeding $100 who—
+
+- (a) obtains possession of any property of a society by false representation; or
+- (b) having property of a society in his or her possession—
+  - (i) withholds or misapplies the property; or
+  - (ii) wilfully applies any part of the property to purposes other than those expressed or directed in the rules of the society and authorised by this Act.
+
+(2) A charging document in respect of an offence against this section may be filed only by—
+
+- (a) the society that owns the property, or a member authorised by the society or committee of the society; or
+- (b) the Registrar.
+
+<details><summary>Amendment history</summary>
+
+- Section 10AA: inserted, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -392,7 +419,7 @@ With respect to the property and funds of registered societies the following pro
 
 (3) An order made under subsection (2) shall have no effect until a sealed copy of the order has been delivered to the Registrar for registration, and a copy of every such order shall be annexed to every copy of the rules of the registered society issued after the order has been made.
 
-(4) If a registered society makes default in complying with subsection (3), the registered society and every officer of the registered society who is in default shall be liable on summary conviction to a fine not exceeding $2 for each copy in respect of which default is made.
+(4) If a registered society makes default in complying with subsection (3), the registered society and every officer of the registered society who is in default shall be liable on conviction to a fine not exceeding $2 for each copy in respect of which default is made.
 
 (5) In this section and in [section 10B](#DLM144604)—
 
@@ -408,6 +435,7 @@ With respect to the property and funds of registered societies the following pro
 - Sections 10A and 10B were inserted, as from 14 October 1981, by section 4 Industrial and Provident Societies Amendment Act 1981 (1981 No 42).
 - Subsection (1) was amended, as from 1 July 1994, by [section 2(1)](../1993/115-industrial-and-provident-societies-amendment-act-1993.md#DLM327464) Industrial and Provident Societies Amendment Act 1993 (1993 No 115) by substituting the words “in liquidation” for the words “being wound up”.
 - Subsection (2) was amended, as from 1 July 1994, by [section 2(2)](../1993/115-industrial-and-provident-societies-amendment-act-1993.md#DLM327464) Industrial and Provident Societies Amendment Act 1993 (1993 No 115) by substituting the word “liquidation” for the words “the course of being wound up”.
+- Section 10A(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - In subsection (5) the definition of Creditor was substituted, as from 1 July 1994, by [section 2(3)](../1993/115-industrial-and-provident-societies-amendment-act-1993.md#DLM327464) Industrial and Provident Societies Amendment Act 1993 (1993 No 115). *See* [section 5](../1993/115-industrial-and-provident-societies-amendment-act-1993.md#DLM327467) Industrial and Provident Societies Amendment Act 1993 (1993 No 115) for the transitional provisions applying to liquidation of societies. It provides that [section 10A](#DLM144495), as in force immediately before 1 July 1994, shall continue to apply as if the [Industrial and Provident Societies Amendment Act 1993](../1993/115-industrial-and-provident-societies-amendment-act-1993.md#DLM327458) had not been passed.
 
 </details>
@@ -425,15 +453,17 @@ With respect to the property and funds of registered societies the following pro
 
 (3) Where a notice given by advertisement includes a notification that copies of a statement explaining the effect of the compromise or arrangement proposed can be obtained by creditors or members entitled to attend the meeting, every such creditor or member shall, on making application in the manner indicated by the notice, be furnished by the registered society free of charge with a copy of the statement.
 
-(4) Where a registered society makes default in complying with any requirement of this section, the registered society and every officer of the registered society who is in default shall be liable on summary conviction to a fine not exceeding $1,000, and for the purpose of this subsection any liquidator of the registered society and any trustee of a deed for securing any issue of debentures of the registered society shall be deemed to be an officer of the registered society:
+(4) Where a registered society makes default in complying with any requirement of this section, the registered society and every officer of the registered society who is in default shall be liable on conviction to a fine not exceeding $1,000, and for the purpose of this subsection any liquidator of the registered society and any trustee of a deed for securing any issue of debentures of the registered society shall be deemed to be an officer of the registered society:
 
 provided that a person shall not be liable under this subsection if that person shows that the default was due to the refusal of any other person, being an officer of the registered society or trustee for debenture holders, to supply the necessary particulars as to his interests.
 
-(5) It shall be the duty of any officer of the registered society and of any trustee for debenture holders of the registered society to give notice to the registered society of such matters relating to himself as may be necessary for the purposes of this section, and any person who makes default in complying with this subsection shall be liable on summary conviction to a fine not exceeding $100.
+(5) It shall be the duty of any officer of the registered society and of any trustee for debenture holders of the registered society to give notice to the registered society of such matters relating to himself as may be necessary for the purposes of this section, and any person who makes default in complying with this subsection shall be liable on conviction to a fine not exceeding $100.
 
 <details><summary>Amendment history</summary>
 
 - Sections 10A and 10B were inserted, as from 14 October 1981, by section 4 Industrial and Provident Societies Amendment Act 1981 (1981 No 42).
+- Section 10B(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 10B(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -662,7 +692,7 @@ Where a society is registered as a company, or amalgamates with, or transfers al
 
 #### 15 Dissolution of societies
 
-With respect to the dissolution of registered societies the following provisions shall have effect:
+(1) With respect to the dissolution of registered societies the following provisions shall have effect:
 
 - (a) a society may be put into liquidation—
   - (i) by the appointment by the High Court as liquidator of a named person or of an Official Assignee for the named district; or
@@ -680,10 +710,12 @@ With respect to the dissolution of registered societies the following provisions
 - (c) where a society is terminated by an instrument of dissolution, the following provisions shall apply:
   - (i) the instrument of dissolution shall set forth the liabilities and assets of the society in detail, the number of members and the nature of their interests in the society respectively, the claims of creditors (if any) and the provision to be made for their payment, and the intended appropriation or division of the funds and property of the society, unless the same is stated in the instrument of dissolution to be left to the award of the Registrar:
   - (ii) alterations in the instrument of dissolution may be made with the like consents as hereinbefore provided, testified in the same manner:
-  - (iii) a statutory declaration shall be made by 3 members and the secretary of the society that the provisions of this Act have been complied with, and shall be sent to the Registrar with the instrument of dissolution; and every person who knowingly makes a false or fraudulent declaration in the matter commits an indictable offence, and is liable on conviction to a fine not exceeding $100, or to imprisonment for any term not exceeding 2 years:
+  - (iii) a statutory declaration shall be made by 3 members and the secretary of the society that the provisions of this Act have been complied with, and shall be sent to the Registrar with the instrument of dissolution; and every person who knowingly makes a false or fraudulent declaration in the matter commits an offence, and is liable on conviction to a fine not exceeding $100, or to imprisonment for any term not exceeding 2 years:
   - (iv) the instrument of dissolution and all alterations therein shall be registered in manner herein provided for the registry of rules, and shall be binding upon all members of the society:
   - (v) the Registrar shall cause a notice of the dissolution to be advertised at the expense of the society in the *Gazette*, and in some newspaper circulating in the city, town, or place in which the registered office of the society is situated; and unless, within 3 months from the date of the *Gazette* in which such advertisement appears, a member or other person interested in or having any claim on the funds of the society commences proceedings to set aside the dissolution of the society in the District Court in or near to the locality where the registered office of the society is situate, and such dissolution is set aside accordingly, the society shall be legally dissolved from the date of such advertisement, and the requisite consents to the instrument of dissolution shall be considered to have been duly obtained without proof of the signatures thereto:
   - (vi) notice shall be sent to the Registrar of any proceeding to set aside the dissolution of a society, not less than 7 days before such proceeding is commenced, by the person by whom it is taken, and notice of any order setting it aside shall be similarly sent by the society within 7 days after such order is made.
+
+(2) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, a charging document may be filed at any time in respect of an offence under subsection (1)(c)(iii).
 
 1877 No 11 s 16
 
@@ -692,8 +724,10 @@ With respect to the dissolution of registered societies the following provisions
 - The original paragraph (a) was amended, as from 5 July 1979, by [section 3(1)](../1979/10-industrial-and-provident-societies-amendment-act-1979.md#DLM31564) Industrial and Provident Societies Amendment Act 1979 (1979 No 10) by omitting the words “except that the Court having jurisdiction in the winding up shall be the Magistrate's Court”.
 - Paragraph (a) was substituted, and paragraph (ab) was inserted, as from 1 July 1994, by [section 3(1)](../1993/115-industrial-and-provident-societies-amendment-act-1993.md#DLM327465) Industrial and Provident Societies Amendment Act 1993 (1993 No 115). *See* [section 5](../1993/115-industrial-and-provident-societies-amendment-act-1993.md#DLM327467) of that Act as to the transitional provisions applying to liquidation of societies.
 - Paragraph (b) was amended, as from 1 July 1994, by [section 3(2)(a)](../1993/115-industrial-and-provident-societies-amendment-act-1993.md#DLM327465) Industrial and Provident Societies Amendment Act 1993 (1993 No 115) by substituting the words “put into liquidation” for the words “wound up”. Section (3)(2)(b) of the same Act omitted both occurrences of the words “winding up” and substituted the words “the liquidation” for the first occurrence and “liquidation” for the second occurrence. *See* [section 5](../1993/115-industrial-and-provident-societies-amendment-act-1993.md#DLM327467) of that Act as to the transitional provisions applying to liquidation of societies.
+- Section 15(1)(c)(iii): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - In paragraph (c)(iii) the words “with or without hard labour” were omitted, as from 1 January 1955, pursuant to section 40(1) Criminal Justice Act 1954 (1954 No 50).
 - The words “District Court” were substituted for the words “Magistrate's Court”, as from 1 April 1980, pursuant to [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125).
+- Section 15(2): inserted, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -706,7 +740,7 @@ With respect to penalties under this Act the following provisions shall have eff
 - (a) if any person wilfully makes, orders, or allows to be made any entry or erasure in or omission from any statement of financial position of a registered society, or any contribution or collecting book, or any return or document required to be sent, produced, or delivered for the purposes of this Act, with intent to falsify the same or to evade any of the provisions of this Act, he shall be liable to a fine not exceeding $100, recoverable on prosecution by the Registrar, the Financial Markets Authority, or any person aggrieved:
 - (b) if any officer of the society, or any person on its behalf, uses any seal purporting to be a seal of the society whereon its name is not so engraved as aforesaid, or issues or authorises the issue of any notice, advertisement, or other official publication of the society, or signs or authorises to be signed on behalf of the society any bill of exchange, promissory note, endorsement, cheque, order for money or goods, or issues or authorises to be issued any bills of parcels, invoice, receipt, or letters of credit of the society, wherein its name is not mentioned in manner aforesaid, he shall be liable to a fine of $100, and shall further be personally liable to the holder of any such bill of exchange, promissory note, cheque, or order for money or goods for the amount thereof, unless the same is duly paid by the society:
 - (c) every society, officer, or member of a society, or other person guilty of an offence under this Act, for which no penalty is expressly provided herein, is liable to a fine of not less than $2 and not more than $10, recoverable on prosecution by the Registrar, the Financial Markets Authority, or any person aggrieved:
-- (d) except in the case of indictable offences, all fines imposed by this Act, or by any regulations under the same, or by the rules of a registered society, are recoverable in a summary way before any District Court Judge or 2 or more Justices or 1 or more Community Magistrates.
+- (d) *\[Repealed\]*
 
 1877 No 11 s 17
 
@@ -715,8 +749,7 @@ With respect to penalties under this Act the following provisions shall have eff
 - Section 16(a): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - The words “statement of financial position” in paragraph (a) were substituted, as from 1 October 1997, for the words “balance sheet” pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) Financial Reporting Amendment Act 1997 (1997 No 17).
 - Section 16(c): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Paragraph (d) was amended, as from 30 June 1998, by [section7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) District Courts Amendment Act 1998 (1998 No 76), by adding the words “or one or more Community Magistrates”.
-- The words “District Court Judge” were substituted for the word “Magistrate”, as from 1 April 1980, pursuant to [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125).
+- Section 16(d): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -726,9 +759,15 @@ With respect to penalties under this Act the following provisions shall have eff
 
 (1) All offences and penalties under this Act may be prosecuted and recovered as respects a prosecution against a society or its officers, in the place where the registered office of the society is, or where the offence has been committed; or, as respects any prosecution against any person other than a society or its officers, in the place where such person is resident at the time of the institution of such prosecution, or where the offence has been committed.
 
-(2) In any information or complaint under this Act it shall be sufficient to describe the offence in the words of this Act, and no exception, exemption, proviso, excuse, or qualification accompanying the description of the offence in this Act need be specified or negatived.
+(2) In any charging document under this Act it shall be sufficient to describe the offence in the words of this Act, and no exception, exemption, proviso, excuse, or qualification accompanying the description of the offence in this Act need be specified or negatived.
 
 1877 No 11 s 18
+
+<details><summary>Amendment history</summary>
+
+- Section 17(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM144644"></a>
 
@@ -1030,7 +1069,7 @@ E F, Registrar.
 
 ### 1 General
 
-This is an eprint of the Industrial and Provident Societies Act 1908. The eprint incorporates all the amendments to the Act as at 1 July 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Industrial and Provident Societies Act 1908. The eprint incorporates all the amendments to the Act as at 1 July 2013. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -1039,6 +1078,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Auditor Regulation Act 2011 (2011 No 21): [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525)
 
