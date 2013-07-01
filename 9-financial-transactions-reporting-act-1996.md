@@ -9,9 +9,9 @@ assent: "1996-04-01"
 
 # Financial Transactions Reporting Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/9/en/2013-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/9/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2013
+**Version as at:** 1 July 2013
 
 **Assent:** 1 April 1996
 
@@ -519,7 +519,7 @@ that trustee or manager shall be deemed to have complied with the requirement to
 
   fails, in contravention of [section 11(2)](#DLM373890), to verify the identity of that person as soon as practicable after the financial institution has reasonable grounds to hold that suspicion.
 
-(2) Every financial institution who commits an offence against this section is liable to a fine not exceeding,—
+(2) Every financial institution who commits an offence against this section is liable on conviction to a fine not exceeding,—
 
 - (a) in the case of an individual, $20,000:
 - (b) in the case of a body corporate, $100,000.
@@ -527,6 +527,7 @@ that trustee or manager shall be deemed to have complied with the requirement to
 <details><summary>Amendment history</summary>
 
 - Section 13(1)(j)(ii)(B): amended, on 1 December 2009, by [section 188](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451428) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
+- Section 13(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -793,12 +794,12 @@ then, notwithstanding that the disclosure would otherwise constitute a breach of
 
 fails, in contravention of [section 15(1)](#DLM373899), to report that transaction or, as the case requires, that proposed transaction to the Commissioner as soon as practicable after forming that suspicion.
 
-(2) Every financial institution who commits an offence against subsection (1) is liable to a fine not exceeding,—
+(2) Every financial institution who commits an offence against subsection (1) is liable on conviction to a fine not exceeding,—
 
 - (a) in the case of an individual, $20,000:
 - (b) in the case of a body corporate, $100,000.
 
-(3) Every person commits an offence and is liable to a fine not exceeding $10,000 who, in making a suspicious transaction report or in supplying information in connection with such a report,—
+(3) Every person commits an offence and is liable on conviction to a fine not exceeding $10,000 who, in making a suspicious transaction report or in supplying information in connection with such a report,—
 
 - (a) makes any statement that the person knows is false or misleading in a material particular; or
 - (b) omits from any statement any matter or thing without which the person knows that the statement is false or misleading in a material particular.
@@ -821,21 +822,26 @@ contravenes any of subsections (1) to (3) of [section 20](#DLM374113).
 
 discloses that information to any other person.
 
-(6) Every person who commits an offence against subsection (4) or subsection (5) is liable to imprisonment for a term not exceeding 2 years.
+(6) Every person who commits an offence against subsection (4) or subsection (5) is liable on conviction to imprisonment for a term not exceeding 2 years.
 
-(7) Every person who knowingly contravenes any of subsections (1) to (3) of [section 20](#DLM374113) commits an offence and is liable,—
+(7) Every person who knowingly contravenes any of subsections (1) to (3) of [section 20](#DLM374113) commits an offence and is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 6 months or a fine not exceeding $5,000:
 - (b) in the case of a body corporate, to a fine not exceeding $20,000.
 
-(8) Every person commits an offence and is liable to a fine not exceeding $10,000 who acts in contravention of [section 21(3)](#DLM374114).
+(8) Every person commits an offence and is liable on conviction to a fine not exceeding $10,000 who acts in contravention of [section 21(3)](#DLM374114).
 
 <details><summary>Amendment history</summary>
 
 - Section 22(1)(b)(ia): inserted, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
 - Section 22(1)(b)(ii): amended, on 1 December 2009, by [section 192](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451432) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
+- Section 22(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 22(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 22(3): amended, on 3 June 1998, by [section 5(1)](../1998/46-financial-transactions-reporting-amendment-act-1998.md#DLM426617) of the Financial Transactions Reporting Amendment Act 1998 (1998 No 46).
+- Section 22(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 22(7): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 22(8): added, on 3 June 1998, by [section 5(2)](../1998/46-financial-transactions-reporting-amendment-act-1998.md#DLM426617) of the Financial Transactions Reporting Amendment Act 1998 (1998 No 46).
+- Section 22(8): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1069,10 +1075,16 @@ Nothing in this Part limits or affects any other enactment that requires any fin
 - (b) in contravention of [section 30](#DLM374134), fails, without reasonable excuse, to retain or to properly keep records sufficient to satisfy the requirements of that section; or
 - (c) in contravention of [section 31](#DLM374136), fails, without reasonable excuse, to retain or to properly keep records sufficient to satisfy the requirements of that section.
 
-(2) Every financial institution who commits an offence against this section is liable to a fine not exceeding,—
+(2) Every financial institution who commits an offence against this section is liable on conviction to a fine not exceeding,—
 
 - (a) in the case of an individual, $20,000:
 - (b) in the case of a body corporate, $100,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 36(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM374142"></a>
 
@@ -1299,7 +1311,13 @@ may issue a search warrant in respect of that thing.
 
 #### 52 Offences punishable on summary conviction
 
-Every offence against this Act or any regulations made under this Act shall be punishable on summary conviction.
+<details><summary>Amendment history</summary>
+
+- Section 52: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM374184"></a>
 
@@ -1429,7 +1447,7 @@ The Minister of Justice is not required to comply with [section 56(2)](#DLM37419
 
 ### 1 General
 
-This is a reprint of the Financial Transactions Reporting Act 1996. It incorporates all the amendments to the Act as at 30 June 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Financial Transactions Reporting Act 1996. It incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1471,6 +1489,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 246](../2012/24-search-and-surveillance-act-2012.md#DLM2136980)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 KiwiSaver Amendment Act 2011 (2011 No 8): [section 56](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638451)
 
