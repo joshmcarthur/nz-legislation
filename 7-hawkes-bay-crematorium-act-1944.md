@@ -9,9 +9,9 @@ assent: "1944-09-29"
 
 # Hawke's Bay Crematorium Act 1944
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1944/7-hawkes-bay-crematorium-act-1944.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1944/7-hawkes-bay-crematorium-act-1944.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1944/7-hawkes-bay-crematorium-act-1944.md) · [Official version](https://www.legislation.govt.nz/act/local/1944/7/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1944/7-hawkes-bay-crematorium-act-1944.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1944/7-hawkes-bay-crematorium-act-1944.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1944/7-hawkes-bay-crematorium-act-1944.md) · [Official version](https://www.legislation.govt.nz/act/local/1944/7/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 1 July 2013
 
 **Assent:** 29 September 1944
 
@@ -150,7 +150,7 @@ The appointment of members of the Board shall take place in every year (exceptin
 - (d) becomes of unsound mind; or
 - (e) becomes a bankrupt, or makes any composition with any of his creditors for less than 20 shillings in the pound, or makes an assignment of his estate for the benefit of his creditors; or
 - (f) is convicted of any offence punishable by imprisonment for a term of 2 years or more; or
-- (ff) is convicted of any offence punishable by imprisonment for a term of less than 2 years and is sentenced to imprisonment for that offence.
+- (ff) is convicted of any offence punishable by imprisonment for a term of less than 2 years and is sentenced to imprisonment for that offence; or
 - (g) is absent without leave from 4 consecutive meetings of the Board.
 
 (1A) In any case to which paragraph (f) of subsection (1) applies—
@@ -465,9 +465,15 @@ No member of the Board shall be personally liable for any act or default of the 
 
 #### 39 Fines
 
-(1) Every person guilty of a breach of any bylaw made by the Board shall be liable on summary conviction to a fine not exceeding 20 pounds; or where the breach is a continuing one, then to a fine not exceeding 5 pounds for every day or part of a day during which the breach continues.
+(1) Every person guilty of a breach of any bylaw made by the Board shall be liable on conviction to a fine not exceeding 20 pounds; or where the breach is a continuing one, then to a fine not exceeding 5 pounds for every day or part of a day during which the breach continues.
 
 (2) All fines recovered in any proceedings in respect of breaches of bylaws made by the Board shall be paid into the Public Account to the credit of the Consolidated Fund and be subject to section 13 of the Finance Act 1927 (No 2).
+
+<details><summary>Amendment history</summary>
+
+- Section 39(1): amended, on 1 July 2013, by [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM51864"></a>
 
@@ -631,7 +637,7 @@ Jno Williamson, Chairman.<br>W G Jarvis, Clerk.
 
 ### 1 General
 
-This is a reprint of the Hawke's Bay Crematorium Act 1944. The reprint incorporates all the amendments to the Act as at 1 April 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Hawke's Bay Crematorium Act 1944. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -671,6 +677,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../../public/2007/97-income-tax-act-2007.md#DLM1523176)
 
