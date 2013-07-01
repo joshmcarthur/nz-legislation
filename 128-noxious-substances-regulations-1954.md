@@ -10,9 +10,9 @@ gazetted: "1954-08-19"
 
 # Noxious Substances Regulations 1954
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1954/128-noxious-substances-regulations-1954.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1954/128-noxious-substances-regulations-1954.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1954/128-noxious-substances-regulations-1954.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1954/128/en/1982-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1954/128-noxious-substances-regulations-1954.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1954/128-noxious-substances-regulations-1954.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1954/128-noxious-substances-regulations-1954.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1954/128/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 1982
+**Version as at:** 1 July 2013
 
 C W M Norrie, Governor-General
 
@@ -274,11 +274,12 @@ Any medical officer may, by writing under his hand, and upon and subject to such
 
 #### 21 Offences
 
-Every person commits an offence against these regulations, and shall be liable on summary conviction to the penalties provided in that behalf in section 62(1)(b) of the Factories and Commercial Premises Act 1981, who contravenes or fails to comply in any respect with any provision contained in this Part or with any condition or requirement imposed under any such provision.
+Every person commits an offence against these regulations, and shall be liable on conviction to the penalties provided in that behalf in section 62(1)(b) of the Factories and Commercial Premises Act 1981, who contravenes or fails to comply in any respect with any provision contained in this Part or with any condition or requirement imposed under any such provision.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 21: replaced, on 1 February 1982, by regulation 2 of the Noxious Substances Regulations 1954, Amendment No 1 (SR 1981/366).
+- Regulation 21: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -324,7 +325,7 @@ Date of notification of regulations in *Gazette*: 19 August 1954.
 
 ### 1 General
 
-This is a reprint of the Noxious Substances Regulations 1954. The reprint incorporates all the amendments to the regulations as at 1 February 1982, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Noxious Substances Regulations 1954. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -364,6 +365,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Noxious Substances Regulations 1954, Amendment No 1 (SR 1981/366)
 
