@@ -9,9 +9,9 @@ assent: "2011-05-19"
 
 # Auditor Regulation Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/21-auditor-regulation-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/21-auditor-regulation-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/21-auditor-regulation-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/21/en/2012-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/21-auditor-regulation-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/21-auditor-regulation-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/21-auditor-regulation-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/21/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 19 May 2011
 
@@ -220,7 +220,13 @@ This Act binds the Crown.
 - (a) authorises the person to act as the auditor in respect of that kind of issuer audit; and
 - (b) is recorded in the register.
 
-(2) A person who acts as the auditor in respect of an issuer audit in breach of subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $50,000.
+(2) A person who acts as the auditor in respect of an issuer audit in breach of subsection (1) commits an offence and is liable on conviction to a fine not exceeding $50,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 8(2): amended, on 1 July 2013, by [section 413](81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM3616753"></a>
 
@@ -233,10 +239,16 @@ This Act binds the Crown.
 - (a) the partners of the audit firm, from time to time, who are licensed auditors must, for the purposes of this Act, be treated as acting as the auditor or auditors in respect of the issuer audit; and
 - (b) the audit firm must ensure that each engagement partner is a licensed auditor.
 
-(3) If an audit firm breaches subsection (1) or (2)(b), every partner or director of the audit firm commits an offence and is liable on summary conviction to a fine not exceeding $50,000 if—
+(3) If an audit firm breaches subsection (1) or (2)(b), every partner or director of the audit firm commits an offence and is liable on conviction to a fine not exceeding $50,000 if—
 
 - (a) the breach took place with his or her authority, permission, or consent; or
 - (b) he or she could reasonably have known that the breach was to be or was being made and failed to take all reasonable steps to prevent or stop it.
+
+<details><summary>Amendment history</summary>
+
+- Section 9(3): amended, on 1 July 2013, by [section 413](81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM3616754"></a>
 
@@ -322,7 +334,13 @@ This Act binds the Crown.
   - (iii) being required to comply with the requirements referred to in [section 12(1)(c)](#DLM3231442); and
 - (b) includes any change that may be prescribed.
 
-(3) Every person who fails to comply with this section commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+(3) Every person who fails to comply with this section commits an offence and is liable on conviction to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 13(3): amended, on 1 July 2013, by [section 413](81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Licence details to be sent to Registrar
 
@@ -818,7 +836,13 @@ The purpose of the register is—
 
 (2) In subsection (1), **prescribed changes** means changes to the information included in the register that are of a kind that is prescribed for the purposes of this section.
 
-(3) An accredited body commits an offence if it fails to comply with this section and is liable on summary conviction to a fine not exceeding $30,000.
+(3) An accredited body commits an offence if it fails to comply with this section and is liable on conviction to a fine not exceeding $30,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 42(3): amended, on 1 July 2013, by [section 413](81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM3231478"></a>
 
@@ -966,7 +990,13 @@ The Registrar may refuse to accept a document received by the Registrar under th
 - (b) send a copy of the direction to each accredited body; and
 - (c) publish the direction on an Internet site maintained by or on behalf of the FMA.
 
-(4) An accredited body that fails to supply an annual report in accordance with this section commits an offence and is liable on summary conviction to a fine not exceeding $50,000.
+(4) An accredited body that fails to supply an annual report in accordance with this section commits an offence and is liable on conviction to a fine not exceeding $50,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 51(4): amended, on 1 July 2013, by [section 413](81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM3231488"></a>
 
@@ -1006,7 +1036,13 @@ The FMA must publish on an Internet site maintained by or on behalf of the FMA i
 - (a) fails to comply with subsection (2); or
 - (b) otherwise hinders, obstructs, or delays the FMA in acting under subsection (1).
 
-(4) An accredited body that commits an offence under subsection (3) is liable on summary conviction to a fine not exceeding $100,000.
+(4) An accredited body that commits an offence under subsection (3) is liable on conviction to a fine not exceeding $100,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 54(4): amended, on 1 July 2013, by [section 413](81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM3231492"></a>
 
@@ -1052,7 +1088,13 @@ A direction given under [section 56](#DLM3231493) must—
 
 #### 58 Offence to contravene directions
 
-An accredited body that fails to comply with a direction under [section 56](#DLM3231493) commits an offence and is liable on summary conviction to a fine not exceeding $50,000.
+An accredited body that fails to comply with a direction under [section 56](#DLM3231493) commits an offence and is liable on conviction to a fine not exceeding $50,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 58: amended, on 1 July 2013, by [section 413](81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM3231496"></a>
 
@@ -1247,10 +1289,16 @@ If an accredited body is not the Institute, [sections 9 to 13](../1996/39-instit
 - (c) every person who provides services to the licensed auditor under a contract for services; and
 - (d) every issuer in relation to which the licensed auditor (or any of his or her employees) has carried out, or is carrying out, an issuer audit.
 
-(3) Every person to whom this section applies commits an offence if the person hinders, obstructs, or delays the FMA (or a person referred to in [section 66(1)](#DLM3231505)) in connection with the carrying out of a quality review and is liable on summary conviction,—
+(3) Every person to whom this section applies commits an offence if the person hinders, obstructs, or delays the FMA (or a person referred to in [section 66(1)](#DLM3231505)) in connection with the carrying out of a quality review and is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $40,000:
 - (b) in the case of a body corporate, to a fine not exceeding $100,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 69(3): amended, on 1 July 2013, by [section 413](81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM3231509"></a>
 
@@ -1284,7 +1332,7 @@ If an accredited body is not the Institute, [sections 9 to 13](../1996/39-instit
 
 (1) If an audit firm fails to comply with a direction given to it under [section 70](#DLM3231509),—
 
-- (a) every partner or director of the firm commits an offence and is liable on summary conviction to a fine not exceeding $25,000 if—
+- (a) every partner or director of the firm commits an offence and is liable on conviction to a fine not exceeding $25,000 if—
   - (i) the failure to comply took place with his or her authority, permission, or consent; or
   - (ii) he or she could reasonably have known that the failure to comply was to take or was taking place and failed to take all reasonable steps to prevent or stop it; and
 - (b) the FMA may make an order that the licence of 1 or more of those partners or directors be—
@@ -1294,12 +1342,19 @@ If an accredited body is not the Institute, [sections 9 to 13](../1996/39-instit
 
 (2) If a licensed auditor fails to comply with a direction given to him or her under [section 70](#DLM3231509),—
 
-- (a) he or she commits an offence and is liable on summary conviction to a fine not exceeding $25,000; and
+- (a) he or she commits an offence and is liable on conviction to a fine not exceeding $25,000; and
 - (b) the FMA may make an order that his or her licence be—
   - (i) suspended for the period that the FMA thinks fit; or
   - (ii) cancelled.
 
 (3) If the FMA orders the cancellation of a licence, it may also make an order that the person whose licence is cancelled may not apply to be relicensed, whether with the same or a different accredited body, before the expiry of a specified period.
+
+<details><summary>Amendment history</summary>
+
+- Section 71(1)(a): amended, on 1 July 2013, by [section 413](81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 71(2)(a): amended, on 1 July 2013, by [section 413](81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM3231511"></a>
 
@@ -1400,7 +1455,13 @@ If an accredited body is not the Institute, [sections 9 to 13](../1996/39-instit
 - (a) fails to comply with subsection (1); or
 - (b) otherwise hinders, obstructs, or delays the FMA in carrying out an investigation.
 
-(3) An accredited body that commits an offence under subsection (2) is liable on summary conviction to a fine not exceeding $100,000.
+(3) An accredited body that commits an offence under subsection (2) is liable on conviction to a fine not exceeding $100,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 77(3): amended, on 1 July 2013, by [section 413](81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM3231518"></a>
 
@@ -1738,7 +1799,13 @@ Nothing in [section 8](#DLM3231435) or [9](#DLM3616753) applies to the Auditor-G
 
 (2) In subsection (1), **specified body** means an accredited body, the Registrar, or the FMA.
 
-(3) A person who is convicted of an offence under subsection (1) is liable on summary conviction to a fine not exceeding $50,000.
+(3) A person who is convicted of an offence under subsection (1) is liable on conviction to a fine not exceeding $50,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 96(3): amended, on 1 July 2013, by [section 413](81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM3231602"></a>
 
@@ -1748,7 +1815,7 @@ Nothing in [section 8](#DLM3231435) or [9](#DLM3616753) applies to the Auditor-G
 
 <a id="DLM3616776"></a>
 
-#### [Building Societies Act 1965](../1965/22-building-societies-act-1965.md#DLM367767) (1965 No 22)
+#### Building Societies Act 1965 (1965 No 22)
 
 [Section 2(1)](../1965/22-building-societies-act-1965.md#DLM367774): insert in their appropriate alphabetical order:
 
@@ -1778,7 +1845,7 @@ Nothing in [section 8](#DLM3231435) or [9](#DLM3616753) applies to the Auditor-G
 
 <a id="DLM3231603"></a>
 
-#### [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) (1993 No 105)
+#### Companies Act 1993 (1993 No 105)
 
 [Section 198](../1993/105-companies-act-1993.md#DLM320886): repeal and substitute:
 
@@ -1810,7 +1877,7 @@ Nothing in [section 8](#DLM3231435) or [9](#DLM3616753) applies to the Auditor-G
 
 <a id="DLM3701503"></a>
 
-#### [Financial Markets Authority Act 2011](5-financial-markets-authority-act-2011.md#DLM3231004) (2011 No 5)
+#### Financial Markets Authority Act 2011 (2011 No 5)
 
 Paragraph (a) of the definition of **financial markets participant** in [section 4](5-financial-markets-authority-act-2011.md#DLM3231030): insert “accredited,” after “appointed,” in each place where it appears.
 
@@ -1876,7 +1943,7 @@ Definition of **law enforcement or regulatory agency** in [section 4](5-financia
 
 <a id="DLM3616790"></a>
 
-#### [Industrial and Provident Societies Act 1908](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144405) (1908 No 81)
+#### Industrial and Provident Societies Act 1908 (1908 No 81)
 
 [Section 19](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144646): insert after subsection (2):
 
@@ -1891,13 +1958,13 @@ Definition of **law enforcement or regulatory agency** in [section 4](5-financia
 
 <a id="DLM3616794"></a>
 
-#### [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371) (2006 No 40)
+#### KiwiSaver Act 2006 (2006 No 40)
 
 [Section 174(b)](../2006/40-kiwisaver-act-2006.md#DLM379404): omit “audited” and substitute “audited by a licensed auditor or a registered audit firm (within the meaning of section 6 of the Auditor Regulation Act 2011)”.
 
 <a id="DLM3231604"></a>
 
-#### [New Zealand Institute of Chartered Accountants Act 1996](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391363) (1996 No 39)
+#### New Zealand Institute of Chartered Accountants Act 1996 (1996 No 39)
 
 [Section 15](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391416): add:
 
@@ -1905,7 +1972,7 @@ Definition of **law enforcement or regulatory agency** in [section 4](5-financia
 
 <a id="DLM3231605"></a>
 
-#### [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) (1993 No 28)
+#### Privacy Act 1993 (1993 No 28)
 
 [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of Schedule 2: insert in its appropriate alphabetical order:
 
@@ -1915,7 +1982,7 @@ Definition of **law enforcement or regulatory agency** in [section 4](5-financia
 
 <a id="DLM3616795"></a>
 
-#### [Public Audit Act 2001](../2001/10-public-audit-act-2001.md#DLM88540) (2001 No 10)
+#### Public Audit Act 2001 (2001 No 10)
 
 New section 15A: insert after [section 15](../2001/10-public-audit-act-2001.md#DLM88596):
 
@@ -1953,7 +2020,7 @@ New section 15A: insert after [section 15](../2001/10-public-audit-act-2001.md#D
 
 <a id="DLM3231607"></a>
 
-#### [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) (1978 No 103)
+#### Securities Act 1978 (1978 No 103)
 
 [Section 2C(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md): repeal and substitute:
 
@@ -1969,7 +2036,7 @@ New section 15A: insert after [section 15](../2001/10-public-audit-act-2001.md#D
 
 <a id="DLM3616797"></a>
 
-#### [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) (1989 No 10)
+#### Superannuation Schemes Act 1989 (1989 No 10)
 
 Definition of **auditor** in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md): repeal and substitute:
 
@@ -1984,7 +2051,7 @@ Definition of **auditor** in [section 2(1)](https://github.com/joshmcarthur/nz-l
 
 ### 1 General
 
-This is a reprint of the Auditor Regulation Act 2011. The reprint incorporates all the amendments to the Act as at 1 May 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Auditor Regulation Act 2011. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2026,3 +2093,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Auditor Regulation Act Commencement Order 2011](../../../secondary-legislation/pco-drafted/2011/380-auditor-regulation-act-commencement-order-2011.md#DLM4115718) (SR 2011/380)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](81-criminal-procedure-act-2011.md#DLM3360714)
