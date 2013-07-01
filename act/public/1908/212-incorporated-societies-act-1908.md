@@ -9,9 +9,9 @@ assent: "1908-09-15"
 
 # Incorporated Societies Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/212-incorporated-societies-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/212-incorporated-societies-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/212/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/212-incorporated-societies-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/212-incorporated-societies-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/212/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2010
+**Version as at:** 1 July 2013
 
 **Assent:** 15 September 1908
 
@@ -27,7 +27,7 @@ An Act to make provision for the incorporation of societies which are not establ
 
 #### 1 Short Title
 
-This Act may be cited as the Incorporated Societies Act 1908, and shall come into operation on the 1st day of January 1909.
+This Act may be cited as the Incorporated Societies Act 1908, and shall come into operation on the 1 January 1909.
 
 <a id="DLM175780"></a>
 
@@ -45,11 +45,11 @@ This Act may be cited as the Incorporated Societies Act 1908, and shall come int
 
 In this Act, except where a contrary intention appears,—
 
-**Prescribed** means prescribed by this Act or by regulations
+**prescribed** means prescribed by this Act or by regulations
 
 **Registrar** means the Registrar of Incorporated Societies under this Act
 
-**Regulations** means regulations made by the Governor-General under the authority of this Act by Order in Council gazetted
+**regulations** means regulations made by the Governor-General under the authority of this Act by Order in Council gazetted
 
 **Society** means a society incorporated under this Act.
 
@@ -67,12 +67,12 @@ In this Act, except where a contrary intention appears,—
 
 Persons shall not be deemed to be associated for pecuniary gain merely by reason of any of the following circumstances, namely:
 
-- (a) That the society itself makes a pecuniary gain, unless that gain or some part thereof is divided among or received by the members or some of them:
-- (b) That the members of the society are entitled to divide between them the property of the society on its dissolution:
-- (c) That the society is established for the protection or regulation of some trade, business, industry, or calling in which the members are engaged or interested, if the society itself does not engage or take part in any such trade, business, industry, or calling, or any part or branch thereof:
-- (d) That any member of the society derives pecuniary gain from the society by way of salary as the servant or officer of the society:
-- (e) That any member of the society derives from the society any pecuniary gain to which he would be equally entitled if he were not a member of the society:
-- (f) That the members of the society compete with each other for trophies or prizes other than money prizes.
+- (a) that the society itself makes a pecuniary gain, unless that gain or some part thereof is divided among or received by the members or some of them:
+- (b) that the members of the society are entitled to divide between them the property of the society on its dissolution:
+- (c) that the society is established for the protection or regulation of some trade, business, industry, or calling in which the members are engaged or interested, if the society itself does not engage or take part in any such trade, business, industry, or calling, or any part or branch thereof:
+- (d) that any member of the society derives pecuniary gain from the society by way of salary as the servant or officer of the society:
+- (e) that any member of the society derives from the society any pecuniary gain to which he would be equally entitled if he were not a member of the society:
+- (f) that the members of the society compete with each other for trophies or prizes other than money prizes.
 
 <a id="DLM175792"></a>
 
@@ -80,18 +80,18 @@ Persons shall not be deemed to be associated for pecuniary gain merely by reason
 
 (1) The rules of a society shall state or provide for the following matters, that is to say:
 
-- (a) The name of the society, with the addition of the word “Incorporated” as the last word in that name:
-- (b) The objects for which the society is established:
-- (c) The modes in which persons become members of the society:
-- (d) The modes in which persons cease to be members of the society:
-- (e) The mode in which the rules of the society may be altered, added to, or rescinded:
-- (f) The mode of summoning and holding general meetings of the society, and of voting thereat:
-- (g) The appointment of officers of the society:
-- (h) The control and use of the common seal of the society:
-- (i) The control and investment of the funds of the society:
-- (j) The powers (if any) of the society to borrow money:
-- (k) The disposition of the property of the society in the event of the society being put into liquidation:
-- (l) Such other matters as the Registrar may require to be provided for in any particular instance.
+- (a) the name of the society, with the addition of the word “Incorporated” as the last word in that name:
+- (b) the objects for which the society is established:
+- (c) the modes in which persons become members of the society:
+- (d) the modes in which persons cease to be members of the society:
+- (e) the mode in which the rules of the society may be altered, added to, or rescinded:
+- (f) the mode of summoning and holding general meetings of the society, and of voting thereat:
+- (g) the appointment of officers of the society:
+- (h) the control and use of the common seal of the society:
+- (i) the control and investment of the funds of the society:
+- (j) the powers (if any) of the society to borrow money:
+- (k) the disposition of the property of the society in the event of the society being put into liquidation:
+- (l) such other matters as the Registrar may require to be provided for in any particular instance.
 
 (2) The rules of the society may contain any other provisions which are not inconsistent with this Act or with law.
 
@@ -99,7 +99,7 @@ Persons shall not be deemed to be associated for pecuniary gain merely by reason
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(k) was substituted, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 6(1)(k): replaced, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 
 </details>
 
@@ -110,8 +110,8 @@ Persons shall not be deemed to be associated for pecuniary gain merely by reason
 (1) An application for incorporation may be made by sending to the Registrar—
 
 - (a) a copy of the rules of the society on which is written an application that is—
-  - (i) in the form set out in Schedule [1](#DLM176186), or a substantially similar form; and
-  - (ii) signed by not less than 15 members in accordance with subsections [(2)](#DLM175794) and [(3)](#DLM175794); and
+  - (i) in the form set out in [Schedule 1](#DLM176186), or a substantially similar form; and
+  - (ii) signed by not less than 15 members in accordance with subsections (2) and (3); and
 - (b) a certificate by an officer of the society or a solicitor certifying that—
   - (i) a majority of the members have consented to the application; and
   - (ii) the rules that are endorsed with the application are the rules of the society; and
@@ -126,8 +126,7 @@ Persons shall not be deemed to be associated for pecuniary gain merely by reason
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(b) was amended, as from 1 April 1954, by section [2(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/80-incorporated-societies-amendment-act-1953.md) Incorporated Societies Amendment Act 1953 by substituting the words “prescribed fee” for the words “fee prescribed in Schedule 2 hereto”.
-- Section 7 was substituted, as from 15 December 2005, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/106-incorporated-societies-amendment-act-2005.md) Incorporated Societies Amendment Act 2005 (2005 No 106).
+- Section 7: replaced, on 15 December 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/106-incorporated-societies-amendment-act-2005.md) of the Incorporated Societies Amendment Act 2005 (2005 No 106).
 
 </details>
 
@@ -143,7 +142,7 @@ The Registrar, if satisfied that the requirements of this Act have been met, mus
 
 <details><summary>Amendment history</summary>
 
-- Section 8 was substituted, as from 15 December 2005, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/106-incorporated-societies-amendment-act-2005.md) Incorporated Societies Amendment Act 2005 (2005 No 106).
+- Section 8: replaced, on 15 December 2005, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/106-incorporated-societies-amendment-act-2005.md) of the Incorporated Societies Amendment Act 2005 (2005 No 106).
 
 </details>
 
@@ -169,8 +168,8 @@ Upon the issue of the certificate of incorporation the subscribers to the rules 
 
 <details><summary>Amendment history</summary>
 
-- Section 11 was substituted, as from 1 December 1951, by section 2 Incorporated Societies Amendment Act 1951 (1951 No 38).
-- Subsection (2) was inserted, as from 14 October 1981, by section 2 Incorporated Societies Amendment Act 1981 (1981 No 41).
+- Section 11: replaced, on 1 December 1951, by section 2 of the Incorporated Societies Amendment Act 1951 (1951 No 38).
+- Section 11(2): inserted, on 14 October 1981, by section 2 of the Incorporated Societies Amendment Act 1981 (1981 No 41).
 
 </details>
 
@@ -180,19 +179,19 @@ Upon the issue of the certificate of incorporation the subscribers to the rules 
 
 (1) If—
 
-- (a) Through inadvertence or otherwise, a society at its first registration, or on its registration by a new name, is registered by a name which is in contravention of section [11](#DLM176101) of this Act, or of any enactment, other than this Act, relating to restrictions on the use of any name; or
+- (a) Through inadvertence or otherwise, a society at its first registration, or on its registration by a new name, is registered by a name which is in contravention of [section 11](#DLM176101) of this Act, or of any enactment, other than this Act, relating to restrictions on the use of any name; or
 - (b) A society is for the time being registered by a name which, in the opinion of the Registrar, is undesirable,—
 
-the society shall, within a period of 6 weeks from the date of its being required by the Registrar to do so, or such longer period as he may allow, change its name in accordance with section [21](#DLM176120) of this Act to a name that is not in contravention as aforesaid and is not, in the opinion of the Registrar, undesirable.
+the society shall, within a period of 6 weeks from the date of its being required by the Registrar to do so, or such longer period as he may allow, change its name in accordance with [section 21](#DLM176120) of this Act to a name that is not in contravention as aforesaid and is not, in the opinion of the Registrar, undesirable.
 
-(2) If a society makes default in complying with the requirements of subsection [(1)](#DLM176104) of this section, it commits an offence and shall be liable on summary conviction to a fine not exceeding $10 for every day on which the offence has continued.
+(2) If a society makes default in complying with the requirements of subsection (1) of this section, it commits an offence and shall be liable on conviction to a fine not exceeding $10 for every day on which the offence has continued.
 
-(3) No fee shall be payable to the Registrar in respect of an alteration of the rules of a society if the alteration only changes the society's name pursuant to the requirements of subsection [(1)](#DLM176104) of this section.
+(3) No fee shall be payable to the Registrar in respect of an alteration of the rules of a society if the alteration only changes the society's name pursuant to the requirements of subsection (1) of this section.
 
 <details><summary>Amendment history</summary>
 
-- Section 11A was inserted, as from 5 November 1971, by section 2 Incorporated Societies Amendment Act 1971 (1971 No 43).
-- Section 11A was substituted, as from 14 October 1981, by section 3(1) Incorporated Societies Amendment Act 1981 (1981 No 41).
+- Section 11A: replaced, on 14 October 1981, by section 3(1) of the Incorporated Societies Amendment Act 1981 (1981 No 41).
+- Section 11A(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -202,9 +201,7 @@ the society shall, within a period of 6 weeks from the date of its being require
 
 <details><summary>Amendment history</summary>
 
-- Section 12 was amended, as from 27 October 1965, by substituting the words “Supreme Court” for the words “Governor-General in Council”.
-- The words “High Court” were substituted, as from 1 April 1980, for the words “Supreme Court” pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
-- Section 12 was repealed, as from 14 October 1981, by section 6 Incorporated Societies Amendment Act 1981 (1981 No 41).
+- Section 12: repealed, on 14 October 1981, by section 6 of the Incorporated Societies Amendment Act 1981 (1981 No 41).
 
 </details>
 
@@ -242,7 +239,7 @@ Any summons, notice, order, or other document required to be served upon a socie
 
 #### 17 Security for costs where society is plaintiff
 
-(1) Where a society is the plaintiff in any action or other legal proceeding, and there appears by any credible testimony to be reason to believe that if the defendant is successful in his defence the assets of the society will be insufficient to pay his costs, any Court or Judge having jurisdiction in the matter may require sufficient security to be given for those costs, and may stay all proceedings until that security is given.
+(1) Where a society is the plaintiff in any action or other legal proceeding, and there appears by any credible testimony to be reason to believe that if the defendant is successful in his defence the assets of the society will be insufficient to pay his costs, any court or Judge having jurisdiction in the matter may require sufficient security to be given for those costs, and may stay all proceedings until that security is given.
 
 (2) *\[Repealed\]*
 
@@ -262,7 +259,7 @@ Any summons, notice, order, or other document required to be served upon a socie
 
 (3) Until that notice is given, the society shall be deemed not to have complied with the provisions of this section as to having a registered office.
 
-(4) If any society carries on its operations without having a registered office, every officer of the society and every member of the committee or other governing body of the society shall be liable to a fine not exceeding 10¢ for every day during which those operations are carried on.
+(4) If any society carries on its operations without having a registered office, every officer of the society and every member of the committee or other governing body of the society shall be liable to a fine not exceeding 1 shilling for every day during which those operations are carried on.
 
 <a id="DLM176118"></a>
 
@@ -270,17 +267,17 @@ Any summons, notice, order, or other document required to be served upon a socie
 
 (1) If any society carries on or proposes to carry on any operation which is beyond the scope of the objects of the society as defined in its rules, the Registrar may give notice in writing to the society not to carry on that operation.
 
-(2) If after the receipt of that notice the society fails or refuses to conform thereto, every officer of the society and every member of the committee or other governing body of the society shall be liable to a fine not exceeding $2 for every day during which that failure or refusal continues, unless he proves that the failure or refusal has taken place without his authority or consent.
+(2) If after the receipt of that notice the society fails or refuses to conform thereto, every officer of the society and every member of the committee or other governing body of the society shall be liable to a fine not exceeding 1 pound for every day during which that failure or refusal continues, unless he proves that the failure or refusal has taken place without his authority or consent.
 
 <a id="DLM176119"></a>
 
 #### 20 Society not to engage in operations involving pecuniary gain
 
-(1) No society shall do any act of such a nature that if the doing thereof were one of the objects for which the society was established the members of the society would be deemed to be associated for pecuniary gain within the meaning of sections [4](#DLM175790) and [5](#DLM175791) hereof.
+(1) No society shall do any act of such a nature that if the doing thereof were one of the objects for which the society was established the members of the society would be deemed to be associated for pecuniary gain within the meaning of [sections 4](#DLM175790) and [5](#DLM175791) hereof.
 
-(2) Every society which does any such act shall be liable to a fine not exceeding $200.
+(2) Every society which does any such act shall be liable to a fine not exceeding 100 pounds.
 
-(3) Every member who aids, abets, procures, assists, or takes part in the doing of any such act by a society shall be liable to a fine not exceeding $40, and all such members shall be jointly and severally liable to any creditor of the society for all debts and obligations incurred by the society in or in consequence of the doing of that act.
+(3) Every member who aids, abets, procures, assists, or takes part in the doing of any such act by a society shall be liable to a fine not exceeding 20 pounds, and all such members shall be jointly and severally liable to any creditor of the society for all debts and obligations incurred by the society in or in consequence of the doing of that act.
 
 (4) Every member who derives any pecuniary gain from any act done by the society in breach of this section shall be deemed to have received the same to the use of the society, and the same may be recovered by the society accordingly.
 
@@ -298,7 +295,7 @@ Any summons, notice, order, or other document required to be served upon a socie
 
 (3) The Registrar, if satisfied that the alteration has been duly made, and that the rules as so altered conform in all respects to this Act, shall register the alteration in like manner as in the case of the original rules, and the said alteration shall thereupon take effect according to the tenor thereof. Such registration shall be conclusive evidence that all conditions precedent to the making of the alteration, or to the registration thereof, have been duly fulfilled.
 
-(3A) Notwithstanding anything in subsection [(3)](#DLM176120) of this section, the High Court, on an application made to it by any member of the society, may in its discretion, if it is satisfied that any such condition as aforesaid has not been duly fulfilled, declare the alteration to be void in whole or in part, and order that the registration be cancelled in whole or in part, and may by the order give such directions and make such provisions as seem just in the circumstances of the case. On the delivery to the Registrar of a sealed copy of the Court's order he shall forthwith amend the register accordingly.
+(3A) Notwithstanding anything in subsection (3) of this section, the High Court, on an application made to it by any member of the society, may in its discretion, if it is satisfied that any such condition as aforesaid has not been duly fulfilled, declare the alteration to be void in whole or in part, and order that the registration be cancelled in whole or in part, and may by the order give such directions and make such provisions as seem just in the circumstances of the case. On the delivery to the Registrar of a sealed copy of the court's order he shall forthwith amend the register accordingly.
 
 (4) No alteration in the objects of a society shall be registered unless the Registrar is satisfied either that the alteration is not of such a nature as to prejudicially affect any existing creditor of the society, or that all creditors who may be so affected consent to the alteration.
 
@@ -306,8 +303,8 @@ Any summons, notice, order, or other document required to be served upon a socie
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was substituted, as from 15 December 2005, by section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/106-incorporated-societies-amendment-act-2005.md) Incorporated Societies Amendment Act 2005 (2005 No 106).
-- Subsection (3A) was inserted, as from 5 November 1971, by section 3 Incorporated Societies Amendment Act 1971.
+- Section 21(2): replaced, on 15 December 2005, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/106-incorporated-societies-amendment-act-2005.md) of the Incorporated Societies Amendment Act 2005 (2005 No 106).
+- Section 21(3A): inserted, on 5 November 1971, by section 3 of the Incorporated Societies Amendment Act 1971 (1971 No 43).
 
 </details>
 
@@ -323,7 +320,7 @@ Any summons, notice, order, or other document required to be served upon a socie
 
 <details><summary>Amendment history</summary>
 
-- Section 22 was substituted, as from 15 December 2005, by section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/106-incorporated-societies-amendment-act-2005.md) Incorporated Societies Amendment Act 2005 (2005 No 106).
+- Section 22: replaced, on 15 December 2005, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/106-incorporated-societies-amendment-act-2005.md) of the Incorporated Societies Amendment Act 2005 (2005 No 106).
 
 </details>
 
@@ -333,23 +330,22 @@ Any summons, notice, order, or other document required to be served upon a socie
 
 (1) Every society shall deliver annually to the Registrar, in such form and at such time as he requires, a statement containing the following particulars:
 
-- (a) The income and expenditure of the society during the society's last financial year:
-- (b) The assets and liabilities of the society at the close of the said year:
-- (c) All mortgages, charges, and securities of any description affecting any of the property of the society at the close of the said year.
+- (a) the income and expenditure of the society during the society's last financial year:
+- (b) the assets and liabilities of the society at the close of the said year:
+- (c) all mortgages, charges, and securities of any description affecting any of the property of the society at the close of the said year.
 
 (2) The said statement shall be accompanied by a certificate signed by some officer of the society to the effect that the statement has been submitted to and approved by the members of the society at a general meeting.
 
-(3) If any default is made by a society in the observance of the provisions of this section, every officer of the society shall be liable to a fine not exceeding 10c for every day during which the default continues.
+(3) If any default is made by a society in the observance of the provisions of this section, every officer of the society shall be liable to a fine not exceeding 1 shilling for every day during which the default continues.
 
 (4) Nothing in this section applies to a society that is—
 
-- (a) an issuer within the meaning of section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md); or
-- (b) a charitable entity within the meaning of section [4](../2005/39-charities-act-2005.md#DLM344376) of the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367).
+- (a) an issuer within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993; or
+- (b) a charitable entity within the meaning of [section 4](../2005/39-charities-act-2005.md#DLM344376) of the Charities Act 2005.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (4) was inserted, as from 1 July 1994, by section [49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) Financial Reporting Act 1993 (1993 No 106).
-- Subsection (4) was substituted, as from 1 July 2005, by section [76](../2005/39-charities-act-2005.md#DLM345521) Charities Act 2005 (2005 No 39).
+- Section 23(4): replaced, on 1 July 2005, by [section 76](../2005/39-charities-act-2005.md#DLM345521) of the Charities Act 2005 (2005 No 39).
 
 </details>
 
@@ -357,29 +353,30 @@ Any summons, notice, order, or other document required to be served upon a socie
 
 #### 23A Power to compromise with creditors and members
 
-(1) Where a compromise or arrangement is proposed between a society and its creditors or any class of them, or between the society and its members or any class of them, the High Court may, on the application of the society or of any creditor or member of the society, or, in the case of a society in liquidation, of the liquidator, order a meeting of the creditors or class of creditors, or of the members of the society or class of members, as the case may be, to be summoned in such manner as the Court directs. If any question arises under this section as to whether or not any members or creditors of a society constitute a class of members or a class of creditors, as the case may be, it shall be determined by the High Court as in the circumstances it thinks proper.
+(1) Where a compromise or arrangement is proposed between a society and its creditors or any class of them, or between the society and its members or any class of them, the High Court may, on the application of the society or of any creditor or member of the society, or, in the case of a society in liquidation, of the liquidator, order a meeting of the creditors or class of creditors, or of the members of the society or class of members, as the case may be, to be summoned in such manner as the court directs. If any question arises under this section as to whether or not any members or creditors of a society constitute a class of members or a class of creditors, as the case may be, it shall be determined by the High Court as in the circumstances it thinks proper.
 
 (2) If a majority in number representing not less than three-fourths in value of the creditors or class of creditors or not less than three-fourths of the members or class of members, as the case may be, voting in person or, where proxies are allowed, by proxy at the meeting agree to any compromise or arrangement, the compromise or arrangement shall, if sanctioned by the High Court, be binding on all the creditors or the class of creditors, or on the members or class of members, as the case may be, and also on the society, or, in the case of a society in liquidation, on the liquidator of the society.
 
-(3) An order made under subsection [(2)](#DLM176128) of this section shall have no effect until a sealed copy of the order has been delivered to the Registrar for registration, and a copy of every such order shall be annexed to every copy of the rules of the society issued after the order has been made.
+(3) An order made under subsection (2) of this section shall have no effect until a sealed copy of the order has been delivered to the Registrar for registration, and a copy of every such order shall be annexed to every copy of the rules of the society issued after the order has been made.
 
-(4) If a society makes default in complying with subsection [(3)](#DLM176128) of this section, the society and every officer of the society who is in default shall be liable on summary conviction to a fine not exceeding $2 for each copy in respect of which default is made.
+(4) If a society makes default in complying with subsection (3) of this section, the society and every officer of the society who is in default shall be liable on conviction to a fine not exceeding $2 for each copy in respect of which default is made.
 
-(5) In this section and in section [23B](#DLM176137) of this Act—
+(5) In this section and in [section 23B](#DLM176137) of this Act—
 
-**Creditor** includes every person who has a claim that in the liquidation of a society would be admitted as a claim in accordance with Part [16](../1993/105-companies-act-1993.md#DLM321666) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) (as applied by section [24(3)](#DLM176139) and section [26(3)](#DLM176146) of this Act)
+**creditor** includes every person who has a claim that in the liquidation of a society would be admitted as a claim in accordance with [Part 16](../1993/105-companies-act-1993.md#DLM321666) of the Companies Act 1993 (as applied by [section 24(3)](#DLM176139) and [section 26(3)](#DLM176146) of this Act)
 
-**Officer of the society who is in default** means any officer of the society who—
+**officer of the society who is in default** means any officer of the society who—
 
-- (a) Knowingly and wilfully authorises or permits the default, refusal, or contravention mentioned in this section or in section [23B](#DLM176137) of this Act; or
-- (b) Knew or ought to have known of the default, refusal, or contravention and did not take all reasonable steps to secure compliance by the society with the requirements specified in or imposed by this section or section [23B](#DLM176137) of this Act.
+- (a) knowingly and wilfully authorises or permits the default, refusal, or contravention mentioned in this section or in [section 23B](#DLM176137) of this Act; or
+- (b) knew or ought to have known of the default, refusal, or contravention and did not take all reasonable steps to secure compliance by the society with the requirements specified in or imposed by this section or [section 23B](#DLM176137) of this Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 23A was inserted, as from 14 October 1981, by section 4 Incorporated Societies Amendment Act 1981 (1981 No 41).
-- Subsection (1) was amended, as from 1 July 1994, by section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/114-incorporated-societies-amendment-act-1993.md) Incorporated Societies Amendment Act 1993 (1993 No 114) by substituting the words “in liquidation” for the words “being wound up”. *See* section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/114-incorporated-societies-amendment-act-1993.md) of that Act as to the transitional provisions applying to the liquidation of societies.
-- Subsection (2) was amended, as from 1 July 1994, by section [2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/114-incorporated-societies-amendment-act-1993.md) Incorporated Societies Amendment Act 1993 (1993 No 114) by substituting the word “liquidation” for the words “the course of being wound up”. *See* section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/114-incorporated-societies-amendment-act-1993.md) of that Act as to the transitional provisions applying to the liquidation of societies.
-- Subsection (5): the definition of Creditor was substituted, as from 1 July 1994, by section [2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/114-incorporated-societies-amendment-act-1993.md) Incorporated Societies Amendment Act 1993 (1993 No 114). *See* section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/114-incorporated-societies-amendment-act-1993.md) of that Act as to the transitional provisions applying to the liquidation of societies.
+- Section 23A: inserted, on 14 October 1981, by section 4 of the Incorporated Societies Amendment Act 1981 (1981 No 41).
+- Section 23A(1): amended, on 1 July 1994, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/114-incorporated-societies-amendment-act-1993.md) of the Incorporated Societies Amendment Act 1993 (1993 No 114).
+- Section 23A(2): amended, on 1 July 1994, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/114-incorporated-societies-amendment-act-1993.md) of the Incorporated Societies Amendment Act 1993 (1993 No 114).
+- Section 23A(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 23A(5) **creditor**: replaced, on 1 July 1994, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/114-incorporated-societies-amendment-act-1993.md) of the Incorporated Societies Amendment Act 1993 (1993 No 114).
 
 </details>
 
@@ -387,24 +384,26 @@ Any summons, notice, order, or other document required to be served upon a socie
 
 #### 23B Information as to compromises with creditors and members
 
-(1) Where a meeting of creditors or any class of creditors or of members or any class of members is summoned under section [23A](#DLM176128) of this Act, there shall—
+(1) Where a meeting of creditors or any class of creditors or of members or any class of members is summoned under [section 23A](#DLM176128) of this Act, there shall—
 
-- (a) With every notice summoning the meeting which is sent to a creditor or member, be sent also a statement explaining the effect of the compromise or arrangement and in particular stating any material interests of the officers of the society, whether as officers or as members or as creditors of the society or otherwise, and the effect thereon of the compromise or arrangement, in so far as it is different from the effect on the like interests and of other persons; and
-- (b) In every notice summoning the meeting which is given by advertisement, be included either such a statement as aforesaid or a notification of the place at which and the manner in which creditors or members entitled to attend the meeting may obtain copies of such a statement as aforesaid.
+- (a) with every notice summoning the meeting which is sent to a creditor or member, be sent also a statement explaining the effect of the compromise or arrangement and in particular stating any material interests of the officers of the society, whether as officers or as members or as creditors of the society or otherwise, and the effect thereon of the compromise or arrangement, in so far as it is different from the effect on the like interests and of other persons; and
+- (b) in every notice summoning the meeting which is given by advertisement, be included either such a statement as aforesaid or a notification of the place at which and the manner in which creditors or members entitled to attend the meeting may obtain copies of such a statement as aforesaid.
 
 (2) Where the compromise or arrangement affects the rights of creditors of the society, the said statement shall give the like explanation as respects any trustees appointed on behalf of creditors as it is required to give as respects the society's officers.
 
 (3) Where a notice given by advertisement includes a notification that copies of a statement explaining the effect of the compromise or arrangement proposed can be obtained by creditors or members entitled to attend the meeting, every such creditor or member shall, on making application in the manner indicated by the notice, be furnished by the society free of charge with a copy of the statement.
 
-(4) Where a society makes default in complying with any requirement of this section, the society and every officer of the society who is in default shall be liable on summary conviction to a fine not exceeding $1,000, and, for the purpose of this subsection, any liquidator of the society and any trustees appointed on behalf of creditors of the society shall be deemed to be officers of the society:
+(4) Where a society makes default in complying with any requirement of this section, the society and every officer of the society who is in default shall be liable on conviction to a fine not exceeding $1,000, and, for the purpose of this subsection, any liquidator of the society and any trustees appointed on behalf of creditors of the society shall be deemed to be officers of the society:
 
 Provided that a person shall not be liable under this subsection if that person shows that the default was due to the refusal of any other person, being an officer of the society or a trustee appointed on behalf of creditors, to supply the necessary particulars as to his interests.
 
-(5) It shall be the duty of any officer of the society and of any trustee appointed on behalf of creditors of the society to give notice to the society of such matters relating to himself as may be necessary for the purposes of this section, and any person who makes default in complying with this subsection shall be liable on summary conviction to a fine not exceeding $100.
+(5) It shall be the duty of any officer of the society and of any trustee appointed on behalf of creditors of the society to give notice to the society of such matters relating to himself as may be necessary for the purposes of this section, and any person who makes default in complying with this subsection shall be liable on conviction to a fine not exceeding $100.
 
 <details><summary>Amendment history</summary>
 
-- Section 23B was inserted, as from 14 October 1981, by section 4 Incorporated Societies Amendment Act 1981.
+- Section 23B: inserted, on 14 October 1981, by section 4 of the Incorporated Societies Amendment Act 1981 (1981 No 41).
+- Section 23B(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 23B(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -414,14 +413,13 @@ Provided that a person shall not be liable under this subsection if that person 
 
 (1) A society may be put into liquidation if the society, at a general meeting of its members, passes a resolution appointing a liquidator, and the resolution is confirmed at a subsequent general meeting called together for that purpose and held not earlier than 30 days after the date on which the resolution to be confirmed was passed.
 
-(2) In subsection [(1)](#DLM176139) of this section, the term **resolution** means a resolution carried by a majority of the valid votes cast by members voting at the general meeting in person or, if so allowed by the society's rules, by proxy; and, for the purposes of that subsection, the resolution shall be taken to be confirmed at the subsequent general meeting if the confirmation is carried by such a majority.
+(2) In subsection (1) of this section, the term **resolution** means a resolution carried by a majority of the valid votes cast by members voting at the general meeting in person or, if so allowed by the society's rules, by proxy; and, for the purposes of that subsection, the resolution shall be taken to be confirmed at the subsequent general meeting if the confirmation is carried by such a majority.
 
-(3) Subject to this Act and to any regulations made under it, the provisions of Part [16](../1993/105-companies-act-1993.md#DLM321666) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) shall apply to the liquidation of the society, with such modifications as may be necessary, as if the society was a company that had been put into liquidation under section [241(2)(a)](../1993/105-companies-act-1993.md#DLM321678) of that Act.
+(3) Subject to this Act and to any regulations made under it, the provisions of [Part 16](../1993/105-companies-act-1993.md#DLM321666) of the Companies Act 1993 shall apply to the liquidation of the society, with such modifications as may be necessary, as if the society was a company that had been put into liquidation under [section 241(2)(a)](../1993/105-companies-act-1993.md#DLM321678) of that Act.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1A) was inserted, as from 5 November 1971, by section 4 Incorporated Societies Amendment Act 1971 (1971 No 43).
-- Sections 24 to 26 were substituted as from 1 July 1994 by section [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/114-incorporated-societies-amendment-act-1993.md) Incorporated Societies Amendment Act 1993 (1993 No 114). *See* section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/114-incorporated-societies-amendment-act-1993.md) of that Act for the transitional provisions applying to the liquidation of societies.
+- Section 24: replaced, on 1 July 1994, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/114-incorporated-societies-amendment-act-1993.md) of the Incorporated Societies Amendment Act 1993 (1993 No 114).
 
 </details>
 
@@ -431,36 +429,34 @@ Provided that a person shall not be liable under this subsection if that person 
 
 A society may be put into liquidation by the appointment by the High Court as liquidator of a named person or of an Official Assignee for a named district under the following circumstances, that is to say:
 
-- (a) If the society suspends its operations for the space of a year; or
-- (b) If the members of the society are reduced in number to less than 15; or
-- (c) If the society is unable to pay its debts; or
-- (d) If the society carries on any operation whereby any member makes any pecuniary gain contrary to the provisions of this Act; or
-- (e) If the High Court or a Judge thereof is of the opinion that it is just and equitable that the society should be put into liquidation.
+- (a) if the society suspends its operations for the space of a year; or
+- (b) if the members of the society are reduced in number to less than 15; or
+- (c) if the society is unable to pay its debts; or
+- (d) if the society carries on any operation whereby any member makes any pecuniary gain contrary to the provisions of this Act; or
+- (e) if the High Court or a Judge thereof is of the opinion that it is just and equitable that the society should be put into liquidation.
 
 <details><summary>Amendment history</summary>
 
-- The words “High Court” in the original section 25 were substituted, as from 1 April 1980, for the words “Supreme Court” pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
-- Sections 24 to 26 were substituted as from 1 July 1994 by section [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/114-incorporated-societies-amendment-act-1993.md) Incorporated Societies Amendment Act 1993 (1993 No 114). *See* section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/114-incorporated-societies-amendment-act-1993.md) of that Act for the transitional provisions applying to the liquidation of societies.
+- Section 25: replaced, on 1 July 1994, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/114-incorporated-societies-amendment-act-1993.md) of the Incorporated Societies Amendment Act 1993 (1993 No 114).
 
 </details>
 
 <a id="DLM176146"></a>
 
-#### 26 Application to Court to appoint liquidator
+#### 26 Application to court to appoint liquidator
 
 (1) Any application to the High Court for the appointment of a liquidator of a society shall be made by the society or by a member or by a creditor or by the Registrar.
 
-(2) All costs incurred by the Registrar in making an application shall, unless the Court or a Judge thereof otherwise orders, be a first charge on the assets of the society.
+(2) All costs incurred by the Registrar in making an application shall, unless the court or a Judge thereof otherwise orders, be a first charge on the assets of the society.
 
-(3) Subject to this Act and to any regulations made under it, Parts [16](../1993/105-companies-act-1993.md#DLM321666) and [17](../1993/105-companies-act-1993.md#DLM322825) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) shall apply, with such modifications as may be necessary,—
+(3) Subject to this Act and to any regulations made under it, [Parts 16](../1993/105-companies-act-1993.md#DLM321666) and [17](../1993/105-companies-act-1993.md#DLM322825) of the Companies Act 1993 shall apply, with such modifications as may be necessary,—
 
-- (a) To the application for the appointment of a liquidator as if the application was an application under section [241(2)(c)](../1993/105-companies-act-1993.md#DLM321678) of that Act; and
-- (b) To the liquidation as if the liquidator had been appointed under section [241(2)(c)](../1993/105-companies-act-1993.md#DLM321678) of that Act.
+- (a) to the application for the appointment of a liquidator as if the application was an application under [section 241(2)(c)](../1993/105-companies-act-1993.md#DLM321678) of that Act; and
+- (b) to the liquidation as if the liquidator had been appointed under [section 241(2)(c)](../1993/105-companies-act-1993.md#DLM321678) of that Act.
 
 <details><summary>Amendment history</summary>
 
-- The words “High Court” in the original section 26 were substituted, as from 1 April 1980, for the words “Supreme Court” pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
-- Sections 24 to 26 were substituted, as from 1 July 1994, by section [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/114-incorporated-societies-amendment-act-1993.md) Incorporated Societies Amendment Act 1993 (1993 No 114). *See* section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/114-incorporated-societies-amendment-act-1993.md) of that Act for the transitional provisions applying to the liquidation of societies.
+- Section 26: replaced, on 1 July 1994, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/114-incorporated-societies-amendment-act-1993.md) of the Incorporated Societies Amendment Act 1993 (1993 No 114).
 
 </details>
 
@@ -470,20 +466,20 @@ A society may be put into liquidation by the appointment by the High Court as li
 
 (1) On the liquidation of a society or on its dissolution by the Registrar all surplus assets after the payment of all costs, debts, and liabilities shall, subject to any trust affecting the same, be disposed of in manner provided by the rules of the society or if such assets cannot be disposed of in accordance with the rules, then as the Registrar directs.
 
-(2) If the said surplus assets are subject to any trust, they shall be disposed of as the High Court or a Judge thereof directs in the case where a liquidator was appointed by the Court, or as the Registrar directs in a case where a liquidator was appointed by a resolution of the members or in the case of a dissolution by the Registrar, but an appeal shall lie from any such decision of the Registrar to the High Court at the suit of any person interested. No appeal under this subsection or under subsection [(1)](#DLM176149) of this section from any decision of the Registrar shall lie unless notice thereof is delivered to the Registrar within one month after the date on which the decision was given.
+(2) If the said surplus assets are subject to any trust, they shall be disposed of as the High Court or a Judge thereof directs in the case where a liquidator was appointed by the court, or as the Registrar directs in a case where a liquidator was appointed by a resolution of the members or in the case of a dissolution by the Registrar, but an appeal shall lie from any such decision of the Registrar to the High Court at the suit of any person interested. No appeal under this subsection or under subsection (1) of this section from any decision of the Registrar shall lie unless notice thereof is delivered to the Registrar within one month after the date on which the decision was given.
 
-(3) Where any direction is given under the foregoing provisions of this section, there may (for the purposes of that direction) be included in that direction, or in a subsequent direction given by a Registrar or Court or Judge who or which gave or had power to give the original direction, all or any of the following further directions:
+(3) Where any direction is given under the foregoing provisions of this section, there may (for the purposes of that direction) be included in that direction, or in a subsequent direction given by a Registrar or court or Judge who or which gave or had power to give the original direction, all or any of the following further directions:
 
-- (a) A direction vesting all or any of the assets of the society without transfer, conveyance, or assignment in such person or persons as may be specified in the direction, subject to all charges, encumbrances, estates, and interests affecting the same:
-- (b) If anything remains to be done to complete any matters outstanding on the liquidation or dissolution of the society or to provide for the payment of all costs, debts, and liabilities of and in relation to the society and its liquidation or dissolution, such directions as may be necessary or expedient to make provision for the completion and payment thereof:
-- (c) A direction conferring on any person such powers as may be necessary or expedient to enable him to carry out the functions and duties imposed on him by any direction given under this section.
+- (a) a direction vesting all or any of the assets of the society without transfer, conveyance, or assignment in such person or persons as may be specified in the direction, subject to all charges, encumbrances, estates, and interests affecting the same:
+- (b) if anything remains to be done to complete any matters outstanding on the liquidation or dissolution of the society or to provide for the payment of all costs, debts, and liabilities of and in relation to the society and its liquidation or dissolution, such directions as may be necessary or expedient to make provision for the completion and payment thereof:
+- (c) a direction conferring on any person such powers as may be necessary or expedient to enable him to carry out the functions and duties imposed on him by any direction given under this section.
 
-(4) Every direction given under subsection [(3)](#DLM176149) of this section shall have effect according to its tenor as soon as the direction becomes final; and for the purposes of this subsection such a direction shall become final—
+(4) Every direction given under subsection (3) of this section shall have effect according to its tenor as soon as the direction becomes final; and for the purposes of this subsection such a direction shall become final—
 
-- (a) On the date specified therein if that date commences after the time determined under paragraph [(b)](#DLM176149) of this subsection:
-- (b) In any case where no date on which the direction is to become final is specified therein, or where the date for finality that is specified therein does not commence after the time specified in this paragraph—
-  - (i) When the direction under the said subsection [(3)](#DLM176149) is given, if at that time no right of appeal without special leave is subsisting in respect of the direction providing for the distribution of the said surplus assets, and all appeals duly made against that direction have been determined; or
-  - (ii) Upon the expiration of the time allowed for any appeal without special leave that may lie against the direction providing for the distribution of the said surplus assets, or upon the determination of all appeals against that direction that are duly made either within that time or while any other appeal against that direction is awaiting determination, whichever is later, if when the direction under the said subsection [(3)](#DLM176149) is given a right of appeal without special leave is subsisting in respect of the direction providing for the distribution of the said surplus assets or any appeal duly made against that direction has not been determined.
+- (a) on the date specified therein if that date commences after the time determined under paragraph (b) of this subsection:
+- (b) on any case where no date on which the direction is to become final is specified therein, or where the date for finality that is specified therein does not commence after the time specified in this paragraph—
+  - (i) when the direction under the said subsection (3) is given, if at that time no right of appeal without special leave is subsisting in respect of the direction providing for the distribution of the said surplus assets, and all appeals duly made against that direction have been determined; or
+  - (ii) upon the expiration of the time allowed for any appeal without special leave that may lie against the direction providing for the distribution of the said surplus assets, or upon the determination of all appeals against that direction that are duly made either within that time or while any other appeal against that direction is awaiting determination, whichever is later, if when the direction under the said subsection (3) is given a right of appeal without special leave is subsisting in respect of the direction providing for the distribution of the said surplus assets or any appeal duly made against that direction has not been determined.
 
 (5) Where by any direction under this section any estate or interest in land under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) is vested in any person, then, subject to the provisions of that direction, the District Land Registrar for the land registration district in which the land is situated, on application made to him by that person in such form as may be prescribed by the Governor-General by Order in Council and on the registration or deposit of such documents or plans as the District Land Registrar may require, shall make such entries in the register and generally do all such things as may be necessary to give full effect to the provisions of the direction.
 
@@ -493,13 +489,17 @@ A society may be put into liquidation by the appointment by the High Court as li
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended by section [4(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1922/27-incorporated-societies-amendment-act-1922.md) and [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1922/27-incorporated-societies-amendment-act-1922.md) Incorporated Societies Amendment Act 1922 by inserting the words “or on its dissolution by the Registrar” and “or if such assets cannot be disposed of in accordance with the rules, then as the Registrar directs”.
-- Subsection (1) was amended, as from 1 July 1994 by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/114-incorporated-societies-amendment-act-1993.md) Incorporated Societies Amendment Act 1993 (1993 No 114) by substituting the word “liquidation” for the words “winding up” in each place where they occur. *See* section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/114-incorporated-societies-amendment-act-1993.md) of that Act for the transitional provisions applying to the liquidation of societies.
-- Subsection (2) was amended by section [4(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1922/27-incorporated-societies-amendment-act-1922.md) Incorporated Societies Amendment Act 1922 by inserting the words “or in the case of a dissolution by the Registrar” and “under this or the last preceding subsection”.
-- Subsection (2) was amended by section 2(1) Incorporated Societies Amendment Act 1976 by substituting the words “No appeal under this subsection or under subsection (1) of this section from any decision of the Registrar shall lie unless notice thereof is delivered to the Registrar within one month after the date on which the decision was given” for the words “The decision of the Registrar \[under this or the last preceding subsection\] shall be final, unless notice of appeal therefrom is delivered to the Registrar within one month after the decision has been given”
-- Subsection (2) was amended, as from 1 July 1994 by section [4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/114-incorporated-societies-amendment-act-1993.md) Incorporated Societies Amendment Act 1993 (1993 No 114) by substituting the words “where a liquidator was appointed by the Court, or as the Registrar directs in a case where a liquidator was appointed by a resolution of the members” for the words “of a winding up by the said Court, or as the Registrar directs in the case of a voluntary winding up”. *See* section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/114-incorporated-societies-amendment-act-1993.md) of that Act for the transitional provisions applying to the liquidation of societies.
-- Subsections (3) to (7) were inserted by section 2(2) Incorporated Societies Amendment Act 1976.
-- Subsection (3)(b) was amended, as from 1 July 1994 by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/114-incorporated-societies-amendment-act-1993.md) Incorporated Societies Amendment Act 1993 (1993 No 114) by substituting the word “liquidation” for the words “winding up” in each place where they occur. *See* section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/114-incorporated-societies-amendment-act-1993.md) of that Act for the transitional provisions applying to the liquidation of societies.
+- Section 27(1): amended, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/114-incorporated-societies-amendment-act-1993.md) of the Incorporated Societies Amendment Act 1993 (1993 No 114).
+- Section 27(1): amended, on 17 October 1922, by [section 4(2)(a) and (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1922/27-incorporated-societies-amendment-act-1922.md) of the Incorporated Societies Amendment Act 1922 (1922 No 27).
+- Section 27(2): amended, on 10 December 1976, by section 2(1) of the Incorporated Societies Amendment Act 1976 (1976 No 93).
+- Section 27(2): amended, on 17 October 1922, by [section 4(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1922/27-incorporated-societies-amendment-act-1922.md) of the Incorporated Societies Amendment Act 1922 (1922 No 27).
+- Section 27(2): amended, on 1 July 1994, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/114-incorporated-societies-amendment-act-1993.md) of the Incorporated Societies Amendment Act 1993 (1993 No 114).
+- Section 27(3): inserted, on 10 December 1976, by section 2(2) of the Incorporated Societies Amendment Act 1976 (1976 No 93).
+- Section 27(3)(b): amended, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/114-incorporated-societies-amendment-act-1993.md) of the Incorporated Societies Amendment Act 1993 (1993 No 114).
+- Section 27(4): inserted, on 10 December 1976, by section 2(2) of the Incorporated Societies Amendment Act 1976 (1976 No 93).
+- Section 27(5): inserted, on 10 December 1976, by section 2(2) of the Incorporated Societies Amendment Act 1976 (1976 No 93).
+- Section 27(6): inserted, on 10 December 1976, by section 2(2) of the Incorporated Societies Amendment Act 1976 (1976 No 93).
+- Section 27(7): inserted, on 10 December 1976, by section 2(2) of the Incorporated Societies Amendment Act 1976 (1976 No 93).
 
 </details>
 
@@ -556,14 +556,14 @@ When any corporate body is a member of a society incorporated under this Act, an
 
 In estimating—
 
-- (a) The number of subscribers to the rules of a society for the purposes of section [4](#DLM175790) or section [7](#DLM175794) of this Act, or to the rules of a branch or group of branches for the purposes of section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1920/50-incorporated-societies-amendment-act-1920.md) of the [Incorporated Societies Amendment Act 1920](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1920/50-incorporated-societies-amendment-act-1920.md); or
-- (b) The number of members of a society for the purposes of section [4](#DLM175790) or section [25](#DLM176143) of this Act or of a branch for the purposes of section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1920/50-incorporated-societies-amendment-act-1920.md) or section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1920/50-incorporated-societies-amendment-act-1920.md) of the [Incorporated Societies Amendment Act 1920](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1920/50-incorporated-societies-amendment-act-1920.md)—
+- (a) the number of subscribers to the rules of a society for the purposes of [section 4](#DLM175790) or [section 7](#DLM175794) of this Act, or to the rules of a branch or group of branches for the purposes of [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1920/50-incorporated-societies-amendment-act-1920.md) of the Incorporated Societies Amendment Act 1920; or
+- (b) the number of members of a society for the purposes of [section 4](#DLM175790) or [section 25](#DLM176143) of this Act or of a branch for the purposes of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1920/50-incorporated-societies-amendment-act-1920.md) or [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1920/50-incorporated-societies-amendment-act-1920.md) of the Incorporated Societies Amendment Act 1920—
 
 every corporate body that is a subscriber or member shall be taken as the equivalent of 3 subscribers or 3 members, as the case may require.
 
 <details><summary>Amendment history</summary>
 
-- Section 31 was substituted, as from 5 November 1971, by section 6 Incorporated Societies Amendment Act 1971 (1971 No 43).
+- Section 31: replaced, on 5 November 1971, by section 6 of the Incorporated Societies Amendment Act 1971 (1971 No 43).
 
 </details>
 
@@ -588,7 +588,7 @@ every corporate body that is a subscriber or member shall be taken as the equiva
 
 (2) The Registrar shall keep a seal for the authentication of any documents required for the purposes of this Act.
 
-(2A) The Registrar may from time to time, in his discretion, direct the transfer of any register that is kept in the office of an Assistant Registrar under or by virtue of section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1922/27-incorporated-societies-amendment-act-1922.md) of the [Incorporated Societies Amendment Act 1922](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1922/27-incorporated-societies-amendment-act-1922.md) from that office to any other such office, and may also direct that any documents so kept, and relating to any society, be so transferred. Forthwith after any such transfer the Registrar shall give notice in the *Gazette* of the transfer.
+(2A) The Registrar may from time to time, in his discretion, direct the transfer of any register that is kept in the office of an Assistant Registrar under or by virtue of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1922/27-incorporated-societies-amendment-act-1922.md) of the Incorporated Societies Amendment Act 1922 from that office to any other such office, and may also direct that any documents so kept, and relating to any society, be so transferred. Forthwith after any such transfer the Registrar shall give notice in the *Gazette* of the transfer.
 
 (3) There shall be paid to the Registrar such fees as may be prescribed by regulations in respect of such matters as may be so prescribed.
 
@@ -599,9 +599,9 @@ every corporate body that is a subscriber or member shall be taken as the equiva
 <details><summary>Amendment history</summary>
 
 - Section 33(1A): inserted, on 7 July 2010, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/68-incorporated-societies-amendment-act-2010.md) of the Incorporated Societies Amendment Act 2010 (2010 No 68).
-- Subsection (2A) was inserted, as from 5 November 1971, by section 7 Incorporated Societies Amendment Act 1971.
-- Subsection (3) was substituted by section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/80-incorporated-societies-amendment-act-1953.md) Incorporated Societies Amendment Act 1953.
-- In subsection (4) the reference to the Consolidated Account was substituted for a reference to the Consolidated Revenue Account (as substituted for a reference to the Consolidated Fund by section 4(4) Public Revenues Amendment Act 1963) by section 114(6) Public Finance Act 1977. The terms “Public Account” and “Consolidated Account” were abolished by section [83](../1989/44-public-finance-act-1989.md#DLM163167) Public Finance Act 1989 and are both deemed to be part of the “Crown Bank Account”.
+- Section 33(2A): inserted, on 5 November 1971, by section 7 of the Incorporated Societies Amendment Act 1971 (1971 No 43).
+- Section 33(3): replaced, on 26 November 1953, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/80-incorporated-societies-amendment-act-1953.md) of the Incorporated Societies Amendment Act 1953 (1953 No 80).
+- Section 33(4): amended, on 1 April 1978, pursuant to section 114(6) of the Public Finance Act 1977 (1977 No 65).
 
 </details>
 
@@ -609,18 +609,18 @@ every corporate body that is a subscriber or member shall be taken as the equiva
 
 #### 34 Inspection of documents
 
-(1) Every person may,, inspect the register or any documents lodged with the Registrar.
+(1) Every person may, inspect the register or any documents lodged with the Registrar.
 
 (2) Any person may, on payment of the prescribed fee, require a copy of the certificate of the incorporation of any society, or a copy of or extract from the register or any document lodged with the Registrar, to be certified by the Registrar under his seal.
 
 (3) Any such copy or extract purporting to be under the seal of the Registrar shall be received in evidence in all proceedings, civil or criminal.
 
-(4) No process for compelling the production of any document kept by the Registrar shall issue from any Court except with the leave of that Court, and every such process if issued shall bear on it a statement that it is issued with the leave of the Court.
+(4) No process for compelling the production of any document kept by the Registrar shall issue from any court except with the leave of that court, and every such process if issued shall bear on it a statement that it is issued with the leave of the court.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 5 November 1971, by section 8(1) Incorporated Societies Amendment Act 1971 by omitting the words “on payment of the prescribed fee”.
-- Subsection (4) was inserted, as from 5 November 1971, by section 8(2) Incorporated Societies Amendment Act 1971.
+- Section 34(1): amended, on 5 November 1971, by section 8(1) of the Incorporated Societies Amendment Act 1971 (1971 No 43).
+- Section 34(4): inserted, on 5 November 1971, by section 8(2) of the Incorporated Societies Amendment Act 1971 (1971 No 43).
 
 </details>
 
@@ -628,55 +628,55 @@ every corporate body that is a subscriber or member shall be taken as the equiva
 
 #### 34A Powers of inspection of Registrar
 
-(1) Subject to subsection [(3)](#DLM176172) of this section, the Registrar or any person authorised by him may, for the purpose of ascertaining whether a society or any officer of a society is complying or has complied with this Act, or of ascertaining whether the Registrar should exercise any of his rights or powers under this Act, or of detecting offences against this Act—
+(1) Subject to subsection (3) of this section, the Registrar or any person authorised by him may, for the purpose of ascertaining whether a society or any officer of a society is complying or has complied with this Act, or of ascertaining whether the Registrar should exercise any of his rights or powers under this Act, or of detecting offences against this Act—
 
-- (a) Require a society or any officer of a society to produce for inspection any registers, records, accounts, books, or papers that are kept by the society; and
-- (b) In any case where the Registrar or the person authorised by him considers that the aforesaid purpose cannot be achieved by inspecting only the documents specified in paragraph [(a)](#DLM176172) of this subsection, or where such documents are not produced for inspection, require any person (including any officer employed in or in connection with any Government Department) to produce for inspection any registers, records, accounts, books, or papers that contain information relating to any money or other property that is or has been managed, supervised, controlled, or held in trust by or for the society; and
-- (c) Inspect and make records of any such registers, records, accounts, books, or papers; and
-- (d) For the purposes of making records thereof, take possession of and remove from the premises where they are kept, for such period of time as is reasonable in the circumstances, any such registers, records, accounts, books, or papers.
+- (a) require a society or any officer of a society to produce for inspection any registers, records, accounts, books, or papers that are kept by the society; and
+- (b) in any case where the Registrar or the person authorised by him considers that the aforesaid purpose cannot be achieved by inspecting only the documents specified in paragraph (a) of this subsection, or where such documents are not produced for inspection, require any person (including any officer employed in or in connection with any Government Department) to produce for inspection any registers, records, accounts, books, or papers that contain information relating to any money or other property that is or has been managed, supervised, controlled, or held in trust by or for the society; and
+- (c) inspect and make records of any such registers, records, accounts, books, or papers; and
+- (d) for the purposes of making records thereof, take possession of and remove from the premises where they are kept, for such period of time as is reasonable in the circumstances, any such registers, records, accounts, books, or papers.
 
 (1A) To avoid doubt, in subsection (1) **registers, records, accounts, books, or papers** includes any of those things in an electronic form.
 
-(2) Nothing in subsection [(1)](#DLM176172) of this section limits or affects the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) or the [Statistics Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md).
+(2) Nothing in subsection (1) of this section limits or affects the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) or the [Statistics Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md).
 
 (3) *\[Repealed\]*
 
-(4) A person who has made an inspection under subsection [(1)](#DLM176172) of this section shall give, divulge, or communicate any records or information that he has acquired in the course of the inspection to such of the following persons as may require such records or information, namely:
+(4) A person who has made an inspection under subsection (1) of this section shall give, divulge, or communicate any records or information that he has acquired in the course of the inspection to such of the following persons as may require such records or information, namely:
 
-- (a) The Registrar:
-- (b) An Assistant Registrar.
+- (a) the Registrar:
+- (b) an Assistant Registrar.
 
-(5) A person who has made an inspection under subsection [(1)](#DLM176172) of this section shall, upon being directed to do so by a person for the time being holding the office of Registrar, give, divulge, or communicate any records or information that he has acquired in the course of the inspection to such of the following persons as that Registrar specifies, namely:
+(5) A person who has made an inspection under subsection (1) of this section shall, upon being directed to do so by a person for the time being holding the office of Registrar, give, divulge, or communicate any records or information that he has acquired in the course of the inspection to such of the following persons as that Registrar specifies, namely:
 
-- (a) The Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act:
-- (b) The chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act:
-- (c) Any person authorised by that Registrar to receive such records or information.
+- (a) the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act:
+- (b) the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act:
+- (c) any person authorised by that Registrar to receive such records or information.
 
 (6) *\[Repealed\]*
 
-(7) The Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act or the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act may, by written notice to that person, require a person for the time being holding the office of Registrar or Deputy Registrar to give a direction under subsection [(5)](#DLM176172) of this section; and that person shall comply with any such requirement.
+(7) The Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act or the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act may, by written notice to that person, require a person for the time being holding the office of Registrar or Deputy Registrar to give a direction under subsection (5) of this section; and that person shall comply with any such requirement.
 
 (8) *\[Repealed\]*
 
-(9) If any society refuses or fails to produce for inspection to the Registrar, or to any person authorised by the Registrar for the purposes of subsection [(1)](#DLM176172) of this section, any document that the Registrar or authorised person has under that subsection required it to produce, the society commits an offence and shall be liable to a fine not exceeding $1,000.
+(9) If any society refuses or fails to produce for inspection to the Registrar, or to any person authorised by the Registrar for the purposes of subsection (1) of this section, any document that the Registrar or authorised person has under that subsection required it to produce, the society commits an offence and shall be liable to a fine not exceeding $1,000.
 
-(10) If any officer of a society or other person refuse or fails to produce for inspection to the Registrar, or to any person authorised by the Registrar for the purposes of subsection [(1)](#DLM176172) of this section, any document within the power or control of that officer or person that the Registrar or authorised person has under that subsection required him to produce, that officer or person commits an offence and shall be liable to a fine not exceeding $1,000.
+(10) If any officer of a society or other person refuse or fails to produce for inspection to the Registrar, or to any person authorised by the Registrar for the purposes of subsection (1) of this section, any document within the power or control of that officer or person that the Registrar or authorised person has under that subsection required him to produce, that officer or person commits an offence and shall be liable to a fine not exceeding $1,000.
 
-(11) Any person who wilfully obstructs or hinders the Registrar, or any person authorised by the Registrar for the purposes of subsection [(1)](#DLM176172) of this section, while the Registrar or authorised person is making an inspection, or a record, or taking possession of, or removing any documents pursuant to that subsection, commits an offence and shall be liable to a fine not exceeding $1,000.
+(11) Any person who wilfully obstructs or hinders the Registrar, or any person authorised by the Registrar for the purposes of subsection (1) of this section, while the Registrar or authorised person is making an inspection, or a record, or taking possession of, or removing any documents pursuant to that subsection, commits an offence and shall be liable to a fine not exceeding $1,000.
 
 (12) Nothing in this section limits or affects legal professional privilege.
 
 <details><summary>Amendment history</summary>
 
-- Sections 34A and 34B were inserted, as from 14 October 1981, by section 5 Incorporated Societies Amendment Act 1981 (1981 No 41).
-- Section 34A was substituted, as from 6 December 1983, by section 2 Incorporated Societies Amendment Act 1983 (1983 No 54).
+- Section 34A: replaced, on 6 December 1983, by section 2 of the Incorporated Societies Amendment Act 1983 (1983 No 54).
 - Section 34(1A): inserted, on 7 July 2010, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/68-incorporated-societies-amendment-act-2010.md) of the Incorporated Societies Amendment Act 2010 (2010 No 68).
-- Subsection (2) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “Tax Administration Act 1994” for the words “Inland Revenue Department Act 1974”.
-- Subsection (3) was repealed, as from 1 April 1987, by section [25(1)](../1987/8-official-information-amendment-act-1987.md#DLM101353) Official Information Amendment Act 1987 (1987 No 8).
-- Subsection (5)(a) and (b) were substituted, as from 1 October 1995, by section [10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39).
-- Subsection (6) was repealed, as from 1 April 1987, by section [25(1)](../1987/8-official-information-amendment-act-1987.md#DLM101353) Official Information Amendment Act 1987 (1987 No 8).
-- Subsection (7) was substituted, as from 1 October 1995, by section [10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39).
-- Subsection (8) was repealed, as from 1 April 1987, by section [25(1)](../1987/8-official-information-amendment-act-1987.md#DLM101353) Official Information Amendment Act 1987 (1987 No 8).
+- Section 34A(2): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 34A(3): repealed, on 1 April 1987, by [section 25(1)](../1987/8-official-information-amendment-act-1987.md#DLM101353) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 34A(5)(a): replaced, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 34A(5)(b): replaced, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 34A(6): repealed, on 1 April 1987, by [section 25(1)](../1987/8-official-information-amendment-act-1987.md#DLM101353) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 34A(7): replaced, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 34A(8): repealed, on 1 April 1987, by [section 25(1)](../1987/8-official-information-amendment-act-1987.md#DLM101353) of the Official Information Amendment Act 1987 (1987 No 8).
 
 </details>
 
@@ -690,19 +690,19 @@ every corporate body that is a subscriber or member shall be taken as the equiva
 
 (3) No right of appeal shall lie under this section against any act or decision of the Registrar—
 
-- (a) In respect of which there is any express provision in this Act in the nature of an appeal or review; or
-- (b) That is declared by this Act to be conclusive or final, or that is embodied in any document declared by this Act to be conclusive evidence of any act, decision, matter, or thing.
+- (a) in respect of which there is any express provision in this Act in the nature of an appeal or review; or
+- (b) that is declared by this Act to be conclusive or final, or that is embodied in any document declared by this Act to be conclusive evidence of any act, decision, matter, or thing.
 
-(4) Notwithstanding any other provision of any Act or any rule of law, where a person appeals or applies to the High Court in respect of an act or decision of the Registrar under section [34A](#DLM176172) of this Act, until a decision on the appeal or application is given, the Registrar, and any person authorised by him under that section for the purpose, may continue to exercise his powers under that section as if no such appeal or application had been made, and no person shall be excused from fulfilling his obligations under that section by reason of that appeal or application:
+(4) Notwithstanding any other provision of any Act or any rule of law, where a person appeals or applies to the High Court in respect of an act or decision of the Registrar under [section 34A](#DLM176172) of this Act, until a decision on the appeal or application is given, the Registrar, and any person authorised by him under that section for the purpose, may continue to exercise his powers under that section as if no such appeal or application had been made, and no person shall be excused from fulfilling his obligations under that section by reason of that appeal or application:
 
 Provided that, to the extent that an appeal or application in respect of any such act or decision is allowed or granted, as the case may be,—
 
-- (a) The Registrar shall ensure that, forthwith after the decision on the appeal or application is given, all records made by him, or by a person authorised by him for that purpose, under section [34A(1)(c)](#DLM176172) of this Act in respect of that act or decision are destroyed or expunged; and
-- (b) No information acquired under paragraph [(a)](#DLM176172) or paragraph [(b)](#DLM176172) of section 34A(1) of this Act in respect of that act or decision shall be admissible in evidence in any proceedings.
+- (a) the Registrar shall ensure that, forthwith after the decision on the appeal or application is given, all records made by him, or by a person authorised by him for that purpose, under [section 34A(1)(c)](#DLM176172) of this Act in respect of that act or decision are destroyed or expunged; and
+- (b) no information acquired under paragraph (a) or paragraph (b) of section 34A(1) of this Act in respect of that act or decision shall be admissible in evidence in any proceedings.
 
 <details><summary>Amendment history</summary>
 
-- Sections 34A and 34B were inserted, as from 14 October 1981, by section 5 Incorporated Societies Amendment Act 1981 (1981 No 41).
+- Section 34B: inserted, on 14 October 1981, by section 5 of the Incorporated Societies Amendment Act 1981 (1981 No 41).
 
 </details>
 
@@ -712,7 +712,7 @@ Provided that, to the extent that an appeal or application in respect of any suc
 
 <details><summary>Amendment history</summary>
 
-- Section 35 was repealed, as from 1 January 1972, by section [101(1)](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM401040) Stamp and Cheque Duties Act 1971 (1971 No 51).
+- Section 35: repealed, on 1 January 1972, by [section 101(1)](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM401040) of the Stamp and Cheque Duties Act 1971 (1971 No 51).
 
 </details>
 
@@ -728,11 +728,11 @@ The Governor-General may, by Order in Council gazetted, make such regulations as
 
 ## Schedule 1 Application for incorporation
 
-s [7(1)(a)](#DLM175794)
+[s 7(1)(a)](#DLM175794)
 
 <details><summary>Amendment history</summary>
 
-- The heading to Schedule 1 was amended, as from 15 December 2005, by section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/106-incorporated-societies-amendment-act-2005.md) Incorporated Societies Amendment Act 2005 (2005 No 106) by substituting the expression “s 7(1)(a)” for the expression “Section 7(a)”.
+- Schedule 1 heading: amended, on 15 December 2005, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/106-incorporated-societies-amendment-act-2005.md) of the Incorporated Societies Amendment Act 2005 (2005 No 106).
 
 </details>
 
@@ -742,14 +742,13 @@ Dated this day of  \_\_\_\_ , 19 \_\_\_\_  .
 
 <a id="DLM176189"></a>
 
-## Schedule 2 Table of fees payable to the Registrar.
+## Schedule 2 Table of fees payable to the Registrar
 
-Section [7(1)(b)](#DLM175794)
+[s 7(1)(b)](#DLM175794)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 was substituted, as from 17 October 1922, by section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1922/27-incorporated-societies-amendment-act-1922.md) Incorporated Societies Amendment Act 1922 (1922 No 27).
-- Schedule 2 was repealed, as from 1 April 1954, by section [2(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/80-incorporated-societies-amendment-act-1953.md) Incorporated Societies Amendment Act 1953 (1953 No 80).
+- Schedule 2: repealed, on 1 April 1954, by [section 2(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/80-incorporated-societies-amendment-act-1953.md) of the Incorporated Societies Amendment Act 1953 (1953 No 80).
 
 </details>
 
@@ -757,7 +756,7 @@ Section [7(1)(b)](#DLM175794)
 
 ### 1 General
 
-This is an eprint of the Incorporated Societies Act 1908. The eprint incorporates all the amendments to the Act as at 7 July 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Incorporated Societies Act 1908. The eprint incorporates all the amendments to the Act as at 1 July 2013. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -766,6 +765,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Incorporated Societies Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/68-incorporated-societies-amendment-act-2010.md) (2010 No 68)
 
