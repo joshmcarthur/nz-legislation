@@ -10,7 +10,9 @@ gazetted: "2012-09-27"
 
 # Tokelau (Exclusive Economic Zone) Fishing Regulations 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/278-tokelau-exclusive-economic-zone-fishing-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/278-tokelau-exclusive-economic-zone-fishing-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/278-tokelau-exclusive-economic-zone-fishing-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/278/en/2012-09-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/278-tokelau-exclusive-economic-zone-fishing-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/278-tokelau-exclusive-economic-zone-fishing-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/278-tokelau-exclusive-economic-zone-fishing-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/278/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2013
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 24th day of September 2012
 
 Present:<br>The Right Hon John Key presiding in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These regulations are administered by the Ministry of Foreign Affairs and Trade.
 
 Pursuant to [sections 8](../../../act/public/1977/125-tokelau-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM20902) and [11](../../../act/public/1977/125-tokelau-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM20908) of the Tokelau (Territorial Sea and Exclusive Economic Zone) Act 1977 and [section 4](../../../act/public/1948/24-tokelau-islands-act-1948.md#DLM248025) of the Tokelau Act 1948, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -471,7 +479,13 @@ The following conditions are implied in every licence granted under [regulation 
 - (b) to obstruct fishing equipment; or
 - (c) to become a hazard to navigation.
 
-(2) A person who breaches subclause (1) commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+(2) A person who breaches subclause (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 31(2): amended, on 1 July 2013, by [regulation 57](#DLM4756919).
+
+</details>
 
 <a id="DLM4756686"></a>
 
@@ -479,7 +493,13 @@ The following conditions are implied in every licence granted under [regulation 
 
 (1) Fish, aquatic life, or seaweed must not be transhipped from a foreign fishing craft in the territorial sea.
 
-(2) If subclause (1) is breached, the licensee, the owner, the master, and each other crew member of the foreign fishing craft commit an offence and are liable on summary conviction to a fine not exceeding $10,000.
+(2) If subclause (1) is breached, the licensee, the owner, the master, and each other crew member of the foreign fishing craft commit an offence and are liable on conviction to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 32(2): amended, on 1 July 2013, by [regulation 57](#DLM4756919).
+
+</details>
 
 <a id="DLM4756619"></a>
 
@@ -489,12 +509,18 @@ The following conditions are implied in every licence granted under [regulation 
 
 (2) However, subclause (1) does not apply to a transhipment at the direction of the Administrator.
 
-(3) If subclause (1) is breached, the licensee, the owner, the master, and each other crew member of the foreign fishing craft commit an offence and are liable on summary conviction to a fine not exceeding,—
+(3) If subclause (1) is breached, the licensee, the owner, the master, and each other crew member of the foreign fishing craft commit an offence and are liable on conviction to a fine not exceeding,—
 
 - (a) in the case of the owner or master of an unlicensed foreign fishing craft, $100,000; and
 - (b) in the case of any other crew member of an unlicensed foreign fishing craft, $5,000; and
 - (c) in the case of the licensee or master of a licensed foreign fishing craft, $25,000; and
 - (d) in the case of any other crew member of a licensed foreign fishing craft, $1,500.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 33(3): amended, on 1 July 2013, by [regulation 57](#DLM4756919).
+
+</details>
 
 <a id="DLM4756689"></a>
 
@@ -507,7 +533,13 @@ The following conditions are implied in every licence granted under [regulation 
 
 (2) Subclause (1) applies to both licensed and unlicensed foreign fishing craft.
 
-(3) If subclause (1)(a) or (b) is breached, the licensee (if any), the owner, the master, and each other crew member of the foreign fishing craft commit an offence and are liable on summary conviction to a fine not exceeding $10,000.
+(3) If subclause (1)(a) or (b) is breached, the licensee (if any), the owner, the master, and each other crew member of the foreign fishing craft commit an offence and are liable on conviction to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 34(3): amended, on 1 July 2013, by [regulation 57](#DLM4756919).
+
+</details>
 
 <a id="DLM4756691"></a>
 
@@ -520,7 +552,13 @@ The following conditions are implied in every licence granted under [regulation 
 
 (2) Subclause (1) applies to both licensed and unlicensed foreign fishing craft.
 
-(3) If subclause (1)(a) or (b) is breached, the licensee (if any), the owner, the master, and each other crew member of the foreign fishing craft commit an offence and are liable on summary conviction to a fine not exceeding $10,000.
+(3) If subclause (1)(a) or (b) is breached, the licensee (if any), the owner, the master, and each other crew member of the foreign fishing craft commit an offence and are liable on conviction to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 35(3): amended, on 1 July 2013, by [regulation 57](#DLM4756919).
+
+</details>
 
 ### Offences
 
@@ -542,9 +580,16 @@ In [regulations 37](#DLM4756663) and [38](#DLM4756665), **crew member** does not
 
 (1) If a foreign fishing craft that is not licensed under these regulations is used for fishing in the exclusive economic zone (otherwise than in accordance with [regulation 30](#DLM4756616)), the owner, the master, and each crew member of the craft commit an offence.
 
-(2) Every owner or master of a foreign fishing craft who commits an offence against subclause (1) is liable on summary conviction to a fine not exceeding $100,000.
+(2) Every owner or master of a foreign fishing craft who commits an offence against subclause (1) is liable on conviction to a fine not exceeding $100,000.
 
-(3) Every crew member of a foreign fishing craft who commits an offence against subclause (1) is liable on summary conviction to a fine not exceeding $5,000.
+(3) Every crew member of a foreign fishing craft who commits an offence against subclause (1) is liable on conviction to a fine not exceeding $5,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 37(2): amended, on 1 July 2013, by [regulation 57](#DLM4756919).
+- Regulation 37(3): amended, on 1 July 2013, by [regulation 57](#DLM4756919).
+
+</details>
 
 <a id="DLM4756665"></a>
 
@@ -552,15 +597,28 @@ In [regulations 37](#DLM4756663) and [38](#DLM4756665), **crew member** does not
 
 (1) If a foreign fishing craft is used for fishing in the exclusive economic zone in contravention of any condition of a licence granted for it under these regulations, the licensee, the master, and each crew member of the craft commit an offence.
 
-(2) Every licensee or master of a foreign fishing craft who commits an offence against subclause (1) is liable on summary conviction to a fine not exceeding $25,000.
+(2) Every licensee or master of a foreign fishing craft who commits an offence against subclause (1) is liable on conviction to a fine not exceeding $25,000.
 
-(3) Every crew member of a foreign fishing craft who commits an offence against subclause (1) is liable on summary conviction to a fine not exceeding $1,500.
+(3) Every crew member of a foreign fishing craft who commits an offence against subclause (1) is liable on conviction to a fine not exceeding $1,500.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 38(2): amended, on 1 July 2013, by [regulation 57](#DLM4756919).
+- Regulation 38(3): amended, on 1 July 2013, by [regulation 57](#DLM4756919).
+
+</details>
 
 <a id="DLM4757016"></a>
 
 #### 39 Offence to obstruct or hinder constable or authorised officer
 
-A person who wilfully obstructs or hinders a constable or an authorised officer, or an assistant of a constable or an authorised officer, in exercising the powers conferred by [section 12](../../../act/public/1977/125-tokelau-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM20910) of the Act commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+A person who wilfully obstructs or hinders a constable or an authorised officer, or an assistant of a constable or an authorised officer, in exercising the powers conferred by [section 12](../../../act/public/1977/125-tokelau-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM20910) of the Act commits an offence and is liable on conviction to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 39: amended, on 1 July 2013, by [regulation 57](#DLM4756919).
+
+</details>
 
 ### Security for release, and forfeiture, of foreign fishing craft, equipment, and fish
 
@@ -574,15 +632,22 @@ A person who wilfully obstructs or hinders a constable or an authorised officer,
 
 (3) An application for release must be made to—
 
-- (a) the Administrator if the application is made before an information or a charge is laid against the licensee, owner, or master of the craft for the offence for which the craft has been detained; or
+- (a) the Administrator if the application is made before a charging document is filed against the licensee, owner, or master of the craft for the offence for which the craft has been detained; or
 - (b) the court that will determine the proceedings if the application is made—
-  - (i) after an information or a charge has been laid against the licensee, owner, or master of the craft for the offence for which the craft has been detained; but
+  - (i) after a charging document has been filed against the licensee, owner, or master of the craft for the offence for which the craft has been detained; but
   - (ii) before the proceedings have been determined.
 
 (4) In this regulation and [regulations 41](#DLM4756674) and [42](#DLM4756676), **foreign fishing craft** (despite the definition of this term in [section 2](../../../act/public/1977/125-tokelau-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM20064) of the Act) includes—
 
 - (a) any equipment on board, or used by, the craft; and
 - (b) any fish on board the craft.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 40(3)(a): amended, on 1 July 2013, by [regulation 57](#DLM4756919).
+- Regulation 40(3)(b)(i): amended, on 1 July 2013, by [regulation 57](#DLM4756919).
+
+</details>
 
 <a id="DLM4756674"></a>
 
@@ -606,12 +671,21 @@ A person who wilfully obstructs or hinders a constable or an authorised officer,
 
 (2) A bond is of no effect if—
 
-- (a) an information or a charge is not laid against the licensee, owner, or master of the craft for the offence for which the craft was detained; or
-- (b) the defendant is found not guilty of the information or charge; or
-- (c) the defendant is convicted of the information or charge and the court does not order the forfeiture of the foreign fishing craft; or
-- (d) the defendant is convicted of the information or charge and the court orders the forfeiture of the foreign fishing craft, and the defendant, within 14 days of the entry of the conviction, surrenders the foreign fishing craft to the Crown for forfeiture.
+- (a) a charging document is not filed against the licensee, owner, or master of the craft for the offence for which the craft was detained; or
+- (b) the defendant is found not guilty of the charge; or
+- (c) the defendant is convicted of the charge and the court does not order the forfeiture of the foreign fishing craft; or
+- (d) the defendant is convicted of the charge and the court orders the forfeiture of the foreign fishing craft, and the defendant, within 14 days of the entry of the conviction, surrenders the foreign fishing craft to the Crown for forfeiture.
 
 (3) In all other circumstances, the bond remains in full force and effect.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 42(2)(a): amended, on 1 July 2013, by [regulation 57](#DLM4756919).
+- Regulation 42(2)(b): amended, on 1 July 2013, by [regulation 57](#DLM4756919).
+- Regulation 42(2)(c): amended, on 1 July 2013, by [regulation 57](#DLM4756919).
+- Regulation 42(2)(d): amended, on 1 July 2013, by [regulation 57](#DLM4756919).
+
+</details>
 
 <a id="DLM4756901"></a>
 
@@ -668,12 +742,18 @@ The Administrator may place 1 or more observers on any foreign fishing craft tha
 
 (2) A person must not, after receiving the notice, cause or allow the craft to which the notice relates to put to sea without having on board the number of observers specified in the notice.
 
-(3) A person who breaches subclause (2) commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+(3) A person who breaches subclause (2) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 (4) In this regulation, **reasonable notice** means—
 
 - (a) written notice that specifies a date, not earlier than 5 days after the date of service of the notice, on or after which the craft is not to put to sea without having on board the specified number of observers; or
 - (b) such other type or period of notice as may be agreed between the Administrator and the licensee, owner, or master of the craft.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 48(3): amended, on 1 July 2013, by [regulation 57](#DLM4756919).
+
+</details>
 
 <a id="DLM4757024"></a>
 
@@ -689,10 +769,16 @@ The Administrator may place 1 or more observers on any foreign fishing craft tha
 - (f) take, measure, and retain samples or whole specimens of any fish, aquatic life, or seaweed caught:
 - (g) store samples and whole specimens on the craft, including samples and whole specimens held in the craft's freezing facilities.
 
-(2) A person on board a foreign fishing craft on which there is an observer commits an offence, and is liable on summary conviction to a fine not exceeding $10,000, who—
+(2) A person on board a foreign fishing craft on which there is an observer commits an offence, and is liable on conviction to a fine not exceeding $10,000, who—
 
 - (a) fails to provide reasonable assistance to enable the observer to exercise his or her powers under subclause (1); or
 - (b) hinders or prevents the observer exercising those powers.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 49(2): amended, on 1 July 2013, by [regulation 57](#DLM4756919).
+
+</details>
 
 <a id="DLM4757025"></a>
 
@@ -700,7 +786,13 @@ The Administrator may place 1 or more observers on any foreign fishing craft tha
 
 (1) The licensee, owner, or master of a foreign fishing craft on which an observer is placed must provide food, accommodation, and access to any cooking and toilet facilities and amenities to an approved standard and free of charge.
 
-(2) A person who breaches subclause (1) commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+(2) A person who breaches subclause (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 50(2): amended, on 1 July 2013, by [regulation 57](#DLM4756919).
+
+</details>
 
 <a id="DLM4757026"></a>
 
@@ -722,7 +814,13 @@ The Administrator may place 1 or more observers on any foreign fishing craft tha
 
 (4) An observer may store in the craft's freezing facilities the samples and whole specimens of any fish, aquatic life, or seaweed the observer requires for the purposes of subclause (2).
 
-(5) A master of a craft who breaches or fails to comply with subclause (2) commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+(5) A master of a craft who breaches or fails to comply with subclause (2) commits an offence and is liable on conviction to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 51(5): amended, on 1 July 2013, by [regulation 57](#DLM4756919).
+
+</details>
 
 ### Miscellaneous matters
 
@@ -917,28 +1015,53 @@ In [regulation 51(5)](#DLM4757026), delete “summary”.
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM4757050"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on the 28th day after the date of their notification in the *Gazette*, replace the [Tokelau (Exclusive Economic Zone) Fishing Regulations 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1988/262-tokelau-exclusive-economic-zone-fishing-regulations-1988.md) (the **1988 regulations**). They regulate fishing by foreign fishing craft in the exclusive economic zone of Tokelau.
-
-These regulations provide that a foreign fishing craft can only be used for fishing in Tokelau's exclusive economic zone if it holds a valid licence. They then specify how an application can be made for a licence, when and how a licence may be issued to a craft, conditions that apply to a licence, when a licence may be suspended or cancelled, and associated matters. They also create various offences and set out the associated penalties.
-
-The main differences between these regulations and the 1988 regulations include the following:
-
-- the Administrator is specifically appointed as the licensing authority for the purposes of these regulations; and
-- the circumstances in which the Administrator must seek the views of the General Fono (or Council for the Ongoing Government) before taking specified actions are set out; and
-- separate licensing regimes are established for vessels depending upon whether they are purse seine vessels, non-purse seine vessels, or vessels that have been issued with a regional fishery licence in accordance with the Treaty on Fisheries Between the Governments of Certain Pacific Island States and the Government of the United States of America done at Port Moresby on 2 April 1987; and
-- the bonding and forfeiture provisions are modernised; and
-- a process is established for the appointment of observers; and
-- the range of offences is expanded; and
-- certain definitions and procedures are aligned with those in the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191).
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 27 September 2012.
 
-These regulations are administered by the Ministry of Foreign Affairs and Trade.
+**Notes**
+
+### 1 General
+
+This is a reprint of the Tokelau (Exclusive Economic Zone) Fishing Regulations 2012. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Tokelau (Exclusive Economic Zone) Fishing Regulations 2012 (SR 2012/278): [regulation 57](#DLM4756919)
