@@ -9,9 +9,17 @@ assent: "1938-09-16"
 
 # Statutes Amendment Act 1938
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1938/20-statutes-amendment-act-1938.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1938/20-statutes-amendment-act-1938.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1938/20-statutes-amendment-act-1938.md) · [Official version](https://www.legislation.govt.nz/act/public/1938/20/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1938/20-statutes-amendment-act-1938.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1938/20-statutes-amendment-act-1938.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1938/20-statutes-amendment-act-1938.md) · [Official version](https://www.legislation.govt.nz/act/public/1938/20/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2013
 
 **Assent:** 16 September 1938
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+This Act is administered by the Ministry of Justice.
 
 An Act to amend certain Acts of the General Assembly of New Zealand.
 
@@ -643,9 +651,9 @@ Section three of the Physical Welfare and Recreation Act 1937, is hereby amended
 
 (1) This section shall be read together with and deemed part of the Police Offences Act 1927.
 
-(2) If any person makes, or causes to be made, or uses for any purpose whatsoever, or utters, any document purporting to be, or in any way resembling, or so nearly resembling as to be calculated to deceive, any bank-note, or any part thereof, he shall be guilty of an offence against this section and shall be liable on summary conviction to a fine not exceeding ten dollars, and it shall be lawful for the Court dealing with the case to order the document in respect of which the offence was committed, and any copies of that document, or any plates, blocks, dies, or other instruments used for, or capable of being used for, printing or reproducing any such document which are in the possession of the offender to be destroyed.
+(2) If any person makes, or causes to be made, or uses for any purpose whatsoever, or utters, any document purporting to be, or in any way resembling, or so nearly resembling as to be calculated to deceive, any bank-note, or any part thereof, he shall be guilty of an offence against this section and shall be liable on conviction to a fine not exceeding ten dollars, and it shall be lawful for the Court dealing with the case to order the document in respect of which the offence was committed, and any copies of that document, or any plates, blocks, dies, or other instruments used for, or capable of being used for, printing or reproducing any such document which are in the possession of the offender to be destroyed.
 
-(3) If any person whose name appears on any document the making of which is an offence under this section refuses, without lawful excuse, to disclose to a constable on being so required the name and address of the person by whom it was printed or otherwise made, he shall be liable on summary conviction to a fine not exceeding twenty dollars.
+(3) If any person whose name appears on any document the making of which is an offence under this section refuses, without lawful excuse, to disclose to a constable on being so required the name and address of the person by whom it was printed or otherwise made, he shall be liable on conviction to a fine not exceeding twenty dollars.
 
 (4) The fact that the name of any person appears on any document in respect of which any person is charged with an offence under subsection two of this section, or on any other document used or distributed in connection with that document, shall, in the absence of proof to the contrary, be sufficient evidence that the first-mentioned person caused the document to be made.
 
@@ -653,6 +661,8 @@ Section three of the Physical Welfare and Recreation Act 1937, is hereby amended
 
 <details><summary>Amendment history</summary>
 
+- Section 46(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 46(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - The references to “ten dollars”, and “twenty dollars” were substituted, as from 10 July 1967, for references to “five pounds”, and “ten pounds” pursuant to section [7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
 
 </details>
@@ -868,3 +878,19 @@ Section twenty of the principal Act is hereby amended by repealing the proviso t
 </details>
 
 *\[Repealed\]*
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Statutes Amendment Act 1938. The eprint incorporates all the amendments to the Act as at 1 July 2013. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
