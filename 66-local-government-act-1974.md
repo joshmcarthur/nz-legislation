@@ -9,9 +9,9 @@ assent: "1974-11-08"
 
 # Local Government Act 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/66-local-government-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/66-local-government-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/66-local-government-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/66/en/2012-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/66-local-government-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/66-local-government-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/66-local-government-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/66/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 December 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 8 November 1974
 
@@ -11677,13 +11677,14 @@ Subject to the [Resource Management Act 1991](../1991/69-resource-management-act
 
 #### 350 Penalty for laying out private road or private way in contravention of this Act
 
-If any person lays out or forms, or permits or allows to be open for use, any private road or private way, or grants or reserves any right of way, contrary to the provisions of this Act, or refuses or neglects to perform, observe, or keep any condition imposed by the council as aforesaid, he commits an offence, and is liable to a fine not exceeding $50 for every day during which the offence has continued after the day on which he receives notice from the council that the offence has been committed.
+If any person lays out or forms, or permits or allows to be open for use, any private road or private way, or grants or reserves any right of way, contrary to the provisions of this Act, or refuses or neglects to perform, observe, or keep any condition imposed by the council as aforesaid, he commits an offence, and is liable on conviction to a fine not exceeding $50 for every day during which the offence has continued after the day on which he receives notice from the council that the offence has been committed.
 
 1954 No 76 s 181; 1956 No 64 s 198B; 1961 No 131 s 40
 
 <details><summary>Amendment history</summary>
 
 - Section 350: inserted, on 1 April 1979, by [section 2](../1978/43-local-government-amendment-act-1978.md#DLM21252) of the Local Government Amendment Act 1978 (1978 No 43).
+- Section 350: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 350: amended, on 30 March 1985, by [section 39(1)](../1985/60-local-government-amendment-act-1985.md#DLM75660) of the Local Government Amendment Act 1985 (1985 No 60).
 
 </details>
@@ -11778,7 +11779,7 @@ The council shall take all sufficient precautions for the general safety of the 
 
 (3) On the hearing of the application, the court, whose decision shall be final, shall determine whether the notice should or should not be set aside, and in the former case the notice shall be deemed to be void.
 
-(4) In the case of a notice which is not set aside as aforesaid, if the owner fails to do any such act in compliance therewith within 1 month from the service thereof, or, where application as aforesaid has been heard, then within 1 month after the giving of the decision of the court, he commits an offence and is liable to a fine not exceeding $5 for every day during which the failure has continued, and the council, by its officers or agents, may enter on the land and do that act and recover the cost from him.
+(4) In the case of a notice which is not set aside as aforesaid, if the owner fails to do any such act in compliance therewith within 1 month from the service thereof, or, where application as aforesaid has been heard, then within 1 month after the giving of the decision of the court, he commits an offence and is liable on conviction to a fine not exceeding $5 for every day during which the failure has continued, and the council, by its officers or agents, may enter on the land and do that act and recover the cost from him.
 
 (5) The said cost shall be a charge upon the land.
 
@@ -11799,6 +11800,7 @@ The council shall take all sufficient precautions for the general safety of the 
 - Section 355: inserted, on 1 April 1979, by [section 2](../1978/43-local-government-amendment-act-1978.md#DLM21252) of the Local Government Amendment Act 1978 (1978 No 43).
 - Section 355(1): amended, on 19 January 1981, pursuant to [section 2(2)](../1980/82-local-government-amendment-act-1980.md#DLM38582) of the Local Government Amendment Act 1980 (1980 No 82).
 - Section 355(2): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 355(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 355(7): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 355(9): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 
@@ -11955,9 +11957,9 @@ In any circumstances where a territorial authority is authorised to remove a mot
 - (i) digs up or removes any stone, gravel, sand, or other material from a river bed within 50 metres of a bridge or ford on any road or any dam on which a road is constructed; or
 - (j) does or causes or permits to be done any act whatsoever by which any damage is caused to a road or any work or thing in, on, or under the same,—
 
-and is liable to a fine not exceeding $1,000 and, where the offence is a continuing one, to a further fine not exceeding $50 for every day on which the offence has continued and may be ordered to pay the cost incurred by the council in removing any such encroachment, obstruction, or matter, or in repairing any damage caused as aforesaid:
+and is liable on conviction to a fine not exceeding $1,000 and, where the offence is a continuing one, to a further fine not exceeding $50 for every day on which the offence has continued and may be ordered to pay the cost incurred by the council in removing any such encroachment, obstruction, or matter, or in repairing any damage caused as aforesaid.
 
-provided that no fine shall be imposed unless the information is laid by authority of the council or by an officer thereof.
+(1A) Proceedings for an offence against subsection (1) must be commenced on the authority of the council, or by an officer of the council.
 
 (2) The Council shall not authorise or suffer any encroachment on a road if the encroachment would or might interfere with or in any way obstruct the right of the Crown, or of any person so authorised by any Act, to construct, place, maintain, alter, remove, or otherwise deal with any electric wires, telephone wires, telegraph wires, pneumatic tubes, or gas pipes on, over, or under the road, except with the prior written consent of the Minister of the Crown, the person, or principal administrative officer of the body, who or which is responsible for any such services or utilities.
 
@@ -11966,8 +11968,11 @@ provided that no fine shall be imposed unless the information is laid by authori
 <details><summary>Amendment history</summary>
 
 - Section 357: inserted, on 1 April 1979, by [section 2](../1978/43-local-government-amendment-act-1978.md#DLM21252) of the Local Government Amendment Act 1978 (1978 No 43).
+- Section 357(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 357(1): amended, on 25 July 1995, by [section 5(a)](../1995/40-local-government-amendment-act-no-2-1995.md#DLM367662) of the Local Government Amendment Act (No 2) 1995 (1995 No 40).
 - Section 357(1): amended, on 25 July 1995, by [section 5(b)](../1995/40-local-government-amendment-act-no-2-1995.md#DLM367662) of the Local Government Amendment Act (No 2) 1995 (1995 No 40).
+- Section 357(1) proviso: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 357(1A): inserted, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 357(2): replaced, on 1 April 1988, by section 18 of the Local Government Amendment Act 1988 (1988 No 71).
 
 </details>
@@ -13705,7 +13710,7 @@ and those rights, upon a certificate being furnished by the principal administra
 
 (3) On the hearing of the application, the court, whose decision shall be final, shall determine whether the notice should or should not be set aside, and in the former case the notice shall be deemed to be void.
 
-(4) In the case of a notice which is not set aside as aforesaid, if the occupier or owner, as the case may be, fails to do any such act in compliance therewith within 1 month from the service thereof, or, where application as aforesaid has been heard, then within 1 month after the giving of the decision of the court, he commits an offence and is liable to a fine not exceeding $5 for every day during which the failure has continued, and the council, by its officers, or agents, may enter on the land and do that act and recover the cost from him.
+(4) In the case of a notice which is not set aside as aforesaid, if the occupier or owner, as the case may be, fails to do any such act in compliance therewith within 1 month from the service thereof, or, where application as aforesaid has been heard, then within 1 month after the giving of the decision of the court, he commits an offence and is liable on conviction to a fine not exceeding $5 for every day during which the failure has continued, and the council, by its officers, or agents, may enter on the land and do that act and recover the cost from him.
 
 (5) The said cost shall be a charge upon the land.
 
@@ -13720,6 +13725,7 @@ and those rights, upon a certificate being furnished by the principal administra
 - Section 468: inserted, on 1 April 1980, by [section 2](../1979/59-local-government-amendment-act-1979.md#DLM34660) of the Local Government Amendment Act 1979 (1979 No 59).
 - Section 468(1): amended, on 19 January 1981, pursuant to [section 2(2)](../1980/82-local-government-amendment-act-1980.md#DLM38582) of the Local Government Amendment Act 1980 (1980 No 82).
 - Section 468(2): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 468(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 468(6): amended, on 19 January 1981, pursuant to [section 2(2)](../1980/82-local-government-amendment-act-1980.md#DLM38582) of the Local Government Amendment Act 1980 (1980 No 82).
 - Section 468(6): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 
@@ -20570,7 +20576,7 @@ Before making a navigation bylaw concerning a matter for which a maritime rule m
 
 #### 698 General penalty
 
-(1) Every person who commits an offence against this Act for which no penalty is provided elsewhere than in this section is liable to a fine not exceeding $500 and, where the offence is a continuing one, to a further fine not exceeding $50 for every day on which the offence has continued.
+(1) Every person who commits an offence against this Act for which no penalty is provided elsewhere than in this section is liable on conviction to a fine not exceeding $500 and, where the offence is a continuing one, to a further fine not exceeding $50 for every day on which the offence has continued.
 
 (2) Where any order is made under this Act by any court directing the execution of any work or the doing of any act (other than the payment of a sum of money under a conviction, whether as a fine or otherwise) and no punishment for disobedience to the order is otherwise provided by this Act, every person disobeying the order commits an offence against this Act.
 
@@ -20590,23 +20596,20 @@ Before making a navigation bylaw concerning a matter for which a maritime rule m
 <details><summary>Amendment history</summary>
 
 - Section 698: inserted, on 1 April 1980, by [section 2](../1979/59-local-government-amendment-act-1979.md#DLM34660) of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 698(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 698(3): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 
 </details>
 
 <a id="DLM424273"></a>
 
-#### 699 Offences punishable on summary conviction
+#### 699 Time for filing charging document
 
-(1) Subject to this Act, every offence against this Act or against any regulations or bylaws under this Act shall be punishable on summary conviction.
-
-(2) Notwithstanding anything in [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, any information in respect of an offence against this Act or any regulations or bylaws under this Act may be laid at any time within 12 months from the time when the matter of the information arose.
-
-1954 No 76 s 382; 1956 No 64 s 397
+Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this Act or any regulations or bylaws made under it ends on the date that is 12 months after the date on which the offence was committed.
 
 <details><summary>Amendment history</summary>
 
-- Section 699: inserted, on 1 April 1980, by [section 2](../1979/59-local-government-amendment-act-1979.md#DLM34660) of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 699: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -20638,12 +20641,13 @@ Before making a navigation bylaw concerning a matter for which a maritime rule m
 
 If any person is alleged to have committed an infringement offence, that person may either—
 
-- (a) be proceeded against for the alleged offence under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742); or
+- (a) be proceeded against by filing a charging document under [section 14](../2011/81-criminal-procedure-act-2011.md#DLM3360057) of the Criminal Procedure Act 2011; or
 - (b) be served with an infringement notice as provided for in [section 699C](#DLM424283).
 
 <details><summary>Amendment history</summary>
 
 - Section 699B: inserted, on 29 April 1999, by [section 8](../1999/24-local-government-amendment-act-no-2-1999.md#DLM23543) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
+- Section 699B(a): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -20653,7 +20657,7 @@ If any person is alleged to have committed an infringement offence, that person 
 
 (1) If a harbourmaster or an enforcement officer observes a person committing an infringement offence, or has reasonable cause to believe such an offence is being or has been committed by that person, an infringement notice in respect of that offence may be served on that person.
 
-(2) Any harbourmaster or enforcement officer (not necessarily the person who issued the notice) may deliver the infringement notice (or a copy of it) to the person alleged to have committed an infringement offence personally or by post addressed to that person's last known place of residence or business; and, in that case, for the purposes of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), it (or the copy) is to be treated as having been served on that person when it was posted.
+(2) Any harbourmaster or enforcement officer (not necessarily the person who issued the notice) may deliver the infringement notice (or a copy of it) to the person alleged to have committed an infringement offence personally or by post addressed to that person's last known place of residence or business; and, in that case it (or the copy) is to be treated as having been served on that person when it was posted.
 
 (3) Every infringement notice must be in the prescribed form and must contain the following particulars:
 
@@ -20671,6 +20675,7 @@ If any person is alleged to have committed an infringement offence, that person 
 <details><summary>Amendment history</summary>
 
 - Section 699C: inserted, on 29 April 1999, by [section 8](../1999/24-local-government-amendment-act-no-2-1999.md#DLM23543) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
+- Section 699C(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -24186,7 +24191,7 @@ A transitional committee, unless sooner discharged, shall be deemed to be discha
 
 and, if the contract is so cancelled, the compensation payable to the person appointed as a senior executive of the local authority shall be an amount equal to 12 months' salary of that person or such lesser amount as may be specified in the contract.
 
-(7) Subject to subsection (2), nothing in the Local Authorities (Employment Protection) Act 1963 or the Remuneration Authority Act 1977 shall apply in respect of any person employed under any contract entered into under this section.
+(7) Subject to subsection (2), nothing in the Local Authorities (Employment Protection) Act 1963or the Remuneration Authority Act 1977 shall apply in respect of any person employed under any contract entered into under this section.
 
 (8) Nothing in this section limits the right of any transitional committee or local authority to dismiss for good cause or in accordance with any contract any person appointed under this section.
 
@@ -24583,9 +24588,8 @@ see section 1(2)
 
 (1) The assets and liabilities of the commercial forestry operation known as the “Joint Wanganui District Councils Forestry Committee” are hereby deemed to have become vested without cost, on 1 November 1989, in the following local authorities, as tenants in common, with their respective shares being as follows:
 
-|  |  |
-| --- | --- |
 | **Local authority** | **Percentage**<br>**share** |
+| --- | --- |
 | Wanganui District Council | 86.54 |
 | Manawatu–Wanganui Regional Council | 7.80 |
 | South Taranaki District Council | 1.07 |
@@ -25280,7 +25284,7 @@ see section 1(2)
 
 (2) Every instrument under the principal Act transferring to a territorial authority any functions, duties, or powers under the Harbours Act 1950, that was in force immediately before the commencement of section 10, continues in force until the expiration of 2 years after that commencement and then expires.
 
-(3) Nothing effected by or under this Act affects or limits the Waimakiriri Harbour District and Empowering Act 1916, the Lakes District Waterways Authority (Shotover River) Empowering Act 1985, the Northland Regional Council and Far North District Council Vesting and Empowering Act 1992, or any other Act applying to any harbour.
+(3) Nothing effected by or under this Act affects or limits the WaimakiririHarbour District and Empowering Act 1916, the Lakes District Waterways Authority (Shotover River) Empowering Act 1985, the Northland Regional Council and Far North District Council Vesting and Empowering Act 1992, or any other Act applying to any harbour.
 
 **Infrastructure (Amendments Relating to Utilities Access) Act 2010**
 
@@ -25288,21 +25292,15 @@ see section 1(2)
 
 see section 2
 
-<a id="DLM3164902"></a>
-
 #### 1 Title
 
 This Act is the [Infrastructure (Amendments Relating to Utilities Access) Act 2010](../2010/99-infrastructure-amendments-relating-to-utilities-access-act-2010.md#DLM2924904).
-
-<a id="DLM3164903"></a>
 
 #### 2 Commencement
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
 
 ### Transitional provision
-
-<a id="DLM3164905"></a>
 
 #### 28 Transitional provision
 
@@ -25312,7 +25310,7 @@ To avoid doubt, the amendments made by this Act are intended to apply prospectiv
 
 ### 1 General
 
-This is a reprint of the Local Government Act 1974. The reprint incorporates all the amendments to the Act as at 12 December 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Government Act 1974. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -25354,6 +25352,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Local Government Act 1974 Amendment Act 2012](../2012/106-local-government-act-1974-amendment-act-2012.md#DLM4990083) (2012 No 106)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
