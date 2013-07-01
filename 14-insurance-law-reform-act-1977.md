@@ -9,9 +9,9 @@ assent: "1977-07-29"
 
 # Insurance Law Reform Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/14-insurance-law-reform-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/14-insurance-law-reform-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/14-insurance-law-reform-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/14/en/2011-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/14-insurance-law-reform-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/14-insurance-law-reform-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/14-insurance-law-reform-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/14/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2011
+**Version as at:** 1 July 2013
 
 **Assent:** 29 July 1977
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Justice.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 An Act to effect certain reforms in the law governing contracts of insurance
 
@@ -148,7 +148,7 @@ Insurance Amendment Act 1968 s 7 (Qld)
 (2) Where—
 
 - (a) the insured under any contract of insurance to which subsection (1)(b) applies fails to give notice of any claim in any manner or within any limit of time prescribed by the contract; and
-- (b) the cost of repairing, replacing, or reinstating any property when it falls to be met is greater than that which would have applied if the notice had been given in the manner or within the time so prescribed,—
+- (b) the cost of repairing, replacing, or reinstating any property when it fails to be met is greater than that which would have applied if the notice had been given in the manner or within the time so prescribed,—
 
 that greater cost shall not constitute prejudice to the insurer for the purposes of subsection (1)(b), but the insurer shall not be obliged to apply or pay in repairing, replacing, or reinstating the property a greater sum than that for which he would have been liable if the notice of claim had been given in the manner or within the time so prescribed.
 
@@ -199,8 +199,8 @@ the insured shall not be disentitled to be indemnified by the insurer by reason 
 
 (3) If a company contravenes this section,—
 
-- (a) the company commits an offence and is liable on summary conviction to a fine not exceeding $10,000:
-- (b) every director of the company commits an offence and is liable on summary conviction to a fine not exceeding $10,000 if it is proved—
+- (a) the company commits an offence and is liable on conviction to a fine not exceeding $10,000:
+- (b) every director of the company commits an offence and is liable on conviction to a fine not exceeding $10,000 if it is proved—
   - (i) that the act that constituted the offence under paragraph (a) took place with his or her authority, permission, or consent; or
   - (ii) that he or she—
     - (A) knew, or could reasonably be expected to have known, that the offence under paragraph (a) was to be or was being committed; and
@@ -215,6 +215,8 @@ the insured shall not be disentitled to be indemnified by the insurer by reason 
 <details><summary>Amendment history</summary>
 
 - Section 12A: inserted, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 12A(3)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 12A(3)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -257,7 +259,7 @@ The provisions of this Act shall have effect notwithstanding any provision to th
 
 ### 1 General
 
-This is a reprint of the Insurance Law Reform Act 1977. The reprint incorporates all the amendments to the Act as at 1 February 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Insurance Law Reform Act 1977. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -297,6 +299,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Insurance (Prudential Supervision) Act 2010 (2010 No 111): [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612)
 
