@@ -9,9 +9,9 @@ assent: "1969-10-24"
 
 # Hotel Association of New Zealand Act 1969
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/139-hotel-association-of-new-zealand-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/139-hotel-association-of-new-zealand-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/139-hotel-association-of-new-zealand-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/139/en/1995-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/139-hotel-association-of-new-zealand-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/139-hotel-association-of-new-zealand-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/139-hotel-association-of-new-zealand-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/139/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 1995
+**Version as at:** 1 July 2013
 
 **Assent:** 24 October 1969
 
@@ -309,7 +309,13 @@ The disciplinary committee shall not make any finding or order adverse to a pers
 
 (2) The disciplinary committee may require evidence to be given on oath, and either orally or in writing, and for that purpose the chairman of the committee may administer an oath.
 
-(3) Every person who without lawful justification refuses or fails to attend and give evidence when required to do so by the disciplinary committee, or to answer truly and fully any question put to him by a member of the disciplinary committee, or to produce to the disciplinary committee any book or document required of him, commits an offence against this Act and shall be liable on summary conviction to a fine not exceeding $100.
+(3) Every person who without lawful justification refuses or fails to attend and give evidence when required to do so by the disciplinary committee, or to answer truly and fully any question put to him by a member of the disciplinary committee, or to produce to the disciplinary committee any book or document required of him, commits an offence against this Act and shall be liable on conviction to a fine not exceeding $100.
+
+<details><summary>Amendment history</summary>
+
+- Section 14(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM394383"></a>
 
@@ -414,7 +420,7 @@ Notwithstanding the provisions of section 3(2) of the principal Act (as substitu
 
 ### 1 General
 
-This is a reprint of the Hotel Association of New Zealand Act 1969. The reprint incorporates all the amendments to the Act as at 1 October 1995, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Hotel Association of New Zealand Act 1969. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -454,6 +460,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Department of Justice (Restructuring) Act 1995 (1995 No 39): [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md)
 
