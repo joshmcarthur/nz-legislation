@@ -9,9 +9,9 @@ assent: "1955-10-21"
 
 # Housing Act 1955
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/51-housing-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/51-housing-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/51-housing-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/51/en/2006-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/51-housing-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/51-housing-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/51-housing-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/51/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2006
+**Version as at:** 1 July 2013
 
 **Assent:** 21 October 1955
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Department of Building and Housing.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 An Act to consolidate and amend the Housing Act 1919 and certain other enactments of the Parliament of New Zealand relating to State housing
 
@@ -584,7 +584,7 @@ Subject to the provisions of this Part, the Corporation may issue the following 
 
 (6) Notwithstanding any rule of law or enactment to the contrary, any easement certificate registered under this section shall be deemed to be binding on any prior or subsequent mortgagee of any of the land or of any interest in any of the land affected by the certificate, and no consent under the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) or otherwise shall be necessary to the issue or registration thereof.
 
-(7) Any person in possession of the certificate of title or other document of title to land affected by any certificate issued under this section shall, upon receiving notice from the Registrar in that behalf, deliver up to him that certificate of title or other document for the entry thereon of an appropriate memorial; and every person who refuses or neglects so to deliver up any such instrument commits an offence against this Act and shall be liable on summary conviction to a fine not exceeding 50 pounds.
+(7) Any person in possession of the certificate of title or other document of title to land affected by any certificate issued under this section shall, upon receiving notice from the Registrar in that behalf, deliver up to him that certificate of title or other document for the entry thereon of an appropriate memorial; and every person who refuses or neglects so to deliver up any such instrument commits an offence against this Act and shall be liable on conviction to a fine not exceeding 50 pounds.
 
 (8) The Registrar shall not be concerned to inquire as to the truth of any statement contained in any certificate presented for registration under this section, and no action shall lie against the Crown or the Registrar or any other person (other than the Corporation) on behalf of the Crown in respect of any such registration.
 
@@ -596,6 +596,7 @@ Subject to the provisions of this Part, the Corporation may issue the following 
 
 - Section 29(3)(c): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 29(6): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 29(7): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -970,7 +971,7 @@ In respect of the exercise of its functions under this Act the Corporation shall
 
 ### 1 General
 
-This is a reprint of the Housing Act 1955. The reprint incorporates all the amendments to the Act as at 1 July 2006, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Housing Act 1955. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1010,6 +1011,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34): [section 5(2)(a)](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374680)
 
