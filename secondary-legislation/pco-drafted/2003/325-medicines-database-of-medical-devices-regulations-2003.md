@@ -10,9 +10,9 @@ gazetted: "2003-11-20"
 
 # Medicines (Database of Medical Devices) Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/325-medicines-database-of-medical-devices-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/325-medicines-database-of-medical-devices-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/325-medicines-database-of-medical-devices-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/325/en/2003-11-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/325-medicines-database-of-medical-devices-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/325-medicines-database-of-medical-devices-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/325-medicines-database-of-medical-devices-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/325/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 November 2003
+**Version as at:** 1 July 2013
 
 Silvia Cartwright, Governor-General
 
@@ -266,7 +266,13 @@ A medical device has the risk classification given by the risk classification ru
 
 #### 14 Offences
 
-A sponsor who contravenes any of [regulations 6](#DLM224281), [8](#DLM224283), [9](#DLM224284), or [10](#DLM224285) commits an offence and is punishable on summary conviction by a fine not exceeding $500.
+A sponsor who contravenes any of [regulations 6](#DLM224281), [8](#DLM224283), [9](#DLM224284), or [10](#DLM224285) commits an offence and is punishable on conviction by a fine not exceeding $500.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Transitional provisions
 
@@ -590,14 +596,6 @@ A medical device that is a mammary implant is classified as Class III.
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
-<a id="DLM224824"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 January 2004, establish a requirement for the Director-General of Health to establish a database of information about medical devices. The regulations impose obligations on certain people (sponsors of medical devices) to supply information necessary for the Director-General to establish and maintain the database, and to make declarations concerning the information that is supplied. Failure to comply with certain obligations under the regulations is an offence punishable on summary conviction by a fine not exceeding $500. The regulations also set out rules to be applied in determining the risk classifications that apply to medical devices.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 20 November 2003.
@@ -606,7 +604,7 @@ Date of notification in *Gazette*: 20 November 2003.
 
 ### 1 General
 
-This is a reprint of the Medicines (Database of Medical Devices) Regulations 2003. The reprint incorporates all the amendments to the regulations as at 21 November 2003, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Medicines (Database of Medical Devices) Regulations 2003. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -646,3 +644,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
