@@ -9,9 +9,9 @@ assent: "1976-12-07"
 
 # Energy Resources Levy Act 1976
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/71-energy-resources-levy-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/71-energy-resources-levy-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1976/71-energy-resources-levy-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/71/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/71-energy-resources-levy-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/71-energy-resources-levy-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1976/71-energy-resources-levy-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/71/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 1 July 2013
 
 **Assent:** 7 December 1976
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Economic Development.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 An Act to make provision for the imposition, assessment, and collection of a levy on certain energy resources produced in New Zealand
 
@@ -443,13 +443,14 @@ Any refund of a levy or an additional levy under this Act may be paid from publi
 - (e) aids, abets, or incites any other person to commit any offence against this Act or against any regulations made thereunder; or
 - (f) *\[Repealed\]*
 
-(2) Every person who commits an offence against this Act for which no other penalty is prescribed shall be liable on summary conviction to a fine not exceeding $1,000.
+(2) Every person who commits an offence against this Act for which no other penalty is prescribed shall be liable on conviction to a fine not exceeding $1,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 21(1)(b): amended, on 2 January 1990, pursuant to [section 4(c)](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM194766) of the Ministry of Energy (Abolition) Act 1989 (1989 No 140).
 - Section 21(1)(b): amended, on 1 April 1978, by section 20(1) of the Ministry of Energy Act 1977 (1977 No 33).
 - Section 21(1)(f): repealed, on 1 April 1987, by [section 25(1)](../1987/8-official-information-amendment-act-1987.md#DLM101353) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 21(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -457,17 +458,30 @@ Any refund of a levy or an additional levy under this Act may be paid from publi
 
 #### 22 Information may charge several offences
 
-(1) Any information may charge the defendant with any number of offences against this Act, if those offences are founded on the same set of facts, or form or are part of a series of offences of the same or a similar character.
+(1) Any charging document may charge the defendant with any number of offences against this Act, if those offences are founded on the same set of facts, or form or are part of a series of offences of the same or a similar character.
 
-(2) Where any information charges more than 1 such offence, particulars of each offence charged shall be set out separately in the information.
+(2) Where any charging document charges more than 1 such offence, particulars of each offence charged shall be set out separately in the charging document.
 
 (3) All such charges shall be heard together, unless the court, either before or at any time during the hearing, considers it just that any charge should be heard separately and makes an order to that effect.
 
+<details><summary>Amendment history</summary>
+
+- Section 22(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 22(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM439901"></a>
 
-#### 23 Information may be laid within 10 years
+#### 23 Charging document may be filed within 10 years
 
-Notwithstanding [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, any information in respect of any offence against this Act or against any regulations made thereunder may be laid at any time within 10 years after the offence was committed.
+Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this Act or any regulations made under it ends on the date that is 10 years after the date on which the offence was committed.
+
+<details><summary>Amendment history</summary>
+
+- Section 23: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM439902"></a>
 
@@ -723,7 +737,7 @@ provided that this subsection shall not require the retention of any books and d
 
 ### 1 General
 
-This is a reprint of the Energy Resources Levy Act 1976. The reprint incorporates all the amendments to the Act as at 1 April 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Energy Resources Levy Act 1976. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -763,6 +777,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
 
