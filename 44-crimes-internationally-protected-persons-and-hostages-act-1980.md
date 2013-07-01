@@ -9,9 +9,9 @@ assent: "1980-12-02"
 
 # Crimes (Internationally Protected Persons, United Nations and Associated Personnel, and Hostages) Act 1980
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/44-crimes-internationally-protected-persons-and-hostages-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/44-crimes-internationally-protected-persons-and-hostages-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/44-crimes-internationally-protected-persons-and-hostages-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/44/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/44-crimes-internationally-protected-persons-and-hostages-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/44-crimes-internationally-protected-persons-and-hostages-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/44-crimes-internationally-protected-persons-and-hostages-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/44/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2010
+**Version as at:** 1 July 2013
 
 **Former title:** Crimes (Internationally Protected Persons and Hostages) Act 1980
 
@@ -83,8 +83,6 @@ and for matters incidental to the implementation of those Conventions
 
   to carry out activities in support of the fulfilment of the mandate of a United Nations operation
 
-**conviction on indictment** has the same meaning as in [section 3](../1961/43-crimes-act-1961.md#DLM328016) of the Crimes Act 1961
-
 **internationally protected person**, in relation to an alleged act or omission that constitutes a crime by virtue of or against any of [sections 3 to 6](#DLM36721), means—
 
 - (a) a person who, at the time of the alleged act or omission, is—
@@ -144,6 +142,7 @@ and for matters incidental to the implementation of those Conventions
 <details><summary>Amendment history</summary>
 
 - Section 2(1): replaced, on 1 March 1999, by [section 3](../1998/36-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM426426) of the Crimes (Internationally Protected Persons and Hostages) Amendment Act 1998 (1998 No 36).
+- Section 2(1) **conviction on indictment**: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 2(1) **Fugitive Offenders Act 1881**: repealed, on 1 September 1999, by [section 111](../1999/55-extradition-act-1999.md#DLM27330) of the Extradition Act 1999 (1999 No 55).
 - Section 2(1) **United Nations operation** paragraph (b): amended, on 7 July 2010, by [section 5](../2010/59-crimes-internationally-protected-persons-united-nations-and-associated.md#DLM3041407) of the Crimes (Internationally Protected Persons, United Nations and Associated Personnel, and Hostages) Amendment Act 2010 (2010 No 59).
 - Section 2(1) **United Nations operation** paragraph (c): inserted, on 7 July 2010, by [section 5](../2010/59-crimes-internationally-protected-persons-united-nations-and-associated.md#DLM3041407) of the Crimes (Internationally Protected Persons, United Nations and Associated Personnel, and Hostages) Amendment Act 2010 (2010 No 59).
@@ -171,11 +170,12 @@ and for matters incidental to the implementation of those Conventions
   - (i) a crime referred to or described in a provision of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) specified in [Schedule 1](#DLM36764); or
   - (ii) an attempt to commit such a crime, if the crime is not itself constituted by a mere attempt.
 
-(2) Every one who commits a crime against this section is liable on conviction on indictment to the same penalty to which he or she would have been liable had he or she been charged with a crime against the relevant provision of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381).
+(2) Every one who commits a crime against this section is liable on conviction to the same penalty to which he or she would have been liable had he or she been charged with a crime against the relevant provision of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381).
 
 <details><summary>Amendment history</summary>
 
 - Section 3: replaced, on 1 March 1999, by [section 4](../1998/36-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM426427) of the Crimes (Internationally Protected Persons and Hostages) Amendment Act 1998 (1998 No 36).
+- Section 3(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -194,13 +194,14 @@ and for matters incidental to the implementation of those Conventions
   - (i) a crime referred to or described in a provision of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) specified in [Schedule 2](#DLM36768); or
   - (ii) an attempt to commit such a crime, if the crime is not itself constituted by a mere attempt.
 
-(2) Every one who commits a crime against this section is liable on conviction on indictment to the same penalty to which he would have been liable had he been charged with a crime against the relevant provision of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381).
+(2) Every one who commits a crime against this section is liable on conviction to the same penalty to which he would have been liable had he been charged with a crime against the relevant provision of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381).
 
 Internationally Protected Persons Act 1978 s 1(1)(b), (2)(a), (4) (UK)
 
 <details><summary>Amendment history</summary>
 
 - Section 4(1): replaced, on 1 March 1999, by [section 5](../1998/36-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM426428) of the Crimes (Internationally Protected Persons and Hostages) Amendment Act 1998 (1998 No 36).
+- Section 4(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -221,7 +222,7 @@ Internationally Protected Persons Act 1978 s 1(1)(b), (2)(a), (4) (UK)
 - (c) he or she makes the threat to or in relation to a person whom he or she knows to be a United Nations person or an associated person; and
 - (d) he or she makes the threat with the intention of compelling the person, or any other person, to do or refrain from doing an act.
 
-(2) Every one who commits a crime against this section is liable on conviction on indictment to imprisonment for a term not exceeding—
+(2) Every one who commits a crime against this section is liable on conviction to imprisonment for a term not exceeding—
 
 - (a) 7 years; or
 - (b) the term of years prescribed by the relevant provision of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) in respect of the crime that he would have committed had he carried out his threat in New Zealand,—
@@ -234,6 +235,7 @@ Internationally Protected Persons Act 1978 s 1(3), (4) (UK)
 
 - Section 5(1): replaced, on 1 March 1999, by [section 6](../1998/36-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM426429) of the Crimes (Internationally Protected Persons and Hostages) Amendment Act 1998 (1998 No 36).
 - Section 5(1A): inserted, on 1 March 1999, by [section 6](../1998/36-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM426429) of the Crimes (Internationally Protected Persons and Hostages) Amendment Act 1998 (1998 No 36).
+- Section 5(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -258,7 +260,7 @@ Internationally Protected Persons Act 1978 s 1(3), (4) (UK)
   - (ii) a vehicle that he or she knows is used by a United Nations person or an associated person; and
 - (d) he or she makes the threat with the intention of compelling the person, or any other person, to do or refrain from doing an act.
 
-(2) Every one who commits a crime against this section is liable on conviction on indictment to imprisonment for a term not exceeding 3 years.
+(2) Every one who commits a crime against this section is liable on conviction to imprisonment for a term not exceeding 3 years.
 
 Internationally Protected Persons Act 1978 s 1(3), (4) (UK)
 
@@ -266,6 +268,7 @@ Internationally Protected Persons Act 1978 s 1(3), (4) (UK)
 
 - Section 6(1): replaced, on 1 March 1999, by [section 7](../1998/36-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM426430) of the Crimes (Internationally Protected Persons and Hostages) Amendment Act 1998 (1998 No 36).
 - Section 6(1A): inserted, on 1 March 1999, by [section 7](../1998/36-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM426430) of the Crimes (Internationally Protected Persons and Hostages) Amendment Act 1998 (1998 No 36).
+- Section 6(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -321,7 +324,13 @@ Notwithstanding anything in [sections 3 to 6](#DLM36721), in any proceedings bro
 - (b) the alleged offender and the hostage are New Zealand citizens; and
 - (c) the alleged offender is in New Zealand.
 
-(3) Every one who commits the crime of hostage-taking is liable on conviction on indictment to imprisonment for a term not exceeding 14 years.
+(3) Every one who commits the crime of hostage-taking is liable on conviction to imprisonment for a term not exceeding 14 years.
+
+<details><summary>Amendment history</summary>
+
+- Section 8(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### General provisions
 
@@ -475,7 +484,7 @@ Nothing in [section 8](../1961/43-crimes-act-1961.md#DLM328038) of the Crimes Ac
 
 Nothing in this Act shall limit or affect the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300), the [Aviation Crimes Act 1972](../1972/137-aviation-crimes-act-1972.md#DLM409116), nor, except as expressly provided in this Act, the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381).
 
-[1972 No 137](../1972/137-aviation-crimes-act-1972.md#DLM409116) [s 21](../1972/137-aviation-crimes-act-1972.md#DLM409221)
+1972 No 137 [s 21](../1972/137-aviation-crimes-act-1972.md#DLM409221)
 
 <details><summary>Amendment history</summary>
 
@@ -543,7 +552,7 @@ Nothing in this Act shall limit or affect the [Immigration Act 2009](../2009/51-
 
 ### 1 General
 
-This is a reprint of the Crimes (Internationally Protected Persons, United Nations and Associated Personnel, and Hostages) Act 1980. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Crimes (Internationally Protected Persons, United Nations and Associated Personnel, and Hostages) Act 1980. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -584,6 +593,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
+
 [Crimes (Internationally Protected Persons, United Nations and Associated Personnel, and Hostages) Amendment Act 2010](../2010/59-crimes-internationally-protected-persons-united-nations-and-associated.md#DLM3041400) (2010 No 59)
 
 Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
@@ -598,4 +609,4 @@ Foreign Affairs Amendment Act 1993 (1993 No 48): [section 6(1)](../1993/48-forei
 
 Crimes Amendment Act (No 3) 1985 (1985 No 160): [section 7(3)](../1985/160-crimes-amendment-act-no-3-1985.md#DLM87395)
 
-Crimes (Internationally Protected Persons and Hostages) Act Commencement Order 1985  (SR 1983/313)
+[Crimes (Internationally Protected Persons and Hostages) Act Commencement Order 1985](../../../secondary-legislation/pco-drafted/1985/313-crimes-internationally-protected-persons-and-hostages-act-commencement-order.md#DLM103397) (SR 1985/313)
