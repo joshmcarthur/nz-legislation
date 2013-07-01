@@ -10,15 +10,21 @@ gazetted: "2004-06-03"
 
 # Admiralty (Fees) Amendment Order 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/160-admiralty-fees-amendment-order-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/160-admiralty-fees-amendment-order-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/160-admiralty-fees-amendment-order-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/160/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/160-admiralty-fees-amendment-order-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/160-admiralty-fees-amendment-order-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/160-admiralty-fees-amendment-order-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/160/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 1 July 2013
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
 A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This order is administered in the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Admiralty (Fees) Amendment Order 2004: revoked, on 1 July 2013, pursuant to [regulation 28(b)](../2013/226-high-court-fees-regulations-2013.md#DLM5196178) of the High Court Fees Regulations 2013 (SR 2013/226).
+
+</details>
 
 Pursuant to [section 11(4)](../../../act/public/1973/119-admiralty-act-1973.md#DLM411666) of the [Admiralty Act 1973](../../../act/public/1973/119-admiralty-act-1973.md#DLM411612), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
 
@@ -67,7 +73,7 @@ Date of notification in *Gazette*: 3 June 2004.
 
 ### 1 General
 
-This is an eprint of the Admiralty (Fees) Amendment Order 2004. The eprint incorporates all the amendments to the order as at 1 July 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Admiralty (Fees) Amendment Order 2004. The eprint incorporates all the amendments to the order as at 1 July 2013. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -76,5 +82,7 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+High Court Fees Regulations 2013 (SR 2013/226): [regulation 28(b)](../2013/226-high-court-fees-regulations-2013.md#DLM5196178)
 
 Admiralty (Fees) Amendment Order 2011 (SR 2011/156): [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/156-admiralty-fees-amendment-order-2011.md)
