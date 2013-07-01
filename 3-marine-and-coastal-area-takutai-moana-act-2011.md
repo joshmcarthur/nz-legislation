@@ -9,9 +9,9 @@ assent: "2011-03-31"
 
 # Marine and Coastal Area (Takutai Moana) Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/3/en/2013-05-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/3/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 May 2013
+**Version as at:** 1 July 2013
 
 **Assent:** 31 March 2011
 
@@ -1617,7 +1617,7 @@ In this section and in sections 64 and 65,—
 
 (1) In relation to an activity to which an RMA permission right applies, it is an offence to commence the activity in the relevant customary title area unless the relevant customary marine title group has given permission under [section 66(2)](#DLM3213382) or is to be treated as having given permission under [section 67(4)](#DLM3213384).
 
-(2) Every person who commits an offence against subsection (1) is liable, on summary conviction,—
+(2) Every person who commits an offence against subsection (1) is liable, on conviction,—
 
 - (a) in the case of a natural person, to imprisonment for a term not exceeding 2 years or a fine not exceeding $300,000:
 - (b) in the case of a person other than a natural person, to a fine not exceeding $600,000.
@@ -1640,6 +1640,12 @@ In this section and in sections 64 and 65,—
 - (a) by an Environment Judge sitting alone; or
 - (b) in the District Court and, unless the Chief District Court Judge directs otherwise, by a District Court Judge who is an Environment Judge.
 
+<details><summary>Amendment history</summary>
+
+- Section 69(2): amended, on 1 July 2013, by [section 413](81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM3597272"></a>
 
 #### 70 Court may make enforcement orders
@@ -1649,13 +1655,19 @@ In this section and in sections 64 and 65,—
 - (a) the RMA permission right is applicable; and
 - (b) a resource consent is exercised without the permission of the customary marine title group being obtained.
 
-(2) If proceedings for an offence are commenced in the Environment Court, the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) applies as if a reference to the District Court were a reference to the Environment Court, with any other necessary modifications.
+(2) If proceedings for an offence are commenced in the Environment Court, the [Criminal Procedure Act 2011](81-criminal-procedure-act-2011.md#DLM3359902) applies as if a reference to the District Court were a reference to the Environment Court, with any other necessary modifications.
 
 (3) The Environment Court may make enforcement orders to—
 
 - (a) prohibit a person from continuing the activity:
 - (b) require a person to remove any structure or other work or materials from the customary marine title area:
 - (c) require a person to rectify any adverse effects of the activity on the customary marine title area.
+
+<details><summary>Amendment history</summary>
+
+- Section 70(2): amended, on 1 July 2013, by [section 413](81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Conservation permission right
 
@@ -1855,7 +1867,7 @@ If the Minister of Conservation is proposing to prepare, issue, change, review, 
 
 (1) A local authority that has statutory functions in the location of a wāhi tapu or wāhi tapu area that is subject to a wāhi tapu protection right must, in consultation with the relevant customary marine title group, take any appropriate action that is reasonably necessary to encourage public compliance with any wāhi tapu conditions.
 
-(2) Every person commits an offence who intentionally fails to comply with a prohibition or restriction notified for that wāhi tapu or wāhi tapu area, and is liable on summary conviction to a fine not exceeding $5,000.
+(2) Every person commits an offence who intentionally fails to comply with a prohibition or restriction notified for that wāhi tapu or wāhi tapu area, and is liable on conviction to a fine not exceeding $5,000.
 
 (3) Despite subsection (2), the offence provisions of the [Historic Places Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) apply if a wāhi tapu or wāhi tapu area subject to a wāhi tapu protection right—
 
@@ -1866,6 +1878,12 @@ If the Minister of Conservation is proposing to prepare, issue, change, review, 
 
 - (a) the person is carrying out an emergency activity (within the meaning of [section 63)](#DLM3597253); or
 - (b) the person has an exemption notified under [section 79(1)(c)](#DLM3213402).
+
+<details><summary>Amendment history</summary>
+
+- Section 81(2): amended, on 1 July 2013, by [section 413](81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Ngā taonga tūturu
 
@@ -2537,13 +2555,19 @@ The register is a public register within the meaning of [section 58](https://git
 - (b) the preservation or protection of the natural environment of the common marine and coastal area or any specified part of that area:
 - (c) prohibiting or regulating the construction or use of structures in the common marine and coastal area or any specified part of that area, and providing for the removal or destruction of those structures:
 - (d) prohibiting or regulating the placing or deposit of objects in the common marine and coastal area or any specified part of that area, and providing for the removal or destruction of those objects:
-- (e) prescribing offences punishable on summary conviction by a fine not exceeding $5,000 in any one case:
+- (e) prescribing offences punishable on conviction by a fine not exceeding $5,000 in any one case:
 - (f) providing for any other matters contemplated by this Part, necessary for its administration, or necessary for giving it full effect.
 
 (2) The Minister of Conservation must not make a recommendation under subsection (1) unless satisfied that—
 
 - (a) the proposed regulations are necessary for the proper management of the common marine and coastal area or of the specified part to which the proposed regulations relate; and
 - (b) the objectives of the proposed regulations cannot be, or are not being, achieved under an existing enactment.
+
+<details><summary>Amendment history</summary>
+
+- Section 120(1)(e): amended, on 1 July 2013, by [section 413](81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM3213468"></a>
 
@@ -2572,7 +2596,7 @@ The register is a public register within the meaning of [section 58](https://git
 - (a) take charge, or authorise another person to take charge, of the vehicle, vessel, or thing for the purpose of moving it or preparing it for movement; and
 - (b) move, or authorise another person to move, the vehicle, vessel, or thing to another location.
 
-(3) A person who intentionally fails to comply with a direction given under subsection (1) commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $5,000 or to both.
+(3) A person who intentionally fails to comply with a direction given under subsection (1) commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $5,000 or to both.
 
 (4) Every person who fails to comply with a direction given under subsection (1) may be arrested without warrant by any constable.
 
@@ -2584,6 +2608,12 @@ The register is a public register within the meaning of [section 58](https://git
 (6) Subsection (5) does not limit [sections 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and [42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, and those sections apply with any necessary modifications to any delegation under subsection (5).
 
 (7) Before a delegate exercises a power under subsection (1) or (2), the delegate must produce his or her warrant of appointment or other evidence of his or her authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 122(3): amended, on 1 July 2013, by [section 413](81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Local Acts
 
@@ -3826,7 +3856,7 @@ Heading to [section 293A](../1991/69-resource-management-act-1991.md#DLM238254):
 
 ### 1 General
 
-This is a reprint of the Marine and Coastal Area (Takutai Moana) Act 2011. The reprint incorporates all the amendments to the Act as at 24 May 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Marine and Coastal Area (Takutai Moana) Act 2011. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3868,3 +3898,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Crown Minerals Amendment Act 2013 (2013 No 14): [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](81-criminal-procedure-act-2011.md#DLM3360714)
