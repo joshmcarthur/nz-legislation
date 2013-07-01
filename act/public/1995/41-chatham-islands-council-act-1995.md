@@ -9,9 +9,9 @@ assent: "1995-07-29"
 
 # Chatham Islands Council Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/41-chatham-islands-council-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/41-chatham-islands-council-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/41-chatham-islands-council-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/41/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/41-chatham-islands-council-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/41-chatham-islands-council-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/41-chatham-islands-council-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/41/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2010
+**Version as at:** 1 July 2013
 
 **Assent:** 29 July 1995
 
@@ -325,7 +325,7 @@ All money received by the Chatham Islands Council from council dues collected in
 
 (6) The Chatham Islands Council may at any time revoke a notice given under subsection (3) by giving to the person to whom that notice was given a written notice revoking the notice given under subsection (3).
 
-(7) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,500—
+(7) Every person commits an offence and is liable on conviction to a fine not exceeding $1,500—
 
 - (a) who fails to comply with a notice under subsection (3); or
 - (b) who fails to comply with subsection (5).
@@ -337,6 +337,7 @@ All money received by the Chatham Islands Council from council dues collected in
 - Section 16(3A): inserted, on 19 December 2002, by [section 3(1)](../2002/61-chatham-islands-council-amendment-act-2002.md#DLM167874) of the Chatham Islands Council Amendment Act 2002 (2002 No 61).
 - Section 16(5A): inserted, on 19 December 2002, by [section 3(2)](../2002/61-chatham-islands-council-amendment-act-2002.md#DLM167874) of the Chatham Islands Council Amendment Act 2002 (2002 No 61).
 - Section 16(5B): inserted, on 19 December 2002, by [section 3(2)](../2002/61-chatham-islands-council-amendment-act-2002.md#DLM167874) of the Chatham Islands Council Amendment Act 2002 (2002 No 61).
+- Section 16(7): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -390,7 +391,13 @@ The Chatham Islands Council may, for the purpose of ensuring that council dues a
   - (ii) has been transported on any such ship or aircraft; or
   - (iii) is to be transported on any such ship or aircraft.
 
-(3) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,500 who wilfully obstructs or hinders any Verification Officer in the execution of his or her duties.
+(3) Every person commits an offence and is liable on conviction to a fine not exceeding $1,500 who wilfully obstructs or hinders any Verification Officer in the execution of his or her duties.
+
+<details><summary>Amendment history</summary>
+
+- Section 20(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM368032"></a>
 
@@ -408,7 +415,13 @@ The Chatham Islands Council may, for the purpose of ensuring that council dues a
 
 #### 22 Offence of acting without warrant
 
-Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,500 who, not being the holder of a warrant under [section 21](#DLM368032), represents himself or herself to be a Verification Officer.
+Every person commits an offence and is liable on conviction to a fine not exceeding $1,500 who, not being the holder of a warrant under [section 21](#DLM368032), represents himself or herself to be a Verification Officer.
+
+<details><summary>Amendment history</summary>
+
+- Section 22: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM368034"></a>
 
@@ -419,7 +432,7 @@ Every person commits an offence and is liable on summary conviction to a fine no
 - (a) evades or attempts to evade the payment of any council dues; or
 - (b) makes a false declaration in respect of any goods liable to payment of council dues.
 
-(2) Every person who commits an offence against subsection (1) is liable on summary conviction—
+(2) Every person who commits an offence against subsection (1) is liable on conviction—
 
 - (a) to a fine not exceeding $1,500; or
 - (b) where the amount of the council dues which that person has evaded or attempted to evade or in respect of which that person has made a false declaration exceeds $1,500, to a fine not exceeding the amount of those dues.
@@ -427,6 +440,12 @@ Every person commits an offence and is liable on summary conviction to a fine no
 (3) The imposition on any person of a fine upon that person's conviction for an offence against subsection (1) does not preclude the Chatham Islands Council from recovering the amount of any unpaid council dues in respect of any goods to which the offence related.
 
 1980 No 6 (L) s 11
+
+<details><summary>Amendment history</summary>
+
+- Section 23(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM368035"></a>
 
@@ -786,7 +805,7 @@ This Act is the [Local Government (Rating) Act 2002](../2002/6-local-government-
 
 ### 1 General
 
-This is a reprint of the Chatham Islands Council Act 1995. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Chatham Islands Council Act 1995. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -826,6 +845,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Chatham Islands Council Amendment Act 2010](../2010/52-chatham-islands-council-amendment-act-2010.md#DLM3040500) (2010 No 52)
 
