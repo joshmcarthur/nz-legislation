@@ -9,9 +9,9 @@ assent: "1989-12-19"
 
 # Energy (Fuels, Levies, and References) Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/140/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/140/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2010
+**Version as at:** 1 July 2013
 
 **Former title:** Ministry of Energy (Abolition) Act 1989
 
@@ -1170,7 +1170,7 @@ Every person commits an offence who,—
 - (b) furnishes, in response to a notice given to that person under [section 36(1) or (1A)](#DLM195055), any information or particulars that to that person's knowledge is false or misleading in any material particular; or
 - (c) refuses or fails to furnish any information or particulars in the form and manner in which it is required by a notice under [section 36(1) or (1A)](#DLM195055).
 
-(2) Every person who commits an offence against subsection (1), [section 32](#DLM195048), [section 35A](#DLM1661014), or [section 35D](#DLM1661021) is liable on summary conviction,—
+(2) Every person who commits an offence against subsection (1), [section 32](#DLM195048), [section 35A](#DLM1661014), or [section 35D](#DLM1661021) is liable on conviction,—
 
 - (a) in the case of a person other than a body corporate, to a fine not exceeding $20,000:
 - (b) in the case of a body corporate, to a fine not exceeding $200,000.
@@ -1181,6 +1181,7 @@ Every person commits an offence who,—
 - Section 37(1)(b): amended, on 1 October 2008, by [section 13(1)](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382828) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 37(1)(c): substituted, on 1 October 2008, by [section 13(2)](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382828) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 37(2): substituted, on 1 October 2008, by [section 13(3)](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382828) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 37(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 37(2): amended, on 23 December 2008, by [section 9](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763926) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
 </details>
@@ -1736,7 +1737,7 @@ Notwithstanding the repeal of the Ministry of Energy Act 1977 effected by this A
 
 ### 1 General
 
-This is a reprint of the Energy (Fuels, Levies, and References) Act 1989. The reprint incorporates all the amendments to the Act as at 1 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Energy (Fuels, Levies, and References) Act 1989. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1776,6 +1777,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Electricity Industry Act 2010 (2010 No 116): [sections 158](../2010/116-electricity-industry-act-2010.md#DLM2634598), [159](../2010/116-electricity-industry-act-2010.md#DLM2634599)
 
