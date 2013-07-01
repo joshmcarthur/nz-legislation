@@ -9,27 +9,31 @@ assent: "1889-09-16"
 
 # New Plymouth High School Act 1889
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1889/2-new-plymouth-high-school-act-1889.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1889/2-new-plymouth-high-school-act-1889.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1889/2-new-plymouth-high-school-act-1889.md) · [Official version](https://www.legislation.govt.nz/act/local/1889/2/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1889/2-new-plymouth-high-school-act-1889.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1889/2-new-plymouth-high-school-act-1889.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1889/2-new-plymouth-high-school-act-1889.md) · [Official version](https://www.legislation.govt.nz/act/local/1889/2/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2013
 
 **Assent:** 16 September 1889
 
-An Act to provide for the Better Management of the New Plymouth High School.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+An Act to provide for the better management of the New Plymouth High School.
 
 <a id="DLM21174"></a>
 
 #### 1 Short Title
 
-The Short Title of this Act is The New Plymouth High School Act 1889.
+The Short Title of this Act is the New Plymouth High School Act 1889.
 
 <a id="DLM21175"></a>
 
-#### 2 Repeal of The New Plymouth High School Act 1878.
+#### 2 Repeal of the New Plymouth High School Act 1878
 
 <details><summary>Amendment history</summary>
 
-- Section 2 was repealed, as from 19 November 1907, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
+- Section 2 was repealed, as from 19 November 1907, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
 
 </details>
 
@@ -47,7 +51,7 @@ The whole control and management of the New Plymouth High School shall be vested
 
 <details><summary>Amendment history</summary>
 
-- Section 4 was repealed, as from 5 December 1927, by section [74(13)](../../public/1927/58-local-legislation-act-1927.md#DLM204253) Local legislation Act 1927 (1927 No 58).
+- Section 4 was repealed, as from 5 December 1927, by [section 74(13)](../../public/1927/58-local-legislation-act-1927.md#DLM204253) Local legislation Act 1927 (1927 No 58).
 
 </details>
 
@@ -59,7 +63,7 @@ The whole control and management of the New Plymouth High School shall be vested
 
 <details><summary>Amendment history</summary>
 
-- Section 5 was repealed, as from 5 December 1927, by section [74(13)](../../public/1927/58-local-legislation-act-1927.md#DLM204253) Local legislation Act 1927 (1927 No 58).
+- Section 5 was repealed, as from 5 December 1927, by [section 74(13)](../../public/1927/58-local-legislation-act-1927.md#DLM204253) Local legislation Act 1927 (1927 No 58).
 
 </details>
 
@@ -69,7 +73,13 @@ The whole control and management of the New Plymouth High School shall be vested
 
 #### 6 Forfeiture of seats at Board
 
-If any member of the Board shall, without leave given by the Board, be absent from three consecutive meetings of the Board, or shall, by writing under his hand addressed to the Chairman of the Board, resign his office, or become bankrupt, or be convicted of an indictable offence, he shall immediately thereupon cease to be a member of the Board.
+If any member of the Board shall, without leave given by the Board, be absent from 3 consecutive meetings of the Board, or shall, by writing under his hand addressed to the Chairman of the Board, resign his office, or become bankrupt, or be convicted of an offence punishable by 2 or more years' imprisonment, he shall immediately thereupon cease to be a member of the Board.
+
+<details><summary>Amendment history</summary>
+
+- Section 6: amended, on 1 July 2013, by [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM21183"></a>
 
@@ -77,7 +87,7 @@ If any member of the Board shall, without leave given by the Board, be absent fr
 
 <details><summary>Amendment history</summary>
 
-- Section 7 was repealed, as from 19 November 1907, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
+- Section 7 was repealed, as from 19 November 1907, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
 
 </details>
 
@@ -89,7 +99,6 @@ If any member of the Board shall, without leave given by the Board, be absent fr
 
 <details><summary>Amendment history</summary>
 
-- The words “The first Chairman shall hold office for the period ending the thirty-first day of December, one thousand eight hundred and ninety, or until his successor is elected at the first meeting of the Board after that date; and thereafter” were omitted, as from 19 November 1907, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
 - Section 8 was repealed, as from 20 October 1966, by section 2(1) New Plymouth High School Amendment Act 1966 (1966 No 78).
 
 </details>
@@ -112,7 +121,7 @@ Minutes of the proceedings of the Board shall be regularly entered in a proper b
 
 #### 11 Board to pass resolutions
 
-All things required by this Act to be done by the said Board shall be done in accordance with or in pursuance of a resolution passed at a meeting of the said Board, and no act of the said Board shall be invalid or liable to be questioned on the ground that one or more of the members of the said Board was or were incapacitated, or had ceased to hold office as members of the said Board.
+All things required by this Act to be done by the said Board shall be done in accordance with or in pursuance of a resolution passed at a meeting of the said Board, and no act of the said Board shall be invalid or liable to be questioned on the ground that 1 or more of the members of the said Board was or were incapacitated, or had ceased to hold office as members of the said Board.
 
 <a id="DLM21191"></a>
 
@@ -158,7 +167,7 @@ With respect to any moneys bequeathed or given to the said Board for the said Hi
 
 <a id="DLM21198"></a>
 
-#### 17 Board to have control of teachers, etc.—And to make bylaws
+#### 17 Board to have control of teachers, etc—And to make bylaws
 
 The said Board shall have full power to appoint and dismiss all teachers, lecturers, examiners, and other officers and servants for the management of the said High School; and, in all cases unprovided for by this Act, it shall be lawful for the said Board to act in such manner as shall appear to them best calculated to further the purposes intended to be served by the establishment of a High School. And the said Board shall have full power from time to time to make bylaws and regulations for defining the course of study and education on secular subjects in the said High School, and also for the discipline and examination of the same, the conditions upon which scholars shall be admitted, and the fees to be paid in respect of such admission, and in general touching all other matters, purposes, and things regarding the said High School.
 
@@ -168,7 +177,7 @@ The said Board shall have full power to appoint and dismiss all teachers, lectur
 
 <details><summary>Amendment history</summary>
 
-- Section 18 was repealed, as from 19 November 1907, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
+- Section 18 was repealed, as from 19 November 1907, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
 
 </details>
 
@@ -180,7 +189,7 @@ The said Board shall have full power to appoint and dismiss all teachers, lectur
 
 <details><summary>Amendment history</summary>
 
-- Section 19 was repealed, as from 19 November 1907, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
+- Section 19 was repealed, as from 19 November 1907, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
 
 </details>
 
@@ -188,11 +197,11 @@ The said Board shall have full power to appoint and dismiss all teachers, lectur
 
 <a id="DLM21503"></a>
 
-#### 20 Schedule [1](#DLM21510), High School site
+#### 20 Schedule 1, High School site
 
 <details><summary>Amendment history</summary>
 
-- Section 20 was repealed, as from 19 November 1907, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
+- Section 20 was repealed, as from 19 November 1907, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
 
 </details>
 
@@ -204,7 +213,7 @@ The said Board shall have full power to appoint and dismiss all teachers, lectur
 
 <details><summary>Amendment history</summary>
 
-- Section 21 was repealed, as from 19 November 1907, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
+- Section 21 was repealed, as from 19 November 1907, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
 
 </details>
 
@@ -212,11 +221,11 @@ The said Board shall have full power to appoint and dismiss all teachers, lectur
 
 <a id="DLM21507"></a>
 
-#### 22 Lands in Schedule [2](#DLM21512) transferred to Corporation
+#### 22 Lands in Schedule 2 transferred to Corporation
 
 <details><summary>Amendment history</summary>
 
-- Section 22 was repealed, as from 19 November 1907, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
+- Section 22 was repealed, as from 19 November 1907, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
 
 </details>
 
@@ -234,7 +243,7 @@ The New Plymouth High School shall at all times be open to inspection by any Ins
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 was repealed, as from 19 November 1907, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
+- Schedule 1 was repealed, as from 19 November 1907, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
 
 </details>
 
@@ -246,8 +255,24 @@ The New Plymouth High School shall at all times be open to inspection by any Ins
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 was repealed, as from 19 November 1907, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
+- Schedule 2 was repealed, as from 19 November 1907, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
 
 </details>
 
 *\[Repealed\]*
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the New Plymouth High School Act 1889. The eprint incorporates all the amendments to the Act as at 1 July 2013. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
