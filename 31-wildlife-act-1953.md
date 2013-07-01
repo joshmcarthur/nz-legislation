@@ -9,9 +9,9 @@ assent: "1953-10-31"
 
 # Wildlife Act 1953
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/31-wildlife-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/31-wildlife-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/31-wildlife-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/31/en/2013-05-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/31-wildlife-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/31-wildlife-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/31-wildlife-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/31/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 May 2013
+**Version as at:** 1 July 2013
 
 **Assent:** 31 October 1953
 
@@ -2703,11 +2703,11 @@ A court may sentence any person who commits an offence against this Act to a sen
 
 <a id="DLM278196"></a>
 
-#### 68 Offences to be tried summarily
+#### 68 Conduct of proceedings and recovery of fines
 
-(1) Every offence against this Act or against any regulations under this Act shall be punishable on summary conviction before a District Court Judge alone.
+(1) *\[Repealed\]*
 
-(2) Any officer or servant of the Department, although not the informant, and any fish and game ranger, may appear and conduct the prosecution in all proceedings for offences against this Act.
+(2) Any officer or servant of the Department, and any fish and game ranger, may appear and conduct the prosecution in all proceedings for offences against this Act.
 
 (3) The court by which any person is convicted of any such offence may direct that any part, not exceeding half, of any fine recovered under this Act shall be paid to any person instrumental in securing the conviction in respect of which the fine is imposed (not being a person in the employment of the Crown acting in the course of his official duties), and that part of the fine shall be paid to that person by the Registrar of the court in which the conviction is recorded.
 
@@ -2717,7 +2717,9 @@ A court may sentence any person who commits an offence against this Act to a sen
 
 <details><summary>Amendment history</summary>
 
-- Section 68(1): amended, on 1 April 1980, by [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 68 heading: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 68(1): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 68(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 68(2): amended, on 25 November 1994, by section 6 of the Wildlife Amendment Act 1994 (1994 No 109).
 
 </details>
@@ -2726,11 +2728,12 @@ A court may sentence any person who commits an offence against this Act to a sen
 
 #### 68A Proceedings in respect of offences
 
-Notwithstanding anything to the contrary in [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, proceedings may be taken under this Act against any person for an offence committed at sea or beyond the outer limits of New Zealand fisheries waters at any time within 12 months from the date on which that person first lands in New Zealand after the commission of the offence or, for an offence committed in New Zealand, within 12 months after the date of the commission of the offence.
+Notwithstanding anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, proceedings may be taken under this Act against any person for an offence committed at sea or beyond the outer limits of New Zealand fisheries waters at any time within 12 months from the date on which that person first lands in New Zealand after the commission of the offence or, for an offence committed in New Zealand, within 12 months after the date of the commission of the offence.
 
 <details><summary>Amendment history</summary>
 
 - Section 68A: inserted, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
+- Section 68A: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2819,7 +2822,7 @@ Notwithstanding anything to the contrary in [section 14](../1957/87-summary-proc
 
 (3) In the case of all other property lawfully seized or taken into possession under this Act, the property shall be retained by the Director-General or the Director, as the case may be, pending the trial of any person for the offence in respect of which the property was seized or taken into possession. If no such person can be traced within 6 months after the seizure or taking into possession, the property shall be deemed to be forfeited to the Crown, and shall be disposed of as the Director-General or the Director, as the case may be, directs. Where proceedings are taken against any person in respect of the offence, the property seized or taken into possession shall, when the proceedings are completed, be returned to the person last in possession of the property, unless the court, where it enters a conviction, directs that the property or any part of it be forfeited to the Crown, in which case the property or part thereof, as the case may be, shall be deemed to be forfeited to the Crown accordingly, and shall be disposed of as the Director-General or the Director, as the case may be, directs.
 
-(4) Notwithstanding anything in the Public Finance Act 1977, the power conferred on the Director-General or the Director by subsection (3) to direct the disposal of any property forfeited to the Crown under that subsection shall, in any case where the prosecution was commenced on the information of an officer of a Fish and Game Council, include power to dispose of the property to that Council, without consideration, for the purposes of sale; and the property shall be sold by the Council and the proceeds of sale shall be paid into its funds and applied for the purposes of the Council.
+(4) Notwithstanding anything in the Public Finance Act 1977, the power conferred on the Director-General or the Director by subsection (3) to direct the disposal of any property forfeited to the Crown under that subsection shall, in any case where the prosecution was commenced by an officer of a Fish and Game Council, include power to dispose of the property to that Council, without consideration, for the purposes of sale; and the property shall be sold by the Council and the proceeds of sale shall be paid into its funds and applied for the purposes of the Council.
 
 1921–22 No 57 s 43(1)(z)
 
@@ -2832,6 +2835,7 @@ Notwithstanding anything to the contrary in [section 14](../1957/87-summary-proc
 - Section 70(3): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 70(3): amended, on 21 October 1959, by section 12 of the Wildlife Amendment Act 1959 (1959 No 49).
 - Section 70(4): inserted, on 8 December 1971, by section 3 of the Wildlife Amendment Act 1971 (1971 No 140).
+- Section 70(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 70(4): amended, on 25 November 1994, by section 8(c) of the Wildlife Amendment Act 1994 (1994 No 109).
 - Section 70(4): amended, on 10 April 1990, by [section 85(a)](../1990/31-conservation-law-reform-act-1990.md#DLM209134) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 70(4): amended, on 10 April 1990, by [section 85(b)](../1990/31-conservation-law-reform-act-1990.md#DLM209134) of the Conservation Law Reform Act 1990 (1990 No 31).
@@ -3713,7 +3717,7 @@ This Act is the [Biosecurity Law Reform Act 2012](../2012/73-biosecurity-law-ref
 
 ### 1 General
 
-This is a reprint of the Wildlife Act 1953. The reprint incorporates all the amendments to the Act as at 24 May 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Wildlife Act 1953. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3761,6 +3765,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 Biosecurity Law Reform Act 2012 (2012 No 73): [section 91](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388549)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 309](../2012/24-search-and-surveillance-act-2012.md#DLM2137090)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Wildlife (Canada Goose) Order 2011](../../../secondary-legislation/pco-drafted/2011/128-wildlife-canada-goose-order-2011.md#DLM3697500) (SR 2011/128)
 
@@ -3827,8 +3833,6 @@ Public Works Act 1981 (1981 No 35): [section 248(1)](../1981/35-public-works-act
 National Parks Act 1980 (1980 No 66): [section 80(2)](../1980/66-national-parks-act-1980.md#DLM38526)
 
 Wildlife Amendment Act 1980 (1980 No 17)
-
-District Courts Amendment Act 1979 (1979 No 125): [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md)
 
 Coal Mines Act 1979 (1979 No 21): section 268(2)
 
