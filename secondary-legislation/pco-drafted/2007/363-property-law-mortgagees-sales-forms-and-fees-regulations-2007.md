@@ -1,5 +1,5 @@
 ---
-title: "Property Law (Mortgagees' Sales Forms and Fees) Regulations 2007"
+title: "Property Law (Mortgagees' Sales Forms) Regulations 2007"
 work: "secondary-legislation/pco-drafted/2007/363"
 number: "SR 2007/363"
 made: "2007-12-03"
@@ -8,11 +8,13 @@ gazetted: "2007-12-06"
 
 <a id="DLM1061028"></a>
 
-# Property Law (Mortgagees' Sales Forms and Fees) Regulations 2007
+# Property Law (Mortgagees' Sales Forms) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/363-property-law-mortgagees-sales-forms-and-fees-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/363-property-law-mortgagees-sales-forms-and-fees-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/363-property-law-mortgagees-sales-forms-and-fees-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/363/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/363-property-law-mortgagees-sales-forms-and-fees-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/363-property-law-mortgagees-sales-forms-and-fees-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/363-property-law-mortgagees-sales-forms-and-fees-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/363/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 1 July 2013
+
+**Former title:** Property Law (Mortgagees' Sales Forms and Fees) Regulations 2007
 
 Anand Satyanand, Governor-General
 
@@ -28,6 +30,12 @@ A general outline of these changes is set out in the notes at the end of this re
 
 These regulations are administered by the Ministry of Justice.
 
+<details><summary>Amendment history</summary>
+
+- Regulations name: amended, on 1 July 2013, by [regulation 26(2)](../2013/226-high-court-fees-regulations-2013.md#DLM5196176) of the High Court Fees Regulations 2013 (SR 2013/226).
+
+</details>
+
 Pursuant to [section 363](../../../act/public/2007/91-property-law-act-2007.md#DLM969643) of the Property Law Act 2007, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
@@ -36,7 +44,13 @@ Pursuant to [section 363](../../../act/public/2007/91-property-law-act-2007.md#D
 
 #### 1 Title
 
-These regulations are the Property Law (Mortgagees' Sales Forms and Fees) Regulations 2007.
+These regulations are the Property Law (Mortgagees' Sales Forms) Regulations 2007.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 1: amended, on 1 July 2013, by [regulation 26(3)](../2013/226-high-court-fees-regulations-2013.md#DLM5196176) of the High Court Fees Regulations 2013 (SR 2013/226).
+
+</details>
 
 <a id="DLM1061035"></a>
 
@@ -79,36 +93,47 @@ Every notice required by [section 128(2)](../../../act/public/2007/91-property-l
 
 ### Fees for sale by vendor mortgagee through Registrar
 
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 1 July 2013, by [regulation 26(4)](../2013/226-high-court-fees-regulations-2013.md#DLM5196176) of the High Court Fees Regulations 2013 (SR 2013/226).
+
+</details>
+
 <a id="DLM1061044"></a>
 
 #### 7 Application fee
 
-The fee payable by the vendor mortgagee to the Registrar under [section 194(1)(a)](../../../act/public/2007/91-property-law-act-2007.md#DLM969379) of the Act is $1,306.90.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 7: amended, on 1 July 2011, by [regulation 4](../2011/166-property-law-mortgagees-sales-forms-and-fees-amendment-regulations-2011.md#DLM3744107) of the Property Law (Mortgagees' Sales Forms and Fees) Amendment Regulations 2011 (SR 2011/166).
+- Regulation 7: revoked, on 1 July 2013, by [regulation 26(4)](../2013/226-high-court-fees-regulations-2013.md#DLM5196176) of the High Court Fees Regulations 2013 (SR 2013/226).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM1061045"></a>
 
 #### 8 Commission fees
 
-The minimum fee payable by the vendor mortgagee to the Registrar under [section 194(1)(c)](../../../act/public/2007/91-property-law-act-2007.md#DLM969379) of the Act is $326.70, and the maximum fee so payable is $15,247.10.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 8: amended, on 1 July 2011, by [regulation 5(a)](../2011/166-property-law-mortgagees-sales-forms-and-fees-amendment-regulations-2011.md#DLM3744108) of the Property Law (Mortgagees' Sales Forms and Fees) Amendment Regulations 2011 (SR 2011/166).
-- Regulation 8: amended, on 1 July 2011, by [regulation 5(b)](../2011/166-property-law-mortgagees-sales-forms-and-fees-amendment-regulations-2011.md#DLM3744108) of the Property Law (Mortgagees' Sales Forms and Fees) Amendment Regulations 2011 (SR 2011/166).
+- Regulation 8: revoked, on 1 July 2013, by [regulation 26(4)](../2013/226-high-court-fees-regulations-2013.md#DLM5196176) of the High Court Fees Regulations 2013 (SR 2013/226).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM1061046"></a>
 
 #### 9 GST included
 
-The fees prescribed by [regulations 7](#DLM1061044) and [8](#DLM1061045) are inclusive of goods and services tax.
+<details><summary>Amendment history</summary>
+
+- Regulation 9: revoked, on 1 July 2013, by [regulation 26(4)](../2013/226-high-court-fees-regulations-2013.md#DLM5196176) of the High Court Fees Regulations 2013 (SR 2013/226).
+
+</details>
+
+*\[Revoked\]*
 
 ### Revocation
 
@@ -387,11 +412,69 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in *Gazette*: 6 December 2007.
 
+**High Court Fees Regulations 2013**
+
+Jerry Mateparae, Governor-General
+
+**Order in Council**
+
+At Wellington this 20th day of May 2013
+
+Present:<br>His Excellency the Governor-General in Council
+
+Pursuant to section 18(4) of the Administration Act 1969, section 11(4) of the Admiralty Act 1973, section 100A of the Judicature Act 1908, sections 57 and 339(g) of the Lawyers and Conveyancers Act 2006, sections 67(2)(b) and 70(2) of the Local Government (Rating) Act 2002, section 52 of the Māori Trustee Act 1953, section 363(d) of the Property Law Act 2007, section 147 of the Public Trust Act 2001, and section 41 of the Trustee Companies Act 1967, His Excellency the Governor-General, acting—
+
+- (a) on the advice and with the consent of the Executive Council; and
+- (b) to the extent that these regulations prescribe the fees referred to in section 12BA of the Māori Trustee Act 1953, on the recommendation of the Minister of Māori Affairs,—
+
+makes the following regulations.
+
+**Regulations**
+
+<a id="DLM5462600"></a>
+
+#### 1 Title
+
+These regulations are the [High Court Fees Regulations 2013](../2013/226-high-court-fees-regulations-2013.md#DLM5196100).
+
+<a id="DLM5462601"></a>
+
+#### 2 Commencement
+
+(1) Except as provided in subclause (2), these regulations come into force on 1 July 2013.
+
+(2) Item 29 in the fees table, which relates to filing an application for an order protecting a secured party's interests, comes into force on the later of—
+
+- (a) 1 July 2013; and
+- (b) the date appointed under section 2(2) of the District Courts Amendment Act 2011 for the coming into force of section 33 of that Act.
+
+### Consequential and transitional matters
+
+<a id="DLM5462603"></a>
+
+#### 29 Transitional provision
+
+(1) In respect of a proceeding commenced before 1 July 2013,—
+
+- (a) an enactment revoked by regulations 25 to 28 continues to apply in respect of any step taken before 1 July 2013; and
+- (b) these regulations apply in respect of any step taken on or after that date.
+
+(2) However, in respect of a hearing described in subclause (3),—
+
+- (a) regulations 9 to 14 of these regulations and items 17 to 20 of the fees table do not apply; and
+- (b) regulations 11, 11A, and 12 and items 6 to 9 of the Schedule of the High Court Fees Regulations 2001 continue to apply.
+
+(3) Subclause (2) applies to a hearing if the Registrar notifies the parties of the scheduled hearing date before 1 July 2013.
+
+Rebecca Kitteridge,<br>Clerk of the Executive Council.
+
+Date of notification in *Gazette*: 23 May 2013.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Property Law (Mortgagees' Sales Forms and Fees) Regulations 2007. The reprint incorporates all the amendments to the regulations as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Property Law (Mortgagees' Sales Forms) Regulations 2007. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -432,4 +515,4 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-[Property Law (Mortgagees' Sales Forms and Fees) Amendment Regulations 2011](../2011/166-property-law-mortgagees-sales-forms-and-fees-amendment-regulations-2011.md#DLM3744100) (SR 2011/166)
+High Court Fees Regulations 2013 (SR 2013/226): [regulation 26](../2013/226-high-court-fees-regulations-2013.md#DLM5196176)
