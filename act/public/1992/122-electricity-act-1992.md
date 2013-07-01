@@ -9,9 +9,9 @@ assent: "1992-12-17"
 
 # Electricity Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/122-electricity-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/122-electricity-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/122-electricity-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/122/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/122-electricity-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/122-electricity-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/122-electricity-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/122/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 17 December 1992
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Business, Innovation and Employment.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 Title
 
@@ -582,13 +582,21 @@ Subject to [section 13](#DLM282431), where a notice of objection is lodged under
 
 #### 12 Appeal on question of law
 
-(1) Where any party to an objection under [section 9](#DLM282427) is dissatisfied with the decision of a District Court on that objection as being erroneous in point of law, that party may appeal to the High Court by way of case stated for the opinion of that court on the question of law only.
+(1) Where any party to an objection under [section 9](#DLM282427) is dissatisfied with the decision of a District Court on that objection as being erroneous in point of law, that party may appeal to the High Court on the question of law only.
 
 (2) Subject to subsection (3), every appeal under this section shall be heard and determined in accordance with rules of court.
 
-(3) The provisions of [Part 4](../1957/87-summary-proceedings-act-1957.md#DLM312656) of the Summary Proceedings Act 1957 (including the other provisions of that Act that are applied in that Part), so far as they relate to appeals by way of case stated on questions of law only, shall apply, so far as they are applicable and with all necessary modifications, to every appeal under this section.
+(3) [Subpart 8](../2011/81-criminal-procedure-act-2011.md#DLM3360482) of Part 6 of the Criminal Procedure Act 2011 applies as far as applicable with the necessary modifications to every appeal under this section.
 
-(4) Subject to [section 13](#DLM282431), where a notice of appeal is filed pursuant to this section, the notice or requirement to which the notice of appeal relates shall be suspended until the appeal has been determined, or until a District Court Judge certifies that the appeal has not been prosecuted, or the Registrar of the High Court has certified that the appeal has been dismissed for non-prosecution, whichever occurs first.
+(4) Subject to [section 13](#DLM282431), where a notice of appeal is filed pursuant to this section, the notice or requirement to which the notice of appeal relates shall be suspended until the appeal has been determined or abandoned.
+
+<details><summary>Amendment history</summary>
+
+- Section 12(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 12(3): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 12(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM282431"></a>
 
@@ -596,13 +604,19 @@ Subject to [section 13](#DLM282431), where a notice of objection is lodged under
 
 (1) Notwithstanding [sections 10](#DLM282428) and [12(4)](#DLM282430), where a notice of objection is lodged under [section 9](#DLM282427) by any person in respect of any notice or requirement, the Secretary may advise the objector that the Secretary considers the situation to be one involving immediate danger to life or property, and on being so advised the objector shall immediately take active steps to comply with that notice or requirement.
 
-(2) Every person commits an offence who fails to comply immediately with any notice or requirement to which subsection (1) applies, and every such person shall be liable on summary conviction to a fine not exceeding $1,000 for every day or part of a day that such failure continues.
+(2) Every person commits an offence who fails to comply immediately with any notice or requirement to which subsection (1) applies, and every such person shall be liable on conviction to a fine not exceeding $1,000 for every day or part of a day that such failure continues.
 
 (3) Without limiting the liability of any person to be convicted of an offence against subsection (2), both the High Court and any District Court shall each have jurisdiction to restrain any contravention or threatened contravention of subsection (1) by injunction on the application of the Secretary, and to make such order in the matter as to costs and otherwise as it thinks fit.
 
 (4) No person shall be precluded by any contract or agreement from doing or refraining from doing any such acts as may be necessary to comply with the provisions of this section, or be liable under any contract or agreement to any penalty or forfeiture for doing or refraining from doing any such act.
 
 1982 No 27 s 11(8)–(11)
+
+<details><summary>Amendment history</summary>
+
+- Section 13(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM282432"></a>
 
@@ -746,7 +760,7 @@ Where the Secretary is performing any duty or exercising any power in respect of
 
 #### 20 Obstructing Secretary
 
-Every person commits an offence and is liable on summary conviction to a fine not exceeding $50,000 in the case of an individual, or $250,000 in the case of a body corporate, who—
+Every person commits an offence and is liable on conviction to a fine not exceeding $50,000 in the case of an individual, or $250,000 in the case of a body corporate, who—
 
 - (a) intentionally obstructs the Secretary when the Secretary is lawfully carrying out duties under this Act:
 - (b) refuses or fails without reasonable excuse—
@@ -761,6 +775,7 @@ Every person commits an offence and is liable on summary conviction to a fine no
 
 <details><summary>Amendment history</summary>
 
+- Section 20: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 20: amended, on 1 April 2010, by [section 11(1)](../2006/70-electricity-amendment-act-2006.md#DLM394693) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 20(d): amended, on 1 April 2010, by [section 11(2)](../2006/70-electricity-amendment-act-2006.md#DLM394693) of the Electricity Amendment Act 2006 (2006 No 70).
 
@@ -1027,11 +1042,17 @@ The owner or occupier of the land may set reasonable conditions relating to the 
 
 #### 26 Offence
 
-(1) Every electricity operator commits an offence and is liable on summary conviction to a fine not exceeding $10,000 who fails to comply with [section 24](#DLM282470) or [section 25](#DLM282475).
+(1) Every electricity operator commits an offence and is liable on conviction to a fine not exceeding $10,000 who fails to comply with [section 24](#DLM282470) or [section 25](#DLM282475).
 
 (2) In addition to any fine imposed pursuant to subsection (1), the court may make such order relating to compensation as it thinks fit.
 
 [1987 No 116](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md) [s 15B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md); 1988 No 164 s 16
+
+<details><summary>Amendment history</summary>
+
+- Section 26(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM282477"></a>
 
@@ -1060,11 +1081,18 @@ The owner or occupier of the land may set reasonable conditions relating to the 
 
 #### 29 Appeal on question of law
 
-(1) Where any party to any appeal under [section 27](#DLM282477) is dissatisfied with the decision of the District Court as being erroneous in point of law, that party may appeal to the High Court by way of case stated for the opinion of that court on the question of law only.
+(1) Where any party to any appeal under [section 27](#DLM282477) is dissatisfied with the decision of the District Court as being erroneous in point of law, that party may appeal to the High Court on the question of law only.
 
 (2) Subject to subsection (3), every appeal under this section shall be heard and determined in accordance with rules of court.
 
-(3) The provisions of [Part 4](../1957/87-summary-proceedings-act-1957.md#DLM312656) of the Summary Proceedings Act 1957 (including the other provisions of that Act that are applied in that Part), so far as they relate to appeals by way of case stated on questions of law only, shall apply, so far as they are applicable and with all necessary modifications, to every appeal under this section.
+(3) [Subpart 8](../2011/81-criminal-procedure-act-2011.md#DLM3360482) of Part 6 of the Criminal Procedure Act 2011 applies as far as applicable with the necessary modifications to every appeal under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 29(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 29(3): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM282480"></a>
 
@@ -3474,11 +3502,12 @@ The Registrar must—
 
 (2) The Registrar must enter the new address in the register.
 
-(3) Every person who breaches subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $500.
+(3) Every person who breaches subsection (1) commits an offence and is liable on conviction to a fine not exceeding $500.
 
 <details><summary>Amendment history</summary>
 
 - Section 130: substituted, on 1 April 2010, by [section 13](../2006/70-electricity-amendment-act-2006.md#DLM394697) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 130(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3490,11 +3519,12 @@ The Registrar must—
 
 (2) If the Registrar is satisfied that a registered person, a provisional licence holder, or an employer licence holder has changed that person's name, or that it is wrongly entered in the register, the Registrar must correct the entry in the register relating to that person.
 
-(3) Every person who breaches subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $500.
+(3) Every person who breaches subsection (1) commits an offence and is liable on conviction to a fine not exceeding $500.
 
 <details><summary>Amendment history</summary>
 
 - Section 131: substituted, on 1 April 2010, by [section 13](../2006/70-electricity-amendment-act-2006.md#DLM394697) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 131(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3851,7 +3881,7 @@ For the purposes of this Part, a person to whom this Part applies is guilty of a
 
 (2) A person who does not have a warrant supplied under this section must not represent himself or herself to be the holder of a warrant supplied under this section.
 
-(3) Every person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 who—
+(3) Every person commits an offence and is liable on conviction to a fine not exceeding $10,000 who—
 
 - (a) fails to comply with subsection (2); or
 - (b) impersonates or falsely pretends to be a person named in a warrant supplied under this section.
@@ -3859,6 +3889,7 @@ For the purposes of this Part, a person to whom this Part applies is guilty of a
 <details><summary>Amendment history</summary>
 
 - Section 147A: inserted, on 1 April 2010, by [section 13](../2006/70-electricity-amendment-act-2006.md#DLM394697) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 147A(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3872,11 +3903,12 @@ For the purposes of this Part, a person to whom this Part applies is guilty of a
 - (b) must, on the termination of his or her authority to act under [section 147](#DLM283161), surrender the warrant to the Secretary; and
 - (c) must not purport to act under a warrant after the termination of his or her authority to act under [section 147](#DLM283161).
 
-(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 who fails to comply with subsection (1).
+(2) Every person commits an offence and is liable on conviction to a fine not exceeding $10,000 who fails to comply with subsection (1).
 
 <details><summary>Amendment history</summary>
 
 - Section 147B: inserted, on 1 April 2010, by [section 13](../2006/70-electricity-amendment-act-2006.md#DLM394697) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 147B(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3946,11 +3978,12 @@ Any notice given by an investigator under [section 147(1)(b)](#DLM283161) is suf
 - (a) without reasonable excuse, refuse or fail to comply with a notice under [section 147(1)(b)](#DLM283161); or
 - (b) in purported compliance with the notice, supply information, or supply a document, knowing it to be false or misleading.
 
-(2) Every person who breaches subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $10,000 in the case of an individual, or $50,000 in the case of a body corporate.
+(2) Every person who breaches subsection (1) commits an offence and is liable on conviction to a fine not exceeding $10,000 in the case of an individual, or $50,000 in the case of a body corporate.
 
 <details><summary>Amendment history</summary>
 
 - Section 147F: inserted, on 1 April 2010, by [section 13](../2006/70-electricity-amendment-act-2006.md#DLM394697) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 147F(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -4485,11 +4518,12 @@ On any appeal under [section 147ZA](#DLM2860195), a District Court may make an o
 
 (1) On any appeal under [section 147ZA](#DLM2860195), a District Court may, if in the court's opinion it is proper to do so having regard to the interests of any person and to the public interest, make an order prohibiting the publication of the name or particulars of the affairs of any person.
 
-(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $5,000 who commits a breach of any order made under subsection (1) or evades or attempts to evade the order.
+(2) Every person commits an offence and is liable on conviction to a fine not exceeding $5,000 who commits a breach of any order made under subsection (1) or evades or attempts to evade the order.
 
 <details><summary>Amendment history</summary>
 
 - Section 147ZF: inserted, on 1 April 2010, by [section 13](../2006/70-electricity-amendment-act-2006.md#DLM394697) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 147ZF(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -4509,15 +4543,17 @@ Subject to any order of the court, every decision, direction, or order of the Bo
 
 #### 147ZH Appeal on question of law
 
-(1) If, in respect of any appeal under [section 147ZA](#DLM2860195), the Board or the appellant is dissatisfied with any decision of the District Court as being erroneous in point of law, the Board or the appellant may appeal to the High Court by way of case stated for the opinion of that court on the question of law only.
+(1) If, in respect of any appeal under [section 147ZA](#DLM2860195), the Board or the appellant is dissatisfied with any decision of the District Court as being erroneous in point of law, the Board or the appellant may appeal to the High Court on the question of law only.
 
 (2) Every appeal under this section must be heard and determined in accordance with rules of court.
 
-(3) However, [Part 4](../1957/87-summary-proceedings-act-1957.md#DLM312656) of the Summary Proceedings Act 1957 (including the other provisions of that Act which are applied in that Part), so far as it relates to appeals by way of case stated on questions of law only, applies, so far as it is applicable and with all necessary modifications, to every appeal under this section.
+(3) [Subpart 8](../2011/81-criminal-procedure-act-2011.md#DLM3360482) of Part 6 of the Criminal Procedure Act 2011 applies as far as applicable with the necessary modifications to every appeal under this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 147ZH: inserted, on 1 April 2010, by [section 13](../2006/70-electricity-amendment-act-2006.md#DLM394697) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 147ZH(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 147ZH(3): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -4644,11 +4680,12 @@ The functions of the Board are—
 
 (6) Unless reversed or modified in respect of its currency by the court on an appeal under [Part 12](#DLM283152), an order made under any of paragraphs (b) to (d) of subsection (3) shall continue in force until such time as may be specified in the order, or, if no time is specified, until the Board, in its discretion, revokes it on the application of any party to the proceedings in which the order was made.
 
-(7) Every person commits an offence and is liable on summary conviction to a fine not exceeding $5,000 who, without lawful excuse, acts in contravention of any order made by the Board under any of paragraphs (b) to (d) of subsection (3).
+(7) Every person commits an offence and is liable on conviction to a fine not exceeding $5,000 who, without lawful excuse, acts in contravention of any order made by the Board under any of paragraphs (b) to (d) of subsection (3).
 
 <details><summary>Amendment history</summary>
 
 - Section 153(6): amended, on 1 April 2010, by [section 16(1)](../2006/70-electricity-amendment-act-2006.md#DLM396242) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 153(7): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 153(7): amended, on 1 April 2010, by [section 16(2)](../2006/70-electricity-amendment-act-2006.md#DLM396242) of the Electricity Amendment Act 2006 (2006 No 70).
 
 </details>
@@ -4925,7 +4962,7 @@ The provisions set out in [Schedule 2](#DLM284158) apply to the Board.
 
 #### 160 False declarations and representations
 
-Every person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 who, for the purpose of obtaining any registration, licence, renewal of a licence, or certificate under this Act, either on the person's own behalf or on behalf of any other person,—
+Every person commits an offence and is liable on conviction to a fine not exceeding $10,000 who, for the purpose of obtaining any registration, licence, renewal of a licence, or certificate under this Act, either on the person's own behalf or on behalf of any other person,—
 
 - (a) either orally or in writing, makes any declaration or representation that, to the person's knowledge, is false or misleading in any material particular; or
 - (b) provides to the Registrar, the Board, or the Plumbers, Gasfitters, and Drainlayers Board, any document knowing that the document—
@@ -4938,6 +4975,7 @@ Every person commits an offence and is liable on summary conviction to a fine no
 <details><summary>Amendment history</summary>
 
 - Section 160: substituted, on 1 April 2010, by [section 22](../2006/70-electricity-amendment-act-2006.md#DLM396251) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 160: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -4945,7 +4983,7 @@ Every person commits an offence and is liable on summary conviction to a fine no
 
 #### 161 Unlicensed or unregistered person must not claim to be licensed or registered
 
-Every person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 who,—
+Every person commits an offence and is liable on conviction to a fine not exceeding $10,000 who,—
 
 - (a) not being registered or licensed under [Part 10](#DLM283106) in respect of a particular class of prescribed electrical work,—
   - (i) does any act that is intended to cause or may reasonably cause any other person to believe that the person is so registered or licensed; or
@@ -4958,6 +4996,7 @@ Every person commits an offence and is liable on summary conviction to a fine no
 <details><summary>Amendment history</summary>
 
 - Section 161: substituted, on 1 April 2010, by [section 22](../2006/70-electricity-amendment-act-2006.md#DLM396251) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 161: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -4965,11 +5004,12 @@ Every person commits an offence and is liable on summary conviction to a fine no
 
 #### 162 Offence to engage in prescribed electrical work in breach of section 74
 
-Every person who does, or assists in doing, any prescribed electrical work in breach of [section 74](#DLM282867) commits an offence and is liable on summary conviction to a fine not exceeding $50,000 in the case of an individual, or $250,000 in the case of a body corporate.
+Every person who does, or assists in doing, any prescribed electrical work in breach of [section 74](#DLM282867) commits an offence and is liable on conviction to a fine not exceeding $50,000 in the case of an individual, or $250,000 in the case of a body corporate.
 
 <details><summary>Amendment history</summary>
 
 - Section 162: substituted, on 1 April 2010, by [section 22](../2006/70-electricity-amendment-act-2006.md#DLM396251) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 162: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -4977,11 +5017,12 @@ Every person who does, or assists in doing, any prescribed electrical work in br
 
 #### 163 Offence to employ person to engage in prescribed electrical work in breach of section 74
 
-Every person who employs any person under a contract of service to do, or assist in doing, any prescribed electrical work in breach of [section 74](#DLM282867) commits an offence and is liable on summary conviction to a fine not exceeding $10,000 in the case of an individual, or $25,000 in the case of a body corporate.
+Every person who employs any person under a contract of service to do, or assist in doing, any prescribed electrical work in breach of [section 74](#DLM282867) commits an offence and is liable on conviction to a fine not exceeding $10,000 in the case of an individual, or $25,000 in the case of a body corporate.
 
 <details><summary>Amendment history</summary>
 
 - Section 163: substituted, on 1 April 2010, by [section 22](../2006/70-electricity-amendment-act-2006.md#DLM396251) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 163: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -4989,11 +5030,12 @@ Every person who employs any person under a contract of service to do, or assist
 
 #### 163A Offence to fail to comply with condition of employer licence
 
-Every person who, being the holder of an employer licence, fails to comply with any condition of that licence commits an offence and is liable on summary conviction to a fine not exceeding $50,000 in the case of an individual, or $250,000 in the case of a body corporate.
+Every person who, being the holder of an employer licence, fails to comply with any condition of that licence commits an offence and is liable on conviction to a fine not exceeding $50,000 in the case of an individual, or $250,000 in the case of a body corporate.
 
 <details><summary>Amendment history</summary>
 
 - Section 163A: inserted, on 1 April 2010, by [section 22](../2006/70-electricity-amendment-act-2006.md#DLM396251) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 163A: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -5001,11 +5043,12 @@ Every person who, being the holder of an employer licence, fails to comply with 
 
 #### 163B Offence to breach requirement to have safety management system
 
-Every person who, being an electricity generator or an electricity distributor, breaches [section 61A](#DLM2858170) commits an offence and is liable on summary conviction to a fine not exceeding $250,000.
+Every person who, being an electricity generator or an electricity distributor, breaches [section 61A](#DLM2858170) commits an offence and is liable on conviction to a fine not exceeding $250,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 163B: inserted, on 1 April 2010, by [section 22](../2006/70-electricity-amendment-act-2006.md#DLM396251) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 163B: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -5025,7 +5068,7 @@ Every person who, being an electricity generator or an electricity distributor, 
 - (b) the person is required by this Act to take the action; and
 - (c) the person fails to take all practicable steps to prevent the serious harm or significant property damage.
 
-(3) Every person who commits an offence under this section is liable on conviction on indictment to—
+(3) Every person who commits an offence under this section is liable on conviction to—
 
 - (a) imprisonment for a term of not more than 2 years; or
 - (b) a fine of not more than $100,000 in the case of an individual, or $500,000 in the case of a body corporate; or
@@ -5035,11 +5078,15 @@ Every person who, being an electricity generator or an electricity distributor, 
 
 (5) To avoid doubt, a person required by this section to take all practicable steps is required to take those steps only in respect of circumstances that the person knows, or ought reasonably to know, about.
 
+(6) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011 a charging document may be filed at any time in respect of an offence under this section.
+
 1992 No 96 [s 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 163C: inserted, on 1 April 2010, by [section 22](../2006/70-electricity-amendment-act-2006.md#DLM396251) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 163C(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 163C(6): inserted, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -5047,7 +5094,7 @@ Every person who, being an electricity generator or an electricity distributor, 
 
 #### 163D Other offences
 
-(1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $50,000 in the case of an individual, or $250,000 in the case of a body corporate, who—
+(1) Every person commits an offence and is liable on conviction to a fine not exceeding $50,000 in the case of an individual, or $250,000 in the case of a body corporate, who—
 
 - (a) intentionally or negligently does or causes or permits to be done any work on any works or electrical installation or electrical appliance in a manner that is dangerous to life; or
 - (b) knowingly employs, permits, or pays any person to do any prescribed electrical work in breach of [section 74](#DLM282867); or
@@ -5055,13 +5102,16 @@ Every person who, being an electricity generator or an electricity distributor, 
 - (d) intentionally obstructs any person in the performance of any duty or in doing any work that the person has lawful authority to do under [Part 3](#DLM282451); or
 - (e) intentionally hinders or obstructs any authorised person in the exercise of any powers conferred by or under [section 83](#DLM282876) or [123](#DLM283130) or [147](#DLM283161) or any regulations made under [section 169](#DLM283361).
 
-(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 who, being in possession of any limited certificate issued under [Part 9](#DLM282865) or certificate of registration or licence issued under [Part 10](#DLM283106), fails or refuses to surrender it to the Board or the Secretary within 10 working days of a written demand to do so by the Registrar or the Secretary.
+(2) Every person commits an offence and is liable on conviction to a fine not exceeding $10,000 who, being in possession of any limited certificate issued under [Part 9](#DLM282865) or certificate of registration or licence issued under [Part 10](#DLM283106), fails or refuses to surrender it to the Board or the Secretary within 10 working days of a written demand to do so by the Registrar or the Secretary.
 
-(3) An information must not be laid under subsection (1)(b) by any person other than the Registrar or a person authorised in writing in that behalf by the Board.
+(3) A charging document must not be filed under subsection (1)(b) by any person other than the Registrar or a person authorised in writing in that behalf by the Board.
 
 <details><summary>Amendment history</summary>
 
 - Section 163D: inserted, on 1 April 2010, by [section 22](../2006/70-electricity-amendment-act-2006.md#DLM396251) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 163D(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 163D(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 163D(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -5071,21 +5121,25 @@ Every person who, being an electricity generator or an electricity distributor, 
 
 (1) If a body corporate is convicted of an offence against any provision of this Act or against any regulations made under [section 169](#DLM283361), every director and every person concerned in the management of the body corporate is himself or herself guilty of the offence if it is proved that the act constituting the offence took place with that person's knowledge, authority, permission, or consent.
 
-(2) Every person who is guilty of an offence pursuant to subsection (1) shall be liable on summary conviction to a fine not exceeding that imposed on the body corporate.
+(2) Every person who is guilty of an offence pursuant to subsection (1) shall be liable on conviction to a fine not exceeding that imposed on the body corporate.
 
 1970 No 143 s 53(3)
 
+<details><summary>Amendment history</summary>
+
+- Section 164(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM283348"></a>
 
-#### 165 Time for laying information
+#### 165 Time for filing charging document
 
-Notwithstanding [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, an information for an offence against any provision of this Act or against any regulations made under [section 169](#DLM283361) may be laid at any time within 5 years after the time when the matter of the information arose.
-
-1979 No 139 s 49
+Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this Act (other than an offence under [section 163C](#DLM2863981)) or against any regulations made under [section 169](#DLM283361) ends on the date that is 5 years after the date on which the offence was committed.
 
 <details><summary>Amendment history</summary>
 
-- Section 165: amended, on 1 April 2010, by [section 23(1)](../2006/70-electricity-amendment-act-2006.md#DLM396260) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 165: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -5101,16 +5155,16 @@ Notwithstanding [section 14](../1957/87-summary-proceedings-act-1957.md#DLM31119
 
 #### 165A Infringement offences
 
-(1) If a person is alleged to have committed an infringement offence, that person may either—
+(1) If a person is alleged to have committed an infringement offence, the person may either—
 
-- (a) be proceeded against summarily for the alleged offence under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742); or
+- (a) be proceeded against by filing a charging document under [section 14](../2011/81-criminal-procedure-act-2011.md#DLM3360057) of the Criminal Procedure Act 2011; or
 - (b) be served with an infringement notice as provided in [section 165B](#DLM2864910).
 
-(2) Despite [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, leave of a District Court Judge or Registrar to lay an information is not necessary where the Secretary, the Registrar, or the Board proceeds with an infringement offence summarily.
+(2) Despite [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, leave of a District Court Judge or Registrar to file a charging document is not necessary if the Secretary, the Registrar, or the Board commences proceedings for an infringement offence by filing a charging document under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902).
 
 <details><summary>Amendment history</summary>
 
-- Section 165A: inserted, on 1 April 2010, by [section 24](../2006/70-electricity-amendment-act-2006.md#DLM396261) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 165A: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -5130,13 +5184,15 @@ Notwithstanding [section 14](../1957/87-summary-proceedings-act-1957.md#DLM31119
 (4) For the purposes of this section, **enforcement action** means,—
 
 - (a) in relation to the Secretary or the Registrar,—
-  - (i) the laying of an information under this Act; or
+  - (i) the filing of a charging document under this Act; or
   - (ii) the issuing of an infringement notice under this Act; and
-- (b) in relation to a person other than the Secretary or the Registrar, the laying of an information under this Act.
+- (b) in relation to a person other than the Secretary or the Registrar, the filing of a charging document under this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 165B: inserted, on 1 April 2010, by [section 24](../2006/70-electricity-amendment-act-2006.md#DLM396261) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 165B(4)(a)(i): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 165B(4)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -5151,7 +5207,7 @@ Notwithstanding [section 14](../1957/87-summary-proceedings-act-1957.md#DLM31119
 - (a) by delivering it, or a copy of it, personally to the person who appears to have committed the infringement offence; or
 - (b) by sending it, or a copy of it, by post, addressed to the person at the person's last known place of residence or business.
 
-(3) For the purposes of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), an infringement notice sent under subsection (2)(b) must be treated as having been served on the person on the date it was posted.
+(3) An infringement notice sent under subsection (2)(b) must be treated as having been served on the person on the date it was posted.
 
 (4) An infringement notice must be in the prescribed form and must contain—
 
@@ -5174,6 +5230,7 @@ Notwithstanding [section 14](../1957/87-summary-proceedings-act-1957.md#DLM31119
 <details><summary>Amendment history</summary>
 
 - Section 165C: inserted, on 1 April 2010, by [section 24](../2006/70-electricity-amendment-act-2006.md#DLM396261) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 165C(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -7813,88 +7870,11 @@ Sections 14 to 16 amend the Electricity Act 1992.
 
 To avoid doubt, the amendments made by this Act are intended to apply prospectively only and do not apply to or affect any notice given, request made, condition proposed or agreed to, or any other thing done before this Act comes into force.
 
-**Search and Surveillance Act 2012**
-
-2012-04-05
-
-see section 2
-
-<a id="DLM4850520"></a>
-
-#### 1 Title
-
-This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
-
-<a id="DLM4850521"></a>
-
-#### 2 Commencement
-
-(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
-
-(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
-
-(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
-
-(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
-
-<details><summary>Amendment history</summary>
-
-- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
-
-</details>
-
-<a id="DLM4850524"></a>
-
-## Part 1 General provisions
-
-<a id="DLM4850525"></a>
-
-#### 5 Purpose
-
-The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
-
-- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
-- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
-- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
-
-<a id="DLM4850526"></a>
-
-## Part 5 Amendments, repeals, and miscellaneous provisions
-
-<a id="DLM4850527"></a>
-
-### Subpart 4 Regulation-making powers, transitional provisions, and review provision
-
-### Transitional provisions
-
-<a id="DLM4850529"></a>
-
-#### 351 Transitional provision relating to provisions brought into force under section 2
-
-(1) Despite any amendment in Part 5 of this Act,—
-
-- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
-
-(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
-
-(3) In this section,—
-
-**authorising Act** means an Act amended by Part 5
-
-**continuing warrant** means a warrant or other authority issued under an authorising Act—
-
-- (a) before the relevant commencement; or
-- (b) on or after that date on an application made before that date
-
-**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
-
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Electricity Act 1992. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Electricity Act 1992. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -7938,6 +7918,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45): [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 315](../2012/24-search-and-surveillance-act-2012.md#DLM2137103)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Electricity Industry Act 2010 (2010 No 116): [sections 161–164](../2010/116-electricity-industry-act-2010.md#DLM3019759)
 
