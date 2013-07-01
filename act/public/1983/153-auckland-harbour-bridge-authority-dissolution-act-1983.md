@@ -9,9 +9,9 @@ assent: "1983-12-16"
 
 # Auckland Harbour Bridge Authority Dissolution Act 1983
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/153-auckland-harbour-bridge-authority-dissolution-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/153-auckland-harbour-bridge-authority-dissolution-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/153-auckland-harbour-bridge-authority-dissolution-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/153/en/2011-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/153-auckland-harbour-bridge-authority-dissolution-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/153-auckland-harbour-bridge-authority-dissolution-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/153-auckland-harbour-bridge-authority-dissolution-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/153/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 May 2011
+**Version as at:** 1 July 2013
 
 **Assent:** 16 December 1983
 
@@ -116,7 +116,7 @@ In this Act, unless the context otherwise requires,—
 
 #### 7 Saving of bylaws and bylaw-making powers
 
-(1) Notwithstanding the repeal of the Auckland Harbour Bridge Act 1950 but subject to [section 3(2)](#DLM75123) of this Act, all bylaws made by the Authority under the Auckland Harbour Bridge Act 1950, shall become bylaws of the Board, and may be revoked or altered by the Board as if they had been made under [section 22AB](../1998/110-land-transport-act-1998.md#DLM2609705) of the Land Transport Act 1998, but until so revoked every such bylaw shall remain in force.
+(1) Notwithstanding the repeal of the Auckland Harbour Bridge Act 1950 but subject to [section 3(2)](#DLM75123) of this Act, all bylaws made by the Authority under the Auckland Harbour Bridge Act 1950 shall become bylaws of the Board, and may be revoked or altered by the Board as if they had been made under [section 22AB](../1998/110-land-transport-act-1998.md#DLM2609705) of the Land Transport Act 1998, but until so revoked every such bylaw shall remain in force.
 
 (2) In addition to any powers to make bylaws that the Board may have under any other Act, the Board may from time to time, in respect of the bridge, make, revoke, or alter any bylaw as it thinks fit for all or any of the following purposes:
 
@@ -137,13 +137,14 @@ In this Act, unless the context otherwise requires,—
 
 (5) For the purposes of the Land Transport Act 1998, any bylaw made under this section is to be treated as being made under [section 22AB](../1998/110-land-transport-act-1998.md#DLM2609705) of the Land Transport Act 1998.
 
-(6) Every person who acts in contravention of or fails to comply with any bylaw for the time being in force under this section commits an offence and shall be liable on summary conviction to a fine not exceeding $500 and, if the offence is a continuing one, to a further fine not exceeding $50 for every day or part of a day during which the offence has continued.
+(6) Every person who acts in contravention of or fails to comply with any bylaw for the time being in force under this section commits an offence and shall be liable on conviction to a fine not exceeding $500 and, if the offence is a continuing one, to a further fine not exceeding $50 for every day or part of a day during which the offence has continued.
 
 <details><summary>Amendment history</summary>
 
 - Section 7(1): amended, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 7(3): amended, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 7(5): substituted, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 7(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -285,7 +286,7 @@ The following enactments are hereby repealed:
 
 ### 1 General
 
-This is a reprint of the Auckland Harbour Bridge Authority Dissolution Act 1983. The reprint incorporates all the amendments to the Act as at 10 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Auckland Harbour Bridge Authority Dissolution Act 1983. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -325,6 +326,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
