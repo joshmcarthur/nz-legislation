@@ -9,9 +9,9 @@ assent: "2007-10-04"
 
 # Property Law Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/91-property-law-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/91-property-law-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/91-property-law-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/91/en/2013-05-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/91-property-law-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/91-property-law-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/91-property-law-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/91/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 May 2013
+**Version as at:** 1 July 2013
 
 **Assent:** 4 October 2007
 
@@ -589,7 +589,7 @@ A disclaimer of land is not valid unless it is made by deed or by order of a cou
     - (B) if the attorney is a body corporate, a director or officer of the body corporate or a person acting on behalf of the body corporate in another capacity; and
   - (ii) is given immediately before, or at any time after, the doing of a thing by the attorney.
 
-(4) A person who knowingly gives a false certificate under subsection (3) commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
+(4) A person who knowingly gives a false certificate under subsection (3) commits an offence and is liable on conviction to a fine not exceeding $5,000.
 
 (5) If the power of attorney is an enduring power of attorney within the meaning of [Part 9](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127554) of the Protection of Personal and Property Rights Act 1988,—
 
@@ -600,6 +600,7 @@ A disclaimer of land is not valid unless it is made by deed or by order of a cou
 
 <details><summary>Amendment history</summary>
 
+- Section 20(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 20(5): added, on 25 September 2008, by [section 26](90-protection-of-personal-and-property-rights-amendment-act-2007.md#DLM968958) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
 
 </details>
@@ -2848,9 +2849,15 @@ A mortgagee in possession of mortgaged land is liable in damages to the followin
 - (c) a brief description of the mortgaged land or goods:
 - (d) the address of the registered office of the mortgagee if the mortgagee is a body corporate, or the address of the mortgagee’s residence if the mortgagee is an individual, or an address specified by the mortgagee as an address to which communications relating to the mortgaged land or goods may be addressed.
 
-(3) If a mortgagee fails to comply with this section, the mortgagee, and, if the mortgagee is a body corporate, every director of the mortgagee, commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+(3) If a mortgagee fails to comply with this section, the mortgagee, and, if the mortgagee is a body corporate, every director of the mortgagee, commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 1952 No 51 [s 104DD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 156(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM969333"></a>
 
@@ -2936,9 +2943,15 @@ A mortgagee in possession of mortgaged land, goods, or accounts receivable must 
 
 (3) A mortgagee may omit from the report details of any proposal for the sale of the mortgaged land or goods, or the lease of the mortgaged land, if the mortgagee considers that their inclusion would materially prejudice the exercise of the mortgagee’s rights or powers.
 
-(4) If a mortgagee fails to comply with this section, the mortgagee, and, if the mortgagee is a body corporate, every director of the body corporate, commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+(4) If a mortgagee fails to comply with this section, the mortgagee, and, if the mortgagee is a body corporate, every director of the body corporate, commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 1952 No 51 [s 104II](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 162(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM969340"></a>
 
@@ -2960,9 +2973,15 @@ A mortgagee in possession of mortgaged land, goods, or accounts receivable must 
 
 (3) A mortgagee may omit from the report details of any proposal for the sale of the mortgaged land or goods, or the lease of the mortgaged land, if the mortgagee considers that their inclusion would materially prejudice the exercise of the mortgagee’s rights or powers.
 
-(4) If a mortgagee or other person fails to comply with this section, the mortgagee or person, and, if the mortgagee or person is a body corporate, every director of the body corporate, commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+(4) If a mortgagee or other person fails to comply with this section, the mortgagee or person, and, if the mortgagee or person is a body corporate, every director of the body corporate, commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 1952 No 51 [s 104JJ](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 163(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM969341"></a>
 
@@ -2995,9 +3014,15 @@ The Registrar may, on the application of a mortgagee or other person who is requ
 
 (3) If the current mortgagor is a body corporate registered under an enactment, the mortgagee or other person who prepares a report under [section 162](#DLM969339) or [163](#DLM969340) must, within 5 working days after preparing the report, send a copy of the report to the Registrar.
 
-(4) If a mortgagee or other person fails to comply with this section, the mortgagee or person, and, if the mortgagee or person is a body corporate, every director of the body corporate, commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+(4) If a mortgagee or other person fails to comply with this section, the mortgagee or person, and, if the mortgagee or person is a body corporate, every director of the body corporate, commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 1952 No 51 [s 104LL](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 165(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM969343"></a>
 
@@ -3028,9 +3053,15 @@ A person to whom a report must be sent on request under [section 165](#DLM969342
 
 (3) A report made under subsection (2), and any communications between the mortgagee or other person and the Registrar relating to that report, are protected by absolute privilege.
 
-(4) If a mortgagee or other person fails to comply with this section, the mortgagee or person, and, if the mortgagee or person is a body corporate, every director of the body corporate, commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+(4) If a mortgagee or other person fails to comply with this section, the mortgagee or person, and, if the mortgagee or person is a body corporate, every director of the body corporate, commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 1952 No 51 [s 104NN](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 167(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Withdrawal from possession
 
@@ -3112,9 +3143,15 @@ A mortgagee who withdraws from possession of mortgaged land, goods, or accounts 
 
 (2) Subsection (1) does not apply to a mortgagee who withdrew from possession of the land or goods before 1 January 2008.
 
-(3) If a person fails to comply with this section, the person, and, if the person is a body corporate, every director of the body corporate, commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+(3) If a person fails to comply with this section, the person, and, if the person is a body corporate, every director of the body corporate, commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 1952 No 51 [s 104OO](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 173(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Protection for directors
 
@@ -4795,8 +4832,14 @@ The matters referred to in [section 262(b)](#DLM969470) are—
 - (a) the destruction or damage was intentionally done or caused by the lessee or the lessee’s agent; or
 - (b) the destruction or damage was the result of an act or omission by the lessee or the lessee’s agent that—
   - (i) occurred on or about the leased premises or on or about the whole or any part of the land on which the premises are situated; and
-  - (ii) constitutes an indictable offence within the meaning of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742); or
+  - (ii) constitutes an imprisonable offence; or
 - (c) any insurance moneys that would otherwise have been payable to the lessor for the destruction or damage are irrecoverable because of an act or omission of the lessee or the lessee’s agent.
+
+<details><summary>Amendment history</summary>
+
+- Section 269(3)(b)(ii): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM969482"></a>
 
@@ -8505,7 +8548,7 @@ Section 7(d): omit “Foreclose,” and “distrain for rent,”.
 
 ### 1 General
 
-This is a reprint of the Property Law Act 2007. The reprint incorporates all the amendments to the Act as at 24 May 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Property Law Act 2007. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -8547,6 +8590,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Crown Minerals Amendment Act 2013 (2013 No 14): [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033287)
 
