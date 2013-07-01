@@ -9,9 +9,9 @@ assent: "2008-09-16"
 
 # Real Estate Agents Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/66-real-estate-agents-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/66/en/2012-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/66-real-estate-agents-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/66/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 December 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 16 September 2008
 
@@ -2024,10 +2024,16 @@ As soon as practicable after a person signs a contractual document and gives tha
 
 #### 138 General penalty
 
-Every person who commits an offence against this Act for which no penalty is provided elsewhere than in this section is liable,—
+Every person who commits an offence against this Act for which no penalty is provided elsewhere than in this section is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $40,000; or
 - (b) in the case of a company, to a fine not exceeding $100,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 138: amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1152149"></a>
 
@@ -2043,7 +2049,13 @@ Every person who commits an offence against this Act for which no penalty is pro
 
 #### 140 Offences to be punishable on summary conviction
 
-Every offence against this Act or regulations made under this Act is punishable on summary conviction.
+<details><summary>Amendment history</summary>
+
+- Section 140: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
+*\[Repealed\]*
 
 ### Offences relating to requirement to be licensed
 
@@ -2089,10 +2101,16 @@ A person commits an offence who employs or contracts, or continues to employ or 
 
 (1) A licensee or applicant for a licence commits an offence who, without reasonable excuse, fails to notify the Registrar of any change in circumstances as required by [section 67](#DLM1152048).
 
-(2) Every person who commits an offence against this section is liable,—
+(2) Every person who commits an offence against this section is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $10,000; or
 - (b) in the case of a company, to a fine not exceeding $50,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 145(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Offences relating to Authority's powers of possession and inspection of documents
 
@@ -2116,10 +2134,16 @@ A person commits an offence who, without reasonable excuse, fails to comply with
 
 (1) A person commits an offence who, without reasonable excuse, fails to comply with a requirement to produce any papers, documents, records, or things in accordance with a notice given under [section 85](#DLM1152070).
 
-(2) Every person who commits an offence against this section is liable,—
+(2) Every person who commits an offence against this section is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $10,000; or
 - (b) in the case of a company, to a fine not exceeding $50,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 148(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1358238"></a>
 
@@ -2145,10 +2169,16 @@ A person commits an offence who fails to disclose information in accordance with
 
 (1) A person commits an offence who renders an account purporting to be an account for any money received by him or her in his or her capacity as a licensee, knowing the account to be false in a material particular.
 
-(2) Every person who commits an offence against this section is liable,—
+(2) Every person who commits an offence against this section is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 2 years or a fine not exceeding $40,000, or both; or
 - (b) in the case of a company, to a fine not exceeding $100,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 152(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Offences relating to investigation
 
@@ -2507,9 +2537,15 @@ No person holding office as a member of the Tribunal is deemed by reason of his 
 
 #### 7 Witnesses’ expenses
 
-(1) Every person attending the Tribunal on a summons, and every other person giving evidence before the Tribunal, is entitled, subject to subclause (2), to be paid, by the party calling that person, witnesses’ fees, allowances, and travelling expenses according to the scales for the time being prescribed by regulations made under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), and those regulations apply accordingly.
+(1) Every person attending the Tribunal on a summons, and every other person giving evidence before the Tribunal, is entitled, subject to subclause (2), to be paid, by the party calling that person, witnesses’ fees, allowances, and travelling expenses according to the scales for the time being prescribed by regulations made under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902), and those regulations apply accordingly.
 
 (2) The Tribunal may disallow the whole or any part of any sum payable under subclause (1).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 7(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1152195"></a>
 
@@ -2517,7 +2553,13 @@ No person holding office as a member of the Tribunal is deemed by reason of his 
 
 (1) The Tribunal may take evidence on oath and, for that purpose, the Tribunal or any other person acting under the express or implied direction of the Tribunal may administer the oath.
 
-(2) On any indictment for perjury it is sufficient to prove that the oath was administered in accordance with subclause (1).
+(2) On any charge of perjury it is sufficient to prove that the oath was administered in accordance with subclause (1).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 8(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1152196"></a>
 
@@ -2631,7 +2673,7 @@ Section 5(1)(h): omit “any real estate agent within the meaning of the Real Es
 
 ### 1 General
 
-This is a reprint of the Real Estate Agents Act 2008. The reprint incorporates all the amendments to the Act as at 12 December 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Real Estate Agents Act 2008. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2673,5 +2715,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Real Estate Agents Amendment Act 2012](../2012/112-real-estate-agents-amendment-act-2012.md#DLM4991105) (2012 No 112)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Real Estate Agents Amendment Act 2010](../2010/82-real-estate-agents-amendment-act-2010.md#DLM3044000) (2010 No 82)
