@@ -9,9 +9,9 @@ assent: "1961-11-24"
 
 # Engineering Associates Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/70-engineering-associates-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/70-engineering-associates-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/70-engineering-associates-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/70/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/70-engineering-associates-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/70-engineering-associates-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/70-engineering-associates-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/70/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 September 2007
+**Version as at:** 1 July 2013
 
 **Assent:** 24 November 1961
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Department of Building and Housing.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 An Act to provide for the registration and control of certain persons associated with or employed in engineering work, and for the encouragement of better qualification in that work
 
@@ -259,7 +259,13 @@ Every person commits an offence against this Act who wilfully makes or causes to
 
 (4) Every person registered under this Act who at any time changes his address as appearing in the register shall, within 3 months thereafter, send to the Registrar a notice of his new address; and the Registrar shall thereupon correct the entry in the register relating to that person accordingly.
 
-(5) Every person registered under this Act who fails to comply with the provisions of subsection (4) commits an offence and is liable on summary conviction to a fine not exceeding 5 pounds.
+(5) Every person registered under this Act who fails to comply with the provisions of subsection (4) commits an offence and is liable on conviction to a fine not exceeding $10.
+
+<details><summary>Amendment history</summary>
+
+- Section 17(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM336893"></a>
 
@@ -442,7 +448,7 @@ provided that, unless an Appeal Tribunal otherwise orders, the period of suspens
 
 #### 29 Unauthorised expenditure
 
-The Board may, in any financial year, expend out of its funds for purposes not authorised by this Act or any other Act any sum or sums not amounting in the whole to more than 50 pounds.
+The Board may, in any financial year, expend out of its funds for purposes not authorised by this Act or any other Act any sum or sums not amounting in the whole to more than $100.
 
 ### Miscellaneous
 
@@ -480,7 +486,13 @@ As soon as practicable after the entry in the register of any person's name, or 
 
 #### 34 Penalty for offences
 
-Every person who commits an offence against this Act for which no penalty is provided in this Act elsewhere than in this section is liable on summary conviction to a fine not exceeding 50 pounds, and, where the offence is a continuing one, to a further fine not exceeding 5 pounds for every day during which the offence has continued.
+Every person who commits an offence against this Act for which no penalty is provided in this Act elsewhere than in this section is liable on conviction to a fine not exceeding $100, and, where the offence is a continuing one, to a further fine not exceeding $10 for every day during which the offence has continued.
+
+<details><summary>Amendment history</summary>
+
+- Section 34: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM337519"></a>
 
@@ -499,7 +511,7 @@ Every person who commits an offence against this Act for which no penalty is pro
 - (g) providing for such other matters as may be necessary for the efficient discharge by the Board of its duties and functions under this Act:
 - (h) providing for the constitution of an Appeal Tribunal and regulating the conduct of appeals under [section 25](#DLM337504):
 - (i) providing for the taxation or review by the Board or the Investigation Committee or a District Court Judge of charges made by persons registered under this Act:
-- (j) prescribing fines, not exceeding 50 pounds, and in the case of a continuing offence a further fine not exceeding 5 pounds for every day during which the offence has continued, for the breach of any regulation made under this section.
+- (j) prescribing fines, not exceeding $100, and in the case of a continuing offence a further fine not exceeding $10 for every day during which the offence has continued, for the breach of any regulation made under this section.
 
 (3) *\[Repealed\]*
 
@@ -531,7 +543,7 @@ The Minister shall not extend the application of this Act to any association, in
 
 ### 1 General
 
-This is a reprint of the Engineering Associates Act 1961. The reprint incorporates all the amendments to the Act as at 20 September 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Engineering Associates Act 1961. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -571,6 +583,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Engineering Associates Amendment Act 2007](../2007/55-engineering-associates-amendment-act-2007.md#DLM968250) (2007 No 55)
 
