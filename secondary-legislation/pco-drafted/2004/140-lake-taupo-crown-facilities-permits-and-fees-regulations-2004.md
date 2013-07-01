@@ -10,9 +10,9 @@ gazetted: "2004-06-03"
 
 # Lake Taupo (Crown Facilities, Permits and Fees) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/140-lake-taupo-crown-facilities-permits-and-fees-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/140-lake-taupo-crown-facilities-permits-and-fees-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/140-lake-taupo-crown-facilities-permits-and-fees-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/140/en/2012-07-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/140-lake-taupo-crown-facilities-permits-and-fees-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/140-lake-taupo-crown-facilities-permits-and-fees-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/140-lake-taupo-crown-facilities-permits-and-fees-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/140/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 July 2012
+**Version as at:** 1 July 2013
 
 Silvia Cartwright, Governor-General
 
@@ -208,9 +208,16 @@ Any ramp permit or berthing permit is valid—
 
 #### 13 Offences and penalties
 
-(1) Every person commits an offence and is liable on summary conviction to the penalty set out in [regulation 14](#DLM259535) who uses a ramp to launch a craft into the lake or take a craft out of the lake and fails to produce a valid ramp permit when requested to do so by the harbourmaster or an enforcement officer.
+(1) Every person commits an offence and is liable on conviction to the penalty set out in [regulation 14](#DLM259535) who uses a ramp to launch a craft into the lake or take a craft out of the lake and fails to produce a valid ramp permit when requested to do so by the harbourmaster or an enforcement officer.
 
-(2) Every person commits an offence and is liable on summary conviction to the penalty set out in [regulation 14](#DLM259535) who berths a craft at a berthing facility if there is no valid berthing permit for that craft to use that berthing facility.
+(2) Every person commits an offence and is liable on conviction to the penalty set out in [regulation 14](#DLM259535) who berths a craft at a berthing facility if there is no valid berthing permit for that craft to use that berthing facility.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13(1): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Regulation 13(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM259535"></a>
 
@@ -430,7 +437,7 @@ Date of notification in *Gazette*: 3 June 2004.
 
 ### 1 General
 
-This is a reprint of the Lake Taupo (Crown Facilities, Permits and Fees) Regulations 2004. The reprint incorporates all the amendments to the regulations as at 27 July 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Lake Taupo (Crown Facilities, Permits and Fees) Regulations 2004. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -472,3 +479,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Lake Taupo (Crown Facilities, Permits and Fees) Amendment Regulations 2012](../2012/187-lake-taupo-crown-facilities-permits-and-fees-amendment-regulations-2012.md#DLM4606400) (SR 2012/187)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
