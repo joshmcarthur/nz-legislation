@@ -9,9 +9,9 @@ assent: "2011-10-17"
 
 # Summary Proceedings Amendment Act (No 2) 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/94-summary-proceedings-amendment-act-no-2-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/94-summary-proceedings-amendment-act-no-2-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/94-summary-proceedings-amendment-act-no-2-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/94/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/94-summary-proceedings-amendment-act-no-2-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/94-summary-proceedings-amendment-act-no-2-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/94-summary-proceedings-amendment-act-no-2-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/94/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 17 October 2011
 
@@ -42,6 +42,7 @@ This Act is the Summary Proceedings Amendment Act (No 2) 2011.
 <details><summary>Amendment history</summary>
 
 - Section 2(1): sections 4–6 brought into force, on 5 March 2012, by the [Summary Proceedings Amendment Act (No 2) 2011 Commencement Order 2011](../../../secondary-legislation/pco-drafted/2011/415-summary-proceedings-amendment-act-no-2-2011-commencement-order-2011.md#DLM4152600) (SR 2011/415).
+- Section 2(2): sections 7–9 brought into force, on 1 July 2013, by the [Summary Proceedings Amendment Act (No 2) 2011 Commencement Order 2013](../../../secondary-legislation/pco-drafted/2013/170-summary-proceedings-amendment-act-no-2-2011-commencement-order-2013.md#DLM5193000) (SR 2013/170).
 
 </details>
 
@@ -67,21 +68,13 @@ Sections 7 to 9 brought into force by OIC. No other section remain to be brought
 
 #### 4 Withdrawal of warrant
 
-[Section 23](../1957/87-summary-proceedings-act-1957.md#DLM311374) of the principal Act is amended by repealing subsection (2) and substituting the following subsection:
+<details><summary>Amendment history</summary>
 
-> (2) A Registrar may, at any time before it is executed, withdraw a warrant to arrest a defendant or warrant to arrest a person required as a witness if—
->
-> - (a) in the case of a warrant to arrest a defendant,—
->   - (i) the warrant was issued under this Act or section 36 or 60 of the Bail Act 2000 because the defendant failed to appear at Court; and
->   - (ii) the defendant reports to the Court (whether or not the defendant actually makes an appearance in the court that day); and
->   - (iii) no breaches of bail by the defendant in relation to the charge have been recorded under section 38 of the Bail Act 2000; and
->   - (iv) no other warrants for the arrest of the defendant in relation to the proceeding have been issued; and
->   - (v) the defendant is charged with an offence for which the maximum penalty is 10 or less years' imprisonment:
-> - (b) in the case of a warrant to arrest a witness,—
->   - (i) the warrant was issued under this Act because the witness failed to appear at court; and
->   - (ii) the witness reports to the Court (whether or not the defendant actually makes an appearance in the Court that day); and
->   - (iii) no other warrants for the arrest of the witness in relation to the proceeding have been issued; and
->   - (iv) the defendant in the proceeding is charged with an offence for which the maximum penalty is 10 or less years' imprisonment.
+- Section 4: expired, on 1 July 2013, by [section 6](#DLM4059017).
+
+</details>
+
+*\[Expired\]*
 
 <a id="DLM4059016"></a>
 
@@ -107,13 +100,13 @@ SR 2013/170 set the commencement date as 1 July 2013
 
 (1) The heading to [section 1](../1957/87-summary-proceedings-act-1957.md#DLM310748) is amended by omitting “**Short**”.
 
-(2) The [principal Act](../1957/87-summary-proceedings-act-1957.md#DLM310742) is amended as set out in the [Schedule](#DLM4059021).
+(2) The principal Act is amended as set out in the [Schedule](#DLM4059021).
 
 <a id="DLM4059019"></a>
 
 #### 8 Transitional provision relating to enforcement of fines
 
-The [principal Act](../1957/87-summary-proceedings-act-1957.md#DLM310742) as amended by this [Act](#DLM4059011) applies to the enforcement of any fine whether adjudged, ordered, or deemed to be ordered to be paid before or after the date on which this section comes into force.
+The principal Act as amended by this Act applies to the enforcement of any fine whether adjudged, ordered, or deemed to be ordered to be paid before or after the date on which this section comes into force.
 
 <a id="DLM4059020"></a>
 
@@ -501,7 +494,7 @@ Repeal.
 
 ### 1 General
 
-This is a reprint of the Summary Proceedings Amendment Act (No 2) 2011. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Summary Proceedings Amendment Act (No 2) 2011. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -542,6 +535,10 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+[Summary Proceedings Amendment Act (No 2) 2011 Commencement Order 2013](../../../secondary-legislation/pco-drafted/2013/170-summary-proceedings-amendment-act-no-2-2011-commencement-order-2013.md#DLM5193000) (SR 2013/170)
+
 Search and Surveillance Act 2012 (2012 No 24): [section 338](../2012/24-search-and-surveillance-act-2012.md#DLM4356920)
 
 [Summary Proceedings Amendment Act (No 2) 2011 Commencement Order 2011](../../../secondary-legislation/pco-drafted/2011/415-summary-proceedings-amendment-act-no-2-2011-commencement-order-2011.md#DLM4152600) (SR 2011/415)
+
+Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94): [section 6](#DLM4059017)
