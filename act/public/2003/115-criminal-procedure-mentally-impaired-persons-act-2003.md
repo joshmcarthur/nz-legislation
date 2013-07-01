@@ -9,9 +9,9 @@ assent: "2003-10-30"
 
 # Criminal Procedure (Mentally Impaired Persons) Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/115/en/2009-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/115/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 June 2009
+**Version as at:** 1 July 2013
 
 **Assent:** 30 October 2003
 
@@ -62,8 +62,6 @@ The purpose of this Act is to restate the law formerly set out in [Part 7](https
 #### 4 Interpretation
 
 (1) In this Act, unless the context otherwise requires,—
-
-**acquittal on account of insanity** includes a dismissal of an information by a District Court on account of the insanity of the person charged
 
 **care recipient** has the same meaning as that given to the expression care recipient no longer subject to the criminal justice system in the [Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003](116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224577)
 
@@ -117,6 +115,12 @@ The purpose of this Act is to restate the law formerly set out in [Part 7](https
 
 1985 No 120 [ss 2(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md), [108](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 4(1) **acquittal on account of insanity**: repealed, on 1 July 2013, by [section 4](../2011/87-criminal-procedure-mentally-impaired-persons-amendment-act-2011.md#DLM4058207) of the Criminal Procedure (Mentally Impaired Persons) Amendment Act 2011 (2011 No 87).
+
+</details>
+
 <a id="DLM223865"></a>
 
 #### 5 Application
@@ -157,14 +161,21 @@ This Act binds the Crown.
 
 (1) A court may, if it thinks it is in the interests of the defendant to do so, postpone the determination of the question whether a defendant is unfit to stand trial.
 
-(2) However, at a hearing or trial, a court may not postpone the determination of that question beyond the stage at which all the evidence is concluded.
+(2) However, at a trial, a court may not postpone the determination of that question beyond the stage at which all the evidence is concluded.
 
 (3) When a court postpones the determination of the question whether a defendant is unfit to stand trial, the court may not determine the question if—
 
 - (a) the defendant is acquitted; or
-- (b) the information against the defendant is dismissed.
+- (b) the charge is dismissed.
 
 1985 No 120 [s 110](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 8(2): amended, on 1 July 2013, by [section 4](../2011/87-criminal-procedure-mentally-impaired-persons-amendment-act-2011.md#DLM4058207) of the Criminal Procedure (Mentally Impaired Persons) Amendment Act 2011 (2011 No 87).
+- Section 8(3)(b): replaced, on 1 July 2013, by [section 4](../2011/87-criminal-procedure-mentally-impaired-persons-amendment-act-2011.md#DLM4058207) of the Criminal Procedure (Mentally Impaired Persons) Amendment Act 2011 (2011 No 87).
+
+</details>
 
 <a id="DLM223871"></a>
 
@@ -174,70 +185,61 @@ A court may not make a finding as to whether a defendant is unfit to stand trial
 
 <a id="DLM223872"></a>
 
-#### 10 Inquiry at summary hearing into defendant's involvement
+#### 10 Inquiry before trial into defendant's involvement in the offence
 
-(1) This section applies if a defendant is proceeded against summarily.
+(1) This section applies if the question whether the defendant is unfit to stand trial arises before the trial.
 
-(2) If the question whether the defendant is unfit to stand trial is to be determined before the hearing of the information, the court must hold a special hearing to ascertain whether the court is satisfied of the matter specified in [section 9](#DLM223871).
+(2) The court must ascertain whether the court is satisfied of the matter specified in [section 9](#DLM223871).
 
-(3) The provisions of [Part 5](../1957/87-summary-proceedings-act-1957.md#DLM313128) of the Summary Proceedings Act 1957 that relate to the conduct of a committal hearing, so far as they are applicable and with any modifications, apply to every hearing held under subsection (2).
+(3) For the purposes of subsection (2), the court may consider—
 
-(4) If the question whether the defendant is unfit to stand trial is to be determined in the course of the hearing, the court must ascertain whether it is satisfied of the matter specified in [section 9](#DLM223871).
-
-(5) For the purpose of subsection (4), the court may (whether on the application of a party or on the court's own initiative) do either or both of the following:
-
-- (a) consider any evidence presented at the hearing:
-- (b) hear any new evidence.
+- (a) any formal statements that have been filed under [section 85](../2011/81-criminal-procedure-act-2011.md#DLM2568006) of the Criminal Procedure Act 2011:
+- (b) any oral evidence that has been taken in accordance with an order made under [section 92](../2011/81-criminal-procedure-act-2011.md#DLM2568016) of the Criminal Procedure Act 2011:
+- (c) any other evidence that is submitted by the prosecutor or defendant.
 
 <details><summary>Amendment history</summary>
 
-- Section 10(3): substituted, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 10: replaced, on 1 July 2013, by [section 4](../2011/87-criminal-procedure-mentally-impaired-persons-amendment-act-2011.md#DLM4058207) of the Criminal Procedure (Mentally Impaired Persons) Amendment Act 2011 (2011 No 87).
 
 </details>
 
 <a id="DLM223873"></a>
 
-#### 11 Inquiry into defendant's involvement if committal proceedings required
+#### 11 Inquiry during Judge-alone trial into defendant's involvement
 
-(1) This section applies if committal hearings under [Part 5](../1957/87-summary-proceedings-act-1957.md#DLM313128) of the Summary Proceedings Act 1957 are required.
+(1) This section applies if the question whether the defendant is unfit to stand trial is to be determined during a Judge-alone trial.
 
-(2) If the question whether the defendant is unfit to stand trial is to be determined before or without a committal hearing, the court must hold a special hearing to ascertain whether the court is satisfied of the matter specified in [section 9](#DLM223871).
+(2) The court must ascertain whether it is satisfied of the matter specified in [section 9](#DLM223871).
 
-(3) The provisions of [Part 5](../1957/87-summary-proceedings-act-1957.md#DLM313128) of the Summary Proceedings Act 1957 that relate to committal hearings, so far as they are applicable and with any necessary modifications, apply to every hearing held under subsection (2).
+(3) For the purposes of subsection (2), the court may (whether on the application of a party or on the court's own initiative) do either or both of the following:
 
-(4) A hearing held under subsection (2) takes the place of a committal hearing under [Part 5](../1957/87-summary-proceedings-act-1957.md#DLM313128) of the Summary Proceedings Act 1957.
-
-(5) If the question whether the defendant is unfit to stand trial is to be determined in the course of a committal hearing, the court must ascertain whether it is satisfied of the matter specified in [section 9](#DLM223871).
-
-(6) For the purpose of subsection (5), the court may (whether on the application of the party or on the court's own initiative) do either or both of the following:
-
-- (a) consider any evidence presented at the committal hearing:
+- (a) consider any evidence presented at the trial:
 - (b) hear any new evidence.
-
-(7) A District Court Judge must preside over a court that conducts a special hearing under subsection (2) or determines whether the defendant is unfit to stand trial in the course of a committal hearing.
 
 <details><summary>Amendment history</summary>
 
-- Section 11: substituted, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 11: replaced, on 1 July 2013, by [section 4](../2011/87-criminal-procedure-mentally-impaired-persons-amendment-act-2011.md#DLM4058207) of the Criminal Procedure (Mentally Impaired Persons) Amendment Act 2011 (2011 No 87).
 
 </details>
 
 <a id="DLM223874"></a>
 
-#### 12 Inquiry at trial into defendant's involvement
+#### 12 Inquiry during jury trial into defendant's involvement
 
-(1) If the question whether the defendant is unfit to stand trial is to be determined in the course of a trial, the court must ascertain whether it is satisfied of the matter specified in [section 9](#DLM223871).
+(1) This section applies if the question whether the defendant is unfit to stand trial is to be determined during a jury trial.
 
-(2) For the purpose of subsection (1), the court may (whether on the application of a party or on the court's own initiative) do 1 or more of the following:
+(2) The court must ascertain whether it is satisfied of the matter specified in [section 9](#DLM223871).
 
-- (a) consider any evidence presented for the purposes of the standard committal or at the committal hearing or at the trial:
-- (b) rehear any of the evidence presented for the purposes of the standard committal or of the committal hearing:
-- (c) hear any new evidence at any stage before the commencement of the closing addresses.
+(3) For the purposes of subsection (2), the court may do 1 or more of the following:
+
+- (a) consider any formal statements that have been filed under [section 85](../2011/81-criminal-procedure-act-2011.md#DLM2568006) of the Criminal Procedure Act 2011:
+- (b) consider any oral evidence that has been taken in accordance with an order made under [section 92](../2011/81-criminal-procedure-act-2011.md#DLM2568016) of the Criminal Procedure Act 2011:
+- (c) consider any evidence presented at the trial:
+- (d) hear any new evidence at any stage before the commencement of the closing addresses.
 
 <details><summary>Amendment history</summary>
 
-- Section 12(2)(a): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
-- Section 12(2)(b): amended, on 29 June 2009, pursuant to [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 12: replaced, on 1 July 2013, by [section 4](../2011/87-criminal-procedure-mentally-impaired-persons-amendment-act-2011.md#DLM4058207) of the Criminal Procedure (Mentally Impaired Persons) Amendment Act 2011 (2011 No 87).
 
 </details>
 
@@ -247,11 +249,18 @@ A court may not make a finding as to whether a defendant is unfit to stand trial
 
 (1) When the court has ascertained, in accordance with any of [sections 10 to 12](#DLM223872), whether the court is satisfied of the matter specified in [section 9](#DLM223871), the court must record its finding on the matter.
 
-(2) If the court is not satisfied of the matter specified in [section 9](#DLM223871), the court must discharge the defendant.
+(2) If the court is not satisfied of the matter specified in [section 9](#DLM223871), the court must dismiss the charge against the defendant under [section 147](../2011/81-criminal-procedure-act-2011.md#DLM3360237) of the Criminal Procedure Act 2011.
 
-(3) A discharge under subsection (2) does not amount to an acquittal.
+(3) *\[Repealed\]*
 
 (4) If the court is satisfied of the matter specified in [section 9](#DLM223871), the court must proceed to determine the matters specified in [section 14](#DLM223876).
+
+<details><summary>Amendment history</summary>
+
+- Section 13(2): amended, on 1 July 2013, by [section 4](../2011/87-criminal-procedure-mentally-impaired-persons-amendment-act-2011.md#DLM4058207) of the Criminal Procedure (Mentally Impaired Persons) Amendment Act 2011 (2011 No 87).
+- Section 13(3): repealed, on 1 July 2013, by [section 4](../2011/87-criminal-procedure-mentally-impaired-persons-amendment-act-2011.md#DLM4058207) of the Criminal Procedure (Mentally Impaired Persons) Amendment Act 2011 (2011 No 87).
+
+</details>
 
 <a id="DLM223876"></a>
 
@@ -267,9 +276,15 @@ A court may not make a finding as to whether a defendant is unfit to stand trial
 
 (3) The standard of proof required for a finding under subsection (2) is the balance of probabilities.
 
-(4) If the court records a finding under subsection (2) that the defendant is fit to stand trial, the court must commence or continue the hearing or trial, or commit the defendant for trial, as the case may require.
+(4) If the court records a finding under subsection (2) that the defendant is fit to stand trial, the court must continue the proceedings.
 
 1985 No 120 [s 111(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 14(4): amended, on 1 July 2013, by [section 4](../2011/87-criminal-procedure-mentally-impaired-persons-amendment-act-2011.md#DLM4058207) of the Criminal Procedure (Mentally Impaired Persons) Amendment Act 2011 (2011 No 87).
+
+</details>
 
 <a id="DLM223877"></a>
 
@@ -291,19 +306,25 @@ The jurisdiction under any of [sections 10 to 14](#DLM223872) may be exercised i
 (2) For the purposes of an appeal under this section,—
 
 - (a) the finding appealed against is to be regarded as a conviction; and
-- (b) the provisions of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) or the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) relating to appeals against conviction, so far as they are applicable and with any necessary modifications, apply to the appeal.
+- (b) the provisions of [Part 6](../2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Criminal Procedure Act 2011 relating to appeals against conviction, so far as they are applicable and with any necessary modifications, apply to the appeal.
 
 1985 No 120 [s 112(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 16(2)(b): amended, on 1 July 2013, by [section 4](../2011/87-criminal-procedure-mentally-impaired-persons-amendment-act-2011.md#DLM4058207) of the Criminal Procedure (Mentally Impaired Persons) Amendment Act 2011 (2011 No 87).
+
+</details>
 
 <a id="DLM223879"></a>
 
 #### 17 Matters for appellate court on appeal under section 16
 
-(1) If, on an appeal under [section 16](#DLM223878), the court is satisfied that the evidence against the defendant is not sufficient to establish that the appellant caused the act or omission that forms the basis of the offence with which the appellant is charged, the court must quash the finding appealed against and direct that the appellant be discharged.
+(1) If, on an appeal under [section 16](#DLM223878), the court is satisfied that the evidence against the defendant is not sufficient to establish that the appellant caused the act or omission that forms the basis of the offence with which the appellant is charged, the court must quash the finding appealed against and dismiss the charge against the appellant.
 
-(2) A discharge under subsection (1) does not amount to an acquittal.
+(2) *\[Repealed\]*
 
-(3) In the case of an appeal against a finding relating to the appellant's fitness to stand trial, the court must (except where the appellant has been discharged under subsection (1)) consider the evidence of 2 health assessors, and confirm or quash the finding relating to the appellant's mental impairment.
+(3) In the case of an appeal against a finding relating to the appellant's fitness to stand trial, the court must (except where the charge against the appellant has been dismissed under subsection (1)) consider the evidence of 2 health assessors, and confirm or quash the finding relating to the appellant's mental impairment.
 
 (4) If the court is satisfied that the appellant is mentally impaired, the court must—
 
@@ -313,6 +334,14 @@ The jurisdiction under any of [sections 10 to 14](#DLM223872) may be exercised i
 (5) If the result of the appeal is that the appellant is fit to stand trial, the court must remit the case to the High Court or the District Court, as the case may require.
 
 1985 No 120 [s 112(2)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 17(1): amended, on 1 July 2013, by [section 4](../2011/87-criminal-procedure-mentally-impaired-persons-amendment-act-2011.md#DLM4058207) of the Criminal Procedure (Mentally Impaired Persons) Amendment Act 2011 (2011 No 87).
+- Section 17(2): repealed, on 1 July 2013, by [section 4](../2011/87-criminal-procedure-mentally-impaired-persons-amendment-act-2011.md#DLM4058207) of the Criminal Procedure (Mentally Impaired Persons) Amendment Act 2011 (2011 No 87).
+- Section 17(3): amended, on 1 July 2013, by [section 4](../2011/87-criminal-procedure-mentally-impaired-persons-amendment-act-2011.md#DLM4058207) of the Criminal Procedure (Mentally Impaired Persons) Amendment Act 2011 (2011 No 87).
+
+</details>
 
 <a id="DLM223880"></a>
 
@@ -336,7 +365,13 @@ The jurisdiction under any of [sections 10 to 14](#DLM223872) may be exercised i
 - (b) that the defendant is mentally impaired:
 - (c) that the defendant is unfit to stand trial.
 
-(2) The provisions of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) and the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) relating to appeals, so far as they are applicable and with any necessary modifications, apply to an appeal under subsection (1).
+(2) The provisions of [Part 6](../2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Criminal Procedure Act 2011 relating to appeals, so far as they are applicable and with any necessary modifications, apply to an appeal under subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 19(2): amended, on 1 July 2013, by [section 4](../2011/87-criminal-procedure-mentally-impaired-persons-amendment-act-2011.md#DLM4058207) of the Criminal Procedure (Mentally Impaired Persons) Amendment Act 2011 (2011 No 87).
+
+</details>
 
 <a id="DLM223882"></a>
 
@@ -346,9 +381,9 @@ The jurisdiction under any of [sections 10 to 14](#DLM223872) may be exercised i
 
 #### 20 Finding of insanity
 
-(1) If, at a hearing or trial, the defendant gives evidence as to his or her insanity and the jury or (if there is no jury) the Judge finds the defendant not guilty on account of his or her insanity, the Judge must record that finding.
+(1) If, at a trial, the defendant gives evidence as to his or her insanity and the jury or (if there is no jury) the Judge finds the defendant not guilty on account of his or her insanity, the Judge must record that finding.
 
-(2) Before or at a hearing or trial, the Judge must record a finding that the defendant is not guilty on account of his or her insanity if—
+(2) Before or at a trial, the Judge must record a finding that the defendant is not guilty on account of his or her insanity if—
 
 - (a) the defendant indicates that he or she intends to raise the defence of insanity; and
 - (b) the prosecution agrees that the only reasonable verdict is not guilty on account of insanity; and
@@ -360,6 +395,13 @@ The jurisdiction under any of [sections 10 to 14](#DLM223872) may be exercised i
 
 1985 No 120 [s 113](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 20(1): amended, on 1 July 2013, by [section 4](../2011/87-criminal-procedure-mentally-impaired-persons-amendment-act-2011.md#DLM4058207) of the Criminal Procedure (Mentally Impaired Persons) Amendment Act 2011 (2011 No 87).
+- Section 20(2): amended, on 1 July 2013, by [section 4](../2011/87-criminal-procedure-mentally-impaired-persons-amendment-act-2011.md#DLM4058207) of the Criminal Procedure (Mentally Impaired Persons) Amendment Act 2011 (2011 No 87).
+
+</details>
+
 <a id="DLM223884"></a>
 
 #### 21 Appeal against acquittal on account of insanity
@@ -367,20 +409,20 @@ The jurisdiction under any of [sections 10 to 14](#DLM223872) may be exercised i
 (1) A defendant who is acquitted on account of his or her insanity may appeal against the verdict or decision, and, for the purposes of such an appeal,—
 
 - (a) the verdict or decision is to be regarded as a conviction; and
-- (b) the provisions of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) or the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) relating to appeals against conviction, so far as they are applicable and with any necessary modifications, apply to the appeal.
+- (b) the provisions of [Part 6](../2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Criminal Procedure Act 2011 relating to appeals against conviction, so far as they are applicable and with any necessary modifications, apply to the appeal.
 
 (2) On such an appeal, the court may—
 
-- (a) allow the appeal, and direct that a verdict of acquittal or a decision to dismiss the information be substituted for the verdict or decision given at the trial or hearing:
+- (a) allow the appeal, and direct that a verdict of acquittal or a decision to dismiss the charge be substituted for the verdict or decision given at the trial:
 - (b) dismiss the appeal:
-- (c) exercise a power, whether to direct a new trial or a rehearing or otherwise, that it could have exercised if the appeal were an appeal against conviction.
+- (c) exercise a power, whether to direct a new trial or otherwise, that it could have exercised if the appeal were an appeal against conviction.
 
 (3) If the court thinks that (except for the appellant's insanity) the proper verdict or decision would have been that the appellant was guilty of an offence other than the offence charged, the court—
 
 - (a) may not allow the appeal merely because the appellant ought to have been acquitted of the offence charged; and
 - (b) may direct that the other offence be substituted for the offence charged.
 
-(4) If, on such an appeal, the appellate court is satisfied that the finding of insanity ought not to stand, and is satisfied that, in the absence of such a finding, the proper verdict or decision would have been that the appellant was guilty of an offence (whether of the offence charged or any other offence of which the appellant could have been found guilty at the trial or hearing), the appellate court—
+(4) If, on such an appeal, the appellate court is satisfied that the finding of insanity ought not to stand, and is satisfied that, in the absence of such a finding, the proper verdict or decision would have been that the appellant was guilty of an offence (whether of the offence charged or any other offence of which the appellant could have been found guilty at the trial), the appellate court—
 
 - (a) must substitute for the verdict or decision given a verdict of guilty of the offence or a conviction for the offence; and
 - (b) may exercise a power in relation to the appellant (such as sentencing the appellant) that is available to the court where the verdict or decision appealed against was given.
@@ -388,6 +430,15 @@ The jurisdiction under any of [sections 10 to 14](#DLM223872) may be exercised i
 (5) Unless the appellate court otherwise directs, the term of any sentence of imprisonment passed by it under subsection (4) begins to run as if passed on the date on which the verdict or decision appealed against was given.
 
 1985 No 120 [s 114(1)–(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 21(1)(b): amended, on 1 July 2013, by [section 4](../2011/87-criminal-procedure-mentally-impaired-persons-amendment-act-2011.md#DLM4058207) of the Criminal Procedure (Mentally Impaired Persons) Amendment Act 2011 (2011 No 87).
+- Section 21(2)(a): amended, on 1 July 2013, by [section 4](../2011/87-criminal-procedure-mentally-impaired-persons-amendment-act-2011.md#DLM4058207) of the Criminal Procedure (Mentally Impaired Persons) Amendment Act 2011 (2011 No 87).
+- Section 21(2)(c): amended, on 1 July 2013, by [section 4](../2011/87-criminal-procedure-mentally-impaired-persons-amendment-act-2011.md#DLM4058207) of the Criminal Procedure (Mentally Impaired Persons) Amendment Act 2011 (2011 No 87).
+- Section 21(4): amended, on 1 July 2013, by [section 4](../2011/87-criminal-procedure-mentally-impaired-persons-amendment-act-2011.md#DLM4058207) of the Criminal Procedure (Mentally Impaired Persons) Amendment Act 2011 (2011 No 87).
+
+</details>
 
 <a id="DLM223885"></a>
 
@@ -397,9 +448,15 @@ The jurisdiction under any of [sections 10 to 14](#DLM223872) may be exercised i
 
 (2) If the appellant is not released on bail, the appellant must be detained in accordance with the order of detention while his or her appeal is pending.
 
-(3) The court hearing the appeal, or the Judge who presided at the trial or, as the case may be, the District Court Judge who presided over the court whose decision is appealed against, may make any other order that may be thought fit for the custody of the appellant if the appellant is not released on bail while his or her appeal is pending.
+(3) The court hearing the appeal, or the Judge who presided at the trial, may make any other order that may be thought fit for the custody of the appellant if the appellant is not released on bail while his or her appeal is pending.
 
 1985 No 120 [s 114(6)–(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 22(3): amended, on 1 July 2013, by [section 4](../2011/87-criminal-procedure-mentally-impaired-persons-amendment-act-2011.md#DLM4058207) of the Criminal Procedure (Mentally Impaired Persons) Amendment Act 2011 (2011 No 87).
+
+</details>
 
 <a id="DLM223886"></a>
 
@@ -515,13 +572,19 @@ The jurisdiction under any of [sections 10 to 14](#DLM223872) may be exercised i
 
 (1) If the court makes an order or a decision under [section 24](#DLM223889) or [section 25](#DLM223890) or [section 27](#DLM223892), the defendant and the prosecution have the same right of appeal against the order or decision as the defendant or, as the case requires, the prosecution would have if the order or decision were a sentence.
 
-(2) The provisions of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) or the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) relating to appeals, so far as they are applicable and with any necessary modifications, apply to the appeal.
+(2) The provisions of [Part 6](../2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Criminal Procedure Act 2011 relating to appeals, so far as they are applicable and with any necessary modifications, apply to the appeal.
 
 (3) On such an appeal, the court may—
 
 - (a) dismiss the appeal:
 - (b) vary the order appealed against:
 - (c) cancel the order or decision appealed against and substitute another order or decision under [section 24](#DLM223889) or [section 25](#DLM223890) or [section 27](#DLM223892).
+
+<details><summary>Amendment history</summary>
+
+- Section 29(2): amended, on 1 July 2013, by [section 4](../2011/87-criminal-procedure-mentally-impaired-persons-amendment-act-2011.md#DLM4058207) of the Criminal Procedure (Mentally Impaired Persons) Amendment Act 2011 (2011 No 87).
+
+</details>
 
 ### Change of status, and discharge, of persons detained as special patients or special care recipients
 
@@ -715,7 +778,7 @@ An order under [section 34(1)(b)(ii)](#DLM224504) is to be regarded as a compuls
 (5) Subsection (1)—
 
 - (a) has effect despite other enactments; but
-- (b) is subject, in the case of a defendant who is under 20 years, to [section 142](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985 and to [section 15](../2000/38-bail-act-2000.md#DLM68921) of the Bail Act 2000.
+- (b) is subject, in the case of a defendant who is under 20 years, to [sections 171 to 175](../2011/81-criminal-procedure-act-2011.md#DLM3360298) of the Criminal Procedure Act 2011 and to [section 15](../2000/38-bail-act-2000.md#DLM68921) of the Bail Act 2000.
 
 1985 No 120 [s 121(1)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
@@ -724,6 +787,7 @@ An order under [section 34(1)(b)(ii)](#DLM224504) is to be regarded as a compuls
 - Section 38(2)(b): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 38(2)(c)(i): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 38(4): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 38(5)(b): amended, on 1 July 2013, by [section 4](../2011/87-criminal-procedure-mentally-impaired-persons-amendment-act-2011.md#DLM4058207) of the Criminal Procedure (Mentally Impaired Persons) Amendment Act 2011 (2011 No 87).
 
 </details>
 
@@ -780,13 +844,19 @@ An order under [section 34(1)(b)(ii)](#DLM224504) is to be regarded as a compuls
 
 (3) The purposes for transferring a person to court or penal or Police custody, referred to in subsection (1) or subsection (2), are—
 
-- (a) the hearing or trial of a charge against the person:
+- (a) any hearing or the trial in respect of a charge against the person:
 - (b) the sentencing of the person:
 - (c) an appeal against the conviction of the person or against a sentence or order imposed on the person.
 
 (4) The transfer of a person under subsection (1) or subsection (2) to court or penal or Police custody is sufficient authority for the detention of the person in that custody until the expiry of the period for which the person has been ordered to be detained in a hospital or secure facility under [section 38(2)(c)](#DLM224509).
 
 1985 No 120 [s 121(8), (10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 42(3)(a): replaced, on 1 July 2013, by [section 4](../2011/87-criminal-procedure-mentally-impaired-persons-amendment-act-2011.md#DLM4058207) of the Criminal Procedure (Mentally Impaired Persons) Amendment Act 2011 (2011 No 87).
+
+</details>
 
 <a id="DLM224520"></a>
 
@@ -1036,11 +1106,41 @@ The Acts specified in the [Schedule](#DLM224535) are amended in the manner indic
 
 *Amendment(s) incorporated in the [Act(s)](../2002/39-victims-rights-act-2002.md#DLM157812).*
 
+**Criminal Procedure (Mentally Impaired Persons) Amendment Act 2011**
+
+2011-10-17
+
+see section 2
+
+<a id="DLM5340108"></a>
+
+#### 1 Title
+
+This Act is the [Criminal Procedure (Mentally Impaired Persons) Amendment Act 2011](../2011/87-criminal-procedure-mentally-impaired-persons-amendment-act-2011.md#DLM4058203).
+
+<a id="DLM5340109"></a>
+
+#### 2 Commencement
+
+This Act comes into force on the day that is 2 years after the date on which this Act receives the Royal assent unless it is brought into force on an earlier date appointed by the Governor-General by Order in Council.
+
+<details><summary>Amendment history</summary>
+
+- Section 2: this Act brought into force, on 1 July 2013, by the [Criminal Procedure (Mentally Impaired Persons) Amendment Act 2011 Commencement Order 2013](../../../secondary-legislation/pco-drafted/2013/163-criminal-procedure-mentally-impaired-persons-amendment-act-2011-commencement.md#DLM5193520) (SR 2013/163).
+
+</details>
+
+<a id="DLM5340112"></a>
+
+#### 5 Application of amendments made by section 4
+
+The amendments made by section 4 apply in relation to a proceeding for an offence that was commenced before section 4 came into force in accordance with the provisions of sections 397 and 399 to 401 of the Criminal Procedure Act 2011.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Criminal Procedure (Mentally Impaired Persons) Act 2003. The reprint incorporates all the amendments to the Act as at 29 June 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Criminal Procedure (Mentally Impaired Persons) Act 2003. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -1080,6 +1180,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Criminal Procedure (Mentally Impaired Persons) Amendment Act 2011](../2011/87-criminal-procedure-mentally-impaired-persons-amendment-act-2011.md#DLM4058203) (2011 No 87)
 
 Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41): [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050)
 
