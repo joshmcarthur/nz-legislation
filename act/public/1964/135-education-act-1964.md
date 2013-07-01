@@ -2,16 +2,16 @@
 title: "Education Act 1964"
 work: "act/public/1964/135"
 number: "1964 No 135"
-assent: "1964-12-04"
+assent: "1964-12-03"
 ---
 
 <a id="DLM356731"></a>
 
 # Education Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/135-education-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/135-education-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/135/en/2010-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/135-education-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/135-education-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/135/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 December 2010
+**Version as at:** 1 July 2013
 
 **Assent:** 4 December 1964
 
@@ -1859,7 +1859,7 @@ Notwithstanding anything in [sections 77](#DLM357866) and [78](#DLM357868), in a
 
 #### 79 Attendance at religious instruction or observances not compulsory
 
-(1) No pupil enrolled at a State primary school shall be required to attend or take part in any such instruction or observances if any parent or guardian of the pupil does not wish the pupil to take part therein and makes his or her wishes known in writing to the head teacher of the school.
+(1) No pupil enrolled at a State primary school shall be required to attend or take part in any such instruction or observances if any parent or guardian of the pupil does not wish the pupil to take part therein and makes his or her wishes known in writing to the principal of the school.
 
 (2) Any parent or guardian who has given such an indication of wishes may at any time withdraw it.
 
@@ -3404,7 +3404,7 @@ provided that in the last-mentioned case he shall, if the controlling authority 
 
 (2) Any oath or affirmation required to be made under this section may be made and subscribed before a Justice of the Peace, or a solicitor of the High Court, or the chairman of an education board or of the governing body or controlling authority of a secondary school, technical institute, community college, or teachers college, or of a school's board, and every such Justice, solicitor, and chairman shall have authority to administer and receive any such oath or affirmation.
 
-(3) If any person is employed or continues to be employed, or acts, in a private school in contravention of this section, the managers of that private school commit an offence, and shall be jointly and severally liable on summary conviction to a fine not exceeding 50 pounds.
+(3) If any person is employed or continues to be employed, or acts, in a private school in contravention of this section, the managers of that private school commit an offence, and shall be jointly and severally liable on conviction to a fine not exceeding 50 pounds.
 
 1921–22 No 27 s 11
 
@@ -3417,6 +3417,7 @@ provided that in the last-mentioned case he shall, if the controlling authority 
 - Section 162(2): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 162(2): amended, on 8 November 1974, by section 14(2) of the Education Amendment Act (No 2) 1974 (1974 No 136).
 - Section 162(2): amended, on 20 October 1972, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/34-education-amendment-act-1972.md) of the Education Amendment Act 1972 (1972 No 34).
+- Section 162(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -4425,7 +4426,7 @@ see section 1
 
 ### 1 General
 
-This is a reprint of the Education Act 1964. The reprint incorporates all the amendments to the Act as at 21 December 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Education Act 1964. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -4465,6 +4466,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Education Amendment Act (No 3) 2010 (2010 No 134): [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md)
 
