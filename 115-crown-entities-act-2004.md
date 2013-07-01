@@ -9,9 +9,9 @@ assent: "2004-12-21"
 
 # Crown Entities Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2013-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2013
+**Version as at:** 1 July 2013
 
 **Assent:** 21 December 2004
 
@@ -2533,17 +2533,24 @@ A statutory entity is a public authority for the purpose of the Inland Revenue A
 
 #### 172 Penalties for offences
 
-(1) Every person who commits an offence against [section 171(1)](#DLM330578) is liable on summary conviction,—
+(1) Every person who commits an offence against [section 171(1)](#DLM330578) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $2,000; or
 - (b) in the case of a person or organisation other than an individual, to a fine not exceeding $5,000.
 
-(2) Every person who commits an offence against [section 171(2)](#DLM330578) is liable on summary conviction,—
+(2) Every person who commits an offence against [section 171(2)](#DLM330578) is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 12 months, or to a fine not exceeding $5,000; or
 - (b) in the case of a person or organisation other than an individual, to a fine not exceeding $15,000.
 
 1989 No 44 [s 77](../1989/44-public-finance-act-1989.md#DLM163147)
+
+<details><summary>Amendment history</summary>
+
+- Section 172(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 172(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM330580"></a>
 
@@ -3678,7 +3685,7 @@ A meeting of the board may be held—
 
 ### 1 General
 
-This is a reprint of the Crown Entities Act 2004. The reprint incorporates all the amendments to the Act as at 1 February 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Crown Entities Act 2004. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3726,6 +3733,8 @@ Charities Amendment Act (No 2) 2012 (2012 No 43): [section 16(2)](../2012/43-cha
 Mental Health Commission Amendment Act 2012 (2012 No 42): [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/42-mental-health-commission-amendment-act-2012.md)
 
 New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41): [sections 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md), [34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Education Amendment Act 2011 (2011 No 66): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md)
 
