@@ -9,9 +9,9 @@ assent: "1996-06-04"
 
 # Customs and Excise Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2013-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2013
+**Version as at:** 1 July 2013
 
 **Assent:** 4 June 1996
 
@@ -3404,11 +3404,40 @@ where—
 
 </details>
 
+<a id="DLM5369556"></a>
+
+#### 79AC Rates of duties on motor spirits increased by 3 cents on 1 July in 2013, 2014, and 2015
+
+(1) In accordance with [section 76G(1)](#DLM2676028), this section amends the Excise and Excise-equivalent Duties Table.
+
+(2) A rate in that Table is amended by this section only if the rate is one that is—
+
+- (a) a rate of excise duty or excise-equivalent duty on motor spirits (as defined in subsection (4)); and
+- (b) a rate of that kind expressed either as a rate “per l” or as a rate “per l ms”; and
+- (c) not a component of a rate of that kind that is a component expressed as plus a stated amount “per g of Pb”; and
+- (d) in force immediately before 1 July in 2013, 2014, or 2015.
+
+(3) The rate is on that date replaced with a new rate calculated by adding to the rate the amount of 3 cents.
+
+(4) **Motor spirits**, in this section, means any 1 or more fuels that are, or that contain, motor spirit.
+
+2015-07-01
+
+[Customs and Excise Act 1996](#DLM377336)
+
+Section 79AC is repealed on 1 July 2015 (but without affecting any amendments it makes before or on that date).
+
+<details><summary>Amendment history</summary>
+
+- Section 79AC: inserted, on 1 July 2013, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/24-customs-and-excise-budget-measuresmotor-spirits-amendment-act-2013.md) of the Customs and Excise (Budget Measures—Motor Spirits) Amendment Act 2013 (2013 No 24).
+
+</details>
+
 <a id="DLM378643"></a>
 
 #### 79A Power to alter rates of excise duty and excise-equivalent duty on motor spirits by Order in Council
 
-(1) At any time during the second financial year, or the third financial year, that follows the financial year in which the current rates of excise duty and excise-equivalent duty on motor spirits came into force, the Governor-General may, by Order in Council, reduce or increase any or all of those rates of excise duty and excise-equivalent duty by amending the Excise and Excise-equivalent Duties Table.
+(1) At any time during the second financial year, or the third financial year, that follows the financial year in which any current rates of excise duty and excise-equivalent duty on motor spirits came into force, the Governor-General may, by Order in Council, reduce or increase any or all of those rates of excise duty and excise-equivalent duty by amending the Excise and Excise-equivalent Duties Table.
 
 (2) In this section,—
 
@@ -3420,6 +3449,7 @@ where—
 
 - Section 79A: substituted, on 1 August 2008, by [section 49(2)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313616) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 79A(1): substituted, on 1 January 2010, by [section 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 79A(1): amended, on 1 July 2013, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/24-customs-and-excise-budget-measuresmotor-spirits-amendment-act-2013.md) of the Customs and Excise (Budget Measures—Motor Spirits) Amendment Act 2013 (2013 No 24).
 - Section 79A(2) **financial year**: amended, on 8 December 2009, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 79A(2) **motor spirits**: substituted, on 1 January 2010, by [section 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 
@@ -4644,7 +4674,7 @@ A person is not liable to the imposition of a penalty under [section 128A](#DLM4
 - (b) that person satisfies the chief executive that the person formed a view as to the relevant facts pertaining to the entry which, while incorrect, was reasonable having regard to the information available to that person when the entry was prepared; or
 - (c) that person satisfies the chief executive that he or she acted in good faith on information provided by the importer, exporter, or supplier of the goods to which the entry relates, and reliance on the accuracy or completeness of the information so provided was reasonable in the circumstances; or
 - (d) *\[Repealed\]*
-- (e) an information for an offence against this Act has been laid in relation to the error or omission; or
+- (e) a charging document for an offence against this Act has been filed in relation to the error or omission; or
 - (f) the period between the date of lodgement of the entry of the goods and the date on which the error or omission was first identified exceeds 4 years; or
 - (g) the provisions of [section 127](#DLM378921) apply.
 
@@ -4653,6 +4683,7 @@ A person is not liable to the imposition of a penalty under [section 128A](#DLM4
 - Section 130: amended, on 6 April 2012, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
 - Section 130(c): amended, on 8 December 2009, by [section 16(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 130(d): repealed, on 6 April 2012, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+- Section 130(e): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -5842,7 +5873,7 @@ Where a document in a foreign language is presented to a Customs officer in rela
 
 (5) Where a person is convicted in proceedings for an offence relating to documents or goods to which this section applies, and an order is made under this section, the operation of the order shall be suspended,—
 
-- (a) in any case until the expiration of the time prescribed by the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) or, as the case may require, the time prescribed by the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) for the filing of notice of appeal or of an application for leave to appeal; and
+- (a) in any case until the expiration of the time prescribed by [Part 6](../2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Criminal Procedure Act 2011 for the filing of notice of appeal or of an application for leave to appeal; and
 - (b) where notice of appeal is filed within the time so prescribed, until the determination of the appeal; and
 - (c) where application for leave to appeal is filed within the time so prescribed, until the application is determined and, where leave to appeal is granted, until the determination of the appeal.
 
@@ -5860,6 +5891,7 @@ Where a document in a foreign language is presented to a Customs officer in rela
 - Section 166(2): amended, on 8 December 2009, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 166(4): amended, on 8 December 2009, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 166(4)(b): amended, on 8 December 2009, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 166(5)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -5953,7 +5985,7 @@ A Customs officer may, without warrant, seize and detain goods if—
 
 (3) However, the Customs need not return the goods as provided in subsection (2), and may continue to detain them until the relevant proceedings or requests (including any resulting applications) are determined if, on or before the expiry of the investigation period,—
 
-- (a) an information is laid in respect of the relevant qualifying instrument forfeiture offence (as defined in [section 5(1)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451012) of the Criminal Proceeds (Recovery) Act 2009); or
+- (a) a charging document is filed in respect of the relevant qualifying instrument forfeiture offence (as defined in [section 5(1)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451012) of the Criminal Proceeds (Recovery) Act 2009); or
 - (b) a foreign country makes a request to the Attorney-General under any of the following sections of the [Mutual Assistance in Criminal Matters Act 1992](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056):
   - (i) [section 54](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274473) (relating to a request to enforce a foreign restraining order); and
   - (ii) [section 60](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274483) (relating to an interim foreign restraining order).
@@ -5962,6 +5994,7 @@ A Customs officer may, without warrant, seize and detain goods if—
 
 - Section 166D: inserted, on 2 July 2004, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 166D(3)(a): substituted, on 1 December 2009, by [section 182](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451417) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
+- Section 166D(3)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 166D(3)(b): substituted, on 1 December 2009, by [section 14](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935999) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
 
 </details>
@@ -6161,7 +6194,7 @@ A Customs officer may, without warrant, seize and detain goods if—
 
 (3) Where a Customs officer arrests a person under a power conferred by this section, the officer shall, unless the person is sooner released, as soon as practicable call a constable to his or her aid and deliver the arrested person into the custody of that constable.
 
-(4) If the person delivered into custody is released by a constable without bail pursuant to [section 19A](../1957/87-summary-proceedings-act-1957.md#DLM311305) of the Summary Proceedings Act 1957, the duties under subsections (3) to (5) of that section relating to the laying and filing of an information shall be the duties of a Customs officer and not of a constable.
+(4) If the person so delivered into custody is issued with a summons pursuant to [sections 28](../2011/81-criminal-procedure-act-2011.md#DLM3360071) and [30](../2011/81-criminal-procedure-act-2011.md#DLM3360073) of the Criminal Procedure Act 2011, the duties under [section 31](../2011/81-criminal-procedure-act-2011.md#DLM3360074) of that Act relating to the filing of a charging document are the duties of a Customs officer and not of a constable.
 
 1966 No 19 s 267
 
@@ -6172,6 +6205,7 @@ A Customs officer may, without warrant, seize and detain goods if—
 - Section 174(1A): inserted, on 8 December 2009, by [section 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 174(2): substituted, on 8 December 2009, by [section 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 174(3): amended, on 8 December 2009, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 174(4): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -6494,10 +6528,16 @@ when that area is being, or is about to be, used for any of the purposes for whi
 - (b) having lawful access to any Customs computerised entry processing system, knowingly uses or discloses information obtained from such a computer system for a purpose that is not authorised; or
 - (c) knowing that he or she is not authorised to do so, receives information obtained from any Customs computerised entry processing system, and uses, discloses, publishes, or otherwise disseminates such information.
 
-(2) Every person who commits an offence against this section is liable on conviction on indictment,—
+(2) Every person who commits an offence against this section is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 2 years or to a fine not exceeding $15,000:
 - (b) in the case of a body corporate, to a fine not exceeding $50,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 182(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM379516"></a>
 
@@ -6509,7 +6549,13 @@ when that area is being, or is about to be, used for any of the purposes for whi
 - (b) knowingly damages or impairs any Customs computerised entry processing system; or
 - (c) knowingly damages or impairs any duplicate tape or disc or other medium on which any information obtained from a Customs computerised entry processing system is held or stored otherwise than with the permission of the chief executive.
 
-(2) Every person who commits an offence against this section is liable on conviction on indictment to imprisonment for a term not exceeding 3 years or to a fine not exceeding $25,000.
+(2) Every person who commits an offence against this section is liable on conviction to imprisonment for a term not exceeding 3 years or to a fine not exceeding $25,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 183(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM379517"></a>
 
@@ -7017,9 +7063,15 @@ the person so acting and the person in charge of the craft each commits an offen
 
 (5) Every person commits an offence who, with intent to defeat the purposes of this Act, destroys, alters, or conceals any book, document, or record required to be kept under this Act, or sends or attempts to send out of New Zealand any such book, document, or record.
 
-(6) Every person who commits an offence under subsection (5) is liable on conviction on indictment to imprisonment for a term not exceeding 2 years or to a fine not exceeding $50,000.
+(6) Every person who commits an offence under subsection (5) is liable on conviction to imprisonment for a term not exceeding 2 years or to a fine not exceeding $50,000.
 
 (7) If, in any prosecution for an offence alleged to have been committed against subsection (5), it is proved that the person charged with the offence has destroyed, altered, or concealed any book, document, or record, or has sent, or attempted to send, out of New Zealand, any such book, document, or record, it shall be presumed in the absence of evidence to the contrary that in so doing that person intended to defeat the purposes of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 205(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM379558"></a>
 
@@ -7150,7 +7202,7 @@ For the purposes of this Act,—
 
 (4A) However, it is a defence in a prosecution for an offence relating to an export of goods prohibited by or under [section 56(1)(c)](#DLM378465) if the defendant proves that, through no fault of the relevant exporter, the relevant exporter did not actually receive the Secretary's notice of the prohibition sent under section 56(2D).
 
-(5) Every person who commits an offence against subsection (1A) is liable on conviction on indictment,—
+(5) Every person who commits an offence against subsection (1A) is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 5 years; or
 - (b) in the case of a body corporate, to a fine not exceeding $100,000.
@@ -7173,6 +7225,7 @@ For the purposes of this Act,—
 - Section 209(3): amended, on 6 March 2007, by [section 20(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 209(4A): inserted, on 6 March 2007, by [section 20(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 209(5): added, on 22 February 2005, by [section 42(5)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333751) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 209(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 209(6): added, on 22 February 2005, by [section 42(5)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333751) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 
 </details>
@@ -7466,15 +7519,19 @@ An attempt to commit an offence against this Act is an offence punishable in the
 
 #### 220 Offences punishable on summary conviction
 
-Except where this Act otherwise provides, every offence against this Act, or against any regulations made under this Act, is punishable on summary conviction.
+<details><summary>Amendment history</summary>
 
-1966 No 19 s 258
+- Section 220: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM379905"></a>
 
-#### 221 Laying of information
+#### 221 Filing of charging document
 
-(1) Every information under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) for any offence against this Act (other than one for an offence against [section 216](#DLM379598) of this Act) must be laid by—
+(1) Proceedings for any offence against this Act (other than for an offence against [section 216](#DLM379598)) must be commenced by—
 
 - (a) the chief executive; or
 - (b) any Customs officer nominated by the chief executive; or
@@ -7482,15 +7539,19 @@ Except where this Act otherwise provides, every offence against this Act, or aga
 
 (2) Any Customs officer or agent or employee of the Customs purporting to act pursuant to a nomination of the chief executive under subsection (1)(b) or (c) is, in the absence of proof to the contrary, presumed to have been so nominated.
 
-(3) An information under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) for an offence against [section 216](#DLM379598) of this Act must be laid by the Registrar of a Customs Appeal Authority.
+(3) Proceedings for an offence against [section 216](#DLM379598) of this Act must be commenced by the Registrar of a Customs Appeal Authority.
 
-(4) Any information for an offence against this Act may, despite anything to the contrary in the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), be laid at any time within 5 years after the date of the offence.
+(4) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this Act ends on the date that is 5 years after the date on which the offence was committed.
 
 1966 No 19 ss 259, 260
 
 <details><summary>Amendment history</summary>
 
 - Section 221: substituted, on 8 December 2009, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 221 heading: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 221(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 221(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 221(4): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -7517,7 +7578,7 @@ Except where this Act otherwise provides, every offence against this Act, or aga
   - (ii) in circumstances that the chief executive is satisfied would not amount to more than minor offending:
 - (b) an offence against this Act that is not punishable by imprisonment.
 
-(2) At any time before an information is laid against a person for an offence to which this section applies, the chief executive may accept from the person—
+(2) At any time before a charging document has been filed against a person for an offence to which this section applies, the chief executive may accept from the person—
 
 - (a) a written admission that he or she committed the offence; and
 - (b) a request that the offence be dealt with summarily by the chief executive; and
@@ -7538,6 +7599,7 @@ Except where this Act otherwise provides, every offence against this Act, or aga
 - Section 223: substituted, on 9 October 2002, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
 - Section 223(1): replaced, on 6 April 2012, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
 - Section 223(2): replaced, on 6 April 2012, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+- Section 223(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 223(2A): inserted, on 6 April 2012, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
 - Section 223(2B): inserted, on 6 April 2012, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
 - Section 223(3): amended, on 6 April 2012, by [section 24(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
@@ -7954,7 +8016,7 @@ All the provisions of this Act with respect to the forfeiture of goods extend an
 
 #### 239 Burden of proof
 
-(1) In any proceedings under this Act instituted by or on behalf of or against the Crown (other than a prosecution for an indictable offence) every allegation made on behalf of the Crown in any statement of claim, statement of defence, plea, or information, that relates to—
+(1) In any proceedings under this Act instituted by or on behalf of or against the Crown (other than a prosecution for an offence against [section 182(2)](#DLM379515), [183(2)](#DLM379516), [205(6)](#DLM379557), or [209(5)](#DLM379566)) every allegation made on behalf of the Crown in any statement of claim, statement of defence, plea, or charge, that relates to—
 
 - (a) the identity or nature of any goods; or
 - (b) the value of any goods for duty; or
@@ -7973,13 +8035,25 @@ shall be presumed to be true unless the contrary is proved.
 
 1966 No 19 s 299
 
+<details><summary>Amendment history</summary>
+
+- Section 239(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM379941"></a>
 
 #### 240 Documents made overseas
 
-In any proceeding under this Act (other than a prosecution for an indictable offence) the court may admit in evidence as proof of any fact in issue a document made in a country outside New Zealand, whether the document is legally admissible as evidence in other proceedings or not.
+In any proceeding under this Act (other than a prosecution for an offence against [section 182(1)](#DLM379515), [183(1)](#DLM379516), [205(5)](#DLM379557), or [209(1A)](#DLM379566)) the court may admit in evidence as proof of any fact in issue a document made in a country outside New Zealand, whether the document is legally admissible as evidence in other proceedings or not.
 
 1966 No 19 s 302
+
+<details><summary>Amendment history</summary>
+
+- Section 240: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM379942"></a>
 
@@ -8223,13 +8297,19 @@ Every witness giving evidence, and every counsel or agent or other person appear
 
 #### 265 Witnesses' allowances
 
-(1) Every witness attending the hearing to give evidence pursuant to a summons shall be entitled to be paid witnesses' fees, allowances, and travelling expenses according to the scales for the time being prescribed by regulations made under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), and those regulations shall apply accordingly.
+(1) Every witness attending the hearing to give evidence pursuant to a summons shall be entitled to be paid witnesses' fees, allowances, and travelling expenses according to the scales for the time being prescribed by regulations made under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902), and those regulations shall apply accordingly.
 
 (2) On each occasion on which the Authority issues a summons under [section 262](#DLM379967), the Authority shall fix an amount which, on the service of the summons, or at some other reasonable time before the date on which the witness is required to attend, shall be paid or tendered to the witness.
 
 (3) The amount fixed under subsection (2) shall be the estimated amount of the allowances and travelling expenses to which, in the opinion of the Authority, the witness will be entitled according to the prescribed scales if the witness attends at the time and place specified in the summons.
 
 (4) The whole or part of any amount fixed under subsection (2) may, with the consent of the witness, be paid or tendered in the form of vouchers or tickets.
+
+<details><summary>Amendment history</summary>
+
+- Section 265(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM379971"></a>
 
@@ -8639,7 +8719,7 @@ In [sections 280D](#DLM380121) and [280E](#DLM380123), unless the context otherw
 - (a) a fine within the meaning of [section 79](../1957/87-summary-proceedings-act-1957.md#DLM311866) of the Summary Proceedings Act 1957:
 - (b) a fine to which [section 19](../1961/43-crimes-act-1961.md#DLM328088) of the Crimes Act 1961 applies:
 - (c) a fine to which [section 43](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM24025) or [45](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM24040) of the Misuse of Drugs Amendment Act 1978 applies:
-- (d) a fine to which [section 28I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 applies:
+- (d) *\[Repealed\]*
 - (e) any amount payable under [section 138A(1)](../2002/9-sentencing-act-2002.md#DLM2602799) of the Sentencing Act 2002
 
 **fines enforcement action** includes the execution of a warrant to arrest a person in respect of the non-payment of the whole, or of any part, of any fine
@@ -8660,6 +8740,7 @@ In [sections 280D](#DLM380121) and [280E](#DLM380123), unless the context otherw
 - Section 280C **amount of reparation**: inserted, on 13 February 2012, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/36-customs-and-excise-amendment-act-2011.md) of the Customs and Excise Amendment Act 2011 (2011 No 36).
 - Section 280C **authorised officer** paragraph (b): amended, on 8 December 2009, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 280C **fine**: replaced, on 13 February 2012, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/36-customs-and-excise-amendment-act-2011.md) of the Customs and Excise Amendment Act 2011 (2011 No 36).
+- Section 280C **fine** paragraph (d): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 280C **reparation**: repealed, on 13 February 2012, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/36-customs-and-excise-amendment-act-2011.md) of the Customs and Excise Amendment Act 2011 (2011 No 36).
 
 </details>
@@ -11686,7 +11767,7 @@ Sections 231 to 235 of the principal Act, as in force before the commencement of
 
 ### 1 General
 
-This is a reprint of the Customs and Excise Act 1996. The reprint incorporates all the amendments to the Act as at 30 March 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Customs and Excise Act 1996. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -11727,6 +11808,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+[Customs and Excise (Budget Measures—Motor Spirits) Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/24-customs-and-excise-budget-measuresmotor-spirits-amendment-act-2013.md) (2013 No 24)
+
 Student Loan Scheme Amendment Act 2013 (2013 No 10): [sections 47–49](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683020)
 
 [Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/77-customs-and-excise-tobacco-productsbudget-measures-amendment-act-2012.md) (2012 No 77)
@@ -11734,6 +11817,8 @@ Student Loan Scheme Amendment Act 2013 (2013 No 10): [sections 47–49](../2013/
 [Customs and Excise Amendment Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) (2012 No 25)
 
 Search and Surveillance Act 2012 (2012 No 24): [sections 221–229](../2012/24-search-and-surveillance-act-2012.md#DLM2136947)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Student Loan Scheme Act 2011 (2011 No 62): [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446)
 
