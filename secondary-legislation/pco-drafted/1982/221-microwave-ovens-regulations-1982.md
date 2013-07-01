@@ -10,9 +10,9 @@ gazetted: "1982-09-30"
 
 # Microwave Ovens Regulations 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1982/221-microwave-ovens-regulations-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1982/221-microwave-ovens-regulations-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1982/221-microwave-ovens-regulations-1982.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1982/221/en/1982-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1982/221-microwave-ovens-regulations-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1982/221-microwave-ovens-regulations-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1982/221-microwave-ovens-regulations-1982.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1982/221/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 1982
+**Version as at:** 1 July 2013
 
 David Beattie, Governor-General
 
@@ -104,7 +104,13 @@ In these regulations, unless the context otherwise requires,—
 - (a) acts in contravention of or fails in any respect to comply with any provision of [regulation 3](#DLM82944) or [regulation 4](#DLM82945) or [regulation 6(2)](#DLM82947); or
 - (b) makes any statement (whether in a certificate or not and whether in writing or not) to any person for the purposes of these regulations which he knows to be false at the time of making the statement.
 
-(2) Every person who commits an offence against these regulations is liable on summary conviction to a fine not exceeding $500 and, if the offence is a continuing one, to a further fine not exceeding $50 for every day on which the offence has continued.
+(2) Every person who commits an offence against these regulations is liable on conviction to a fine not exceeding $500 and, if the offence is a continuing one, to a further fine not exceeding $50 for every day on which the offence has continued.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM82947"></a>
 
@@ -140,26 +146,6 @@ In these regulations, unless the context otherwise requires,—
 
 P G Millen,<br>Clerk of the Executive Council.
 
-<a id="DLM82953"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations are made pursuant to [section 119(d)](../../../act/public/1956/65-health-act-1956.md#DLM308408) of the Health Act 1956, and impose certain controls on the sale and use of microwave ovens.
-
-*[Regulation 1](#DLM82930)* relates to the Title and commencement of the regulations. The regulations come into force on 1 April 1983.
-
-*[Regulation 2](#DLM82931)* defines certain terms used in the regulations.
-
-*[Regulation 3](#DLM82944)* prescribes certain technical standards in respect of microwave ovens, and prohibits the manufacturer or importer of such an oven from selling it or permitting any person to use it unless it complies with those standards.
-
-*[Regulation 4](#DLM82945)* relates to the servicing of microwave ovens. If the person doing the servicing is unable to bring the oven up to the prescribed standard, he must give a written warning to the owner of each respect in which the oven does not comply with the standard.
-
-*[Regulation 5](#DLM82946)* prescribes certain offences against the regulations.
-
-*[Regulation 6](#DLM82947)* specifies the requirements that relate to existing microwave ovens. Generally, such ovens are exempt from the standards prescribed by *[regulation 3](#DLM82944)*, except that relating to the maximum power density at which radiation may be emitted under the prescribed test conditions and at the prescribed distances.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 30 September 1982.
@@ -168,7 +154,7 @@ Date of notification in *Gazette*: 30 September 1982.
 
 ### 1 General
 
-This is a reprint of the Microwave Ovens Regulations 1982. The reprint incorporates all the amendments to the regulations as at 1 October 1982, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Microwave Ovens Regulations 1982. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -208,3 +194,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
