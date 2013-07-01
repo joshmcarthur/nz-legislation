@@ -9,9 +9,9 @@ assent: "1992-10-27"
 
 # Health and Safety in Employment Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/96-health-and-safety-in-employment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/96-health-and-safety-in-employment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/96/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/96-health-and-safety-in-employment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/96-health-and-safety-in-employment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/96/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 1 July 2013
 
 **Assent:** 27 October 1992
 
@@ -78,11 +78,11 @@ An Act to reform the law relating to the health and safety of employees, and oth
 **enforcement action** means,—
 
 - (a) in relation to an inspector,—
-  - (i) the laying of an information under this Act; or
+  - (i) the filing of a charging document under this Act; or
   - (ii) the issuing of an infringement notice under this Act; or
   - (iii) the making of an application for a compliance order; and
 - (b) in relation to a person other than an inspector,—
-  - (i) the laying of an information under this Act; or
+  - (i) the filing of a charging document under this Act; or
   - (ii) the making of an application for a compliance order
 
 **facility** includes amenity and equipment
@@ -240,6 +240,8 @@ and **unsafe** and **safety** have corresponding meanings
 - Section 2(1) **employer**: substituted, on 18 October 2002, by [section 23(2)](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156493) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
 - Section 2(1) **employer**: amended, on 5 May 2003, by [section 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 - Section 2(1) **enforcement action**: inserted, on 5 May 2003, by [section 4(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 2(1) **enforcement action** paragraph (a)(i): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 2(1) **enforcement action** paragraph (b)(i): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 2(1) **harm**: substituted, on 5 May 2003, by [section 4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 - Section 2(1) **hazard**: substituted, on 5 May 2003, by [section 4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 - Section 2(1) **hazard notice**: inserted, on 5 May 2003, by [section 4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
@@ -1887,18 +1889,20 @@ the person commits an offence against this Act.
 
 #### 50 Other offences
 
-(1) Every person commits an offence, and is liable on summary conviction to a fine not exceeding $250,000, who fails to comply with the requirements of—
+(1) Every person commits an offence, and is liable on conviction to a fine not exceeding $250,000, who fails to comply with the requirements of—
 
 - (a) a provision of [Part 2](#DLM279211) other than [section 16(3)](#DLM279233); or
 - (b) [section 19B](#DLM279245), [section 25](#DLM279288), [section 26](#DLM279295), [section 37(2)](#DLM279630), [section 39(5)](#DLM279633), [section 42(1)](#DLM279636), [section 43](#DLM279637), [section 47](#DLM279653), [section 48](#DLM279654), [section 56I(2)](#DLM279911), [section 58](#DLM279916), or [clause 6](#DLM279962) of Schedule 1A; or
 - (c) a provision of any regulations made under this Act, or continued in force by [section 24](#DLM279285), declared by the regulations to be a provision to which this section applies.
 
-(2) Every person who fails to comply with [section 16(3)](#DLM279233) commits an offence, and is liable on summary conviction to a fine not exceeding $10,000.
+(2) Every person who fails to comply with [section 16(3)](#DLM279233) commits an offence, and is liable on conviction to a fine not exceeding $10,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 50(1): substituted, on 5 May 2003, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 50(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 50(2): added, on 18 March 1998, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/3-health-and-safety-in-employment-amendment-act-1998.md) of the Health and Safety in Employment Amendment Act 1998 (1998 No 3).
+- Section 50(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1987,32 +1991,37 @@ In a matter involving an infringement notice or in a prosecution for an offence 
 
 <a id="DLM279675"></a>
 
-#### 54A Laying information
+#### 54A Filing charging document
 
-(1) An inspector may lay an information in respect of an offence under this Act unless an infringement notice has been issued to the same defendant in respect of the same matter.
+(1) An inspector may file a charging document in respect of an offence under this Act unless an infringement notice has been issued to the same defendant in respect of the same matter.
 
-(2) A person other than an inspector may lay an information in respect of an offence under this Act only if—
+(2) A person other than an inspector may file a charging document in respect of an offence under this Act only if—
 
 - (a) an inspector or another person has not taken enforcement action against any possible defendant in respect of the same matter; and
 - (b) an enforcement authority has not taken prosecution action under any other Act against any possible defendant in respect of the same incident, situation, or set of circumstances; and
 - (c) any person has received notification from the Secretary under [section 54(2)](#DLM279669) that an inspector has not and will not take enforcement action against any possible defendant in respect of the same matter.
 
-(3) Despite subsection (2)(b), a person may lay an information even though an enforcement authority has taken prosecution action if—
+(3) Despite subsection (2)(b), a person may file a charging document even though an enforcement authority has taken prosecution action if—
 
-- (a) the person has leave of the court to lay the information; and
+- (a) the person has leave of the court to file the charging document; and
 - (b) subsection (2)(a) and (c) is complied with.
 
 <details><summary>Amendment history</summary>
 
 - Section 54A: inserted, on 5 May 2003, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 54A heading: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 54A(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 54A(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 54A(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 54A(3)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
 <a id="DLM279677"></a>
 
-#### 54B Time limit for laying information
+#### 54B Time limit for filing charging document
 
-(1) An information in respect of an offence against this Act may be laid at any time within 6 months after the earlier of—
+(1) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this Act ends on the date that is 6 months after the earlier of—
 
 - (a) the date when the incident, situation, or set of circumstances to which the offence relates first became known to an inspector; or
 - (b) the date when the incident, situation, or set of circumstances to which the offence relates should reasonably have become known to an inspector.
@@ -2021,26 +2030,26 @@ In a matter involving an infringement notice or in a prosecution for an offence 
 
 <details><summary>Amendment history</summary>
 
-- Section 54B: inserted, on 5 May 2003, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 54B: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
 <a id="DLM279679"></a>
 
-#### 54C Extension of time for person other than inspector to lay information
+#### 54C Extension of time for person other than inspector to file charging document
 
 (1) This section applies if—
 
 - (a) an inspector or another person has not taken enforcement action in respect of a matter; and
 - (b) the Secretary has notified relevant persons under [section 54(2)(a)](#DLM279669) that an inspector has not and will not take enforcement action against any possible defendant in respect of the matter.
 
-(2) On application, the District Court may extend the time for a person other than an inspector to lay an information.
+(2) On application, the District Court may extend the time for a person other than an inspector to file a charging document.
 
 (3) An application under subsection (2) must be made within 1 month after receiving notice from the Secretary under subsection (1)(b).
 
 (4) The court must not grant an extension of time unless it is satisfied—
 
-- (a) that another person wishes to decide whether to lay an information in respect of that matter; and
+- (a) that another person wishes to decide whether to file a charging document in respect of that matter; and
 - (b) it is unreasonable, having regard to the time taken by an inspector to respond to the matter, to expect, or to have expected, the person to make that decision before the 6-month period referred to in [section 54B](#DLM279677) expires; and
 - (c) an application under [section 54D](#DLM279681) has not been made.
 
@@ -2048,40 +2057,51 @@ In a matter involving an infringement notice or in a prosecution for an offence 
 
 - (a) the person seeking the extension:
 - (b) any proposed defendant:
-- (c) any other person who has an interest in whether or not an information should be laid, being a person described in [section 54(1)](#DLM279669).
+- (c) any other person who has an interest in whether or not a charging document should be filed, being a person described in [section 54(1)](#DLM279669).
 
 <details><summary>Amendment history</summary>
 
 - Section 54C: inserted, on 5 May 2003, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 54C heading: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 54C(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 54C(4)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 54C(5)(c): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
 <a id="DLM279681"></a>
 
-#### 54D Extension of time if inspector needs longer to decide whether to lay information
+#### 54D Extension of time if inspector needs longer to decide whether to file charging document
 
-(1) This section applies if an inspector considers that he or she will not be able to lay an information by the end of the 6-month period referred to in [section 54B](#DLM279677).
+(1) This section applies if an inspector considers that he or she will not be able to file a charging document by the end of the 6-month period referred to in [section 54B](#DLM279677).
 
-(2) On application, the District Court may extend the time for laying an information.
+(2) On application, the District Court may extend the time for filing a charging document.
 
 (3) An application under subsection (2) must be made within the 6-month period.
 
 (4) The court must not grant an extension unless it is satisfied that—
 
-- (a) an inspector reasonably requires longer than the 6-month period to decide whether to lay an information; and
+- (a) an inspector reasonably requires longer than the 6-month period to decide whether to file a charging document; and
 - (b) the reason for requiring the longer period is that the investigation of the events and issues surrounding the alleged offence is complex or time consuming; and
-- (c) it is in the public interest in the circumstances that an information is able to be laid after the 6-month period expires; and
-- (d) laying the information after the 6-month period expires will not unfairly prejudice the proposed defendant in defending the charge.
+- (c) it is in the public interest in the circumstances that a charging document is able to be filed after the 6-month period expires; and
+- (d) filing the charging document after the 6-month period expires will not unfairly prejudice the proposed defendant in defending the charge.
 
 (5) The court must give the following persons an opportunity to be heard:
 
 - (a) the person seeking the extension:
 - (b) the proposed defendant:
-- (c) any other person who has an interest in whether or not an information should be laid, being a person described in [section 54(1)](#DLM279669).
+- (c) any other person who has an interest in whether or not a charging document should be filed, being a person described in [section 54(1)](#DLM279669).
 
 <details><summary>Amendment history</summary>
 
 - Section 54D: inserted, on 5 May 2003, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 54D heading: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 54D(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 54D(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 54D(4)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 54D(4)(c): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 54D(4)(d): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 54D(5)(c): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2101,27 +2121,31 @@ Nothing in this Act prevents the taking of enforcement action by an inspector or
 
 #### 55 Other provisions relating to offences
 
-(1) An information laid by an inspector in respect of any offence against this Act may be proceeded with and conducted by the informant, any other inspector, or any other person permitted by the court to proceed with and conduct it.
+(1) A proceeding commenced by an inspector in respect of any offence against this Act may be proceeded with and conducted by that inspector, any other inspector, or any other person permitted by the court to proceed with and conduct it.
 
 (2) For the purposes of subsection (1), no person shall be called on to prove that—
 
 - (a) the person is an inspector; or
-- (b) an information was laid by an inspector.
+- (b) proceedings were commenced by an inspector.
 
-(3) In any proceedings for an offence against this Act in respect of a duty imposed by this Act on employers or persons who control places of work, it is enough to state the name or title under which a person who or that is ostensibly an employer or such a person is usually known or appears to carry on business; and the court may from time to time amend the indictment or information as to the actual name of the defendant.
+(3) In any proceedings for an offence against this Act in respect of a duty imposed by this Act on employers or persons who control places of work, it is enough to state the name or title under which a person who or that is ostensibly an employer or such a person is usually known or appears to carry on business; and the court may from time to time amend the charge as to the actual name of the defendant.
 
 (3A) Subsection (3) is subject to [section 3(2)](#DLM279187).
 
 (4) In addition to any penalty imposed, a court may require a person convicted of an offence against this Act to remedy any matter in respect of which the person was convicted.
 
-(5) An inspector may lay an information for an offence against the Department of Labour, or any other agency designated under [section 28B](#DLM279606) to administer this Act, only with the authority of the Solicitor-General.
+(5) An inspector may file a charging document for an offence against the Department of Labour, or any other agency designated under [section 28B](#DLM279606) to administer this Act, only with the authority of the Solicitor-General.
 
 (6) If the Solicitor-General gives authority under subsection (5), the inspector must be represented in the proceedings by the Crown Solicitor.
 
 <details><summary>Amendment history</summary>
 
+- Section 55(1): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 55(2)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 55(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 55(3A): inserted, on 18 October 2002, by [section 26](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM157101) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
 - Section 55(5): added, on 5 May 2003, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 55(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 55(6): added, on 5 May 2003, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 
 </details>
@@ -2247,7 +2271,7 @@ A person has had prior warning of an infringement offence if the person has been
 - (a) by delivering it personally to the person who appears to have committed the infringement offence; or
 - (b) by sending it by post, addressed to the person at the person's last known place of residence or business.
 
-(3) For the purposes of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), an infringement notice must be treated as having been served on the person on the date it was posted.
+(3) An infringement notice must be treated as having been served on the person on the date it was posted.
 
 (4) An infringement notice must be in the prescribed form and must contain—
 
@@ -2268,6 +2292,7 @@ A person has had prior warning of an infringement offence if the person has been
 <details><summary>Amendment history</summary>
 
 - Section 56E: inserted, on 5 May 2003, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 56E(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3433,7 +3458,7 @@ The principal Act continues to apply as if this Act had not been passed in respe
 
 ### 1 General
 
-This is a reprint of the Health and Safety in Employment Act 1992. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Health and Safety in Employment Act 1992. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3473,6 +3498,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Environmental Protection Authority Act 2011 (2011 No 14): [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997)
 
