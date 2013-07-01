@@ -10,9 +10,9 @@ gazetted: "2009-02-26"
 
 # Kahurangi National Park Bylaws 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/14-kahurangi-national-park-bylaws-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/14-kahurangi-national-park-bylaws-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/14-kahurangi-national-park-bylaws-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/14/en/2011-04-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/14-kahurangi-national-park-bylaws-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/14-kahurangi-national-park-bylaws-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/14-kahurangi-national-park-bylaws-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/14/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 April 2011
+**Version as at:** 1 July 2013
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -517,7 +517,13 @@ A person commits an offence against these bylaws if the person breaches or fails
 
 #### 22 Penalties
 
-A person who commits an offence against these bylaws is liable, on summary conviction, to a fine not exceeding $500.
+A person who commits an offence against these bylaws is liable, on conviction, to a fine not exceeding $500.
+
+<details><summary>Amendment history</summary>
+
+- Bylaw 22: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1679808"></a>
 
@@ -661,7 +667,7 @@ Date of notification in *Gazette*: 26 February 2009.
 
 ### 1 General
 
-This is a reprint of the Kahurangi National Park Bylaws 2009. The reprint incorporates all the amendments to the bylaws as at 21 April 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Kahurangi National Park Bylaws 2009. The reprint incorporates all the amendments to the bylaws as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -701,5 +707,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Kahurangi National Park Amendment Bylaws 2011](../2011/57-kahurangi-national-park-amendment-bylaws-2011.md#DLM3601134) (SR 2011/57)
