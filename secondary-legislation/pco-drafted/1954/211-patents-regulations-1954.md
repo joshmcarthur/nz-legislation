@@ -10,9 +10,9 @@ gazetted: "1954-12-09"
 
 # Patents Regulations 1954
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1954/211-patents-regulations-1954.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1954/211-patents-regulations-1954.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1954/211-patents-regulations-1954.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1954/211/en/2007-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1954/211-patents-regulations-1954.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1954/211-patents-regulations-1954.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1954/211-patents-regulations-1954.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1954/211/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2007
+**Version as at:** 1 July 2013
 
 C W M Norrie, Governor-General
 
@@ -1349,7 +1349,13 @@ In any proceedings before the Commissioner under the Act or these regulations, t
 
 #### 147 Penalty for non-compliance with summons
 
-Any person upon whom any such summons is served, and to whom at the same time payment or tender of his expenses is made in accordance with the scale referred to in [regulation 148](#DLM7699) and who fails to attend or to give evidence or to produce any such books, deeds, papers, or other writings in accordance with the terms of the summons, shall be liable on summary conviction to a fine not exceeding £20 for each such default.
+Any person upon whom any such summons is served, and to whom at the same time payment or tender of his expenses is made in accordance with the scale referred to in [regulation 148](#DLM7699) and who fails to attend or to give evidence or to produce any such books, deeds, papers, or other writings in accordance with the terms of the summons, shall be liable on conviction to a fine not exceeding £20 for each such default.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 147: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM7699"></a>
 
@@ -3160,7 +3166,7 @@ Date of notification in *Gazette*: 9 December 1954.
 
 ### 1 General
 
-This is a reprint of the Patents Regulations 1954. The reprint incorporates all the amendments to the regulations as at 1 August 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Patents Regulations 1954. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3200,6 +3206,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Evidence Act 2006 (2006 No 69): [section 216](../../../act/public/2006/69-evidence-act-2006.md#DLM394552)
 
