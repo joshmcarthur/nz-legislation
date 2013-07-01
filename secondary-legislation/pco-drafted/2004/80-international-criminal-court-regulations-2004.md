@@ -10,9 +10,9 @@ gazetted: "2004-04-01"
 
 # International Criminal Court Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/80-international-criminal-court-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/80-international-criminal-court-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/80-international-criminal-court-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/80/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/80-international-criminal-court-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/80-international-criminal-court-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/80-international-criminal-court-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/80/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 1 July 2013
 
 Silvia Cartwright, Governor-General
 
@@ -64,9 +64,15 @@ SR 1999/238 [r 2](../1999/238-extradition-regulations-1999.md#DLM289937)
 
 (3) Strict compliance with the prescribed forms is not necessary and substantial compliance, or such compliance as the particular circumstances of the case allow, is sufficient.
 
-(4) If there is no prescribed form, the parties or the court may devise an appropriate form, using as guides the forms prescribed by these regulations and the [Summary Proceedings Regulations 1958](../1958/38-summary-proceedings-regulations-1958.md#DLM11295).
+(4) If there is no prescribed form, the parties or the court may devise an appropriate form, using as guides the forms prescribed by these regulations.
 
 SR 1999/238 [r 3](../1999/238-extradition-regulations-1999.md#DLM289939)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(4): amended, on 1 July 2013, by [regulation 15](../2013/183-summary-proceedings-amendment-regulations-2013.md#DLM5185637) of the Summary Proceedings Amendment Regulations 2013 (SR 2013/183).
+
+</details>
 
 <a id="DLM252052"></a>
 
@@ -84,19 +90,27 @@ SR 1999/238 [r 4](../1999/238-extradition-regulations-1999.md#DLM289940)
 
 (1) If the Attorney-General authorises the taking of evidence under [section 82(2)](../../../act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM64468) of the Act, a District Court Judge may issue a summons using [Form ICC 10](#DLM252082) requiring the person to whom it is addressed to attend at the time and place specified in the summons to give evidence.
 
-(2) Every summons issued under subclause (1) must be served on the person to whom it is addressed in accordance with [section 24](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311378) of the Summary Proceedings Act 1957 as if references in that section to the defendant were references to the person required to be served.
+(2) Every summons issued under subclause (1) must be served on the person to whom it is addressed in accordance with rules in relation to service of a summons made under the [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902) that apply (with all necessary modifications).
 
 SR 1993/92 [r 4(1), (2)](../1993/92-mutual-assistance-in-criminal-matters-regulations-1993.md#DLM173034)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM252054"></a>
 
 #### 7 Witnesses expenses
 
-(1) No person who is required under a summons issued under [regulation 6](#DLM252053) or an order under [section 84(1)](../../../act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM64470) of the Act to travel more than 15 km to appear before a Judge is bound to attend unless travelling expenses in accordance with the scale prescribed by the [Witnesses and Interpreters Fees Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/124-witnesses-and-interpreters-fees-regulations-1974.md) are tendered to him or her.
+<details><summary>Amendment history</summary>
 
-(2) Every person attending a District Court upon a summons issued under [regulation 6](#DLM252053) or an order under [section 84(1)](../../../act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM64470) of the Act is entitled to receive such fees, allowances, and travelling expenses as the court directs in accordance with the scale set out in the [Witnesses and Interpreters Fees Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/124-witnesses-and-interpreters-fees-regulations-1974.md).
+- Regulation 7: revoked, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
-SR 1993/92 [rr 4(3)](../1993/92-mutual-assistance-in-criminal-matters-regulations-1993.md#DLM173034), [5](../1993/92-mutual-assistance-in-criminal-matters-regulations-1993.md#DLM173036)
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM252055"></a>
 
@@ -829,7 +843,7 @@ Date of notification in *Gazette*: 1 April 2004.
 
 ### 1 General
 
-This is a reprint of the International Criminal Court Regulations 2004. The reprint incorporates all the amendments to the regulations as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the International Criminal Court Regulations 2004. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -870,7 +884,11 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+Summary Proceedings Amendment Regulations 2013 (SR 2013/181): [regulation 15](../2013/183-summary-proceedings-amendment-regulations-2013.md#DLM5185637)
+
 [International Criminal Court Amendment Regulations 2012](../2012/238-international-criminal-court-amendment-regulations-2012.md#DLM4686534) (SR 2012/238)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349)
 
