@@ -10,9 +10,9 @@ gazetted: "2002-12-18"
 
 # Engineering Associates Fees Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/416-engineering-associates-fees-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/416-engineering-associates-fees-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/416-engineering-associates-fees-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/416/en/2006-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/416-engineering-associates-fees-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/416-engineering-associates-fees-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/416-engineering-associates-fees-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/416/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2006
+**Version as at:** 1 July 2013
 
 Silvia Cartwright, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Department of Building and Housing.
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [section 35](../../../act/public/1961/70-engineering-associates-act-1961.md#DLM337519) of the Engineering Associates Act 1961, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -71,12 +71,14 @@ The Engineering Associates Fees Regulations 1987 (SR 1987/413) are revoked.
 |  |  |
 | --- | --- |
 | **Matters for which fee payable** | **Fee** |
-| For an application for registration | $100 |
-| For annual registration<br>- less $10 after first year of registration if fee paid before 1 July | $60 |
+| For an application for registration | $150 |
+| For annual registration<br>- less $10 after first year of registration if fee paid before 1 July | $95 |
 
 <details><summary>Amendment history</summary>
 
-- Schedule: amended, on 1 April 2006, by [regulation 3](../2006/34-engineering-associates-fees-amendment-regulations-2006.md#DLM368787) of the Engineering Associates Fees Amendment Regulations 2006 (SR 2006/34).
+- Schedule: amended, on 1 July 2013, by [regulation 4(1)](../2013/51-engineering-associates-fees-amendment-regulations-2013.md#DLM5062917) of the Engineering Associates Fees Amendment Regulations 2013 (SR 2013/51).
+- Schedule: amended, on 1 July 2013, by [regulation 4(2)](../2013/51-engineering-associates-fees-amendment-regulations-2013.md#DLM5062917) of the Engineering Associates Fees Amendment Regulations 2013 (SR 2013/51).
+- Schedule: amended, on 1 April 2006, by [regulation 3(c)](../2006/34-engineering-associates-fees-amendment-regulations-2006.md#DLM368787) of the Engineering Associates Fees Amendment Regulations 2006 (SR 2006/34).
 
 </details>
 
@@ -90,9 +92,9 @@ Date of notification in *Gazette*: 18 December 2002.
 
 ### 1 General
 
-This is a reprint of the Engineering Associates Fees Regulations 2002. The reprint incorporates all the amendments to the regulations as at 1 April 2006, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Engineering Associates Fees Regulations 2002. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -130,5 +132,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Engineering Associates Fees Amendment Regulations 2013](../2013/51-engineering-associates-fees-amendment-regulations-2013.md#DLM5062909) (SR 2013/51)
 
 [Engineering Associates Fees Amendment Regulations 2006](../2006/34-engineering-associates-fees-amendment-regulations-2006.md#DLM368779) (SR 2006/34)
