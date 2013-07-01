@@ -9,9 +9,9 @@ assent: "1972-10-20"
 
 # Testing Laboratory Registration Act 1972
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/36-testing-laboratory-registration-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1972/36-testing-laboratory-registration-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1972/36-testing-laboratory-registration-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/public/1972/36/en/2006-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/36-testing-laboratory-registration-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1972/36-testing-laboratory-registration-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1972/36-testing-laboratory-registration-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/public/1972/36/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 September 2006
+**Version as at:** 1 July 2013
 
 **Assent:** 20 October 1972
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Economic Development.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 Title
 
@@ -531,13 +531,19 @@ For the purpose of providing funds for the exercise of the functions of the Coun
 
 (1) Every person commits an offence against this Act who makes any statement or representation, whether in writing or not, or uses any mark with reference to any goods, which conveys or is likely to convey the impression that a testing laboratory which is not registered under this Act is so registered.
 
-(2) Every person who commits an offence against this Act for which no specific penalty is provided elsewhere than in this section, shall be liable on summary conviction to a fine not exceeding $200 and, in the case of a continuing offence, to a further fine not exceeding $10 for every day on which the offence is continued.
+(2) Every person who commits an offence against this Act for which no specific penalty is provided elsewhere than in this section, shall be liable on conviction to a fine not exceeding $200 and, in the case of a continuing offence, to a further fine not exceeding $10 for every day on which the offence is continued.
+
+<details><summary>Amendment history</summary>
+
+- Section 30(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Testing Laboratory Registration Act 1972. The reprint incorporates all the amendments to the Act as at 26 September 2006, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Testing Laboratory Registration Act 1972. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -577,6 +583,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Testing Laboratory Registration Amendment Act 2006 (2006 No 45)
 
