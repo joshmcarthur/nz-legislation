@@ -9,9 +9,9 @@ assent: "1987-06-08"
 
 # New Zealand Nuclear Free Zone, Disarmament, and Arms Control Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/86-new-zealand-nuclear-free-zone-disarmament-and-arms-control-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/86-new-zealand-nuclear-free-zone-disarmament-and-arms-control-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/86-new-zealand-nuclear-free-zone-disarmament-and-arms-control-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/86/en/1998-08-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/86-new-zealand-nuclear-free-zone-disarmament-and-arms-control-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/86-new-zealand-nuclear-free-zone-disarmament-and-arms-control-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/86-new-zealand-nuclear-free-zone-disarmament-and-arms-control-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/86/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 August 1998
+**Version as at:** 1 July 2013
 
 **Assent:** 8 June 1987
 
@@ -176,13 +176,19 @@ Nothing in this Act shall be interpreted as limiting the immunities of—
 
 (1) Every person commits an offence against this Act who contravenes or fails to comply with any provision of [sections 5 to 8](#DLM115141).
 
-(2) Every person who commits an offence against this Act is liable on conviction on indictment to imprisonment for a term not exceeding 10 years.
+(2) Every person who commits an offence against this Act is liable on conviction to imprisonment for a term not exceeding 10 years.
+
+<details><summary>Amendment history</summary>
+
+- Section 14(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM115153"></a>
 
 #### 15 Consent of Attorney-General to proceedings in relation to offences
 
-(1) No information shall be laid against any person for—
+(1) No charging document may be filed against any person for—
 
 - (a) an offence against this Act; or
 - (b) the offence of conspiring to commit an offence against this Act; or
@@ -190,9 +196,15 @@ Nothing in this Act shall be interpreted as limiting the immunities of—
 
 except with the consent of the Attorney-General:
 
-provided that a person alleged to have committed any offence mentioned in this subsection may be arrested, or a warrant for any such person's arrest may be issued and executed, and any such person may be remanded in custody or on bail, notwithstanding that the consent of the Attorney-General to the laying of an information for the offence has not been obtained, but no further or other proceedings shall be taken until that consent has been obtained.
+provided that a person alleged to have committed any offence mentioned in this subsection may be arrested, or a warrant for any such person's arrest may be issued and executed, and any such person may be remanded in custody or on bail, notwithstanding that the consent of the Attorney-General to the filing of a charging document for the offence has not been obtained, but no further or other proceedings shall be taken until that consent has been obtained.
 
 (2) The Attorney-General may, before deciding whether or not to give consent under subsection (1), make such inquiries as the Attorney-General thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Section 15(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Public Advisory Committee on Disarmament and Arms Control
 
@@ -414,6 +426,10 @@ For the purposes of this Treaty and its Protocols:
 
 - (1) Except where otherwise specified, this Treaty and its Protocols shall apply to territory within the South Pacific Nuclear Free Zone.
 - (2) Nothing in this Treaty shall prejudice or in any way affect the rights, or the exercise of the rights, of any State under international law with regard to freedom of the seas.
+
+<a id="DLM7254600"></a>
+
+### Article 3
 
 <a id="DLM2810204"></a>
 
@@ -643,7 +659,7 @@ DONE at Rarotonga, this sixth day of August, One thousand nine hundred and eight
 
 - (1) There is hereby established a Consultative Committee which shall be convened by the Director from time to time pursuant to Articles 10 and 11 and Annex 4(2). The Consultative Committee shall be constituted of representatives of the Parties, each Party being entitled to appoint one representative who may be accompanied by advisers. Unless otherwise agreed, the Consultative Committee shall be chaired at any given meeting by the representative of the Party which last hosted the meeting of Heads of Government of Members of the South Pacific Forum. A quorum shall be constituted by representatives of half the Parties. Subject to the provisions of Article 11, decisions of the Consultative Committee shall be taken by consensus or, failing consensus, by a two-thirds majority of those present and voting. The Consultative Committee shall adopt such other rules of procedure as it sees fit.
 
-  ![Image](86-new-zealand-nuclear-free-zone-disarmament-and-arms-control-act-1987/newzealandsch1map.jpg)
+![Antarctic Treaty Area](86-new-zealand-nuclear-free-zone-disarmament-and-arms-control-act-1987/newzealandsch1map.jpg)
 
 - (2) The costs of the Consultative Committee, including the costs of special inspections pursuant to Annex 4, shall be borne by the South Pacific Bureau for Economic Co-operation. It may seek special funding should this be required.
 
@@ -1081,7 +1097,7 @@ This Convention, the English, Russian, French, Spanish and Chinese texts of whic
 
 ### 1 General
 
-This is a reprint of the New Zealand Nuclear Free Zone, Disarmament, and Arms Control Act 1987. The reprint incorporates all the amendments to the Act as at 20 August 1998, as specified in the list of amendments at the end of these notes.
+This is a reprint of the New Zealand Nuclear Free Zone, Disarmament, and Arms Control Act 1987. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1121,6 +1137,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74): section 5(4)
 
