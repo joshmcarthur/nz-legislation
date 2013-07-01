@@ -9,13 +9,17 @@ assent: "1876-10-30"
 
 # Wanganui Harbour and River Conservators Board Act 1876
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1876/86-wanganui-harbour-and-river-conservators-board-act-1876.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1876/86-wanganui-harbour-and-river-conservators-board-act-1876.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1876/86-wanganui-harbour-and-river-conservators-board-act-1876.md) · [Official version](https://www.legislation.govt.nz/act/public/1876/86/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1876/86-wanganui-harbour-and-river-conservators-board-act-1876.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1876/86-wanganui-harbour-and-river-conservators-board-act-1876.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1876/86-wanganui-harbour-and-river-conservators-board-act-1876.md) · [Official version](https://www.legislation.govt.nz/act/public/1876/86/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2013
 
 **Assent:** 30 October 1876
 
-An Act to constitute a Harbour and River Conservators Board for the Port and River of Wanganui.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+An Act to constitute a Harbour and River Conservators Board for the Port and River of Wanganui.
 
 <a id="DLM131545"></a>
 
@@ -43,7 +47,7 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM131549"></a>
 
-## Part Constitution of board.
+## Part Constitution of board
 
 <a id="DLM131550"></a>
 
@@ -239,7 +243,7 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM131584"></a>
 
-#### 17 Sinking fund in respect of debentures issued under The Wanganui Bridge and Wharf Act 1872, to remain vested in Trustees appointed under that Act
+#### 17 Sinking fund in respect of debentures issued under the Wanganui Bridge and Wharf Act 1872, to remain vested in Trustees appointed under that Act
 
 <details><summary>Amendment history</summary>
 
@@ -303,7 +307,7 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM131595"></a>
 
-## Part Rates and dues.
+## Part Rates and dues
 
 ### (1) Tonnage dues.
 
@@ -365,8 +369,8 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 <details><summary>Amendment history</summary>
 
-- The expression “five cents in the dollar” was substituted, as from 10 July 1967, for the expression “one shilling in the pound” pursuant to section [7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
-- Sections 26 to 28 were repealed, as from 1 July 2003, by section [266](../2002/84-local-government-act-2002.md#DLM174092) Local Government Act 2002 (2002 No 84).
+- The expression “five cents in the dollar” was substituted, as from 10 July 1967, for the expression “one shilling in the pound” pursuant to [section 7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+- Sections 26 to 28 were repealed, as from 1 July 2003, by [section 266](../2002/84-local-government-act-2002.md#DLM174092) Local Government Act 2002 (2002 No 84).
 
 </details>
 
@@ -378,7 +382,7 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 <details><summary>Amendment history</summary>
 
-- Sections 26 to 28 were repealed, as from 1 July 2003, by section [266](../2002/84-local-government-act-2002.md#DLM174092) Local Government Act 2002 (2002 No 84).
+- Sections 26 to 28 were repealed, as from 1 July 2003, by [section 266](../2002/84-local-government-act-2002.md#DLM174092) Local Government Act 2002 (2002 No 84).
 
 </details>
 
@@ -390,7 +394,7 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 <details><summary>Amendment history</summary>
 
-- Sections 26 to 28 were repealed, as from 1 July 2003, by section [266](../2002/84-local-government-act-2002.md#DLM174092) Local Government Act 2002 (2002 No 84).
+- Sections 26 to 28 were repealed, as from 1 July 2003, by [section 266](../2002/84-local-government-act-2002.md#DLM174092) Local Government Act 2002 (2002 No 84).
 
 </details>
 
@@ -696,7 +700,7 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM131968"></a>
 
-#### 52 Repeal of Wanganui River Foreshore Grant Act 1874.
+#### 52 Repeal of Wanganui River Foreshore Grant Act 1874
 
 <details><summary>Amendment history</summary>
 
@@ -708,15 +712,15 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM131970"></a>
 
-#### 53 Interpretation of **plan.**
+#### 53 Interpretation of plan
 
 In the construction of this section, the word **plan** means the plan authenticated for the purposes of this Act by the signatures of the Speakers of the Legislative Council and House of Representatives respectively, and deposited in the office of the Minister for Public Works at Wellington.
 
 The Governor, with the advice and consent of the Executive Council of New Zealand, may, in the name and on behalf of Her Majesty, grant to the Board the several lots and parcels of land marked respectively with the letters A, B, C, D, E, F, G, H, J, K, and L on the plan, and thereon coloured pink, and respectively containing the acreage specified in the [Schedule](#DLM131984) hereto.
 
-There shall be excepted out of Lot E of the said lands hereby authorized to be granted, such part of the said Lot E, not exceeding one acre in extent, as the Governor shall think fit, and the same shall be deemed to be vested in Her Majesty as a reserve for the use of the Maori inhabitants of the Town of Wanganui and the neighbourhood, as a market-place and place for landing and embarking goods and persons, and for such other purposes as the Governor may from time to time determine.
+There shall be excepted out of Lot E of the said lands hereby authorized to be granted, such part of the said Lot E, not exceeding 1 acre in extent, as the Governor shall think fit, and the same shall be deemed to be vested in Her Majesty as a reserve for the use of the Maori inhabitants of the Town of Wanganui and the neighbourhood, as a market-place and place for landing and embarking goods and persons, and for such other purposes as the Governor may from time to time determine.
 
-The Governor in Council may from time to time make alter and repeal by-laws regulating the use of the said piece of land and the conduct of persons using the same, and may appoint by such by-laws penalties not exceeding in any case ten dollars for the breach of such by-laws or any of them, and all such penalties shall be recoverable before any one or more Justices in a summary way.
+The Governor in Council may from time to time make alter and repeal by-laws regulating the use of the said piece of land and the conduct of persons using the same, and may appoint by such by-laws penalties not exceeding in any case $10 for the breach of such by-laws or any of them, and all such penalties shall be recoverable in accordance with [Part 3](../1957/87-summary-proceedings-act-1957.md#DLM311863) of the Summary Proceedings Act 1957.
 
 There shall be excepted out of Lot H of the said lands hereby authorized to be granted, such portions of the said lot as are marked on the plan as reserves for a flagstaff battery and for a signal station respectively, each of which said reserves shall contain an area of ten acres.
 
@@ -724,7 +728,8 @@ There shall be excepted out of Lot J of the said lands, such portion of the said
 
 <details><summary>Amendment history</summary>
 
-- The expression “ten dollars” was substituted, as from 10 July 1967, for the expression “five pounds” pursuant to section [7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+- Section 53: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- The expression “ten dollars” was substituted, as from 10 July 1967, for the expression “five pounds” pursuant to [section 7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
 
 </details>
 
@@ -796,14 +801,30 @@ There shall be excepted out of Lot J of the said lands, such portion of the said
 
 ## Schedule
 
-- Lot A—Twenty-one acres and twenty-eight perches.
-- Lot B—Eleven acres and twelve perches.
-- Lot C—Nine acres two roods and thirteen perches.
-- Lot D—One acre three roods and four perches.
-- Lot E—Two acres one rood and four perches.
-- Lot F—Seven acres one rood and twenty-seven perches.
-- Lot G—One acre three roods and thirty-two perches.
-- Lot H—Two hundred acres.
-- Lot J—One thousand acres.
-- Lot K—Sixty-seven acres.
-- Lot L—Eight acres.
+- Lot A—21 acres and 28 perches.
+- Lot B—11 acres and 12 perches.
+- Lot C—9 acres 2 roods and 13 perches.
+- Lot D—1 acre 3 roods and 4 perches.
+- Lot E—2 acres 1 rood and 4 perches.
+- Lot F—7 acres 1 rood and 27 perches.
+- Lot G—1 acre 3 roods and 32 perches.
+- Lot H—200 acres.
+- Lot J—1 000 acres.
+- Lot K—67 acres.
+- Lot L—8 acres.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Wanganui Harbour and River Conservators Board Act 1876. The eprint incorporates all the amendments to the Act as at 1 July 2013. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
