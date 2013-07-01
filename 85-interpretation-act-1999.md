@@ -9,9 +9,9 @@ assent: "1999-08-03"
 
 # Interpretation Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/85-interpretation-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/85-interpretation-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/85/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/85-interpretation-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/85-interpretation-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/85/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 July 2013
 
 **Assent:** 3 August 1999
 
@@ -361,8 +361,6 @@ In an enactment,—
 
 **commencement**, in relation to an enactment, means the time when the enactment comes into force
 
-**committed for trial** means committed to the High Court or a District Court under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742)
-
 **Commonwealth country** and **part of the Commonwealth** mean a country that is a member of the Commonwealth; and include a territory for the international relations of which the member is responsible
 
 **consular officer** means a person who has authority to exercise consular functions
@@ -411,8 +409,6 @@ In an enactment,—
 
 **South Island** means the island commonly known as the “South Island”; and includes the islands adjacent to it south of Cook Strait
 
-**summary conviction** means a conviction by a District Court Judge or by 1 or more Justices of the Peace in accordance with the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742)
-
 **territorial limits of New Zealand**, **limits of New Zealand**, or a similar expression, when used as a territorial description, means the outer limits of the territorial sea of New Zealand
 
 **working day** means a day of the week other than—
@@ -428,7 +424,9 @@ In an enactment,—
 
 <details><summary>Amendment history</summary>
 
+- Section 29 **committed for trial**: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 29 **de facto partner**: inserted, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/13-interpretation-amendment-act-2005.md) of the Interpretation Amendment Act 2005 (2005 No 13).
+- Section 29 **summary conviction**: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 29 **writing**: substituted, on 21 November 2003, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) of the Electronic Transactions Act 2002 (2002 No 35).
 
 </details>
@@ -669,7 +667,7 @@ The enactments specified in [Schedule 1](#DLM31886) are amended in the manner in
 
 ### 1 General
 
-This is a reprint of the Interpretation Act 1999. The reprint incorporates all the amendments to the Act as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Interpretation Act 1999. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -709,6 +707,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
