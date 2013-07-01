@@ -10,9 +10,9 @@ gazetted: "2008-07-31"
 
 # Electricity (China Free Trade Agreement) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/223-electricity-china-free-trade-agreement-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/223-electricity-china-free-trade-agreement-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/223-electricity-china-free-trade-agreement-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/223/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/223-electricity-china-free-trade-agreement-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/223-electricity-china-free-trade-agreement-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/223-electricity-china-free-trade-agreement-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/223/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2010
+**Version as at:** 1 July 2013
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry of Economic Development.
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [section 169](../../../act/public/1992/122-electricity-act-1992.md#DLM283361) of the Electricity Act 1992, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -88,7 +88,7 @@ Fittings or electrical appliances that are, or may be, exported from New Zealand
 
 (1) Every person commits an offence who designs, constructs, assembles, or tests any fitting or electrical appliance that is, or may be, exported from New Zealand in purported compliance with the Conformity Cooperation Agreement that does not comply with [regulation 5](#DLM1459414) or [6](#DLM1459415).
 
-(2) A person who commits an offence against subclause (1) is liable on summary conviction to,—
+(2) A person who commits an offence against subclause (1) is liable on conviction to,—
 
 - (a) in the case of a natural person, a fine not exceeding $10,000; or
 - (b) in any other case, a fine not exceeding $50,000.
@@ -97,6 +97,7 @@ Fittings or electrical appliances that are, or may be, exported from New Zealand
 
 - Regulation 7(1): amended, on 1 April 2010, by [regulation 122(2)](../2010/36-electricity-safety-regulations-2010.md#DLM2763778) of the Electricity (Safety) Regulations 2010 (SR 2010/36).
 - Regulation 7(2): added, on 1 April 2010, by [regulation 122(3)](../2010/36-electricity-safety-regulations-2010.md#DLM2763778) of the Electricity (Safety) Regulations 2010 (SR 2010/36).
+- Regulation 7(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -147,9 +148,9 @@ Date of notification in *Gazette*: 31 July 2008.
 
 ### 1 General
 
-This is a reprint of the Electricity (China Free Trade Agreement) Regulations 2008. The reprint incorporates all the amendments to the regulations as at 1 April 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Electricity (China Free Trade Agreement) Regulations 2008. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -159,7 +160,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -187,5 +188,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Electricity (Safety) Regulations 2010 (SR 2010/36): [regulation 122](../2010/36-electricity-safety-regulations-2010.md#DLM2763778)
