@@ -9,9 +9,9 @@ assent: "1953-04-30"
 
 # Primary Products Marketing Act 1953
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/10-primary-products-marketing-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/10-primary-products-marketing-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/10-primary-products-marketing-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/10/en/2001-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/10-primary-products-marketing-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/10-primary-products-marketing-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/10-primary-products-marketing-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/10/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2001
+**Version as at:** 1 July 2013
 
 **Assent:** 30 April 1953
 
@@ -340,9 +340,15 @@ Every Marketing Authority is a public entity as defined in [section 4](../2001/1
 
 #### 14 Offences
 
-(1) Every person who commits or attempts to commit or does any act with intent to commit, or counsels, procures, aids, abets, or incites any other person to commit any offence against any regulations made under this Act for which no specific penalty is prescribed in the regulations shall be liable on summary conviction to a fine not exceeding 200 pounds, in the case of an individual, and, in the case of a company or other corporation, to a fine not exceeding 1,000 pounds.
+(1) Every person who commits or attempts to commit or does any act with intent to commit, or counsels, procures, aids, abets, or incites any other person to commit any offence against any regulations made under this Act for which no specific penalty is prescribed in the regulations shall be liable on conviction to a fine not exceeding 200 pounds, in the case of an individual, and, in the case of a company or other corporation, to a fine not exceeding 1,000 pounds.
 
 (2) No penalty in excess of that provided in subsection (1) shall be prescribed in any regulations under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 14(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM276379"></a>
 
@@ -372,7 +378,7 @@ In the exercise of its functions and powers, a Marketing Authority shall comply 
 
 ### 1 General
 
-This is a reprint of the Primary Products Marketing Act 1953. The reprint incorporates all the amendments to the Act as at 1 July 2001, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Primary Products Marketing Act 1953. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -384,7 +390,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -412,6 +418,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Public Audit Act 2001 (2001 No 10): [section 53](../2001/10-public-audit-act-2001.md#DLM88957)
 
