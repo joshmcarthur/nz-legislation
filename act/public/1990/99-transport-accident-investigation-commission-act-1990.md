@@ -9,9 +9,9 @@ assent: "1990-08-08"
 
 # Transport Accident Investigation Commission Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/99-transport-accident-investigation-commission-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/99-transport-accident-investigation-commission-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/99-transport-accident-investigation-commission-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/99/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/99-transport-accident-investigation-commission-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/99-transport-accident-investigation-commission-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/99-transport-accident-investigation-commission-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/99/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2009
+**Version as at:** 1 July 2013
 
 **Assent:** 8 August 1990
 
@@ -758,7 +758,7 @@ The following actions do not constitute disclosure of a record referred to in [s
 
 (2) Every person commits an offence who contravenes [section 14J(2)](#DLM221878).
 
-(3) Every person who commits an offence against this section is liable on summary conviction,—
+(3) Every person who commits an offence against this section is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $10,000:
 - (b) in the case of a body corporate, to a fine not exceeding $25,000.
@@ -766,6 +766,7 @@ The following actions do not constitute disclosure of a record referred to in [s
 <details><summary>Amendment history</summary>
 
 - Section 14L: inserted, on 10 September 1999, by [section 7](../1999/113-transport-accident-investigation-commission-amendment-act-1999.md#DLM43033) of the Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113).
+- Section 14L(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -775,7 +776,7 @@ The following actions do not constitute disclosure of a record referred to in [s
 
 (1) Every person commits an offence who contravenes [section 14I](#DLM221876) or [section 14J(4)](#DLM221878).
 
-(2) Every person who commits an offence against this section is liable on summary conviction,—
+(2) Every person who commits an offence against this section is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $10,000:
 - (b) in the case of a body corporate, to a fine not exceeding $25,000.
@@ -783,6 +784,7 @@ The following actions do not constitute disclosure of a record referred to in [s
 <details><summary>Amendment history</summary>
 
 - Section 14M: inserted, on 10 September 1999, by [section 7](../1999/113-transport-accident-investigation-commission-amendment-act-1999.md#DLM43033) of the Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113).
+- Section 14M(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1416,7 +1418,7 @@ Nothing in this Act applies to—
 
 ### 1 General
 
-This is a reprint of the Transport Accident Investigation Commission Act 1990. The reprint incorporates all the amendments to the Act as at 1 July 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Transport Accident Investigation Commission Act 1990. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1456,6 +1458,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
