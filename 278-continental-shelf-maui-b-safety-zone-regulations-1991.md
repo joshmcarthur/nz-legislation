@@ -10,9 +10,9 @@ gazetted: "1991-12-19"
 
 # Continental Shelf (Maui B Safety Zone) Regulations 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/278-continental-shelf-maui-b-safety-zone-regulations-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1991/278-continental-shelf-maui-b-safety-zone-regulations-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1991/278-continental-shelf-maui-b-safety-zone-regulations-1991.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1991/278/en/1991-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/278-continental-shelf-maui-b-safety-zone-regulations-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1991/278-continental-shelf-maui-b-safety-zone-regulations-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1991/278-continental-shelf-maui-b-safety-zone-regulations-1991.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1991/278/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 December 1991
+**Version as at:** 1 July 2013
 
 Catherine A Tizard, Governor-General
 
@@ -62,19 +62,17 @@ There is hereby established a safety zone extending to a distance of 500 m measu
 
 (1) The entry of ships (other than ships engaged in constructing or servicing the installation) into the safety zone established by [regulation 3](#DLM150395) is hereby prohibited.
 
-(2) Every person for the time being in charge of any ship which enters the safety zone in contravention of subclause (1) commits an offence and is liable on summary conviction to a fine not exceeding $1,000.
+(2) Every person for the time being in charge of any ship which enters the safety zone in contravention of subclause (1) commits an offence and is liable on conviction to a fine not exceeding $1,000.
 
 (3) Notwithstanding the provisions of these regulations, it is a defence to a prosecution under these regulations if the entry of the ship into the safety zone to which the prosecution relates was made necessary by *force majeure* or for the purpose of saving life or a ship in distress.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 4(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 Marie Shroff,<br>Clerk of the Executive Council.
-
-<a id="DLM3628549"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 17 January 1992, establish a safety zone around the Maui B production platform and prohibit the entry of ships (other than ships engaged in constructing or servicing the platform) into the safety zone.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
@@ -84,7 +82,7 @@ Date of notification in *Gazette*: 19 December 1991.
 
 ### 1 General
 
-This is a reprint of the Continental Shelf (Maui B Safety Zone) Regulations 1991. The reprint incorporates all the amendments to the regulations as at 20 December 1991, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Continental Shelf (Maui B Safety Zone) Regulations 1991. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -124,3 +122,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
