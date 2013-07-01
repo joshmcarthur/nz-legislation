@@ -10,9 +10,9 @@ gazetted: "2006-11-16"
 
 # Te Arawa Lakes (Fisheries) Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/340-te-arawa-lakes-fisheries-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/340-te-arawa-lakes-fisheries-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/340-te-arawa-lakes-fisheries-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/340/en/2006-11-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/340-te-arawa-lakes-fisheries-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/340-te-arawa-lakes-fisheries-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/340-te-arawa-lakes-fisheries-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/340/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 November 2006
+**Version as at:** 1 July 2013
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Te Arawa Lakes (Fisheries) Regulations 2006 are administered by the Ministry of Fisheries.
+These regulations are administered by the Ministry for Primary Industries.
 
 Pursuant to [sections 74 to 79](../../../act/public/2006/43-te-arawa-lakes-settlement-act-2006.md#DLM382115) of the Te Arawa Lakes Settlement Act 2006, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -493,14 +493,22 @@ Every person commits an offence who—
 
 #### 30 Penalties
 
-(1) A person who commits an offence described in [regulation 29(a) to (f)](#DLM415670) is liable on summary conviction to a fine not exceeding $10,000.
+(1) A person who commits an offence described in [regulation 29(a) to (f)](#DLM415670) is liable on conviction to a fine not exceeding $10,000.
 
-(2) A person who has previously been convicted on 1 occasion for an offence described in [regulation 29(a), (b), or (c)](#DLM415670) is liable, on every subsequent occasion on which that person is convicted on summary conviction for 1 or more of those offences, to a fine not exceeding $20,000 in respect of each offence.
+(2) A person who has previously been convicted on 1 occasion for an offence described in [regulation 29(a), (b), or (c)](#DLM415670) is liable, on every subsequent occasion on which that person is convicted on conviction for 1 or more of those offences, to a fine not exceeding $20,000 in respect of each offence.
 
-(3) A person who commits an offence described in [regulation 29(g)](#DLM415670) is liable on summary conviction to a fine—
+(3) A person who commits an offence described in [regulation 29(g)](#DLM415670) is liable on conviction to a fine—
 
 - (a) not exceeding $20,000, if that person has not previously been convicted for that offence; or
 - (b) not exceeding $100,000, if that person has previously been convicted for that offence.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 30(1): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Regulation 30(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Regulation 30(3): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM415672"></a>
 
@@ -697,26 +705,6 @@ Harvest Period: 1 April \[*specify year*\] to 31 March \[*specify year*\]
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
-<a id="DLM415685"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 15 December 2006, set out the requirements for the customary gathering of included species in the Te Arawa fisheries area, as provided for in [subpart 5](../../../act/public/2006/43-te-arawa-lakes-settlement-act-2006.md#DLM381996) of Part 3 of the Te Arawa Lakes Settlement Act 2006 (the **Act**).
-
-The regulations specify the process for establishing 1 or more komiti whakahaere and appointing poutiriao. They require komiti whakahaere to prepare a mahire whakahaere for the management of the included species and set out how poutiriao are to carry out their duty of issuing puka whakamana to authorise customary food gathering of included species.
-
-The Trustees’ bylaw-making power under these regulations must be exercised in accordance with the requirements set out in the Act.
-
-The regulations include reporting requirements under which poutiriao report to the komiti whakahaere on the puka whakamana issued, and komiti whakahaere report annually to the Trustees of the Te Arawa Lakes Trust and to the Minister. This reporting is directed to ensuring the appropriate management of the included species in the Te Arawa fisheries area. The Trustees must also report to Te Arawa on the management of the fisheries at the annual general meeting of Te Arawa or at another meeting called for the purpose.
-
-Provision is made for the Trustees to recommend to the Minister of Fisheries that commercial fishing be allowed in the Te Arawa fisheries area for fisheries managed under the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191).
-
-The regulations set out the offences and penalties that apply and the defences available for a person charged with an offence under the regulations or bylaws made under them.
-
-The regulations include forms to be used for nominating members of a komiti whakahaere or poutiriao; for issuing puka whakamana and reporting back on the included species taken under a puka whakamana; and for the annual report of a komiti whakahaere to the Minister.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 16 November 2006.
@@ -725,9 +713,9 @@ Date of notification in *Gazette*: 16 November 2006.
 
 ### 1 General
 
-This is a reprint of the Te Arawa Lakes (Fisheries) Regulations 2006. The reprint incorporates all the amendments to the Te Arawa Lakes (Fisheries) Regulations 2006 as at 17 November 2006, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Te Arawa Lakes (Fisheries) Regulations 2006. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -737,7 +725,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -765,3 +753,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
