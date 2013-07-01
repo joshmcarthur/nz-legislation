@@ -9,17 +9,17 @@ assent: "2002-10-17"
 
 # Terrorism Suppression Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/34-terrorism-suppression-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/34/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/34-terrorism-suppression-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/34/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 1 July 2013
 
 **Assent:** 17 October 2002
 
 **Commencement:** see section 2
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Foreign Affairs and Trade and the Ministry of Justice.
 
@@ -39,7 +39,7 @@ This Act is the Terrorism Suppression Act 2002.
 
 (1) Except as provided in subsection (2), this Act comes into force on the day after the date on which it receives the Royal assent.
 
-(2) [Sections 18](#DLM152745), [63 to 66](#DLM153337), [68](#DLM153349), [69](#DLM153351), [76](#DLM2456106), [79](#DLM2456109), and [80](#DLM2456110) come into force on a date appointed by Order in Council.
+(2) [Sections 18](#DLM152745), [63 to 66](#DLM153337), [68](#DLM153349), [69](#DLM153351), [76](#DLM153368), [79](#DLM2456109), and [80](#DLM2456110) come into force on a date appointed by Order in Council.
 
 <details><summary>Amendment history</summary>
 
@@ -241,7 +241,7 @@ The purpose of this Act is—
 - (a) that occurs in a situation of armed conflict; and
 - (b) the purpose of which, by its nature or context, is to intimidate a population, or to compel a government or an international organisation to do or abstain from doing any act; and
 - (c) that is intended to cause death or serious bodily injury to a civilian or other person not taking an active part in the hostilities in that situation; and
-- (d) that is not excluded from the application of the Financing Convention by [article 3](#DLM2476638) of that Convention
+- (d) that is not excluded from the application of the Financing Convention by article 3 of that Convention
 
 **terrorist bombing** means an offence against [section 7(1)](#DLM152707)
 
@@ -254,7 +254,7 @@ The purpose of this Act is—
 - (c) the Taliban; or
 - (d) a Taliban entity
 
-**unmarked**, in relation to a plastic explosive, means that has not had introduced into it at manufacture, in accordance with the technical annex to the Plastic Explosives Convention, a detection agent listed in [Part 2](#DLM154153) of that annex.
+**unmarked**, in relation to a plastic explosive, means that has not had introduced into it at manufacture, in accordance with the technical annex to the Plastic Explosives Convention, a detection agent listed in Part 2 of that annex.
 
 (2) For the purposes of this Act, a person must be treated as being **ordinarily resident in New Zealand** if—
 
@@ -352,11 +352,12 @@ This Act binds the Crown.
 
 (1) A person commits an offence who engages in a terrorist act.
 
-(2) A person who commits a terrorist act is liable on conviction on indictment to imprisonment for life or a lesser term.
+(2) A person who commits a terrorist act is liable on conviction to imprisonment for life or a lesser term.
 
 <details><summary>Amendment history</summary>
 
 - Section 6A: inserted, on 20 November 2007, by [section 6](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034431) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 6A(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -380,7 +381,13 @@ This Act binds the Crown.
 - (c) a public transportation system:
 - (d) an infrastructure facility.
 
-(3) A person who commits terrorist bombing is liable on conviction on indictment to imprisonment for life or a lesser term.
+(3) A person who commits terrorist bombing is liable on conviction to imprisonment for life or a lesser term.
+
+<details><summary>Amendment history</summary>
+
+- Section 7(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Financing of terrorism
 
@@ -396,12 +403,13 @@ This Act binds the Crown.
 
 (3) In a prosecution for financing of terrorism, it is not necessary for the prosecutor to prove that the funds collected or provided were actually used, in full or in part, to carry out a terrorist act.
 
-(4) A person who commits financing of terrorism is liable on conviction on indictment to imprisonment for a term not exceeding 14 years.
+(4) A person who commits financing of terrorism is liable on conviction to imprisonment for a term not exceeding 14 years.
 
 <details><summary>Amendment history</summary>
 
 - Section 8(2): repealed, on 20 November 2007, by [section 7](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034434) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 8(2A): inserted, on 22 June 2005, by [section 4](../2005/83-terrorism-suppression-amendment-act-2005.md#DLM358599) of the Terrorism Suppression Amendment Act 2005 (2005 No 83).
+- Section 8(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -426,7 +434,7 @@ This Act binds the Crown.
 - (a) if the Prime Minister has, under [section 11](#DLM152719), authorised the dealing with the property; or
 - (b) if the property concerned is the subject of a direction under [section 48](#DLM153316) and the dealing concerned forms part of the exercise by the Official Assignee of his or her powers under [section 80](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451225) of the Criminal Proceeds (Recovery) Act 2009 (as modified and applied by [section 51(a)](#DLM153319)).
 
-(4) A person who commits an offence against subsection (1) is liable on conviction on indictment to imprisonment for a term not exceeding 7 years.
+(4) A person who commits an offence against subsection (1) is liable on conviction to imprisonment for a term not exceeding 7 years.
 
 (5) *\[Repealed\]*
 
@@ -440,6 +448,7 @@ SR 2001/26 [rr 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 - Section 9(1)(a): amended, on 20 November 2007, by [section 8(2)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034435) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 9(2): substituted, on 20 November 2007, by [section 8(3)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034435) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 9(3)(b): amended, on 1 December 2009, by [section 219](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451477) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
+- Section 9(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 9(5): repealed, on 20 November 2007, by [section 8(4)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034435) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 9(6): amended, on 20 November 2007, by [section 8(5)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034435) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 
@@ -459,7 +468,7 @@ SR 2001/26 [rr 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 (4) Subsection (1) does not apply if the Prime Minister has, under [section 11](#DLM152719), authorised the making available of the property or services.
 
-(5) A person who commits an offence against subsection (1) is liable on conviction on indictment to imprisonment for a term not exceeding 7 years.
+(5) A person who commits an offence against subsection (1) is liable on conviction to imprisonment for a term not exceeding 7 years.
 
 (6) In this section, **make available**, in relation to any property or services, means to make the property or services available in any way and by any means (for example, to send, transfer, deliver, or provide the property or services).
 
@@ -472,6 +481,7 @@ SR 2001/26 [rr 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 - Section 10 heading: amended, on 20 November 2007, by [section 9(1)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034436) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 10(1): amended, on 20 November 2007, by [section 9(2)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034436) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 10(2): repealed, on 20 November 2007, by [section 9(3)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034436) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 10(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -508,11 +518,12 @@ SR 2001/26 [rr 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 - (a) a designated terrorist entity; or
 - (b) an entity that carries out, or participates in the carrying out of, 1 or more terrorist acts.
 
-(2) A person who commits an offence against subsection (1) is liable on conviction on indictment to imprisonment for a term not exceeding 14 years.
+(2) A person who commits an offence against subsection (1) is liable on conviction to imprisonment for a term not exceeding 14 years.
 
 <details><summary>Amendment history</summary>
 
 - Section 12(1)(a): substituted, on 20 November 2007, by [section 10](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034437) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 12(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -529,12 +540,13 @@ SR 2001/26 [rr 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 (2) The purpose referred to in subsection (1) is to enhance the ability of any entity (being an entity of the kind referred to in subsection (1)(a) or (b)) to carry out, or to participate in the carrying out of, 1 or more terrorist acts.
 
-(3) A person who commits an offence against subsection (1) is liable on conviction on indictment to imprisonment for a term not exceeding 14 years.
+(3) A person who commits an offence against subsection (1) is liable on conviction to imprisonment for a term not exceeding 14 years.
 
 <details><summary>Amendment history</summary>
 
 - Section 13(1): amended, on 20 November 2007, by [section 11(1)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034438) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 13(1)(a): substituted, on 20 November 2007, by [section 11(2)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034438) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 13(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -555,11 +567,12 @@ SR 2001/26 [rr 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 - (a) knowing, or being reckless as to whether, that person intends to carry out a terrorist act; or
 - (b) knowing, or being reckless as to whether, that person has carried out a terrorist act.
 
-(2) A person who commits an offence against subsection (1) is liable on conviction on indictment to a term of imprisonment not exceeding 7 years.
+(2) A person who commits an offence against subsection (1) is liable on conviction to a term of imprisonment not exceeding 7 years.
 
 <details><summary>Amendment history</summary>
 
 - Section 13A: inserted, on 18 January 2004, by [section 5](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219459) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 13A(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -575,7 +588,7 @@ SR 2001/26 [rr 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 #### 13B Offences involving use and movement of unmarked plastic explosives
 
-(1) A person commits an offence and is liable on conviction on indictment to a term of imprisonment not exceeding 10 years or a fine not exceeding $500,000, or both, who—
+(1) A person commits an offence and is liable on conviction to a term of imprisonment not exceeding 10 years or a fine not exceeding $500,000, or both, who—
 
 - (a) possesses, uses, or manufactures unmarked plastic explosives, knowing they are unmarked; or
 - (b) imports or exports unmarked plastic explosives to or from New Zealand, knowing they are unmarked.
@@ -596,6 +609,7 @@ SR 2001/26 [rr 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 <details><summary>Amendment history</summary>
 
 - Section 13B: inserted, on 17 February 2004, by [section 5](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219459) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 13B(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 13B(3)(a): amended, on 1 July 2011, by [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
 
 </details>
@@ -619,7 +633,7 @@ SR 2001/26 [rr 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 - (f) with intent to compel any person, international organisation, or State to do, or refrain from doing, any act, threatens to steal nuclear material; or
 - (g) without lawful authority, commits an act, or threatens to commit an act against a nuclear facility, or interferes with the operation of a nuclear facility with intent to cause, or being reckless as to whether it causes, death or serious injury to any person or substantial damage to property or to the environment by exposure to radiation or release of radioactive substances.
 
-(2) A person who commits an offence against subsection (1) is liable on conviction on indictment to imprisonment for a term not exceeding 10 years, or a fine not exceeding $500,000, or both.
+(2) A person who commits an offence against subsection (1) is liable on conviction to imprisonment for a term not exceeding 10 years, or a fine not exceeding $500,000, or both.
 
 <details><summary>Amendment history</summary>
 
@@ -628,6 +642,7 @@ SR 2001/26 [rr 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 - Section 13C(1)(e)(ii): amended, on 20 November 2007, by [section 12(2)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034439) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 13C(1)(f): amended, on 20 November 2007, by [section 12(3)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034439) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 13C(1)(g): added, on 20 November 2007, by [section 12(3)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034439) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 13C(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -643,11 +658,12 @@ SR 2001/26 [rr 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 #### 13D Importation, acquisition, etc, of radioactive material
 
-A person commits an offence and is liable on conviction on indictment to a term of imprisonment not exceeding 10 years who imports, acquires, possesses, or has control over any radioactive material with intent to use it to commit an offence involving bodily injury, or the threat of violence, to any person.
+A person commits an offence and is liable on conviction to a term of imprisonment not exceeding 10 years who imports, acquires, possesses, or has control over any radioactive material with intent to use it to commit an offence involving bodily injury, or the threat of violence, to any person.
 
 <details><summary>Amendment history</summary>
 
 - Section 13D: inserted, on 18 January 2004, by [section 5](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219459) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 13D: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -675,11 +691,12 @@ A person commits an offence and is liable on conviction on indictment to a term 
   - (i) uses or threatens to use radioactive material or a radioactive device; or
   - (ii) uses or damages or threatens to use or damage a nuclear facility.
 
-(2) A person who commits an offence against subsection (1) is liable on conviction on indictment to imprisonment for a term not exceeding 10 years, or a fine not exceeding $500,000, or both.
+(2) A person who commits an offence against subsection (1) is liable on conviction to imprisonment for a term not exceeding 10 years, or a fine not exceeding $500,000, or both.
 
 <details><summary>Amendment history</summary>
 
 - Section 13E: inserted, on 20 November 2007, by [section 13](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034440) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 13E(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1211,7 +1228,7 @@ Nothing in this Act prevents a person from bringing any judicial review (whether
 
 (3) Nothing in subsection (2) requires any lawyer to disclose any privileged communication (as defined in [section 45](#DLM152785)).
 
-(4) Every person who knowingly contravenes subsection (2) commits an offence, and is liable on conviction on indictment to imprisonment for a term not exceeding 1 year.
+(4) Every person who knowingly contravenes subsection (2) commits an offence, and is liable on conviction to imprisonment for a term not exceeding 1 year.
 
 (5) In this section, **financial institution** has the meaning referred to in [section 44(5)](#DLM152784).
 
@@ -1221,6 +1238,7 @@ Nothing in this Act prevents a person from bringing any judicial review (whether
 
 - Section 43 heading: amended, on 20 November 2007, by [section 24(1)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034455) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 43(1)(a): amended, on 20 November 2007, by [section 24(2)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034455) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 43(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1330,7 +1348,7 @@ Nothing in this Act prevents a person from bringing any judicial review (whether
 
 (4) No person may disclose, in any judicial proceeding (within the meaning of [section 108](../1961/43-crimes-act-1961.md#DLM328793) of the Crimes Act 1961) any information to which this section applies, unless the Judge or, as the case requires, the person presiding at the proceeding, is satisfied that the disclosure of the information is necessary in the interests of justice.
 
-(5) Every person who knowingly contravenes subsection (4) commits an offence, and is liable on summary conviction to a fine not exceeding $10,000.
+(5) Every person who knowingly contravenes subsection (4) commits an offence, and is liable on conviction to a fine not exceeding $10,000.
 
 1996 No 9 [s 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md)
 
@@ -1338,6 +1356,7 @@ Nothing in this Act prevents a person from bringing any judicial review (whether
 
 - Section 47(1)(b)(i): amended, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
 - Section 47(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 47(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1519,17 +1538,19 @@ Nothing in this Act prevents a person from bringing any judicial review (whether
 
 (1) Every person commits an offence who, having custody of goods pursuant to [section 47F(1)](#DLM153311), acts in breach of any requirement of, or imposed pursuant to, section 47F(2) or (3).
 
-(2) Every person who commits an offence against subsection (1) is liable on summary conviction to a fine not exceeding $5,000.
+(2) Every person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding $5,000.
 
 (3) Every person commits an offence who, without the permission of the Chief Executive, takes or carries away or otherwise converts to his or her own use goods to which [section 47F(2) and (3)](#DLM153311) applies.
 
-(4) Every person who commits an offence against subsection (3) is liable on summary conviction to imprisonment for a term not exceeding 12 months, or to a fine not exceeding an amount equal to 3 times the value of the goods to which the offence relates.
+(4) Every person who commits an offence against subsection (3) is liable on conviction to imprisonment for a term not exceeding 12 months, or to a fine not exceeding an amount equal to 3 times the value of the goods to which the offence relates.
 
 1996 No 27 [s 215](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 47G: inserted, on 12 December 2003, by [section 9(1)](../../../secondary-legislation/pco-drafted/2003/317-terrorism-suppression-amendment-act-2003-commencement-order-2003.md#DLM223410) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 47G(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 47G(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1854,11 +1875,11 @@ amendment by s 33 (2007 No 102): 'the Nuclear Terrorism Convention,' inserted af
 
 #### 63 Application of sections 64 and 65
 
-(1) [Sections 64](#DLM153341) and [65](#DLM153343) apply whenever the Attorney-General receives information that there may be present in New Zealand a person who has committed, or is alleged to have committed, an offence referred to in [article 2](#DLM2476605) of the Bombings Convention, or [article 2](#DLM2476636) of the Financing Convention, or [article 7](#DLM2476683) of the Nuclear Material Convention, or [article 2](#DLM2476740) of the Nuclear Terrorism Convention, as the case requires.
+(1) [Sections 64](#DLM153341) and [65](#DLM153343) apply whenever the Attorney-General receives information that there may be present in New Zealand a person who has committed, or is alleged to have committed, an offence referred to in article 2 of the Bombings Convention, or article 2 of the Financing Convention, or article 7 of the Nuclear Material Convention, or article 2 of the Nuclear Terrorism Convention, as the case requires.
 
 (2) In [sections 64](#DLM153341) and [65](#DLM153343), **relevant States Parties** means—
 
-- (a) any States Parties that have established jurisdiction in accordance with [article 6(1) or (2)](#DLM2476609) of the Bombings Convention, or [article 7(1) or (2)](#DLM2476642) of the Financing Convention, or [article 8](#DLM2476684) of the Nuclear Material Convention, or [article 8](#DLM2476746) of the Nuclear Terrorism Convention; and
+- (a) any States Parties that have established jurisdiction in accordance with article 6(1) or (2) of the Bombings Convention, or article 7(1) or (2) of the Financing Convention, or article 8 of the Nuclear Material Convention, or article 8 of the Nuclear Terrorism Convention; and
 - (b) any other interested States Parties the Attorney-General considers it advisable to inform or notify.
 
 <details><summary>Amendment history</summary>
@@ -1871,7 +1892,7 @@ amendment by s 33 (2007 No 102): 'the Nuclear Terrorism Convention,' inserted af
 
 #### 64 Attorney-General to indicate to relevant States Parties whether New Zealand to exercise jurisdiction
 
-When an investigation has been undertaken under New Zealand law of the facts contained in the information (being the investigation contemplated by [article 7(1)](#DLM2476610) of the Bombings Convention, or [article 9(1)](#DLM2476644) of the Financing Convention, or [article 9](#DLM2476685) of the Nuclear Material Convention, or [article 10](#DLM2476748) of the Nuclear Terrorism Convention, as the case requires, the Attorney-General must—
+When an investigation has been undertaken under New Zealand law of the facts contained in the information (being the investigation contemplated by article 7(1) of the Bombings Convention, or article 9(1) of the Financing Convention, or article 9 of the Nuclear Material Convention, or article 10 of the Nuclear Terrorism Convention, as the case requires, the Attorney-General must—
 
 - (a) inform the relevant States Parties promptly of the findings of the investigation; and
 - (b) indicate promptly to the relevant States Parties whether New Zealand intends to exercise jurisdiction.
@@ -1886,7 +1907,7 @@ When an investigation has been undertaken under New Zealand law of the facts con
 
 #### 65 Attorney-General to notify relevant States Parties if person taken into custody
 
-If the measures taken under New Zealand law to ensure the person's presence for the purpose of prosecution or extradition (being the measures contemplated by [article 7](#DLM2476610) of the Bombings Convention, or [article 9](#DLM2476644) of the Financing Convention, or [article 9](#DLM2476685) of the Nuclear Material Convention, or [article 10](#DLM2476748) of the Nuclear Terrorism Convention, as the case requires) include taking the person into custody, the Attorney-General must, immediately after the person is taken into custody, notify the relevant States Parties, either directly or through the Secretary-General of the United Nations, of—
+If the measures taken under New Zealand law to ensure the person's presence for the purpose of prosecution or extradition (being the measures contemplated by article 7 of the Bombings Convention, or article 9 of the Financing Convention, or article 9 of the Nuclear Material Convention, or article 10 of the Nuclear Terrorism Convention, as the case requires) include taking the person into custody, the Attorney-General must, immediately after the person is taken into custody, notify the relevant States Parties, either directly or through the Secretary-General of the United Nations, of—
 
 - (a) the fact that the person is in custody; and
 - (b) the circumstances that justify the person's detention.
@@ -2056,7 +2077,7 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 ### Amendment to Extradition Act 1999
 
-<a id="DLM2456106"></a>
+<a id="DLM153368"></a>
 
 #### 76 Amendment to Extradition Act 1999
 
@@ -4153,50 +4174,23 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 (2) *Amendment(s) incorporated in the Act(s).*
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Terrorism Suppression Act 2002. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Terrorism Suppression Act 2002 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Environmental Protection Authority Act 2011 (2011 No 14): [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997)
 
