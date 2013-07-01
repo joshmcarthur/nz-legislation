@@ -10,9 +10,9 @@ gazetted: "2001-10-11"
 
 # Court of Appeal Fees Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/309-court-of-appeal-fees-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/309-court-of-appeal-fees-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/309-court-of-appeal-fees-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/309/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/309-court-of-appeal-fees-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/309-court-of-appeal-fees-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/309-court-of-appeal-fees-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/309/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 1 July 2013
 
 Silvia Cartwright, Governor-General
 
@@ -52,9 +52,35 @@ In these regulations, unless the context otherwise requires,—
 
 **Act** means the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
 
+**actual hearing fee** means any fee payable under item 4 or 5 (as applicable) of the fees table in respect of the actual hearing time
+
 **court** means the Court of Appeal
 
-**Registrar** means the Registrar of the court; and includes a Deputy Registrar of the court.
+**estimated hearing fee** means any fee payable under item 4 or 5 (as applicable) of the fees table in respect of the estimated hearing time
+
+**estimated hearing time** means the time allocated for a hearing by the Registrar and notified to the parties
+
+**fees table** means the table in the [Schedule](#DLM87813)
+
+**item** means a matter described in the third column, and with the reference number given in the second column, of the fees table
+
+**Registrar** means the Registrar of the court; and includes a Deputy Registrar of the court
+
+**scheduling fee** means the fee (if any) payable under item 3 of the fees table in respect of an application or proceeding
+
+**working day** has the meaning given in [rule 3(1)](../2005/69-court-of-appeal-civil-rules-2005.md#DLM319752) of the Court of Appeal (Civil) Rules 2005.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **actual hearing fee**: inserted, on 1 July 2013, by [regulation 4](../2013/210-court-of-appeal-fees-amendment-regulations-2013.md#DLM5200201) of the Court of Appeal Fees Amendment Regulations 2013 (SR 2013/210).
+- Regulation 3 **estimated hearing fee**: inserted, on 1 July 2013, by [regulation 4](../2013/210-court-of-appeal-fees-amendment-regulations-2013.md#DLM5200201) of the Court of Appeal Fees Amendment Regulations 2013 (SR 2013/210).
+- Regulation 3 **estimated hearing time**: inserted, on 1 July 2013, by [regulation 4](../2013/210-court-of-appeal-fees-amendment-regulations-2013.md#DLM5200201) of the Court of Appeal Fees Amendment Regulations 2013 (SR 2013/210).
+- Regulation 3 **fees table**: inserted, on 1 July 2013, by [regulation 4](../2013/210-court-of-appeal-fees-amendment-regulations-2013.md#DLM5200201) of the Court of Appeal Fees Amendment Regulations 2013 (SR 2013/210).
+- Regulation 3 **item**: inserted, on 1 July 2013, by [regulation 4](../2013/210-court-of-appeal-fees-amendment-regulations-2013.md#DLM5200201) of the Court of Appeal Fees Amendment Regulations 2013 (SR 2013/210).
+- Regulation 3 **scheduling fee**: inserted, on 1 July 2013, by [regulation 4](../2013/210-court-of-appeal-fees-amendment-regulations-2013.md#DLM5200201) of the Court of Appeal Fees Amendment Regulations 2013 (SR 2013/210).
+- Regulation 3 **working day**: inserted, on 1 July 2013, by [regulation 4](../2013/210-court-of-appeal-fees-amendment-regulations-2013.md#DLM5200201) of the Court of Appeal Fees Amendment Regulations 2013 (SR 2013/210).
+
+</details>
 
 <a id="DLM87800"></a>
 
@@ -64,7 +90,107 @@ In these regulations, unless the context otherwise requires,—
 
 (2) All such fees must be prepaid.
 
-(3) Subclause (2) is subject to [regulations 5](#DLM87801) and [6](#DLM87806).
+(3) Subclause (2) is subject to [regulations 4B(1)](#DLM5455710), [5](#DLM87801), and [6](#DLM87806).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(3): amended, on 1 July 2013, by [regulation 5](../2013/210-court-of-appeal-fees-amendment-regulations-2013.md#DLM5200203) of the Court of Appeal Fees Amendment Regulations 2013 (SR 2013/210).
+
+</details>
+
+<a id="DLM5455709"></a>
+
+#### 4A Prepayment of scheduling fees and estimated hearing fees
+
+(1) An applicant or appellant (as applicable) must pay a scheduling fee before a hearing is scheduled.
+
+(2) An applicant or appellant (as applicable) must pay an estimated hearing fee no later than—
+
+- (a) 30 working days before the date on which a hearing is scheduled to begin (the **scheduled hearing date**); or
+- (b) if the Registrar gives less than 30 working days' notice of the scheduled hearing date, the date specified by the Registrar.
+
+(3) If 2 or more proceedings are to be heard together, scheduling fees (if any) and hearing fees must be paid in respect of each proceeding unless the court otherwise directs.
+
+(4) For the purpose of subclause (3), a proceeding does not constitute 2 or more proceedings by reason only that it involves an appeal and 1 or more cross-appeals.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4A: inserted, on 1 July 2013, by [regulation 6](../2013/210-court-of-appeal-fees-amendment-regulations-2013.md#DLM5200205) of the Court of Appeal Fees Amendment Regulations 2013 (SR 2013/210).
+
+</details>
+
+<a id="DLM5455710"></a>
+
+#### 4B Failure to prepay scheduling fees or estimated hearing fees
+
+(1) If a scheduling fee or an estimated hearing fee is not paid in accordance with [regulation 4A](#DLM5455709), the Registrar may vacate the hearing.
+
+(2) If the Registrar vacates a hearing under subclause (1), the Registrar must promptly notify the parties.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4B: inserted, on 1 July 2013, by [regulation 6](../2013/210-court-of-appeal-fees-amendment-regulations-2013.md#DLM5200205) of the Court of Appeal Fees Amendment Regulations 2013 (SR 2013/210).
+
+</details>
+
+<a id="DLM5455711"></a>
+
+#### 4C Payment of balance of hearing fees if hearing exceeds estimated hearing time
+
+(1) If the actual hearing time exceeds the estimated hearing time, the applicant or appellant (as applicable) must pay, on the final day of the hearing, the balance of the hearing fee (being the actual hearing fee less any amount that has been prepaid).
+
+(2) Subclause (1) is subject to any order made under [regulation 4F(2)(b)(ii)](#DLM5455714).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4C: inserted, on 1 July 2013, by [regulation 6](../2013/210-court-of-appeal-fees-amendment-regulations-2013.md#DLM5200205) of the Court of Appeal Fees Amendment Regulations 2013 (SR 2013/210).
+
+</details>
+
+<a id="DLM5455712"></a>
+
+#### 4D Refund of prepaid hearing fees if hearing shorter than estimated hearing time
+
+If the actual hearing time is less than the estimated hearing time, the Registrar must refund to the applicant or appellant (as applicable) the portion of any prepaid hearing fee that relates to the period of hearing time not used.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4D: inserted, on 1 July 2013, by [regulation 6](../2013/210-court-of-appeal-fees-amendment-regulations-2013.md#DLM5200205) of the Court of Appeal Fees Amendment Regulations 2013 (SR 2013/210).
+
+</details>
+
+<a id="DLM5455713"></a>
+
+#### 4E Refund of prepaid hearing fees if proceeding settled, discontinued, abandoned, or determined before hearing date
+
+(1) If a proceeding is settled, discontinued, abandoned, or determined before the hearing date, the Registrar must refund any prepaid hearing fee to the applicant or appellant (as applicable).
+
+(2) However, subclause (1) does not apply if a cross-appeal remains to be heard (*see* [regulation 4F](#DLM5455714)).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4E: inserted, on 1 July 2013, by [regulation 6](../2013/210-court-of-appeal-fees-amendment-regulations-2013.md#DLM5200205) of the Court of Appeal Fees Amendment Regulations 2013 (SR 2013/210).
+
+</details>
+
+<a id="DLM5455714"></a>
+
+#### 4F Hearing fees in proceedings involving cross-appeals
+
+(1) This regulation applies if a hearing involves 1 or more cross-appeals.
+
+(2) At the end of the hearing, the court—
+
+- (a) may give a direction as to what portion of the scheduling fee and actual hearing fee each party is liable to pay; and
+- (b) may, in order to give effect to a direction under paragraph (a), make 1 or both of the following orders:
+  - (i) an order that a party other than the applicant or appellant (as applicable) pay an amount to the applicant or appellant:
+  - (ii) an order that a portion of the balance of the hearing fee payable under [regulation 4C](#DLM5455711) (if applicable) be paid by a party other than the applicant or appellant (as applicable).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4F: inserted, on 1 July 2013, by [regulation 6](../2013/210-court-of-appeal-fees-amendment-regulations-2013.md#DLM5200205) of the Court of Appeal Fees Amendment Regulations 2013 (SR 2013/210).
+
+</details>
 
 <a id="DLM87801"></a>
 
@@ -161,17 +287,34 @@ The fees prescribed by these regulations are inclusive of goods and services tax
 
 <a id="DLM87811"></a>
 
-#### 10 Criminal proceedings excluded
+#### 10 Proceedings to which regulations do not apply
 
-These regulations do not apply to criminal proceedings.
+These regulations do not apply to—
+
+- (a) criminal appeals; or
+- (b) civil proceedings under the [Criminal Proceeds (Recovery) Act 2009](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242); or
+- (c) matters under the [Court of Appeal (Access to Court Documents) Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/401-court-of-appeal-access-to-court-documents-rules-2009.md) that relate to criminal appeals.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10: replaced, on 1 July 2013, by [regulation 7](../2013/210-court-of-appeal-fees-amendment-regulations-2013.md#DLM5200207) of the Court of Appeal Fees Amendment Regulations 2013 (SR 2013/210).
+
+</details>
 
 <a id="DLM87812"></a>
 
-#### 11 Revocation
+#### 11 Transitional provision
 
-(1) The Court of Appeal Fees Regulations 1997 (SR 1997/335) are consequentially revoked.
+In respect of proceedings commenced before 1 July 2013,—
 
-(2) In respect of proceedings commenced before the date on which these regulations come into force, no further fee is payable under the Court of Appeal Fees Regulations 1997, and the appropriate fees, if any, set out in the [Schedule](#DLM87813) are payable in respect of any step taken on or after that date.
+- (a) these regulations as in force immediately before 1 July 2013 apply in respect of any step taken before that date; and
+- (b) these regulations as in force on and from 1 July 2013 apply in respect of any step taken on or after that date.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11: replaced, on 1 July 2013, by [regulation 7](../2013/210-court-of-appeal-fees-amendment-regulations-2013.md#DLM5200207) of the Court of Appeal Fees Amendment Regulations 2013 (SR 2013/210).
+
+</details>
 
 <a id="DLM87813"></a>
 
@@ -181,26 +324,46 @@ These regulations do not apply to criminal proceedings.
 
 <details><summary>Amendment history</summary>
 
-- Schedule: substituted, on 1 July 2011, by [regulation 4](../2011/158-court-of-appeal-fees-amendment-regulations-2011.md#DLM3745173) of the Court of Appeal Fees Amendment Regulations 2011 (SR 2011/158).
+- Schedule: replaced, on 1 July 2013, by [regulation 8](../2013/210-court-of-appeal-fees-amendment-regulations-2013.md#DLM5200010) of the Court of Appeal Fees Amendment Regulations 2013 (SR 2013/210).
 
 </details>
 
-|  |  | **Fee ($)** |
-| --- | --- | --- |
-| 1 | Filing any application or any notice of appeal | 1,087.50 |
-| 2 | Setting down proceedings for hearing (including filing case on appeal and judgment appealed from) | 2,658.40 |
-| 3 | Hearing any proceedings set down for hearing for each half-day or part of a half-day after the first day | 1,329.20 |
-| 4 | Sealing any order or judgment (including every duplicate or certified copy of any order or judgment) | 30.20 |
-| 5 | Settling and comparing record to Privy Council | 2,211.30 |
-| 6 | Supplying a copy of a judgment (other than a copy supplied to a party to the proceedings)— |  |
-|  | - (a) not exceeding 5 pages | 18.10 |
-|  | - (b) exceeding 5 pages, but not exceeding 50 pages | 36.30 |
-|  | - (c) exceeding 50 pages, but not exceeding 75 pages | 48.30 |
-|  | - (d) exceeding 75 pages | 60.40 |
-| 7 | Faxing documents at the request of a party (except where documents have to be faxed for operational reasons), $2.40 plus $1.20 per page faxed |  |
-| 8 | Supplying a copy of any document, other than a judgment, per page | actual and reasonable costs |
-| 9 | Searching or inspecting the formal court record kept in the registry of the court under [rule 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/401-court-of-appeal-access-to-court-documents-rules-2009.md) of the Court of Appeal (Access to Court Documents) Rules 2009 | 25.56 |
-| 10 | Requesting access to a document under [rule 7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/401-court-of-appeal-access-to-court-documents-rules-2009.md) of the Court of Appeal (Access to Court Documents) Rules 2009 or applying, under [rule 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/401-court-of-appeal-access-to-court-documents-rules-2009.md) of those rules, for permission to access documents, a court file, or the formal court record | 25.56 |
+| **Category** |  | **Item** | **Matter for which fee is payable** |  | **Fee ($)** |
+| --- | --- | --- | --- | --- | --- |
+| *Filing fees* |  | 1 | Filing— |  |  |
+|  |  |  | - (a) an application for leave to appeal |  | 1,100 |
+|  |  |  | - (b) an application for special leave to appeal |  | 1,100 |
+|  |  |  | - (c) an application for leave to appeal out of time |  | 1,100 |
+|  |  |  | - (d) a notice of appeal (unless a fee has been paid under paragraph (a), (b), or (c) in respect of the same matter) |  | 1,100 |
+|  |  |  | - (e) an application for judicial review |  | 1,100 |
+|  |  |  | - (f) an application for a review of a Registrar's decision |  | no fee |
+|  |  | 2 | Filing an interlocutory application not specified in item 1 |  | 400 |
+|  |  |  |  |  |  |
+| *Scheduling* |  | 3 | For scheduling the hearing date for an application or proceeding,— |  |  |
+|  |  |  | - (a) in the case of an interlocutory application |  | no fee |
+|  |  |  | - (b) in the case of an application specified in item 1(a), (b), or (c) |  | no fee |
+|  |  |  | - (c) in any other case |  | 2,700 |
+|  |  |  |  |  |  |
+| *Hearings* |  | 4 | Hearing a proceeding relating to an application specified in item 1(a), (b), or (c) or 2 |  | no fee |
+|  |  | 5 | Hearing any other proceeding, for each half-day or part of a half-day after the first day |  | 1,350 |
+|  |  |  |  |  |  |
+| *Administrative fees* |  | 6 | Sealing an order or a judgment and providing, at the same time, any duplicate or certified copy of that order or judgment |  | 50 |
+|  | 7 |  | Copying a judgment,— |  |  |
+|  |  |  | - (a) for the first copy that is provided to a party to the proceeding or that party's counsel |  | no fee |
+|  |  |  | - (b) where paragraph (a) does not apply |  | 30 |
+|  |  | 8 | Copying any document (other than a judgment),— |  |  |
+|  |  |  | - (a) for the first copy of any part or parts of the court file or any document relating to the appeal that is provided to a party to the proceeding or that party's counsel |  | no fee |
+|  |  |  | - (b) where paragraph (a) does not apply,— |  |  |
+|  |  |  |  | - (i) for each black and white page | 0.20 |
+|  |  |  |  | - (ii) for each colour page | 0.40 |
+|  |  |  |  | - (iii) for documents in electronic form | actual and reasonable costs |
+|  |  |  |  |  |  |
+| *Searching and accessing court records* |  | 9 | Searching or inspecting the formal court record kept in the registry of the court under the [Court of Appeal (Access to Court Documents) Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/401-court-of-appeal-access-to-court-documents-rules-2009.md),— |  |  |
+|  |  |  | - (a) for the first name or case searched |  | 30 |
+|  |  |  | - (b) for each additional name or case searched |  | 5 |
+|  |  | 10 | Requesting access to a document under [rule 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/401-court-of-appeal-access-to-court-documents-rules-2009.md) of the Court of Appeal (Access to Court Documents) Rules 2009 or applying under [rule 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/401-court-of-appeal-access-to-court-documents-rules-2009.md) of those rules for permission to access documents, a court file, or the formal court record,— |  |  |
+|  |  |  | - (a) if a fee has been paid under item 9 in respect of the document, court file, or formal court record |  | no fee |
+|  |  |  | - (b) in any other case |  | 30 |
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
@@ -212,7 +375,7 @@ Date of notification in *Gazette*: 11 October 2001.
 
 ### 1 General
 
-This is a reprint of the Court of Appeal Fees Regulations 2001. The reprint incorporates all the amendments to the regulations as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Court of Appeal Fees Regulations 2001. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -253,7 +416,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-[Court of Appeal Fees Amendment Regulations 2011](../2011/158-court-of-appeal-fees-amendment-regulations-2011.md#DLM3745177) (SR 2011/158)
+[Court of Appeal Fees Amendment Regulations 2013](../2013/210-court-of-appeal-fees-amendment-regulations-2013.md#DLM5200218) (SR 2013/210)
 
 New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42): [section 9(2)](../../../act/public/2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494)
 
