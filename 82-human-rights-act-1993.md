@@ -9,9 +9,9 @@ assent: "1993-08-10"
 
 # Human Rights Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/82-human-rights-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/82-human-rights-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/82-human-rights-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/82/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/82-human-rights-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/82-human-rights-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/82-human-rights-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/82/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2011
+**Version as at:** 1 July 2013
 
 **Assent:** 10 August 1993
 
@@ -3265,9 +3265,15 @@ The Tribunal shall consist of—
 - (b) make an order prohibiting the publication of any report or account of the evidence or other proceedings in any proceedings before it (whether heard in public or in private) either as to the whole or any portion thereof:
 - (c) make an order prohibiting the publication of the whole or part of any books or documents produced at any hearing of the Tribunal.
 
-(4) Every person commits an offence and is liable on summary conviction to a fine not exceeding $3,000 who acts in contravention of any order made by the Tribunal under subsection (3)(b) or subsection (3)(c).
+(4) Every person commits an offence and is liable on conviction to a fine not exceeding $3,000 who acts in contravention of any order made by the Tribunal under subsection (3)(b) or subsection (3)(c).
 
 1977 No 49 s 54
+
+<details><summary>Amendment history</summary>
+
+- Section 107(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM305414"></a>
 
@@ -3356,7 +3362,7 @@ The Tribunal must notify the Attorney-General promptly of the bringing of procee
 
 #### 111 Witnesses' allowances
 
-(1) Every witness attending before the Tribunal to give evidence pursuant to a summons shall be entitled to be paid witnesses' fees, allowances, and travelling expenses according to the scales for the time being prescribed by regulations made under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), and those regulations shall apply accordingly.
+(1) Every witness attending before the Tribunal to give evidence pursuant to a summons shall be entitled to be paid witnesses' fees, allowances, and travelling expenses according to the scales for the time being prescribed by regulations made under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902), and those regulations shall apply accordingly.
 
 (2) On each occasion on which the Tribunal issues a summons under [section 109(1)](#DLM305420), the Tribunal, or the person exercising the power of the Tribunal under subsection (3) of that section, shall fix an amount which, on the service of the summons, or at some other reasonable time before the date on which the witness is required to attend, shall be paid or tendered to the witness.
 
@@ -3368,6 +3374,12 @@ The Tribunal must notify the Attorney-General promptly of the bringing of procee
 
 - (a) form part of the costs of the proceedings; or
 - (b) be paid from money appropriated by Parliament for the purpose.
+
+<details><summary>Amendment history</summary>
+
+- Section 111(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM305424"></a>
 
@@ -3385,9 +3397,15 @@ Witnesses and counsel appearing before the Tribunal shall have the same privileg
 - (b) refuses to be sworn or to give evidence, or, having been sworn, refuses to answer any question that the person is lawfully required by the Tribunal or any member of it to answer concerning the proceedings; or
 - (c) fails to produce any such paper, document, record, or thing.
 
-(2) Every person who commits an offence against subsection (1) is liable on summary conviction to a fine not exceeding $1,500.
+(2) Every person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding $1,500.
 
 (3) No person summoned to attend before a Tribunal shall be convicted of an offence against subsection (1) unless there was tendered or paid to that person travelling expenses in accordance with [section 111](#DLM305423).
+
+<details><summary>Amendment history</summary>
+
+- Section 113(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM305426"></a>
 
@@ -3507,13 +3525,14 @@ No member of the Tribunal shall be personally liable for any act done or omitted
 - (b) an order for the award of damages under [section 92M](#DLM304948); and
 - (c) an interim order under [section 95](#DLM304990).
 
-(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $5,000 who contravenes or refuses to comply with any other order of the Tribunal made under [section 92I](#DLM304940) or an interim order of the Tribunal made under [section 95](#DLM304990).
+(2) Every person commits an offence and is liable on conviction to a fine not exceeding $5,000 who contravenes or refuses to comply with any other order of the Tribunal made under [section 92I](#DLM304940) or an interim order of the Tribunal made under [section 95](#DLM304990).
 
 1977 No 49 s 61
 
 <details><summary>Amendment history</summary>
 
 - Section 121(1): substituted, on 1 January 2002, by [section 25(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122170) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 121(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 121(2): amended, on 1 January 2002, by [section 25(2)](../2001/96-human-rights-amendment-act-2001.md#DLM122170) of the Human Rights Amendment Act 2001 (2001 No 96).
 
 </details>
@@ -3773,7 +3792,7 @@ there shall be 2 additional members of the court who shall be persons appointed 
 
 (4) Where the attendance of any person is required by a Commission under [section 127](#DLM305465), the person shall be entitled to the same fees, allowances, and expenses as if the person were a witness in a court and, for the purpose,—
 
-- (a) the provisions of any regulations in that behalf under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) shall apply accordingly; and
+- (a) the provisions of any regulations in that behalf under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) shall apply accordingly; and
 - (b) the Commission shall have the powers of a court under any such regulations to fix or disallow, in whole or in part, or to increase, any amounts payable under the regulations.
 
 1977 No 49 s 73(3), (4), (6), (7)
@@ -3784,6 +3803,7 @@ there shall be 2 additional members of the court who shall be persons appointed 
 - Section 128(2): amended, on 1 January 2002, by [section 33](../2001/96-human-rights-amendment-act-2001.md#DLM122183) of the Human Rights Amendment Act 2001 (2001 No 96).
 - Section 128(3): amended, on 1 January 2002, by [section 33](../2001/96-human-rights-amendment-act-2001.md#DLM122183) of the Human Rights Amendment Act 2001 (2001 No 96).
 - Section 128(4): amended, on 1 January 2002, by [section 33](../2001/96-human-rights-amendment-act-2001.md#DLM122183) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 128(4)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 128(4)(b): amended, on 1 January 2002, by [section 33](../2001/96-human-rights-amendment-act-2001.md#DLM122183) of the Human Rights Amendment Act 2001 (2001 No 96).
 
 </details>
@@ -3853,7 +3873,7 @@ the Commission shall not require the information to be given, or, as the case ma
 
 #### 131 Inciting racial disharmony
 
-(1) Every person commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $7,000 who, with intent to excite hostility or ill-will against, or bring into contempt or ridicule, any group of persons in New Zealand on the ground of the colour, race, or ethnic or national origins of that group of persons,—
+(1) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $7,000 who, with intent to excite hostility or ill-will against, or bring into contempt or ridicule, any group of persons in New Zealand on the ground of the colour, race, or ethnic or national origins of that group of persons,—
 
 - (a) publishes or distributes written matter which is threatening, abusive, or insulting, or broadcasts by means of radio or television words which are threatening, abusive, or insulting; or
 - (b) uses in any public place (as defined in section 2(1) of the Summary Offences Act 1981), or within the hearing of persons in any such public place, or at any meeting to which the public are invited or have access, words which are threatening, abusive, or insulting,—
@@ -3863,6 +3883,12 @@ being matter or words likely to excite hostility or ill-will against, or bring i
 (2) For the purposes of this section, **publishes** or **distributes** and **written matter** have the meaning given to them in [section 61](#DLM304643).
 
 1971 No 150 s 25; 1977 No 49 s 86
+
+<details><summary>Amendment history</summary>
+
+- Section 131(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM305482"></a>
 
@@ -3910,11 +3936,17 @@ there has been a breach of any of the provisions of [Part 2](#DLM304467), the pe
 
 when that refusal or requirement is in breach of any of the provisions of [Part 2](#DLM304467).
 
-(2) Every person who commits an offence against this section is liable on summary conviction to a fine not exceeding $3,000.
+(2) Every person who commits an offence against this section is liable on conviction to a fine not exceeding $3,000.
 
 (3) In this section the term **vehicle** includes a vessel, an aircraft, or a hovercraft.
 
 1971 No 150 s 24; 1977 No 49 s 86
+
+<details><summary>Amendment history</summary>
+
+- Section 134(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM305488"></a>
 
@@ -4010,8 +4042,8 @@ The Commission must not, in any report or statement made pursuant to this Act, m
 <details><summary>Amendment history</summary>
 
 - Section 140: substituted, on 1 January 2002, by [section 37](../2001/96-human-rights-amendment-act-2001.md#DLM122188) of the Human Rights Amendment Act 2001 (2001 No 96).
-- Section140(6): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section140(7): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 140(6): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 140(7): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -4058,13 +4090,19 @@ The Commission must not, in any report or statement made pursuant to this Act, m
 
 #### 143 Offences
 
-Every person commits an offence against this Act and is liable on summary conviction to a fine not exceeding $3,000 who—
+Every person commits an offence against this Act and is liable on conviction to a fine not exceeding $3,000 who—
 
 - (a) without lawful justification or excuse, wilfully obstructs, hinders, or resists the Commission or a Commissioner or any other person in the exercise of its or his or her powers under this Act:
 - (b) without lawful justification or excuse, refuses or wilfully fails to comply with any lawful requirement of the Commission or a Commissioner or any other person under this Act:
 - (c) makes any false statement knowing it to be false or intentionally misleads or attempts to mislead the Commission or a Commissioner or any other person in the exercise of its or his or her powers under this Act.
 
 1971 No 150 s 29; 1977 No 49 s 84
+
+<details><summary>Amendment history</summary>
+
+- Section 143: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM305707"></a>
 
@@ -4965,7 +5003,7 @@ without providing a similar or corresponding or equivalent benefit on the death 
 
 ### 1 General
 
-This is a reprint of the Human Rights Act 1993. The reprint incorporates all the amendments to the Act as at 1 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Human Rights Act 1993. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5005,6 +5043,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Financial Markets Authority Act 2011 (2011 No 5): [sections 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793), [85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795)
 
