@@ -9,9 +9,9 @@ assent: "2002-05-16"
 
 # Cadastral Survey Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/12-cadastral-survey-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/12-cadastral-survey-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/12-cadastral-survey-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/12/en/2008-03-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/12-cadastral-survey-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/12-cadastral-survey-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/12-cadastral-survey-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/12/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 March 2008
+**Version as at:** 1 July 2013
 
 **Assent:** 16 May 2002
 
@@ -501,13 +501,19 @@ Every application for a licence under this Part must be made to the Board and mu
 
 #### 31 Offences relating to licences
 
-Every person commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $5,000 who, for the purpose of obtaining a licence or renewal of a licence under this Part (either for himself or herself, or for any other person),—
+Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $5,000 who, for the purpose of obtaining a licence or renewal of a licence under this Part (either for himself or herself, or for any other person),—
 
 - (a) either orally or in writing, makes any declaration or representation that to his or her knowledge is false or misleading in a material particular; or
 - (b) produces to the Board or makes use of any document, knowing it to contain any such declaration or representation; or
 - (c) produces to the Board or makes use of any document, knowing that it is not genuine.
 
 1986 No 123 s 46
+
+<details><summary>Amendment history</summary>
+
+- Section 31: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM142480"></a>
 
@@ -749,7 +755,13 @@ The Board is not required to investigate, and may decline to accept, a complaint
 
 (1) A cadastral surveyor whose licence is cancelled or suspended under this Part must, within 14 days after the date on which written notice of the cancellation or suspension has been given to him or her, deliver to the Board the current licence issued to him or her under this Act.
 
-(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who wilfully fails to comply with subsection (1).
+(2) Every person commits an offence and is liable on conviction to a fine not exceeding $1,000 who wilfully fails to comply with subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 43(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM142494"></a>
 
@@ -940,7 +952,7 @@ Complaints, investigations, hearings, proceedings, and other matters begun but n
 
 #### 54 Obstruction of cadastral surveyor
 
-Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who knowingly obstructs or hinders a cadastral surveyor, or a person assisting a cadastral surveyor, in—
+Every person commits an offence and is liable on conviction to a fine not exceeding $1,000 who knowingly obstructs or hinders a cadastral surveyor, or a person assisting a cadastral surveyor, in—
 
 - (a) performing the cadastral surveyor's duties and functions in relation to a cadastral survey; or
 - (b) ascertaining or marking out a boundary or cadastral survey line; or
@@ -948,16 +960,22 @@ Every person commits an offence and is liable on summary conviction to a fine no
 
 1986 No 123 s 66
 
+<details><summary>Amendment history</summary>
+
+- Section 54: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM142608"></a>
 
 #### 55 Interference with survey marks
 
-(1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $2,000 who knowingly or recklessly takes, destroys, or alters the position of, or markings on, a survey mark that has been placed or set up—
+(1) Every person commits an offence and is liable on conviction to a fine not exceeding $2,000 who knowingly or recklessly takes, destroys, or alters the position of, or markings on, a survey mark that has been placed or set up—
 
 - (a) for the control of cadastral surveys; or
 - (b) for the purposes of any cadastral survey conducted under, or for the purposes of, this Act or another Act.
 
-(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $500 who (having taken, destroyed, or altered the position of, or markings on, a survey mark) fails to notify the taking, destruction, or alteration to the Surveyor-General as soon as practicable after doing so.
+(2) Every person commits an offence and is liable on conviction to a fine not exceeding $500 who (having taken, destroyed, or altered the position of, or markings on, a survey mark) fails to notify the taking, destruction, or alteration to the Surveyor-General as soon as practicable after doing so.
 
 (3) Every person who is convicted of an offence against subsection (1) or subsection (2) is also liable to pay the costs (including any associated cadastral survey costs) of repairing, replacing, or restoring to its proper position, or restoring the markings on, the survey mark concerned.
 
@@ -978,6 +996,8 @@ Every person commits an offence and is liable on summary conviction to a fine no
 <details><summary>Amendment history</summary>
 
 - Section 55 heading: amended, on 15 December 2005, by [section 5(1)](../2005/92-cadastral-survey-amendment-act-2005.md#DLM361126) of the Cadastral Survey Amendment Act 2005 (2005 No 92).
+- Section 55(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 55(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 55(3): amended, on 15 December 2005, by [section 5(2)](../2005/92-cadastral-survey-amendment-act-2005.md#DLM361126) of the Cadastral Survey Amendment Act 2005 (2005 No 92).
 - Section 55(6)(a): amended, on 15 December 2005, by [section 5(3)](../2005/92-cadastral-survey-amendment-act-2005.md#DLM361126) of the Cadastral Survey Amendment Act 2005 (2005 No 92).
 
@@ -987,34 +1007,52 @@ Every person commits an offence and is liable on summary conviction to a fine no
 
 #### 56 False cadastral survey marks
 
-Every person commits an offence and is liable on summary conviction to a fine not exceeding $2,000 who places in position in relation to any land a peg or mark—
+Every person commits an offence and is liable on conviction to a fine not exceeding $2,000 who places in position in relation to any land a peg or mark—
 
 - (a) that is not a cadastral survey mark properly placed; and
 - (b) with the intention of causing any person to believe that it is a cadastral survey mark placed in that position for the purposes of a cadastral survey.
 
 1986 No 123 s 69
 
+<details><summary>Amendment history</summary>
+
+- Section 56: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM142613"></a>
 
 #### 57 Unlicensed persons not to act as licensed cadastral surveyors
 
-(1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who, not being a licensed cadastral surveyor or a person acting under the direction of a licensed cadastral surveyor, performs or executes, or undertakes to perform or execute, anything for the purposes of a cadastral survey.
+(1) Every person commits an offence and is liable on conviction to a fine not exceeding $1,000 who, not being a licensed cadastral surveyor or a person acting under the direction of a licensed cadastral surveyor, performs or executes, or undertakes to perform or execute, anything for the purposes of a cadastral survey.
 
 (2) However, subsection (1) does not apply to anything done under the authority of another enactment by a person who is not a licensed cadastral surveyor.
 
 1986 No 123 s 70
 
+<details><summary>Amendment history</summary>
+
+- Section 57(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM142614"></a>
 
 #### 58 Offences relating to terms implying person is licensed cadastral surveyor
 
-Every person commits an offence and is liable on summary conviction to a fine not exceeding $5,000 who,—
+Every person commits an offence and is liable on conviction to a fine not exceeding $5,000 who,—
 
 - (a) not being a licensed cadastral surveyor, uses, or causes or permits to be used, written words, titles, or initials, or an abbreviation of words, titles, or initials, that are intended to cause or may reasonably cause a person to believe that the person using them is a licensed cadastral surveyor or is qualified to act as a licensed cadastral surveyor:
 - (b) knowing that another person is not licensed under this Act, and with intent to deceive, makes a statement or does an act calculated to suggest that the other person is a cadastral surveyor or is licensed under this Act; or
 - (c) with intent to deceive, makes use of a licence issued to him or her or to another person under this Act.
 
 1986 No 123 s 71
+
+<details><summary>Amendment history</summary>
+
+- Section 58: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Infringement offences
 
@@ -1034,8 +1072,14 @@ In [sections 60 to 63](#DLM142621),—
 
 If any person is alleged to have committed an infringement offence, the person may either—
 
-- (a) be proceeded against for the alleged offence under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742); or
+- (a) be proceeded against by filing a charging document under [section 14](../2011/81-criminal-procedure-act-2011.md#DLM3360057) of the Criminal Procedure Act 2011; or
 - (b) be served with an infringement notice under [section 61](#DLM142622).
+
+<details><summary>Amendment history</summary>
+
+- Section 60(a): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM142622"></a>
 
@@ -1048,7 +1092,7 @@ If any person is alleged to have committed an infringement offence, the person m
 - (a) by delivering it personally to the person who appears to have committed the infringement offence; or
 - (b) by sending it by post addressed to the person at the person's last known place of residence or business.
 
-(3) For the purposes of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), an infringement notice sent to a person under subsection (2)(b) is to be treated as having been served on the person when it was so posted.
+(3) An infringement notice sent to a person under subsection (2)(b) is to be treated as having been served on the person when it was so posted.
 
 (4) An infringement notice must be in the prescribed form and must contain the following particulars:
 
@@ -1062,6 +1106,12 @@ If any person is alleged to have committed an infringement offence, the person m
 - (h) any other particulars that are prescribed.
 
 (5) If an infringement notice has been issued under this section, proceedings in respect of the offence to which the notice relates may be commenced in accordance with [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957; and, in that case, the provisions of that section apply with all necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 61(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM142623"></a>
 
@@ -1435,7 +1485,7 @@ A certificate given by or on behalf of the Board to the effect that a person was
 
 ### 1 General
 
-This is a reprint of the Cadastral Survey Act 2002. The reprint incorporates all the amendments to the Act as at 27 March 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Cadastral Survey Act 2002. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -1475,6 +1525,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Cadastral Survey Amendment Act 2008](../2008/7-cadastral-survey-amendment-act-2008.md#DLM1208600) (2008 No 7)
 
