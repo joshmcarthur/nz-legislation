@@ -10,9 +10,9 @@ gazetted: "2003-12-11"
 
 # Supreme Court Fees Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/359-supreme-court-fees-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/359-supreme-court-fees-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/359-supreme-court-fees-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/359/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/359-supreme-court-fees-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/359-supreme-court-fees-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/359-supreme-court-fees-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/359/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 1 July 2013
 
 Silvia Cartwright, Governor-General
 
@@ -52,11 +52,17 @@ In these regulations, unless the context otherwise requires,—
 
 **Act** means the [Supreme Court Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md)
 
-**appeal** includes, except in items 2 to 4 of the [Schedule](#DLM229187), an application for leave to appeal
+**appeal** includes, except in items 1, 3, and 4 of the [Schedule](#DLM229187), an application for leave to appeal
 
 **court** means the Supreme Court of New Zealand
 
 **Registrar** means the Registrar of the court, and includes a Deputy Registrar of the court.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **appeal**: amended, on 1 July 2013, by [regulation 4](../2013/223-supreme-court-fees-amendment-regulations-2013.md#DLM5199510) of the Supreme Court Fees Amendment Regulations 2013 (SR 2013/223).
+
+</details>
 
 <a id="DLM229177"></a>
 
@@ -150,9 +156,34 @@ The fees prescribed by these regulations include goods and services tax.
 
 <a id="DLM229186"></a>
 
-#### 10 Criminal appeals excluded
+#### 10 Appeals to which regulations do not apply
 
-These regulations do not apply to criminal appeals.
+These regulations do not apply to—
+
+- (a) criminal appeals; or
+- (b) civil appeals under the [Criminal Proceeds (Recovery) Act 2009](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242); or
+- (c) appeals under the [Bail Act 2000](../../../act/public/2000/38-bail-act-2000.md#DLM68379).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10: replaced, on 1 July 2013, by [regulation 5](../2013/223-supreme-court-fees-amendment-regulations-2013.md#DLM5199512) of the Supreme Court Fees Amendment Regulations 2013 (SR 2013/223).
+
+</details>
+
+<a id="DLM5460309"></a>
+
+#### 11 Transitional provision
+
+In respect of proceedings commenced before 1 July 2013,—
+
+- (a) these regulations as in force immediately before 1 July 2013 apply in respect of any step taken before that date; and
+- (b) these regulations as in force on and from 1 July 2013 apply in respect of any step taken on or after that date.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11: inserted, on 1 July 2013, by [regulation 5](../2013/223-supreme-court-fees-amendment-regulations-2013.md#DLM5199512) of the Supreme Court Fees Amendment Regulations 2013 (SR 2013/223).
+
+</details>
 
 <a id="DLM229187"></a>
 
@@ -162,24 +193,31 @@ These regulations do not apply to criminal appeals.
 
 <details><summary>Amendment history</summary>
 
-- Schedule: substituted, on 1 July 2011, by [regulation 4](../2011/170-supreme-court-fees-amendment-regulations-2011.md#DLM3746106) of the Supreme Court Fees Amendment Regulations 2011 (SR 2011/170).
+- Schedule: replaced, on 1 July 2013, by [regulation 6](../2013/223-supreme-court-fees-amendment-regulations-2013.md#DLM5199507) of the Supreme Court Fees Amendment Regulations 2013 (SR 2013/223).
 
 </details>
 
-|  |  | **Fee ($)** |
-| --- | --- | --- |
-| 1 | Applying for leave to appeal | 1,087.50 |
-| 2 | Filing a notice of appeal | 1,087.50 |
-| 3 | Determination of hearing date for appeal | 966.70 |
-| 4 | Hearing any appeal for each half-day or part of a half-day after the first day | 483.40 |
-| 5 | Sealing any order or judgment (including every duplicate or certified copy of any order or judgment) | 30.20 |
-| 6 | Supplying a copy of a judgment (other than a copy supplied to a party to the proceedings)— |  |
-|  | - (a) not exceeding 5 pages | 18.10 |
-|  | - (b) exceeding 5 pages, but not exceeding 50 pages | 36.30 |
-|  | - (c) exceeding 50 pages, but not exceeding 75 pages | 48.30 |
-|  | - (d) exceeding 75 pages | 60.40 |
-| 7 | Faxing documents at the request of a party (except where documents have to be faxed for operational reasons), $2.40 plus $1.20 per page faxed |  |
-| 8 | Copying any document (other than a judgment) | actual and reasonable costs |
+| **Category** |  | **Item** | **Matter for which fee is payable** |  | **Fee ($)** |
+| --- | --- | --- | --- | --- | --- |
+| *Filing fees* |  | 1 | Filing an application for leave to appeal |  | 1,100 |
+|  | 2 |  | Filing an interlocutory application,— |  |  |
+|  |  |  | - (a) in the case of an application for a review of a Registrar's decision |  | no fee |
+|  |  |  | - (b) in any other case |  | 400 |
+|  |  |  |  |  |  |
+| *Scheduling* |  | 3 | Scheduling the hearing date for an appeal and hearing an appeal for the first day |  | 1,000 |
+|  |  |  |  |  |  |
+| *Hearings* |  | 4 | Hearing an appeal, for each half-day or part of a half-day after the first day |  | 500 |
+|  |  |  |  |  |  |
+| *Administrative fees* |  | 5 | Sealing an order or a judgment and providing, at the same time, any duplicate or certified copy of that order or judgment |  | 50 |
+|  | 6 |  | Copying a judgment,— |  |  |
+|  |  |  | - (a) for the first copy that is provided to a party to the proceeding or that party's counsel |  | no fee |
+|  |  |  | - (b) where paragraph (a) does not apply |  | 30 |
+|  | 7 |  | Copying any document (other than a judgment),— |  |  |
+|  |  |  | - (a) for the first copy of any part or parts of the court file, or any document relating to the appeal, that is provided to a party to the proceeding or that party's counsel |  | no fee |
+|  |  |  | - (b) where paragraph (a) does not apply,— |  |  |
+|  |  |  |  | - (i) for each black and white page | 0.20 |
+|  |  |  |  | - (ii) for each colour page | 0.40 |
+|  |  |  |  | - (iii) for documents in electronic form | actual and reasonable costs |
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
@@ -191,7 +229,7 @@ Date of notification in *Gazette*: 11 December 2003.
 
 ### 1 General
 
-This is a reprint of the Supreme Court Fees Regulations 2003. The reprint incorporates all the amendments to the regulations as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Supreme Court Fees Regulations 2003. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -232,7 +270,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-[Supreme Court Fees Amendment Regulations 2011](../2011/170-supreme-court-fees-amendment-regulations-2011.md#DLM3746108) (SR 2011/170)
+[Supreme Court Fees Amendment Regulations 2013](../2013/223-supreme-court-fees-amendment-regulations-2013.md#DLM5199519) (SR 2013/223)
 
 New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42): [section 9(2)](../../../act/public/2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494)
 
