@@ -10,9 +10,9 @@ gazetted: "2000-04-13"
 
 # Forestry (East Coast) Grants Regulations 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/55-forestry-east-coast-grants-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/55-forestry-east-coast-grants-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/55-forestry-east-coast-grants-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/55/en/2007-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/55-forestry-east-coast-grants-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/55-forestry-east-coast-grants-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/55-forestry-east-coast-grants-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/55/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 June 2007
+**Version as at:** 1 July 2013
 
 Michael Hardie Boys, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry of Agriculture and Forestry.
+These regulations are administered by the Ministry for Primary Industries.
 
 Pursuant to [section 72](../../../act/public/1949/19-forests-act-1949.md#DLM257413) of the Forests Act 1949, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -396,10 +396,16 @@ Subject to [regulation 20](#DLM3895), the right to receive an East Coast forestr
 - (b) claims any payment under these regulations to which the person knows the person is not entitled; or
 - (c) supplies any information in relation to an application or claim under these regulations knowing that the information is misleading or incorrect.
 
-(2) Every person who commits an offence against these regulations is liable on summary conviction,—
+(2) Every person who commits an offence against these regulations is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $2,000, and, if the offence is a continuing one, to a further fine not exceeding $200 for every day during which the offence continues:
 - (b) in the case of a body corporate, to a fine not exceeding $12,000, and, if the offence is a continuing one, to a further fine not exceeding $1,200 for every day during which the offence continues.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM3898"></a>
 
@@ -417,7 +423,7 @@ Date of notification in *Gazette*: 13 April 2000.
 
 ### 1 General
 
-This is a reprint of the Forestry (East Coast) Grants Regulations 2000. The reprint incorporates all the amendments to the regulations as at 15 June 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Forestry (East Coast) Grants Regulations 2000. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -457,6 +463,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Forestry (East Coast) Grants Amendment Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/154-forestry-east-coast-grants-amendment-regulations-2007.md) (SR 2007/154)
 
