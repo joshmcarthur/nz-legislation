@@ -9,9 +9,9 @@ assent: "2004-11-21"
 
 # Human Assisted Reproductive Technology Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/92/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/92/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 21 November 2004
 
@@ -213,7 +213,13 @@ This Act binds the Crown.
 
 (3) Every person commits an offence who, knowing that a gamete, an embryo or foetus, or a being has been formed by an action described in [Schedule 1](#DLM319832), possesses, without reasonable excuse, that gamete, embryo, foetus, or being.
 
-(4) A person who commits an offence against this section is liable on conviction on indictment to imprisonment for a term not exceeding 5 years or a fine not exceeding $200,000, or both.
+(4) A person who commits an offence against this section is liable on conviction to imprisonment for a term not exceeding 5 years or a fine not exceeding $200,000, or both.
+
+<details><summary>Amendment history</summary>
+
+- Section 8(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM319311"></a>
 
@@ -237,9 +243,16 @@ This Act binds the Crown.
 - (a) in relation to a human embryo, the 14th day after its formation (exclusive of any day during which the development of the embryo is suspended); and
 - (b) in relation to a hybrid embryo, the 14th day after its formation (exclusive of any day during which the development of the embryo is suspended) or the day on which the primitive streak appears, whichever is the earlier.
 
-(5) Every person who commits an offence against subsection (2) is liable on summary conviction to imprisonment for a term not exceeding 2 years or to a fine not exceeding $100,000, or both.
+(5) Every person who commits an offence against subsection (2) is liable on conviction to imprisonment for a term not exceeding 2 years or to a fine not exceeding $100,000, or both.
 
-(6) Every person who commits an offence against subsection (3) is liable on summary conviction to a fine not exceeding $50,000.
+(6) Every person who commits an offence against subsection (3) is liable on conviction to a fine not exceeding $50,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 9(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 9(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM319313"></a>
 
@@ -267,11 +280,12 @@ This Act binds the Crown.
 - (a) of an *in vitro* human gamete or an *in vitro* human embryo; and
 - (b) that is, or is part of, any assisted reproductive procedure or human reproductive research.
 
-(9) Every person commits an offence who contravenes this section and is liable on summary conviction to a fine not exceeding $20,000.
+(9) Every person commits an offence who contravenes this section and is liable on conviction to a fine not exceeding $20,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 10: substituted (with effect on 22 November 2004), on 16 October 2010, by [section 5](../2010/128-electoral-disqualification-of-sentenced-prisoners-amendment-act-2010.md#DLM3240202) of the Human Assisted Reproductive Technology (Storage) Amendment Act 2010 (2010 No 117).
+- Section 10(9): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -394,9 +408,15 @@ This Act binds the Crown.
 - (a) select an *in vitro* human embryo for implantation into a human being on the basis of the sex of the embryo; or
 - (b) perform any procedure, or provide, prescribe, or administer any thing in order to ensure, or in order to increase the probability, that a human embryo will be of a particular sex.
 
-(2) Every person commits an offence who contravenes this section and is liable on summary conviction to imprisonment for a term not exceeding 1 year or a fine not exceeding $100,000, or both.
+(2) Every person commits an offence who contravenes this section and is liable on conviction to imprisonment for a term not exceeding 1 year or a fine not exceeding $100,000, or both.
 
 (3) It is a defence to a charge of an offence against this section if the defendant proves that the act to which the charge relates was performed to prevent or treat a genetic disorder or disease.
+
+<details><summary>Amendment history</summary>
+
+- Section 11(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM319315"></a>
 
@@ -407,12 +427,18 @@ This Act binds the Crown.
 - (a) obtain a gamete from an individual who is under 16 years; or
 - (b) use a gamete that has been obtained from an individual who is under 16 years.
 
-(2) Every person commits an offence who contravenes this section and is liable on summary conviction to imprisonment for a term not exceeding 1 year or a fine not exceeding $100,000, or both.
+(2) Every person commits an offence who contravenes this section and is liable on conviction to imprisonment for a term not exceeding 1 year or a fine not exceeding $100,000, or both.
 
 (3) It is a defence to a charge of an offence against this section if the defendant proves that the gamete concerned was obtained or used by a person—
 
 - (a) to preserve the gamete; or
 - (b) to bring about the birth of a child that was, in the reasonable opinion of the person, likely to be brought up by the individual from whom the gamete was obtained.
+
+<details><summary>Amendment history</summary>
+
+- Section 12(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM319316"></a>
 
@@ -420,7 +446,13 @@ This Act binds the Crown.
 
 (1) No person may give or receive, or agree to give or receive, valuable consideration for the supply of a human embryo or human gamete.
 
-(2) Every person commits an offence who contravenes subsection (1) and is liable on summary conviction to imprisonment for a term not exceeding 1 year or a fine not exceeding $100,000, or both.
+(2) Every person commits an offence who contravenes subsection (1) and is liable on conviction to imprisonment for a term not exceeding 1 year or a fine not exceeding $100,000, or both.
+
+<details><summary>Amendment history</summary>
+
+- Section 13(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM319317"></a>
 
@@ -428,7 +460,7 @@ This Act binds the Crown.
 
 (1) A surrogacy arrangement is not of itself illegal, but is not enforceable by or against any person.
 
-(2) Subsection (1) does not affect the [Part 2](../1969/18-status-of-children-act-1969.md#DLM391031) of the Status of Children Act 1969.
+(2) Subsection (1) does not affect [Part 2](../1969/18-status-of-children-act-1969.md#DLM391031) of the Status of Children Act 1969.
 
 (3) Every person commits an offence who gives or receives, or agrees to give or receive, valuable consideration for his or her participation, or for any other person's participation, or for arranging any other person's participation, in a surrogacy arrangement.
 
@@ -441,11 +473,12 @@ This Act binds the Crown.
   - (iv) ovulation or pregnancy tests; or
 - (b) to a legal adviser for independent legal advice to the woman who is, or who might become, pregnant under the surrogacy arrangement.
 
-(5) Every person who commits an offence against subsection (3) is liable on summary conviction to imprisonment for a term not exceeding 1 year or a fine not exceeding $100,000, or both.
+(5) Every person who commits an offence against subsection (3) is liable on conviction to imprisonment for a term not exceeding 1 year or a fine not exceeding $100,000, or both.
 
 <details><summary>Amendment history</summary>
 
 - Section 14(2): amended, on 20 September 2007, by [section 4](../2007/63-human-assisted-reproductive-technology-amendment-act-2007.md#DLM968343) of the Human Assisted Reproductive Technology Amendment Act 2007 (2007 No 63).
+- Section 14(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -468,7 +501,13 @@ This Act binds the Crown.
 - (i) display by way of a sign, notice, poster, or other means; or
 - (j) bring to the notice of the public in New Zealand in any other manner.
 
-(3) Every person who commits an offence against subsection (1) is liable on summary conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $2,500, or both.
+(3) Every person who commits an offence against subsection (1) is liable on conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $2,500, or both.
+
+<details><summary>Amendment history</summary>
+
+- Section 15(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM319320"></a>
 
@@ -482,7 +521,13 @@ This Act binds the Crown.
 
 (1) Every person commits an offence who performs an assisted reproductive procedure or conducts human reproductive research without the prior approval in writing of the ethics committee.
 
-(2) Every person who commits an offence against subsection (1) is liable on summary conviction to a fine not exceeding $50,000.
+(2) Every person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding $50,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 16(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM319323"></a>
 
@@ -658,7 +703,13 @@ During any time that a kind of assisted reproductive procedure or human reproduc
   - (i) has never given its approval for the procedure or research; or
   - (ii) has cancelled any approval previously given for the procedure or research.
 
-(2) Every person who commits an offence against subsection (1) is liable on summary conviction to imprisonment for a term not exceeding 2 years or to a fine not exceeding $100,000, or both.
+(2) Every person who commits an offence against subsection (1) is liable on conviction to imprisonment for a term not exceeding 2 years or to a fine not exceeding $100,000, or both.
+
+<details><summary>Amendment history</summary>
+
+- Section 26(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Designation and functions of ethics committee
 
@@ -1563,7 +1614,13 @@ No authorised person, or a person requested to assist an authorised person, or a
 - (a) intentionally obstructs, hinders, or resists an authorised person, or any person lawfully assisting an authorised person, in the exercise of the authorised person's powers under this Act; or
 - (b) intentionally refuses or fails to comply with any lawful requirements of an authorised person under this Act.
 
-(2) A person who commits an offence against subsection (1) is liable on summary conviction to a fine not exceeding $20,000.
+(2) A person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding $20,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 75(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Miscellaneous provisions
 
@@ -1818,88 +1875,11 @@ Implant into a human being gametes derived from a foetus, or an embryo that has 
 
 </details>
 
-**Search and Surveillance Act 2012**
-
-2012-04-05
-
-see section 2
-
-<a id="DLM4843622"></a>
-
-#### 1 Title
-
-This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
-
-<a id="DLM4843623"></a>
-
-#### 2 Commencement
-
-(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
-
-(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
-
-(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
-
-(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
-
-<details><summary>Amendment history</summary>
-
-- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
-
-</details>
-
-<a id="DLM4843626"></a>
-
-## Part 1 General provisions
-
-<a id="DLM4843627"></a>
-
-#### 5 Purpose
-
-The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
-
-- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
-- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
-- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
-
-<a id="DLM4843628"></a>
-
-## Part 5 Amendments, repeals, and miscellaneous provisions
-
-<a id="DLM4843629"></a>
-
-### Subpart 4 Regulation-making powers, transitional provisions, and review provision
-
-### Transitional provisions
-
-<a id="DLM4843631"></a>
-
-#### 351 Transitional provision relating to provisions brought into force under section 2
-
-(1) Despite any amendment in Part 5 of this Act,—
-
-- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
-
-(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
-
-(3) In this section,—
-
-**authorising Act** means an Act amended by Part 5
-
-**continuing warrant** means a warrant or other authority issued under an authorising Act—
-
-- (a) before the relevant commencement; or
-- (b) on or after that date on an application made before that date
-
-**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
-
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Human Assisted Reproductive Technology Act 2004. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Human Assisted Reproductive Technology Act 2004. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1941,6 +1921,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 257](../2012/24-search-and-surveillance-act-2012.md#DLM2136999)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Human Assisted Reproductive Technology (Storage) Amendment Act 2010](../2010/117-human-assisted-reproductive-technology-storage-amendment-act-2010.md#DLM2398900) (2010 No 117)
 
