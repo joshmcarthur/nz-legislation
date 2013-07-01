@@ -10,9 +10,9 @@ gazetted: "1997-07-10"
 
 # Gas (Statistics) Regulations 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/128-gas-statistics-regulations-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1997/128-gas-statistics-regulations-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1997/128-gas-statistics-regulations-1997.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1997/128/en/1997-07-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/128-gas-statistics-regulations-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1997/128-gas-statistics-regulations-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1997/128-gas-statistics-regulations-1997.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1997/128/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 July 1997
+**Version as at:** 1 July 2013
 
 Michael Hardie Boys, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry of Economic Development.
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [section 54](../../../act/public/1992/124-gas-act-1992.md#DLM286529) of the Gas Act 1992, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
 
@@ -241,19 +241,17 @@ Where any person is required to state, in any statistical return, any monetary a
 - (c) fails, without reasonable excuse, to comply with a requirement imposed by or pursuant to [regulation 7](#DLM235097) or [regulation 8](#DLM235098); or
 - (d) makes a false declaration when supplying any statistical return pursuant to these regulations.
 
-(2) Every person who commits an offence against subclause (1) is liable on summary conviction to a fine not exceeding $10,000.
+(2) Every person who commits an offence against subclause (1) is liable on conviction to a fine not exceeding $10,000.
 
 (3) Without limiting the matters that may or may not constitute a reasonable excuse for the purposes of subclause (1)(a), the fact that some or all of a person's assets (being assets that are used for a specified activity) are under the control or management of another person (whether pursuant to a lease or otherwise) does not constitute a reasonable excuse, for the purposes of subclause (1)(a), to fail to supply a statistical return.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 13(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 Marie Shroff,<br>Clerk of the Executive Council.
-
-<a id="DLM235305"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 September 1997, authorise the Secretary of Commerce to require persons who are involved in the production, wholesaling, transmission, distribution, and retailing of gas to provide certain statistical information relating to their activities.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
@@ -263,7 +261,7 @@ Date of notification in *Gazette*: 10 July 1997.
 
 ### 1 General
 
-This is a reprint of the Gas (Statistics) Regulations 1997. The reprint incorporates all the amendments to the regulations as at 11 July 1997, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Gas (Statistics) Regulations 1997. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -303,3 +301,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
