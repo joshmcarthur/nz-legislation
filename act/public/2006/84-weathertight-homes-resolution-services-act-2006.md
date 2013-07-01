@@ -9,9 +9,9 @@ assent: "2006-12-18"
 
 # Weathertight Homes Resolution Services Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/84/en/2011-07-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/84/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 July 2011
+**Version as at:** 1 July 2013
 
 **Assent:** 18 December 2006
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Department of Building and Housing.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 <a id="DLM403533"></a>
 
@@ -2145,12 +2145,18 @@ The chair may issue practice directions, not inconsistent with this Act, relatin
 
 #### 115 Offences
 
-Every person commits an offence, and is liable on summary conviction to a fine not exceeding $2,000, who—
+Every person commits an offence, and is liable on conviction to a fine not exceeding $2,000, who—
 
 - (a) assaults, threatens, or intimidates, or intentionally insults, the tribunal or any member, or any officer of the tribunal, during a sitting of the tribunal, or in going to, or returning from, any sitting; or
 - (b) intentionally interrupts the proceedings of the tribunal or otherwise misbehaves while the tribunal is sitting; or
 - (c) intentionally and without lawful excuse disobeys an order or direction of the tribunal in the course of any proceedings before the tribunal; or
 - (d) fails or refuses to comply with a witness summons issued by the tribunal.
+
+<details><summary>Amendment history</summary>
+
+- Section 115: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM404169"></a>
 
@@ -3325,7 +3331,7 @@ Any party to an adjudication may give and call evidence.
 
 #### 10 Witnesses' expenses
 
-(1) Every person attending before a member on a summons, and every other person giving evidence before the tribunal, is entitled, subject to subclause (2), to be paid, by the party calling that person, witnesses' fees, allowances, and travelling expenses according to the scales for the time being prescribed by regulations made under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), and those regulations apply accordingly.
+(1) Every person attending before a member on a summons, and every other person giving evidence before the tribunal, is entitled, subject to subclause (2), to be paid, by the party calling that person, witnesses' fees, allowances, and travelling expenses according to the scales for the time being prescribed by regulations made under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902), and those regulations apply accordingly.
 
 (2) The tribunal may disallow the whole or any part of any sum payable under subclause (1).
 
@@ -3333,13 +3339,25 @@ Any party to an adjudication may give and call evidence.
 
 (4) The amount fixed under subclause (3) is to be the estimated amount of the allowances and travelling expenses (but not fees) to which, in the opinion of the tribunal, the witness will be entitled, according to the prescribed scales, if the witness attends at the time and place specified in the summons.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 10(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM404445"></a>
 
 #### 11 Power to take evidence on oath
 
 (1) The tribunal may take evidence on oath, and for that purpose any member, or any other person acting under the express or implied direction of the tribunal, may administer an oath.
 
-(2) On any indictment for perjury it is sufficient to prove that the oath was administered in accordance with subclause (1).
+(2) On any charge of perjury it is sufficient to prove that the oath was administered in accordance with subclause (1).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 11(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM404446"></a>
 
@@ -3554,7 +3572,7 @@ Except as provided in section 8, nothing in this Act or the amendments made by t
 
 ### 1 General
 
-This is a reprint of the Weathertight Homes Resolution Services Act 2006. The reprint incorporates all the amendments to the Act as at 23 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Weathertight Homes Resolution Services Act 2006. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3594,6 +3612,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Weathertight Homes Resolution Services (Financial Assistance Package) Amendment Act 2011](../2011/50-weathertight-homes-resolution-services-financial-assistance-package-amendment.md#DLM3389700) (2011 No 50)
 
