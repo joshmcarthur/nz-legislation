@@ -9,9 +9,9 @@ assent: "2004-05-16"
 
 # Criminal Records (Clean Slate) Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/36/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/36/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2009
+**Version as at:** 1 July 2013
 
 **Assent:** 16 May 2004
 
@@ -119,8 +119,6 @@ In this Act, unless the context otherwise requires,—
 
 **non-custodial sentence** includes, but is not limited to, a community-based sentence, a sentence of home detention, a sentence of a fine or reparation, a suspended sentence of imprisonment, and a specified order
 
-**offence** means any act or omission for which a person may be punished under the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) or any other enactment, whether on conviction on indictment or on summary conviction
-
 **prison officer** means a person who is an officer as defined in [section 3(1)](50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004
 
 **probation officer** has the same meaning as in [section 4(1)](../2002/9-sentencing-act-2002.md#DLM135350) of the Sentencing Act 2002
@@ -209,6 +207,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **criminal record** paragraph (b)(ii): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 4 **criminal record** paragraph (b)(ii): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 4 **non-custodial sentence**: amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 4 **offence**: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 4 **prison officer**: amended, on 1 June 2005, by [section 206](50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 4 **security officer**: amended, on 1 June 2005, by [section 206](50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 4 **specified offence**: substituted, on 20 May 2005, by [section 10](../2005/41-crimes-amendment-act-2005.md#DLM346419) of the Crimes Amendment Act 2005 (2005 No 41).
@@ -343,10 +342,16 @@ This Act binds the Crown.
 - (a) the interests of any individual (including, without limitation, the applicant or appellant); and
 - (b) the public interest.
 
-(4) Every person commits an offence if the person contravenes subsection (1) and is liable on summary conviction,—
+(4) Every person commits an offence if the person contravenes subsection (1) and is liable on conviction,—
 
 - (a) in the case of an individual, to a term of imprisonment not exceeding 3 months or a fine not exceeding $1,000, or both; or
 - (b) in the case of a body corporate, to a fine not exceeding $5,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 13(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Effect of clean slate scheme on eligible individual
 
@@ -400,7 +405,13 @@ This Act binds the Crown.
 
 (1) A person commits an offence if the person has access to criminal records, and knowing that he or she does not have lawful authority under this Act, or being reckless as to whether or not he or she has lawful authority under this Act, discloses to any person, body, or agency the criminal record, or information about the criminal record, of an eligible individual that is required to be concealed.
 
-(2) A person who commits an offence against subsection (1) is liable on summary conviction to a fine not exceeding $20,000.
+(2) A person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding $20,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 17(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM293513"></a>
 
@@ -411,7 +422,13 @@ This Act binds the Crown.
 - (a) disregard the effect of the clean slate scheme when answering a question about his or her criminal record; or
 - (b) disregard the effect of the clean slate scheme and disclose, or give consent to the disclosure of, his or her criminal record.
 
-(2) A person who commits an offence against subsection (1) is liable on summary conviction to a fine not exceeding $10,000.
+(2) A person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 18(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Exceptions
 
@@ -464,7 +481,7 @@ This Act binds the Crown.
 
 (1) In this section, **provision** means a provision—
 
-- (a) of any enactment (including, without limitation, [section 71(4)](../1957/87-summary-proceedings-act-1957.md#DLM311813) of the Summary Proceedings Act 1957 and any rules made under [section 409](../1961/43-crimes-act-1961.md#DLM332190) of the Crimes Act 1961); or
+- (a) of any enactment (including, without limitation, [section 184](../2011/81-criminal-procedure-act-2011.md#DLM3360317) of the Criminal Procedure Act 2011 and any rules made under [section 409](../1961/43-crimes-act-1961.md#DLM332190) of the Crimes Act 1961); or
 - (b) of a rule of law; or
 - (c) contained in any contract, agreement, instrument, or document.
 
@@ -474,6 +491,12 @@ This Act binds the Crown.
 - (b) an ability to request the disclosure of information about an individual is applied to an eligible individual's criminal record, it must be interpreted in a way that is consistent with the eligible individual's right to have his or her criminal record concealed.
 
 (3) Nothing in this Act affects an eligible individual's right under any provision to request information about, or a copy of, his or her own criminal record.
+
+<details><summary>Amendment history</summary>
+
+- Section 21(1)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Miscellaneous
 
@@ -514,7 +537,7 @@ The clean slate scheme applies—
 
 ### 1 General
 
-This is a reprint of the Criminal Records (Clean Slate) Act 2004. The reprint incorporates all the amendments to the Act as at 1 July 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Criminal Records (Clean Slate) Act 2004. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -554,6 +577,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Policing Act 2008 (2008 No 72): [sections 123(2)](../2008/72-policing-act-2008.md#DLM1102361), [130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
