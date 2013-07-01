@@ -9,9 +9,9 @@ assent: "1988-12-21"
 
 # Securities Markets Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/234-securities-amendment-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/234-securities-amendment-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/234/en/2011-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/234-securities-amendment-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/234-securities-amendment-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/234/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2011
+**Version as at:** 1 July 2013
 
 **Former title:** Securities Amendment Act 1988
 
@@ -23,7 +23,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Economic Development.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 <details><summary>Amendment history</summary>
 
@@ -5528,7 +5528,7 @@ The proceedings under this subpart are civil proceedings and the usual rules of 
 
 #### 43 Penalties for failing to comply with Part 1
 
-(1) A person who commits an offence against any of the sections set out in subsection (2) is liable on conviction on indictment to—
+(1) A person who commits an offence against any of the sections set out in subsection (2) is liable on conviction to—
 
 - (a) in the case of an individual, imprisonment for a term not exceeding 5 years or a fine not exceeding $300,000, or to both:
 - (b) in the case of a body corporate, a fine not exceeding $1,000,000.
@@ -5542,6 +5542,7 @@ The proceedings under this subpart are civil proceedings and the usual rules of 
 <details><summary>Amendment history</summary>
 
 - Section 43: substituted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 43(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -5549,12 +5550,12 @@ The proceedings under this subpart are civil proceedings and the usual rules of 
 
 #### 43A Penalties for failing to comply with Part 2
 
-(1) A person who commits an offence against any of the following sections is liable on summary conviction to a fine not exceeding $30,000:
+(1) A person who commits an offence against any of the following sections is liable on conviction to a fine not exceeding $30,000:
 
 - (a) [section 19ZD](#DLM140950) (offence for failure to comply with directors' and officers' disclosure obligation):
 - (b) [section 35BA](#DLM141310) (offence for failure to comply with substantial holding disclosure obligation).
 
-(2) A person who commits an offence against any of the following sections is liable on summary conviction to a fine not exceeding $10,000:
+(2) A person who commits an offence against any of the following sections is liable on conviction to a fine not exceeding $10,000:
 
 - (a) [section 19ZF](#DLM140954) (offences relating to directors' and officers' interests register):
 - (b) [section 32](#DLM140994) (conditions of exemption for trustee corporations and nominee companies):
@@ -5564,6 +5565,8 @@ The proceedings under this subpart are civil proceedings and the usual rules of 
 <details><summary>Amendment history</summary>
 
 - Section 43A: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 43A(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 43A(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -5571,9 +5574,9 @@ The proceedings under this subpart are civil proceedings and the usual rules of 
 
 #### 43B Penalties for failing to comply with Part 2B
 
-(1) A person who commits an offence against [section 36ZX](#DLM141752) (offence for failing to comply with monitoring of registered exchange provisions) is liable on summary conviction to a fine not exceeding $30,000.
+(1) A person who commits an offence against [section 36ZX](#DLM141752) (offence for failing to comply with monitoring of registered exchange provisions) is liable on conviction to a fine not exceeding $30,000.
 
-(2) A person who commits an offence against any of the following sections is liable on summary conviction to a fine not exceeding $10,000 for every day or part of a day during which the contravention occurs:
+(2) A person who commits an offence against any of the following sections is liable on conviction to a fine not exceeding $10,000 for every day or part of a day during which the contravention occurs:
 
 - (a) [section 36A(1)](#DLM141330) (no holding out as securities exchange unless registered):
 - (b) [section 36B(1)](#DLM141332) (no operation of securities markets unless registered (if restriction applies)):
@@ -5581,18 +5584,22 @@ The proceedings under this subpart are civil proceedings and the usual rules of 
 - (d) [section 36G(1)](#DLM141344) (registered exchange must operate markets under market rules that comply with [subpart 1A](#DLM3704235) of Part 2B):
 - (e) [section 36ZYB](#DLM3702089) (offence for breach of terms or conditions of authorisation).
 
-(3) A person who commits an offence against [section 36N](#DLM141361) (market rules must be available for public inspection) is liable on summary conviction to a fine not exceeding $5,000.
+(3) A person who commits an offence against [section 36N](#DLM141361) (market rules must be available for public inspection) is liable on conviction to a fine not exceeding $5,000.
 
-(4) A person who commits an offence against [section 36U(1)(a)](#DLM141381) (effect of exceeding control limit) is liable on summary conviction to a fine not exceeding $1,000 for every day or part of a day during which the contravention occurs.
+(4) A person who commits an offence against [section 36U(1)(a)](#DLM141381) (effect of exceeding control limit) is liable on conviction to a fine not exceeding $1,000 for every day or part of a day during which the contravention occurs.
 
 <details><summary>Amendment history</summary>
 
 - Section 43B: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 43B(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 43B(1): amended, on 24 November 2009, by [section 21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 43B(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 43B(2)(c): substituted, on 1 May 2011, by [section 42(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
 - Section 43B(2)(d): substituted, on 1 May 2011, by [section 42(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
 - Section 43B(2)(e): amended, on 1 May 2011, by [section 42(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
+- Section 43B(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 43B(3): amended, on 1 May 2011, by [section 42(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
+- Section 43B(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -5600,12 +5607,12 @@ The proceedings under this subpart are civil proceedings and the usual rules of 
 
 #### 43C Penalties for failing to comply with Part 3
 
-(1) A person who commits an offence under [section 39](#DLM141798) (contravention of [section 38](#DLM141794) an offence) is liable on conviction on indictment,—
+(1) A person who commits an offence under [section 39](#DLM141798) (contravention of [section 38](#DLM141794) an offence) is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 3 years or to a fine not exceeding $100,000, or to both:
 - (b) in the case of a body corporate, to a fine not exceeding $300,000.
 
-(2) A person who commits an offence against any of the following sections is liable on summary conviction to a fine not exceeding $10,000 for every day or part of a day during which the contravention occurs:
+(2) A person who commits an offence against any of the following sections is liable on conviction to a fine not exceeding $10,000 for every day or part of a day during which the contravention occurs:
 
 - (a) [section 37A(1)](#DLM141786) (no holding out as futures exchange unless authorised):
 - (b) [section 37B(1)](#DLM141788) (no operation of futures markets unless authorised (if restriction applies)):
@@ -5614,6 +5621,8 @@ The proceedings under this subpart are civil proceedings and the usual rules of 
 <details><summary>Amendment history</summary>
 
 - Section 43C: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 43C(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 43C(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 43C(2)(c): added, on 1 May 2011, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
 
 </details>
@@ -5634,12 +5643,12 @@ The proceedings under this subpart are civil proceedings and the usual rules of 
 
 #### 43E Penalties for failing to comply with this Part
 
-(1) An individual who commits an offence against either of the following sections is liable on conviction on indictment to imprisonment for a term not exceeding 3 years or to a fine not exceeding $100,000, or to both:
+(1) An individual who commits an offence against either of the following sections is liable on conviction to imprisonment for a term not exceeding 3 years or to a fine not exceeding $100,000, or to both:
 
 - (a) *\[Repealed\]*
 - (b) [section 43I](#DLM141880) (persons automatically banned from management).
 
-(2) A person who commits an offence against any of the sections set out in subsection (3) is liable on conviction on indictment,—
+(2) A person who commits an offence against any of the sections set out in subsection (3) is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 3 years or to a fine not exceeding $100,000, or to both:
 - (b) in the case of a body corporate, to a fine not exceeding $300,000.
@@ -5650,14 +5659,17 @@ The proceedings under this subpart are civil proceedings and the usual rules of 
 - (b) *\[Repealed\]*
 - (c) [section 43T](#DLM141891) (offence of contravening orders to preserve assets to satisfy claims).
 
-(4) A person who commits an offence against [section 42J](#DLM141843) (offence of failing to comply with FMA's orders) is liable on summary conviction to a fine not exceeding $30,000.
+(4) A person who commits an offence against [section 42J](#DLM141843) (offence of failing to comply with FMA's orders) is liable on conviction to a fine not exceeding $30,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 43E: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 43E(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 43E(1)(a): repealed, on 1 July 2011, by [section 164(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
+- Section 43E(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 43E(3)(a): repealed, on 1 July 2011, by [section 164(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 - Section 43E(3)(b): repealed, on 1 July 2011, by [section 164(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
+- Section 43E(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 43E(4): amended, on 1 May 2011, by [section 84(5)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
@@ -5977,15 +5989,18 @@ Corporations Act 2001 s 1323(9), (10)  (Aust)
 
 <a id="DLM141892"></a>
 
-#### 43U Time for laying information for summary offences
+#### 43U Time for filing charging document for certain offences
 
-(1) Any information for an offence against this Act punishable on summary conviction may be laid at any time within 3 years after the date of the offence.
+(1) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011,—
 
-(2) Subsection (1) applies despite [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of, or anything else to the contrary in, the Summary Proceedings Act 1957.
+- (a) a charging document may be filed at any time in respect of an offence against [section 39](#DLM141798), [43H](#DLM141879), [43I](#DLM141880), [43M](#DLM141884), [43N](#DLM141885), or [43T](#DLM141891) of this Act; and
+- (b) the limitation period in respect of an offence against [section 36A(1)](#DLM141330), [36B(1)](#DLM141332), [36G(1)](#DLM141344), [36P(1)](#DLM141366), or [36Z](#DLM141392) of this Act ends on the date that is 3 years after the date on which the offence was committed.
+
+(2) Nothing in subsection (1) affects the application of [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011 in relation to any offence not mentioned in that subsection.
 
 <details><summary>Amendment history</summary>
 
-- Section 43U: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 43U: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -6843,7 +6858,7 @@ This Act amends the Securities Markets Act 1988.
 
 ### 1 General
 
-This is a reprint of the Securities Markets Act 1988. The reprint incorporates all the amendments to the Act as at 1 October 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Markets Act 1988. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -6883,6 +6898,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10): [section 74(2)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651318)
 
