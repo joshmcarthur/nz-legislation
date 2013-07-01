@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Citizens Initiated Referenda Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/101-citizens-initiated-referenda-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/101-citizens-initiated-referenda-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/101-citizens-initiated-referenda-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/101/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/101-citizens-initiated-referenda-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/101-citizens-initiated-referenda-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/101-citizens-initiated-referenda-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/101/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 28 September 1993
 
@@ -999,13 +999,14 @@ Every person is guilty of a corrupt practice within the meaning of the [Electora
 
 #### 42 Limits on expenditure
 
-Every person commits an offence and is liable on summary conviction to a fine not exceeding $20,000 who, either alone or in combination with others,—
+Every person commits an offence and is liable on conviction to a fine not exceeding $20,000 who, either alone or in combination with others,—
 
 - (a) knowingly spends, on advertisements published or broadcast in relation to an indicative referendum petition, more than $50,000:
 - (b) knowingly spends, on advertisements promoting one of the answers to the precise question to be put to voters in an indicative referendum (whether those advertisements are published or broadcast or both), more than $50,000.
 
 <details><summary>Amendment history</summary>
 
+- Section 42: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 42: amended, on 6 December 1995, by section 13 of the Citizens Initiated Referenda Amendment Act 1995 (1995 No 62).
 
 </details>
@@ -1033,12 +1034,12 @@ Every person commits an offence and is liable on summary conviction to a fine no
 
 (2) *\[Repealed\]*
 
-(3) Every person commits an offence and is liable on summary conviction to a fine not exceeding $20,000 who fails, without reasonable excuse, to comply with subsection (1A).
+(3) Every person commits an offence and is liable on conviction to a fine not exceeding $20,000 who fails, without reasonable excuse, to comply with subsection (1A).
 
 (4) Every person who makes, under subsection (1A), a return that is false in any material particular—
 
-- (a) is, if the person makes the return knowing that the return is false in a material particular, guilty of a corrupt practice and is liable on conviction on indictment to imprisonment for a term not exceeding 1 year or to a fine not exceeding $20,000, or to both; and
-- (b) is, in any other case, guilty of an illegal practice, and is liable on conviction on indictment to a fine not exceeding $20,000, unless the person proves:
+- (a) is, if the person makes the return knowing that the return is false in a material particular, guilty of a corrupt practice and is liable on conviction to imprisonment for a term not exceeding 1 year or to a fine not exceeding $20,000, or to both; and
+- (b) is, in any other case, guilty of an illegal practice, and is liable on conviction to a fine not exceeding $20,000, unless the person proves:
   - (i) that he or she had no intention to mis-state or conceal the facts; and
   - (ii) that he or she took all reasonable steps in the circumstances to ensure that the information in the return was accurate.
 
@@ -1053,8 +1054,11 @@ Every person commits an offence and is liable on summary conviction to a fine no
 - Section 43(1A): amended, on 1 October 2010, by [section 32(1)(b)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 43(1A)(b): amended, on 28 February 2002, by [section 101(2)](../2002/1-electoral-amendment-act-2002.md#DLM131138) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 43(2): repealed, on 15 November 2000, by [section 93(1)](../2000/48-referenda-postal-voting-act-2000.md#DLM75028) of the Referenda (Postal Voting) Act 2000 (2000 No 48).
+- Section 43(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 43(3): amended, on 15 November 2000, by [section 93(2)](../2000/48-referenda-postal-voting-act-2000.md#DLM75028) of the Referenda (Postal Voting) Act 2000 (2000 No 48).
 - Section 43(4): amended, on 15 November 2000, by [section 93(3)](../2000/48-referenda-postal-voting-act-2000.md#DLM75028) of the Referenda (Postal Voting) Act 2000 (2000 No 48).
+- Section 43(4)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 43(4)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1370,7 +1374,7 @@ At the end of a hearing, the court must do one of the following:
 
 #### 52 Interfering with or influencing voters
 
-(1) Every person commits an offence and shall be liable on summary conviction to a fine not exceeding $5,000 who, at an indicative referendum,—
+(1) Every person commits an offence and shall be liable on conviction to a fine not exceeding $5,000 who, at an indicative referendum,—
 
 - (a) in any way interferes with any elector, either in the polling place or while the elector is on the way to the polling place, with the intention of influencing the elector or advising the elector as to the elector's vote:
 - (b) at any time on the day on which the referendum is held before the close of the poll in or in view or hearing of any public place holds or takes part in any demonstration or procession having direct or indirect reference to the indicative referendum, by any means whatsoever:
@@ -1416,6 +1420,7 @@ At the end of a hearing, the court must do one of the following:
 
 <details><summary>Amendment history</summary>
 
+- Section 52(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 52(1)(a): amended, on 28 February 2002, by [section 101(2)](../2002/1-electoral-amendment-act-2002.md#DLM131138) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 52(1)(c)(i): amended, on 1 October 2010, by [section 32(1)(b)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 52(1)(j): amended, on 28 February 2002, by [section 101(2)](../2002/1-electoral-amendment-act-2002.md#DLM131138) of the Electoral Amendment Act 2002 (2002 No 1).
@@ -1505,14 +1510,16 @@ Every person is guilty of a corrupt practice within the meaning of the [Electora
 - (a) except in accordance with any regulations made under the [Electoral Act 1993](87-electoral-act-1993.md#DLM307518) or this Act in relation to special voters, obtains possession of or has in his or her possession any voting paper other than the one given to him or her by the Returning Officer or issuing officer for the purpose of recording his or her vote, or retains any voting paper in his or her possession after leaving the polling place; or
 - (b) does or omits to do an act (other than an act to which [section 52](#DLM318843) applies) that if done or omitted to be done at an electoral poll would be an offence under the [Electoral Act 1993](87-electoral-act-1993.md#DLM307518).
 
-(2) Every person who commits an offence against subsection (1)(a) shall be liable on summary conviction to a fine not exceeding $2,000.
+(2) Every person who commits an offence against subsection (1)(a) shall be liable on conviction to a fine not exceeding $2,000.
 
-(3) Every person who commits an offence against subsection (1)(b) shall be liable on summary conviction to the same penalty as that for which he or she would have been liable if he or she had committed the offence under the [Electoral Act 1993](87-electoral-act-1993.md#DLM307518).
+(3) Every person who commits an offence against subsection (1)(b) shall be liable on conviction to the same penalty as that for which he or she would have been liable if he or she had committed the offence under the [Electoral Act 1993](87-electoral-act-1993.md#DLM307518).
 
 <details><summary>Amendment history</summary>
 
 - Section 54: substituted, on 6 December 1995, by section 17(1) of the Citizens Initiated Referenda Amendment Act 1995 (1995 No 62).
 - Section 54(1)(a): amended, on 28 February 2002, by [section 101(2)](../2002/1-electoral-amendment-act-2002.md#DLM131138) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 54(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 54(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1828,7 +1835,7 @@ In the matter of an indicative referendum held on \[*date*\] on \[*describe ques
 
 ### 1 General
 
-This is a reprint of the Citizens Initiated Referenda Act 1993. The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Citizens Initiated Referenda Act 1993. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1870,6 +1877,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Citizens Initiated Referenda Amendment Act 2012](../2012/5-citizens-initiated-referenda-amendment-act-2012.md#DLM4013800) (2012 No 5)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Electoral (Administration) Amendment Act 2011 (2011 No 57): [section 54](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367686)
 
