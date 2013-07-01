@@ -9,9 +9,9 @@ assent: "1978-10-16"
 
 # Misuse of Drugs Amendment Act 1978
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/65-misuse-of-drugs-amendment-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/65-misuse-of-drugs-amendment-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/65-misuse-of-drugs-amendment-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/65/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/65-misuse-of-drugs-amendment-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/65-misuse-of-drugs-amendment-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/65-misuse-of-drugs-amendment-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/65/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 16 October 1978
 
@@ -1268,7 +1268,7 @@ Where, in any case to which section [38](#DLM24018) or section [39](#DLM24019) o
 
 #### 43 Enforcement of fines
 
-(1) If the Court sentences an offender on conviction for a drug dealing offence to pay a fine to which [section 38](#DLM24018) or [39](#DLM24019) applies, [section 19](../1961/43-crimes-act-1961.md#DLM328088) of the Crimes Act 1961 or [section 28I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 applies (whichever is applicable) to the enforcement of the fine, subject to any necessary modifications.
+(1) If the Court sentences an offender on conviction for a drug dealing offence to pay a fine to which [section 38](#DLM24018) or [39](#DLM24019) applies, [section 19](../1961/43-crimes-act-1961.md#DLM328088) of the Crimes Act 1961 or [Part 3](../1957/87-summary-proceedings-act-1957.md#DLM311863) of the Summary Proceedings Act 1957 applies (whichever is applicable) to the enforcement of the fine, subject to any necessary modifications.
 
 (2) The Court or the Registrar may make any orders as are appropriate under any of the provisions specified in subsection (1) in respect of any money or assets that are treated as belonging to the offender under [section 42](#DLM24023) (which are deemed to be the offender's property for the purposes of this subsection).
 
@@ -1280,6 +1280,7 @@ Where, in any case to which section [38](#DLM24018) or section [39](#DLM24019) o
 <details><summary>Amendment history</summary>
 
 - Section 43: replaced, on 13 February 2012, by [section 4](../2011/41-misuse-of-drugs-amendment-act-1978-amendment-act-2011.md#DLM3557703) of the Misuse of Drugs Amendment Act 1978 Amendment Act 2011 (2011 No 41).
+- Section 43(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1466,7 +1467,7 @@ This is only a brief summary of your rights. If there is anything you do not und
 
 ### 1 General
 
-This is an eprint of the Misuse of Drugs Amendment Act 1978. The eprint incorporates all the amendments to the Act as at 1 October 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Misuse of Drugs Amendment Act 1978. The eprint incorporates all the amendments to the Act as at 1 July 2013. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -1477,6 +1478,8 @@ This eprint has not been officialised. For more information about eprints and of
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 334](../2012/24-search-and-surveillance-act-2012.md#DLM2137137)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Misuse of Drugs Amendment Act 1978 Amendment Act 2011](../2011/41-misuse-of-drugs-amendment-act-1978-amendment-act-2011.md#DLM3557707) (2011 No 41)
 
