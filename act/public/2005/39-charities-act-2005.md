@@ -9,9 +9,9 @@ assent: "2005-04-20"
 
 # Charities Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/39-charities-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/39-charities-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/39-charities-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/39/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/39-charities-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/39-charities-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/39-charities-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/39/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 20 April 2005
 
@@ -995,9 +995,16 @@ The entity and any officer of the entity may send or deliver to the chief execut
 
 #### 38 Offence to contravene section 37
 
-(1) Every person who acts in contravention of [section 37(1)](#DLM345057) or section 37(3) commits an offence and is liable on summary conviction to a fine not exceeding $30,000.
+(1) Every person who acts in contravention of [section 37(1)](#DLM345057) or section 37(3) commits an offence and is liable on conviction to a fine not exceeding $30,000.
 
-(2) Proceedings for an offence against subsection (1) may be commenced within 2 years after the matter giving rise to the contravention was discovered or ought reasonably to have been discovered.
+(2) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against subsection (1) ends on the date that is 2 years after the date on which the matter giving rise to the contravention was discovered or ought reasonably to have been discovered.
+
+<details><summary>Amendment history</summary>
+
+- Section 38(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 38(2): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Duty of telephone and Internet collectors
 
@@ -1372,9 +1379,16 @@ In considering whether to revoke an entity's status as forming part of a single 
 - (a) without reasonable excuse, refuse or fail to comply with a notice under [section 51](#DLM345079); or
 - (b) in purported compliance with a notice under section 51, supply information, or supply a document, knowing it to be false or misleading.
 
-(2) Any person who breaches subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+(2) Any person who breaches subsection (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
-(3) Proceedings for an offence against subsection (2) may be commenced within 6 months after the matter giving rise to the contravention was discovered or ought reasonably to have been discovered.
+(3) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against subsection (2) ends on the date that is 6 months after the date on which the matter giving rise to the contravention was discovered or ought reasonably to have been discovered.
+
+<details><summary>Amendment history</summary>
+
+- Section 52(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 52(3): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM345081"></a>
 
@@ -1877,18 +1891,21 @@ OIC Estate 2008-07-01
 
 #### 74 Prosecution of offences
 
-(1) An information in respect of an offence against this Act must be laid by the chief executive or a person authorised by the chief executive (the **authorised person**).
+(1) Proceedings in respect of an offence against this Act must be commenced by the chief executive or a person authorised by the chief executive (the **authorised person**).
 
-(2) Before an information in respect of an offence against this Act is laid against a person, the chief executive or the authorised person must lay the facts of the case, so far as the chief executive or the authorised person is acquainted with them, before a Crown Solicitor.
+(2) Before a charging document in respect of an offence against this Act is filed against a person, the chief executive or the authorised person must lay the facts of the case, so far as the chief executive or the authorised person is acquainted with them, before a Crown Solicitor.
 
-(3) The chief executive or the authorised person may lay an information against a person only if a Crown Solicitor certifies that there are reasonable grounds for a prosecution.
+(3) The chief executive or the authorised person may file a charging document against a person only if a Crown Solicitor certifies that there are reasonable grounds for a prosecution.
 
 (4) No action may be taken against the chief executive or the authorised person for malicious prosecution in relation to a prosecution under this Act if a Crown Solicitor certified that there were reasonable grounds for bringing the prosecution.
 
 <details><summary>Amendment history</summary>
 
+- Section 74(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 74(1): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 74(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 74(2): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 74(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 74(3): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Section 74(4): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 
@@ -2460,7 +2477,7 @@ The Governor-General may, by Order in Council, provide for savings and transitio
 
 ### 1 General
 
-This is a reprint of the Charities Act 2005. The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Charities Act 2005. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2504,6 +2521,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 [Charities Amendment Act (No 2) 2012](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484613) (2012 No 43)
 
 [Charities Amendment Act 2012](../2012/4-charities-amendment-act-2012.md#DLM4013602) (2012 No 4)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Terrorism Suppression Amendment Act 2007 (2007 No 102): [section 46](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034484)
 
