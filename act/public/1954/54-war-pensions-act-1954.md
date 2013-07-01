@@ -9,9 +9,9 @@ assent: "1954-09-30"
 
 # War Pensions Act 1954
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1954/54-war-pensions-act-1954.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1954/54-war-pensions-act-1954.md) · [Official version](https://www.legislation.govt.nz/act/public/1954/54/en/2013-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1954/54-war-pensions-act-1954.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1954/54-war-pensions-act-1954.md) · [Official version](https://www.legislation.govt.nz/act/public/1954/54/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2013
+**Version as at:** 1 July 2013
 
 **Assent:** 30 September 1954
 
@@ -3651,7 +3651,7 @@ Where the Secretary, in determining any claim for a pension or allowance under t
 
 provided that nothing herein shall be construed to prevent the Secretary from authorising, with or without the consent of the person to whom the pension or allowance was granted, the payment of the whole or any portion thereof to any other person for the benefit of the person to whom it was granted or for the benefit of the person’s spouse or partner or of any dependent child or dependent children.
 
-(2) Every person commits an offence and shall be liable on summary conviction to a fine not exceeding $100 who demands or accepts any certificate or any acknowledgment or undertaking that would constitute a legal or equitable assignment of or charge upon any pension or allowance under this Act if the same were capable of being legally assigned or charged.
+(2) Every person commits an offence and shall be liable on conviction to a fine not exceeding $100 who demands or accepts any certificate or any acknowledgment or undertaking that would constitute a legal or equitable assignment of or charge upon any pension or allowance under this Act if the same were capable of being legally assigned or charged.
 
 1943 No 22 s 71
 
@@ -3659,6 +3659,7 @@ provided that nothing herein shall be construed to prevent the Secretary from au
 
 - Section 89(1) proviso: amended, on 15 December 2001, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/97-war-pensions-amendment-act-2001.md) of the War Pensions Amendment Act 2001 (2001 No 97).
 - Section 89(1) proviso: amended, on 1 April 1989, by section 5(2)(g) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 89(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3696,7 +3697,7 @@ Except as may be otherwise provided in this or any other Act, no account shall b
 
 #### 92 Offences
 
-Every person commits an offence against this Act and shall be liable on summary conviction to a fine not exceeding $200 or to imprisonment for 12 months who—
+Every person commits an offence against this Act and shall be liable on conviction to a fine not exceeding $200 or to imprisonment for 12 months who—
 
 - (a) makes any false statement to or otherwise misleads or attempts to mislead an Appeal Board, the Secretary, a national review officer, or a claims panel, or any other officer or person concerned in the administration of this Act; or
 - (b) whether or not he is a claimant for a pension or allowance under this Act, does not faithfully disclose all particulars properly required to be disclosed by him in relation to any claim; or
@@ -3706,24 +3707,20 @@ Every person commits an offence against this Act and shall be liable on summary 
 
 <details><summary>Amendment history</summary>
 
+- Section 92: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 92(a): amended, on 1 April 1989, by section 5(8) of the War Pensions Amendment Act 1988 (1988 No 148).
 
 </details>
 
 <a id="DLM286054"></a>
 
-#### 93 Proceedings for offences
+#### 93 Time for filing charge
 
-(1) Notwithstanding anything to the contrary in [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, an information for any offence against this Act may be laid at any time within 12 months after the facts alleged in the information have been brought to the knowledge of the person by whom the proceedings are instituted.
-
-(2) All proceedings for offences against this Act shall be taken before a District Court Judge.
-
-1943 No 22 s 79
+Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this Act ends on the date that is 12 months after the date on which the facts alleged in the charging document are brought to the knowledge of the person by whom the proceedings are instituted.
 
 <details><summary>Amendment history</summary>
 
-- Section 93(1): amended, on 1 April 1958, pursuant to [section 214(1)](../1957/87-summary-proceedings-act-1957.md#DLM314306) of the Summary Proceedings Act 1957 (1957 No 87).
-- Section 93(2): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 93: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -4221,7 +4218,6 @@ The following rates are before deduction of tax:
 
 |  |  |  |
 | --- | --- | --- |
-|  |  |  |
 | 1 | - (a) on the death of a person who,—<br>- (i) on the date of his or her death, was in receipt of a veteran’s pension on account of his or her own service; and<br>- (ii) before 1 April 1990, was in receipt of a war veteran’s allowance under the War Pensions Act 1954 | $14,403.96 to the surviving spouse or surviving civil union partner or surviving de facto partner of that person or, if there is no surviving spouse or surviving civil union partner or surviving de facto partner, to be apportioned equally between any dependent children of that person |
 |  | - (b) on the death of any person who, on the date of his or her death, was in receipt of a veteran’s pension on account of his or her own service | $5,712.64 to the surviving spouse or surviving civil union partner or surviving de facto partner of that person or, if there is no surviving spouse or surviving civil union partner or surviving de facto partner, to be apportioned equally between any dependent children of that person |
 |  | - (c) on the death of the spouse or civil union partner or de facto partner of any person if that person is receiving a veteran’s pension on account of his or her own service and if the spouse or civil union partner or de facto partner was in receipt of a veteran’s pension | $4,356.05 to that person |
@@ -4350,13 +4346,9 @@ This Act is the [War Pensions Amendment Act 2006](https://github.com/joshmcarthu
 
 see section 2
 
-<a id="DLM2687455"></a>
-
 #### 1 Title
 
 This Act is the [War Pensions Amendment Act 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/41-war-pensions-amendment-act-2009.md).
-
-<a id="DLM2687456"></a>
 
 #### 2 Commencement
 
@@ -4367,8 +4359,6 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 - Section 2: this Act brought into force, on 5 January 2010, by the [War Pensions Amendment Act 2009 Commencement Order 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/357-war-pensions-amendment-act-2009-commencement-order-2009.md) (SR 2009/357).
 
 </details>
-
-<a id="DLM2687457"></a>
 
 #### 9 Saving
 
@@ -4386,7 +4376,7 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 ### 1 General
 
-This is a reprint of the War Pensions Act 1954. The reprint incorporates all the amendments to the Act as at 1 April 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the War Pensions Act 1954. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -4430,6 +4420,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 [War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/30-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2013.md) (SR 2013/30)
 
 [War Pensions (Indexation—Budget Measures) Amendment Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/83-war-pensions-indexationbudget-measures-amendment-act-2012.md) (2012 No 83)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [War Pensions Amendment Act (No 2) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/106-war-pensions-amendment-act-no-2-2010.md) (2010 No 106)
 
@@ -4528,5 +4520,3 @@ War Pensions Amendment Act 1961 (1961 No 7)
 War Pensions Amendment Act 1960 (1960 No 14)
 
 War Pensions Amendment Act 1958 (1958 No 45)
-
-Summary Proceedings Act 1957 (1957 No 87): [section 214(1)](../1957/87-summary-proceedings-act-1957.md#DLM311191)
