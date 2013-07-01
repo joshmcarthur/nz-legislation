@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Crown Minerals Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/70-crown-minerals-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/70-crown-minerals-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/70-crown-minerals-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/70/en/2013-05-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/70-crown-minerals-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/70-crown-minerals-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/70-crown-minerals-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/70/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 May 2013
+**Version as at:** 1 July 2013
 
 **Assent:** 22 July 1991
 
@@ -3830,13 +3830,13 @@ where—
 
 (3A) Every person commits an offence against this Act who knowingly provides altered, false, incomplete, or misleading information (including royalty returns) to the chief executive or any other person in respect of a matter or thing under this Act or the regulations.
 
-(4) Notwithstanding anything in the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), any information in respect of any offence against subsection (1) may be laid by any person at any time within 6 months after the time when the contravention giving rise to the information first became known, or should have become known, to the chief executive.
+(4) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against subsection (1) ends on the date that is 12 months after the date on which the contravention giving rise to the charge first became known, or should have become known, to the Secretary.
 
 <details><summary>Amendment history</summary>
 
 - Section 100(2)(a): amended, on 24 May 2013, by [section 53(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756296) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 100(3A): inserted, on 24 May 2013, by [section 53(2)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756296) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 100(4): amended, on 24 May 2013, by [section 64](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756320) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 100(4): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3844,11 +3844,11 @@ where—
 
 #### 101 Penalties
 
-(1) Every person who commits an offence against [section 100(1)](#DLM5227231) is liable on summary conviction to imprisonment for a term not exceeding 2 years or a fine not exceeding $400,000, and, if the offence is a continuing one, to a further fine not exceeding $20,000 for every day or part of a day during which the offence continues.
+(1) Every person who commits an offence against [section 100(1)](#DLM5227231) is liable on conviction to imprisonment for a term not exceeding 2 years or a fine not exceeding $400,000, and, if the offence is a continuing one, to a further fine not exceeding $20,000 for every day or part of a day during which the offence continues.
 
-(2) Every person who commits an offence against [section 100(2)](#DLM5227231) is liable on summary conviction to a fine not exceeding $20,000, and, if the offence is a continuing one, to a further fine not exceeding $2,000 for every day or part of a day during which the offence continues.
+(2) Every person who commits an offence against [section 100(2)](#DLM5227231) is liable on conviction to a fine not exceeding $20,000, and, if the offence is a continuing one, to a further fine not exceeding $2,000 for every day or part of a day during which the offence continues.
 
-(3) Every person who commits an offence against [section 100(3)](#DLM5227231) is liable on summary conviction to a fine not exceeding $3,000.
+(3) Every person who commits an offence against [section 100(3)](#DLM5227231) is liable on conviction to a fine not exceeding $3,000.
 
 (3A) Every person who commits an offence against [section 100(3A)](#DLM5227231) is liable on summary conviction to a fine not exceeding $800,000.
 
@@ -3860,10 +3860,13 @@ where—
 
 <details><summary>Amendment history</summary>
 
+- Section 101(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 101(1): amended, on 24 May 2013, by [section 54(1)(a)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756297) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 101(1): amended, on 24 May 2013, by [section 54(1)(b)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756297) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 101(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 101(2): amended, on 24 May 2013, by [section 54(2)(a)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756297) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 101(2): amended, on 24 May 2013, by [section 54(2)(b)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756297) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 101(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 101(3): amended, on 24 May 2013, by [section 54(3)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756297) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 101(3A): inserted, on 24 May 2013, by [section 54(4)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756297) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 101(4): substituted, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
@@ -4901,7 +4904,7 @@ In this schedule,—
 
 ### 1 General
 
-This is a reprint of the Crown Minerals Act 1991. The reprint incorporates all the amendments to the Act as at 24 May 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Crown Minerals Act 1991. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -4945,6 +4948,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 [Crown Minerals Amendment Act 2013](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756102) (2013 No 14)
 
 Ngāti Whare Claims Settlement Act 2012 (2012 No 28): [sections 90(5)](../2012/28-ngati-whare-claims-settlement-act-2012.md#DLM4340169), [105(6)](../2012/28-ngati-whare-claims-settlement-act-2012.md#DLM4340189)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3): [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476)
 
