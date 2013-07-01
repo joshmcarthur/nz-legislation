@@ -10,9 +10,9 @@ gazetted: "1995-07-06"
 
 # International War Crimes Tribunals Regulations 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/138-international-war-crimes-tribunals-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/138-international-war-crimes-tribunals-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/138-international-war-crimes-tribunals-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/138/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/138-international-war-crimes-tribunals-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/138-international-war-crimes-tribunals-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/138-international-war-crimes-tribunals-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/138/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 1 July 2013
 
 Catherine A Tizard, Governor-General
 
@@ -70,9 +70,16 @@ Pursuant to [section 60](../../../act/public/1995/27-international-war-crimes-tr
 - (a) where, under [section 21(2)](../../../act/public/1995/27-international-war-crimes-tribunals-act-1995.md#DLM365084) of the Act, the Attorney-General has authorised the taking of evidence, to give evidence:
 - (b) where, under [section 21(2)](../../../act/public/1995/27-international-war-crimes-tribunals-act-1995.md#DLM365084) of the Act, the Attorney-General has authorised the production of documents or other articles, to produce such documents or articles as are specified in the summons.
 
-(2) Every summons issued under subclause (1) in respect of any person shall be served on that person in accordance with the provisions of [section 24](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311378) of the Summary Proceedings Act 1957 as if references in that section to the defendant were references to the person required to be served.
+(2) Every summons issued under subclause (1) in respect of any person shall be served on that person in accordance with the rules in relation to service of a summons made under the [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) that apply (with all necessary modifications).
 
-(3) No person who is required under a summons issued under subclause (1) to travel more than 15 kilometres to appear before a Judge shall be bound to attend unless travelling expenses in accordance with the scale prescribed by the [Witnesses and Interpreters Fees Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/124-witnesses-and-interpreters-fees-regulations-1974.md) (SR 1974/124) are tendered to him or her.
+(3) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Regulation 4(3): revoked, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM201195"></a>
 
@@ -260,7 +267,7 @@ Date of notification in *Gazette*: 6 July 1995.
 
 ### 1 General
 
-This is a reprint of the International War Crimes Tribunals Regulations 1995. The reprint incorporates all the amendments to the regulations as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the International War Crimes Tribunals Regulations 1995. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -302,6 +309,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [International War Crimes Tribunals Amendment Regulations 2012](../2012/239-international-war-crimes-tribunals-amendment-regulations-2012.md#DLM4679400) (SR 2012/239)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349)
 
