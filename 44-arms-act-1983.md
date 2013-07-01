@@ -9,9 +9,9 @@ assent: "1983-11-29"
 
 # Arms Act 1983
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/44-arms-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/44-arms-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/44/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/44-arms-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/44-arms-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/44/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 29 November 1983
 
@@ -215,7 +215,7 @@ unless he is the holder of a dealer's licence issued to him under this Act by a 
 
 (3A) Despite subsections (1) to (3), no dealer's licence is to be issued for the carrying on of business as a dealer in, or manufacturer for sale of, anti-personnel mines or cluster munitions.
 
-(4) Every person commits an offence against this Act and is liable on summary conviction to a fine not exceeding $1,000 who contravenes subsection (1).
+(4) Every person commits an offence against this Act and is liable on conviction to a fine not exceeding $1,000 who contravenes subsection (1).
 
 1958 No 21 s 3(1), (4)
 
@@ -223,6 +223,7 @@ unless he is the holder of a dealer's licence issued to him under this Act by a 
 
 - Section 5(3A): inserted, on 9 December 1998, by [section 30(1)](../1998/111-anti-personnel-mines-prohibition-act-1998.md#DLM17883) of the Anti-Personnel Mines Prohibition Act 1998 (1998 No 111).
 - Section 5(3A): amended, on 1 August 2010, by [section 20(4)](../2009/68-cluster-munitions-prohibition-act-2009.md#DLM2171682) of the Cluster Munitions Prohibition Act 2009 (2009 No 68).
+- Section 5(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -290,7 +291,13 @@ A dealer's licence may be revoked at any time by the Commissioner.
 
 (2) Notwithstanding anything in subsection (1), a licensed dealer does not contravene that subsection if, on obtaining possession of any pistol or restricted weapon from any person, the licensed dealer immediately surrenders the pistol or restricted weapon to the nearest Arms Office for inspection and inquiries.
 
-(3) Every person commits an offence against this Act and is liable on summary conviction to a fine not exceeding $2,000 who contravenes subsection (1).
+(3) Every person commits an offence against this Act and is liable on conviction to a fine not exceeding $2,000 who contravenes subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 10(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM72696"></a>
 
@@ -303,7 +310,13 @@ A dealer's licence may be revoked at any time by the Commissioner.
 
 shall sell any firearm, airgun, pistol, or restricted weapon unless he is the holder of a firearms licence.
 
-(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $500 who contravenes subsection (1).
+(2) Every person commits an offence and is liable on conviction to a fine not exceeding $500 who contravenes subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 11(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM72697"></a>
 
@@ -319,9 +332,15 @@ shall sell any firearm, airgun, pistol, or restricted weapon unless he is the ho
   - (i) any firearms, airguns, pistols, or restricted weapons in his possession; and
   - (ii) the premises in which, and the conditions under which, his stock of firearms, airguns, pistols, or restricted weapons is kept.
 
-(3) Every licensed dealer commits an offence and is liable on summary conviction to a fine not exceeding $500 who acts in contravention of subsection (1) or subsection (2).
+(3) Every licensed dealer commits an offence and is liable on conviction to a fine not exceeding $500 who acts in contravention of subsection (1) or subsection (2).
 
 1958 No 21 s 4; 1968 No 21 s 3
+
+<details><summary>Amendment history</summary>
+
+- Section 12(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM72698"></a>
 
@@ -359,7 +378,7 @@ Where a dealer's licence is revoked under [section 9](#DLM72694), the dealer may
 
 #### 15 Offence for licensed dealer to carry on business following revocation of his licence
 
-(1) Every person commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 or to both who, being a person whose dealer's licence has been revoked under [section 9](#DLM72694),—
+(1) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 or to both who, being a person whose dealer's licence has been revoked under [section 9](#DLM72694),—
 
 - (a) sells by way of business; or
 - (b) has any business interest in—
@@ -370,6 +389,12 @@ any firearm, ammunition, airgun, pistol, or restricted weapon.
 
 - (a) any firearms, ammunition, airguns, pistols, or restricted weapons being sold or otherwise disposed of in accordance with [section 14](#DLM72900); or
 - (b) any person who, after the revocation or the last revocation, as the case may be, of his dealer's licence, has again been issued with a dealer's licence.
+
+<details><summary>Amendment history</summary>
+
+- Section 15(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Importation of firearms
 
@@ -386,7 +411,7 @@ otherwise than pursuant to a permit issued to that person by a member of the Pol
 
 (2) In this section **New Zealand** does not include the harbours and other territorial waters of New Zealand.
 
-(3) Every person commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 1 year or to a fine not exceeding $2,000 or to both who acts in contravention of subsection (1).
+(3) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 1 year or to a fine not exceeding $2,000 or to both who acts in contravention of subsection (1).
 
 1958 No 21 s 6(1), (5), (6); 1974 No 68 s 3(a); 1976 No 151 s 3(1); SR 1959/5 r 11A; SR 1970/13 r 2
 
@@ -394,6 +419,7 @@ otherwise than pursuant to a permit issued to that person by a member of the Pol
 
 - Section 16 heading: substituted, on 1 November 1992, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
 - Section 16(1): substituted, on 1 November 1992, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
+- Section 16(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -401,9 +427,15 @@ otherwise than pursuant to a permit issued to that person by a member of the Pol
 
 #### 17 Burden of proof
 
-Without prejudice to [section 67(8)](../1957/87-summary-proceedings-act-1957.md#DLM311798) of the Summary Proceedings Act 1957, in any proceedings against any person in respect of any offence against [section 16](#DLM72903) of this Act in which it is proved that he did any act in relation to a firearm, pistol, starting pistol, or restricted weapon which would have amounted to an offence if that act were not done pursuant to a permit issued to him by a member of the Police, the burden of proving that he did that act pursuant to any such permit shall lie on him.
+In any proceedings against any person in respect of any offence against [section 16](#DLM72903) of this Act in which it is proved that he did any act in relation to a firearm, pistol, starting pistol, or restricted weapon which would have amounted to an offence if that act were not done pursuant to a permit issued to him by a member of the Police, the burden of proving that he did that act pursuant to any such permit shall lie on him.
 
 1958 No 21 s 6(6)
+
+<details><summary>Amendment history</summary>
+
+- Section 17: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM72906"></a>
 
@@ -490,11 +522,12 @@ If any member of the Police or officer of the Customs has reasonable grounds to 
 
 (2) The holding of a firearms licence shall not in itself entitle any person to have a pistol or a military style semi-automatic firearm or a restricted weapon in that person's possession.
 
-(3) Every person commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 or to both who contravenes subsection (1).
+(3) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 or to both who contravenes subsection (1).
 
 <details><summary>Amendment history</summary>
 
 - Section 20(2): substituted, on 1 May 1993, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
+- Section 20(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -507,9 +540,15 @@ If any member of the Police or officer of the Customs has reasonable grounds to 
 - (a) he is of or over the age of 18 years; or
 - (b) he is between 16 years and 18 years of age and is the holder of a firearms licence.
 
-(2) Every person commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 or to both who acts in contravention of subsection (1).
+(2) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 or to both who acts in contravention of subsection (1).
 
 (3) Nothing in this section applies in relation to the possession of specially dangerous airguns.
+
+<details><summary>Amendment history</summary>
+
+- Section 21(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM72919"></a>
 
@@ -604,7 +643,13 @@ If any member of the Police or officer of the Customs has reasonable grounds to 
 
 (2) The holder of a firearms licence issued pursuant to this Act shall be deemed to have complied with subsection (1)(a) if, within 7 days after having been so required to produce his licence or permit, he produces it at a place specified by the member of the Police.
 
-(3) Every person commits an offence and is liable on summary conviction to a fine not exceeding $500 who, being the holder of a firearms licence, fails to comply with subsection (1).
+(3) Every person commits an offence and is liable on conviction to a fine not exceeding $500 who, being the holder of a firearms licence, fails to comply with subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 26(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM72928"></a>
 
@@ -654,13 +699,14 @@ Without limiting the generality of [sections 24](#DLM72923) and [27](#DLM72928),
 
 (4) The Minister of Finance shall pay out of a Crown Bank Account compensation for the value of all firearms, pistols, or restricted weapons delivered to a member of the Police under this section and which have become the property of the Crown as hereinbefore provided.
 
-(5) Every person commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 or to both who contravenes subsection (1).
+(5) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 or to both who contravenes subsection (1).
 
 1958 No 21 s 11; 1974 No 68 s 5(3)
 
 <details><summary>Amendment history</summary>
 
 - Section 28(4): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
+- Section 28(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -836,13 +882,14 @@ that commissioned officer may, by notice in writing signed by that commissioned 
 
 (2) Every holder of a firearms licence, being a licence that bears an endorsement permitting the holder to have possession of a pistol, military style semi-automatic firearm, or restricted weapon, who intends to change his address, shall notify an Arms Office of the arrangements made for the safe custody of the pistol, military style semi-automatic firearm, or restricted weapon during its shift to the new address.
 
-(3) Every person commits an offence and is liable on summary conviction to a fine not exceeding $500 who contravenes subsection (1) or subsection (2).
+(3) Every person commits an offence and is liable on conviction to a fine not exceeding $500 who contravenes subsection (1) or subsection (2).
 
 SR 1959/5 rr 19, 20; SR 1976/143 r 5
 
 <details><summary>Amendment history</summary>
 
 - Section 34(2): amended, on 1 November 1992, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
+- Section 34(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -920,7 +967,7 @@ Without limiting the generality of the provisions of [sections 5](#DLM72687), [9
 
 (2) Any such endorsement may be at any time revoked by any commissioned officer of Police.
 
-(3) Every person commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $1,000 or to both who carries a pistol or restricted weapon contrary to the provisions of subsection (1).
+(3) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $1,000 or to both who carries a pistol or restricted weapon contrary to the provisions of subsection (1).
 
 (4) In any prosecution for an offence against [subsection (3)](#DLM72964), in which it is proved that the defendant carried a pistol or restricted weapon in any place beyond the curtilage of his dwelling, the burden of proving that the pistol or restricted weapon carried by the defendant was carried by him under and in accordance with the conditions endorsed on his firearms licence by a member of the Police shall lie upon the defendant.
 
@@ -932,6 +979,12 @@ Without limiting the generality of the provisions of [sections 5](#DLM72687), [9
 - (d) that, although that firearm is less than 762 millimetres in length, it has not been reduced below that length since 15 May 1969 and is not designed or adapted to be held and fired with 1 hand.
 
 1958 No 21 ss 13, 23A; 1974 No 68 s 8
+
+<details><summary>Amendment history</summary>
+
+- Section 36(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM72965"></a>
 
@@ -967,7 +1020,7 @@ Without limiting the generality of the provisions of [sections 5](#DLM72687), [9
 
 (1) Every holder of a firearms licence who intends to remove any pistol, military style semi-automatic firearm, or restricted weapon out of New Zealand shall give not less than 4 days' notice of the intended removal to an Arms Office and shall deliver to that office his firearms licence for amendment of the endorsement.
 
-(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $500 who contravenes subsection (1).
+(2) Every person commits an offence and is liable on conviction to a fine not exceeding $500 who contravenes subsection (1).
 
 SR 1959/5 r 20; SR 1976/143 r 5(a)–(c)
 
@@ -975,6 +1028,7 @@ SR 1959/5 r 20; SR 1976/143 r 5(a)–(c)
 
 - Section 38 heading: substituted, on 1 November 1992, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
 - Section 38(1): amended, on 1 November 1992, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
+- Section 38(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -989,9 +1043,15 @@ SR 1959/5 r 20; SR 1976/143 r 5(a)–(c)
 - (a) shall forthwith give notice in writing thereof to a Police station; and
 - (b) shall give all information in his possession relating to the loss, theft, or destruction.
 
-(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $500 who contravenes subsection (1).
+(2) Every person commits an offence and is liable on conviction to a fine not exceeding $500 who contravenes subsection (1).
 
 SR 1959/5 r 21
+
+<details><summary>Amendment history</summary>
+
+- Section 39(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM72971"></a>
 
@@ -1006,7 +1066,13 @@ SR 1959/5 r 21
 
 may arrest him without warrant.
 
-(3) Every person commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 or to both who, in response to a demand under subsection (1), refuses to give his name, address, or date of birth or gives false particulars thereof to any member of the Police.
+(3) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 or to both who, in response to a demand under subsection (1), refuses to give his name, address, or date of birth or gives false particulars thereof to any member of the Police.
+
+<details><summary>Amendment history</summary>
+
+- Section 40(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM72972"></a>
 
@@ -1018,9 +1084,15 @@ may arrest him without warrant.
 
 (3) Any person required, under this section, to surrender an airgun or antique firearm may appeal under [section 62](#DLM73319) against the requirement, and that section shall apply accordingly with all necessary modifications.
 
-(4) Every person commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 or to both who fails to comply with a notice given to him pursuant to subsection (1).
+(4) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 or to both who fails to comply with a notice given to him pursuant to subsection (1).
 
 1958 No 21 s 11A; 1968 No 21 s 4; 1976 No 151 s 7
+
+<details><summary>Amendment history</summary>
+
+- Section 41(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Offences
 
@@ -1028,7 +1100,7 @@ may arrest him without warrant.
 
 #### 42 Offences in respect of licences
 
-(1) Every person commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 or to both who—
+(1) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 or to both who—
 
 - (a) adds to a licence any words or figures extraneous to the licence as issued; or
 - (b) alters on or erases from any licence any words or figures; or
@@ -1044,11 +1116,17 @@ may arrest him without warrant.
 
 (3) It is not an offence against paragraph (c) of subsection (1) to use or retain a licence if the only addition, alteration, or erasure to it was made by a member of the Police acting under this Act or by any other person acting under regulations made under this Act.
 
+<details><summary>Amendment history</summary>
+
+- Section 42(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM72975"></a>
 
 #### 43 Selling or supplying firearm or airgun to unlicensed person
 
-(1) Every person commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 or to both who—
+(1) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 or to both who—
 
 - (a) sells or supplies a firearm (other than a pistol, military style semi-automatic firearm, or restricted weapon) to any person who is not the holder of a firearms licence or a dealer's licence or a permit issued for the purposes of [section 16(1)](#DLM72903); or
 - (b) sells or supplies an airgun to any natural person who is under the age of 18 years and is not the holder of a firearms licence.
@@ -1073,6 +1151,7 @@ may arrest him without warrant.
 
 <details><summary>Amendment history</summary>
 
+- Section 43(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 43(1)(a): amended, on 1 November 1992, by [section 20(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
 - Section 43(3)(a): amended, on 1 November 1992, by [section 20(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
 
@@ -1082,7 +1161,7 @@ may arrest him without warrant.
 
 #### 43A Mail order sale of firearm or ammunition
 
-(1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who sells by mail order a firearm or any ammunition for a firearm or restricted weapon otherwise than pursuant to a written order—
+(1) Every person commits an offence and is liable on conviction to a fine not exceeding $1,000 who sells by mail order a firearm or any ammunition for a firearm or restricted weapon otherwise than pursuant to a written order—
 
 - (a) signed by the purchaser; and
 - (b) bearing an endorsement signed by a member of the Police and stating that the member of the Police—
@@ -1097,6 +1176,7 @@ may arrest him without warrant.
 <details><summary>Amendment history</summary>
 
 - Section 43A: inserted, on 1 November 1992, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
+- Section 43A(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1104,7 +1184,7 @@ may arrest him without warrant.
 
 #### 43B Restriction on sales of ammunition
 
-(1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who sells or supplies ammunition for any firearm or restricted weapon to a person who is not—
+(1) Every person commits an offence and is liable on conviction to a fine not exceeding $1,000 who sells or supplies ammunition for any firearm or restricted weapon to a person who is not—
 
 - (a) the holder of a firearms licence; or
 - (b) a licensed dealer.
@@ -1131,6 +1211,7 @@ shall lie on the defendant.
 <details><summary>Amendment history</summary>
 
 - Section 43B: inserted, on 1 November 1992, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
+- Section 43B(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1138,7 +1219,7 @@ shall lie on the defendant.
 
 #### 44 Selling or supplying pistol, military style semi-automatic firearm, or restricted weapon to person who does not hold permit to import or to procure
 
-(1) Every person commits an offence and is liable on conviction on indictment to imprisonment for a term not exceeding 3 years or to a fine not exceeding $4,000 or to both who sells or supplies a pistol, military style semi-automatic firearm, or restricted weapon to any person other than a person who is authorised—
+(1) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 years or to a fine not exceeding $4,000 or to both who sells or supplies a pistol, military style semi-automatic firearm, or restricted weapon to any person other than a person who is authorised—
 
 - (a) by a permit issued for the purposes of [section 16(1)](#DLM72903) to bring or cause to be brought or sent into New Zealand that pistol, military style semi-automatic firearm, or restricted weapon; or
 - (b) by a permit issued under [section 35](#DLM72961) to procure that pistol, military style semi-automatic firearm, or restricted weapon.
@@ -1165,6 +1246,7 @@ shall lie on the defendant.
 
 - Section 44 heading: substituted, on 1 November 1992, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
 - Section 44(1): substituted, on 1 November 1992, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
+- Section 44(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 44(2): substituted, on 1 November 1992, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
 - Regulation 44(4): amended, on 1 November 1992, by [section 22(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
 
@@ -1174,7 +1256,7 @@ shall lie on the defendant.
 
 #### 45 Carrying or possession of firearms, airguns, pistols, restricted weapons, or explosives, except for lawful, proper, and sufficient purpose
 
-(1) Every person commits an offence and is liable on conviction on indictment to imprisonment for a term not exceeding 4 years or to a fine not exceeding $5,000 or to both who, except for some lawful, proper, and sufficient purpose,—
+(1) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 4 years or to a fine not exceeding $5,000 or to both who, except for some lawful, proper, and sufficient purpose,—
 
 - (a) carries; or
 - (b) is in possession of—
@@ -1187,6 +1269,7 @@ any firearm, airgun, pistol, restricted weapon, or explosive.
 
 <details><summary>Amendment history</summary>
 
+- Section 45(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 45(1): amended, on 1 November 1992, by [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
 - Section 45(2): amended, on 8 March 1985, by section 2 of the Arms Amendment Act 1985 (1985 No 5).
 
@@ -1196,7 +1279,7 @@ any firearm, airgun, pistol, restricted weapon, or explosive.
 
 #### 46 Carrying of imitation firearm, except for lawful, proper, and sufficient purpose
 
-(1) Every person commits an offence and is liable on conviction on indictment to imprisonment for a term not exceeding 2 years or to a fine not exceeding $4,000 or to both who, except for some lawful, proper, and sufficient purpose, carries an imitation firearm.
+(1) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 2 years or to a fine not exceeding $4,000 or to both who, except for some lawful, proper, and sufficient purpose, carries an imitation firearm.
 
 (2) In any prosecution for an offence against subsection (1) in which it is proved that the defendant was carrying an imitation firearm, the burden of proving the existence of some lawful, proper, and sufficient purpose shall lie on the defendant.
 
@@ -1204,6 +1287,7 @@ any firearm, airgun, pistol, restricted weapon, or explosive.
 
 <details><summary>Amendment history</summary>
 
+- Section 46(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 46(1): amended, on 1 August 1987, by section 2(2) of the Arms Amendment Act 1987 (1987 No 166).
 - Section 46(1): amended, on 8 March 1985, by section 2 of the Arms Amendment Act 1985 (1985 No 5).
 
@@ -1213,12 +1297,13 @@ any firearm, airgun, pistol, restricted weapon, or explosive.
 
 #### 47 Being in charge of firearm, airgun, pistol, or restricted weapon while under the influence of drink or drug
 
-Every person commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $3,000 or to both who, while in charge of any firearm, airgun, pistol, or restricted weapon, is under the influence of drink or a drug to such an extent as to be incapable of having proper control of the firearm, airgun, pistol, or restricted weapon.
+Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $3,000 or to both who, while in charge of any firearm, airgun, pistol, or restricted weapon, is under the influence of drink or a drug to such an extent as to be incapable of having proper control of the firearm, airgun, pistol, or restricted weapon.
 
 1958 No 21 s 16(2), (3)
 
 <details><summary>Amendment history</summary>
 
+- Section 47: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 47: amended, on 1 November 1992, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
 
 </details>
@@ -1227,7 +1312,7 @@ Every person commits an offence and is liable on summary conviction to imprisonm
 
 #### 48 Discharging firearm, airgun, pistol, or restricted weapon in or near dwellinghouse or public place
 
-Every person commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $3,000 or to both who, without reasonable cause, discharges a firearm, airgun, pistol, or restricted weapon in or near—
+Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $3,000 or to both who, without reasonable cause, discharges a firearm, airgun, pistol, or restricted weapon in or near—
 
 - (a) a dwellinghouse; or
 - (b) a public place,—
@@ -1238,6 +1323,7 @@ so as to endanger property or to endanger, annoy, or frighten any person.
 
 <details><summary>Amendment history</summary>
 
+- Section 48: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 48: amended, on 1 November 1992, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
 
 </details>
@@ -1246,7 +1332,7 @@ so as to endanger property or to endanger, annoy, or frighten any person.
 
 #### 49 Using, discharging, or carrying certain firearms except for some lawful, proper, or sufficient purpose
 
-(1) Every person commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 or to both who, except for some lawful, proper, and sufficient purpose, uses, discharges, or carries anywhere any firearm of the kind known as—
+(1) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 or to both who, except for some lawful, proper, and sufficient purpose, uses, discharges, or carries anywhere any firearm of the kind known as—
 
 - (a) a bolt gun or a stud gun:
 - (b) a humane killer:
@@ -1260,15 +1346,22 @@ so as to endanger property or to endanger, annoy, or frighten any person.
 
 (2) In any prosecution for an offence against subsection (1) in which it is proved that the defendant used, discharged, or carried a firearm of a kind described in that subsection, the burden of proving the existence of some lawful, proper, and sufficient purpose shall lie on the defendant.
 
+<details><summary>Amendment history</summary>
+
+- Section 49(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM72994"></a>
 
 #### 49A Unlawful possession of firearm or airgun after revocation of firearms licence
 
-Every person commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 1 year or to a fine not exceeding $4,000 or to both who, being a person whose firearms licence has been revoked, is in possession of a firearm or airgun at a time when that person is not the holder of a firearms licence, and is not a person authorised, expressly or by implication, by or pursuant to this Act, to be in possession of that firearm or airgun.
+Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 1 year or to a fine not exceeding $4,000 or to both who, being a person whose firearms licence has been revoked, is in possession of a firearm or airgun at a time when that person is not the holder of a firearms licence, and is not a person authorised, expressly or by implication, by or pursuant to this Act, to be in possession of that firearm or airgun.
 
 <details><summary>Amendment history</summary>
 
 - Section 49A: inserted, on 1 November 1992, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
+- Section 49A: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1276,7 +1369,7 @@ Every person commits an offence and is liable on summary conviction to imprisonm
 
 #### 50 Unlawful possession of pistol, military style semi-automatic firearm, or restricted weapon
 
-(1) Every person commits an offence and is liable on conviction on indictment to imprisonment for a term not exceeding 3 years or to a fine not exceeding $4,000 or to both who—
+(1) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 years or to a fine not exceeding $4,000 or to both who—
 
 - (a) is in possession of a pistol and is not a person authorised or permitted, expressly or by implication, by or pursuant to this Act, to be in possession of that pistol; or
 - (b) is in possession of a restricted weapon and is not a person authorised or permitted, expressly or by implication, by or pursuant to this Act, to be in possession of that restricted weapon:
@@ -1305,6 +1398,7 @@ Every person commits an offence and is liable on summary conviction to imprisonm
 <details><summary>Amendment history</summary>
 
 - Section 50 heading: substituted, on 1 November 1992, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
+- Section 50(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 50(1)(c): added, on 1 November 1992, by [section 27(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
 - Section 50(3): substituted, on 1 November 1992, by [section 27(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
 
@@ -1314,7 +1408,7 @@ Every person commits an offence and is liable on summary conviction to imprisonm
 
 #### 51 Unlawful carriage or possession in public place of firearm, airgun, pistol, ammunition, explosive, or restricted weapon
 
-(1) Every person commits an offence and is liable on conviction on indictment to imprisonment for a term not exceeding 3 years or a fine not exceeding $4,000 or to both who, except for some lawful purpose,—
+(1) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 years or a fine not exceeding $4,000 or to both who, except for some lawful purpose,—
 
 - (a) carries in a public place; or
 - (b) has in his possession in any public place—
@@ -1325,33 +1419,50 @@ any firearm, airgun, pistol, ammunition, explosive, or restricted weapon.
 
 1958 No 21 s 16B; 1974 No 68 s 7
 
+<details><summary>Amendment history</summary>
+
+- Section 51(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM73300"></a>
 
 #### 52 Presenting firearm, airgun, pistol, or restricted weapon at other person
 
-(1) Every person commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 or to both who, except for some lawful and sufficient purpose, presents a firearm, airgun, pistol, or restricted weapon (whether or not the firearm, airgun, pistol, or restricted weapon is loaded or capable at the time of the offence of discharging any shot, bullet, missile, or other projectile) at any other person.
+(1) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 or to both who, except for some lawful and sufficient purpose, presents a firearm, airgun, pistol, or restricted weapon (whether or not the firearm, airgun, pistol, or restricted weapon is loaded or capable at the time of the offence of discharging any shot, bullet, missile, or other projectile) at any other person.
 
-(2) Every person commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 or to both who, except for some lawful or sufficient purpose, presents at any person anything which, in the circumstances, is likely to lead that person to believe that it is a firearm, airgun, pistol, or restricted weapon.
+(2) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 or to both who, except for some lawful or sufficient purpose, presents at any person anything which, in the circumstances, is likely to lead that person to believe that it is a firearm, airgun, pistol, or restricted weapon.
 
 1958 No 21 s 18; 1964 No 36 s 7
+
+<details><summary>Amendment history</summary>
+
+- Section 52(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 52(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM73301"></a>
 
 #### 53 Careless use of firearm, airgun, pistol, or restricted weapon
 
-(1) Every person commits an offence and is liable on conviction on indictment to imprisonment for a term not exceeding 3 years or to a fine not exceeding $4,000 or to both who causes bodily injury to or the death of any person by carelessly using a firearm, airgun, pistol, or restricted weapon.
+(1) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 years or to a fine not exceeding $4,000 or to both who causes bodily injury to or the death of any person by carelessly using a firearm, airgun, pistol, or restricted weapon.
 
-(2) Every person commits an offence and is liable on conviction on indictment to imprisonment for a term not exceeding 3 years or to a fine not exceeding $4,000 or to both who, being a person who has in his charge or under his control a firearm, airgun, pistol, or restricted weapon loaded with a shot, bullet, cartridge, missile, or projectile, whether in its breech, barrel, chamber, or magazine, leaves that firearm, airgun, pistol, or restricted weapon in any place in such circumstances as to endanger the life of any person without taking reasonable precautions to avoid such danger.
+(2) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 years or to a fine not exceeding $4,000 or to both who, being a person who has in his charge or under his control a firearm, airgun, pistol, or restricted weapon loaded with a shot, bullet, cartridge, missile, or projectile, whether in its breech, barrel, chamber, or magazine, leaves that firearm, airgun, pistol, or restricted weapon in any place in such circumstances as to endanger the life of any person without taking reasonable precautions to avoid such danger.
 
-(3) Every person commits an offence and is liable on conviction on indictment to imprisonment for a term not exceeding 3 years or to a fine not exceeding $4,000 or to both who, without reasonable cause, discharges or otherwise deals with a firearm, airgun, pistol, or restricted weapon in a manner likely to injure or endanger the safety of any person or with reckless disregard for the safety of others.
+(3) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 years or to a fine not exceeding $4,000 or to both who, without reasonable cause, discharges or otherwise deals with a firearm, airgun, pistol, or restricted weapon in a manner likely to injure or endanger the safety of any person or with reckless disregard for the safety of others.
 
-(4) It shall be no defence to the crime of manslaughter that the guilty act or omission proved against the person charged upon the indictment is an act or omission constituting an offence against this section.
+(4) It shall be no defence to the crime of manslaughter that the guilty act or omission proved against the person charged is an act or omission constituting an offence against this section.
 
 1958 No 21 ss 16(2A), 16A; 1964 No 36 s 6(1); 1966 No 18 s 4; 1971 No 46 s 4
 
 <details><summary>Amendment history</summary>
 
+- Section 53(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 53(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 53(2): amended, on 8 March 1985, by section 3 of the Arms Amendment Act 1985 (1985 No 5).
+- Section 53(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 53(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1359,9 +1470,9 @@ any firearm, airgun, pistol, ammunition, explosive, or restricted weapon.
 
 #### 54 Use or attempted use of firearm, airgun, pistol, imitation firearm, restricted weapon, ammunition, or explosive to resist or prevent arrest or commit offence
 
-(1) Every person commits an offence and is liable on conviction on indictment to imprisonment for a term not exceeding 7 years who makes or attempts to make any use whatsoever of any restricted weapon, imitation firearm, ammunition, or explosive with intent to resist or prevent the lawful arrest or detention of himself or another person.
+(1) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 7 years who makes or attempts to make any use whatsoever of any restricted weapon, imitation firearm, ammunition, or explosive with intent to resist or prevent the lawful arrest or detention of himself or another person.
 
-(2) Every person commits an offence and is liable on conviction on indictment to imprisonment for a term not exceeding 5 years who, at the time of his committing an offence punishable by imprisonment for a term of 3 years or more, has in his possession any firearm, airgun, pistol, imitation firearm, restricted weapon, ammunition, or explosive.
+(2) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 5 years who, at the time of his committing an offence punishable by imprisonment for a term of 3 years or more, has in his possession any firearm, airgun, pistol, imitation firearm, restricted weapon, ammunition, or explosive.
 
 (3) It is a good defence to a prosecution for an offence against subsection (2) if the defendant proves that he had the firearm, airgun, pistol, imitation firearm, restricted weapon, ammunition, or explosive in his possession for a lawful purpose.
 
@@ -1369,7 +1480,9 @@ any firearm, airgun, pistol, ammunition, explosive, or restricted weapon.
 
 <details><summary>Amendment history</summary>
 
+- Section 54(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 54(1): amended, on 28 October 1986, by section 7 of the Crimes Amendment Act (No 2) 1986 (1986 No 71).
+- Section 54(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1377,27 +1490,45 @@ any firearm, airgun, pistol, ammunition, explosive, or restricted weapon.
 
 #### 55 Carrying firearm, airgun, pistol, imitation firearm, restricted weapon, ammunition, or explosive with criminal intent
 
-(1) Every person commits an offence and is liable on conviction on indictment to imprisonment for a term not exceeding 5 years who has with him any firearm, airgun, pistol, imitation firearm, restricted weapon, ammunition, or explosive, with intent to commit an offence punishable by imprisonment for a term of 3 years or more or to resist arrest or prevent the arrest of another person, in either case while he has the firearm, airgun, pistol, imitation firearm, restricted weapon, ammunition, or explosive with him.
+(1) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 5 years who has with him any firearm, airgun, pistol, imitation firearm, restricted weapon, ammunition, or explosive, with intent to commit an offence punishable by imprisonment for a term of 3 years or more or to resist arrest or prevent the arrest of another person, in either case while he has the firearm, airgun, pistol, imitation firearm, restricted weapon, ammunition, or explosive with him.
 
 (2) In a prosecution for an offence against subsection (1), proof that the defendant had any firearm, airgun, pistol, imitation firearm, restricted weapon, ammunition, or explosive with him and intended to commit an offence, or to resist or prevent arrest, is evidence that he intended to have it with him while doing so.
 
 1958 No 21 s 18B; 1976 No 151 s 10(1)
 
+<details><summary>Amendment history</summary>
+
+- Section 55(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM73306"></a>
 
 #### 56 Obstruction of member of Police
 
-Every person commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 or to both who obstructs a member of the Police in the exercise of any right of entry, search, seizure, or detention conferred by this Act.
+Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 or to both who obstructs a member of the Police in the exercise of any right of entry, search, seizure, or detention conferred by this Act.
 
 1958 No 21 s 19
+
+<details><summary>Amendment history</summary>
+
+- Section 56: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM73307"></a>
 
 #### 57 Offences committed by corporations
 
-When an offence against this Act punishable by imprisonment (whether or not it is also punishable by a fine) is committed by a corporation, the corporation shall be liable on summary conviction to a fine not exceeding $4,000.
+When an offence against this Act punishable by imprisonment (whether or not it is also punishable by a fine) is committed by a corporation, the corporation shall be liable on conviction to a fine not exceeding $4,000.
 
 1958 No 21 s 22
+
+<details><summary>Amendment history</summary>
+
+- Section 57: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM73308"></a>
 
@@ -1408,9 +1539,15 @@ When an offence against this Act punishable by imprisonment (whether or not it i
 - (a) at the nearest Police station; or
 - (b) to a member of the Police.
 
-(2) Every person commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 or to both who contravenes subsection (1).
+(2) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 or to both who contravenes subsection (1).
 
 1962 No 135 [s 65(3), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 58(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM73309"></a>
 
@@ -1427,11 +1564,17 @@ When an offence against this Act punishable by imprisonment (whether or not it i
 
 may appeal under [section 62](#DLM73319) against the requirement, and that section shall apply accordingly with all necessary modifications.
 
-(4) Every owner of a firearm or pistol commits an offence and is liable on summary conviction to a fine not exceeding $500 who fails to comply with a notice given to him under subsection (2) in respect of that firearm or pistol.
+(4) Every owner of a firearm or pistol commits an offence and is liable on conviction to a fine not exceeding $500 who fails to comply with a notice given to him under subsection (2) in respect of that firearm or pistol.
 
 (5) Nothing in this section applies in respect of an antique firearm.
 
 1958 No 21 s 11A; 1968 No 21 s 4; 1976 No 151 s 7
+
+<details><summary>Amendment history</summary>
+
+- Section 59(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Search and seizure of firearms
 
@@ -1547,9 +1690,16 @@ The amount of compensation payable under any of the provisions of this Act in re
 
 #### 64 Appeal on a question of law
 
-(1) Where any party to any appeal under [section 62](#DLM73319) or to any application under [section 63](#DLM73323) is dissatisfied with the decision of the District Court Judge as being erroneous in point of law, he may appeal to the High Court by way of case stated for the opinion of that court on the question of law only.
+(1) Where any party to any appeal under [section 62](#DLM73319) or to any application under [section 63](#DLM73323) is dissatisfied with the decision of the District Court Judge as being erroneous in point of law, he may appeal to the High Court on the question of law only.
 
-(2) The provisions of [Part 4](../1957/87-summary-proceedings-act-1957.md#DLM312656) of the Summary Proceedings Act 1957 (including the other provisions of that Act which are applied in that Part), as far as they are applicable and with the necessary modifications, so far as they relate to appeals on points of law only by way of case stated, shall apply with respect to every appeal under subsection (1).
+(2) [Subpart 8](../2011/81-criminal-procedure-act-2011.md#DLM3360482) of Part 6 of the Criminal Procedure Act 2011 applies as far as applicable with the necessary modifications to every appeal under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 64(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 64(2): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Restoration of articles seized
 
@@ -1695,9 +1845,15 @@ Where an offence is committed against this Act or against any regulation made un
 
 #### 68 Time for prosecutions not limited
 
-[Section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957 shall have no application to prosecutions for offences against this Act.
+[Section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011 shall have no application to prosecutions for offences against this Act.
 
 1958 No 21 s 21
+
+<details><summary>Amendment history</summary>
+
+- Section 68: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM73357"></a>
 
@@ -2012,88 +2168,11 @@ that member of the Police may direct that that person's firearms licence be rein
 
 (3) Where a firearms licence is reinstated under subsection (1), a member of the Police shall forthwith proceed to consider under section 36 whether that person is a fit and proper person to be in possession of a firearm or airgun and sections 36 and 37 shall, with all necessary modifications, apply accordingly.
 
-**Search and Surveillance Act 2012**
-
-2012-04-05
-
-see section 2
-
-<a id="DLM4851408"></a>
-
-#### 1 Title
-
-This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
-
-<a id="DLM4851409"></a>
-
-#### 2 Commencement
-
-(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
-
-(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
-
-(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
-
-(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
-
-<details><summary>Amendment history</summary>
-
-- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
-
-</details>
-
-<a id="DLM4851412"></a>
-
-## Part 1 General provisions
-
-<a id="DLM4851413"></a>
-
-#### 5 Purpose
-
-The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
-
-- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
-- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
-- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
-
-<a id="DLM4851414"></a>
-
-## Part 5 Amendments, repeals, and miscellaneous provisions
-
-<a id="DLM4851415"></a>
-
-### Subpart 4 Regulation-making powers, transitional provisions, and review provision
-
-### Transitional provisions
-
-<a id="DLM4851417"></a>
-
-#### 351 Transitional provision relating to provisions brought into force under section 2
-
-(1) Despite any amendment in Part 5 of this Act,—
-
-- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
-
-(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
-
-(3) In this section,—
-
-**authorising Act** means an Act amended by Part 5
-
-**continuing warrant** means a warrant or other authority issued under an authorising Act—
-
-- (a) before the relevant commencement; or
-- (b) on or after that date on an application made before that date
-
-**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
-
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Arms Act 1983. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Arms Act 1983. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2135,6 +2214,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 323](../2012/24-search-and-surveillance-act-2012.md#DLM2137116)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Cluster Munitions Prohibition Act 2009 (2009 No 68): [section 20](../2009/68-cluster-munitions-prohibition-act-2009.md#DLM2171682)
 
