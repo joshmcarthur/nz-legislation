@@ -9,9 +9,9 @@ assent: "1995-03-31"
 
 # Births, Deaths, Marriages, and Relationships Registration Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/16/en/2013-06-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/16/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 June 2013
+**Version as at:** 1 July 2013
 
 **Former title:** Births, Deaths, and Marriages Registration Act 1995
 
@@ -436,7 +436,7 @@ a Registrar may authorise the person, or any other person required by [section 9
 
 (1) Unless authorised by the Registrar-General to register births, a Registrar who is notified of a birth in New Zealand shall, to the extent that the information given is information required by the standard form (and subject to [section 12A](#DLM364108)), send it to the Registrar-General or to a Registrar specified by the Registrar-General (as the Registrar-General for the time being directs).
 
-(2) Subject to [sections 12A](#DLM364108) [14 to 16](#DLM364111) and [82](#DLM364762),—
+(2) Subject to [sections 12A](#DLM364108), [14 to 16](#DLM364111) and [82](#DLM364762),—
 
 - (a) a Registrar (being a Registrar authorised by the Registrar-General to register births) who—
   - (i) is notified of a birth in New Zealand; or
@@ -3029,11 +3029,11 @@ Nothing in this Act limits access to information that is recorded under this Act
 - (g) makes a written or oral statement, knowing that it is false or being reckless as to whether it is false, for the purpose of obtaining a source document, or a copy of a source document, or information recorded under this Act:
 - (h) for a purpose contemplated by this Act, provides any means of identification knowing that it is false or having reason to suspect that it has been forged or falsified.
 
-(2) Every person who commits an offence against subsection (1)(a) or subsection (1)(b) or subsection (1)(c) shall be liable on conviction on indictment to imprisonment for a term not exceeding 5 years.
+(2) Every person who commits an offence against subsection (1)(a) or subsection (1)(b) or subsection (1)(c) shall be liable on conviction to imprisonment for a term not exceeding 5 years.
 
-(2A) A person who commits an offence against subsection (1)(g) or (h) is liable, on summary conviction, to a term of imprisonment not exceeding 3 months or a fine not exceeding $10,000, or both.
+(2A) A person who commits an offence against subsection (1)(g) or (h) is liable, on conviction, to a term of imprisonment not exceeding 3 months or a fine not exceeding $10,000, or both.
 
-(3) A person who commits any other offence against this Act is liable, on summary conviction, to a fine not exceeding—
+(3) A person who commits any other offence against this Act is liable, on conviction, to a fine not exceeding—
 
 - (a) $50,000 for a contravention of or failure to comply with [section 78F(7)](#DLM1806409) or [78I](#DLM1806414):
 - (b) $10,000 for a contravention of or failure to comply with [section 42](#DLM364176):
@@ -3047,9 +3047,12 @@ Nothing in this Act limits access to information that is recorded under this Act
 
 - Section 89(1)(g): added, on 24 January 2009, by [section 39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 89(1)(h): added, on 24 January 2009, by [section 39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 89(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 89(2): amended, on 24 January 2009, by [section 39(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 89(2A): inserted, on 24 January 2009, by [section 39(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 89(2A): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 89(3): substituted, on 24 January 2009, by [section 39(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 89(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3362,39 +3365,11 @@ The enactments specified in [Schedule 2](#DLM365014) are hereby repealed.
 
 *Amendment(s) incorporated in the [Act(s)](../1969/18-status-of-children-act-1969.md#DLM390653)*.
 
-**Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008**
-
-2008-07-24
-
-see section 2
-
-<a id="DLM3176500"></a>
-
-#### 1 Title
-
-This Act is the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008.
-
-<a id="DLM3176501"></a>
-
-#### 2 Commencement
-
-This Act comes into force 6 months after the date on which it receives the Royal assent.
-
-<a id="DLM3176503"></a>
-
-## Part 1 Amendments to principal Act
-
-<a id="DLM3176653"></a>
-
-#### 43 Transitional provision relating to applications under principal Act
-
-Applications under the Births, Deaths, and Marriages Registration Act 1995 made before the commencement of this Act are to be continued and completed in accordance with the Births, Deaths, and Marriages Registration Act 1995 as if this Act had not been enacted.
-
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Births, Deaths, Marriages, and Relationships Registration Act 1995. The reprint incorporates all the amendments to the Act as at 13 June 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Births, Deaths, Marriages, and Relationships Registration Act 1995. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3440,6 +3415,8 @@ Education Amendment Act 2013 (2013 No 34): [section 43](https://github.com/joshm
 [Births, Deaths, Marriages, and Relationships Registration Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/3-births-deaths-marriages-and-relationships-registration-amendment-act-2013.md) (2013 No 3)
 
 Identity Information Confirmation Act 2012 (2012 No 124): [section 22](../2012/124-identity-information-confirmation-act-2012.md#DLM3136868)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Births, Deaths, Marriages, and Relationships Registration Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/49-births-deaths-marriages-and-relationships-registration-amendment-act-2010.md) (2010 No 49)
 
