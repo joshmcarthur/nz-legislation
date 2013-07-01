@@ -10,9 +10,9 @@ gazetted: "2007-12-20"
 
 # Energy Efficiency (Vehicle Fuel Economy Labelling) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/398-energy-efficiency-vehicle-fuel-economy-labelling-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/398-energy-efficiency-vehicle-fuel-economy-labelling-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/398-energy-efficiency-vehicle-fuel-economy-labelling-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/398/en/2007-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/398-energy-efficiency-vehicle-fuel-economy-labelling-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/398-energy-efficiency-vehicle-fuel-economy-labelling-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/398-energy-efficiency-vehicle-fuel-economy-labelling-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/398/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 December 2007
+**Version as at:** 1 July 2013
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Energy Efficiency (Vehicle Fuel Economy Labelling) Regulations 2007 are administered by the Ministry for the Environment.
+These regulations are administered by the Ministry for the Environment.
 
 Pursuant to [section 36(1)](../../../act/public/2000/14-energy-efficiency-and-conservation-act-2000.md#DLM55728) of the Energy Efficiency and Conservation Act 2000, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Energy (having satisfied the requirements of section 36(2) of that Act), makes the following regulations.
 
@@ -190,11 +190,17 @@ A person who is still required by [regulation 8](#DLM1107003) to display a fuel 
   - (i) does not comply with [regulation 6](#DLM1106998), [7](#DLM1107001), [9](#DLM1107004), or [10](#DLM1107005); or
   - (ii) sets out information that is inconsistent with the fuelsaver information required by [regulation 6](#DLM1106998), [7](#DLM1107001), [9](#DLM1107004), or [10](#DLM1107005).
 
-(2) A person who commits an offence against subclause (1) is liable on summary conviction to a fine not exceeding $5,000.
+(2) A person who commits an offence against subclause (1) is liable on conviction to a fine not exceeding $5,000.
 
 (3) In any prosecution for an offence against subclause (1), it is not necessary to prove that the defendant intended to commit the offence.
 
 (4) To avoid doubt, a person does not commit an offence against subclause (1) only because the person displays incorrect information for a motor vehicle, if the information is the fuelsaver information required by [regulation 6](#DLM1106998), [7](#DLM1107001), [9](#DLM1107004), or [10](#DLM1107005).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1107007"></a>
 
@@ -222,20 +228,6 @@ A person who is still required by [regulation 8](#DLM1107003) to display a fuel 
 
 Rebecca Kitteridge,<br>for Clerk of the Executive Council.
 
-<a id="DLM1363400"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations come into force on 7 April 2008. They apply to all motor vehicles except vehicles with a gross laden weight of more than 3 500 kg and motor cycles.
-
-The regulations require a motor vehicle trader to display a fuel economy label for a motor vehicle, if the trader offers the vehicle for sale by displaying it at any location, or displays the vehicle at any location to promote the sale of any other vehicle of the same or similar type. The regulations also require any person (including a motor vehicle trader) who offers a motor vehicle for sale on certain websites to display the fuel economy information for the vehicle. However, the requirements are imposed only if the relevant information is available for the vehicle on the fuelsaver website (at www.fuelsaver.govt.nz).
-
-The regulations provide for fuel economy labels or fuel economy information to be updated in certain situations.
-
-The regulations also create offences relating to the display of fuel economy labels and fuel economy information.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 20 December 2007.
@@ -244,9 +236,9 @@ Date of notification in *Gazette*: 20 December 2007.
 
 ### 1 General
 
-This is a reprint of the Energy Efficiency (Vehicle Fuel Economy Labelling) Regulations 2007. The reprint incorporates all the amendments to the Energy Efficiency (Vehicle Fuel Economy Labelling) Regulations 2007 as at 21 December 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Energy Efficiency (Vehicle Fuel Economy Labelling) Regulations 2007. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -256,7 +248,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -284,3 +276,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
