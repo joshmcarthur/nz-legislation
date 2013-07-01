@@ -9,9 +9,9 @@ assent: "1987-07-20"
 
 # Shipping Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/183-shipping-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/183-shipping-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/183-shipping-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/183/en/1995-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/183-shipping-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/183-shipping-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/183-shipping-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/183/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 1995
+**Version as at:** 1 July 2013
 
 **Assent:** 20 July 1987
 
@@ -211,13 +211,19 @@ Notwithstanding section 8 of the Ministry of Transport Act 1968, the Minister sh
 
 #### 11 Offences
 
-(1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $50,000 who—
+(1) Every person commits an offence and is liable on conviction to a fine not exceeding $50,000 who—
 
 - (a) refuses or fails without reasonable excuse to comply with any direction given under [section 7](#DLM125328); or
 - (b) furnishes any particulars of any agreement to which a direction made under [section 7](#DLM125328) applies, knowing that the particulars are false or misleading; or
 - (c) fails without reasonable excuse to supply information requested by a person carrying out an investigation under [section 5](#DLM125326) for the purposes of that investigation.
 
 (2) For the purposes of paragraphs (a) and (c) of subsection (1), it shall constitute a reasonable excuse if the person charged can show that compliance with the direction or the supply of the information, as the case may be, would render that person liable to prosecution under the law of another country.
+
+<details><summary>Amendment history</summary>
+
+- Section 11(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM125333"></a>
 
@@ -287,7 +293,7 @@ Nothing in [Parts 2](../1986/5-commerce-act-1986.md#DLM88261) and [4](../1986/5-
 
 ### 1 General
 
-This is a reprint of the Shipping Act 1987. The reprint incorporates all the amendments to the Act as at 1 February 1995, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Shipping Act 1987. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -327,6 +333,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Maritime Transport Act 1994 (1994 No 104): section 202(1)
 
