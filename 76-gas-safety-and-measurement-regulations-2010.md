@@ -10,9 +10,9 @@ gazetted: "2010-04-01"
 
 # Gas (Safety and Measurement) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/76/en/2011-11-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/76/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 November 2011
+**Version as at:** 1 July 2013
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry of Economic Development.
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [sections 54](../../../act/public/1992/124-gas-act-1992.md#DLM286529) and [54A](../../../act/public/1992/124-gas-act-1992.md#DLM286538) of the Gas Act 1992, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Energy after consultation with the Environmental Risk Management Authority in accordance with section 54(6) of the Gas Act 1992, makes the following regulations.
 
@@ -77,7 +77,9 @@ These regulations are the Gas (Safety and Measurement) Regulations 2010.
 
 **canister** means a non-refillable container designed to supply gas to a portable gas appliance
 
-**certificate of compliance** means a certificate issued in respect of gasfitting in accordance with [regulations 44 to 47](../../../act/public/1992/124-gas-act-1992.md#DLM286514)
+**certificate of compliance** means a certificate, issued under [regulation 46](#DLM2359625), regarding the lawfulness and safety of gasfitting work done on a gas installation or part installation
+
+**certified design** means a design for a gas installation that has been certified in accordance with [regulation 43](#DLM2659011)
 
 **CNG** means compressed gas consisting of more than 50% methane by volume for storage or use outside a transmission or distribution system
 
@@ -104,25 +106,41 @@ These regulations are the Gas (Safety and Measurement) Regulations 2010.
 
 **gas distributor** has the meaning given in [section 2(1)](../../../act/public/1992/124-gas-act-1992.md#DLM285420) of the Act
 
+**gas installation** has the meaning given in [section 2(1)](../../../act/public/1992/124-gas-act-1992.md#DLM285420) of the Act; and **part installation** means any part of a gas installation
+
 **gas retailer** has the meaning given in [section 2(1)](../../../act/public/1992/124-gas-act-1992.md#DLM285420) of the Act
+
+**gas safety certificate** means a certificate, issued under [regulation 52B](#DLM5389971), regarding the safety of a gas installation that is connected to a gas supply
 
 **gas supplier** means a gas wholesaler, a gas distributor, or a gas retailer, as the context requires
 
 **gas wholesaler** has the meaning given in [section 2(1)](../../../act/public/1992/124-gas-act-1992.md#DLM285420) of the Act
 
+**gasfitting** has the meaning given in [section 5](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397067) of the Plumbers, Gasfitters, and Drainlayers Act 2006
+
 **GCP 2** has the meaning given in [Schedule 1](#DLM2359682)
 
-**grade A offence** has the meaning given in [regulation 6(1)](#DLM2359567)
-
-**grade B offence** has the meaning given in [regulation 6(2)](#DLM2359567)
+**general gasfitting** has the meaning given in [regulation 5A(3)](#DLM5387430)
 
 **hazard** has the meaning given in [section 54A(5)](../../../act/public/1992/124-gas-act-1992.md#DLM286538) of the Act, and includes an existing hazard and a potential hazard
 
-**install**, in relation to a gas installation, includes to construct, alter, or add to the whole or any part of the installation
+**high-risk gasfitting** has the meaning given in [regulation 5A(2)](#DLM5387430)
+
+**install**, in relation to a gas installation, includes to construct, alter, relocate, or add to the whole or any part of the installation
 
 **Internet site** means an Internet site maintained by, or on behalf of, the Secretary for the purpose of these regulations
 
-**lower explosive limit**  means the concentration of flammable gas, vapour, or mist in air below which an explosive gas atmosphere will not be formed
+**level 1 penalty** has the meaning given in [regulation 6(1)](#DLM2359567)
+
+**level 2 penalty** has the meaning given in [regulation 6(2)](#DLM2359567)
+
+**location**, for the purpose of identifying on a certified design, certificate of compliance, or gas safety certificate the location of a gas installation or part installation, has the meaning given in [regulation 52K](#DLM5389983)
+
+**low-risk gasfitting** has the meaning given in [regulation 5A(1)](#DLM5387430)
+
+**lower explosive limit** means the concentration of flammable gas, vapour, or mist in air below which an explosive gas atmosphere will not be formed
+
+**maintenance** includes repair
 
 **non-reticulated gas** means gas supplied to a consumer other than by means of a gas distribution system
 
@@ -143,6 +161,8 @@ These regulations are the Gas (Safety and Measurement) Regulations 2010.
 - (b) a person who opts to implement and maintain a safety management system
 
 **serious harm** has the meaning given in [section 2(1)](../../../act/public/1992/124-gas-act-1992.md#DLM285420) of the Act
+
+**specified caravan or boat** means any vehicle or pleasure vessel that contains sleeping quarters, or is intended to be used for sleeping in
 
 **specified fittings** means fittings specified under [regulation 64](#DLM2659027)
 
@@ -169,10 +189,26 @@ These regulations are the Gas (Safety and Measurement) Regulations 2010.
 <details><summary>Amendment history</summary>
 
 - Regulation 3(1) **accredited auditor**: substituted, on 10 November 2011, by [regulation 4(1)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981408) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+- Regulation 3(1) **certificate of compliance**: replaced, on 1 July 2013, by [regulation 4(3)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751338) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 3(1) **certified design**: inserted, on 1 July 2013, by [regulation 4(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751338) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 - Regulation 3(1) **competent organisation** paragraph (a): amended, on 10 November 2011, by [regulation 4(2)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981408) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 - Regulation 3(1) **competent organisation** paragraph (b): amended, on 10 November 2011, by [regulation 4(3)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981408) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 - Regulation 3(1) **connect**: substituted, on 10 November 2011, by [regulation 4(4)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981408) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+- Regulation 3(1) **gas installation**: inserted, on 1 July 2013, by [regulation 4(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751338) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 3(1) **gas safety certificate** : inserted, on 1 July 2013, by [regulation 4(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751338) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 3(1) **gasfitting**: inserted, on 1 July 2013, by [regulation 4(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751338) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 3(1) **general gasfitting**: inserted, on 1 July 2013, by [regulation 4(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751338) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 3(1) **grade A offence**: revoked, on 1 July 2013, by [regulation 4(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751338) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 3(1) **grade B offence**: revoked, on 1 July 2013, by [regulation 4(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751338) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 3(1) **high-risk gasfitting**: inserted, on 1 July 2013, by [regulation 4(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751338) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 3(1) **install**: amended, on 1 July 2013, by [regulation 4(4)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751338) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 3(1) **level 1 penalty**: inserted, on 1 July 2013, by [regulation 4(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751338) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 3(1) **level 2 penalty**: inserted, on 1 July 2013, by [regulation 4(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751338) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 3(1) **location**: inserted, on 1 July 2013, by [regulation 4(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751338) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 3(1) **low-risk gasfitting**: inserted, on 1 July 2013, by [regulation 4(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751338) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 3(1) **maintenance**: inserted, on 1 July 2013, by [regulation 4(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751338) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 - Regulation 3(1) **non-reticulated gas**: substituted, on 10 November 2011, by [regulation 4(5)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981408) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+- Regulation 3(1) **specified caravan or boat**: inserted, on 1 July 2013, by [regulation 4(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751338) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
 
@@ -182,9 +218,16 @@ These regulations are the Gas (Safety and Measurement) Regulations 2010.
 
 In these regulations, unless the context otherwise requires,—
 
-**safe**, in respect of any distribution system, gas installation, fittings, gas appliance, or associated equipment, means that there is no significant risk that a person or property will be injured or damaged by dangers arising from the use of, or passage of gas through, the distribution system, gas installation, fittings, gas appliance, or associated equipment
+**safe**, in respect of any distribution system, gas installation, fittings, gas appliance, or associated equipment, means that there is no significant risk that a person or property will be injured or damaged by dangers arising, directly or indirectly, from the use of, or passage of gas through, the distribution system, gas installation, fittings, gas appliance, or associated equipment
 
-**unsafe**, in respect of any distribution system, gas installation, fittings, gas appliance, or associated equipment, means that there is a significant risk that a person may suffer serious harm, or that property may suffer significant damage, as a result of dangers arising from the use of, or passage of gas through, the distribution system, gas installation, fittings, gas appliance, or associated equipment.
+**unsafe**, in respect of any distribution system, gas installation, fittings, gas appliance, or associated equipment, means that there is a significant risk that a person may suffer serious harm, or that property may suffer significant damage, as a result of dangers arising, directly or indirectly, from the use of, or passage of gas through, the distribution system, gas installation, fittings, gas appliance, or associated equipment.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4 **safe**: amended, on 1 July 2013, by [regulation 5(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751370) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 4 **unsafe**: amended, on 1 July 2013, by [regulation 5(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751370) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
 
 <a id="DLM2359565"></a>
 
@@ -222,21 +265,80 @@ In these regulations, unless the context otherwise requires,—
 
 (4) In this regulation, **place** includes a ship, boat, caravan, vehicle, train, or relocatable building.
 
-### Offences
+<a id="DLM5387430"></a>
+
+#### 5A Meanings of low-risk, high-risk, and general gasfitting
+
+(1) In these regulations, **low-risk gasfitting** means gasfitting that comprises any of the following:
+
+- (a) the replacement of a gas appliance with an equivalent gas appliance, but only if—
+  - (i) the work on the replacement appliance, or the replacement appliance itself, does not result in any of the following:
+    - (A) the repositioning of pipework:
+    - (B) the repositioning of flue system components:
+    - (C) a change in the installation pressure:
+    - (D) a change in the gas type:
+    - (E) a significant change in energy consumption:
+    - (F) a change in the ventilation:
+    - (G) a change to the operation of the installation; and
+  - (ii) the appliance is not located in a specified caravan or boat:
+- (b) the maintenance of fittings and appliances in an installation, other than repair work that is carried out following an accident that is notifiable under [section 17](../../../act/public/1992/124-gas-act-1992.md#DLM285763) of the Act:
+- (c) the replacement, in an installation, of fittings that are instrumentation and related controls, but only if the work does not result in the repositioning or disturbance of pipework (other than instrumentation and related controls pipework):
+- (d) the setting, in connection with a gas installation, of safety devices, combustion conditions, and controls that are not designed to be adjusted by a consumer or gas refueller:
+- (e) gasfitting in a gas engineering workshop, manufacturing facility, gas test facility, laboratory, hospital, research project, or teaching institution, but only if—
+  - (i) the work is the installation of temporary pipework between fittings (or between gas appliances, or between fittings and gas appliances), or the repair of fittings and gas appliances; and
+  - (ii) the fittings or appliances are used for experimental, testing, demonstration, teaching, or research purposes.
+
+(2) In these regulations, **high-risk gasfitting** means any of the following, unless it is low-risk gasfitting:
+
+- (a) gasfitting that comprises the alteration of, or addition to, an existing installation:
+- (b) any gasfitting, other than that described in paragraph (a), that—
+  - (i) is not carried out in accordance with sections 3 to 6 of AS/NZS 5601.1 or sections 3 to 9 of AS/NZS 5601.2 (as appropriate):
+  - (ii) is on a gas installation that includes pressure-raising equipment:
+  - (iii) is repair work following an accident that is notifiable under [section 17](../../../act/public/1992/124-gas-act-1992.md#DLM285763) of the Act:
+  - (iv) is in domestic premises and where the installation is designed for a maximum operating pressure of greater than 7 kilopascals for natural gas or greater than 14 kilopascals for LPG:
+  - (v) is in a building that has more than 3 storeys and contains 3 or more separate dwellings:
+  - (vi) is carried out in accordance with AS/NZS 5601.2 where the pressure at the point of supply is greater than 3 kilopascals:
+  - (vii) is carried out in accordance with AS/NZS 5201.1 where the pressure at the point of supply is greater than 200 kilopascals:
+  - (viii) is within 20 metres of a hazardous area (as determined in accordance with AS/NZS 60079.10.1 or AS/NZS 60079.10.2, as appropriate):
+  - (ix) is in a building where the air pressure within the building is intended to be controlled by a mechanical ventilation system:
+  - (x) is in a place where the air for combustion may be varied by mechanical means:
+  - (xi) is in a specified caravan or boat.
+
+(3) In these regulations, **general gasfitting** means any gasfitting that is neither low-risk gasfitting nor high-risk gasfitting.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5A: inserted, on 1 July 2013, by [regulation 6](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751373) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
+
+### Penalty levels
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 1 July 2013, by [regulation 7](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751378) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
 
 <a id="DLM2359567"></a>
 
-#### 6 Grade A and grade B offences
+#### 6 Level 1 and level 2 penalties defined
 
-(1) A **grade A offence** is an offence for which the defendant, on summary conviction, is liable,—
+(1) A **level 1** penalty is,—
 
-- (a) for an individual, to a fine not exceeding $10,000; or
-- (b) for a body corporate, to a fine not exceeding $50,000.
+- (a) in the case of an individual, a fine not exceeding $2,000; and
+- (b) in any other case, a fine not exceeding $10,000.
 
-(2) A **grade B offence** is an offence for which the defendant, on summary conviction, is liable,—
+(2) A **level 2** penalty is,—
 
-- (a) for an individual, to a fine not exceeding $2,000; or
-- (b) for a body corporate, to a fine not exceeding $10,000.
+- (a) in the case of an individual, a fine not exceeding $10,000; and
+- (b) in any other case, a fine not exceeding $50,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6: replaced, on 1 July 2013, by [regulation 7](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751378) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
 
 <a id="DLM2359570"></a>
 
@@ -268,21 +370,29 @@ In these regulations, unless the context otherwise requires,—
 - (b) [section 21(d)](../../../act/public/1992/124-gas-act-1992.md#DLM285773) of the Act:
 - (c) [section 27](../../../act/public/1992/124-gas-act-1992.md#DLM285780) of the Act.
 
-(2) The infringement fee for a grade A offence is,—
+(2) The infringement fee for an offence punishable by a level 2 penalty is,—
 
 - (a) for an individual, $1,000; and
 - (b) for a body corporate, $3,000.
 
-(3) The infringement fee for a grade B offence is,—
+(3) The infringement fee for an offence punishable by a level 1 penalty is,—
 
 - (a) for an individual, $500; and
 - (b) for a body corporate, $1,000.
 
-(4) The infringement fee for an offence against [section 21(d)](../../../act/public/1992/124-gas-act-1992.md#DLM285773) or [27](../../../act/public/1992/124-gas-act-1992.md#DLM285780) of the Act is the infringement fee set for a grade A offence.
+(4) The infringement fee for an offence against [section 21(d)](../../../act/public/1992/124-gas-act-1992.md#DLM285773) or [27](../../../act/public/1992/124-gas-act-1992.md#DLM285780) of the Act is the infringement fee set for an offence punishable by a level 2 penalty.
 
 (5) The prescribed form for infringement notices is form [1](#DLM2359688) as set out in Schedule 2.
 
 (6) Reminder notices for infringement offences must be as set out in [form 2](#DLM2359689) of Schedule 2.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8(2): amended, on 1 July 2013, by [regulation 9(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751384) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 8(3): amended, on 1 July 2013, by [regulation 9(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751384) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 8(4): amended, on 1 July 2013, by [regulation 9(3)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751384) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
 
 <a id="DLM2359572"></a>
 
@@ -294,20 +404,32 @@ In these regulations, unless the context otherwise requires,—
 
 #### 9 Requirements to be safe
 
-(1) A person who designs, constructs, maintains, uses, or manages a distribution system or gas installation must do so in a way that ensures that the resulting distribution system or gas installation is safe when used for its intended purpose and in a lawful manner.
+(1) A person who designs, or supervises the design of, a distribution system, gas installation or part installation, gas appliance, or fitting must ensure that, if the finished design were installed or manufactured as designed, the resulting distribution system, gas installation or part installation, gas appliance, or fitting would be safe when used for its intended purpose and in a lawful manner.
 
-(2) A person who designs, installs, manufactures, maintains, or uses a gas appliance or fittings must do so in a way that ensures that the resulting gas appliance or fittings are safe when used for their intended purpose and in a lawful manner.
+(2) A person who installs, manufactures, or maintains a distribution system, gas installation or part installation, gas appliance, or fitting must do so in a way that ensures that the resulting distribution system, gas installation, gas appliance, or fitting is safe when used for its intended purpose and in a lawful manner.
 
-(3) The requirements in subclauses (1) and (2) include a requirement that the distribution system, gas installation, fittings, and gas appliance that conveys or utilises the gas must be compatible with the characteristics of the gas, including odorisation.
+(3) The requirements in subclauses (1) and (2) include a requirement that the distribution system, gas installation, fitting, and gas appliance that conveys or utilises the gas must be compatible with the characteristics of the gas, including odorisation.
 
-(4) A person referred to in subclause (1) or (2) must also ensure that the distribution system, gas installation, fittings, and gas appliance must remain safe when turned off or decommissioned.
+(4) A person referred to in subclause (1) or (2) must also ensure that the distribution system, gas installation, fitting, and gas appliance must remain safe when turned off or decommissioned.
 
-(5) A person who owns, supplies, sells, hires, or operates a distribution system, a gas installation, fittings, or a gas appliance must not use, and must not allow any other person to use, the part of the distribution system, gas installation, fittings, or gas appliance if the part of the distribution system, gas installation, fittings, or gas appliance is unsafe.
+(5) A person who owns, supplies, sells, hires, or operates a distribution system, a gas installation, fitting, or a gas appliance must not use, and must not allow any other person to use, the part of the distribution system, gas installation, fitting, or gas appliance if the part of the distribution system, gas installation, fitting, or gas appliance is unsafe.
 
-(6) Every person commits a grade A offence who—
+(6) Every person commits an offence and is liable on summary conviction to a level 2 penalty who—
 
 - (a) fails to comply with subclause (1) or (2); or
-- (b) fails to comply with subclause (4) or (5) knowing that, or being reckless as to whether, the distribution system, gas installation, fittings, or gas appliance is unsafe.
+- (b) fails to comply with subclause (4) or (5) knowing that, or being reckless as to whether, the distribution system, gas installation, fitting, or gas appliance is unsafe.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9(1): replaced, on 1 July 2013, by [regulation 10(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751386) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 9(2): replaced, on 1 July 2013, by [regulation 10(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751386) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 9(3): amended, on 1 July 2013, by [regulation 10(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751386) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 9(4): amended, on 1 July 2013, by [regulation 10(3)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751386) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 9(5): amended, on 1 July 2013, by [regulation 10(4)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751386) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 9(6): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 9(6)(b): replaced, on 1 July 2013, by [regulation 10(5)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751386) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
 
 <a id="DLM2359575"></a>
 
@@ -320,9 +442,15 @@ In these regulations, unless the context otherwise requires,—
 
 (2) A person giving advice under subclause (1)(a) must also advise the owner or occupier to inform the gas retailer or gas wholesaler of the danger.
 
-(3) A person commits a grade A offence if the person has reasonable grounds to believe that any gas installation or gas appliance presents an immediate danger to life or property and the person fails to comply with subclause (1).
+(3) A person commits an offence and is liable on summary conviction to a level 2 penalty if the person has reasonable grounds to believe that any gas installation or gas appliance presents an immediate danger to life or property and the person fails to comply with subclause (1).
 
 SR 1997/60 [r 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(3): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
 
 ### When things deemed unsafe
 
@@ -330,7 +458,7 @@ SR 1997/60 [r 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 11 General rules for when things deemed to be unsafe
 
-(1) A distribution system, a gas installation, fittings, or a gas appliance are deemed to be unsafe if measures are not in place that—
+(1) A distribution system, a gas installation, fitting, or a gas appliance is deemed to be unsafe if measures are not in place that—
 
 - (a) ensure a release of gas is detectable or ignition of release is prevented unless such a release is required to establish or sustain combustion; and
 - (b) ensure gas is not released in an uncontrolled manner; and
@@ -340,7 +468,7 @@ SR 1997/60 [r 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (f) ensure that the failure of any control or safety device does not expose the downstream equipment to excessive pressure above the rated pressure of any distribution system and equipment downstream of that control or safety device; and
 - (g) enable the effective isolation and shut-off of the gas supply, including during an emergency.
 
-(2) A distribution system, a gas installation, fittings, or a gas appliance are also deemed to be unsafe if—
+(2) A distribution system, a gas installation, fitting, or a gas appliance is also deemed to be unsafe if—
 
 - (a) the safety-related characteristics of any fittings are impaired so that the safety function is not served; or
 - (b) a joint between pipes, or between pipes and fittings, is inadequate, incompatible, or unreliable; or
@@ -357,6 +485,8 @@ SR 1997/60 [r 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <details><summary>Amendment history</summary>
 
+- Regulation 11(1): amended, on 1 July 2013, by [regulation 11(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751387) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 11(2): amended, on 1 July 2013, by [regulation 11(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751387) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 - Regulation 11(2)(b): amended, on 10 November 2011, by [regulation 5(1)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM4078168) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 - Regulation 11(2)(ba): inserted, on 10 November 2011, by [regulation 5(2)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM4078168) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 
@@ -399,6 +529,30 @@ An installation is deemed to be unsafe if—
 
 A supply of gas is deemed to be unsafe if it is at a pressure or has a characteristic that, in a properly functioning gas installation, results in a gas appliance becoming unsafe.
 
+<a id="DLM5389962"></a>
+
+#### 14A Manufacturer's instructions
+
+(1) This regulation applies if a manufacturer or importer supplies a gas appliance or fitting with manufacturer's instructions that—
+
+- (a) expressly apply in New Zealand; or
+- (b) are silent as to where they apply.
+
+(2) The manufacturer's instructions must be such that, if the gas appliance or fitting to which they apply is installed, tested, maintained, or connected in accordance with those instructions, the resulting appliance or fitting will—
+
+- (a) comply with these regulations; and
+- (b) be safe.
+
+(3) A person who does any gasfitting work involving a gas appliance or fitting to which manufacturer's instructions apply is entitled (if acting in good faith) to rely on the manufacturer's instructions as complying with subclause (2).
+
+(4) A manufacturer or importer who supplies a gas appliance or fitting with manufacturer's instructions to which this regulation applies commits an offence and is liable on summary conviction to a level 2 penalty if the manufacturer's instructions do not comply with subclause (2).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14A: inserted, on 1 July 2013, by [regulation 12](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751388) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
+
 ### Protection of fittings
 
 <a id="DLM2659006"></a>
@@ -411,9 +565,15 @@ A supply of gas is deemed to be unsafe if it is at a pressure or has a character
 - (b) the person is authorised by an enactment; or
 - (c) an emergency requires it.
 
-(2) A person commits a grade B offence if the person fails to comply with subclause (1).
+(2) A person commits an offence and is liable on summary conviction to a level 1 penalty if the person fails to comply with subclause (1).
 
 SR 1993/76 [r 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md); SR 1997/60 [rr 93A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), [100(d)(vi)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15(2): amended, on 1 July 2013, by [regulation 8(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
 
 <a id="DLM2369601"></a>
 
@@ -442,7 +602,7 @@ SR 1993/76 [r 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
     - (B) ignition of any released gas is prevented; and
   - (iii) has asked the gas supplier to supply non-odorised gas in accordance with a written agreement.
 
-(4) Every person commits a grade A offence who supplies gas that does not conform to the requirements of this regulation.
+(4) Every person commits an offence and is liable on summary conviction to a level 2 penalty who supplies gas that does not conform to the requirements of this regulation.
 
 SR 1993/76 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
 
@@ -452,6 +612,7 @@ SR 1993/76 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 - Regulation 16(1)(b): amended, on 10 November 2011, by [regulation 7(2)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981418) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 - Regulation 16(3)(b)(i): substituted, on 10 November 2011, by [regulation 7(3)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981418) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 - Regulation 16(3)(b)(ii): substituted, on 10 November 2011, by [regulation 7(3)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981418) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+- Regulation 16(4): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
 
@@ -470,7 +631,13 @@ SR 1993/76 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
   - (ii) if there is no gas wholesaler in respect of the gas, the gas retailer:
 - (c) for gas imported into New Zealand in canisters, the person who imports the gas into New Zealand.
 
-(2) Every person commits a grade A offence who fails to comply with this regulation.
+(2) Every person commits an offence and is liable on summary conviction to a level 2 penalty who fails to comply with this regulation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17(2): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
 
 <a id="DLM2359589"></a>
 
@@ -478,7 +645,13 @@ SR 1993/76 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 (1) Every person who odorises gas, or is responsible for the odorisation of gas, must use only odorants that do not damage the integrity of any distribution system, gas installation, fittings, or gas appliance.
 
-(2) Every person commits a grade B offence who fails to comply with this regulation.
+(2) Every person commits an offence and is liable on summary conviction to a level 1 penalty who fails to comply with this regulation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18(2): amended, on 1 July 2013, by [regulation 8(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
 
 <a id="DLM2359590"></a>
 
@@ -493,7 +666,13 @@ SR 1993/76 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 (2) Every other person who is responsible for odorisation of gas under [regulation 17](#DLM2359588) must have documentation that demonstrates that the person has complied with [regulations 16](#DLM2359587) and [18](#DLM2359589).
 
-(3) Every person commits a grade B offence who fails to comply with this regulation.
+(3) Every person commits an offence and is liable on summary conviction to a level 1 penalty who fails to comply with this regulation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19(3): amended, on 1 July 2013, by [regulation 8(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
 
 ### Requirements for all gas distribution systems about measurement of gas
 
@@ -523,9 +702,15 @@ SR 1993/76 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 (4) Compliance with NZS 5259 is deemed to be compliance with subclauses (2) and (3).
 
-(5) Every person commits a grade A offence who fails to comply with this regulation.
+(5) Every person commits an offence and is liable on summary conviction to a level 2 penalty who fails to comply with this regulation.
 
-SR 1993/76 r 9
+SR 1993/76 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 21(5): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
 
 <a id="DLM2359593"></a>
 
@@ -541,13 +726,21 @@ SR 1993/76 r 9
 
 (5) If a test has been carried out in accordance with subclause (2) and the gas measurement system has been transported before being put into service, the person owning the gas measurement system must ensure that the calibration of the system is unaffected by that transportation before putting that system into service.
 
-(6) Every person commits a grade A offence who installs or uses a gas measurement system contrary to the requirements of this regulation.
+(6) Every person commits an offence and is liable on summary conviction to a level 2 penalty who installs or uses a gas measurement system contrary to the requirements of this regulation.
 
-(7) Every competent organisation commits a grade A offence that seals a gas measurement system contrary to the requirements in respect of sealing in this regulation.
+(7) Every competent organisation commits an offence and is liable on summary conviction to a level 2 penalty that seals a gas measurement system contrary to the requirements in respect of sealing in this regulation.
 
-(8) Every person commits a grade B offence who, not being a competent organisation, breaks the seal of any gas measurement system to which this regulation applies.
+(8) Every person commits an offence and is liable on summary conviction to a level 1 penalty who, not being a competent organisation, breaks the seal of any gas measurement system to which this regulation applies.
 
 SR 1993/76 [r 10(1)–(4), (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22(6): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 22(7): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 22(8): amended, on 1 July 2013, by [regulation 8(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
 
 <a id="DLM2659007"></a>
 
@@ -560,9 +753,15 @@ SR 1993/76 [r 10(1)–(4), (7)](https://github.com/joshmcarthur/nz-legislation/b
 
 (2) The records kept by the operator of a gas measurement system pursuant to subclause (1)(b) must be retained by that operator for the period of that operator's operation of that gas measurement system.
 
-(3) Every operator of a gas measurement system commits a grade B offence if the operator fails to keep any of the records required by subclause (1).
+(3) Every operator of a gas measurement system commits an offence and is liable on summary conviction to a level 1 penalty if the operator fails to keep any of the records required by subclause (1).
 
 SR 1993/76 [r 10(5), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23(3): amended, on 1 July 2013, by [regulation 8(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
 
 ### Requirements for distribution systems not covered by audited safety management systems
 
@@ -580,9 +779,15 @@ SR 1993/76 [r 10(5), (6)](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 (2) Compliance with either Part 3 of NZS 5258 (to the extent that that Part relates to records or plans of distribution systems), or Part 1 of AS/NZS 4645, in relation to that system or part of a system, is deemed to be compliance with subclause (1).
 
-(3) Every person commits a grade B offence who fails to keep records and plans in accordance with this regulation.
+(3) Every person commits an offence and is liable on summary conviction to a level 1 penalty who fails to keep records and plans in accordance with this regulation.
 
 SR 1993/76 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 25(3): amended, on 1 July 2013, by [regulation 8(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
 
 <a id="DLM2359674"></a>
 
@@ -594,9 +799,15 @@ SR 1993/76 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 (3) Compliance with Part 2 (steel pipe systems) and Part 3 (plastic pipe systems) of AS/NZS 4645 is also deemed to be compliance with subclause (1).
 
-(4) Every person commits a grade A offence who, being the owner or operator of a distribution system or of a part of a distribution system, fails to take all practicable steps to ensure that the distribution system or part is designed, constructed, maintained, and operated in a manner that, as far as practicable, achieves continuity of supply and safety.
+(4) Every person commits an offence and is liable on summary conviction to a level 2 penalty who, being the owner or operator of a distribution system or of a part of a distribution system, fails to take all practicable steps to ensure that the distribution system or part is designed, constructed, maintained, and operated in a manner that, as far as practicable, achieves continuity of supply and safety.
 
 SR 1993/76 [r 7(1), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 26(4): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
 
 <a id="DLM2659010"></a>
 
@@ -611,9 +822,15 @@ SR 1993/76 [r 7(1), (3)](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 (3) This regulation does not limit [regulation 26](#DLM2359674).
 
-(4) Every person commits a grade A offence who fails to comply with this regulation.
+(4) Every person commits an offence and is liable on summary conviction to a level 2 penalty who fails to comply with this regulation.
 
 SR 1993/76 [r 7(2)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 27(4): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
 
 <a id="DLM2359672"></a>
 
@@ -629,14 +846,21 @@ SR 1993/76 [r 7(2)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/gu
 - (a) provide for periodic inspection at reasonable intervals of the distribution system; and
 - (b) require records to be kept of the results of every periodic inspection.
 
-(3) A person who owns a distribution system to which this regulation applies commits a grade A offence if the person—
+(3) A person who owns a distribution system to which this regulation applies commits an offence and is liable on summary conviction to a level 2 penalty if the person—
 
 - (a) fails to comply with this regulation; or
 - (b) fails to carry out the inspections required by a safety inspection system established, implemented, and maintained in accordance with this regulation.
 
-(4) A person who operates a distribution system to which this regulation applies commits a grade A offence if the distribution system has not been inspected as required by a safety inspection system established for the purposes of this regulation, and the person knows, or is reckless as to whether, the distribution system has not been inspected.
+(4) A person who operates a distribution system to which this regulation applies commits an offence and is liable on summary conviction to a level 2 penalty if the distribution system has not been inspected as required by a safety inspection system established for the purposes of this regulation, and the person knows, or is reckless as to whether, the distribution system has not been inspected.
 
 SR 1997/60 [rr 60(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), [66(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28(3): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 28(4): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
 
 ### Requirements for audited safety management systems
 
@@ -771,11 +995,17 @@ Every safety management system must provide for the following:
 
 #### 40 Offences by accredited auditors
 
-An accredited auditor commits a grade A offence if he or she—
+An accredited auditor commits an offence and is liable on summary conviction to a level 2 penalty if he or she—
 
 - (a) issues an audit certificate under [regulation 36](#DLM2359666) without being satisfied of the matters in [regulation 35(1)](#DLM2359665); or
 - (b) fails to cancel an audit certificate in the circumstances described in [regulation 38(1)](#DLM2359667); or
 - (c) fails to issue a notice of cancellation, or give a copy of the notice, as required by [regulation 38(2)](#DLM2359667).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 40: amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
 
 <a id="DLM2359642"></a>
 
@@ -793,9 +1023,15 @@ An accredited auditor commits a grade A offence if he or she—
 
 (4) Every gas retailer and every gas wholesaler must ensure that the gas that it supplies at a consumer's point of supply complies with this regulation.
 
-(5) Every person commits a grade A offence who fails to comply with subclause (4).
+(5) Every person commits an offence and is liable on summary conviction to a level 2 penalty who fails to comply with subclause (4).
 
 SR 1993/76 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 41(5): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
 
 <a id="DLM2359585"></a>
 
@@ -805,248 +1041,581 @@ SR 1993/76 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 (2) Every gas retailer and every gas wholesaler must ensure that the gas that it supplies at a consumer's point of supply complies with this regulation.
 
-(3) Every person commits a grade A offence who fails to comply with subclause (2).
+(3) Every person commits an offence and is liable on summary conviction to a level 2 penalty who fails to comply with subclause (2).
 
 SR 1993/76 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 42(3): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
 
 <a id="DLM2369604"></a>
 
 ## Part 5 Safety of installations
 
-### Safety of gas installations
-
-<a id="DLM2659011"></a>
-
-#### 43 Safety of gas installations
-
-(1) Every person who designs, installs, commissions, or tests a gas installation, a part of a gas installation, or an extension or addition to, or replacement of, a gas installation or part of a gas installation, must design, install, commission, or test the installation or part, or the extension, addition, or replacement, in accordance with whichever of the following applies:
-
-- (a) AS/NZS 5601.1; or
-- (b) AS/NZS 5601.2.
-
-(2) Every person who supplies or intends to supply an imported installation to a retailer or consumer must, before supplying the installation, ensure that it complies with the requirements set out in section 2 of whichever of the following applies:
-
-- (a) AS/NZS 5601.1; or
-- (b) AS/NZS 5601.2.
-
-(3) However, subclauses (1) and (2) do not apply in relation to CNG stations.
-
-(4) For the purposes of subclauses (1) and (2),—
-
-- (a) despite anything to the contrary in AS/NZS 5601.1,—
-  - (i) a gas installation does not fail to be a gas installation to which AS/NZS 5601.1 applies by reason only that it receives gas at a supply pressure of more than 200 kilopascals; and
-  - (ii) a gas installation that has the design capacity to consume 60 000 megajoules of gas energy per hour need not meet the requirements of paragraph 8 of clause 2.6.2, or paragraph 7 of clause 2.6.6, of AS/NZS 5601.1; and
-- (b) despite anything to the contrary in AS/NZS 5601.2, a gas installation does not fail to be a gas installation to which AS/NZS 5601.2 applies by reason only that it receives gas at a supply pressure of more than 3 kilopascals.
-
-(5) Every person who breaches the requirements in subclause (1) or (2) commits a grade A offence.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 43: substituted, on 10 November 2011, by [regulation 8](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981419) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+- Part 5: replaced, on 1 July 2013, by [regulation 13](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751391) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
 
-### Certification of gasfitting work
-
-<a id="DLM2359624"></a>
-
-#### 44 What types of gasfitting must be certified
-
-(1) For the purposes of [section 47(1)](../../../act/public/1992/124-gas-act-1992.md#DLM286519) of the Act, this regulation and [regulations 46 to 48](#DLM2359625) apply to the following kinds of gasfitting:
-
-- (a) gasfitting carried out as part of the construction of new gas installations:
-- (b) extensions and additions to, and replacements of, existing gas installations:
-- (c) alterations to gas installations that result in repositioning of pipework or changes to the operation of the installation:
-- (d) repairs to gas installations, gas appliances, or fittings following accidents that are notifiable under [section 17](../../../act/public/1992/124-gas-act-1992.md#DLM285763) of the Act.
-
-(2) Every person who is responsible for carrying out any gasfitting to which this regulation applies, or, if that person is acting under supervision, the person who is responsible for that supervision, must ensure that the gasfitting is certified by a person who is authorised under the Plumbers, Gasfitters, and Drainlayers Act 2006 to certify that kind of gasfitting.
-
-(3) Gasfitting that is carried out under an employer licence issued under [section 62](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397151) of the Plumbers, Gasfitters, and Drainlayers Act 2006 may be certified by persons authorised to certify under that system of operation.
-
-(4) Gasfitting that is carried out under a system of operation within the exemption of [section 22](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397097) of the Plumbers, Gasfitters, and Drainlayers Act 2006 may be certified by the competent person identified in the system of operation who is responsible for the safety and compliance of the gasfitting carried out.
-
-(5) Every person commits a grade A offence who, being a person who is responsible for ensuring that gasfitting is certified under this regulation, fails to ensure that the gasfitting is certified in accordance with this regulation and [regulations 46 to 48](#DLM2359625).
-
-SR 1993/76 [r 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
+### Certified designs for gas installations
 
 <details><summary>Amendment history</summary>
 
-- Regulation 44(1)(a): substituted, on 10 November 2011, by [regulation 9](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM4078169) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+- Heading: replaced, on 1 July 2013, by [regulation 13](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751391) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
+
+<a id="DLM2659011"></a>
+
+#### 43 Certified designs
+
+(1) A design for a gas installation or part installation is a **certified design** if—
+
+- (a) it identifies the location or proposed location of the gas installation or part installation; and
+- (b) it identifies the standards (if any) with which the gas installation or part installation, or proposed gas installation or part installation, complies or is intended to comply; and
+- (c) the person who prepared the design signs and dates it.
+
+(2) A certified design for a gas installation or part installation must be such that, if it is installed, tested, and connected in accordance with the design, the resulting installation or part installation will—
+
+- (a) comply with these regulations; and
+- (b) be safe, as required by [regulation 9](#DLM2359574).
+
+(3) A person who installs, tests, or connects a gas installation or part installation to which a certified design relates is entitled (if acting in good faith) to rely on the design as ensuring that, if the gas installation or part installation is installed, tested, and connected in accordance with the design, the resulting gas installation or part installation will comply with subclause (2).
+
+(4) Every person commits an offence and is liable on summary conviction to a level 2 penalty if the person—
+
+- (a) falsely certifies a design for a gas installation or part installation; or
+- (b) certifies a design that does not comply with subclause (2).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 43: replaced, on 1 July 2013, by [regulation 13](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751391) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
+
+### Rules for gas installations
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 1 July 2013, by [regulation 13](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751391) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
+
+<a id="DLM2359624"></a>
+
+#### 44 Safety of gas installations
+
+(1) Every person who designs, installs, tests, commissions, or connects a gas installation or part installation must design, install, test, commission, and connect the gas installation or part installation in accordance with any applicable certified design and whichever of the following applies:
+
+- (a) AS/NZS 5601.1; or
+- (b) AS/NZS 5601.2.
+
+(2) If a gas installation or part installation does not comply with either sections 3 to 6 of AS/NZS 5601.1 or sections 3 to 9 of AS/NZS 5601.2, any person who installs, tests, commissions, or connects the installation or part installation must do so in accordance with a certified design.
+
+(3) Every person who supplies or intends to supply an imported gas installation to a retailer or consumer must, before supplying the gas installation, ensure that it complies with the requirements of section 2 of whichever of the following applies:
+
+- (a) AS/NZS 5601.1; or
+- (b) AS/NZS 5601.2.
+
+(4) However, subclauses (1) and (3) do not apply in relation to CNG stations.
+
+(5) For the purposes of subclauses (1) to (3),—
+
+- (a) despite anything to the contrary in AS/NZS 5601.1,—
+  - (i) a gas installation does not fail to be a gas installation to which AS/NZS 5601.1 applies by reason only that it receives gas at a supply pressure of more than 200 kilopascals; and
+  - (ii) a gas installation that has a design capacity to consume 60 000 megajoules or more of gas per hour need not meet the requirements of paragraph 8 of clause 2.6.2, or paragraph 7 of clause 2.6.6, of AS/NZS 5601.1; and
+- (b) despite anything to the contrary in AS/NZS 5601.2, a gas installation does not fail to be a gas installation to which AS/NZS 5601.2 applies by reason only that it receives gas at a supply pressure of more than 3 kilopascals.
+
+(6) Every person who breaches the requirements of subclause (1), (2), or (3) is liable on summary conviction to a level 2 penalty.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 44: replaced, on 1 July 2013, by [regulation 13](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751391) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
+
+### Testing gasfitting work
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2013, by [regulation 13](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751391) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
 
 <a id="DLM2659014"></a>
 
-#### 45 Exemptions from requirement to certify gasfitting
+#### 45 Testing gasfitting work on gas installations
 
-Requirements to certify gasfitting do not apply to—
+(1) All gasfitting work done on a gas installation or part installation must be tested—
 
-- (a) any work on any pipes or fittings supplied with liquefied petroleum gas from any portable gas storage container or containers that have, or together have, a maximum capacity of 15 kilograms of liquefied petroleum gas; or
-- (b) any gasfitting that replaces a gas appliance with an equivalent gas appliance if the work on the replacement appliance, or the replacement appliance itself, does not result in 1 or more of the following:
-  - (i) repositioning of pipework:
-  - (ii) repositioning of flue system components:
-  - (iii) a change in the installation pressure:
-  - (iv) a change in the gas type:
-  - (v) a significant change in the energy consumption:
-  - (vi) a change in the ventilation:
-  - (vii) a change to the operation of the installation; or
-- (c) any gasfitting that replaces a fitting in an installation with an equivalent fitting if the fitting is instrumentation and related controls and the work does not result in repositioning or disturbance of pipework, other than instrumentation and related controls pipework; or
-- (d) installing temporary pipework between fittings (or between gas appliances, or between fittings and gas appliances) or repairing fittings and gas appliances; but only if the fittings or appliances are used for experimental, testing, demonstration, teaching, or research purposes in any gas engineering workshop, manufacturing facility, gas test facility, laboratory, hospital, research project, or teaching institution.
+- (a) for operational safety; and
+- (b) to ensure that the gas installation or part installation is not unsafe; and
+- (c) as required by [regulation 44](#DLM2359624); and
+- (d) in the case of a gas installation or part installation that does not comply with sections 3 to 6 of AS/NZS 5601 or sections 3 to 9 of AS/NZS 5601.2 (as applicable), in accordance with the verification or testing process set out in the certified design for the gas installation or part installation.
+
+(2) Every person who fails to test gasfitting work as required by this regulation commits an offence and is liable on summary conviction to a level 2 penalty.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 45(c): amended, on 10 November 2011, by [regulation 10](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM4078170) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
-- Regulation 45(d): added, on 10 November 2011, by [regulation 10](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM4078170) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+- Regulation 45: replaced, on 1 July 2013, by [regulation 13](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751391) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
+
+### Certifying gasfitting work
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2013, by [regulation 13](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751391) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
 
 <a id="DLM2359625"></a>
 
-#### 46 Time when gasfitting must be certified
+#### 46 Requirement for certificate of compliance
 
-(1) Certification of gasfitting must be completed within 10 working days of the completion of the work.
+(1) A certificate of compliance must be issued in accordance with these regulations for all general and high-risk gasfitting work done on a gas installation or part installation (other than gasfitting work that comprises the connection of a gas installation or part installation to a gas supply).
 
-(2) Gasfitting is certified when a certificate of compliance that complies with these regulations is signed by a person authorised under the Plumbers, Gasfitters, and Drainlayers Act 2006 or [regulation 44(3) or (4)](#DLM2359624) to certify that gasfitting.
+(2) A person who does low-risk gasfitting work may, but is not obliged by these regulations to, issue a certificate of compliance for that work.
 
-(3) Every person commits a grade A offence who operates or uses a gas installation knowing that the gasfitting on the gas installation has not been certified in accordance with [regulations 44](#DLM2359624) and [47](#DLM2659015) and this regulation and that the gasfitting on the installation should have been so certified, or being reckless as to that matter.
+(3) No general or high-risk gasfitting work may be treated as complete until a certificate of compliance is issued for it.
 
-SR 1993/76 [r 24A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
+(4) For the purposes of issuing a certificate of compliance for gasfitting work done on a gas installation or part installation, or for issuing a gas safety certificate for a gas installation or part installation, the person issuing the certificate is entitled (if acting in good faith) to rely on the veracity of any certificates of compliance issued in respect of gasfitting work done on the installation or any part of the gas installation, and on the veracity of any equivalent certificate issued under these regulations before 1 July 2013.
 
-<a id="DLM2659015"></a>
+(5) Subclauses (1) and (3) do not apply in relation to general or high-risk gasfitting done on a gas installation or part installation if—
 
-#### 47 How gasfitting must be certified
-
-(1) A certificate of compliance must contain—
-
-- (a) an accurate description of the relevant gasfitting; and
-- (b) a statement that the gas installation on which gasfitting has been done is safe to connect to a gas supply; and
-- (c) a statement that the gasfitting was carried out in accordance with all applicable requirements of the Act and these regulations; and
-- (d) a statement that the gasfitting that the certification applies to does not make other parts of the gas installation unsafe; and
-- (e) in the case of a gas appliance or fittings that have been imported or manufactured by a person for the person's own use, a statement that the appliance or fittings have been imported or manufactured by a person for the person's own use.
-
-(2) The certificate of compliance must be in the form approved by—
-
-- (a) the Secretary (by notice in the *Gazette*), in the case of gasfitting on industrial premises carried out under [section 57(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md) of the Plumbers, Gasfitters, and Drainlayers Act 1976 or [section 22](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397097) of the Plumbers, Gasfitters, and Drainlayers Act 2006; or
-- (b) the Secretary (by notice in the *Gazette*), in the case of gasfitting carried out under an employer licence issued under [section 62](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397151) of the Plumbers, Gasfitters, and Drainlayers Act 2006; or
-- (c) the Board under [regulation 49](#DLM2359627), in any other case.
-
-(3) A person must not certify gasfitting unless the person is satisfied that the description and statements that must be provided under subclause (1) are accurate.
-
-(4) Every person commits a grade B offence who signs a certificate of compliance contrary to the requirements of this regulation.
-
-<a id="DLM2359626"></a>
-
-#### 48 Supply and retention of certificates of compliance
-
-(1) The person who is responsible for ensuring that gasfitting is certified under [regulation 44](#DLM2359624) must ensure that—
-
-- (a) the original of the completed certificate of compliance is supplied to the Board within 5 working days of the certification of the gasfitting, if the gasfitting was carried out by a person authorised under the Plumbers, Gasfitters, and Drainlayers Act 2006; and
-- (b) the original of the completed certificate of compliance is retained by the employer and a copy of the completed certificate of compliance is supplied to the Board within 5 working days of the certification, if the gasfitting was carried out under an employer licence issued under [section 62](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397151) of the Plumbers, Gasfitters, and Drainlayers Act 2006; and
-- (c) the original of the completed certificate of compliance is retained by the competent person and a copy of the completed certificate of compliance is supplied to the Board within 5 working days of the certification, if the gasfitting was carried out under an exemption under [section 22](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397097) of the Plumbers, Gasfitters, and Drainlayers Act 2006; and
-- (d) a copy of the completed certificate of compliance is supplied, within 5 working days of the certification of the gasfitting, to the person for whom the gasfitting was carried out.
-
-(2) The person certifying the gasfitting, or the person doing gasfitting work referred to in [regulation 44(2) to (4)](#DLM2359624), must retain a copy of the certificate of compliance for 7 years or until that person ceases (as the case may be)—
-
-- (a) to be involved in gasfitting; or
-- (b) to hold an employer licence; or
-- (c) to carry out gasfitting under an exemption issued under [section 22](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397097) of the Plumbers, Gasfitters, and Drainlayers Act 2006.
-
-(3) Every person commits a grade B offence who fails to comply with this regulation.
-
-SR 1993/76 [r 24B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
+- (a) the owner or operator of the installation has a maintenance management system in place for the gas installation; and
+- (b) the maintenance management system ensures that information required by [regulation 48](#DLM2359626) to be on a certificate of compliance for the work is recorded in relation to all general and high-risk gasfitting done on the gas installation.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 48(1)(c): amended, on 10 November 2011, by [regulation 11](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981423) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+- Regulation 46: replaced, on 1 July 2013, by [regulation 13](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751391) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
+
+<a id="DLM2659015"></a>
+
+#### 47 Content of certificate of compliance
+
+(1) Every certificate of compliance for gasfitting work must—
+
+- (a) contain a statement confirming that the person issuing the certificate is satisfied that—
+  - (i) the gasfitting work has been done lawfully and safely; and
+  - (ii) the information in the certificate is correct; and
+- (b) provide the information required by [regulation 48(1) and (2)](#DLM2359626); and
+- (c) include in or on it the authentication mark, as specified in [regulation 85B](#DLM5389988); and
+- (d) have attached to it a copy of any manufacturer's instructions and certified designs used in the course of the gasfitting work.
+
+(2) For the purposes of a certificate of compliance, gasfitting work on a gas installation or part installation has been done **lawfully and safely** if—
+
+- (a) the work has been done as required by these regulations; and
+- (b) the testing required by these regulations has been satisfactorily completed; and
+- (c) the gas installation or part installation on which the work was done is safe; and
+- (d) the work has not adversely affected the safety of—
+  - (i) the gas installation on which the work was done, or any part of that installation; or
+  - (ii) any fittings that form part of the gas installation on which the work was done.
+
+(3) If it is impractical to attach a copy of a particular manufacturer's instructions, or of any certified design, to a certificate of compliance, the certificate must instead contain a reference to where the documents can be found, in a readily accessible format, through electronic means.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 47: replaced, on 1 July 2013, by [regulation 13](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751391) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
+
+<a id="DLM2359626"></a>
+
+#### 48 Information recorded on certificate of compliance
+
+(1) Every certificate of compliance must record the following:
+
+- (a) whether the work has been done in accordance with sections 3 to 6 of AS/NZS 5601.1 or in accordance with sections 3 to 9 of AS/NZS 5601.2:
+- (b) whether the work has been done in accordance with the certified design for the gas installation or part installation:
+- (c) if the work was required to comply with standards in addition to AS/NZS 5601.1 or AS/NZS 5601.2 (as applicable), which standards were complied with:
+- (d) whether the work done relied on any manufacturer's instructions:
+- (e) the type of gas that the gas installation or part installation is safe to connect to:
+- (f) the gas pressure that the gas installation or part installation is safe to connect to:
+- (g) which parts of the gas installation, if any, are safe to connect to a gas supply.
+
+(2) Every certificate of compliance must also—
+
+- (a) identify the location of the gas installation or part installation on which gasfitting work was done; and
+- (b) describe the gasfitting work done and, if different gasfitting work was done by different people, who did what; and
+- (c) give the name of the person issuing the certificate and his or her registration number (if any); and
+- (d) give the name and registration number (if any) of any person who did any of the gasfitting under the supervision of the person issuing the certificate; and
+- (e) give the date or dates on which the work was done, or the period within which it was done; and
+- (f) be signed and dated by the person issuing the certificate.
+
+(3) If the person who issued the certificate is acting under an employer licence, the person must give the employer licence number instead of his or her registration number (if any).
+
+(4) The certificate must also give the following information in the circumstances described:
+
+- (a) where the certificate is given for work done under the exemption in [section 22](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397097) of the Plumbers, Gasfitters, and Drainlayers Act 2006, the name of the industrial premises concerned, and the name of the person for the time being in charge of the industrial plant on those premises:
+- (b) where the certificate is given for work done under the exemption in [section 23](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397098) of the Plumbers, Gasfitters, and Drainlayers Act 2006, the name of the gas operator supplying gas to the premises and the name of the person who, on behalf of that operator, gave the approval required by the exemption.
+
+(5) A person issuing a certificate of compliance may include any additional information on the certificate (such as, for example, testing results).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 48: replaced, on 1 July 2013, by [regulation 13](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751391) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
 
 <a id="DLM2359627"></a>
 
-#### 49 Forms for certificates of compliance
+#### 49 Who may issue certificate of compliance
 
-(1) The Board must provide or approve forms of certificates of compliance.
+A person may issue a certificate of compliance for particular gasfitting work only if,—
 
-(2) The Board may sell forms of certificates of compliance referred to in [regulation 47(2)(c)](#DLM2659015), or may sell them to resellers, who must maintain a register of persons to whom the forms are sold.
-
-(3) A fee is payable to the Board for each certificate of compliance, whether it is supplied by the Board or in a form approved by the Board, and different fees may be payable for different kinds of certificates.
-
-(4) Each form must have a unique identifier.
-
-(5) The fee for each form sold by the Board must be the prescribed fee.
-
-SR 1993/76 [r 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
-
-### Testing of gas installations
-
-<a id="DLM2659018"></a>
-
-#### 50 Obligations of person connecting to gas supply
-
-(1) This regulation applies when a gas installation, or any part of it, is being connected to a gas supply (unless [regulation 51](#DLM2659019) applies).
-
-(2) Before connecting a gas installation to a gas supply, the person doing the connection must—
-
-- (a) do all of the following:
-  - (i) ensure that the connection is safe; and
-  - (ii) ensure that, once connected, the installation is operating in a safe manner; and
-  - (iii) ensure that the gas installation is compatible with the gas supply; and
-  - (iv) ensure that, once connected, the whole installation is safe; and
-- (b) if gasfitting has been done on the installation that requires certification in accordance with [regulation 44](#DLM2359624), either certify the work in accordance with that regulation, or sight a certificate given by another person that complies with subclause (3); and
-- (c) if the gas installation is an imported installation, ensure that the installation complies with—
-  - (i) the requirements set out in section 2 of whichever of the following applies:
-    - (A) AS/NZS 5601.1; or
-    - (B) AS/NZS 5601.2; or
-  - (ii) until 31 December 2012, the essential safety requirements of NZS 5261.
-
-(3) Any certification for the purpose of subclause (2)(b) must—
-
-- (a) be dated not earlier than 6 months before the date of connection of the gas installation to the gas supply; and
-- (b) comply with [regulation 47](#DLM2659015).
-
-(4) A person who connects a gas installation to a gas supply commits a grade A offence if the person fails to comply with subclause (2) or (3).
-
-(5) This regulation does not limit [section 47](../../../act/public/1992/124-gas-act-1992.md#DLM286519) of the Act.
+- (a) in all cases except those described in paragraphs (b) to (d),—
+  - (i) the person either did the work, or supervised the person who did the work; and
+  - (ii) the person is authorised by the Board to certify gasfitting work of that kind; or
+- (b) in the case of gasfitting work carried out under an employer licence, the person did or supervised the work and is authorised to certify the work under the system of operation used by the employer; or
+- (c) in the case of gasfitting work described in [section 22](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397097) of the Plumbers, Gasfitters, and Drainlayers Act 2006, by a person identified in the system of operation required by that section as a person authorised to certify the work; or
+- (d) in the case of gasfitting work described in [section 23](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397098) of the Plumbers, Gasfitters, and Drainlayers Act 2006, by the person approved by the gas operator to do the work.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 50(2)(b): amended, on 10 November 2011, by [regulation 12](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981424) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
-- Regulation 50(2)(c): added, on 10 November 2011, by [regulation 12](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981424) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+- Regulation 49: replaced, on 1 July 2013, by [regulation 13](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751391) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
+
+<a id="DLM2659018"></a>
+
+#### 50 Offences relating to certificates of compliance
+
+Every person commits an offence and is liable on summary conviction to a level 2 penalty if he or she—
+
+- (a) falsely certifies any gasfitting work; or
+- (b) purports to certify gasfitting work when the certificate of compliance does not comply with the requirements of [regulation 48](#DLM2359626); or
+- (c) issues a certificate of compliance that contains incorrect information; or
+- (d) issues a certificate of compliance in relation to particular gasfitting work when not permitted by [regulation 49](#DLM2359627) to certify that work.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 50: replaced, on 1 July 2013, by [regulation 13](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751391) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
+
+### Connection to gas supply after gasfitting work
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2013, by [regulation 13](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751391) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
 
 <a id="DLM2659019"></a>
 
-#### 51 Supplying gas to gas installations on which no gasfitting done
+#### 51 Connecting gas installations to gas supply
 
-(1) This regulation applies to a gas installation—
+(1) Before a person connects a gas installation or part installation on which gasfitting work has been done to a gas supply, the person doing the connection must—
 
-- (a) that is disconnected or isolated from a gas supply; and
-- (b) on which no gasfitting has been done since the gas installation was last disconnected or isolated from a gas supply.
+- (a) be satisfied that the installation or part installation is safe to connect; and
+- (b) be satisfied that the testing required by these regulations has been done; and
+- (c) if a certificate of compliance is required for the work, either issue or sight a certificate of compliance issued no earlier than 6 months before the gas installation or part installation is connected; and
+- (d) ensure that the connection is safe; and
+- (e) ensure that the gas type and the gas supply pressure are compatible with the gas supply; and
+- (f) ensure that any safety devices associated with the supply are correctly rated and operational; and
+- (g) if the gas installation or part installation is an imported gas installation or part installation, ensure that it complies with the requirements of section 2 of AS/NZS 5601.1 or section 2 of AS/NZS 5601.2 (as applicable).
 
-(2) However, this regulation does not apply to an imported installation that is being connected for the first time in New Zealand to a gas supply.
+(2) Immediately after connecting a gas installation or part installation to a gas supply, the person doing the connection must ensure that the gas installation is operating in a safe manner.
 
-(3) If the period since the last disconnection or isolation is 6 months or less and the owner of the installation confirms that no gasfitting has occurred during that time, [regulation 50](#DLM2659018) does not apply, and a person may reconnect the gas installation to the gas supply, or resupply gas to the gas installation, without doing the things referred to in that regulation, provided the installation will operate safely once resupplied with gas.
+(3) If the person who connects a gas installation or part installation has not done the testing required by these regulations personally, the person must sight documentation, signed by the person who did the tests, that sets out what tests were carried out and what the results were.
 
-(4) For the purposes of this regulation, a person doing a reconnection or a restoration of a gas supply is entitled (if acting in good faith) to rely on a written confirmation by the owner of the installation that no gasfitting has been done on the installation since it was last disconnected or isolated.
-
-(5) For the purposes of this regulation, a gas installation is isolated from a gas supply if the flow of gas to the installation is stopped in such a way that it can be restored by an action other than gasfitting.
+(4) A person who undertakes the connection of a gas installation or part installation is entitled (if acting in good faith) to rely on the veracity of any certificates of compliance relating to gasfitting work done on the gas installation or part installation, and on the veracity of any equivalent certificate issued under these regulations before 1 July 2013.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 51: substituted, on 10 November 2011, by [regulation 13](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM4078171) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+- Regulation 51: replaced, on 1 July 2013, by [regulation 13](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751391) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
 
 <a id="DLM2359628"></a>
 
-#### 52 Cessation of supply if gas installation unsafe
+#### 52 Offence relating to connection
 
-(1) A gas wholesaler or gas retailer may cease supply of gas to a gas installation if the wholesaler or retailer becomes aware that the installation is unsafe.
+Every person who connects a gas installation or part installation to a gas supply in breach of any requirement of [regulation 51](#DLM2659019) commits an offence and is liable on summary conviction to a level 2 penalty.
 
-(2) This regulation does not limit [section 47](../../../act/public/1992/124-gas-act-1992.md#DLM286519) of the Act.
+<details><summary>Amendment history</summary>
 
-SR 1993/76 [r 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
+- Regulation 52: replaced, on 1 July 2013, by [regulation 13](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751391) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
+
+### Reconnection when no general or high-risk gasfitting work done
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2013, by [regulation 13](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751391) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
+
+<a id="DLM5389969"></a>
+
+#### 52A Reconnecting or restoring gas supply to certain gas installations
+
+(1) This regulation applies to a gas installation or part installation—
+
+- (a) that has been disconnected or isolated from a gas supply; and
+- (b) on which no general or high-risk gasfitting work has been done since the last disconnection or isolation; and
+- (c) that is not an imported gas installation or part installation that is being connected for the first time in New Zealand to a gas supply.
+
+(2) If the period since the last disconnection or isolation of the gas installation or part installation is more than 6 months, the person proposing to reconnect or restore supply must, before doing so, give or sight a certificate issued in accordance with NZS 5255 that—
+
+- (a) was issued no earlier than 6 months before the date of reconnection or restoration of supply; and
+- (b) certifies that the gas installation or part installation is suitable for continued use; and
+- (c) was given by a person authorised by the Board to certify gasfitting work of that kind.
+
+(3) A person reconnecting or restoring gas supply to a gas installation or part installation is entitled (if acting in good faith) to rely on a written confirmation by the owner of the gas installation or part installation that no general or high-risk gasfitting work has been done on it since it was last disconnected or isolated.
+
+(4) After reconnecting or restoring a gas supply in accordance with this regulation, the person doing the reconnection or restoring must ensure that the gas installation or part installation is operating in a safe manner.
+
+(5) If the person is not satisfied that the gas installation or part installation is operating in a safe manner, the person must immediately disconnect the gas installation or part installation from the gas supply.
+
+(6) Every person commits an offence and is liable on summary conviction to a level 2 penalty who—
+
+- (a) connects or restores gas supply to an installation or part installation without first complying with subclause (2); or
+- (b) fails to comply with subclause (4) or (5).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 52A: inserted, on 1 July 2013, by [regulation 13](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751391) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
+
+### Certifying gas installations
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2013, by [regulation 13](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751391) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
+
+<a id="DLM5389971"></a>
+
+#### 52B Gas safety certification
+
+(1) After gasfitting work on a gas installation or part installation has been completed, the person doing the connection or, if that person is acting under supervision, the supervisor, must issue a gas safety certificate for the gas installation or part installation if the person issuing the certificate is satisfied that—
+
+- (a) the gas installation or part installation is safe to use, on the grounds that it is safe and complies with these regulations; and
+- (b) where the gasfitting work comprised the maintenance or alteration of, or addition to, the gas installation or part installation, the work has not adversely affected any other part of the gas installation.
+
+(2) For the purpose of subclause (1), if a gas installation or part installation was disconnected from a gas supply while the gasfitting work was done, the work is complete only once the installation or part installation is connected or reconnected to a gas supply.
+
+(3) A gas safety certificate must—
+
+- (a) include a statement that the person issuing it is satisfied that the gas installation is connected to a gas supply and is safe to use; and
+- (b) clearly state whether the gas safety certificate relates to the whole of the gas installation or just to specified parts of it; and
+- (c) identify the location of the installation or part installation to which it relates; and
+- (d) include or have on it the authentication mark, as specified in [regulation 85B](#DLM5389988); and
+- (e) give the date on which the connection was done; and
+- (f) be signed and dated by the person who did the connection; and
+- (g) give the name and registration number of the person who did the connection or, if that person was acting under an employer licence, the employer's licence number; and
+- (h) in the circumstances described in [regulation 48(4)](#DLM2359626), give the information required by paragraphs (a) and (b) of that provision, as applicable.
+
+(4) If gasfitting work is done without disconnecting the gas supply, the references in subclause (3)(e) to (g) to connection must be taken to be references to the completion of the work.
+
+(5) A gas safety certificate issued for a gas installation or part installation is, for the purposes of [section 19(1)(e)](../../../act/public/2004/72-building-act-2004.md#DLM306341) of the Building Act 2004, a certificate that confirms that any gasfitting work done on the gas installation or part installation complies with the building code.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 52B: inserted, on 1 July 2013, by [regulation 13](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751391) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
+
+<a id="DLM5389972"></a>
+
+#### 52C Obligation to disconnect if requirements for certification not met
+
+(1) If a person who proposes to issue a gas safety certificate in respect of the installation or part installation cannot do so because he or she is not satisfied of either or both the matters set out in [regulation 52B(1)](#DLM5389971), the person must immediately disconnect the installation or part installation from the gas supply.
+
+(2) Every person who fails to comply with subclause (1) commits an offence and is liable on summary conviction to a level 2 penalty.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 52C: inserted, on 1 July 2013, by [regulation 13](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751391) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
+
+<a id="DLM5389973"></a>
+
+#### 52D Exception for operators with maintenance management systems
+
+If low-risk gasfitting work is done on a gas installation, then despite [clause 52B](#DLM5389971), a gas safety certificate does not need to be issued for the installation if—
+
+- (a) the owner or operator of the installation has a maintenance management system in place for the installation; and
+- (b) the maintenance management system ensures that information equivalent to the information required by [clause 52B(3)](#DLM5389971) is recorded and kept.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 52D: inserted, on 1 July 2013, by [regulation 13](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751391) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
+
+<a id="DLM5389974"></a>
+
+#### 52E Time when gas safety certificate to be issued
+
+A person who issues a gas safety certificate for a gas installation or part installation on which gasfitting work has been done must do so as soon as practicable after the gas installation or part installation is connected to a gas supply, but in any case no later than 20 working days after connection.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 52E: inserted, on 1 July 2013, by [regulation 13](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751391) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
+
+<a id="DLM5389975"></a>
+
+#### 52F Offences relating to gas safety certificates
+
+Every person commits an offence and is liable on summary conviction to a level 2 penalty if he or she—
+
+- (a) issues a gas safety certificate when not satisfied as required by [regulation 52B(1)](#DLM5389971); or
+- (b) issues a gas safety certificate when the certificate does not comply with [regulation 52B(3)](#DLM5389971); or
+- (c) fails to issue a gas safety certificate within the time required by [regulation 52E](#DLM5389974).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 52F: inserted, on 1 July 2013, by [regulation 13](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751391) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
+
+### Record-keeping
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2013, by [regulation 13](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751391) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
+
+<a id="DLM5389977"></a>
+
+#### 52G What happens to certificates of compliance
+
+(1) In this regulation, **responsible person**, in relation to a certificate of compliance, means—
+
+- (a) the person who issued it; or
+- (b) if the person who issued the certificate of compliance was acting under an employer licence, the holder of the employer licence; or
+- (c) if the certificate was for work done under the exemption in [section 22](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397097) of the Plumbers, Gasfitters, and Drainlayers Act 2006, the person for the time being in charge of the industrial premises; or
+- (d) if the certificate was for work done under the exemption in [section 23](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397098) of the Plumbers, Gasfitters, and Drainlayers Act 2006, the gas operator.
+
+(2) The responsible person must provide a copy of the certificate of compliance for gasfitting work to the person who contracted for the work to be done or, if that person is not readily available, to the occupier or owner of the place or thing in which the gas installation or part installation is located.
+
+(3) The responsible person must retain a copy, whether in hard copy or electronically, of every certificate of compliance for at least 7 years.
+
+(4) A responsible person must, on request by any of the following, provide a copy of the certificate to the requester within 10 working days after the request:
+
+- (a) the Secretary:
+- (b) the Board:
+- (c) the Registrar:
+- (d) the territorial authority of the place where the gasfitting work was done:
+- (e) the person who contracted for the work to be done:
+- (f) the owner or occupier of the place or thing in which the gas installation or part installation is located.
+
+(5) The owner or operator of a gas installation to which [regulation 46(5)](#DLM2359625) applies must, on request by any of the following, provide a copy of that information, or specified parts of that information, to the requester within 10 working days after the request:
+
+- (a) the Secretary:
+- (b) the Board:
+- (c) the Registrar:
+- (d) the territorial authority of the place where the installation is located.
+
+(6) Nothing in this regulation prevents a person who issues a certificate of compliance from retaining a copy of the certificate, even if he or she is not the responsible person.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 52G: inserted, on 1 July 2013, by [regulation 13](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751391) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
+
+<a id="DLM5389979"></a>
+
+#### 52H Details of certificates of compliance for high-risk work to be lodged on database
+
+(1) The details of a certificate of compliance provided in respect of high-risk gasfitting work must be lodged on the database referred to in [regulation 85D](#DLM5389991)—
+
+- (a) by the person who issued the certificate; and
+- (b) within 20 working days after the date of issue.
+
+(2) The particular details to be lodged, and the manner in which they must be lodged, are as determined by the Secretary.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 52H: inserted, on 1 July 2013, by [regulation 13](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751391) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
+
+<a id="DLM5389980"></a>
+
+#### 52I What happens to gas safety certificates
+
+(1) A person who issues a gas safety certificate must—
+
+- (a) provide a copy of it, within 20 working days after it is issued, to the person who contracted for the gasfitting work or, if that person is not readily available, to the owner or occupier of the place or thing in which the gas installation or part installation is located; and
+- (b) retain a copy, whether in hard copy or electronically, for at least 7 years.
+
+(2) A person who issues a gas safety certificate must, on request by any of the following, provide a copy of the certificate to the requester within 7 working days after the request:
+
+- (a) the Secretary:
+- (b) the Board:
+- (c) the Registrar:
+- (d) the territorial authority of the place where the gas installation is located:
+- (e) the person who contracted for the work to be done:
+- (f) the owner or occupier of the place or thing in which the gas installation or part installation is located.
+
+(3) The owner or operator of a gas installation to which [regulation 52D](#DLM5389973) applies must, on request by any of the following, provide a copy of that information, or specified parts of that information, to the requester within 7 working days after the request:
+
+- (a) the Secretary:
+- (b) the Board:
+- (c) the Registrar:
+- (d) the territorial authority of the place in which the installation is located.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 52I: inserted, on 1 July 2013, by [regulation 13](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751391) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
+
+<a id="DLM5389981"></a>
+
+#### 52J Offences relating to record-keeping
+
+Every person commits an offence and is liable on summary conviction to a level 2 penalty if he or she fails to comply with any of the requirements of [regulations 52G to 52I](#DLM5389977).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 52J: inserted, on 1 July 2013, by [regulation 13](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751391) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
+
+### Miscellaneous
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2013, by [regulation 13](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751391) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
+
+<a id="DLM5389983"></a>
+
+#### 52K Location of installations
+
+For the purpose of identifying on a certified design, certificate of compliance, or gas safety certificate the location of a gas installation or part installation, **location** means,—
+
+- (a) for a gas installation or part installation in a permanent location,—
+  - (i) if the location has a street address, the street address and, if applicable, the place at that street address where the gas installation or part installation is located; and
+  - (ii) if the location does not have a street address, a description of the place along with some form of specific identification of the location (such as its GPS co-ordinates); or
+- (b) for a specified caravan or boat, a unique identifier (such as a chassis number); or
+- (c) for a gas installation or part installation in a thing that will be, but is not yet, in a permanent location, a unique identifier fixed to the thing for the purpose of identifying the location of the gas installation or part installation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 52K: inserted, on 1 July 2013, by [regulation 13](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751391) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
 
 <a id="DLM2369606"></a>
 
@@ -1064,11 +1633,12 @@ SR 1993/76 [r 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (3) In subclause (2), a **gas appliance or fittings** includes a gas appliance and fittings that are imported as part of an installation (for example, as part of an imported caravan).
 
-(4) A person who fails to comply with subclause (2) commits a grade A offence.
+(4) A person who fails to comply with subclause (2) commits an offence and is liable on summary conviction to a level 2 penalty.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 53: substituted, on 10 November 2011, by [regulation 14](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981426) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+- Regulation 53(4): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
 
@@ -1088,9 +1658,9 @@ SR 1993/76 [r 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (3) The importer or manufacturer of the gas appliance or specified fittings must ensure that, before the appliance or fittings are sold or offered for sale in New Zealand, the appliance or fittings are certified in accordance with [regulation 55](#DLM2659020).
 
-(4) An importer or manufacturer that fails to comply with subclause (3) commits a grade A offence.
+(4) An importer or manufacturer that fails to comply with subclause (3) commits an offence and is liable on summary conviction to a level 2 penalty.
 
-(5) A person who sells or offers to sell a gas appliance or specified fittings to which this regulation applies commits a grade A offence if the person—
+(5) A person who sells or offers to sell a gas appliance or specified fittings to which this regulation applies commits an offence and is liable on summary conviction to a level 2 penalty if the person—
 
 - (a) knows that the appliance or fittings are not certified as required by subclause (3), or is reckless as to that matter; or
 - (b) knows that any purported certification of the appliance or fittings is false, or is reckless as to that matter.
@@ -1098,6 +1668,8 @@ SR 1993/76 [r 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 <details><summary>Amendment history</summary>
 
 - Regulation 54: substituted, on 10 November 2011, by [regulation 14](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981426) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+- Regulation 54(4): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 54(5): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
 
@@ -1107,7 +1679,7 @@ SR 1993/76 [r 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (1) A gas appliance and specified fittings are certified for the purposes of [regulation 54(3)](#DLM2816539) if—
 
-- (a) the appliance or fittings are certified by a body specified in clause 1 of Schedule 2A; and
+- (a) the appliance or fittings are certified by a body specified in [clause 1](#DLM4169214) of Schedule 2A; and
 - (b) the body certifies the appliance or fittings to the standard, and complying with any conditions, specified in [Schedule 2A](#DLM4169213) for that body and that type of appliance or fittings; and
 - (c) the certification was valid at the time the appliance or fittings were manufactured in, or imported into, New Zealand.
 
@@ -1123,11 +1695,12 @@ SR 1993/76 [r 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 56 Offence by certification body
 
-A body specified in [clause 1](#DLM4169214) of Schedule 2A commits a grade A offence if the body certifies a gas appliance or specified fittings, knowing that the appliance or fittings do not meet the certification requirements set out in [Schedule 2A](#DLM4169213), or being reckless as to that matter.
+A body specified in [clause 1](#DLM4169214) of Schedule 2A commits an offence and is liable on summary conviction to a level 2 penalty if the body certifies a gas appliance or specified fittings, knowing that the appliance or fittings do not meet the certification requirements set out in [Schedule 2A](#DLM4169213), or being reckless as to that matter.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 56: substituted, on 10 November 2011, by [regulation 14](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981426) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+- Regulation 56: amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
 
@@ -1177,16 +1750,19 @@ A body specified in [clause 1](#DLM4169214) of Schedule 2A commits a grade A off
 
 #### 58 Offences in relation to endorsement regime
 
-(1) Every person commits a grade A offence who issues an endorsement under [regulation 57](#DLM2659021) when that person is not an approved practitioner.
+(1) Every person commits an offence and is liable on summary conviction to a level 2 penalty who issues an endorsement under [regulation 57](#DLM2659021) when that person is not an approved practitioner.
 
-(2) Every person commits a grade B offence who issues an endorsement under [regulation 57](#DLM2659021) knowing that the gas appliance or specified fittings endorsed do not meet the requirements of that regulation, or being reckless as to that matter.
+(2) Every person commits an offence and is liable on summary conviction to a level 1 penalty who issues an endorsement under [regulation 57](#DLM2659021) knowing that the gas appliance or specified fittings endorsed do not meet the requirements of that regulation, or being reckless as to that matter.
 
-(3) Every person commits a grade B offence who installs or connects a gas appliance or fittings that have an endorsement under [regulation 57](#DLM2659021) while knowing that the gas appliance or fittings do not meet the requirements for endorsement under regulation 57, or being reckless as to that matter.
+(3) Every person commits an offence and is liable on summary conviction to a level 1 penalty who installs or connects a gas appliance or fittings that have an endorsement under [regulation 57](#DLM2659021) while knowing that the gas appliance or fittings do not meet the requirements for endorsement under regulation 57, or being reckless as to that matter.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 58 heading: amended, on 10 November 2011, by [regulation 15(1)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981433) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+- Regulation 58(1): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 58(2): amended, on 1 July 2013, by [regulation 8(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 - Regulation 58(2): amended, on 10 November 2011, by [regulation 15(2)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981433) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+- Regulation 58(3): amended, on 1 July 2013, by [regulation 8(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 - Regulation 58(3): amended, on 10 November 2011, by [regulation 15(3)(a)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981433) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 - Regulation 58(3): amended, on 10 November 2011, by [regulation 15(3)(b)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981433) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 
@@ -1211,13 +1787,14 @@ A body specified in [clause 1](#DLM4169214) of Schedule 2A commits a grade A off
 
 (4) The Secretary must publish and maintain a list of approved practitioners on the Internet site at all reasonable times.
 
-(5) Every person commits a grade A offence if that person issues an endorsement other than in accordance with the terms and conditions of the grant of approval by the Secretary under this regulation.
+(5) Every person commits an offence and is liable on summary conviction to a level 2 penalty if that person issues an endorsement other than in accordance with the terms and conditions of the grant of approval by the Secretary under this regulation.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 59(2)(c): amended, on 10 November 2011, by [regulation 16(1)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM4078180) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 - Regulation 59(2)(c)(ii): substituted, on 10 November 2011, by [regulation 16(2)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM4078180) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 - Regulation 59(2)(d): revoked, on 10 November 2011, by [regulation 16(3)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM4078180) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+- Regulation 59(5): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
 
@@ -1234,12 +1811,18 @@ A body specified in [clause 1](#DLM4169214) of Schedule 2A commits a grade A off
 - (a) it is approved for sale by the Secretary under [regulation 61](#DLM2695404) and all conditions of the approval are complied with; or
 - (b) it is deemed, under [regulation 62](#DLM2695405), to be approved by the Secretary, and all conditions of the approval are complied with.
 
-(3) A person who offers a declared article for sale in New Zealand commits a grade A offence if—
+(3) A person who offers a declared article for sale in New Zealand commits an offence and is liable on summary conviction to a level 2 penalty if—
 
 - (a) the article is not approved under [regulation 61](#DLM2695404) or deemed to be approved under [regulation 62](#DLM2695405); or
 - (b) the article is approved under [regulation 61](#DLM2695404), or deemed to be approved under [regulation 62](#DLM2695405), but all conditions of the approval or deemed approval are not complied with.
 
 SR 1993/76 [r 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 60(3): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
 
 <a id="DLM2695404"></a>
 
@@ -1304,9 +1887,15 @@ SR 1993/76 [r 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (5) A notice under this regulation may be varied or revoked in the same manner as it was made.
 
-(6) A person commits a grade A offence if the person manufactures, imports, sells, installs, or uses any gas appliance or fittings contrary to a prohibition or control under this regulation.
+(6) A person commits an offence and is liable on summary conviction to a level 2 penalty if the person manufactures, imports, sells, installs, or uses any gas appliance or fittings contrary to a prohibition or control under this regulation.
 
 SR 1993/76 [r 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 63(6): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
 
 ### Specified fittings
 
@@ -1369,9 +1958,15 @@ SR 1993/76 [r 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (a) make a supplier declaration that relates to the appliance or fittings; and
 - (b) publish the declaration on the Internet site.
 
-(3) Every person commits a grade A offence who, being a manufacturer or importer, supplies a gas appliance or fittings referred to in [regulation 65](#DLM2359600) without complying with this regulation.
+(3) Every person commits an offence and is liable on summary conviction to a level 2 penalty who, being a manufacturer or importer, supplies a gas appliance or fittings referred to in [regulation 65](#DLM2359600) without complying with this regulation.
 
 SR 1993/76 [r 15A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 66(3): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
 
 <a id="DLM2359603"></a>
 
@@ -1402,7 +1997,13 @@ SR 1993/76 [r 15B](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 68 Offence committed by manufacturers and importers relating to supplier declarations
 
-Every person commits a grade B offence who, being a manufacturer or importer, publishes on the Internet site, or gives to the person to whom a gas appliance or fittings are supplied, a supplier declaration that is false or misleading in a material respect.
+Every person commits an offence and is liable on summary conviction to a level 1 penalty who, being a manufacturer or importer, publishes on the Internet site, or gives to the person to whom a gas appliance or fittings are supplied, a supplier declaration that is false or misleading in a material respect.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 68: amended, on 1 July 2013, by [regulation 8(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
 
 <a id="DLM2359605"></a>
 
@@ -1435,7 +2036,7 @@ SR 1993/76 [r 15C](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (4) Every person who installs a declared article in relation to which a supplier declaration is required to be published on the Internet site must, before installing the declared article, ensure that a supplier declaration relating to the declared article is published.
 
-(5) Every person commits a grade B offence who, being a person to whom this regulation applies, fails to comply with this regulation.
+(5) Every person commits an offence and is liable on summary conviction to a level 1 penalty who, being a person to whom this regulation applies, fails to comply with this regulation.
 
 SR 1993/76 [r 15F](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
 
@@ -1444,6 +2045,7 @@ SR 1993/76 [r 15F](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - Regulation 70 heading: amended, on 10 November 2011, by [regulation 20(1)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981438) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 - Regulation 70(1): revoked, on 10 November 2011, by [regulation 20(2)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981438) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 - Regulation 70(3): revoked, on 10 November 2011, by [regulation 20(2)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981438) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+- Regulation 70(5): amended, on 1 July 2013, by [regulation 8(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
 
@@ -1464,7 +2066,7 @@ SR 1993/76 [r 15F](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (2) However, liquified petroleum gas appliances connected to disposable canisters and simple burners of less than 1 kilowatt rating (for example, Bunsen burners and ring burners) do not have to be marked with the information specified in subclause (1)(c) and (d).
 
-(3) Every person commits a grade A offence who sells or offers for sale a gas appliance that is not marked in accordance with this regulation.
+(3) Every person commits an offence and is liable on summary conviction to a level 2 penalty who sells or offers for sale a gas appliance that is not marked in accordance with this regulation.
 
 (4) This regulation does not apply to a gas appliance that has the design capacity to consume 60 000 megajoules or more of gas energy per hour.
 
@@ -1478,6 +2080,7 @@ SR 1993/76 [r 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - Regulation 71(1)(b): amended, on 10 November 2011, by [regulation 21(3)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981439) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 - Regulation 71(1)(e): substituted, on 10 November 2011, by [regulation 21(4)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981439) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 - Regulation 71(1)(f): substituted, on 10 November 2011, by [regulation 21(4)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981439) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+- Regulation 71(3): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
 
@@ -1496,12 +2099,12 @@ SR 1993/76 [r 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (e) must be reproduced in either red and black, or grey and black, as shown in [Schedule 6](#DLM4169231) (except that variations that replace the grey tone with white outlined with black are acceptable where grey is not practicable); and
 - (f) may also be placed on promotional material associated with the product.
 
-(3) Every person commits a grade B offence who—
+(3) Every person commits an offence and is liable on summary conviction to a level 1 penalty who—
 
 - (a) affixes a label to a gas appliance or fittings that do not meet the requirements of [regulations 53 to 70](#DLM2359598); or
 - (b) installs or supplies a gas appliance or fittings that do not, if required by this regulation to have a label, have a label that complies with this regulation.
 
-(4) Every person commits a grade A offence who—
+(4) Every person commits an offence and is liable on summary conviction to a level 2 penalty who—
 
 - (a) marks or labels a gas appliance or fitting with a false or incorrect marking or label relating to the safety of the appliance or fitting; or
 - (b) sells or offers to sell a fitting or appliance with a false or incorrect marking or label relating to the safety of that appliance or fitting, knowing, or being reckless as to whether, the marking or label is false or incorrect.
@@ -1513,7 +2116,9 @@ SR 1993/76 [r 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - Regulation 72(1): amended, on 10 November 2011, by [regulation 22(1)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981440) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 - Regulation 72(2)(a): substituted, on 10 November 2011, by [regulation 22(2)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981440) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 - Regulation 72(2)(b): revoked, on 10 November 2011, by [regulation 22(2)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981440) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+- Regulation 72(3): amended, on 1 July 2013, by [regulation 8(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 - Regulation 72(3)(b): amended, on 10 November 2011, by [regulation 22(3)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981440) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+- Regulation 72(4): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 - Regulation 72(4)(b): amended, on 10 November 2011, by [regulation 22(4)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981440) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 
 </details>
@@ -1531,9 +2136,15 @@ SR 1993/76 [r 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (2) The manufacturer or importer must supply, with any document that is supplied, an accurate English translation of the whole or any part of that document if the document or that part is in a language other than English.
 
-(3) Every person commits a grade A offence who, being a manufacturer or importer, fails to supply a document or documents to the Secretary in accordance with this regulation.
+(3) Every person commits an offence and is liable on summary conviction to a level 2 penalty who, being a manufacturer or importer, fails to supply a document or documents to the Secretary in accordance with this regulation.
 
 SR 1993/76 [r 15D](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 73(3): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
 
 <a id="DLM2359613"></a>
 
@@ -1551,13 +2162,14 @@ SR 1993/76 [r 15D](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (3) Despite subclause (2)(a), minute leakages from some fittings are permissible under relevant testing procedures.
 
-(4) Every person commits a grade B offence who, having repaired, modified, or made adjustments to a gas appliance or fittings, returns that gas appliance or fittings to service before taking all practicable steps to ensure that the gas appliance or fittings are safe (including complying with subclause (1)(b)) in all reasonably foreseeable circumstances in accordance with this regulation.
+(4) Every person commits an offence and is liable on summary conviction to a level 1 penalty who, having repaired, modified, or made adjustments to a gas appliance or fittings, returns that gas appliance or fittings to service before taking all practicable steps to ensure that the gas appliance or fittings are safe (including complying with subclause (1)(b)) in all reasonably foreseeable circumstances in accordance with this regulation.
 
 SR 1993/76 [r 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
 
 <details><summary>Amendment history</summary>
 
 - Regulation 74(1)(b): amended, on 10 November 2011, by [regulation 23(1)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981441) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+- Regulation 74(4): amended, on 1 July 2013, by [regulation 8(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 - Regulation 74(4): amended, on 10 November 2011, by [regulation 23(2)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981441) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 
 </details>
@@ -1571,13 +2183,14 @@ SR 1993/76 [r 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (a) the appliance, fittings, or installation are in a safe condition and are complete with any safety accessory (for example, a fireguard); and
 - (b) any instructions to ensure the safe use of the appliance, fittings, or installation are provided and are practical and suitable for the safe use of the appliance, fittings, or installation.
 
-(2) Every person commits a grade A offence who hires or leases out, or offers to hire or lease out, any gas appliance, fittings, or gas installation knowing that this regulation has not been complied with, or being reckless as to that matter.
+(2) Every person commits an offence and is liable on summary conviction to a level 2 penalty who hires or leases out, or offers to hire or lease out, any gas appliance, fittings, or gas installation knowing that this regulation has not been complied with, or being reckless as to that matter.
 
 SR 1993/76 [r 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
 
 <details><summary>Amendment history</summary>
 
 - Regulation 75(1): amended, on 10 November 2011, by [regulation 24(1)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981442) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+- Regulation 75(2): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 - Regulation 75(2): amended, on 10 November 2011, by [regulation 24(2)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981442) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 
 </details>
@@ -1610,9 +2223,15 @@ SR 1993/76 [r 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (5) Compliance with NZS 5259 is deemed to be compliance with subclause (4).
 
-(6) Every person commits a grade A offence who sells gas otherwise than in accordance with this regulation.
+(6) Every person commits an offence and is liable on summary conviction to a level 2 penalty who sells gas otherwise than in accordance with this regulation.
 
 SR 1993/76 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 76(6): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
 
 <a id="DLM2368302"></a>
 
@@ -1633,9 +2252,15 @@ SR 1993/76 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 (6) The records kept by the operator of a gas measurement system under subclause (5)(b) must be retained by that operator for the period of that operator's right to operate that gas measurement system, and must be kept at the site where the system is located.
 
-(7) Every person commits a grade A offence who fails to comply with this regulation.
+(7) Every person commits an offence and is liable on summary conviction to a level 2 penalty who fails to comply with this regulation.
 
 SR 1993/76 [r 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 77(7): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
 
 ### Requirements for CNG station safety
 
@@ -1661,9 +2286,15 @@ SR 1993/76 [r 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (7) Subclauses (5) and (6) are subject to subclause (4).
 
-(8) Every person commits a grade B offence who owns or installs a CNG station without complying with this regulation.
+(8) Every person commits an offence and is liable on summary conviction to a level 1 penalty who owns or installs a CNG station without complying with this regulation.
 
 SR 1993/76 [r 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 78(8): amended, on 1 July 2013, by [regulation 8(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
 
 <a id="DLM2359617"></a>
 
@@ -1673,11 +2304,18 @@ SR 1993/76 [r 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (2) Only competent organisations or the Secretary may make or break the seal or adjust those fittings.
 
-(3) Every person commits a grade A offence who owns or installs a CNG station without complying with subclause (1).
+(3) Every person commits an offence and is liable on summary conviction to a level 2 penalty who owns or installs a CNG station without complying with subclause (1).
 
-(4) Every person, being a person other than the Secretary or a competent organisation, commits a grade B offence who fails to comply with subclause (2).
+(4) Every person, being a person other than the Secretary or a competent organisation, commits an offence and is liable on summary conviction to a level 1 penalty who fails to comply with subclause (2).
 
 SR 1993/76 [r 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 79(3): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 79(4): amended, on 1 July 2013, by [regulation 8(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
 
 <a id="DLM2359618"></a>
 
@@ -1690,9 +2328,15 @@ SR 1993/76 [r 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (2) Compliance with GCP 2 is deemed to be compliance with this regulation.
 
-(3) Every person commits a grade A offence who owns or operates a CNG station without complying with this regulation.
+(3) Every person commits an offence and is liable on summary conviction to a level 2 penalty who owns or operates a CNG station without complying with this regulation.
 
 SR 1993/76 [r 19A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 80(3): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
 
 <a id="DLM2359619"></a>
 
@@ -1702,9 +2346,15 @@ SR 1993/76 [r 19A](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (2) However, for trickle-fill CNG gas installations the maximum fill pressure is 16.5 megapascals (gauge).
 
-(3) Every person commits a grade A offence who owns or operates a CNG dispenser that operates at above a maximum fill pressure specified in this regulation.
+(3) Every person commits an offence and is liable on summary conviction to a level 2 penalty who owns or operates a CNG dispenser that operates at above a maximum fill pressure specified in this regulation.
 
 SR 1993/76 [r 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 81(3): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
 
 <a id="DLM2359620"></a>
 
@@ -1714,9 +2364,15 @@ SR 1993/76 [r 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (2) The Secretary may exempt a particular CNG station from the requirements of this regulation if the Secretary is satisfied that alternative safety procedures or fittings are in place in the CNG station so as to render compliance with those requirements unnecessary in the particular case.
 
-(3) Every person commits a grade B offence who, being an owner or operator of a CNG station, fails to ensure that personnel filling or being present for the filling of vehicles with CNG have received the training required by this regulation.
+(3) Every person commits an offence and is liable on summary conviction to a level 1 penalty who, being an owner or operator of a CNG station, fails to ensure that personnel filling or being present for the filling of vehicles with CNG have received the training required by this regulation.
 
 SR 1993/76 [r 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 82(3): amended, on 1 July 2013, by [regulation 8(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
 
 <a id="DLM2359621"></a>
 
@@ -1728,11 +2384,18 @@ SR 1993/76 [r 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (3) Compliance with GCP 2 is deemed to be compliance with subclause (1).
 
-(4) Every person commits a grade B offence who, being an owner or operator of a CNG station, fails to have the installation certified in accordance with this regulation.
+(4) Every person commits an offence and is liable on summary conviction to a level 1 penalty who, being an owner or operator of a CNG station, fails to have the installation certified in accordance with this regulation.
 
-(5) Every competent organisation commits a grade A offence that provides a certificate under this regulation if any fittings of the CNG station are not safe.
+(5) Every competent organisation commits an offence and is liable on summary conviction to a level 2 penalty that provides a certificate under this regulation if any fittings of the CNG station are not safe.
 
 SR 1993/76 [r 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 83(4): amended, on 1 July 2013, by [regulation 8(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 83(5): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
 
 <a id="DLM2359622"></a>
 
@@ -1756,9 +2419,15 @@ SR 1993/76 [r 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (a) in the case of operators of CNG stations, be retained for the operational life of the installation:
 - (b) in the case of a competent organisation, be retained for 7 years from the date of the last entry in the particular record, or until the organisation ceases business, whichever occurs first.
 
-(5) Every person commits a grade B offence who, being an operator of a CNG station, fails to maintain the records required by this regulation.
+(5) Every person commits an offence and is liable on summary conviction to a level 1 penalty who, being an operator of a CNG station, fails to maintain the records required by this regulation.
 
 SR 1993/76 [r 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 84(5): amended, on 1 July 2013, by [regulation 8(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
 
 <a id="DLM2359675"></a>
 
@@ -1810,6 +2479,111 @@ SR 1993/76 [r 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 </details>
 
+### Consolidation of certificates
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2013, by [regulation 14](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751528) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
+
+<a id="DLM5389986"></a>
+
+#### 85A Consolidation of certificates
+
+(1) The following certificates relating to a gas installation may be consolidated in a single document:
+
+- (a) any certificates of compliance for gasfitting work done on all or any part of the gas installation:
+- (b) any gas safety certificates for the whole or any part of the gas installation.
+
+(2) Where certificates are consolidated,—
+
+- (a) if any of the information required by these regulations for each certificate is the same, that information need not be repeated in the consolidated document; and
+- (b) the authentication mark need be included in or on the document only once.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 85A: inserted, on 1 July 2013, by [regulation 14](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751528) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
+
+### Authentication mark
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2013, by [regulation 14](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751528) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
+
+<a id="DLM5389988"></a>
+
+#### 85B Authentication mark
+
+The authentication mark required by [regulations 47](#DLM2659015) and [52B](#DLM5389971) to be included in or on a certificate of compliance and a gas safety certificate must—
+
+- (a) be in the form illustrated in [Schedule 6](#DLM4169231); and
+- (b) be of a size, and be placed, so that it is easily visible on the front, or near the top, of the certificate.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 85B: inserted, on 1 July 2013, by [regulation 14](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751528) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
+
+<a id="DLM5389989"></a>
+
+#### 85C Offences relating to application of authentication mark
+
+A person commits an offence and is liable on summary conviction to a level 2 penalty if he or she includes in or on a document a mark in the form illustrated in [Schedule 6](#DLM4169231) and the document—
+
+- (a) is not, but could reasonably be mistaken for being, a certificate of compliance or a gas safety certificate; or
+- (b) is, or could reasonably be mistaken for being, advertising material.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 85C: inserted, on 1 July 2013, by [regulation 14](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751528) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
+
+### Recording certificate details
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2013, by [regulation 14](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751528) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
+
+<a id="DLM5389991"></a>
+
+#### 85D Database for recording certificate details on Internet site
+
+The Secretary must ensure that there is included on an Internet site, maintained by or on behalf of the Secretary, a database that records details of the following, in a manner that enables the information to be accessible in accordance with [regulation 85E](#DLM5389992):
+
+- (a) all certificates of compliance given for high-risk gasfitting work:
+- (b) any other certificates as determined by the Secretary.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 85D: inserted, on 1 July 2013, by [regulation 14](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751528) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
+
+<a id="DLM5389992"></a>
+
+#### 85E Access to database
+
+(1) The Secretary must ensure that the database referred to in [regulation 85D](#DLM5389991) is accessible to members of the public at all reasonable times.
+
+(2) The database must be able to be searched by members of the public only by reference to the location (as defined in [regulation 52K](#DLM5389983)) of the relevant gas installation.
+
+(3) However, the Secretary must ensure that the Secretary and the Board are able to search the database by reference to whatever search criteria the Secretary determines will best enable the Secretary and the Board to fulfil their functions under the Act and these regulations.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 85E: inserted, on 1 July 2013, by [regulation 14](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751528) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
+
 ### General provisions
 
 <a id="DLM2359638"></a>
@@ -1827,9 +2601,15 @@ SR 1993/76 [r 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (4) The Secretary may amend or revoke an instruction, order, or requirement in the same manner as it was made.
 
-(5) Every person commits a grade A offence who fails to comply with any instruction, order, or requirement issued under this regulation.
+(5) Every person commits an offence and is liable on summary conviction to a level 2 penalty who fails to comply with any instruction, order, or requirement issued under this regulation.
 
 SR 1993/76 [r 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 86(5): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
 
 <a id="DLM2359639"></a>
 
@@ -1857,17 +2637,29 @@ SR 1993/76 [r 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (1) A competent organisation intending to carry out work under [regulation 22](#DLM2359593) or [79](#DLM2359617) must, before carrying out the work, supply to the Secretary a copy of the seal that the competent organisation will use in respect of that work.
 
-(2) Every competent organisation commits a grade B offence that fails to provide a copy of a seal in accordance with this regulation.
+(2) Every competent organisation commits an offence and is liable on summary conviction to a level 1 penalty that fails to provide a copy of a seal in accordance with this regulation.
 
 SR 1993/76 [r 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 88(2): amended, on 1 July 2013, by [regulation 8(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
 
 <a id="DLM2359676"></a>
 
 #### 89 Offence for competent organisations to fail to keep records
 
-Every competent organisation commits a grade B offence that fails to keep any of the records required by these regulations to be kept by competent organisations.
+Every competent organisation commits an offence and is liable on summary conviction to a level 1 penalty that fails to keep any of the records required by these regulations to be kept by competent organisations.
 
 SR 1993/76 [r 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 89: amended, on 1 July 2013, by [regulation 8(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
 
 <a id="DLM2359677"></a>
 
@@ -1971,11 +2763,12 @@ Gas Regulations 1993
 - (a) [regulation 54](#DLM2816539); or
 - (b) NZS 5262 and [regulations 13 to 15F](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md) of the Gas Regulations 1993 as in force immediately before their revocation by these regulations.
 
-(3) Every person commits a grade A offence who fails to comply with subclause (2).
+(3) Every person commits an offence and is liable on summary conviction to a level 2 penalty who fails to comply with subclause (2).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 96: substituted, on 10 November 2011, by [regulation 29](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981447) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+- Regulation 96(3): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
 
@@ -2096,6 +2889,9 @@ The revocation of the Gas Regulations 1993 does not affect the validity of any c
 | **Abbreviations used in regulations** | **Full title** |
 | --- | --- |
 | AS/NZS 4645 | New Zealand Standard known as AS/NZS 4645:2008 (Gas distribution networks Parts 1, 2, and 3) including Amendments 1, 2, and A |
+| AS/NZS 5601.2010 | New Zealand Standard known as AS/NZS 5601:2010 (Gas installations Parts 1 and 2) |
+| AS/NZS 60079.10.1:2009 | New Zealand Standard known as AS/NZS 60079.10.1:2009 (Explosive atmospheres—Classification of areas—Explosive gas atmospheres) |
+| AS/NZS 60079.10.2:2011 | New Zealand Standard known as AS/NZS 60079.10.2:2011 (Explosive atmospheres—Classification of areas—Combustible dust atmospheres) |
 | ISO/IEC Guide 67:2004 | International Organization for Standardization Standard known as ISO/IEC Guide 67:2004 (Conformity assessment—Fundamentals of product certification) |
 | ISO 17020 | International Organization for Standardization Standard known as ISO/IEC 17020:1998 (General criteria for the operation of various types of bodies performing inspection) |
 | ISO 17025 | International Organization for Standardization Standard known as ISO/IEC 17025:2005 (General requirements for the competence of testing and calibration laboratories) |
@@ -2118,6 +2914,7 @@ The revocation of the Gas Regulations 1993 does not affect the validity of any c
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 1 July 2013, by [regulation 16](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751544) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 - Schedule 1: amended, on 10 November 2011, by [regulation 32](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981450) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 
 </details>
@@ -2136,7 +2933,7 @@ The revocation of the Gas Regulations 1993 does not affect the validity of any c
 
 Infringement notice number:
 
-This infringement notice is sent under section 57C of the Gas Act 1992—
+This infringement notice is sent under [section 57C](../../../act/public/1992/124-gas-act-1992.md#DLM2942857) of the Gas Act 1992—
 
 - to you (*see* your details below):
 - in respect of an alleged infringement offence (the **offence**) (*see* details of offence below):
@@ -2228,7 +3025,13 @@ If you do not pay the infringement fee on or before that final due date and do n
 
 ###### Further information
 
-Further information about infringement offences and fees is contained in [sections 21](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) and [78A](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311856) of the Summary Proceedings Act 1957. If there is anything in this notice that you do not understand, contact a lawyer.
+Further information about infringement offences and fees is contained in [section 21](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957 and [section 375](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360592) of the Criminal Procedure Act 2011. If there is anything in this notice that you do not understand, contact a lawyer.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 1: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2359689"></a>
 
@@ -2336,7 +3139,13 @@ If you do not pay the infringement fee on or before the final due date and do no
 
 ###### Further information
 
-Further information about infringement offences and fees is contained in [sections 21](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) and [78A](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311856) of the Summary Proceedings Act 1957. If there is anything in this notice that you do not understand, contact a lawyer.
+Further information about infringement offences and fees is contained in [section 21](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957 and [section 375](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360592) of the Criminal Procedure Act 2011. If there is anything in this notice that you do not understand, contact a lawyer.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 2: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM4169213"></a>
 
@@ -2392,6 +3201,7 @@ The following bodies may certify gas appliances and specified fittings for the p
 
 | **Appliance and/or fittings type** | **Applicable standard** |
 | --- | --- |
+| Absorption refrigerators | EN 732:1998 Specifications for dedicated liquefied petroleum gas appliances—Absorption refrigerators |
 | Appliances having a glass ceramic hotplate | Standard A in conjunction with BS EN 30-1-3:2003 Domestic cooking appliances burning gas. Safety. Appliances having a glass ceramic hotplate |
 | Appliances having forced-convection ovens and/or grills | Standard A in conjunction with BS EN 30-1-2:1999 Domestic cooking appliances burning gas. Safety. Appliances having forced-convection ovens and/or grills |
 | Appliances having 1 or more burners with an automatic burner control system | Standard A in conjunction with BS EN 30-1-4:2002 Domestic cooking appliances burning gas. Safety. Appliances having one or more burners with an automatic burner control system |
@@ -2423,6 +3233,8 @@ The following bodies may certify gas appliances and specified fittings for the p
 | Parasol patio heaters. Flueless radiant heaters for outdoor or amply ventilated area use | BS EN 14543:2005 + A1:2007 Specification for dedicated liquefied petroleum gas appliances. Parasol patio heaters. Flueless radiant heaters for outdoor or amply ventilated area use |
 | Pasta cookers | Standard B in conjunction with BS EN 203-2-11:2006 Gas heated catering equipment. Specific requirements. Pasta cookers |
 | Portable vapour pressure liquefied petroleum gas appliances | BS EN 521:2006 Specifications for dedicated liquefied petroleum gas appliances. Portable vapour pressure liquefied petroleum gas appliances |
+| Room sealed LPG space heating equipment for installation in vehicles and boats | EN 624:2000 Specification for dedicated LPG appliances—Room sealed LPG space heating equipment for installation in vehicles and boats, including EN 624:2000/A2:2007 |
+| Room sealed storage water heaters for the production of sanitary hot water using LPG for vehicles and boats | EN 15033:2006 Room sealed storage water heaters for the production of sanitary hot water using LPG for vehicles and boat, including EN 15033:2006/AC:2008 |
 | Salamanders and rotisseries | Standard B in conjunction with BS EN 203-2-7:2007 Gas heated catering equipment. Specific requirements. Salamanders and rotisseries |
 | Single burner gas-fired overhead radiant tube heaters | BS EN 416-1:2009 Single burner gas-fired overhead radiant tube heaters for non-domestic use. Safety |
 | Solid tops, warming plates, and griddles | Standard B in conjunction with BS EN 203-2-9:2005 Gas heated catering equipment. Specific requirements. Solid tops, warming plates and griddles |
@@ -2455,12 +3267,14 @@ The following bodies may certify gas appliances and specified fittings for the p
 | Gas-fired outdoor infrared patio heaters | ANSI Z83.26-2007/CSA 2.37-2007 American National Standard/CSA Standard For Gas-Fired Outdoor Infrared Patio Heaters, including ANSI Z83.26a-2008/CSA 2.37a-2008 |
 | Gas storage water heaters with input ratings of 75,000 BTU per hour or less | ANSI Z21.10.1-2009/CSA 4.1-2009 American National Standard/CSA Standard for Gas Water Heaters, Volume I, Storage Water Heaters With Input Ratings Of 75,000 BTU Per Hour Or Less, including ANSI Z21.10.1a-2009/CSA 4.1a-2009 |
 | Gas-fired unvented room heaters | ANSI Z21.11.2-2007 American National Standard For Gas-Fired Room Heaters, Volume II, Unvented Room Heaters, including ANSI Z21.11.2a-2008 and ANSI Z21.11.2b-2010 |
+| Gas-fired waterless toilets | CGA 5.2–1971 Gas-Fired Waterless Toilets |
 | Gas food service equipment | ANSI Z83.11-2006/CSA 1.8-2006 American National Standard/CSA Standard For Gas Food Service Equipment, including ANSI Z83.11a-2007/CSA 1.8a-2007 and ANSI Z83.11b-2009/CSA 1.8b-2009 |
 | Household cooking gas appliances | ANSI Z21.1-2010 American National Standard For Household Cooking Gas Appliances, including ANSI Z21.1a-2011 |
 | Outdoor cooking gas appliances | ANSI Z21.58-2007/CSA 1.6-2007 American National Standard/CSA Standard For Outdoor Cooking Gas Appliances, including ANSI Z21.58a-2008/CSA 1.6a-2008 |
 | Outdoor cooking specialty gas appliances | ANSI Z21.89-2007/CSA 1.18-2007 American National Standard/CSA Standard For Outdoor Cooking Specialty Gas Appliances, including ANSI Z21.89a-2008/CSA 1.18a-2008 |
 | Portable type gas camp stoves | ANSI Z21.72-2000/CSA 11.2-2000 American National Standard/CSA Standard For Portable Type Gas Camp Stoves, including ANSI Z21.72a-2001/CSA 11.2a-2001 and ANSI Z21.72b-2002/CSA 11.2b-2002 |
 | Portable type gas camp lights | ANSI Z21.73-2000/CSA 11.1-2000 American National Standard/CSA Standard For Portable Type Gas Camp Lights, including ANSI Z21.73a-2001/CSA 11.1a-2001 and ANSI Z21.73b-2002/CSA 11.1b-2002 |
+| Storage water heaters with input ratings above 75,000 BTU per hour, circulating and instantaneous | ANSI Z21.10.3–2011/CSA 4.3–2011 Gas Water Heaters—Volume III, Storage Water Heaters With Input Ratings Above 75,000 BTU Per Hour, Circulating and Instantaneous |
 | Vented gas fireplaces | ANSI Z21.50-2007/CSA 2.22-2007 American National Standard/CSA Standard For Vented Gas Fireplaces, including ANSI Z21.50a-2008/CSA 2.22a-2008 and ANSI Z21.50b-2009/CSA 2.22b-2009 |
 | Vented gas-fired space heating appliances | ANSI Z21.86-2008/CSA 2.32-2008 American National Standard/CSA Standard For Vented Gas-Fired Space Heating Appliances |
 
@@ -2537,6 +3351,13 @@ The following bodies may certify gas appliances and specified fittings for the p
 
 (2) The appliance or fittings must be certified to the standards specified in NZS/AS 3645:2010 Part 2.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2A clause 2(4): amended, on 1 July 2013, by [regulation 17(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751545) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Schedule 2A clause 3(3): amended, on 1 July 2013, by [regulation 17(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751545) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
+
 <a id="DLM2359690"></a>
 
 ## Schedule 3 Requirements for CNG safety training
@@ -2583,7 +3404,7 @@ Name of certifier (being a competent organisation):
 
 Name of employee of certifier so certifying:
 
-###### Signature of employee:
+Signature of employee:
 
 Date:
 
@@ -2595,11 +3416,16 @@ Date:
 
 |  |  |
 | --- | --- |
-| For gasfitting certificates of compliance provided by the Board pursuant to regulation 49, for each certificate: | $25 |
 | For an application for an exemption: | $400 |
 | For declared article approvals— |  |
 | - (a) initial application: | $640 |
 | - (b) application for modification to approval: | $400 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5: amended, on 1 July 2013, by [regulation 18](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751546) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+
+</details>
 
 <a id="DLM4169231"></a>
 
@@ -2623,11 +3449,61 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in *Gazette*: 1 April 2010.
 
+**Gas (Safety and Measurement) Amendment Regulations 2012**
+
+Jerry Mateparae, Governor-General
+
+**Order in Council**
+
+At Wellington this 24th day of September 2012
+
+Present:<br>The Right Hon John Key presiding in Council
+
+Pursuant to section 54 of the Gas Act 1992, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Energy and Resources after consultation with the Environmental Protection Authority in accordance with section 54(6) of the Gas Act 1992, makes the following regulations.
+
+**Regulations**
+
+#### 1 Title
+
+These regulations are the [Gas (Safety and Measurement) Amendment Regulations 2012](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751329).
+
+#### 2 Commencement
+
+These regulations come into force on 1 July 2013.
+
+#### 3 Principal regulations
+
+These regulations amend the Gas (Safety and Measurement) Regulations 2010 (the **principal regulations**).
+
+### Transitional provisions
+
+#### 15 Application of amendments made by these regulations
+
+(1) In this regulation,—
+
+**new regulations** means the principal regulations as amended by these regulations
+
+**old regulations** means the principal regulations as they were immediately before these regulations came into force.
+
+(2) The new regulations apply to all gasfitting work that is started on or after these regulations come into force.
+
+(3) Gasfitting work on a gas installation or part installation that is in progress when these regulations come into force may, after these regulations come into force, be continued and completed under either the old regulations or the new regulations, but—
+
+- (a) if the new regulations are applied, they must continue to be applied to all stages of the work (such as testing, connection, and certification) until the work is finished, and a gas safety certificate must be issued for the gas installation or part installation after it is connected to a gas supply; and
+- (b) if the old regulations continue to be applied,—
+  - (i) a certificate of compliance of the sort provided for in the old regulations may be issued, but only until 30 September 2013, in which case any fee associated with that certificate of compliance continues to be payable by the person issuing it; after that date, every certificate of compliance must be in the form provided for in the new regulations; and
+  - (ii) a gas safety certificate may, but need not be, issued; and
+  - (iii) if the work is high-risk gasfitting work, details of the work may, but need not, be recorded in the certification database.
+
+Rebecca Kitteridge,<br>Clerk of the Executive Council.
+
+Date of notification in *Gazette*: 27 September 2012.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Gas (Safety and Measurement) Regulations 2010. The reprint incorporates all the amendments to the regulations as at 10 November 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Gas (Safety and Measurement) Regulations 2010. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2639,7 +3515,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -2667,5 +3543,9 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Gas (Safety and Measurement) Amendment Regulations 2012](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751329) (SR 2012/280)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Gas (Safety and Measurement) Amendment Regulations 2011](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981400) (SR 2011/371)
