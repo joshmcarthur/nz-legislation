@@ -9,9 +9,9 @@ assent: "2000-12-12"
 
 # Tauranga District Council (Route K Toll) Empowering Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2000/1-tauranga-district-council-route-k-toll-empowering-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2000/1-tauranga-district-council-route-k-toll-empowering-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2000/1-tauranga-district-council-route-k-toll-empowering-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/local/2000/1/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2000/1-tauranga-district-council-route-k-toll-empowering-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2000/1-tauranga-district-council-route-k-toll-empowering-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2000/1-tauranga-district-council-route-k-toll-empowering-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/local/2000/1/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2011
+**Version as at:** 1 July 2013
 
 **Assent:** 12 December 2000
 
@@ -288,11 +288,17 @@ The Council may enter into a contract with the person registered under [Part 17]
 
 #### 19 Offences
 
-A person commits an offence and is liable on summary conviction to a fine not exceeding $500 who—
+A person commits an offence and is liable on conviction to a fine not exceeding $500 who—
 
 - (a) evades the payment of any toll payable by that person; or
 - (b) resists or obstructs any authorised officer in the execution of his or her duty; or
 - (c) falsely claims exemption from any toll.
+
+<details><summary>Amendment history</summary>
+
+- Section 19: amended, on 1 July 2013, by [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM85353"></a>
 
@@ -333,7 +339,7 @@ All those pieces of land situated in the City of Tauranga and being—
 
 ### 1 General
 
-This is a reprint of the Tauranga District Council (Route K Toll) Empowering Act 2000. The reprint incorporates all the amendments to the Act as at 1 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Tauranga District Council (Route K Toll) Empowering Act 2000. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -373,6 +379,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Land Transport Amendment Act 2009 (2009 No 17): [section 35(4)](../../public/2009/17-land-transport-amendment-act-2009.md#DLM2015063)
 
