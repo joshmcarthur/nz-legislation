@@ -9,9 +9,9 @@ assent: "1981-10-15"
 
 # Flags, Emblems, and Names Protection Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/47/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/47/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2010
+**Version as at:** 1 July 2013
 
 **Assent:** 15 October 1981
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry for Culture and Heritage.
+This Act is administered by the Ministry for Culture and Heritage and Ministry of Justice.
 
 An Act to declare the New Zealand Ensign to be the New Zealand Flag and to make provision relating to its use and to the use of certain other flags, and to make better provision for the protection of certain names and emblems of Royal, national, international, commercial, or other significance
 
@@ -75,16 +75,16 @@ and also includes any other officer acting on behalf of any officer referred to 
 
 **Royal** means relating to Her Majesty or any other member of the Royal Family
 
-**the Royal New Zealand Air Force Ensign** means the flag described in the notice published in the *Gazette* on 14 September 1939 at page 2496 under the heading “Royal New Zealand Air Force Ensign”.
+**the Royal New Zealand Air Force Ensign** means the flag described in the notice published in the *Gazette* on 14 September 1939 at page 2496 under the heading Royal New Zealand Air Force Ensign.
 
 <details><summary>Amendment history</summary>
 
-- Section 2 **Minister**: substituted, on 22 October 2003, by [section 3(1)](../2003/73-flags-emblems-and-names-protection-amendment-act-2003.md#DLM217036) of the Flags, Emblems, and Names Protection Amendment Act 2003 (2003 No 73).
+- Section 2 **Minister**: replaced, on 22 October 2003, by [section 3(1)](../2003/73-flags-emblems-and-names-protection-amendment-act-2003.md#DLM217036) of the Flags, Emblems, and Names Protection Amendment Act 2003 (2003 No 73).
 - Section 2 **Ministry**: inserted, on 22 October 2003, by [section 3(2)](../2003/73-flags-emblems-and-names-protection-amendment-act-2003.md#DLM217036) of the Flags, Emblems, and Names Protection Amendment Act 2003 (2003 No 73).
-- Section 2 **registering authority** paragraph (d): substituted, on 22 October 2003, by [section 3(3)](../2003/73-flags-emblems-and-names-protection-amendment-act-2003.md#DLM217036) of the Flags, Emblems, and Names Protection Amendment Act 2003 (2003 No 73).
+- Section 2 **registering authority** paragraph (d): replaced, on 22 October 2003, by [section 3(3)](../2003/73-flags-emblems-and-names-protection-amendment-act-2003.md#DLM217036) of the Flags, Emblems, and Names Protection Amendment Act 2003 (2003 No 73).
 - Section 2 **registering authority** paragraph (g): amended, on 20 August 2003, by [section 201](../2002/49-trade-marks-act-2002.md#DLM165256) of the Trade Marks Act 2002 (2002 No 49).
-- Section 2 **registering authority** paragraph (h): substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Section 2 **registering authority** paragraph (k): substituted, on 22 October 2003, by [section 3(3)](../2003/73-flags-emblems-and-names-protection-amendment-act-2003.md#DLM217036) of the Flags, Emblems, and Names Protection Amendment Act 2003 (2003 No 73).
+- Section 2 **registering authority** paragraph (h): replaced, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 2 **registering authority** paragraph (k): replaced, on 22 October 2003, by [section 3(3)](../2003/73-flags-emblems-and-names-protection-amendment-act-2003.md#DLM217036) of the Flags, Emblems, and Names Protection Amendment Act 2003 (2003 No 73).
 
 </details>
 
@@ -146,7 +146,7 @@ Subject to [section 8](#DLM52206), nothing in this Part shall derogate from the 
 
 <details><summary>Amendment history</summary>
 
-- Section 6(b): substituted, on 29 October 1992, by [section 88(2)](../1992/89-ship-registration-act-1992.md#DLM276674) of the Ship Registration Act 1992 (1992 No 89).
+- Section 6(b): replaced, on 29 October 1992, by [section 88(2)](../1992/89-ship-registration-act-1992.md#DLM276674) of the Ship Registration Act 1992 (1992 No 89).
 
 </details>
 
@@ -188,7 +188,7 @@ Flags Act 1953 s 6 (Aust)
 
 <details><summary>Amendment history</summary>
 
-- Section 9(2): substituted, on 22 October 2003, by [section 5](../2003/73-flags-emblems-and-names-protection-amendment-act-2003.md#DLM217042) of the Flags, Emblems, and Names Protection Amendment Act 2003 (2003 No 73).
+- Section 9(2): replaced, on 22 October 2003, by [section 5](../2003/73-flags-emblems-and-names-protection-amendment-act-2003.md#DLM217042) of the Flags, Emblems, and Names Protection Amendment Act 2003 (2003 No 73).
 
 </details>
 
@@ -256,7 +256,7 @@ Flags Act 1953 s 7 (Aust)
 
 <details><summary>Amendment history</summary>
 
-- Section 12(4)(b): substituted, on 20 August 2003, by [section 201](../2002/49-trade-marks-act-2002.md#DLM165256) of the Trade Marks Act 2002 (2002 No 49).
+- Section 12(4)(b): replaced, on 20 August 2003, by [section 201](../2002/49-trade-marks-act-2002.md#DLM165256) of the Trade Marks Act 2002 (2002 No 49).
 
 </details>
 
@@ -292,8 +292,8 @@ Flags Act 1953 s 7 (Aust)
 
 (3) Subsection (1) applies to the following:
 
-- (a) the word “Royal”:
-- (b) the word “Government”:
+- (a) the word Royal:
+- (b) the word Government:
 - (c) any other word or statement that claims or implies the patronage of—
   - (i) Her Majesty or any other member of the Royal Family; or
   - (ii) the Governor-General; or
@@ -317,7 +317,7 @@ Flags Act 1953 s 7 (Aust)
 
 <details><summary>Amendment history</summary>
 
-- Section 14(4)(a)(v): substituted, on 22 October 2003, by [section 7](../2003/73-flags-emblems-and-names-protection-amendment-act-2003.md#DLM217044) of the Flags, Emblems, and Names Protection Amendment Act 2003 (2003 No 73).
+- Section 14(4)(a)(v): replaced, on 22 October 2003, by [section 7](../2003/73-flags-emblems-and-names-protection-amendment-act-2003.md#DLM217044) of the Flags, Emblems, and Names Protection Amendment Act 2003 (2003 No 73).
 
 </details>
 
@@ -361,22 +361,22 @@ Flags Act 1953 s 7 (Aust)
 
 <a id="DLM52224"></a>
 
-#### 17 Use of the word “Anzac”
+#### 17 Use of the word Anzac
 
-(1) The Governor-General may from time to time, by Order in Council, prohibit, regulate, or control the use in connection with any business, trade, or occupation of the word “Anzac” or of any other word that so closely resembles the word “Anzac” as to be likely to deceive or mislead any person.
+(1) The Governor-General may from time to time, by Order in Council, prohibit, regulate, or control the use in connection with any business, trade, or occupation of the word Anzac or of any other word that so closely resembles the word Anzac as to be likely to deceive or mislead any person.
 
-(2) Every person commits an offence against this Act who uses the word “Anzac” or any other word that so closely resembles the word “Anzac” as to be likely to deceive or mislead any person in contravention of any provision of an order made under subsection (1).
+(2) Every person commits an offence against this Act who uses the word Anzac or any other word that so closely resembles the word Anzac as to be likely to deceive or mislead any person in contravention of any provision of an order made under subsection (1).
 
 (3) The notices specified in [Part C](#DLM52262) of Schedule 2 shall be deemed for the purposes of this section to be orders made under subsection (1).
 
 <a id="DLM52225"></a>
 
-#### 18 Unauthorised use of name “Returned Services’ Association”
+#### 18 Unauthorised use of name Returned Services’ Association
 
 (1) Subject to subsection (3), every person commits an offence against this Act who causes any association (whether incorporated or unincorporated) to be formed—
 
-- (a) under the name, title, style, or designation of “Returned Services’ Association” or any other name, title, style, or designation that includes those words or the words “Returned Services”; or
-- (b) under any name, title, style, or designation that contains the initials “RSA” if the use of that name is likely to lead any person to believe that the association consists of returned servicemen.
+- (a) under the name, title, style, or designation of Returned Services’ Association or any other name, title, style, or designation that includes those words or the words Returned Services; or
+- (b) under any name, title, style, or designation that contains the initials RSA if the use of that name is likely to lead any person to believe that the association consists of returned servicemen.
 
 (2) Every association (whether incorporated or unincorporated) commits an offence against this Act which carries on its activities under any name, title, style, or designation referred to in paragraph (a) or paragraph (b) of subsection (1).
 
@@ -414,8 +414,8 @@ without the authority of the Girl Guides Association or (as the case may require
 
 (2) Subsection (1) applies to—
 
-- (a) the name “Girl Guides Association” and the names, designations, and badges specified in the Schedule of the first order referred to in [Part D](#DLM52264) of Schedule 2:
-- (b) the name “Toc H” and the button-badge described in paragraph (b) of the second order referred to in [Part D](#DLM52264) of that schedule.
+- (a) the name Girl Guides Association and the names, designations, and badges specified in the Schedule of the first order referred to in [Part D](#DLM52264) of Schedule 2:
+- (b) the name Toc H and the button-badge described in paragraph (b) of the second order referred to in [Part D](#DLM52264) of that schedule.
 
 (3) The orders referred to in [Part D](#DLM52264) of Schedule 2 shall be deemed to have been made under this Act and shall continue to have effect according to their tenor notwithstanding the repeal by [section 27](#DLM52254) of this Act of the Chartered Associations (Protection of Names and Uniforms) Act 1930.
 
@@ -441,25 +441,25 @@ without the authority of the Girl Guides Association or (as the case may require
 
 (3) Subsection (1) applies to the following:
 
-- (a) the word “DSIR”:
-- (b) the name “Department of Scientific and Industrial Research”:
-- (c) the word “Ruakura”:
-- (d) the name “Wheat Research Institute”:
-- (e) the name “New Zealand Soil Bureau”:
-- (f) the name “New Zealand Oceanographic Institute”:
-- (g) the name “Soil Conservation Centre”:
-- (h) the name “Physics and Engineering Laboratory”:
-- (i) the name “Institute of Nuclear Sciences”:
-- (j) the name “Dominion Physical Laboratory”:
-- (k) the word “NECAL”:
-- (l) the word “NZGS”:
-- (m) the name “Animal Research Laboratory”:
-- (n) the name “Agricultural Research Centre”:
-- (o) the name “Management Consultancy Services”:
-- (p) the word “MAF”:
-- (q) the name “New Zealand Communicable Disease Centre”:
-- (r) the name “New Zealand Food Safety Authority”:
-- (s) the word “NZFSA”.
+- (a) the word DSIR:
+- (b) the name Department of Scientific and Industrial Research:
+- (c) the word Ruakura:
+- (d) the name Wheat Research Institute:
+- (e) the name New Zealand Soil Bureau:
+- (f) the name New Zealand Oceanographic Institute:
+- (g) the name Soil Conservation Centre:
+- (h) the name Physics and Engineering Laboratory:
+- (i) the name Institute of Nuclear Sciences:
+- (j) the name Dominion Physical Laboratory:
+- (k) the word NECAL:
+- (l) the word NZGS:
+- (m) the name Animal Research Laboratory:
+- (n) the name Agricultural Research Centre:
+- (o) the name Management Consultancy Services:
+- (p) the word MAF:
+- (q) the name New Zealand Communicable Disease Centre:
+- (r) the name New Zealand Food Safety Authority:
+- (s) the word NZFSA.
 
 (4) Subsections (1) and (2) do not apply to the use of any word or name where that use is expressly authorised by or under any other Act or by the Governor-General by Order in Council.
 
@@ -474,7 +474,7 @@ and, in the context in which it is used or is intended to be used, is not likely
 
 <details><summary>Amendment history</summary>
 
-- Section 20: substituted, on 1 July 1992, by [section 46(1)](../1992/47-crown-research-institutes-act-1992.md#DLM265666) of the Crown Research Institutes Act 1992 (1992 No 47).
+- Section 20: replaced, on 1 July 1992, by [section 46(1)](../1992/47-crown-research-institutes-act-1992.md#DLM265666) of the Crown Research Institutes Act 1992 (1992 No 47).
 - Section 20(3)(r): added, on 7 July 2010, by [section 4](../2010/66-flags-emblems-and-names-protection-amendment-act-2010.md#DLM3042205) of the Flags, Emblems, and Names Protection Amendment Act 2010 (2010 No 66).
 - Section 20(3)(s): added, on 7 July 2010, by [section 4](../2010/66-flags-emblems-and-names-protection-amendment-act-2010.md#DLM3042205) of the Flags, Emblems, and Names Protection Amendment Act 2010 (2010 No 66).
 
@@ -544,14 +544,15 @@ Nothing in this Act shall limit or affect any of the enactments specified in [Sc
 
 #### 24 General penalty
 
-Every person who commits an offence against this Act is liable on summary conviction,—
+Every person who commits an offence against this Act is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000:
 - (b) in the case of a body corporate, to a fine not exceeding $50,000 and, where the offence is a continuing one, to a further fine not exceeding $5,000 for every day during which the offence has continued.
 
 <details><summary>Amendment history</summary>
 
-- Section 24: substituted, on 19 December 1998, by [section 3](../1998/121-flags-emblems-and-names-protection-amendment-act-1998.md#DLM19323) of the Flags, Emblems, and Names Protection Amendment Act 1998 (1998 No 121).
+- Section 24: replaced, on 19 December 1998, by [section 3](../1998/121-flags-emblems-and-names-protection-amendment-act-1998.md#DLM19323) of the Flags, Emblems, and Names Protection Amendment Act 1998 (1998 No 121).
+- Section 24: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -559,7 +560,13 @@ Every person who commits an offence against this Act is liable on summary convic
 
 #### 25 Consent of Attorney-General required to certain prosecutions
 
-No information for an offence against any of [sections 11 to 15](#DLM52211) shall be laid without the consent of the Attorney-General.
+No charging document for an offence against any of [sections 11 to 15](#DLM52211) may be filed without the consent of the Attorney-General.
+
+<details><summary>Amendment history</summary>
+
+- Section 25: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM52251"></a>
 
@@ -646,7 +653,7 @@ Prohibiting the Use of the Word “Anzac” (*Gazette* 1916, p 2893)
 
 [s 19(2), (3)](#DLM52232)
 
-Protection of Names, Badges, & c, of Girl Guides Association (*Gazette* 1931, p 1542)
+Protection of Names, Badges, etc, of Girl Guides Association (*Gazette* 1931, p 1542)
 
 Protection of Name and Badge of Toc H, Incorporated (*Gazette* 1939, p 2011)
 
@@ -671,27 +678,28 @@ Protection of Name and Badge of Toc H, Incorporated (*Gazette* 1939, p 2011)
 | **Enactment or order** | **Emblem, name, or words protected** |
 | --- | --- |
 | Broadcasting Act 1976: section 15 | Broadcasting Corporation of New Zealand |
-| Children’s Health Camps Board Dissolution Act 1999: [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/141-childrens-health-camps-board-dissolution-act-1999.md) | emblem of the King George the Fifth Memorial Children’s Health Camps Federation |
-| [Commonwealth Games Symbol Protection Act 1974](../1974/23-commonwealth-games-symbol-protection-act-1974.md#DLM412734) | the Xth British Commonwealth Games symbol |
+| Children’s Health Camps Board Dissolution Act 1999: [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/141-childrens-health-camps-board-dissolution-act-1999.md) | Emblem of the King George the Fifth Memorial Children’s Health Camps Federation |
+| [Commonwealth Games Symbol Protection Act 1974](../1974/23-commonwealth-games-symbol-protection-act-1974.md#DLM412734) | The Xth British Commonwealth Games symbol |
+| Cultural Property (Protection in Armed Conflict) Act 2012: [section 36](../2012/118-cultural-property-protection-in-armed-conflict-act-2012.md#DLM1559913) | Distinctive emblem of the Convention for the Protection of Cultural Property in the Event of Armed Conflict |
 | Gambling Act 2003: [section 267](../2003/51-gambling-act-2003.md#DLM209780) | New Zealand Lotteries Commission |
 | Gambling Act 2003: [section 268](../2003/51-gambling-act-2003.md#DLM209781) | Golden Kiwi |
 | Geneva Conventions Act 1958: [section 8](../1958/19-geneva-conventions-act-1958.md#DLM318062) | Red Cross or Geneva Cross<br>Red Crescent<br>Red Lion and Sun |
-| Housing Corporation Act 1974: [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) | “Housing New Zealand Corporation and Housing Corporation of New Zealand” |
-| Local Government Act 1974: [section 696](../1974/66-local-government-act-1974.md#DLM424264) | coats of arms of city, borough, county, district, town, regional, and united councils |
-| Museum of New Zealand Te Papa Tongarewa Act 1992: [section 23](../1992/19-museum-of-new-zealand-te-papa-tongarewa-act-1992.md#DLM260265) | “Museum of New Zealand”, “Te Papa Tongarewa”, “National Art Gallery”, “National Museum” |
-| National War Memorial Act 1992: [section 15](../1992/20-national-war-memorial-act-1992.md#DLM260656) | “National War Memorial”, “War Memorial, Carillon, and Hall of Memories” |
-| New Zealand Antarctic Institute Act 1996: [section 11](../1996/38-new-zealand-antarctic-institute-act-1996.md#DLM390299) | “New Zealand Antarctic Institute”, “Ross Dependency Research Committee”, “New Zealand Antarctic Programme” |
-| New Zealand Export-Import Corporation Act 1974: section 30 | “New Zealand Export-Import Corporation” |
-| New Zealand Film Commission Act 1978: [section 34](../1978/61-new-zealand-film-commission-act-1978.md#DLM23059) | “New Zealand Film Commission” |
+| Housing Corporation Act 1974: [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) | Housing New Zealand Corporation and Housing Corporation of New Zealand |
+| Local Government Act 1974: [section 696](../1974/66-local-government-act-1974.md#DLM424264) | Coats of arms of city, borough, county, district, town, regional, and united councils |
+| Museum of New Zealand Te Papa Tongarewa Act 1992: [section 23](../1992/19-museum-of-new-zealand-te-papa-tongarewa-act-1992.md#DLM260265) | Museum of New Zealand, Te Papa Tongarewa, National Art Gallery, National Museum |
+| National War Memorial Act 1992: [section 15](../1992/20-national-war-memorial-act-1992.md#DLM260656) | National War Memorial, War Memorial, Carillon, and Hall of Memories |
+| New Zealand Antarctic Institute Act 1996: [section 11](../1996/38-new-zealand-antarctic-institute-act-1996.md#DLM390299) | New Zealand Antarctic Institute, Ross Dependency Research Committee, New Zealand Antarctic Programme |
+| New Zealand Export-Import Corporation Act 1974: section 30 | New Zealand Export-Import Corporation |
+| New Zealand Film Commission Act 1978: [section 34](../1978/61-new-zealand-film-commission-act-1978.md#DLM23059) | New Zealand Film Commission |
 | Prohibited Marks Order 1957 (SR 1957/179) | Green Cross for Safety symbol |
-| [Prohibited Marks Order 1961](../../../secondary-legislation/pco-drafted/1961/120-prohibited-marks-order-1961.md#DLM15734) (SR 1961/120) | symbol of the International Olympic Committee |
-| [Prohibited Marks Order 1982](../../../secondary-legislation/pco-drafted/1982/127-prohibited-marks-order-1982.md#DLM82309) (SR 1982/127) | “TELARC” |
+| [Prohibited Marks Order 1961](../../../secondary-legislation/pco-drafted/1961/120-prohibited-marks-order-1961.md#DLM15734) (SR 1961/120) | Symbol of the International Olympic Committee |
+| [Prohibited Marks Order 1982](../../../secondary-legislation/pco-drafted/1982/127-prohibited-marks-order-1982.md#DLM82309) (SR 1982/127) | TELARC |
 | Racing Act 2003: [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) | New Zealand Racing Board, Totalisator Agency Board, TAB, Racing Conference, New Zealand Thoroughbred Racing, Trotting Conference, Harness Racing New Zealand, and New Zealand Greyhound Racing Association |
-| Returned Services Associations Badge Order 1950 (*Gazette* 1950, p 1870) | badge of the Returned Services Associations |
-| Scout Association of New Zealand Amendment Act 1967: section 5 | “Scout Association” |
+| Returned Services Associations Badge Order 1950 (*Gazette* 1950, p 1870) | Badge of the Returned Services Associations |
+| Scout Association of New Zealand Amendment Act 1967: section 5 | Scout Association |
 | Sport and Recreation New Zealand Act 2002: [section 12](../2000/38-bail-act-2000.md#DLM68911) | Sport and Recreation New Zealand |
-| Testing Laboratory Registration Act 1972: [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/36-testing-laboratory-registration-act-1972.md) | “Testing Laboratory Registration” |
-| Tourist Hotel Corporation Act 1974: section 3 | “Tourist Hotel Corporation of New Zealand” |
+| Testing Laboratory Registration Act 1972: [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/36-testing-laboratory-registration-act-1972.md) | Testing Laboratory Registration |
+| Tourist Hotel Corporation Act 1974: section 3 | Tourist Hotel Corporation of New Zealand |
 
 <details><summary>Amendment history</summary>
 
@@ -699,7 +707,7 @@ Protection of Name and Badge of Toc H, Incorporated (*Gazette* 1939, p 2011)
 - Schedule 3 Children’s Health Camps Act 1972: section 39: repealed, on 1 April 2000, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/141-childrens-health-camps-board-dissolution-act-1999.md) of the Children’s Health Camps Board Dissolution Act 1999 (1999 No 141).
 - Schedule 3 Children’s Health Camps Board Dissolution Act 1999: section 14: inserted, on 1 April 2000, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/141-childrens-health-camps-board-dissolution-act-1999.md) of the Children’s Health Camps Board Dissolution Act 1999 (1999 No 141).
 - Schedule 3 Consumer Council Act 1966: section 35: repealed, on 1 January 1989, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/144-consumer-council-act-repeal-act-1988.md) of the Consumer Council Act Repeal Act 1988 (1988 No 144).
-- Schedule 3 Development Finance Corporation Act 1973: section 32: repealed, on 1 April 1987, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/129-development-finance-corporation-of-new-zealand-act-1986.md) of the Development Finance Corporation of New Zealand Act 1986 (1986 No 129).
+- Schedule 3 Cultural Property (Protection in Armed Conflict) Act 2012: inserted, on 1 July 2013, by [section 46](../2012/118-cultural-property-protection-in-armed-conflict-act-2012.md#DLM1559930) of the Cultural Property (Protection in Armed Conflict) Act 2012 (2012 No 118).
 - Schedule 3 Development Finance Corporation of New Zealand Act 1986: section 13: repealed, on 23 September 1988, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/141-development-finance-corporation-of-new-zealand-amendment-act-1988.md) of the Development Finance Corporation of New Zealand Amendment Act 1988 (1988 No 141).
 - Schedule 3 Gambling Act 2003: section 267: inserted, on 1 July 2004, by [section 374](../2003/51-gambling-act-2003.md#DLM210735) of the Gambling Act 2003 (2003 No 51).
 - Schedule 3 Gambling Act 2003: section 268: inserted, on 1 July 2004, by [section 374](../2003/51-gambling-act-2003.md#DLM210735) of the Gambling Act 2003 (2003 No 51).
@@ -716,7 +724,6 @@ Protection of Name and Badge of Toc H, Incorporated (*Gazette* 1939, p 2011)
 - Schedule 3 Prohibited Marks Order 1982 (SR 1982/127): inserted, on 17 December 1985, by section 2 of the Flags, Emblems, and Names Protection Amendment Act 1985 (1985 No 176).
 - Schedule 3 Racing Act 1971: section 29: repealed, on 1 August 2003, by [section 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003 (2003 No 3).
 - Schedule 3 Racing Act 2003: section 24: inserted, on 1 August 2003, by [section 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003 (2003 No 3).
-- Schedule 3 Recreation and Sport Act 1987: section 34: repealed, on 1 July 1992, pursuant to [section 2(5)](../1992/18-sport-fitness-and-leisure-amendment-act-1992.md#DLM259694) of the Sport, Fitness, and Leisure Amendment Act 1992 (1992 No 18).
 - Schedule 3 Rural Banking and Finance Corporation Act 1974: section 44: repealed, on 31 October 1989, by [section 21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/81-rural-banking-and-finance-corporation-of-new-zealand-act-1989.md) of the Rural Banking and Finance Corporation of New Zealand Act 1989 (1989 No 81).
 - Schedule 3 Scientific and Industrial Research Act 1974: section 13A: repealed, on 1 July 1992, by [section 46(1)](../1992/47-crown-research-institutes-act-1992.md#DLM265666) of the Crown Research Institutes Act 1992 (1992 No 47).
 - Schedule 3 Sport and Recreation New Zealand Act 2002: section 12: inserted, on 1 January 2003, by [section 62](../2002/38-sport-and-recreation-new-zealand-act-2002.md#DLM157684) of the Sport and Recreation New Zealand Act 2002 (2002 No 38).
@@ -794,7 +801,7 @@ Protection of Name and Badge of Toc H, Incorporated (*Gazette* 1939, p 2011)
 
 ### 1 General
 
-This is a reprint of the Flags, Emblems, and Names Protection Act 1981. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Flags, Emblems, and Names Protection Act 1981. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -835,6 +842,10 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+Cultural Property (Protection in Armed Conflict) Act 2012 (2012 No 118): [section 46](../2012/118-cultural-property-protection-in-armed-conflict-act-2012.md#DLM1559930)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
+
 [Flags, Emblems, and Names Protection Amendment Act 2010](../2010/66-flags-emblems-and-names-protection-amendment-act-2010.md#DLM3042200) (2010 No 66)
 
 Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
@@ -872,8 +883,6 @@ Crown Research Institutes Act 1992 (1992 No 47): [section 46(1)](../1992/47-crow
 National War Memorial Act 1992 (1992 No 20): [section 16](../1992/20-national-war-memorial-act-1992.md#DLM260658)
 
 Museum of New Zealand Te Papa Tongarewa Act 1992 (1992 No 19): [section 33(1)](../1992/19-museum-of-new-zealand-te-papa-tongarewa-act-1992.md#DLM260279)
-
-Sport, Fitness, and Leisure Amendment Act 1992 (1992 No 18): [section 2(5)](../1992/18-sport-fitness-and-leisure-amendment-act-1992.md#DLM259694)
 
 Rural Banking and Finance Corporation of New Zealand Act 1989 (1989 No 81): [section 21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/81-rural-banking-and-finance-corporation-of-new-zealand-act-1989.md)
 
