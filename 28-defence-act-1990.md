@@ -9,9 +9,9 @@ assent: "1990-04-01"
 
 # Defence Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/28-defence-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/28-defence-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/28-defence-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/28/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/28-defence-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/28-defence-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/28-defence-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/28/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2011
+**Version as at:** 1 July 2013
 
 **Assent:** 1 April 1990
 
@@ -2040,7 +2040,7 @@ The Minister may from time to time recognise for the purposes of this section an
 
 #### 82 Procuring and assisting desertion
 
-Every person commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 6 months or to a fine not exceeding $2,000 who, in New Zealand or elsewhere,—
+Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 6 months or to a fine not exceeding $2,000 who, in New Zealand or elsewhere,—
 
 - (a) intentionally or recklessly procures or persuades any member of the Armed Forces to desert or absent himself or herself without leave; or
 - (b) knowing that any member of the Armed Forces is about to desert or to absent himself or herself without leave, assists that member in doing so; or
@@ -2051,27 +2051,45 @@ Every person commits an offence and is liable on summary conviction to imprisonm
 
 1971 No 52 s 66; 1988 No 88 s 13(1)
 
+<details><summary>Amendment history</summary>
+
+- Section 82: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM206498"></a>
 
 #### 83 Obstructing members of Armed Forces in execution of duty
 
-Every person commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 who, in New Zealand or elsewhere, intentionally or recklessly obstructs or interferes with any member of the Armed Forces acting in the execution of his or her duty.
+Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 who, in New Zealand or elsewhere, intentionally or recklessly obstructs or interferes with any member of the Armed Forces acting in the execution of his or her duty.
 
 1971 No 52 s 67; 1988 No 88 s 13(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 83: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM206499"></a>
 
 #### 84 Obstructing parades
 
-Every person commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 who, in New Zealand, intentionally or recklessly interrupts or obstructs any military exercise of any part of the Armed Forces.
+Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 who, in New Zealand, intentionally or recklessly interrupts or obstructs any military exercise of any part of the Armed Forces.
 
 1971 No 52 s 68; 1988 No 88 s 13(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 84: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM206900"></a>
 
 #### 85 Aiding malingering
 
-Every person commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 6 months or to a fine not exceeding $2,000 who, in New Zealand, or elsewhere,—
+Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 6 months or to a fine not exceeding $2,000 who, in New Zealand, or elsewhere,—
 
 - (a) produces in a member of the Armed Forces any sickness or disability; or
 - (b) Supplies to or for any member of the Armed Forces any drug or preparation likely to render that member, or lead to the belief that that member is, permanently or temporarily unfit for service—
@@ -2080,11 +2098,17 @@ with intent to enable that member, either permanently or temporarily, to avoid s
 
 1971 No 52 s 70; 1988 No 88 s 13(1)
 
+<details><summary>Amendment history</summary>
+
+- Section 85: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM206901"></a>
 
 #### 86 False statements regarding pay or allowances, etc
 
-(1) Every person commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 6 months or to a fine not exceeding $2,000 who, in New Zealand or elsewhere, makes any statement knowing it to be false, or knowingly withholds any required information, for the purpose—
+(1) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 6 months or to a fine not exceeding $2,000 who, in New Zealand or elsewhere, makes any statement knowing it to be false, or knowingly withholds any required information, for the purpose—
 
 - (a) of obtaining payment of any amount by way of pay, allowance, or gratuity under this Act, whether as a dependant of a member of the Armed Forces or otherwise; or
 - (b) of obtaining any decoration, emblem, or award issued for gallantry or service in the Armed Forces.
@@ -2093,23 +2117,36 @@ with intent to enable that member, either permanently or temporarily, to avoid s
 
 1971 No 52 s 72; 1988 No 88 s 13(1)
 
+<details><summary>Amendment history</summary>
+
+- Section 86(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM206902"></a>
 
 #### 87 Failure to account for issued property
 
 (1) Every person in New Zealand to whom any property has been issued by or for the purposes of the Armed Forces otherwise than for that person’s permanent retention shall, on being required to do so by a notice in writing purporting to be signed by a member of the Defence Force and delivered to that person personally or posted by registered letter to his or her place of residence, return the property to such person and within such reasonable time as may be specified in the notice.
 
-(2) If any person to whom any such notice has been delivered fails, without lawful excuse, to return any such property as required by the notice, that person commits an offence and is liable on summary conviction to a fine not exceeding $1,000.
+(2) If any person to whom any such notice has been delivered fails, without lawful excuse, to return any such property as required by the notice, that person commits an offence and is liable on conviction to a fine not exceeding $1,000.
 
-(3) If any person in New Zealand to whom any property has been issued by or for the purposes of the Armed Forces otherwise than for that person’s permanent retention recklessly or negligently loses the property, that person commits an offence and is liable on summary conviction to a fine not exceeding $1,000.
+(3) If any person in New Zealand to whom any property has been issued by or for the purposes of the Armed Forces otherwise than for that person’s permanent retention recklessly or negligently loses the property, that person commits an offence and is liable on conviction to a fine not exceeding $1,000.
 
 1971 No 52 s 73; 1988 No 88 s 13(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 87(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 87(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM206903"></a>
 
 #### 88 Giving false certificate, etc
 
-Every person commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 who, in New Zealand,—
+Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 who, in New Zealand,—
 
 - (a) gives any certificate; or
 - (b) makes any return or statement in writing—
@@ -2118,11 +2155,17 @@ that the person knows to be false concerning any matter in respect of which the 
 
 1971 No 52 s 74; 1988 No 88 s 13(1)
 
+<details><summary>Amendment history</summary>
+
+- Section 88: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM206904"></a>
 
 #### 89 Bringing liquor into defence areas, etc
 
-(1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $500 who, in New Zealand,—
+(1) Every person commits an offence and is liable on conviction to a fine not exceeding $500 who, in New Zealand,—
 
 - (a) intentionally and without authority brings or conveys any alcoholic liquor into any naval ship or defence area, or any other place where members of the Armed Forces are quartered or serving, otherwise than for delivery into any canteen or mess or to any premises occupied as married quarters, with the knowledge that the ship is a naval ship, the area is a defence area, or the place is one where members of the Armed Forces are quartered or serving, as the case may be; or
 - (b) is knowingly and without authority in possession of any alcoholic liquor in any naval ship or defence area, or other place where members of the Armed Forces are quartered or serving; or
@@ -2146,6 +2189,7 @@ that the person knows to be false concerning any matter in respect of which the 
 
 <details><summary>Amendment history</summary>
 
+- Section 89(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 89(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -2255,7 +2299,7 @@ As soon as practicable after the end of each financial year, the Chief of Defenc
 - (e) authorising any such officer or member of the Defence Force to remove any person who, without lawful excuse, refuses or fails to comply with any direction to leave the area, ship, or aircraft:
 - (f) providing for constables to exercise any of the powers conferred by any of the preceding provisions of this subsection:
 - (g) requiring any member of the Defence Force duly authorised under paragraph (a) to produce such warrant or other evidence of his or her authority as may be prescribed in the regulations when exercising any power under the regulations:
-- (h) prescribing offences for breaches in New Zealand of any such regulations, and prescribing, on summary conviction for any offence, a term of imprisonment not exceeding 3 months or a fine not exceeding $1,000.
+- (h) prescribing offences for breaches in New Zealand of any such regulations, and prescribing, on conviction for any offence, a term of imprisonment not exceeding 3 months or a fine not exceeding $1,000.
 
 1971 No 52 s 81; 1976 No 14 s 4; 1985 No 198 s 10; 1988 No 88 s 13(1)
 
@@ -2274,6 +2318,7 @@ As soon as practicable after the end of each financial year, the Chief of Defenc
 - Section 93(2)(d): amended, on 3 June 1998, by [section 6(b)](../1998/39-defence-amendment-act-1998.md#DLM426463) of the Defence Amendment Act 1998 (1998 No 39).
 - Section 93(2)(e): amended, on 3 June 1998, by [section 6(b)](../1998/39-defence-amendment-act-1998.md#DLM426463) of the Defence Amendment Act 1998 (1998 No 39).
 - Section 93(2)(f): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 93(2)(h): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2392,7 +2437,7 @@ All Proclamations, Orders in Council, and warrants relating to the Defence Force
 - (g) providing for such matters as are specified in [section 46](#DLM206078) or [section 93](#DLM206915):
 - (ga) authorising the officer in charge of any defence area to regulate traffic of all classes, whether vehicular, pedestrian, animal, or otherwise, and prohibit traffic or any class of traffic, either absolutely or conditionally, on any specified road or any specified class of road in the area:
 - (gb) authorising the officer in charge of any defence area to regulate the use of vehicles and specify the conditions upon or subject to which they may be used in the area:
-- (gc) prescribing offences for the contravention of or non-compliance with any regulations made under paragraph (ga) or paragraph (gb), and providing that the maximum penalty that, on summary conviction, may be imposed for those offences is a term of imprisonment not exceeding 3 months or a fine not exceeding $1,000:
+- (gc) prescribing offences for the contravention of or non-compliance with any regulations made under paragraph (ga) or paragraph (gb), and providing that the maximum penalty that, on conviction, may be imposed for those offences is a term of imprisonment not exceeding 3 months or a fine not exceeding $1,000:
 - (h) providing that any specified regulations of the Civil Aviation Regulations 1953, being—
   - (i) regulations that relate to obstructions to air navigation and lights; or
   - (ii) general regulations relating to the administration of enforcement of regulations that so relate,—
@@ -2415,6 +2460,7 @@ All Proclamations, Orders in Council, and warrants relating to the Defence Force
 - Section 101(1)(ga): inserted, on 3 June 1998, by [section 7](../1998/39-defence-amendment-act-1998.md#DLM426464) of the Defence Amendment Act 1998 (1998 No 39).
 - Section 101(1)(gb): inserted, on 3 June 1998, by [section 7](../1998/39-defence-amendment-act-1998.md#DLM426464) of the Defence Amendment Act 1998 (1998 No 39).
 - Section 101(1)(gc): inserted, on 15 December 2005, by [section 5](../2005/100-defence-amendment-act-no-2-2005.md#DLM361714) of the Defence Amendment Act (No 2) 2005 (2005 No 100).
+- Section 101(1)(gc): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2591,7 +2637,7 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 ### 1 General
 
-This is a reprint of the Defence Act 1990. The reprint incorporates all the amendments to the Act as at 1 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Defence Act 1990. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2631,6 +2677,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Financial Markets Authority Act 2011 (2011 No 5): [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793)
 
