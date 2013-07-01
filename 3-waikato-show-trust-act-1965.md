@@ -9,9 +9,9 @@ assent: "1965-10-30"
 
 # Waikato Show Trust Act 1965
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1965/3-waikato-show-trust-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1965/3-waikato-show-trust-act-1965.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1965/3-waikato-show-trust-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/private/1965/3/en/1997-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1965/3-waikato-show-trust-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1965/3-waikato-show-trust-act-1965.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1965/3-waikato-show-trust-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/private/1965/3/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 1997
+**Version as at:** 1 July 2013
 
 **Assent:** 30 October 1965
 
@@ -188,7 +188,13 @@ The Trust Board may from time to time, by resolution, make bylaws for all or any
 
 #### 17 Penalty
 
-Every person who commits any breach of any bylaw under this Act is liable to a fine not exceeding 5 pounds and shall also be liable to pay damages in respect of any injury done by such person. All fines and damages may be recovered in a summary way, and when so recovered shall be paid without deduction to the Trust Board.
+Every person who commits any breach of any bylaw under this Act is liable on conviction to a fine not exceeding 5 pounds and shall also be liable to pay damages in respect of any injury done by such person. All fines and damages may be recovered in accordance with [Part 3](../../public/1957/87-summary-proceedings-act-1957.md#DLM311863) of the Summary Proceedings Act 1957, and when so recovered shall be paid without deduction to the Trust Board.
+
+<details><summary>Amendment history</summary>
+
+- Section 17: amended, on 1 July 2013, by [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM104798"></a>
 
@@ -427,7 +433,7 @@ All questions, disputes, and differences whatsoever which may at any time or tim
 
 ### 1 General
 
-This is a reprint of the Waikato Show Trust Act 1965. The reprint incorporates all the amendments to the Act as at 1 October 1997, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Waikato Show Trust Act 1965. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -467,6 +473,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Financial Reporting Amendment Act 1997 (1997 No 17): [section 6(1)](../../public/1997/17-financial-reporting-amendment-act-1997.md#DLM408960)
 
