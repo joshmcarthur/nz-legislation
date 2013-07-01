@@ -9,9 +9,9 @@ assent: "1993-03-21"
 
 # Te Ture Whenua Maori Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/4/en/2013-05-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/4/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 May 2013
+**Version as at:** 1 July 2013
 
 **Other title:** Maori Land Act 1993
 
@@ -2678,11 +2678,17 @@ On the application of an owner of Maori freehold land, the Registrar may by orde
 - (b) refuses to be sworn or to give evidence, or, having been sworn, refuses to answer any question that the person is lawfully required by the court to answer; or
 - (c) fails to produce any such paper, document, record, or thing.
 
-(2) Every person who commits an offence against this section is liable on summary conviction to a fine not exceeding $300.
+(2) Every person who commits an offence against this section is liable on conviction to a fine not exceeding $300.
 
 (3) No person summoned to attend the court shall be convicted of an offence against subsection (1) unless at the time of the service of the summons, or at some other reasonable time before the date on which that person was required to attend, there was made to that person a payment or tender of the amount fixed by the rules of court.
 
 1908 No 25 [s 9](../1908/25-commissions-of-inquiry-act-1908.md#DLM139167); 1980 No 2 s 4
+
+<details><summary>Amendment history</summary>
+
+- Section 89(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM290988"></a>
 
@@ -2708,9 +2714,15 @@ any officer of the court, with or without the assistance of any constable or oth
 
 #### 91 Obstructing officers of court
 
-Every person commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $1,000 who wilfully obstructs or interferes with any Judge, Registrar, Receiver, or other officer of the court in the execution of his or her powers or duties.
+Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $1,000 who wilfully obstructs or interferes with any Judge, Registrar, Receiver, or other officer of the court in the execution of his or her powers or duties.
 
 1953 No 94 s 70
+
+<details><summary>Amendment history</summary>
+
+- Section 91: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Rules of court
 
@@ -8366,7 +8378,7 @@ the court or the Registrar may transmit to the Chief Surveyor of the district in
 
 #### 346 Prevention of waste on Maori land
 
-(1) Every person who, without lawful authority, cuts or removes or attempts to remove from any Maori freehold land any standing timber trees, or any timber or other wood, or any flax, tree ferns, sand, topsoil, metal, minerals, or other substances, whether usually quarried or mined or not, commits an offence, and shall be liable on summary conviction to a fine not exceeding $5,000, and in the case of a continuing offence, a further fine not exceeding $500 for each day on which the offence has continued.
+(1) Every person who, without lawful authority, cuts or removes or attempts to remove from any Maori freehold land any standing timber trees, or any timber or other wood, or any flax, tree ferns, sand, topsoil, metal, minerals, or other substances, whether usually quarried or mined or not, commits an offence, and shall be liable on conviction to a fine not exceeding $5,000, and in the case of a continuing offence, a further fine not exceeding $500 for each day on which the offence has continued.
 
 (2) For the purposes of this section, any leave or licence purporting to be granted to any person by 1 or more but not by all of several tenants in common shall not be deemed to be a lawful authority, except where that leave or licence is granted under an instrument duly confirmed in accordance with the provisions of [Part 8](#DLM291539).
 
@@ -8374,9 +8386,16 @@ the court or the Registrar may transmit to the Chief Surveyor of the district in
 
 (4) Except as provided in subsection (3), a tenant in common as such shall not be deemed to have lawful authority to do any of the acts referred to in that subsection.
 
-(5) Notwithstanding the provisions of [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, any proceedings for an offence constituted by this section, or for the recovery of any penalty, fine, or forfeiture imposed thereunder, may be commenced at any time within 2 years after the commission of the offence.
+(5) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, any proceedings for an offence constituted by this section, or for the recovery of any penalty, fine, or forfeiture imposed thereunder, may be commenced at any time within 2 years after the commission of the offence.
 
 1953 No 94 s 459; 1955 No 106 [s 8](../1955/106-maori-purposes-act-1955.md#DLM293856); 1974 No 73 s 67
+
+<details><summary>Amendment history</summary>
+
+- Section 346(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 346(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM293004"></a>
 
@@ -8973,7 +8992,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 ### 1 General
 
-This is a reprint of Te Ture Whenua Maori Act 1993. The reprint incorporates all the amendments to the Act as at 24 May 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of Te Ture Whenua Maori Act 1993. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -9015,6 +9034,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Crown Minerals Amendment Act 2013 (2013 No 14): [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Te Ture Whenua Maori Amendment Act 2011](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009800) (2011 No 76)
 
