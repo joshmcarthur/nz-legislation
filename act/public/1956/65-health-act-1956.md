@@ -9,9 +9,9 @@ assent: "1956-10-25"
 
 # Health Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2013-06-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 June 2013
+**Version as at:** 1 July 2013
 
 **Assent:** 25 October 1956
 
@@ -1299,7 +1299,7 @@ In any case where it appears that a nuisance existing within the district of a l
 - (b) suitable appliances for the disposal of refuse water in a sanitary manner:
 - (c) sufficient sanitary conveniences available for the inmates of the dwelling.
 
-(2) Every person commits an offence and is liable to a fine not exceeding $500 who contravenes or fails to comply in any respect with any of the provisions of this section.
+(2) Every person commits an offence and is liable on conviction to a fine not exceeding $500 who contravenes or fails to comply in any respect with any of the provisions of this section.
 
 (3) Where any building intended for use as a dwellinghouse is erected or rebuilt in contravention of this section, or where any building or part of a building is let or sublet as a dwellinghouse in contravention of this section, the owner of the building, or, in the case of any such subletting as aforesaid, the person for the time being entitled to receive the rent payable in respect of the subletting, shall be liable, in addition to any penalty under the last preceding subsection, to a fine not exceeding $50 for every day during which the building so erected or rebuilt or any part thereof, or, as the case may be, the building or part thereof so let or sublet, is inhabited while not in conformity with the requirements of this section.
 
@@ -1310,6 +1310,7 @@ In any case where it appears that a nuisance existing within the district of a l
 - Section 39(1): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
 - Section 39(1): amended, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
 - Section 39(1)(a): amended, on 1 July 2008, by [section 5](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969843) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 39(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 39(2): amended, on 30 November 1979, by section 9 of the Health Amendment Act 1979 (1979 No 64).
 - Section 39(3): amended, on 30 November 1979, by section 9 of the Health Amendment Act 1979 (1979 No 64).
 
@@ -1603,7 +1604,7 @@ provided that if within the said period of 3 months that other local authority n
 
 (5) Any local authority may, in its discretion, refuse to register or to renew the registration of any premises under this section, and, subject to any regulations made under this Act, may impose such conditions as it thinks fit in respect of the registration or renewal of registration of the premises.
 
-(6) Every person who acts in contravention of or fails to comply in any respect with any provision of this section or any condition prescribed under this section commits an offence and is liable to a fine not exceeding $1,000 and, in the case of a continuing offence, to a further fine not exceeding $100 for every day on which the offence has continued.
+(6) Every person who acts in contravention of or fails to comply in any respect with any provision of this section or any condition prescribed under this section commits an offence and is liable on conviction to a fine not exceeding $1,000 and, in the case of a continuing offence, to a further fine not exceeding $100 for every day on which the offence has continued.
 
 (7) Nothing in this section relating to local authorities (including consents and registration) shall apply to any offensive trade where a resource consent for that activity has been granted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
@@ -1613,6 +1614,7 @@ provided that if within the said period of 3 months that other local authority n
 
 - Section 54(2): amended, on 23 November 1973, by section 4(1) of the Health Amendment Act 1973 (1973 No 111).
 - Section 54(5) proviso: repealed, on 1 April 1974, by section 4(2) of the Health Amendment Act 1973 (1973 No 111).
+- Section 54(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 54(6): amended, on 30 November 1979, by section 9 of the Health Amendment Act 1979 (1979 No 64).
 - Section 54(7): replaced, on 23 July 1993, by section 3 of the Health Amendment Act (No 3) 1993 (1993 No 71).
 
@@ -1673,7 +1675,7 @@ provided that if within the said period of 3 months that other local authority n
 - (a) the medical officer of health certifies that the premises are maintained in an insanitary condition; and
 - (b) the owner or occupier of the premises, after the certificate is given, fails to comply with a requisition from the local authority requiring the carrying out of such sanitary improvements as the medical officer of health deems necessary.
 
-(4) Every person who acts in contravention of or fails to comply in any respect with any provision of this section or any condition prescribed under this section commits an offence and is liable to a fine not exceeding $1,000 and, in the case of a continuing offence, to a further fine not exceeding $100 for every day on which the offence has continued.
+(4) Every person who acts in contravention of or fails to comply in any respect with any provision of this section or any condition prescribed under this section commits an offence and is liable on conviction to a fine not exceeding $1,000 and, in the case of a continuing offence, to a further fine not exceeding $100 for every day on which the offence has continued.
 
 (5) For the purposes of this section, the expression **stock saleyard** means any premises used or intended to be used as a saleyard for cattle, horses, sheep, swine, or goats.
 
@@ -1681,6 +1683,7 @@ provided that if within the said period of 3 months that other local authority n
 
 <details><summary>Amendment history</summary>
 
+- Section 58(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 58(4): amended, on 30 November 1979, by section 9 of the Health Amendment Act 1979 (1979 No 64).
 
 </details>
@@ -1695,67 +1698,59 @@ Any person who is aggrieved by the refusal of any local authority or of the medi
 
 ### Pollution of watercourses, etc
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2013, by [section 6](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969844) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+
+</details>
+
 <a id="DLM307042"></a>
 
 #### 60 Pollution of water supply
 
-(1) Every person commits an offence and is liable to a fine not exceeding $1,000 who directly or indirectly pollutes the water supply of the district of any local authority, or any portion of that supply, in such a manner as to make the water dangerous to health, or offensive, or unfit for domestic use.
-
-(2) Every person commits an offence, and is liable to a fine not exceeding $1,000, who directly or indirectly pollutes any watercourse that passes through a borough, town district, urban area of the district of a district council, or a community within the meaning of the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531), whether or not that watercourse forms part of the water supply of the borough, town district, urban area, or community, unless he satisfies the court that no part of the watercourse within the limits of the borough, town district, urban area, or community is thereby made dangerous to health or offensive.
-
-(3) In subsection (2) the term **urban area**, in relation to the district of a district council, means a part of the district that immediately before the constitution of the district was a borough or town district or part of a borough or town district.
-
-1920 No 45 s 61
-
 <details><summary>Amendment history</summary>
 
-- Section 60(1): amended, on 30 November 1979, by section 9 of the Health Amendment Act 1979 (1979 No 64).
-- Section 60(2): replaced, on 1 April 1980, by [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) of the Local Government Amendment Act 1979 (1979 No 59).
-- Section 60(3): inserted, on 1 April 1980, by [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 60: repealed, on 1 July 2013, by [section 6](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969844) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM307047"></a>
 
 #### 61 Control of watercourses, etc
 
-(1) *\[Repealed\]*
-
-(2) The Governor-General may, if he thinks fit in the interests of public health, by Order in Council declare that any specified watercourse, stream, lake, or other source of water supply, or any specified portion thereof, shall be under the control of any local authority for the purpose of preventing the pollution thereof, notwithstanding that it may not be within the district of that local authority or on land belonging to that local authority, and every such notice, until it is in like manner revoked, shall have effect according to its tenor.
-
-1920 No 45 s 62
-
 <details><summary>Amendment history</summary>
 
-- Section 61(1): repealed, on 1 April 1980, by [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 61: repealed, on 1 July 2013, by [section 6](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969844) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM307049"></a>
 
 #### 62 Supply of water from polluted source
 
-(1) Where the medical officer of health certifies in writing to a local authority that any watercourse, stream, lake, or other source of water supply, or any portion thereof, under the control of that local authority for the purposes of this Act is so polluted that the water therein or therefrom is dangerous to health, the local authority shall forthwith cease to supply or permit to be used for domestic purposes any water from that source or portion thereof, as the case may be, and shall not supply or permit to be used any such water so long as the certificate of the medical officer of health remains in force.
+<details><summary>Amendment history</summary>
 
-(2) Any certificate by a medical officer of health under this section may be at any time revoked as soon as the medical officer of health is satisfied that the water from the source or portion thereof referred to in the certificate is no longer dangerous to health.
+- Section 62: repealed, on 1 July 2013, by [section 6](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969844) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
 
-1920 No 45 s 63
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM307050"></a>
 
 #### 63 Powers of Director-General as to polluted water supply
 
-(1) If any local authority contravenes or fails to comply with any of the provisions of the last preceding section, the Director-General may, at the expense in all things of the local authority, cause all necessary measures to be taken for preventing the use of water from any polluted source of water supply, and for remedying any dangerous condition of that water supply.
-
-(2) All expenses incurred by the Director-General under this section, together with an additional amount not exceeding 5% thereof, may be recovered from the local authority as a debt due to the Crown, or may be deducted from any money payable by the Crown to that local authority.
-
-1920 No 45 s 64
-
 <details><summary>Amendment history</summary>
 
-- Section 63(2): amended, on 1 July 1993, by [section 17](../1993/24-health-amendment-act-1993.md#DLM296612) of the Health Amendment Act 1993 (1993 No 24).
+- Section 63: repealed, on 1 July 2013, by [section 6](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969844) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
 
 </details>
+
+*\[Repealed\]*
 
 ### Bylaws
 
@@ -1849,7 +1844,7 @@ With respect to bylaws under this Act the following provisions shall apply:
 
 #### 66 Penalties for breach of bylaws
 
-(1) Every person who contravenes or fails to comply with any bylaw made under this Act commits an offence and is liable to a fine not exceeding $500 and, in the case of a continuing offence, to a further fine not exceeding $50 for every day on which the offence has continued.
+(1) Every person who contravenes or fails to comply with any bylaw made under this Act commits an offence and is liable on conviction to a fine not exceeding $500 and, in the case of a continuing offence, to a further fine not exceeding $50 for every day on which the offence has continued.
 
 (2) The local authority may, after the conviction of any person for a continuing offence against any bylaw, apply to any court of competent jurisdiction for an injunction to restrain the further continuance of the offence by the person so convicted.
 
@@ -1859,6 +1854,7 @@ With respect to bylaws under this Act the following provisions shall apply:
 
 <details><summary>Amendment history</summary>
 
+- Section 66(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 66(1): amended, on 30 November 1979, by section 9 of the Health Amendment Act 1979 (1979 No 64).
 
 </details>
@@ -3751,11 +3747,12 @@ Every compliance order must state—
 
 (1) Every person commits an offence who does any act likely to contaminate any raw water or pollute any drinking water, knowing that the act is likely to contaminate or pollute that water, or being reckless as to the consequences of that act.
 
-(2) Every person who commits an offence under subsection (1) is liable on conviction on indictment to imprisonment for a term not exceeding 5 years, or to a fine not exceeding $200,000, or both.
+(2) Every person who commits an offence under subsection (1) is liable on conviction to imprisonment for a term not exceeding 5 years, or to a fine not exceeding $200,000, or both.
 
 <details><summary>Amendment history</summary>
 
 - Section 69ZZO: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZZO(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3804,11 +3801,12 @@ Every compliance order must state—
   - (ii) authorised to supply water by a medical officer of health:
 - (b) exports raw water or drinking water while not registered under [section 69K](#DLM1410267).
 
-(3) Every person who commits an offence against subsection (1) or (2) is liable on summary conviction to a fine not exceeding $10,000 and, if the offence is a continuing one, to a further fine not exceeding $1,000 for every day or part of a day during which the offence continues.
+(3) Every person who commits an offence against subsection (1) or (2) is liable on conviction to a fine not exceeding $10,000 and, if the offence is a continuing one, to a further fine not exceeding $1,000 for every day or part of a day during which the offence continues.
 
 <details><summary>Amendment history</summary>
 
 - Section 69ZZQ: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZZQ(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3887,23 +3885,24 @@ Every compliance order must state—
   - (i) the drinking-water standards; or
   - (ii) a drinking-water supplier's public health risk management programme.
 
-(2) Every person who commits an offence against subsection (1) is liable to the penalty set out in [section 69ZZV(1)](#DLM1410342).
+(2) Every person who commits an offence against subsection (1) is liable on conviction to the penalty set out in [section 69ZZV(1)](#DLM1410342).
 
 <details><summary>Amendment history</summary>
 
 - Section 69ZZT: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZZT(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
 <a id="DLM1410341"></a>
 
-#### 69ZZU Time for laying information
+#### 69ZZU Time for filing charging document
 
-Despite [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, an information in respect of an offence under this Part may be laid by any person at any time within 3 years of the time when the matter of the information arose.
+Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence under this Part ends on the date that is 3 years after the date on which the offence was committed.
 
 <details><summary>Amendment history</summary>
 
-- Section 69ZZU: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZZU: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3911,17 +3910,20 @@ Despite [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of th
 
 #### 69ZZV Penalties
 
-(1) Every person who commits an offence against [section 69ZZR(1)](#DLM1410338) or [69ZZT](#DLM1410340) is liable on summary conviction to a fine not exceeding $200,000 and, if the offence is a continuing one, to a further fine not exceeding $10,000 for every day or part of a day during which the offence continues.
+(1) Every person who commits an offence against [section 69ZZR(1)](#DLM1410338) or [69ZZT](#DLM1410340) is liable on conviction to a fine not exceeding $200,000 and, if the offence is a continuing one, to a further fine not exceeding $10,000 for every day or part of a day during which the offence continues.
 
-(2) Every person who commits an offence against [section 69ZZR(2)](#DLM1410338) is liable on summary conviction to a fine not exceeding $10,000 and, if the offence is a continuing one, to a further fine not exceeding $1,000 for every day or part of a day during which the offence continues.
+(2) Every person who commits an offence against [section 69ZZR(2)](#DLM1410338) is liable on conviction to a fine not exceeding $10,000 and, if the offence is a continuing one, to a further fine not exceeding $1,000 for every day or part of a day during which the offence continues.
 
-(3) Every person who commits an offence against [section 69ZZR(3)](#DLM1410338) or (4) is liable on summary conviction to a fine not exceeding $5,000.
+(3) Every person who commits an offence against [section 69ZZR(3)](#DLM1410338) or (4) is liable on conviction to a fine not exceeding $5,000.
 
 (4) The continued existence of any thing, or the intermittent repetition of any action, that constitutes an offence under [section 69ZZR](#DLM1410338) is a continuing offence for the purposes of this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 69ZZV: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZZV(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 69ZZV(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 69ZZV(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -4229,7 +4231,7 @@ This Part does not apply to any water—
 
 (2) Every person who suffers any loss or damage by the exercise of any of the powers conferred on the medical officer of health by this section shall be entitled to compensation to be determined in case of dispute by a District Court, whose decision shall be final.
 
-(3) Every person who refuses or fails to comply with any requisition under this section, or who counsels, procures, aids, or incites any other person so to do, or who interferes with or obstructs the medical officer of health or any person acting under the authority of the medical officer of health in the exercise of any powers under this section, commits an offence and is liable on summary conviction before a District Court Judge to a fine not exceeding $1,000.
+(3) Every person who refuses or fails to comply with any requisition under this section, or who counsels, procures, aids, or incites any other person so to do, or who interferes with or obstructs the medical officer of health or any person acting under the authority of the medical officer of health in the exercise of any powers under this section, commits an offence and is liable on conviction before a District Court Judge to a fine not exceeding $1,000.
 
 1920 No 45 s 75
 
@@ -4242,6 +4244,7 @@ This Part does not apply to any water—
 - Section 71(1)(ab): inserted, on 19 December 2006, by [section 6(2)](../2006/86-health-amendment-act-2006.md#DLM404630) of the Health Amendment Act 2006 (2006 No 86).
 - Section 71(1)(b): replaced, on 19 December 2006, by [section 6(2)](../2006/86-health-amendment-act-2006.md#DLM404630) of the Health Amendment Act 2006 (2006 No 86).
 - Section 71(2): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 71(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 71(3): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 71(3): amended, on 30 November 1979, by section 9 of the Health Amendment Act 1979 (1979 No 64).
 
@@ -4293,7 +4296,7 @@ This Part does not apply to any water—
 
 #### 72 Offences relating to obstructing medical officer of health or people assisting medical officer of health
 
-A person commits an offence and is liable to imprisonment for a term not exceeding 6 months, a fine not exceeding $4,000, or both who in any way (directly or indirectly, by act or default)—
+A person commits an offence and is liable on conviction to imprisonment for a term not exceeding 6 months, a fine not exceeding $4,000, or both who in any way (directly or indirectly, by act or default)—
 
 - (a) threatens, assaults, or intentionally obstructs or hinders a medical officer of health or any person authorised by a medical officer of health in the exercise or performance of powers or functions under [section 70](#DLM307083) or [71](#DLM307201); or
 - (b) threatens, assaults, or intentionally obstructs or hinders a constable acting under [section 71A](#DLM307211); or
@@ -4304,6 +4307,7 @@ A person commits an offence and is liable to imprisonment for a term not exceedi
 <details><summary>Amendment history</summary>
 
 - Section 72: replaced, on 19 December 2006, by [section 7](../2006/86-health-amendment-act-2006.md#DLM404631) of the Health Amendment Act 2006 (2006 No 86).
+- Section 72: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 72(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -4362,11 +4366,12 @@ A person commits an offence and is liable to imprisonment for a term not exceedi
 (3) A person who fails to comply with subsection (2)—
 
 - (a) commits an offence against this Act; and
-- (b) is liable to a fine not exceeding $10,000 and, if the offence is a continuing one, to a further fine not exceeding $500 for every day on which it has continued.
+- (b) is liable on conviction to a fine not exceeding $10,000 and, if the offence is a continuing one, to a further fine not exceeding $500 for every day on which it has continued.
 
 <details><summary>Amendment history</summary>
 
 - Section 74AA: inserted, on 18 December 2007, by [section 8](../2006/86-health-amendment-act-2006.md#DLM404634) of the Health Amendment Act 2006 (2006 No 86).
+- Section 74AA(3)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -4781,13 +4786,14 @@ Every medical practitioner who attends or advises any patient for or in respect 
 
 #### 91 Persons other than medical practitioners treating venereal disease
 
-Every person, other than a medical practitioner, who undertakes for payment or other reward the treatment or cure of any venereal disease commits an offence and is liable, on summary conviction before a District Court Judge, to a fine not exceeding $1,000 or to imprisonment for a term not exceeding 1 year, or to both.
+Every person, other than a medical practitioner, who undertakes for payment or other reward the treatment or cure of any venereal disease commits an offence and is liable, on conviction before a District Court Judge, to a fine not exceeding $1,000 or to imprisonment for a term not exceeding 1 year, or to both.
 
 1917 No 24 s 7
 
 <details><summary>Amendment history</summary>
 
 - Section 91 heading: amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 91: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 91: amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 91: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 91: amended, on 30 November 1979, by section 9 of the Health Amendment Act 1979 (1979 No 64).
@@ -4798,12 +4804,13 @@ Every person, other than a medical practitioner, who undertakes for payment or o
 
 #### 92 Infecting any person with venereal disease
 
-Every person who knowingly infects any other person with a venereal disease, or knowingly does or permits or suffers any act likely to lead to the infection of any other person with any such disease, commits an offence and is liable, on summary conviction before a District Court Judge, to a fine not exceeding $1,000 or to imprisonment for a term not exceeding 1 year, or to both.
+Every person who knowingly infects any other person with a venereal disease, or knowingly does or permits or suffers any act likely to lead to the infection of any other person with any such disease, commits an offence and is liable, on conviction before a District Court Judge, to a fine not exceeding $1,000 or to imprisonment for a term not exceeding 1 year, or to both.
 
 1917 No 24 s 8
 
 <details><summary>Amendment history</summary>
 
+- Section 92: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 92: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 92: amended, on 30 November 1979, by section 9 of the Health Amendment Act 1979 (1979 No 64).
 
@@ -5272,12 +5279,12 @@ The master of every ship liable to quarantine shall cause the prescribed quarant
 
 (4) The master, and the medical officer (if there is one), shall from time to time supply to the medical officer of health, or to any person acting under the authority of that officer, any further information required by the medical officer of health or the health protection officer relating to the state of health of any person who was on board the ship on its arrival in New Zealand.
 
-(5) The master or the medical officer commits an offence and is liable to a fine not exceeding $1,000 if the master or medical officer—
+(5) The master or the medical officer commits an offence and is liable on conviction to a fine not exceeding $1,000 if the master or medical officer—
 
 - (a) refuses, or fails without reasonable excuse, to comply with any of the preceding provisions of this section; or
 - (b) gives to the medical officer of health, or to any person acting under the authority of that officer, any declaration, answer, or information that the master or medical officer knows to be false or misleading.
 
-(6) The master or medical officer, or any other person, commits an offence and is liable to a fine not exceeding $2,000 if the master, medical officer, or other person deceives or attempts to deceive the medical officer of health, or any person acting under the authority of that officer, in respect of any matter with intent—
+(6) The master or medical officer, or any other person, commits an offence and is liable on conviction to a fine not exceeding $2,000 if the master, medical officer, or other person deceives or attempts to deceive the medical officer of health, or any person acting under the authority of that officer, in respect of any matter with intent—
 
 - (a) to obtain pratique; or
 - (b) to influence in any other respect the exercise by or on behalf of the medical officer of health of any authority conferred on that officer by this Part.
@@ -5285,6 +5292,8 @@ The master of every ship liable to quarantine shall cause the prescribed quarant
 <details><summary>Amendment history</summary>
 
 - Section 102: replaced, on 26 July 1988, by [section 7(1)](../1988/99-health-amendment-act-1988.md#DLM132556) of the Health Amendment Act 1988 (1988 No 99).
+- Section 102(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 102(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -5385,11 +5394,12 @@ If any person on board any ship, or arriving by any aircraft, is found to be suf
 (3) A person who fails to comply with a direction under subsection (1)—
 
 - (a) commits an offence against this Act; and
-- (b) is liable to a fine not exceeding $10,000 and, if the offence is a continuing one, to a further fine not exceeding $500 for every day on which it has continued.
+- (b) is liable on conviction to a fine not exceeding $10,000 and, if the offence is a continuing one, to a further fine not exceeding $500 for every day on which it has continued.
 
 <details><summary>Amendment history</summary>
 
 - Section 109: replaced, on 19 December 2006, by [section 11](../2006/86-health-amendment-act-2006.md#DLM404650) of the Health Amendment Act 2006 (2006 No 86).
+- Section 109(3)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -5403,7 +5413,7 @@ If any person on board any ship, or arriving by any aircraft, is found to be suf
 
 (3) If the order is not complied with,—
 
-- (a) the master or pilot commits an offence, and is liable to a fine not exceeding $10,000; and
+- (a) the master or pilot commits an offence, and is liable on conviction to a fine not exceeding $10,000; and
 - (b) the medical officer of health or a health protection officer may have the craft cleansed, fumigated, disinfected, or treated (whether in accordance with the order or otherwise).
 
 (4) All expenses incurred by the Crown in acting under subsection (3)(b) are recoverable from the owner or agents of the craft as a debt due to the Crown.
@@ -5417,6 +5427,7 @@ If any person on board any ship, or arriving by any aircraft, is found to be suf
 <details><summary>Amendment history</summary>
 
 - Section 110: replaced, on 19 December 2006, by [section 11](../2006/86-health-amendment-act-2006.md#DLM404650) of the Health Amendment Act 2006 (2006 No 86).
+- Section 110(3)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -5441,11 +5452,11 @@ If any person on board any ship, or arriving by any aircraft, is found to be suf
 
 #### 112 Offences
 
-(1) The master of any ship who permits any person liable to quarantine to leave that ship without the authority of the medical officer of health or health protection officer commits an offence and is liable, on summary conviction before a District Court Judge, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $2,000, or to both.
+(1) The master of any ship who permits any person liable to quarantine to leave that ship without the authority of the medical officer of health or health protection officer commits an offence and is liable, on conviction before a District Court Judge, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $2,000, or to both.
 
-(2) Every person on any ship who, being liable to quarantine, leaves the ship without the authority of the medical officer of health or health protection officer commits an offence and is liable on summary conviction before a District Court Judge to imprisonment for a term not exceeding 3 months or to a fine not exceeding $2,000 or to both. Every person who commits an offence against this subsection may be arrested without warrant by any constable, or by the medical officer of health or any person authorised by him in that behalf, and may be taken in custody to the ship or to any hospital or place of isolation, and may be detained until he is released from quarantine pursuant to [section 98](#DLM307481).
+(2) Every person on any ship who, being liable to quarantine, leaves the ship without the authority of the medical officer of health or health protection officer commits an offence and is liable on conviction before a District Court Judge to imprisonment for a term not exceeding 3 months or to a fine not exceeding $2,000 or to both. Every person who commits an offence against this subsection may be arrested without warrant by any constable, or by the medical officer of health or any person authorised by him in that behalf, and may be taken in custody to the ship or to any hospital or place of isolation, and may be detained until he is released from quarantine pursuant to [section 98](#DLM307481).
 
-(3) Every person arriving by any aircraft who, being liable to quarantine, leaves the aerodrome, or that part of the aerodrome in which passengers are lawfully detained pending the granting of pratique, or any place where he is lawfully detained pending his release from quarantine, without the authority of the medical officer of health commits an offence and is liable, on summary conviction before a District Court Judge, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $2,000, or to both. Every person who commits an offence against this subsection may be arrested without warrant by any constable, or by the medical officer of health or any person authorised by him in that behalf, and may be taken in custody to that aerodrome or place or to any hospital or place of isolation, and may be detained there until he is released from quarantine pursuant to [section 98](#DLM307481).
+(3) Every person arriving by any aircraft who, being liable to quarantine, leaves the aerodrome, or that part of the aerodrome in which passengers are lawfully detained pending the granting of pratique, or any place where he is lawfully detained pending his release from quarantine, without the authority of the medical officer of health commits an offence and is liable, on conviction before a District Court Judge, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $2,000, or to both. Every person who commits an offence against this subsection may be arrested without warrant by any constable, or by the medical officer of health or any person authorised by him in that behalf, and may be taken in custody to that aerodrome or place or to any hospital or place of isolation, and may be detained there until he is released from quarantine pursuant to [section 98](#DLM307481).
 
 (4) Every person commits an offence against this Act who contravenes or fails to comply in any respect with any provision of this Part or with any requirement or direction of the medical officer of health or health protection officer pursuant to any such provision.
 
@@ -5453,12 +5464,15 @@ If any person on board any ship, or arriving by any aircraft, is found to be suf
 
 <details><summary>Amendment history</summary>
 
+- Section 112(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 112(1): amended, on 26 July 1988, pursuant to [section 2(5)](../1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
 - Section 112(1): amended, on 1 April 1983, by section 4(2) of the Health Amendment Act 1982 (1982 No 34).
 - Section 112(1): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 112(1): amended, on 30 November 1979, by section 9 of the Health Amendment Act 1979 (1979 No 64).
 - Section 112(2): replaced, on 1 April 1983, by section 4(2) of the Health Amendment Act 1982 (1982 No 34).
+- Section 112(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 112(2): amended, on 26 July 1988, pursuant to [section 2(5)](../1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
+- Section 112(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 112(3): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 112(3): amended, on 30 November 1979, by section 9 of the Health Amendment Act 1979 (1979 No 64).
 - Section 112(4): replaced, on 1 April 1983, by section 4(2) of the Health Amendment Act 1982 (1982 No 34).
@@ -6438,11 +6452,12 @@ The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/
 
 (2) Every person commits an offence against this Act who, without reasonable excuse, fails to make available any information or specimens that the person is required to make available under any of [sections 112ZB](#DLM307946), [112ZC](#DLM307948), and [112ZD](#DLM307950).
 
-(3) Every person who commits an offence under subsection (2) is liable on summary conviction to a fine not exceeding $10,000.
+(3) Every person who commits an offence under subsection (2) is liable on conviction to a fine not exceeding $10,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 112ZP: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
+- Section 112ZP(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -7188,12 +7203,13 @@ If in the performance of any duty imposed on him by or pursuant to this Act the 
 
 #### 136 General penalty for offences
 
-Every person who commits an offence against this Act, or against any regulations made under this Act, for which no penalty is provided elsewhere than in this section is liable to a fine not exceeding $500 and, if the offence is a continuing one, to a further fine not exceeding $50 for every day on which the offence has continued.
+Every person who commits an offence against this Act, or against any regulations made under this Act, for which no penalty is provided elsewhere than in this section is liable on conviction to a fine not exceeding $500 and, if the offence is a continuing one, to a further fine not exceeding $50 for every day on which the offence has continued.
 
 1917 No 24 s 11; 1920 No 45 s 145(1)
 
 <details><summary>Amendment history</summary>
 
+- Section 136: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 136: amended, on 30 November 1979, by section 9 of the Health Amendment Act 1979 (1979 No 64).
 
 </details>
@@ -7202,9 +7218,13 @@ Every person who commits an offence against this Act, or against any regulations
 
 #### 137 Offences punishable on summary conviction
 
-Every offence against this Act or against any regulations or bylaws made under this Act shall be punishable on summary conviction.
+<details><summary>Amendment history</summary>
 
-1917 No 24 s 11; 1920 No 45 s 145(2)
+- Section 137: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1412376"></a>
 
@@ -8217,6 +8237,8 @@ Education Amendment Act 2013 (2013 No 34): [section 44](https://github.com/joshm
 [Infectious and Notifiable Diseases Order 2012](../../../secondary-legislation/pco-drafted/2012/339-infectious-and-notifiable-diseases-order-2012.md#DLM4865546) (SR 2012/339)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 330](../2012/24-search-and-surveillance-act-2012.md#DLM2137130)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Environmental Protection Authority Act 2011 (2011 No 14): [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997)
 
