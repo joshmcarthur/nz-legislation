@@ -10,9 +10,9 @@ gazetted: "1989-02-23"
 
 # Disputes Tribunals Rules 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1989/34/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1989/34/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 1 July 2013
 
 Paul Reeves, Governor-General
 
@@ -91,21 +91,17 @@ A memorandum of the parties' agreement, pursuant to [section 13(1)](../../../act
 
 (1) The following fee is payable to the Tribunal at the time of the lodging of a claim:
 
-- (a) $36.30, if the total amount in respect of which an order of a Tribunal is sought under the claim is less than $1,000:
-- (b) $60.40, if the total amount in respect of which an order of a Tribunal is sought under the claim is $1,000 or more but less than $5,000:
-- (c) $120.80, if the total amount in respect of which an order of a Tribunal is sought under the claim is $5,000 or more.
+- (a) $45, if the total amount in respect of which an order of a Tribunal is sought under the claim is less than $2,000:
+- (b) $90, if the total amount in respect of which an order of a Tribunal is sought under the claim is $2,000 or more but less than $5,000:
+- (c) $180, if the total amount in respect of which an order of a Tribunal is sought under the claim is $5,000 or more.
 
-(2) No fee shall be payable in respect of any claim lodged pursuant to [rule 26(3)(b)](#DLM128883).
+(2) No fee is payable in respect of any claim lodged under [rule 26(3)(b)](#DLM128883).
 
-(3) The fees prescribed by this rule are inclusive of goods and services tax under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034).
+(3) The fees prescribed by this rule are inclusive of goods and services tax.
 
 <details><summary>Amendment history</summary>
 
-- Rule 5(1): substituted, on 15 October 2001, by [rule 3](../2001/107-disputes-tribunals-amendment-rules-2001.md#DLM29952) of the  Disputes Tribunals Amendment Rules 2001 (SR 2001/107).
-- Rule 5(1)(a): amended, on 1 July 2011, by [rule 4(1)](../2011/159-disputes-tribunals-amendment-rules-no-2-2011.md#DLM3744207) of the Disputes Tribunals Amendment Rules (No 2) 2011 (SR 2011/159).
-- Rule 5(1)(b): amended, on 1 July 2011, by [rule 4(2)](../2011/159-disputes-tribunals-amendment-rules-no-2-2011.md#DLM3744207) of the Disputes Tribunals Amendment Rules (No 2) 2011 (SR 2011/159).
-- Rule 5(1)(c): amended, on 1 July 2011, by [rule 4(3)](../2011/159-disputes-tribunals-amendment-rules-no-2-2011.md#DLM3744207) of the Disputes Tribunals Amendment Rules (No 2) 2011 (SR 2011/159).
-- Rule 5(2): amended, on 13 September 1999, by [rule 4(2)](../1999/245-disputes-tribunals-amendment-rules-1999.md#DLM290646) of the Disputes Tribunals Amendment Rules 1999 (SR 1999/245).
+- Rule 5: replaced, on 1 July 2013, by [rule 4](../2013/212-disputes-tribunals-fees-amendment-rules-2013.md#DLM5183412) of the Disputes Tribunals (Fees) Amendment Rules 2013 (SR 2013/212).
 
 </details>
 
@@ -229,13 +225,13 @@ Where, pursuant to [section 25(1)(a)](../../../act/public/1988/110-disputes-trib
 
 #### 18 Failure to give evidence
 
-(1) Every person commits an offence against these rules and is liable on summary conviction to a fine not exceeding $500 who—
+(1) Every person commits an offence against these rules and is liable on conviction to a fine not exceeding $500 who—
 
 - (a) has been duly served in accordance with these rules with a summons issued under [rule 14](#DLM128865); and
 - (b) has been paid or tendered the sum specified in [rule 15(2)](#DLM128866); and
 - (c) fails without sufficient cause to comply with the directions of the summons or with the requirements of [rule 16](#DLM128867) in respect of the summons.
 
-(2) Every person commits an offence against these rules and is liable on summary conviction to a fine not exceeding $500 who—
+(2) Every person commits an offence against these rules and is liable on conviction to a fine not exceeding $500 who—
 
 - (a) is present at any proceedings before a Tribunal (whether or not as a result of the service of any summons on that person); and
 - (b) is required to give evidence in the proceedings; and
@@ -244,6 +240,13 @@ Where, pursuant to [section 25(1)(a)](../../../act/public/1988/110-disputes-trib
   - (ii) to give evidence in the proceedings.
 
 (3) The payment of a fine shall not release a person from any liability under any other action for failing to comply with the directions of a summons issued under [rule 14](#DLM128865).
+
+<details><summary>Amendment history</summary>
+
+- Rule 18(1): amended, on 1 July 2013, by [rule 4](../2013/179-disputes-tribunals-amendment-rules-2013.md#DLM5185116) of the Disputes Tribunals Amendment Rules 2013 (SR 2013/179).
+- Rule 18(2): amended, on 1 July 2013, by [rule 4](../2013/179-disputes-tribunals-amendment-rules-2013.md#DLM5185116) of the Disputes Tribunals Amendment Rules 2013 (SR 2013/179).
+
+</details>
 
 ### Adjournments
 
@@ -2023,7 +2026,7 @@ Date of notification in *Gazette*: 23 February 1989.
 
 ### 1 General
 
-This is a reprint of the Disputes Tribunals Rules 1989. The reprint incorporates all the amendments to the rules as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Disputes Tribunals Rules 1989. The reprint incorporates all the amendments to the rules as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2064,15 +2067,15 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-[Disputes Tribunals Amendment Rules 2012](../2012/213-disputes-tribunals-amendment-rules-2012.md#DLM4631800) (SR 2012/213)
+[Disputes Tribunals (Fees) Amendment Rules 2013](../2013/212-disputes-tribunals-fees-amendment-rules-2013.md#DLM5183404) (SR 2013/212)
 
-[Disputes Tribunals Amendment Rules (No 2) 2011](../2011/159-disputes-tribunals-amendment-rules-no-2-2011.md#DLM3744200) (SR 2011/159)
+[Disputes Tribunals Amendment Rules 2013](../2013/179-disputes-tribunals-amendment-rules-2013.md#DLM5185108) (SR 2013/179)
+
+[Disputes Tribunals Amendment Rules 2012](../2012/213-disputes-tribunals-amendment-rules-2012.md#DLM4631800) (SR 2012/213)
 
 [Disputes Tribunals Amendment Rules 2011](../2011/104-disputes-tribunals-amendment-rules-2011.md#DLM3651124) (SR 2011/104)
 
 State Sector Amendment Act 2003 (2003 No 41): [sections 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md), [14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md)
-
-[Disputes Tribunals Amendment Rules 2001](../2001/107-disputes-tribunals-amendment-rules-2001.md#DLM29943) (SR 2001/107)
 
 [Disputes Tribunals Amendment Rules 1999](../1999/245-disputes-tribunals-amendment-rules-1999.md#DLM290637) (SR 1999/245)
 
