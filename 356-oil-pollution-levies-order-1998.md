@@ -10,9 +10,9 @@ gazetted: "1998-11-19"
 
 # Oil Pollution Levies Order 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/356-oil-pollution-levies-order-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/356-oil-pollution-levies-order-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/356-oil-pollution-levies-order-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/356/en/2005-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/356-oil-pollution-levies-order-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/356-oil-pollution-levies-order-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/356-oil-pollution-levies-order-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/356/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2005
+**Version as at:** 1 July 2013
 
 Michael Hardie Boys, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This order is administered by the Ministry of Transport.
+
+<details><summary>Amendment history</summary>
+
+- Oil Pollution Levies Order 1998: revoked, on 1 July 2013, by [clause 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/154-maritime-transport-oil-pollution-levies-order-2013.md) of the Maritime Transport (Oil Pollution Levies) Order 2013 (SR 2013/154).
+
+</details>
 
 Pursuant to [section 333(1)](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM337853) of the Maritime Transport Act 1994, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, and on the recommendation of the Minister of Transport whose recommendation has been made at the request and with the concurrence of the Maritime Safety Authority and who is satisfied that—
 
@@ -380,9 +386,9 @@ Date of notification in *Gazette*: 19 November 1998.
 
 ### 1 General
 
-This is a reprint of the Oil Pollution Levies Order 1998. The reprint incorporates all the amendments to the order as at 1 July 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Oil Pollution Levies Order 1998. The reprint incorporates all the amendments to the order as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -420,6 +426,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Maritime Transport (Oil Pollution Levies) Order 2013 (SR 2013/154): [clause 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/154-maritime-transport-oil-pollution-levies-order-2013.md)
 
 Maritime Transport Amendment Act 2004 (2004 No 98): [section 11(4)](../../../act/public/2004/98-maritime-transport-amendment-act-2004.md#DLM322600)
 
