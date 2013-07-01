@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2013-06-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 June 2013
+**Version as at:** 1 July 2013
 
 **Assent:** 8 December 1998
 
@@ -440,7 +440,7 @@ in which case **owner** means the person who, but for the bailment or letting on
 
 **private analyst** means a person qualified by academic or technical training in chemical or biochemical analysis; and includes a body corporate or organisation that employs such a person
 
-**proceedings**, in relation to an infringement offence, means proceedings under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742); and includes the issue of an infringement notice under [section 139](#DLM435155)
+**proceedings**, in relation to an infringement offence, means proceedings under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) or the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742); and includes the issue of an infringement notice under [section 139](#DLM435155)
 
 **qualifying bylaw** means a bylaw made by a road controlling authority under [section 22AB(1)(a)](#DLM2609705) of this Act, or [section 145](../2002/84-local-government-act-2002.md#DLM172978) of the Local Government Act 2002 for the stated purpose of—
 
@@ -817,6 +817,7 @@ used on a road for the purpose of traffic control
 - Section 2(1) **positive evidential breath test**: repealed, on 7 August 2011, by [section 4(9)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **premises**: amended, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) **prescription medicine**: inserted, on 1 November 2009, by [section 5(3)](../2009/17-land-transport-amendment-act-2009.md#DLM2014910) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 2(1) **proceedings**: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 2(1) **qualifying bylaw**: inserted, on 1 December 2009, by [section 4(1)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095518) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 2(1) **qualifying bylaw**: amended, on 10 May 2011, by [section 4(10)(a)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **qualifying bylaw**: amended, on 10 May 2011, by [section 4(10)(b)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
@@ -3102,7 +3103,7 @@ The Agency may, in accordance with the rules, approve or revoke an alternative m
 - (a) the maximum penalty is imprisonment for a term not exceeding 3 months or a fine not exceeding $4,500; and
 - (b) the court must order the person to be disqualified from holding or obtaining a driver licence for 6 months or more.
 
-(4) If a person commits a third or subsequent offence against subsection (1) (whether or not of the same kind of offence as the previous offences), the person commits an indictable offence and on conviction—
+(4) If a person is convicted of a third or subsequent offence against subsection (1) (whether or not of the same kind of offence as the previous offences),—
 
 - (a) the maximum penalty is imprisonment for a term not exceeding 2 years or a fine not exceeding $6,000; and
 - (b) the court must order the person to be disqualified from holding or obtaining a driver licence for 1 year or more.
@@ -3122,6 +3123,7 @@ The Agency may, in accordance with the rules, approve or revoke an alternative m
 - Section 32(2)(b): amended, on 16 January 2006, by [section 21(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352549) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 32(2)(b)(i): substituted, on 16 January 2006, by [section 21(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352549) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 32(2)(b)(ii): substituted, on 16 January 2006, by [section 21(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352549) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 32(4): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3193,7 +3195,7 @@ The Agency may, in accordance with the rules, approve or revoke an alternative m
 
 #### 36 Contravention of section 7 or section 22 involving injury
 
-(1) A person commits an indictable offence if the person—
+(1) A person commits an offence if the person—
 
 - (a) drives or causes to be driven a motor vehicle recklessly and by that act or omission causes an injury to another person; or
 - (b) drives or causes a motor vehicle to be driven at a speed or in a manner which, having regard to all the circumstances, is or might be dangerous to the public or to a person and by that act or omission causes an injury to another person; or
@@ -3212,6 +3214,7 @@ The Agency may, in accordance with the rules, approve or revoke an alternative m
 
 - Section 36 heading: amended, on 10 May 2011, by [section 19(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231179) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 36(1): substituted, on 22 June 2005, by [section 23](../2005/77-land-transport-amendment-act-2005.md#DLM352552) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 36(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 36(1)(a): amended, on 10 May 2011, by [section 19(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231179) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 36(1)(b): amended, on 10 May 2011, by [section 19(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231179) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
@@ -3221,7 +3224,7 @@ The Agency may, in accordance with the rules, approve or revoke an alternative m
 
 #### 36AA Contravention of section 7 by causing death of another person
 
-(1) A person commits an indictable offence if the person—
+(1) A person commits an offence if the person—
 
 - (a) drives or causes to be driven a motor vehicle recklessly and by that act or omission causes the death of another person; or
 - (b) drives or causes a motor vehicle to be driven at a speed or in a manner that, having regard to all the circumstances, is or might be dangerous to the public or to a person and, by that act or omission, causes the death of another person.
@@ -3236,6 +3239,7 @@ The Agency may, in accordance with the rules, approve or revoke an alternative m
 <details><summary>Amendment history</summary>
 
 - Section 36AA: inserted, on 10 May 2011, by [section 20](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231180) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 36AA(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3251,31 +3255,29 @@ The Agency may, in accordance with the rules, approve or revoke an alternative m
   - (ii) any other substance likely to cause a vehicle to undergo loss of traction; or
 - (c) without reasonable excuse, operates a motor vehicle on a road in a manner that causes the vehicle to undergo sustained loss of traction in contravention of [section 22A(3)](#DLM434542).
 
-(2) A person commits an indictable offence if the person commits an offence against subsection (1)(a) or (c) and by that act or omission causes—
+(2) A person who commits an offence against subsection (1)(a) or (c) and by that act or omission causes an injury to another person—
 
-- (a) an injury to another person; or
-- (b) the death of another person.
+- (a) is liable on conviction to imprisonment for a term not exceeding 5 years or a fine not exceeding $20,000; and
+- (b) the court must order the person to be disqualified from holding or obtaining a driver licence for 1 year or more.
 
-(3) If a person is convicted of an indictable offence specified—
+(3) A person who commits an offence against subsection (1)(a) or (c) and by the act or omission causes the death of another person—
 
-- (a) under subsection (2)(a),—
-  - (i) the person is liable to imprisonment for a term not exceeding 5 years or a fine not exceeding $20,000; and
-  - (ii) the court must order the person to be disqualified from holding or obtaining a driver licence for 1 year or more:
-- (b) under subsection (2)(b),—
-  - (i) the person is liable to imprisonment for a term not exceeding 10 years or a fine not exceeding $20,000; and
-  - (ii) the court must order the person to be disqualified from holding or obtaining a driver licence for 1 year or more.
+- (a) is liable on conviction to imprisonment for a term not exceeding 10 years or a fine not exceeding $20,000; and
+- (b) the court must order the person to be disqualified from holding or obtaining a driver licence for 1 year or more.
 
-(4) A person who commits an offence against subsection (1)(a) or (c) that is not an indictable offence is liable to the penalties set out in [section 35(2)](#DLM434650), and section 35(2) and (3)  apply as if the offence were an offence against section 35(1)(a) (operating a motor vehicle recklessly on a road).
+(4) A person who commits an offence against subsection (1)(a) or (c) but does not, by that act or omission, cause injury to, or the death of, another person is liable on conviction to the penalties set out in [section 35(2)](#DLM434650), and section 35(2) and (3)  apply as if the offence were an offence against section 35(1)(a) (operating a motor vehicle recklessly on a road).
 
-(5) A person who commits an offence against subsection (1)(b) is liable to a fine not exceeding $3,000.
+(5) A person who commits an offence against subsection (1)(b) is liable on conviction to a fine not exceeding $3,000.
 
 (6) The imposition of a mandatory disqualification under this section is subject to [section 81](#DLM434887).
 
 <details><summary>Amendment history</summary>
 
 - Section 36A: inserted, on 2 May 2003, by [section 6](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187883) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
-- Section 36A(2): substituted, on 10 May 2011, by [section 21(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231182) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 36A(3): substituted, on 10 May 2011, by [section 21(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231182) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 36A(2): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 36A(3): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 36A(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 36A(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 36A(6): added, on 10 May 2011, by [section 21(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231182) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
@@ -3357,7 +3359,7 @@ If a person commits an offence specified under [section 35](#DLM434650) or [36](
 
 #### 39 Aggravated careless use of vehicle causing injury or death
 
-(1) A person commits an indictable offence if the person causes bodily injury to or the death of a person by carelessly using a motor vehicle while—
+(1) A person commits an offence if the person causes bodily injury to or the death of a person by carelessly using a motor vehicle while—
 
 - (a) driving the motor vehicle at a speed exceeding the applicable speed limit; or
 - (b) driving the motor vehicle in such a manner as to commit an offence against the regulations or the rules concerning the manner in which a driver may overtake another vehicle or concerning the part of the road on which a driver may drive his or her motor vehicle.
@@ -3370,6 +3372,12 @@ If a person commits an offence specified under [section 35](#DLM434650) or [36](
 (3) The imposition of a mandatory disqualification under this section is subject to [section 81](#DLM434887).
 
 1962 No 135 [ss 30AA(2), (2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [56(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 39(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Offences relating to rules
 
@@ -3694,7 +3702,7 @@ A court may impose a fine for an infringement offence, other than an overloading
 - (a) the maximum penalty is imprisonment for a term not exceeding 3 months or a fine not exceeding $4,500; and
 - (b) the court must order the person to be disqualified from holding or obtaining a driver licence for 6 months or more.
 
-(4) If a person commits a third or subsequent offence against subsection (1) or subsection (2) or any of [sections 57A(1)](#DLM2507342), [58(1)](#DLM434697), [60(1)](#DLM434802), or [61(1) or (2)](#DLM434807) (whether or not that offence is of the same kind as the person's first or second offence against any of those provisions), the person commits an indictable offence and on conviction—
+(4) If a person is convicted of a third or subsequent offence against subsection (1) or subsection (2), or any of [sections 57A(1)](#DLM2507342), [58(1)](#DLM434697), [60(1)](#DLM434802), or [61(1) or (2)](#DLM434807) (whether or not that offence is of the same kind as the person's first or second offence against any of those provisions),—
 
 - (a) the maximum penalty is imprisonment for a term not exceeding 2 years or a fine not exceeding $6,000; and
 - (b) the court must order the person to be disqualified from holding or obtaining a driver licence for more than 1 year.
@@ -3709,9 +3717,7 @@ A court may impose a fine for an infringement offence, other than an overloading
 
 <details><summary>Amendment history</summary>
 
-- Section 56(4): amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 56(4): amended, on 16 January 2006, by [section 31(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352565) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 56(4)(b): amended, on 16 January 2006, by [section 31(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352565) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 56(4): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 56(4A): inserted, on 16 January 2006, by [section 31(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352565) of the Land Transport Amendment Act 2005 (2005 No 77).
 
 </details>
@@ -3748,18 +3754,18 @@ A court may impose a fine for an infringement offence, other than an overloading
 
 #### 57AA Contravention of specified breath or blood alcohol limit by holder of alcohol interlock licence or zero alcohol licence
 
-(1) A person who holds an alcohol interlock licence or a zero alcohol licence commits a summary offence if the person drives or attempts to drive a motor vehicle on a road while the person’s breath, as ascertained by an evidential breath test subsequently undergone by the person under [section 69](#DLM434828), contains alcohol but the proportion of alcohol does not exceed 400 micrograms of alcohol per litre of breath.
+(1) A person who holds an alcohol interlock licence or a zero alcohol licence commits an offence if the person drives or attempts to drive a motor vehicle on a road while the person’s breath, as ascertained by an evidential breath test subsequently undergone by the person under [section 69](#DLM434828), contains alcohol but the proportion of alcohol does not exceed 400 micrograms of alcohol per litre of breath.
 
-(2) A person who holds an alcohol interlock licence or a zero alcohol licence commits a summary offence if the person drives or attempts to drive a motor vehicle on a road while the person’s blood, as ascertained from an analysis of a blood specimen subsequently taken from the person under [section 72](#DLM434833) or [73](#DLM434836), contains alcohol but the proportion of alcohol does not exceed 80 milligrams of alcohol per 100 millilitres of blood.
+(2) A person who holds an alcohol interlock licence or a zero alcohol licence commits an offence if the person drives or attempts to drive a motor vehicle on a road while the person’s blood, as ascertained from an analysis of a blood specimen subsequently taken from the person under [section 72](#DLM434833) or [73](#DLM434836), contains alcohol but the proportion of alcohol does not exceed 80 milligrams of alcohol per 100 millilitres of blood.
 
 (3) If a person is convicted of an offence against subsection (1) or (2),—
 
 - (a) the maximum penalty is imprisonment for a term not exceeding 3 months or a fine not exceeding $2,250; and
 - (b) the court must order the person to be disqualified from holding or obtaining a driver licence for 3 months or more.
 
-(4) A person who holds an alcohol interlock licence or a zero alcohol licence commits an indictable offence if the person drives or attempts to drive a motor vehicle on a road while the proportion of alcohol in the person’s breath, as ascertained by an evidential breath test subsequently undergone by the person under [section 69](#DLM434828), exceeds 400 micrograms of alcohol per litre of breath.
+(4) A person who holds an alcohol interlock licence or a zero alcohol licence commits an offence if the person drives or attempts to drive a motor vehicle on a road while the proportion of alcohol in the person’s breath, as ascertained by an evidential breath test subsequently undergone by the person under [section 69](#DLM434828), exceeds 400 micrograms of alcohol per litre of breath.
 
-(5) A person who holds an alcohol interlock licence or a zero alcohol licence commits an indictable offence if the person drives or attempts to drive a motor vehicle on a road while the proportion of alcohol in the person’s blood, as ascertained from an analysis of a blood specimen subsequently taken from the person under [section 72](#DLM434833) or [73](#DLM434836), exceeds 80 milligrams of alcohol per 100 millilitres of blood.
+(5) A person who holds an alcohol interlock licence or a zero alcohol licence commits an offence if the person drives or attempts to drive a motor vehicle on a road while the proportion of alcohol in the person’s blood, as ascertained from an analysis of a blood specimen subsequently taken from the person under [section 72](#DLM434833) or [73](#DLM434836), exceeds 80 milligrams of alcohol per 100 millilitres of blood.
 
 (6) If a person is convicted of an offence against subsection (4) or (5),—
 
@@ -3771,6 +3777,10 @@ A court may impose a fine for an infringement offence, other than an overloading
 <details><summary>Amendment history</summary>
 
 - Section 57AA: inserted, on 10 September 2012, by [section 26](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231188) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 57AA(1): amended, on 1 July 2013, pursuant to [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 57AA(2): amended, on 1 July 2013, pursuant to [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 57AA(4): amended, on 1 July 2013, pursuant to [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 57AA(5): amended, on 1 July 2013, pursuant to [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3788,7 +3798,7 @@ A court may impose a fine for an infringement offence, other than an overloading
 - (a) the maximum penalty is imprisonment for a term not exceeding 3 months or a fine not exceeding $4,500; and
 - (b) the court must order the person to be disqualified from holding or obtaining a driver licence for 6 months or more.
 
-(3) If a person commits a third or subsequent offence against subsection (1) or any of [sections 56(1)](#DLM434692), 56(2), [58(1)](#DLM434697), [60(1)](#DLM434802), [61(1)](#DLM434807), and 61(2) (whether or not that offence is of the same kind as the person’s first or second offence against any of those provisions), the person commits an indictable offence and on conviction—
+(3) If a person is convicted of a third or subsequent offence against subsection (1) or any of [sections 56(1)](#DLM434692), 56(2), [58(1)](#DLM434697), [60(1)](#DLM434802), [61(1)](#DLM434807), and 61(2) (whether or not that offence is of the same kind as the person's first or second offence against any of those provisions),—
 
 - (a) the maximum penalty is imprisonment for a term not exceeding 2 years or a fine not exceeding $6,000; and
 - (b) the court must order the person to be disqualified from holding or obtaining a driver licence for more than 1 year.
@@ -3804,6 +3814,7 @@ A court may impose a fine for an infringement offence, other than an overloading
 - Section 57A: inserted, on 1 November 2009, by [section 7](../2009/17-land-transport-amendment-act-2009.md#DLM2014928) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 57A heading: amended, on 1 November 2009, by [section 13(1)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2475704) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 57A(1)(b): substituted, on 1 November 2009, by [section 13(2)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2475704) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 57A(3): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3823,7 +3834,7 @@ A court may impose a fine for an infringement offence, other than an overloading
 - (a) the maximum penalty is imprisonment for a term not exceeding 3 months or a fine not exceeding $4,500; and
 - (b) the court must order the person to be disqualified from holding or obtaining a driver licence for 6 months or more.
 
-(3) If a person commits a third or subsequent offence against subsection (1) or any of [sections 56(1)](#DLM434692), 56(2), [57A(1)](#DLM2507342), [60(1)](#DLM434802), and [61(1) and (2)](#DLM434807) (whether or not that offence is of the same kind as the person's first or second offence against any of those provisions), the person commits an indictable offence and on conviction—
+(3) If a person is convicted of a third or subsequent offence against subsection (1) or any of [sections 56(1)](#DLM434692), 56(2), [57A(1)](#DLM2507342), [60(1)](#DLM434802), and [61(1) and (2)](#DLM434807) (whether or not that offence is of the same kind as the person's first or second offence against any of those provisions),—
 
 - (a) the maximum penalty is imprisonment for a term not exceeding 2 years or a fine not exceeding $6,000; and
 - (b) the court must order the person to be disqualified from holding or obtaining a driver licence for more than 1 year.
@@ -3841,9 +3852,7 @@ A court may impose a fine for an infringement offence, other than an overloading
 - Section 58(1): substituted, on 1 November 2009, by [section 8](../2009/17-land-transport-amendment-act-2009.md#DLM2165124) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 58(1)(b): amended, on 9 August 2011, by [section 12(3)](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM2827723) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 - Section 58(1A): inserted, on 1 November 2009, by [section 8](../2009/17-land-transport-amendment-act-2009.md#DLM2165124) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 58(3): amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 58(3): amended, on 16 January 2006, by [section 32(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352566) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 58(3)(b): amended, on 16 January 2006, by [section 32(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352566) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 58(3): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 58(3A): inserted, on 16 January 2006, by [section 32(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352566) of the Land Transport Amendment Act 2005 (2005 No 77).
 
 </details>
@@ -3894,7 +3903,7 @@ A court may impose a fine for an infringement offence, other than an overloading
 - (a) the maximum penalty is imprisonment for a term not exceeding 3 months or a fine not exceeding $4,500; and
 - (b) the court must order the person to be disqualified from holding or obtaining a driver licence for 6 months or more.
 
-(3) If a person commits a third or subsequent offence against subsection (1) or any of [sections 56(1),](#DLM434692) 56(2), [57A(1)](#DLM2507342), [58(1)](#DLM434697), and [61(1) and (2)](#DLM434807) (whether or not that offence is of the same kind as the person's first or second offence against any of those provisions), the person commits an indictable offence and on conviction—
+(3) If a person is convicted of a third or subsequent offence against subsection (1) or any of [sections 56(1)](#DLM434807), 56(2), [57A(1)](#DLM2507342), [58(1)](#DLM434697), and [61(1) and (2)](#DLM434807) (whether or not that offence is of the same kind as the person's first or second offence against any of those provisions),—
 
 - (a) the maximum penalty is imprisonment for a term not exceeding 2 years or a fine not exceeding $6,000; and
 - (b) the court must order the person to be disqualified from holding or obtaining a driver licence for more than 1 year.
@@ -3914,9 +3923,7 @@ A court may impose a fine for an infringement offence, other than an overloading
 - Section 60(1)(c): amended, on 1 November 2009, by [section 10(2)](../2009/17-land-transport-amendment-act-2009.md#DLM2014932) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 60(1)(c): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 60(1)(d): added, on 1 November 2009, by [section 10(2)](../2009/17-land-transport-amendment-act-2009.md#DLM2014932) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 60(3): amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 60(3): amended, on 16 January 2006, by [section 33(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352567) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 60(3)(b): amended, on 16 January 2006, by [section 33(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352567) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 60(3): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 60(3A): inserted, on 16 January 2006, by [section 33(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352567) of the Land Transport Amendment Act 2005 (2005 No 77).
 
 </details>
@@ -3925,12 +3932,12 @@ A court may impose a fine for an infringement offence, other than an overloading
 
 #### 61 Person in charge of motor vehicle causing injury or death
 
-(1) A person commits an indictable offence if the person is in charge of a motor vehicle and causes bodily injury to or the death of a person while—
+(1) A person commits an offence if the person is in charge of a motor vehicle and causes bodily injury to or the death of a person while—
 
 - (a) the proportion of alcohol in the breath of the person in charge, as ascertained by an evidential breath test subsequently undergone by that person under [section 69](#DLM434828), exceeds 400 micrograms of alcohol per litre of breath; or
 - (b) the proportion of alcohol in the blood of the person in charge, as ascertained from an analysis of a blood specimen subsequently taken from that person under [section 72](#DLM434833) or [section 73](#DLM434836), exceeds 80 milligrams of alcohol per 100 millilitres of blood.
 
-(2) A person commits an indictable offence if the person is in charge of a motor vehicle and causes bodily injury to, or the death of, a person—
+(2) A person commits an offence if the person is in charge of a motor vehicle and causes bodily injury to, or the death of, a person—
 
 - (a) while under the influence of drink or a drug, or both, to such an extent as to be incapable of having proper control of the vehicle; or
 - (b) if the blood of the person in charge, as ascertained from an analysis of a blood specimen subsequently taken under [section 73](#DLM434836), contains evidence of the use of a controlled drug specified in [Schedule 1](../1975/116-misuse-of-drugs-act-1975.md#DLM436576) of the Misuse of Drugs Act 1975; or
@@ -3962,8 +3969,10 @@ A court may impose a fine for an infringement offence, other than an overloading
 
 <details><summary>Amendment history</summary>
 
+- Section 61(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 61(1): amended, on 16 January 2006, by [section 34(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352568) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 61(2): substituted, on 1 November 2009, by [section 11](../2009/17-land-transport-amendment-act-2009.md#DLM2165125) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 61(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 61(2)(b): amended, on 9 August 2011, by [section 12(4)](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM2827723) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 - Section 61(2)(b): amended, on 10 May 2011, by [section 27(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231190) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 61(2)(c): added, on 10 May 2011, by [section 27(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231190) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
@@ -3983,14 +3992,14 @@ A court may impose a fine for an infringement offence, other than an overloading
 
 #### 62 Causing injury or death in circumstances to which section 61 does not apply
 
-(1) A person commits an indictable offence if the person causes bodily injury to or the death of a person by carelessly driving a motor vehicle (in a manner that is not an offence against [section 61](#DLM434807))—
+(1) A person commits an offence if the person causes bodily injury to or the death of a person by carelessly driving a motor vehicle (in a manner that is not an offence against [section 61](#DLM434807))—
 
 - (a) while under the influence of drink or a drug, or both; or
 - (b) if the blood of the person driving, as ascertained from an analysis of a blood specimen subsequently taken under [section 73](#DLM434836), contains evidence of the use of a controlled drug specified in [Schedule 1](../1975/116-misuse-of-drugs-act-1975.md#DLM436576) of the Misuse of Drugs Act 1975.
 
 (1A) To avoid doubt, subsection (1)(b) does not limit subsection (1)(a).
 
-(1B) A person commits an indictable offence if—
+(1B) A person commits an offence if—
 
 - (a) the person causes bodily injury to, or the death of, a person by driving or attempting to drive a motor vehicle; and
 - (b) the person does not complete a compulsory impairment test in a manner satisfactory to an enforcement officer, who is trained to give the test, when required to do so by an enforcement officer under [section 71A](#DLM2507824); and
@@ -4008,9 +4017,11 @@ A court may impose a fine for an infringement offence, other than an overloading
 <details><summary>Amendment history</summary>
 
 - Section 62(1): substituted, on 1 November 2009, by [section 12(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2165126) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 62(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 62(1)(b): amended, on 9 August 2011, by [section 12(5)](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM2827723) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 - Section 62(1A): inserted, on 1 November 2009, by [section 12(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2165126) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 62(1B): inserted, on 1 November 2009, by [section 12(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2165126) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 62(1B): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 62(1B)(c): substituted, on 1 November 2009, by [section 14](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2475705) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 62(2): amended, on 1 November 2009, by [section 12(2)](../2009/17-land-transport-amendment-act-2009.md#DLM2165126) of the Land Transport Amendment Act 2009 (2009 No 17).
 
@@ -4542,7 +4553,7 @@ Evidence of a controlled drug in a blood sample taken under [section 72](#DLM434
 
 - (a) be made in writing to the Commissioner not later than 28 days after—
   - (i) the date on which a summons in respect of an offence against this Act (which offence is an offence arising out of the circumstances in respect of which the blood specimen was taken) is served on the defendant; or
-  - (ii) if the defendant is arrested under a warrant under [section 19](../1957/87-summary-proceedings-act-1957.md#DLM311300) or [section 150](../1957/87-summary-proceedings-act-1957.md#DLM313142) of the Summary Proceedings Act 1957 in respect of any such offence, the date on which the defendant is so arrested; or
+  - (ii) if the defendant is arrested under a warrant under [section 34](../2011/81-criminal-procedure-act-2011.md#DLM3360077) of the Criminal Procedure Act 2011 in respect of any such offence, the date on which the defendant is so arrested; or
   - (iii) in any case to which subparagraph (i) or subparagraph (ii) does not apply, the date on which the defendant is first charged in court with any such offence; and
 - (b) state the full name and address and the occupation of the person and the date of the alleged offence; and
 - (c) identify the private analyst to whom the part of the blood specimen is to be sent and the address of the private analyst.
@@ -4563,7 +4574,7 @@ Evidence of a controlled drug in a blood sample taken under [section 72](#DLM434
 - Section 74(5)(b)(i): amended, on 5 November 2011, by [section 35(6)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231200) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 74(5)(b)(ii): substituted, on 5 November 2011, by [section 35(7)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231200) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 74(6): amended, on 5 November 2011, by [section 35(8)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231200) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 74(7)(a)(ii): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 74(7)(a)(ii): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 74(8): amended, on 5 November 2011, by [section 35(9)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231200) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
@@ -4638,7 +4649,7 @@ Evidence of a controlled drug in a blood sample taken under [section 72](#DLM434
 
 (1) An evidential breath-testing device must be supported by a certificate of compliance given under this section by a person authorised for the purpose by the Science Minister.
 
-(2) At any trial or defended hearing for an offence involving excess breath alcohol recorded by the device (being an offence committed on or after the commencement of this section), the prosecution must produce to the court a certified copy of the certificate of compliance. The certification must be given by a person authorised for the purpose by the Commissioner and must state that the copy is a true copy of the original certificate.
+(2) At any trial for an offence involving excess breath alcohol recorded by the device (being an offence committed on or after the commencement of this section), the prosecution must produce to the court a certified copy of the certificate of compliance. The certification must be given by a person authorised for the purpose by the Commissioner and must state that the copy is a true copy of the original certificate.
 
 (3) Subject to subsection (4), a certificate of compliance or a certified copy of it that is produced under subsection (2) is for all purposes conclusive evidence of the matters stated in the certificate, and neither the matters stated in the certificate nor the manufacturer's specifications for the device concerned may be challenged, called into question, or put in issue in any proceedings in respect of an offence involving excess breath alcohol recorded by the device.
 
@@ -4659,6 +4670,7 @@ Evidence of a controlled drug in a blood sample taken under [section 72](#DLM434
 <details><summary>Amendment history</summary>
 
 - Section 75A: inserted, on 29 December 2001, by [section 8](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128661) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
+- Section 75A(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -4795,7 +4807,7 @@ but this subsection does not apply in respect of a specimen destroyed under the 
 
 (2) The maximum penalty on conviction for an offence against subsection (1) is a fine not exceeding $10,000.
 
-(3) A person who is convicted of a second or subsequent offence against subsection (1) is liable on summary conviction to a fine not exceeding $25,000 and the court may, if it thinks appropriate, order any or every vehicle used under the transport service to be immediately impounded and held at a location that the Agency specifies, at the expense of the convicted person (which is in addition to the fine and any other costs (if any) ordered by the court), for a period specified by the court that does not exceed 90 days.
+(3) A person who is convicted of a second or subsequent offence against subsection (1) is liable on conviction to a fine not exceeding $25,000 and the court may, if it thinks appropriate, order any or every vehicle used under the transport service to be immediately impounded and held at a location that the Agency specifies, at the expense of the convicted person (which is in addition to the fine and any other costs (if any) ordered by the court), for a period specified by the court that does not exceed 90 days.
 
 (4) Any fees and charges incurred with respect to an impoundment under subsection (3) are recoverable from the convicted person by the vehicle recovery service operator or storage provider.
 
@@ -4812,6 +4824,7 @@ but this subsection does not apply in respect of a specimen destroyed under the 
 <details><summary>Amendment history</summary>
 
 - Section 79A: inserted, on 1 October 2007, by [section 38](../2005/77-land-transport-amendment-act-2005.md#DLM352573) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 79A(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 79A(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 79A(8): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
@@ -4821,13 +4834,14 @@ but this subsection does not apply in respect of a specimen destroyed under the 
 
 #### 79B Provision of incorrect information
 
-A licence holder or person having control of a transport service who notifies the Agency that the licence holder or person holds the appropriate certificate, knowing that the information is incorrect or being reckless as to whether or not it is correct, commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+A licence holder or person having control of a transport service who notifies the Agency that the licence holder or person holds the appropriate certificate, knowing that the information is incorrect or being reckless as to whether or not it is correct, commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 1989 No 74 [s 18(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 79B: inserted, on 1 October 2007, by [section 38](../2005/77-land-transport-amendment-act-2005.md#DLM352573) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 79B: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 79B: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
@@ -5011,7 +5025,7 @@ The court may require a transport service licence holder to sit, or re-sit, the 
 
 (1) A person who fails to pay a passenger service or public transport service fare that he or she is liable to pay commits an infringement offence.
 
-(2) The maximum penalty, on summary conviction for an offence against subsection (1), is a fine not exceeding $500.
+(2) The maximum penalty, on conviction for an offence against subsection (1), is a fine not exceeding $500.
 
 (3) For the purposes of this section, **public transport service** has the same meaning as in [section 5](../2003/118-land-transport-management-act-2003.md#DLM226238) of the Land Transport Management Act 2003.
 
@@ -5019,6 +5033,7 @@ The court may require a transport service licence holder to sit, or re-sit, the 
 
 - Section 79M: inserted, on 1 October 2007, by [section 38](../2005/77-land-transport-amendment-act-2005.md#DLM352573) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 79M(1): amended, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
+- Section 79M(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 79M(3): added, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
 - Section 79M(3): amended, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
@@ -5705,7 +5720,7 @@ If the Agency revokes a transport service licence, the Agency may disqualify, fo
 (6) The provisions referred to in subsection (5) are as follows:
 
 - (a) the date on which the infringement notice was issued is to be treated as the date on which the offence was committed; and
-- (b) a summary conviction for the offence is to be treated as having been entered against the offender on the date of the payment of the infringement fee or the date on which the arrangement to pay was entered into, as the case may be.
+- (b) a conviction for the offence is to be treated as having been entered against the offender on the date of the payment of the infringement fee or the date on which the arrangement to pay was entered into, as the case may be.
 
 1962 No 135 [ss 42A(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
@@ -5716,6 +5731,7 @@ If the Agency revokes a transport service licence, the Agency may disqualify, fo
 - Section 88(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 88(5): substituted, on 23 July 2011, by [section 6](../2011/31-land-transport-amendment-act-2011.md#DLM3556211) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 88(6): added, on 23 July 2011, by [section 6](../2011/31-land-transport-amendment-act-2011.md#DLM3556211) of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 88(6)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -6421,7 +6437,7 @@ the storage provider may apply to an enforcement officer authorised for the purp
   - (i) [section 35(1)(a) or (b)](#DLM434650):
   - (ii) [section 36(1)](#DLM434651):
   - (iii) [section 36A(1)(a) or (c)](#DLM434653):
-  - (iv) [section 36A(2)](#DLM434653):
+  - (iv) [section 36A(2) or (3)](#DLM434653):
   - (v) [section 39(1)](#DLM434662):
   - (vi) [section 56(1) or (2)](#DLM434692):
   - (via) [section 57A(1)](#DLM2507342):
@@ -6463,6 +6479,7 @@ the storage provider may apply to an enforcement officer authorised for the purp
 
 - Section 99 heading: amended, on 16 January 2006, by [section 53(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352936) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 99(1): substituted, on 16 January 2006, by [section 53(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352936) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 99(1)(b)(iv): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 99(1)(b)(via): inserted, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 99(1)(b)(x): amended, on 1 November 2009, by [section 39(2)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2475710) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 99(1A): inserted, on 16 January 2006, by [section 53(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352936) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -6788,18 +6805,18 @@ the storage provider may apply to an enforcement officer authorised for the purp
 - (a) refusing to grant the person a limited licence; or
 - (b) refusing to reduce the person's disqualification.
 
-(2) If it thinks fit, a District Court may, on an application by a person who has appealed to the High Court under subsection (1) or [section 107](../1957/87-summary-proceedings-act-1957.md#DLM312658) or [section 115](../1957/87-summary-proceedings-act-1957.md#DLM312674) of the Summary Proceedings Act 1957, defer the operation of the disqualification order pending the determination of the appeal.
+(2) If it thinks fit, a District Court may, on an application by a person who has appealed to the High Court under subsection (1) or [Part 6](../2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Criminal Procedure Act 2011, defer the operation of the disqualification order pending the determination of the appeal.
 
 (2A) If the District Court refuses to defer the operation of the disqualification order pending the appeal, the person who applied for the disqualification order to be deferred may appeal to the High Court against that decision of the District Court.
 
-(2B) [Part 4](../1957/87-summary-proceedings-act-1957.md#DLM312656) of the Summary Proceedings Act 1957 applies, with the necessary modifications, to an appeal to the High Court under subsection (1) or subsection (2A).
+(2B) [Subpart 2](../2011/81-criminal-procedure-act-2011.md#DLM3360379) of Part 6 of the Criminal Procedure Act 2011 applies, with the necessary modifications, to an appeal to the High Court under subsection (1) or subsection (2A).
 
 (3) A person who is disqualified by an order of the High Court from holding or obtaining a driver licence may, with the leave of the Court of Appeal, appeal to that court against a decision of the High Court—
 
 - (a) refusing to grant the person a limited licence; or
 - (b) refusing to remove the person's disqualification;—
 
-and the provisions of subsections (3) to (5) of [section 379A](../1961/43-crimes-act-1961.md#DLM331903) of the Crimes Act 1961 apply with the necessary modifications, as if it were an appeal under that section.
+and the provisions of [subpart 2](../2011/81-criminal-procedure-act-2011.md#DLM3360379) of Part 6 of the Criminal Procedure Act 2011 applies with the necessary modifications, as if it were an appeal under that section.
 
 (4) If an application is made to the Court of Appeal for leave to appeal to that court against a sentence of a District Court or the High Court that is or includes an order of disqualification, the High Court may, if it thinks fit, defer the operation of the order pending the application for leave to appeal and, if leave is granted, pending the determination of the appeal.
 
@@ -6813,8 +6830,11 @@ and the provisions of subsections (3) to (5) of [section 379A](../1961/43-crimes
 
 - Section 107(1): substituted, on 22 June 2005, by [section 60](../2005/77-land-transport-amendment-act-2005.md#DLM352945) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 107(2): substituted, on 22 June 2005, by [section 60](../2005/77-land-transport-amendment-act-2005.md#DLM352945) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 107(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 107(2A): inserted, on 22 June 2005, by [section 60](../2005/77-land-transport-amendment-act-2005.md#DLM352945) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 107(2B): inserted, on 22 June 2005, by [section 60](../2005/77-land-transport-amendment-act-2005.md#DLM352945) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 107(2B): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 107(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 107(5): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
@@ -7568,7 +7588,7 @@ Any enforcement officer who is in uniform or who produces evidence of identity a
   - (i) enter, or authorise another person to enter, the vehicle for the purpose of moving it or preparing it for movement; and
   - (ii) move, or authorise another person to move, the vehicle to any place where it does not constitute a traffic hazard.
 
-(2) Every person commits an offence and is liable to a fine not exceeding $1,000 who—
+(2) Every person commits an offence and is liable on conviction to a fine not exceeding $1,000 who—
 
 - (a) fails to comply with any direction given under subsection (1)(b); or
 - (b) gives, in response to a direction given under subsection (1)(b), any information that the person knows to be false.
@@ -7577,7 +7597,7 @@ Any enforcement officer who is in uniform or who produces evidence of identity a
 
 (4) A person who is authorised by a parking warden to enter a vehicle for the purpose of moving it or preparing it for movement or to move a vehicle to a place where it does not constitute a traffic hazard may do so, but must do everything reasonably necessary to ensure that the vehicle is not damaged while doing so.
 
-(5) Every person commits an offence and is liable for a fine not exceeding $1,000 if the person—
+(5) Every person commits an offence and is liable on conviction for a fine not exceeding $1,000 if the person—
 
 - (a) has possession of a vehicle as a result of its being moved under subsection (1)(d); and
 - (b) fails to deliver possession of the vehicle, as soon as practicable, to a person who produces satisfactory evidence, at any reasonable time, to the effect that the person was lawfully entitled to possession of the vehicle immediately before it was moved.
@@ -7586,6 +7606,8 @@ Any enforcement officer who is in uniform or who produces evidence of identity a
 
 - Section 128E: inserted, on 10 May 2011, by [section 71](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231247) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 128E(1)(b): replaced, on 1 August 2012, by [section 12](../2011/31-land-transport-amendment-act-2011.md#DLM3850900) of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 128E(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 128E(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -7732,7 +7754,7 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 - (a) the defendant was the driver or person in charge of the vehicle at the time of the alleged offence (whether or not the person is an individual); and
 - (b) the acts or omissions of the driver or person in charge of the vehicle at that time were the acts or omissions of the defendant.
 
-(3) It is a defence to proceedings against a person for a moving vehicle offence or a special vehicle lane offence if another person has, by virtue of an order under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), become liable to pay a fine or costs, or both, in respect of the offence.
+(3) It is a defence to proceedings against a person for a moving vehicle offence or a special vehicle lane offence if another person has, by virtue of an order under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) or the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), become liable to pay a fine or costs, or both, in respect of the offence.
 
 (4) It is a defence to proceedings against a person under paragraph (b) or paragraph (c) of subsection (1) if,—
 
@@ -7755,6 +7777,7 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 - Section 133(1)(b): substituted, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 133(2): amended, on 10 May 2011, by [section 72(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231250) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 133(2)(a): amended, on 10 May 2011, by [section 72(4)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231250) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 133(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 133(3): amended, on 10 May 2011, by [section 72(5)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231250) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 133(4)(c)(i): replaced, on 1 August 2012, by [section 13](../2011/31-land-transport-amendment-act-2011.md#DLM3556238) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 133(5): amended, on 10 May 2011, by [section 72(6)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231250) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
@@ -7778,7 +7801,7 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 - (a) the person was the driver, person in charge, and user of the vehicle at the time of the alleged offence (whether or not the person is an individual); and
 - (b) the acts or omissions of the driver, person in charge, or user of the vehicle at that time were the acts or omissions of the first-mentioned person.
 
-(3) It is a defence to proceedings taken against a person for a stationary vehicle offence if the person proves that another person has, by virtue of an order under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), become liable to pay a fine or costs, or both, in respect of the offence.
+(3) It is a defence to proceedings taken against a person for a stationary vehicle offence if the person proves that another person has, by virtue of an order under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) or the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), become liable to pay a fine or costs, or both, in respect of the offence.
 
 (4) It is a defence to proceedings taken against a person under subsection (1)(b) or (c) if—
 
@@ -7799,6 +7822,7 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 <details><summary>Amendment history</summary>
 
 - Section 133A: inserted, on 10 May 2011, by [section 73](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231251) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 133A(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 133A(4)(c): replaced, on 1 August 2012, by [section 14](../2011/31-land-transport-amendment-act-2011.md#DLM3850901) of the Land Transport Amendment Act 2011 (2011 No 31).
 
 </details>
@@ -7840,23 +7864,25 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 
 <a id="DLM435149"></a>
 
-#### 135 Offences punishable summarily
+#### 135 Commencing proceedings, and jurisdiction, for offences
 
-(1) Offences against this Act are punishable on summary conviction except where this Act otherwise provides.
+(1) *\[Repealed\]*
 
-(1A) Every information for an offence against [Part 6A](#DLM434857) or [Part 6B](#DLM434871) must be laid by the Agency or an enforcement officer.
+(1A) Proceedings for an offence against [Part 6A](#DLM434857) or [6B](#DLM434871) must be commenced by the Agency or an enforcement officer.
 
-(1B) In the absence of proof to the contrary it is presumed that every information for an offence against [Part 6A](#DLM434857) or [Part 6B](#DLM434871) has been laid by a person authorised to do so under subsection (1A).
+(1B) In the absence of proof to the contrary, it is presumed that proceedings for an offence against [Part 6A](#DLM434857) or [6B](#DLM434871) have been commenced by a person authorised to do so under subsection (1A).
 
-(2) A District Court presided over by 2 or more Justices of the Peace or 1 or more Community Magistrates has jurisdiction in respect of any summary offence under [Part 5](#DLM434634) or [Part 6](#DLM434690), or under any regulations made under this Act (other than regulations relating to heavy motor vehicles), that is not punishable by imprisonment.
+(2) A District Court presided over by 2 or more Justices of the Peace or 1 or more Community Magistrates has jurisdiction in respect of any category 1 offence under [Part 5](#DLM434634) or [Part 6](#DLM434690), or under any regulations made under this Act (other than regulations relating to heavy motor vehicles).
 
 1962 No 135 [s 194](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <details><summary>Amendment history</summary>
 
-- Section 135(1A): inserted, on 1 October 2007, by [section 71](../2005/77-land-transport-amendment-act-2005.md#DLM352963) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 135(1A): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 135(1B): inserted, on 1 October 2007, by [section 71](../2005/77-land-transport-amendment-act-2005.md#DLM352963) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 135 heading: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 135(1): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 135(1A): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 135(1B): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 135(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -7864,11 +7890,11 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 
 #### 136 Time for instituting proceedings
 
-(1) In proceedings for an offence punishable on summary conviction against this Act, the court may dismiss the information if satisfied that the person charged has been prejudiced in the person's defence by any unreasonable delay in instituting the proceedings or in notifying the person of the time, place, and nature of the offence.
+(1) In proceedings for a category 1 or 2 offence against this Act, the court may dismiss the charge if satisfied that the person charged has been prejudiced in the person's defence by any unreasonable delay in instituting the proceedings or in notifying the person of the time, place, and nature of the offence.
 
 (2) If a delay in instituting the proceedings has been caused by a change in the address of the defendant, the delay is not an unreasonable delay for the purposes of this section.
 
-(3) [Section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957 does not apply to a prosecution for—
+(3) [Section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011 does not apply to a prosecution for—
 
 - (a) an offence against—
   - (i) [section 32](#DLM434641) that involves driving while disqualified or contrary to the conditions of a licence, an alcohol interlock licence, a zero alcohol licence, or a limited licence; or
@@ -7883,6 +7909,8 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 
 <details><summary>Amendment history</summary>
 
+- Section 136(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 136(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 136(3)(a): substituted, on 10 May 2011, by [section 74(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231253) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 136(3)(b): substituted, on 1 October 2007, by [section 72](../2005/77-land-transport-amendment-act-2005.md#DLM352964) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 136(3)(b)(iia): inserted, on 10 May 2011, by [section 74(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231253) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
@@ -7907,14 +7935,18 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 
 #### 138 Infringement offences
 
-(1) If a person is alleged to have committed an infringement offence, that person may either—
+(1) If a person is alleged to have committed an infringement offence, the person may either—
 
-- (a) be proceeded against summarily for the alleged offence, unless it is an overloading offence; or
+- (a) be proceeded against by filing a charging document under [section 14](../2011/81-criminal-procedure-act-2011.md#DLM3360057) of the Criminal Procedure Act 2011; or
 - (b) be served with an infringement notice as provided in [section 139](#DLM435155).
 
-(2) Despite anything in [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, leave of a District Court Judge or Registrar to lay an information is not necessary where the enforcement authority proceeds with an infringement offence summarily.
+(2) Despite [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, leave of a District Court Judge or Registrar to file a charging document is not necessary if the enforcement authority commences proceedings for an infringement offence by filing a charging document under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902).
 
-1993 No 88 s 31
+<details><summary>Amendment history</summary>
+
+- Section 138: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM435155"></a>
 
@@ -7929,10 +7961,10 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 - (c) by sending it, or a copy of it, by post addressed to him or her at his or her last known place of residence or business or postal address; or
 - (d) if the person is a holder of a land transport document, by serving it, or a copy of it, by post on that person at his or her last address for service provided for the purposes of that document.
 
-(3) For the purposes of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742),—
+(3) An infringement notice that—
 
-- (a) an infringement notice attached to a vehicle under paragraph (a) of subsection (2) is to be treated as having been served when it is attached to the vehicle:
-- (b) an infringement notice sent to a person by post under paragraph (c) or paragraph (d) of that subsection is to be treated as having been served on the person when it would have been delivered in the ordinary course of post.
+- (a) is attached to a vehicle under subsection (2)(a) must be treated as having been served when it is attached to the vehicle:
+- (b) is sent to a person by post under subsection (2)(c) or (d) must be treated as having been served on the person when it would have been delivered in the ordinary course of post.
 
 (4) *\[Repealed\]*
 
@@ -7940,7 +7972,7 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 
 (6) If a parking warden has reason to believe that the user of a vehicle has committed an infringement offence that may be enforced by a parking warden under [section 128E](#DLM3812421),—
 
-- (a) the user of the vehicle may be proceeded against for the alleged offence under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742); or
+- (a) the user of the vehicle may be proceeded against for the alleged offence under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902); or
 - (b) the parking warden may issue an infringement notice in respect of the alleged offence.
 
 (7) For the purposes of any proceedings in respect of an infringement offence that is an offence against a bylaw made under [section 9(1)(e) or (g)](../1966/51-airport-authorities-act-1966.md#DLM380054) of the Airport Authorities Act 1966, **enforcement officer** includes officers appointed by an airport authority.
@@ -7949,9 +7981,11 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 
 <details><summary>Amendment history</summary>
 
+- Section 139(3): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 139(4): repealed, on 1 August 2012, by [section 15](../2011/31-land-transport-amendment-act-2011.md#DLM3850902) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 139(5): repealed, on 1 August 2012, by [section 15](../2011/31-land-transport-amendment-act-2011.md#DLM3850902) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 139(6): added, on 10 May 2011, by [section 75](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231254) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 139(6)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 139(7): added, on 10 May 2011, by [section 75](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231254) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
@@ -11844,7 +11878,7 @@ In the period commencing on the commencement of this section and ending immediat
 
 ### 1 General
 
-This is a reprint of the Land Transport Act 1998. The reprint incorporates all the amendments to the Act as at 13 June 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport Act 1998. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -11893,7 +11927,7 @@ Search and Surveillance Act 2012 (2012 No 24): [section 268](../2012/24-search-a
 
 Road User Charges Act 2012 (2012 No 1): [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080)
 
-Criminal Procedure Act 2011 (2011 No 81): [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810)
+Criminal Procedure Act 2011 (2011 No 81): [sections 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810), [413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54): [section 12](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM2827723)
 
