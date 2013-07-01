@@ -9,9 +9,9 @@ assent: "2011-10-17"
 
 # Crimes Amendment Act (No 4) 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/85-crimes-amendment-act-no-4-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/85-crimes-amendment-act-no-4-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/85-crimes-amendment-act-no-4-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/85/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/85-crimes-amendment-act-no-4-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/85-crimes-amendment-act-no-4-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/85-crimes-amendment-act-no-4-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/85/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 17 October 2011
 
@@ -44,6 +44,7 @@ This Act is the Crimes Amendment Act (No 4) 2011.
 <details><summary>Amendment history</summary>
 
 - Section 2(1): sections 4(1) and 5 brought into force, on 5 March 2012, by the [Crimes Amendment Act (No 4) 2011 Commencement Order 2011](../../../secondary-legislation/pco-drafted/2011/412-crimes-amendment-act-no-4-2011-commencement-order-2011.md#DLM4153400) (SR 2011/412).
+- Section 2(2): sections 4(2) and 6 brought into force, on 1 July 2013, by the [Crimes Amendment Act (No 4) 2011 Commencement Order 2013](../../../secondary-legislation/pco-drafted/2013/160-crimes-amendment-act-no-4-2011-commencement-order-2013.md#DLM5195111) (SR 2013/160).
 
 </details>
 
@@ -92,7 +93,7 @@ Rest of this Act bought into force by SR 2013/160. See section 2(2) and (3) abov
 
 #### 6 Further amendments to principal Act
 
-The principal [Act](../1961/43-crimes-act-1961.md#DLM327381) is amended as set out in the [Schedule](#DLM4057910).
+The principal Act is amended as set out in the [Schedule](#DLM4057910).
 
 <a id="DLM4057910"></a>
 
@@ -127,18 +128,6 @@ Subsection (2): repeal.
 #### [Section 3](../1961/43-crimes-act-1961.md#DLM328016)
 
 Repeal.
-
-<a id="DLM4057922"></a>
-
-#### [Section 8](../1961/43-crimes-act-1961.md#DLM328038)
-
-Subsection (2): repeal and substitute:
-
-> (2) If a person does or omits to do any act to which this section applies, and that act or omission would, if it occurred within New Zealand, be an offence, under this Act or any other enactment (whether that enactment was passed before or after the commencement of this Act), punishable by 2 or more years' imprisonment then, subject to the provisions of this Act and that other enactment, the person is liable on conviction as if the act or omission had occurred in New Zealand.
->
-> (2A) If any proceedings are taken by virtue of the jurisdiction conferred by this section, it is a defence to prove that the act or omission would not have been an offence under the law of the country of which the person charged was a national or citizen at the time of the act or omission, if it had occurred in that country.
-
-Subsection (3): omit “a crime” and substitute “an offence punishable by 2 or more years' imprisonment”.
 
 <a id="DLM4057923"></a>
 
@@ -363,8 +352,6 @@ Repeal.
 
 #### [Section 411](../1961/43-crimes-act-1961.md#DLM332400)
 
-Subsection (2): omit “, whether on indictment or on summary prosecution”.
-
 Subsection (3): omit “read as a reference to an indictment or, as the case may require, to the filing of an indictment in the High Court or in a District Court (as the case may require), or to an indictment filed” and substitute “read as a reference to a charging document or, as the case may require, to the filing of a charging document in the District Court, or to a charging document filed”.
 
 <a id="DLM4057969"></a>
@@ -377,6 +364,7 @@ Subsection (3): omit “read as a reference to an indictment or, as the case may
 
 <details><summary>Amendment history</summary>
 
+- Schedule: amended, on 1 July 2013, by [section 6](../2013/27-crimes-amendment-act-2013.md#DLM5189022) of the Crimes Amendment Act 2013 (2013 No 27).
 - Schedule: amended, on 1 October 2012, by [section 326(2)](../2012/24-search-and-surveillance-act-2012.md#DLM4356917) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
@@ -385,7 +373,7 @@ Subsection (3): omit “read as a reference to an indictment or, as the case may
 
 ### 1 General
 
-This is a reprint of the Crimes Amendment Act (No 4) 2011. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Crimes Amendment Act (No 4) 2011. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -425,6 +413,10 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Crimes Amendment Act 2013 (2013 No 27): [section 6](../2013/27-crimes-amendment-act-2013.md#DLM5189022)
+
+[Crimes Amendment Act (No 4) 2011 Commencement Order 2013](../../../secondary-legislation/pco-drafted/2013/160-crimes-amendment-act-no-4-2011-commencement-order-2013.md#DLM5195111) (SR 2013/160)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 326](../2012/24-search-and-surveillance-act-2012.md#DLM4356917)
 
