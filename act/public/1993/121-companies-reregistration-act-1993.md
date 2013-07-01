@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Reregistration Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/121-companies-reregistration-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/121-companies-reregistration-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/121-companies-reregistration-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/121/en/1998-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/121-companies-reregistration-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/121-companies-reregistration-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/121-companies-reregistration-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/121/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 June 1998
+**Version as at:** 1 July 2013
 
 **Assent:** 28 September 1993
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This order is administered by the Ministry of Economic Development.
+This order is administered by the Ministry of Business, Innovation, and Employment.
 
 An Act to provide for the reregistration of existing companies under the Companies Act 1993
 
@@ -480,15 +480,22 @@ is cancelled or reduced, the cancellation or reduction of that liability shall, 
 - (a) having voted in favour of a resolution referred to in subsection (1)(a)(ii) of [section 4](#DLM327613), fails to sign a certificate in accordance with subsection (1)(b) of that section; or
 - (b) having voted in favour of a resolution referred to in paragraph (b) of subsection (1) of [section 6](#DLM327615), fails to sign a certificate in accordance with paragraph (c) of that subsection,—
 
-commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
+commits an offence and is liable on conviction to a fine not exceeding $5,000.
 
-(2) Where a company fails to comply with [section 10(4)](#DLM327620), the company and every director of the company commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+(2) Where a company fails to comply with [section 10(4)](#DLM327620), the company and every director of the company commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 (3) It is a defence to a director charged with an offence against subsection (2) if the director proves that—
 
 - (a) the company took all reasonable and proper steps to ensure that the requirements of [section 10(4)](#DLM327620) would be complied with; or
 - (b) he or she took all reasonable steps to ensure that the company complied with the requirements of that subsection; or
 - (c) in the circumstances he or she could not reasonably have been expected to take steps to ensure that the company complied with the requirements of that subsection.
+
+<details><summary>Amendment history</summary>
+
+- Section 17(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 17(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM327637"></a>
 
@@ -549,7 +556,7 @@ In any case where a company is deemed to have been reregistered pursuant to [sec
 
 ### 1 General
 
-This is a reprint of the Companies Reregistration Act 1993. The reprint incorporates all the amendments to the Act as at 3 June 1998, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Companies Reregistration Act 1993. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -589,6 +596,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Companies Reregistration Amendment Act 1998](../1998/32-companies-reregistration-amendment-act-1998.md#DLM426291) (1998 No 32)
 
