@@ -10,9 +10,9 @@ gazetted: "1974-05-30"
 
 # Witnesses and Interpreters Fees Regulations 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/124-witnesses-and-interpreters-fees-regulations-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1974/124-witnesses-and-interpreters-fees-regulations-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1974/124-witnesses-and-interpreters-fees-regulations-1974.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1974/124/en/2004-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/124-witnesses-and-interpreters-fees-regulations-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1974/124-witnesses-and-interpreters-fees-regulations-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1974/124-witnesses-and-interpreters-fees-regulations-1974.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1974/124/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2004
+**Version as at:** 1 July 2013
 
 Denis Blundell, Governor-General
 
@@ -50,11 +50,14 @@ In these regulations, unless the context otherwise requires,—
 
 **courthouse** includes any place where the attendance of a witness or interpreter is required for the purpose of any judicial proceedings
 
-**paying officer** means the Registrar of the High Court in respect of witnesses or interpreters paid by him, and in any other case means the officer who authorises payment.
+**paying officer** means—
+
+- (a) a Registrar or a Deputy Registrar in respect of witnesses or interpreters paid by him or her; or
+- (b) the person who authorises payment, in any other case.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 2 **paying officer**: amended, on 1 April 2004, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/36-witnesses-and-interpreters-fees-amendment-regulations-2004.md) of the Witnesses and Interpreters Fees Amendment Regulations 2004 (SR 2004/36).
+- Regulation 2 **paying officer**: replaced, on 1 July 2013, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/263-witnesses-and-interpreters-fees-amendment-regulations-2013.md) of the Witnesses and Interpreters Fees Amendment Regulations 2013 (SR 2013/263).
 
 </details>
 
@@ -64,13 +67,13 @@ In these regulations, unless the context otherwise requires,—
 
 These regulations shall apply to witnesses and interpreters—
 
-- (a) in any proceedings in a District  Court in its criminal jurisdiction; or
+- (a) in any proceedings to which the [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902) applies; or
 - (b) paid by the Crown pursuant to [regulation 4](#DLM42602); or
 - (c) in any proceedings under any enactment by or under which these regulations are applied.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 3(a): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Regulation 3(a): amended, on 1 July 2013, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/263-witnesses-and-interpreters-fees-amendment-regulations-2013.md) of the Witnesses and Interpreters Fees Amendment Regulations 2013 (SR 2013/263).
 
 </details>
 
@@ -80,12 +83,13 @@ These regulations shall apply to witnesses and interpreters—
 
 (1) Fees, allowances, and expenses may be paid to witnesses and interpreters for the Crown in any judicial proceedings, whether civil or criminal, in accordance with the scales prescribed by these regulations.
 
-(2) Any witness or interpreter for the prosecution at the trial of a criminal case in the High Court, when the trial is conducted by or on behalf of a private prosecutor, may, if so allowed by the court, be paid fees, allowances, and expenses in accordance with the scales prescribed by these regulations, except where notice has been given on behalf of the Crown to the private prosecutor that the prosecution is not to be conducted by the Crown Solicitor.
+(2) Any witness or interpreter for the prosecution at the trial of a criminal case in the High Court, when the trial is conducted by or on behalf of a private prosecutor, may, if so allowed by the court, be paid fees, allowances, and expenses in accordance with the scales prescribed by these regulations.
 
 (3) The chief executive of the Ministry of Justice, or, as the case may require, the Commissioner of Police, may authorise the amounts payable under this regulation to be increased in any case where he considers that by reason of exceptional circumstances it is desirable to do so.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 4(2): amended, on 1 July 2013, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/263-witnesses-and-interpreters-fees-amendment-regulations-2013.md) of the Witnesses and Interpreters Fees Amendment Regulations 2013 (SR 2013/263).
 - Regulation 4(2): amended, on 1 April 2004, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/36-witnesses-and-interpreters-fees-amendment-regulations-2004.md) of the Witnesses and Interpreters Fees Amendment Regulations 2004 (SR 2004/36).
 - Regulation 4(3): amended, on 1 October 2003, pursuant to [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 
@@ -239,7 +243,7 @@ Date of notification in *Gazette*: 30 May 1974.
 
 ### 1 General
 
-This is a reprint of the Witnesses and Interpreters Fees Regulations 1974. The reprint incorporates all the amendments to the regulations as at 1 April 2004, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Witnesses and Interpreters Fees Regulations 1974. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -280,6 +284,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+[Witnesses and Interpreters Fees Amendment Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/263-witnesses-and-interpreters-fees-amendment-regulations-2013.md) (SR 2013/263)
+
 Witnesses and Interpreters Fees Amendment Regulations 2004 (SR 2004/36)
 
 State Sector Amendment Act 2003 (2003 No 41): [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md)
@@ -287,5 +293,3 @@ State Sector Amendment Act 2003 (2003 No 41): [section 14(2)](https://github.com
 Witnesses and Interpreters Fees Regulations 1974, Amendment No 6 (SR 1996/140)
 
 Witnesses and Interpreters Fees Regulations 1974, Amendment No 5 (SR 1988/147)
-
-District Courts Amendment Act 1979 (1979 No 125): [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md)
