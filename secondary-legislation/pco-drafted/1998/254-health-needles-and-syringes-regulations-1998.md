@@ -10,9 +10,9 @@ gazetted: "1998-09-03"
 
 # Health (Needles and Syringes) Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/254-health-needles-and-syringes-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/254-health-needles-and-syringes-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/254-health-needles-and-syringes-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/254/en/2005-12-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/254-health-needles-and-syringes-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/254-health-needles-and-syringes-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/254-health-needles-and-syringes-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/254/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 December 2005
+**Version as at:** 1 July 2013
 
 Michael Hardie Boys, Governor-General
 
@@ -324,7 +324,13 @@ In these regulations, unless the context otherwise requires,—
 
 #### 14 Penalty for offences against regulations
 
-Every person who commits an offence against [regulation 11](#DLM258340) or [regulation 12](#DLM258341) or [regulation 13](#DLM258342) is liable on summary conviction to a fine not exceeding $500.
+Every person who commits an offence against [regulation 11](#DLM258340) or [regulation 12](#DLM258341) or [regulation 13](#DLM258342) is liable on conviction to a fine not exceeding $500.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Revocation
 
@@ -344,7 +350,7 @@ Date of notification in *Gazette*: 3 September 1998.
 
 ### 1 General
 
-This is a reprint of the Health (Needles and Syringes) Regulations 1998. The reprint incorporates all the amendments to the regulations as at 22 December 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Health (Needles and Syringes) Regulations 1998. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -384,6 +390,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Veterinarians Act 2005 (2005 No 126): [section 105](../../../act/public/2005/126-veterinarians-act-2005.md#DLM364675)
 
