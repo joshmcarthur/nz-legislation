@@ -9,9 +9,9 @@ assent: "1975-08-15"
 
 # Trustee Companies Management Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/25-trustee-companies-management-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/25-trustee-companies-management-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/25-trustee-companies-management-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/25/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/25-trustee-companies-management-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/25-trustee-companies-management-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/25-trustee-companies-management-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/25/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2010
+**Version as at:** 1 July 2013
 
 **Assent:** 15 August 1975
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Economic Development.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 An Act to make special provision for the protection of persons who have beneficial interests, or interests as depositors or contributors, in property or funds administered by trustee companies and their associated companies to which this Act is applied, and for matters incidental thereto
 
@@ -229,13 +229,19 @@ Without restricting the generality of the powers, whether derived under this Act
 
 forthwith after the passing of this Act in the case of the trustee company specified in [section 3(1)(a)](#DLM431774), or forthwith after the first board of directors is appointed under [section 5](#DLM431779) in respect of any other trustee company or associated company to which this Act applies, to deliver or yield up possession of all such books, records, documents, or other property as aforesaid to the board or its authorised agent.
 
-(2) If any person fails for 14 days to comply with the requirements of subsection (1), he commits an offence, and is liable on summary conviction to a fine not exceeding $500 and to a further fine not exceeding $10 for every day after the expiration of those 14 days during which the offence has continued.
+(2) If any person fails for 14 days to comply with the requirements of subsection (1), he commits an offence, and is liable on conviction to a fine not exceeding $500 and to a further fine not exceeding $10 for every day after the expiration of those 14 days during which the offence has continued.
 
 (3) If any person fails to comply with the requirements of subsection (1), the board concerned may at any time certify the failure to the court (whether or not an offence has been committed under subsection (2)), and the court may thereupon inquire into the matter of the failure and, after hearing any witnesses who may be produced against or by or on behalf of the alleged offender, and after hearing any statement which may be offered in defence, may punish the offender in like manner as if he had been guilty of contempt of court.
 
 (4) It shall be no defence to any proceedings under this section that the person in possession or control of any property as aforesaid is or was a trustee of the property for any trustee company or associated company incorporated in New Zealand to which this Act applies or entitled to a lien or other charge over the property, or was a receiver or manager of the property appointed under Part 7 of the Companies Act 1955.
 
 (5) The rights of any person who, in accordance with this section, delivers any property to the board in respect of any trustee company or associated company incorporated in New Zealand to which this Act applies or its authorised agent shall continue while this Act continues to apply to the trustee company or associated company as if the person had not so delivered the property; and when this Act ceases to apply to the trustee company or associated company, subject to the provisions of this Act and unless the court otherwise orders, the property shall be returned to the person who delivered it or to someone who derives a right to possession of the property from that person. The provisions of this subsection shall apply whether the person who delivers the property is a receiver or manager appointed under Part 7 of the Companies Act 1955, or a person entitled to a lien or charge in respect of the property, or any other person having any rights whatsoever in respect thereof.
+
+<details><summary>Amendment history</summary>
+
+- Section 13(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM431790"></a>
 
@@ -365,11 +371,20 @@ Notwithstanding anything contained in [section 18](#DLM431794), unless the board
 - (a) with intent to defeat the purposes of this Act, destroys or alters any book, document, or record of or relating to the trustee company or associated company, or sends or attempts to send or conspires with any other person to send out of New Zealand any such book, document, or record, or any property of any description belonging to or in the disposition or under the control of the said trustee company or associated company; or
 - (b) fails or refuses to answer to the best of his knowledge and ability any question which he may be asked by the board in relation to any such book or document or record or property, or wilfully gives a false answer to any such question,—
 
-he commits an offence and is liable on conviction on indictment to imprisonment for a term not exceeding 2 years or to a fine not exceeding $5,000 or both.
+he commits an offence and is liable on conviction to imprisonment for a term not exceeding 2 years or to a fine not exceeding $5,000 or both.
 
 (2) If in any prosecution for an offence alleged to have been committed against this section it is proved that the person charged with the offence has destroyed or altered any book, document, or record as aforesaid, or has sent or attempted to send or conspired to send out of New Zealand any such book, document, or record, or any other thing, the onus of proving that in so doing he had not acted in contravention of this section shall lie on him.
 
 (3) *Amendment(s) incorporated in the [Act(s)](../1957/87-summary-proceedings-act-1957.md#DLM314307)*.
+
+(4) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360062) of the Criminal Procedure Act 2011, a charging document may be filed at any time in respect of an offence against this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 20(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 20(4): inserted, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM432103"></a>
 
@@ -463,7 +478,7 @@ Sections 130 to 135 (both inclusive) and 152 to 162 (both inclusive), and Part 7
 
 ### 1 General
 
-This is a reprint of the Trustee Companies Management Act 1975. The reprint incorporates all the amendments to the Act as at 1 April 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Trustee Companies Management Act 1975. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -475,7 +490,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -503,6 +518,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [section 861](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401902)
 
