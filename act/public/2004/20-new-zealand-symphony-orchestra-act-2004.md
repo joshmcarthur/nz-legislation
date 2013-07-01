@@ -9,11 +9,19 @@ assent: "2004-04-05"
 
 # New Zealand Symphony Orchestra Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/20-new-zealand-symphony-orchestra-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/20-new-zealand-symphony-orchestra-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/20-new-zealand-symphony-orchestra-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/20/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/20-new-zealand-symphony-orchestra-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/20-new-zealand-symphony-orchestra-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/20-new-zealand-symphony-orchestra-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/20/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2013
 
 **Assent:** 5 April 2004
 
-The Parliament of New Zealand enacts as follows:
+**Commencement:** see section 2
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Culture and Heritage.
 
 <a id="DLM242835"></a>
 
@@ -37,7 +45,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 The purpose of the Act is to—
 
-- (a) establish the Orchestra as a Crown entity for the purposes of section [7](115-crown-entities-act-2004.md#DLM329641) of the [Crown Entities Act 2004](115-crown-entities-act-2004.md#DLM329630):.
+- (a) establish the Orchestra as a Crown entity for the purposes of [section 7](115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004:
 - (b) set out the principal objectives of the Orchestra and its functions and powers:
 - (c) *\[Repealed\]*
 - (d) *\[Repealed\]*
@@ -46,8 +54,9 @@ The purpose of the Act is to—
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (a) was substituted, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
-- Paragraphs (c) and (d) were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 3(a): substituted, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 3(c): repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 3(d): repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -63,33 +72,17 @@ In this Act, unless the context otherwise requires,—
 
 **commencement day** means the day on which this Act comes into force
 
-**fees framework**
-
-<details><summary>Amendment history</summary>
-
-- fees framework: this definition was repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
 **Minister** means the Minister who, under the authority of any warrant, or with the authority of the Prime Minister, is responsible for the administration of this Act
 
-**New Zealand Symphony Orchestra Limited** and **company** mean the company that, immediately before the commencement of this Act, was reregistered under that name under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569)
+**New Zealand Symphony Orchestra Limited** and **company** mean the company that, immediately before the commencement of this Act, was re-registered under that name under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569)
 
-**Orchestra** means the New Zealand Symphony Orchestra established by section [6](#DLM242869)
-
-**statement of intent**
+**Orchestra** means the New Zealand Symphony Orchestra established by [section 6](#DLM242869)
 
 <details><summary>Amendment history</summary>
 
-- statement of intent: this definition was repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-**subsidiary**
-
-<details><summary>Amendment history</summary>
-
-- subsidiary: this definition was repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 4 **fees framework**: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 4 **statement of intent**: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 4 **subsidiary**: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -119,7 +112,7 @@ This Act binds the Crown.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 6(2): repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -127,13 +120,13 @@ This Act binds the Crown.
 
 #### 7 Orchestra is Crown entity
 
-(1) The Orchestra is a Crown entity for the purposes of section [7](115-crown-entities-act-2004.md#DLM329641) of the [Crown Entities Act 2004](115-crown-entities-act-2004.md#DLM329630).
+(1) The Orchestra is a Crown entity for the purposes of [section 7](115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004.
 
 (2) The [Crown Entities Act 2004](115-crown-entities-act-2004.md#DLM329630) applies to the Orchestra except to the extent that this Act expressly provides otherwise.
 
 <details><summary>Amendment history</summary>
 
-- Section 7 was substituted, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 7: substituted, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -173,7 +166,7 @@ The functions of the Orchestra are—
 
 <details><summary>Amendment history</summary>
 
-- Sections 10 and 11 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 10: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -181,13 +174,19 @@ The functions of the Orchestra are—
 
 ### Powers of Orchestra
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 January 2005, pursuant to [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
 <a id="DLM242879"></a>
 
 #### 11 Capacity and powers of Orchestra
 
 <details><summary>Amendment history</summary>
 
-- Sections 10 and 11 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 11: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -207,13 +206,13 @@ The functions of the Orchestra are—
 
 (2) The board must consist of not fewer than 5 members and not more than 8 members.
 
-(3) In addition to the requirements in section [29](115-crown-entities-act-2004.md#DLM329955) of the [Crown Entities Act 2004](115-crown-entities-act-2004.md#DLM329630), the Minister must, in particular, have regard to the need for members to have, among them, an appropriate balance of governance and financial skills, and an awareness of artistic matters, as relevant to the role of the board.
+(3) In addition to the requirements in [section 29](115-crown-entities-act-2004.md#DLM329955) of the Crown Entities Act 2004, the Minister must, in particular, have regard to the need for members to have, among them, an appropriate balance of governance and financial skills, and an awareness of artistic matters, as relevant to the role of the board.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
-- Subsection (2) was amended, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by omitting the words “(including the chairperson) appointed by the Minister”.
-- Subsection (3) was substituted, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 12(1): repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 12(2): amended, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 12(3): substituted, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -223,7 +222,7 @@ The functions of the Orchestra are—
 
 <details><summary>Amendment history</summary>
 
-- Sections 13 to 15 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 13: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -237,7 +236,7 @@ The functions of the Orchestra are—
 
 <details><summary>Amendment history</summary>
 
-- Sections 13 to 15 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 14: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -249,7 +248,7 @@ The functions of the Orchestra are—
 
 <details><summary>Amendment history</summary>
 
-- Sections 13 to 15 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 15: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -263,7 +262,7 @@ The Minister may not give a direction to the Orchestra in relation to cultural m
 
 <details><summary>Amendment history</summary>
 
-- Section 16 was substituted, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 16: substituted, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -279,15 +278,21 @@ The Minister may not give a direction to the Orchestra in relation to cultural m
 
 (1) The board, acting collectively, must endeavour to ensure that the total operating costs of the Orchestra do not exceed its total operating revenues.
 
-(2) Subsection [(1)](#DLM242898) does not limit the collective duties in the [Crown Entities Act 2004](115-crown-entities-act-2004.md#DLM329630).
+(2) Subsection (1) does not limit the collective duties in the [Crown Entities Act 2004](115-crown-entities-act-2004.md#DLM329630).
 
 <details><summary>Amendment history</summary>
 
-- Section 17 was substituted, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 17: substituted, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
 ### Individual duties of board members
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 January 2005, pursuant to [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM243101"></a>
 
@@ -295,7 +300,7 @@ The Minister may not give a direction to the Orchestra in relation to cultural m
 
 <details><summary>Amendment history</summary>
 
-- Sections 18 to 24 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 18: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -303,13 +308,19 @@ The Minister may not give a direction to the Orchestra in relation to cultural m
 
 ### Effect of breach of duties
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 January 2005, pursuant to [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
 <a id="DLM243104"></a>
 
 #### 19 Effect of breach of duties
 
 <details><summary>Amendment history</summary>
 
-- Sections 18 to 24 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 19: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -317,13 +328,19 @@ The Minister may not give a direction to the Orchestra in relation to cultural m
 
 ### Financial and accountability provisions
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 January 2005, pursuant to [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
 <a id="DLM243107"></a>
 
 #### 20 Funds of Orchestra
 
 <details><summary>Amendment history</summary>
 
-- Sections 18 to 24 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 20: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -335,7 +352,7 @@ The Minister may not give a direction to the Orchestra in relation to cultural m
 
 <details><summary>Amendment history</summary>
 
-- Sections 18 to 24 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 21: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -343,13 +360,19 @@ The Minister may not give a direction to the Orchestra in relation to cultural m
 
 ### Powers to invest and borrow
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 January 2005, pursuant to [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
 <a id="DLM243112"></a>
 
 #### 22 Restrictions on investments
 
 <details><summary>Amendment history</summary>
 
-- Sections 18 to 24 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 22: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -361,7 +384,7 @@ The Minister may not give a direction to the Orchestra in relation to cultural m
 
 <details><summary>Amendment history</summary>
 
-- Sections 18 to 24 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 23: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -369,13 +392,19 @@ The Minister may not give a direction to the Orchestra in relation to cultural m
 
 ### Reporting requirements
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 January 2005, pursuant to [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
 <a id="DLM243117"></a>
 
 #### 24 Annual report
 
 <details><summary>Amendment history</summary>
 
-- Sections 18 to 24 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 24: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -385,11 +414,17 @@ The Minister may not give a direction to the Orchestra in relation to cultural m
 
 ### Subpart 4 Provisions relating to interests in other bodies and subsidiaries of Orchestra
 
+<details><summary>Amendment history</summary>
+
+- Subpart 4 heading: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
 ### Limits on power of Orchestra to hold shares or other interests in other bodies or associations
 
 <details><summary>Amendment history</summary>
 
-- This heading was repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Heading: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -399,7 +434,7 @@ The Minister may not give a direction to the Orchestra in relation to cultural m
 
 <details><summary>Amendment history</summary>
 
-- Sections 25 to 27 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 25: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -409,7 +444,7 @@ The Minister may not give a direction to the Orchestra in relation to cultural m
 
 <details><summary>Amendment history</summary>
 
-- This heading was repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Heading: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -419,7 +454,7 @@ The Minister may not give a direction to the Orchestra in relation to cultural m
 
 <details><summary>Amendment history</summary>
 
-- Sections 25 to 27 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 26: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -429,7 +464,7 @@ The Minister may not give a direction to the Orchestra in relation to cultural m
 
 <details><summary>Amendment history</summary>
 
-- This heading was repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Heading: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -439,7 +474,7 @@ The Minister may not give a direction to the Orchestra in relation to cultural m
 
 <details><summary>Amendment history</summary>
 
-- Sections 25 to 27 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 27: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -461,14 +496,20 @@ The Minister may not give a direction to the Orchestra in relation to cultural m
 - (d) Symphony New Zealand:
 - (e) National Youth Orchestra:
 - (f) National Orchestra:
-- (g) any other name that so resembles the names in paragraphs [(a) to (f)](#DLM243133) as to be likely to mislead a person.
+- (g) any other name that so resembles the names in paragraphs (a) to (f) as to be likely to mislead a person.
 
 (2) No person other than the Orchestra may, either alone or with another person, operate or carry on activities—
 
-- (a) under a name in subsection [(1)](#DLM243133); or
-- (b) under a name, knowing that it so resembles a name listed in subsection [(1)](#DLM243133) as to be likely to mislead a person.
+- (a) under a name in subsection (1); or
+- (b) under a name, knowing that it so resembles a name listed in subsection (1) as to be likely to mislead a person.
 
-(3) A person who breaches subsection [(2)](#DLM243133) commits an offence and is liable on summary conviction to a fine not exceeding $2,500.
+(3) A person who breaches subsection (2) commits an offence and is liable on conviction to a fine not exceeding $2,500.
+
+<details><summary>Amendment history</summary>
+
+- Section 28(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM243134"></a>
 
@@ -491,7 +532,7 @@ The Minister may not give a direction to the Orchestra in relation to cultural m
 
 (2) No director of the New Zealand Symphony Orchestra Limited is entitled to compensation as a result of the expiry under this section of his or her term of office.
 
-(3) The Registrar of Companies must remove the name of the New Zealand Symphony Orchestra Limited from the register of companies kept under section [360(1)](../1993/105-companies-act-1993.md#DLM323203) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
+(3) The Registrar of Companies must remove the name of the New Zealand Symphony Orchestra Limited from the register of companies kept under [section 360(1)](../1993/105-companies-act-1993.md#DLM323203) of the Companies Act 1993.
 
 <a id="DLM243137"></a>
 
@@ -524,11 +565,11 @@ On and from the commencement day, a reference to the New Zealand Symphony Orches
 
 (2) *\[Repealed\]*
 
-(3) In this section, **Inland Revenue Acts** has the same meaning as in section [3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342).
+(3) In this section, **Inland Revenue Acts** has the same meaning as in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 32(2): repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -538,20 +579,20 @@ On and from the commencement day, a reference to the New Zealand Symphony Orches
 
 (1) The Orchestra must make a final report of the New Zealand Symphony Orchestra Limited to the Minister as soon as reasonably practicable after the commencement day.
 
-(2) The Minister must present the report to the House of Representatives as soon as reasonably practicable after receiving it from the Orchestra under subsection [(1)](#DLM243142).
+(2) The Minister must present the report to the House of Representatives as soon as reasonably practicable after receiving it from the Orchestra under subsection (1).
 
 (3) In this section, **final report** means—
 
-- (a) a report setting out the information specified in section [41I](../1989/44-public-finance-act-1989.md#DLM162455) of the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808) on the operations of the New Zealand Symphony Orchestra Limited for the period beginning on 1 July 2003 and ending with the close of the day immediately before the commencement day; and
+- (a) a report setting out the information specified in [section 41I](../1989/44-public-finance-act-1989.md#DLM162455) of the Public Finance Act 1989 on the operations of the New Zealand Symphony Orchestra Limited for the period beginning on 1 July 2003 and ending with the close of the day immediately before the commencement day; and
 - (b) the financial statements of the New Zealand Symphony Orchestra Limited for that period—
-  - (i) setting out the information specified in section [41](../1989/44-public-finance-act-1989.md#DLM162420) of the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808); and
-  - (ii) accompanied by an audit opinion prepared by the Auditor-General in accordance with section [43](../1989/44-public-finance-act-1989.md#DLM162464) of the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808).
+  - (i) setting out the information specified in [section 41](../1989/44-public-finance-act-1989.md#DLM162420) of the Public Finance Act 1989; and
+  - (ii) accompanied by an audit opinion prepared by the Auditor-General in accordance with [section 43](../1989/44-public-finance-act-1989.md#DLM162464) of the Public Finance Act 1989.
 
 <a id="DLM243144"></a>
 
 #### 34 Further transitional provisions
 
-Part [5](#DLM243481) of Schedule 1 applies to transitional arrangements for the New Zealand Symphony Orchestra Limited and its employees.
+[Part 5](#DLM243481) of Schedule 1 applies to transitional arrangements for the New Zealand Symphony Orchestra Limited and its employees.
 
 <a id="DLM243145"></a>
 
@@ -567,53 +608,49 @@ The New Zealand Symphony Orchestra Act 1988 is repealed.
 
 #### 36 Amendments to enactments
 
-The Acts listed in Schedule [2](#DLM243489) are amended in the manner indicated in that schedule.
+The Acts listed in [Schedule 2](#DLM243489) are amended in the manner indicated in that schedule.
 
 <a id="DLM243148"></a>
 
 ## Schedule 1 Administrative provisions applying to board and further transitional provisions
 
-ss [12](#DLM242883), [34](#DLM243144)
+[ss 12](#DLM242883), [34](#DLM243144)
 
-<a id="DLM243149"></a>
+<a id="DLM1928720"></a>
 
-### 1 Further provisions about membership of board
-
-<details><summary>Amendment history</summary>
-
-- The heading to Part 1 was repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-<a id="DLM243151"></a>
-
-###### Appointments
+## Part 1 Further provisions about membership of board
 
 <details><summary>Amendment history</summary>
 
-- This heading was repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 Part 1 heading: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
-<a id="DLM243153"></a>
+### Appointments
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+<a id="DLM1928716"></a>
 
 #### 1 Criteria for appointment of board members
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 36 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 Part 1 clause 1: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM243155"></a>
-
-###### Term of appointment
+### Term of appointment
 
 <details><summary>Amendment history</summary>
 
-- This heading was repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Heading: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -623,19 +660,17 @@ ss [12](#DLM242883), [34](#DLM243144)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 36 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 Part 1 clause 2: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM243159"></a>
-
-###### Restrictions on appointment
+### Restrictions on appointment
 
 <details><summary>Amendment history</summary>
 
-- This heading was repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Heading: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -645,19 +680,17 @@ ss [12](#DLM242883), [34](#DLM243144)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 36 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 Part 1 clause 3: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM243163"></a>
-
-###### Resignation and removal of members
+### Resignation and removal of members
 
 <details><summary>Amendment history</summary>
 
-- This heading was repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Heading: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -667,7 +700,7 @@ ss [12](#DLM242883), [34](#DLM243144)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 36 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 Part 1 clause 4: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -679,7 +712,7 @@ ss [12](#DLM242883), [34](#DLM243144)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 36 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 Part 1 clause 5: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -691,19 +724,17 @@ ss [12](#DLM242883), [34](#DLM243144)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 36 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 Part 1 clause 6: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM243171"></a>
-
-###### Vacancies in board membership
+### Vacancies in board membership
 
 <details><summary>Amendment history</summary>
 
-- This heading was repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Heading: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -713,7 +744,7 @@ ss [12](#DLM242883), [34](#DLM243144)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 36 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 Part 1 clause 7: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -725,19 +756,17 @@ ss [12](#DLM242883), [34](#DLM243144)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 36 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 Part 1 clause 8: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM243177"></a>
-
-###### Chairperson of board
+### Chairperson of board
 
 <details><summary>Amendment history</summary>
 
-- This heading was repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Heading: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -747,7 +776,7 @@ ss [12](#DLM242883), [34](#DLM243144)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 36 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 Part 1 clause 9: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -759,7 +788,7 @@ ss [12](#DLM242883), [34](#DLM243144)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 36 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 Part 1 clause 10: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -771,19 +800,17 @@ ss [12](#DLM242883), [34](#DLM243144)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 36 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 Part 1 clause 11: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM243185"></a>
-
-###### Acts not to be called into question
+### Acts not to be called into question
 
 <details><summary>Amendment history</summary>
 
-- This heading was repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Heading: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -793,19 +820,17 @@ ss [12](#DLM242883), [34](#DLM243144)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 36 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 Part 1 clause 12: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM243189"></a>
-
-###### Remuneration
+### Remuneration
 
 <details><summary>Amendment history</summary>
 
-- This heading was repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Heading: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -815,29 +840,27 @@ ss [12](#DLM242883), [34](#DLM243144)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 36 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 Part 1 clause 13: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM243193"></a>
+<a id="DLM1928729"></a>
 
-### 2 Provisions relating to operation of board and its members
+## Part 2 Provisions relating to operation of board and its members
 
 <details><summary>Amendment history</summary>
 
-- The heading to Part 2 was repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 Part 2 heading: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
-<a id="DLM243195"></a>
-
-###### Conflict of interest provisions
+### Conflict of interest provisions
 
 <details><summary>Amendment history</summary>
 
-- This heading was repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Heading: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -847,8 +870,7 @@ ss [12](#DLM242883), [34](#DLM243144)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 36 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
-- Clause 14(1)(d) was to be amended, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words “civil union partner, or de facto partner” for the words “or partner”. However, this amendment appears to be redundant as clause 14 had already been repealed, see above.
+- Schedule 1 Part 2 clause 14: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -860,7 +882,7 @@ ss [12](#DLM242883), [34](#DLM243144)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 36 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 Part 2 clause 15: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -872,7 +894,7 @@ ss [12](#DLM242883), [34](#DLM243144)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 36 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 Part 2 clause 16: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -884,7 +906,7 @@ ss [12](#DLM242883), [34](#DLM243144)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 36 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 Part 2 clause 17: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -896,19 +918,17 @@ ss [12](#DLM242883), [34](#DLM243144)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 36 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 Part 2 clause 18: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM243408"></a>
-
-###### Use of information
+### Use of information
 
 <details><summary>Amendment history</summary>
 
-- This heading was repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Heading: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -918,7 +938,7 @@ ss [12](#DLM242883), [34](#DLM243144)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 36 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 Part 2 clause 19: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -930,19 +950,17 @@ ss [12](#DLM242883), [34](#DLM243144)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 36 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 Part 2 clause 20: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM243414"></a>
-
-###### Contracting
+### Contracting
 
 <details><summary>Amendment history</summary>
 
-- This heading was repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Heading: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -952,19 +970,17 @@ ss [12](#DLM242883), [34](#DLM243144)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 36 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 Part 2 clause 21: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM243418"></a>
-
-###### Validity of transactions
+### Validity of transactions
 
 <details><summary>Amendment history</summary>
 
-- This heading was repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Heading: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -974,19 +990,17 @@ ss [12](#DLM242883), [34](#DLM243144)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 36 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 Part 2 clause 22: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM243422"></a>
-
-###### Liability of board members and employees
+### Liability of board members and employees
 
 <details><summary>Amendment history</summary>
 
-- This heading was repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Heading: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -996,7 +1010,7 @@ ss [12](#DLM242883), [34](#DLM243144)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 36 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 Part 2 clause 23: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1008,7 +1022,7 @@ ss [12](#DLM242883), [34](#DLM243144)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 36 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 Part 2 clause 24: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1020,7 +1034,7 @@ ss [12](#DLM242883), [34](#DLM243144)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 36 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 Part 2 clause 25: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1032,7 +1046,7 @@ ss [12](#DLM242883), [34](#DLM243144)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 36 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 Part 2 clause 26: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1044,15 +1058,15 @@ ss [12](#DLM242883), [34](#DLM243144)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 36 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 Part 2 clause 27: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM243434"></a>
+<a id="DLM1928735"></a>
 
-### 3 Procedures of board
+## Part 3 Procedures of board
 
 <a id="DLM243435"></a>
 
@@ -1060,7 +1074,7 @@ ss [12](#DLM242883), [34](#DLM243144)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 36 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 Part 3 clause 28: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1072,7 +1086,7 @@ ss [12](#DLM242883), [34](#DLM243144)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 36 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 Part 3 clause 29: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1084,7 +1098,7 @@ ss [12](#DLM242883), [34](#DLM243144)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 36 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 Part 3 clause 30: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1096,7 +1110,7 @@ ss [12](#DLM242883), [34](#DLM243144)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 36 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 Part 3 clause 31: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1108,7 +1122,7 @@ ss [12](#DLM242883), [34](#DLM243144)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 36 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 Part 3 clause 32: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1120,7 +1134,7 @@ ss [12](#DLM242883), [34](#DLM243144)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 36 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 Part 3 clause 33: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1132,7 +1146,7 @@ ss [12](#DLM242883), [34](#DLM243144)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 36 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 Part 3 clause 34: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1144,19 +1158,17 @@ ss [12](#DLM242883), [34](#DLM243144)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 36 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 Part 3 clause 35: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM243451"></a>
-
-###### Delegations
+### Delegations
 
 <details><summary>Amendment history</summary>
 
-- This heading was repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Heading: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1166,7 +1178,7 @@ ss [12](#DLM242883), [34](#DLM243144)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 36 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 Part 3 clause 36: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1186,13 +1198,13 @@ ss [12](#DLM242883), [34](#DLM243144)
 - (f) to borrow money:
 - (g) to appoint an attorney.
 
-(2) In other respects, section [73](115-crown-entities-act-2004.md#DLM330308) of the [Crown Entities Act 2004](115-crown-entities-act-2004.md#DLM329630) applies.
+(2) In other respects, [section 73](115-crown-entities-act-2004.md#DLM330308) of the Crown Entities Act 2004 applies.
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (a) was repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
-- Paragraph (e) was amended, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by omitting the words “under section 25”.
-- Subclause (2) was inserted, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 Part 3 clause 37(1)(a): repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 Part 3 clause 37(1)(e): amended, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 Part 3 clause 37(2): added, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1202,29 +1214,27 @@ ss [12](#DLM242883), [34](#DLM243144)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 38 to 45 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 Part 3 clause 38: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM243461"></a>
+<a id="DLM1928737"></a>
 
-### 4 Employment provisions
+## Part 4 Employment provisions
 
 <details><summary>Amendment history</summary>
 
-- The heading to Part 4 was repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 Part 4 heading: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
-<a id="DLM243463"></a>
-
-###### Chief executive of Orchestra
+### Chief executive of Orchestra
 
 <details><summary>Amendment history</summary>
 
-- This heading was repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Heading: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1234,7 +1244,7 @@ ss [12](#DLM242883), [34](#DLM243144)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 38 to 45 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 Part 4 clause 39: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1246,19 +1256,17 @@ ss [12](#DLM242883), [34](#DLM243144)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 38 to 45 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 Part 4 clause 40: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM243469"></a>
-
-###### Employees of Orchestra
+### Employees of Orchestra
 
 <details><summary>Amendment history</summary>
 
-- This heading was repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Heading: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1268,7 +1276,7 @@ ss [12](#DLM242883), [34](#DLM243144)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 38 to 45 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 Part 4 clause 41: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1280,7 +1288,7 @@ ss [12](#DLM242883), [34](#DLM243144)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 38 to 45 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 Part 4 clause 42: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1292,7 +1300,7 @@ ss [12](#DLM242883), [34](#DLM243144)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 38 to 45 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 Part 4 clause 43: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1304,7 +1312,7 @@ ss [12](#DLM242883), [34](#DLM243144)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 38 to 45 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 Part 4 clause 44: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1316,19 +1324,17 @@ ss [12](#DLM242883), [34](#DLM243144)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 38 to 45 were repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 Part 4 clause 45: repealed, on 25 January 2005, by [section 200](115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM243481"></a>
+<a id="DLM1928740"></a>
 
-### 5 Further transitional provisions
+## Part 5 Further transitional provisions
 
-<a id="DLM243482"></a>
-
-###### Transfer of employees
+### Transfer of employees
 
 <a id="DLM243483"></a>
 
@@ -1336,7 +1342,7 @@ ss [12](#DLM242883), [34](#DLM243144)
 
 (1) On the commencement day, every person employed by the New Zealand Symphony Orchestra Limited immediately before the commencement of this Act ceases to be an employee of the New Zealand Symphony Orchestra Limited and becomes an employee of the Orchestra.
 
-(2) The terms and conditions of employment of each employee to whom subsection [(1)](#DLM243483) refers remain the same as the terms and conditions of his or her employment with the New Zealand Symphony Orchestra Limited immediately before the commencement day, and may be varied in the same manner.
+(2) The terms and conditions of employment of each employee to whom subsection (1) refers remain the same as the terms and conditions of his or her employment with the New Zealand Symphony Orchestra Limited immediately before the commencement day, and may be varied in the same manner.
 
 <a id="DLM243484"></a>
 
@@ -1352,105 +1358,124 @@ ss [12](#DLM242883), [34](#DLM243144)
 
 (1) The terms and conditions on which a transferred employee is employed must be no less favourable to the transferred employee than those applying to the employee immediately before the commencement date.
 
-(2) Subclause [(1)](#DLM243485)—
+(2) Subclause (1)—
 
 - (a) continues to apply to the terms and conditions of employment of a transferred employee until they are varied by agreement between the transferred employee and the Orchestra; but
 - (b) does not apply to a transferred employee who, after the transfer, receives any subsequent employment within the Orchestra.
 
-<a id="DLM243486"></a>
-
-###### Superannuation
+### Superannuation
 
 <a id="DLM243487"></a>
 
 #### 49 Existing members of Government Superannuation Fund
 
-(1) Despite clause [43](#DLM243475), a person who, immediately before becoming an employee of the Orchestra, was a contributor to the Government Superannuation Fund under Part [2](../1956/47-superannuation-act-1956.md#DLM446395) or Part [2A](../1956/47-superannuation-act-1956.md#DLM446842) of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) is, for the purpose of that Act, to be treated as if he or she were employed in the Government service so long as that person continues to be an employee of the Orchestra.
+(1) Despite [clause 43](#DLM243475), a person who, immediately before becoming an employee of the Orchestra, was a contributor to the Government Superannuation Fund under [Part 2](../1956/47-superannuation-act-1956.md#DLM446395) or [Part 2A](../1956/47-superannuation-act-1956.md#DLM446842) of the Government Superannuation Fund Act 1956 is, for the purpose of that Act, to be treated as if he or she were employed in the Government service so long as that person continues to be an employee of the Orchestra.
 
 (2) The [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) applies to the person in all respects as if the person's service as an employee of the Orchestra were Government service.
 
-(3) Nothing in subclause [(1)](#DLM243487) entitles a person to become a contributor to the Government Superannuation Fund if the person has ceased to be a contributor.
+(3) Nothing in subclause (1) entitles a person to become a contributor to the Government Superannuation Fund if the person has ceased to be a contributor.
 
-(4) For the purpose of applying the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) under subclause [(1)](#DLM243487), **controlling authority** means the board.
+(4) For the purpose of applying the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) under subclause (1), **controlling authority** means the board.
 
 <a id="DLM243489"></a>
 
 ## Schedule 2 Amendments to other enactments
 
-s [36](#DLM243147)
+[s 36](#DLM243147)
 
-<a id="DLM243490"></a>
+<a id="DLM1928702"></a>
 
-###### [Archives, Culture, and Heritage Reform Act 2000](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67172) (2000 No 32)
+#### Archives, Culture, and Heritage Reform Act 2000 (2000 No 32)
 
-Omit from the Schedule the item that relates to the New Zealand Symphony Orchestra Act 1988.
+*Amendment(s) incorporated in the [Act(s)](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67172).*
 
-<a id="DLM243491"></a>
+<a id="DLM1928703"></a>
 
-###### [Broadcasting Act 1989](../1989/25-broadcasting-act-1989.md#DLM155364) (1989 No 25)
+#### Broadcasting Act 1989 (1989 No 25)
 
-Repeal section [97](../1989/25-broadcasting-act-1989.md#DLM158945).
+*Amendment(s) incorporated in the [Act(s)](../1989/25-broadcasting-act-1989.md#DLM158945).*
 
-<a id="DLM243492"></a>
+<a id="DLM1928704"></a>
 
-###### [Human Rights Act 1993](../1993/82-human-rights-act-1993.md#DLM304211) (1993 No 82)
+#### Human Rights Act 1993 (1993 No 82)
 
-Omit from Part [1](../1993/82-human-rights-act-1993.md#DLM305939) of Schedule 3 the item that relates to the New Zealand Symphony Orchestra Act 1988.
+*Amendment(s) incorporated in the [Act(s)](../1993/82-human-rights-act-1993.md#DLM305939).*
 
-<a id="DLM243493"></a>
+<a id="DLM1928705"></a>
 
-###### Income Tax Act 1994 (1994 No 164)
+#### Income Tax Act 1994 (1994 No 164)
 
-Omit from Schedule 18 the item “New Zealand Symphony Orchestra Limited”.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md).*
 
-<a id="DLM243494"></a>
+<a id="DLM1928706"></a>
 
-###### [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) (1982 No 156)
+#### Official Information Act 1982 (1982 No 156)
 
-*\[Repealed\]*
+*Amendment(s) incorporated in the [Act(s)](../1982/156-official-information-act-1982.md#DLM64784).*
 
-<details><summary>Amendment history</summary>
+<a id="DLM1928743"></a>
 
-- The item relating to the Official Information Act 1982 was repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+#### Ombudsmen Act 1975 (1975 No 9)
 
-</details>
+*Amendment(s) incorporated in the [Act(s)](../1975/9-ombudsmen-act-1975.md#DLM430983).*
 
-<a id="DLM243496"></a>
+<a id="DLM1928744"></a>
 
-###### [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) (1975 No 9)
+#### Public Audit Act 2001 (2001 No 10)
 
-*\[Repealed\]*
+*Amendment(s) incorporated in the [Act(s)](../2001/10-public-audit-act-2001.md#DLM89121).*
 
-<details><summary>Amendment history</summary>
+<a id="DLM1928745"></a>
 
-- The item relating to the Ombudsmen Act 1975 was repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+#### Public Finance Act 1989 (1989 No 44)
 
-</details>
+*Amendment(s) incorporated in the [Act(s)](../1989/44-public-finance-act-1989.md#DLM160808).*
 
-<a id="DLM243498"></a>
+**Notes**
 
-###### [Public Audit Act 2001](../2001/10-public-audit-act-2001.md#DLM88540) (2001 No 10)
+### 1 General
 
-Omit from Part [1](../2001/10-public-audit-act-2001.md#DLM89121) of Schedule 4 the item that relates to the New Zealand Symphony Orchestra Act 1988.
+This is a reprint of the New Zealand Symphony Orchestra Act 2004. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
-<a id="DLM243499"></a>
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-###### [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808) (1989 No 44)
+### 2 Status of reprints
 
-*\[Repealed\]*
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-<details><summary>Amendment history</summary>
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
 
-- The item relating to the Public Finance Act 1989 was repealed, as from 25 January 2005, by section [200](115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+### 3 How reprints are prepared
 
-</details>
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
 
-**Legislative history**
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
-10 December 2002 Introduction (Bill 25–1)
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
 
-1 April 2003 First reading and referral to Government Administration Committee
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
 
-2 September 2003 Reported from Government Administration Committee (Bill 25–2)
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
 
-30 March 2004 Second reading, committee of the whole House, third reading
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
+
+Crown Entities Act 2004 (2004 No 115): [section 200](115-crown-entities-act-2004.md#DLM331111)
