@@ -9,9 +9,9 @@ assent: "2005-04-20"
 
 # Registered Architects Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/38-registered-architects-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/38-registered-architects-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/38-registered-architects-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/38/en/2005-04-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/38-registered-architects-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/38-registered-architects-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/38-registered-architects-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/38/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 April 2005
+**Version as at:** 1 July 2013
 
 **Assent:** 20 April 2005
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Department of Building and Housing.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 <a id="DLM343169"></a>
 
@@ -117,7 +117,13 @@ A person is a **registered architect** if he or she—
 
 (3) Despite subsections (1) and (2), a person may use the title “registered architect” or “architect” (or words, initials, or abbreviations of those titles), in accordance with the rules, in representing qualifications or titles awarded by overseas agencies.
 
-(4) A person who contravenes subsection (1) or subsection (2) commits an offence, and is liable on summary conviction to a fine not exceeding $10,000.
+(4) A person who contravenes subsection (1) or subsection (2) commits an offence, and is liable on conviction to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 7(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Registration provisions
 
@@ -471,11 +477,17 @@ Except as otherwise provided in this Act, the Board may regulate its own procedu
 
 #### 34 Witnesses’ fees, allowances, and expenses
 
-(1) A witness appearing before the Board under a summons is entitled to be paid witnesses’ fees, allowances, and expenses in accordance with the scales prescribed by regulations under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
+(1) A witness appearing before the Board under a summons is entitled to be paid witnesses’ fees, allowances, and expenses in accordance with the scales prescribed by regulations under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902).
 
 (2) The person requiring attendance of the witness must pay or tender to the witness the fees, allowances, and expenses at the time the summons is served or at some other reasonable time before the hearing.
 
 2002 No 17 [s 31](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144860)
+
+<details><summary>Amendment history</summary>
+
+- Section 34(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM344034"></a>
 
@@ -489,11 +501,17 @@ Except as otherwise provided in this Act, the Board may regulate its own procedu
 - (d) does not answer any question that is lawfully asked by the Board; or
 - (e) does not provide any documents, things, or information that the summons requires the person to provide.
 
-(2) A person who commits an offence against this section is liable on summary conviction to a fine not exceeding $2,000.
+(2) A person who commits an offence against this section is liable on conviction to a fine not exceeding $2,000.
 
 (3) A person must not be convicted of an offence under this section if witnesses’ fees, allowances, and expenses to which the person is entitled under [section 34](#DLM344033) have not been paid or tendered to him or her.
 
 2002 No 17 [s 32](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144861)
+
+<details><summary>Amendment history</summary>
+
+- Section 35(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM344035"></a>
 
@@ -622,12 +640,18 @@ On an appeal under this Part, the District Court may order any party to the appe
 
 (2) The appeal must be heard and determined in accordance with the appropriate rules of court.
 
-(3) [Part 4](../1957/87-summary-proceedings-act-1957.md#DLM312656) of the Summary Proceedings Act 1957 (together with the other provisions of that Act that are applied in that Part) applies to the appeal—
+(3) [Part 6](../2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Criminal Procedure Act 2011 applies to the appeal—
 
 - (a) so far as it is applicable and with all necessary modifications; but
 - (b) only so far as it relates to appeals on questions of law.
 
 (4) Subsection (3) overrides subsection (2).
+
+<details><summary>Amendment history</summary>
+
+- Section 46(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM344047"></a>
 
@@ -1601,9 +1625,9 @@ The Board must not form, or acquire shares in, any body corporate except as appr
 
 ### 1 General
 
-This is a reprint of the Registered Architects Act 2005. The reprint incorporates all the amendments to the Act as at 21 April 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Registered Architects Act 2005. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -1613,7 +1637,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1641,3 +1665,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
