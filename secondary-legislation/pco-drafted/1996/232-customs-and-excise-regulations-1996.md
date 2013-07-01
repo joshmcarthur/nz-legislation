@@ -10,9 +10,9 @@ gazetted: "1996-08-22"
 
 # Customs and Excise Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2013-04-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 April 2013
+**Version as at:** 1 July 2013
 
 Michael Hardie Boys, Governor General
 
@@ -3941,14 +3941,14 @@ The notice of seizure of goods under [section 227(1)](https://github.com/joshmca
 
 - (a) be in [form 14](#DLM221670) and contain the particulars specified in that form; and
 - (b) be filed in an office of the Tribunals Division of the Ministry of Justice; and
-- (c) be accompanied by a fee of $400.
+- (c) be accompanied by a fee of $410.
 
 (2) The fee prescribed by subclause (1)(c) is inclusive of goods and services tax under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 81(1)(b): amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
-- Regulation 81(1)(c): amended, on 1 July 2004, by [regulation 3](../2004/163-customs-and-excise-amendment-regulations-no-2-2004.md#DLM264074) of the Customs and Excise Amendment Regulations (No 2) 2004 (SR 2004/163).
+- Regulation 81(1)(c): amended, on 1 July 2013, by [regulation 4](../2013/211-customs-and-excise-customs-appeal-authority-fee-amendment-regulations-2013.md#DLM5183208) of the Customs and Excise (Customs Appeal Authority Fee) Amendment Regulations 2013 (SR 2013/211).
 
 </details>
 
@@ -4231,9 +4231,7 @@ Date:
 
 Signature:<br>Chief executive of the New Zealand Customs Service
 
-|  |  |
-| --- | --- |
-| **Note:** | [Section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 provides that the chief executive of the New Zealand Customs Service may, by notice in writing, vary or revoke the terms, conditions, or restrictions to which this licence is subject. |
+- (Note:) [Section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 provides that the chief executive of the New Zealand Customs Service may, by notice in writing, vary or revoke the terms, conditions, or restrictions to which this licence is subject.
 
 <a id="DLM221616"></a>
 
@@ -4568,7 +4566,6 @@ The [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 |  |
 | --- |
-| Form 6—*continued* |
 | **Read the reverse of this form before signing** |
 | |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -4592,7 +4589,7 @@ The [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide
 | RANK |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |
-| \_\_\_\_ Customs officer  \_\_\_\_ DRV  \_\_\_\_ Customs officer  \_\_\_\_ |  |  |  |  |  |  |  | |
+| \_\_\_\_ Customs officer  \_\_\_\_ DRV  \_\_\_\_ Customs officer \_\_\_\_ |  |  |  |  |  |  |  | |
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -4614,7 +4611,7 @@ The [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide
 | RANK |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |
-| \_\_\_\_ Customs officer  \_\_\_\_ DRV  \_\_\_\_ Customs officer  \_\_\_\_ |  |  |  |  |  |  |  |
+| \_\_\_\_ Customs officer  \_\_\_\_ DRV  \_\_\_\_ Customs officer \_\_\_\_ |  |  |  |  |  |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -4682,34 +4679,12 @@ Signature of Customs officer:
 
 |  |
 | --- |
-| Form 7—*continued* |
-|  |
 | **Read the reverse of this form before signing**<br>Use as many spaces as necessary |
 |  |
 | **CREW DECLARATION** |
 | Page No: \_\_\_\_ |
 | Port of \[*place*\] Ship: \[*name*\] from \[*place*\] arrived \[*date*\] |
 | I, the undersigned, person in charge, officer, or member of the crew, hereby declare in accordance with the instructions on the reverse side of this form that I have entered opposite my signature all goods which are required by this form to be declared, and I undertake that none of these goods, nor any portion thereof, will be landed in New Zealand without the authority of a Customs officer. |
-|  |
-| |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | LIST OF GOODS REQUIRED TO BE DECLARED. **Note: please read the reverse side of this form.** |  |  |  |  |  |  |  |  |  |  |  |  |
-| Name (in block capitals)<br>Signature, date | Rank | Tobacco (grams) | Cigars (No) | Cigar- ettes (No) | Spirits (bottles) | Wines (bottles) | Beer (bottles<br> or cans) | Currency (amount and kind) | Bearer-negotiable instruments (value, and currency in which valued) | Firearms<br>and/or ammunition | Goods for landing in New Zealand: Port of landing | Model and serial numbers | Value ($NZ) for goods to be landed | Customs use only |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | |
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12650,7 +12625,7 @@ Date of notification in *Gazette*: 21 June 2012.
 
 ### 1 General
 
-This is a reprint of the Customs and Excise Regulations 1996. The reprint incorporates all the amendments to the regulations as at 2 April 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Customs and Excise Regulations 1996. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -12690,6 +12665,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Customs and Excise (Customs Appeal Authority Fee) Amendment Regulations 2013](../2013/211-customs-and-excise-customs-appeal-authority-fee-amendment-regulations-2013.md#DLM5183200) (SR 2013/211)
 
 [Customs and Excise Amendment Regulations 2013](../2013/7-customs-and-excise-amendment-regulations-2013.md#DLM4992434) (SR 2013/7)
 
