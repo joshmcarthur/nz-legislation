@@ -9,9 +9,9 @@ assent: "2010-06-14"
 
 # Local Government (Auckland Transitional Provisions) Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/37/en/2013-06-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/37/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 June 2013
+**Version as at:** 1 July 2013
 
 **Assent:** 14 June 2010
 
@@ -430,9 +430,9 @@ Until the end of 30 June 2012, the directors of Watercare Services Limited—
 
 #### 26 Offences for breach of Auckland Regional Council Trade Waste Bylaw 1991
 
-(1) Every person who breaches section 5 of the Auckland Regional Council Trade Waste Bylaw 1991 (as continued by [section 25(3)](#DLM3016669) of this Act) commits an offence and is liable on summary conviction to a fine not exceeding $200,000.
+(1) Every person who breaches section 5 of the Auckland Regional Council Trade Waste Bylaw 1991 (as continued by [section 25(3)](#DLM3016669) of this Act) commits an offence and is liable on conviction to a fine not exceeding $200,000.
 
-(2) Despite the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), Watercare Services Limited may lay an information for an offence against subsection (1) at any time within 6 months after the time when the matter giving rise to the information first became known, or should have become known, to Watercare Services Limited.
+(2) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, Watercare Services Limited may file a charging document for an offence against subsection (1) at any time within 6 months after the time when the matter giving rise to the charge first became known, or should have become known, to Watercare Services Limited.
 
 (3) It is a defence to an offence under subsection (1) if the court is satisfied—
 
@@ -453,6 +453,13 @@ Until the end of 30 June 2012, the directors of Watercare Services Limited—
 - (c) if a person is convicted of the breach,—
   - (i) in substitution for, or in addition to, any other penalty; or
   - (ii) in subsequent proceedings.
+
+<details><summary>Amendment history</summary>
+
+- Section 26(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 26(2): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM3016671"></a>
 
@@ -3884,7 +3891,7 @@ Revoke.
 
 ### 1 General
 
-This is a reprint of the Local Government (Auckland Transitional Provisions) Act 2010. The reprint incorporates all the amendments to the Act as at 13 June 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Government (Auckland Transitional Provisions) Act 2010. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3930,6 +3937,8 @@ Land Transport Management Amendment Act 2013 (2013 No 35): [section 72](../2013/
 [Local Government (Auckland Transitional Provisions) Amendment Act 2012](../2012/109-local-government-auckland-transitional-provisions-amendment-act-2012.md#DLM4990505) (2012 No 109)
 
 Local Government Act 2002 Amendment Act 2012 (2012 No 93): [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [sections 27(4)](#DLM3016671), [96(6)](#DLM3016834)
 
