@@ -9,9 +9,9 @@ assent: "1990-08-28"
 
 # New Zealand Bill of Rights Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/109-new-zealand-bill-of-rights-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/109-new-zealand-bill-of-rights-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/109-new-zealand-bill-of-rights-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/109/en/1994-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/109-new-zealand-bill-of-rights-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/109-new-zealand-bill-of-rights-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/109-new-zealand-bill-of-rights-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/109/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 1994
+**Version as at:** 1 July 2013
 
 **Assent:** 28 August 1990
 
@@ -241,9 +241,15 @@ Everyone who is charged with an offence—
 - (b) shall be released on reasonable terms and conditions unless there is just cause for continued detention; and
 - (c) shall have the right to consult and instruct a lawyer; and
 - (d) shall have the right to adequate time and facilities to prepare a defence; and
-- (e) shall have the right, except in the case of an offence under military law tried before a military tribunal, to the benefit of a trial by jury when the penalty for the offence is or includes imprisonment for more than 3 months; and
+- (e) shall have the right, except in the case of an offence under military law tried before a military tribunal, to the benefit of a trial by jury when the penalty for the offence is or includes imprisonment for 2 years or more; and
 - (f) shall have the right to receive legal assistance without cost if the interests of justice so require and the person does not have sufficient means to provide for that assistance; and
 - (g) shall have the right to have the free assistance of an interpreter if the person cannot understand or speak the language used in court.
+
+<details><summary>Amendment history</summary>
+
+- Section 24(e): amended, on 1 July 2013, by [section 4](../2011/92-new-zealand-bill-of-rights-amendment-act-2011.md#DLM4058703) of the New Zealand Bill of Rights Amendment Act 2011 (2011 No 92).
+
+</details>
 
 <a id="DLM225527"></a>
 
@@ -299,7 +305,7 @@ Except where the provisions of this Bill of Rights otherwise provide, the provis
 
 ### 1 General
 
-This is a reprint of the New Zealand Bill of Rights Act 1990. The reprint incorporates all the amendments to the Act as at 1 February 1994, as specified in the list of amendments at the end of these notes.
+This is a reprint of the New Zealand Bill of Rights Act 1990. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -311,7 +317,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -339,5 +345,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[New Zealand Bill of Rights Amendment Act 2011](../2011/92-new-zealand-bill-of-rights-amendment-act-2011.md#DLM4058707) (2011 No 92)
 
 Human Rights Act 1993 (1993 No 82): [section 145](../1993/82-human-rights-act-1993.md#DLM305710)
