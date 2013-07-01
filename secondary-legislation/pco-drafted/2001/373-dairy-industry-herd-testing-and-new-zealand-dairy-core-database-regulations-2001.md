@@ -10,9 +10,9 @@ gazetted: "2002-12-06"
 
 # Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/373-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/373-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/373-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/373/en/2007-06-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/373-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/373-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/373-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/373/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 June 2007
+**Version as at:** 1 July 2013
 
 Silvia Cartwright, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry of Agriculture and Forestry.
+These regulations are administered by the Ministry for Primary Industries.
 
 Pursuant to [sections 62 to 65](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md#DLM109136) and [69](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md#DLM109143) of the Dairy Industry Restructuring Act 2001, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Agriculture, makes the following regulations.
 
@@ -505,13 +505,13 @@ LIC must comply with every decision of the Panel in relation to the supply of da
 
 #### 32 Offences
 
-(1) Every person commits an offence, and is liable on summary conviction to a fine not exceeding $20,000, who contravenes any of the following regulations:
+(1) Every person commits an offence, and is liable on conviction to a fine not exceeding $20,000, who contravenes any of the following regulations:
 
 - (a) [regulation 5(1)](#DLM97112):
 - (b) [regulation 6(1)](#DLM97115):
 - (c) [regulation 7(1) to (3)](#DLM97118).
 
-(2) LIC commits an offence, and is liable on summary conviction to a fine not exceeding $20,000, if it contravenes any of the following regulations:
+(2) LIC commits an offence, and is liable on conviction to a fine not exceeding $20,000, if it contravenes any of the following regulations:
 
 - (a) [regulation 9(2)](#DLM97123):
 - (b) [regulation 12](#DLM97131):
@@ -519,6 +519,13 @@ LIC must comply with every decision of the Panel in relation to the supply of da
 - (d) [regulation 23](#DLM97146):
 - (e) [regulation 24](#DLM97147):
 - (f) [regulation 25(1)](#DLM97148).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 32(1): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Regulation 32(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM97160"></a>
 
@@ -1152,7 +1159,7 @@ Date of notification in *Gazette*: 6 December 2001.
 
 ### 1 General
 
-This is a reprint of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Regulations 2001. The reprint incorporates all the amendments to the regulations as at 21 June 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Regulations 2001. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -1192,6 +1199,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2007](../2007/118-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md#DLM436349) (SR 2007/118)
 
