@@ -9,9 +9,9 @@ assent: "2003-10-17"
 
 # Supreme Court Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/53-supreme-court-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/53-supreme-court-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/53/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/53-supreme-court-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/53-supreme-court-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/53/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2009
+**Version as at:** 1 July 2013
 
 **Assent:** 17 October 2003
 
@@ -161,13 +161,12 @@ The Supreme Court can hear and determine an appeal against a decision made in a 
 
 The Supreme Court can hear and determine appeals authorised by—
 
-- (a) [Part 13](../1961/43-crimes-act-1961.md#DLM331790) or [section 406A](../1961/43-crimes-act-1961.md#DLM332186) of the Crimes Act 1961; or
-- (b) [section 144A](../1957/87-summary-proceedings-act-1957.md#DLM313124) of the Summary Proceedings Act 1957; or
-- (c) [section 10](../1953/100-courts-martial-appeals-act-1953.md#DLM283262) or [10A](../1953/100-courts-martial-appeals-act-1953.md#DLM283267) of the Court Martial Appeals Act 1953.
+- (a) [Part 6](../2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Criminal Procedure Act 2011; or
+- (b) [section 10](../1953/100-courts-martial-appeals-act-1953.md#DLM283262) or [10A](../1953/100-courts-martial-appeals-act-1953.md#DLM283267) of the Court Martial Appeals Act 1953.
 
 <details><summary>Amendment history</summary>
 
-- Section 10(c): substituted, on 1 July 2009, by [section 35](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001866) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 10: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1399,7 +1398,7 @@ as amended by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 ### 1 General
 
-This is a reprint of the Supreme Court Act 2003. The reprint incorporates all the amendments to the Act as at 1 July 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Supreme Court Act 2003. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -1440,11 +1439,11 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
+
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
 
 Court Martial Act 2007 (2007 No 101): [section 87](../2007/101-court-martial-act-2007.md#DLM1002056)
-
-Court Martial Appeals Amendment Act 2007 (2007 No 99): [section 35](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001866)
 
 State Sector Amendment Act 2003 (2003 No 41): [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md)
 
