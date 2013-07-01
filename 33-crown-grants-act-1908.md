@@ -9,17 +9,23 @@ assent: "1908-08-04"
 
 # Crown Grants Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/33-crown-grants-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/33-crown-grants-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/33-crown-grants-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/33/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/33-crown-grants-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/33-crown-grants-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/33-crown-grants-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/33/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2013
 
 **Assent:** 4 August 1908
 
-This Act is administered in the Department of Survey and Land Information.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+This Act is administered by Land Information New Zealand.
 
 An Act to consolidate certain enactments of the Parliament of New Zealand relating to grants of land by the Crown
 
 <details><summary>Amendment history</summary>
 
-- The words “Parliament of New Zealand” were substituted, as from 1 January 1987, for the words “General Assembly” by section [29(2)](../1986/114-constitution-act-1986.md#DLM94263) Constitution Act 1986 (1986 No 114).
+- Title: amended, on 1 January 1987, by [section 29(2)](../1986/114-constitution-act-1986.md#DLM94263) of the Constitution Act 1986 (1986 No 114).
 
 </details>
 
@@ -29,10 +35,10 @@ An Act to consolidate certain enactments of the Parliament of New Zealand relati
 
 (1) The Short Title of this Act is the Crown Grants Act 1908.
 
-(2) This Act is a consolidation of the enactments mentioned in Schedule [1](#DLM139807) hereto, and with respect to those enactments the following provisions shall apply:
+(2) This Act is a consolidation of the enactments mentioned in [Schedule 1](#DLM139807), and with respect to those enactments the following provisions shall apply:
 
-- (a) All Crown grants, certificates, orders, notifications, registers, records, instruments, and generally all acts of authority which originated under any of the said enactments or any enactment thereby repealed, and are subsisting or in force on the coming into operation of this Act, shall enure for the purposes of this Act as fully and effectually as if they had originated under the corresponding provisions of this Act, and accordingly shall, where necessary, be deemed to have so originated:
-- (b) All matters and proceedings commenced under any such enactment, and pending or in progress on the coming into operation of this Act, may be continued, completed, and enforced under this Act.
+- (a) all Crown grants, certificates, orders, notifications, registers, records, instruments, and generally all acts of authority which originated under any of the said enactments or any enactment thereby repealed, and are subsisting or in force on the coming into operation of this Act, shall enure for the purposes of this Act as fully and effectually as if they had originated under the corresponding provisions of this Act, and accordingly shall, where necessary, be deemed to have so originated:
+- (b) all matters and proceedings commenced under any such enactment, and pending or in progress on the coming into operation of this Act, may be continued, completed, and enforced under this Act.
 
 <a id="DLM139502"></a>
 
@@ -44,26 +50,18 @@ In this Act, unless the context otherwise requires,—
 
 **Director-General** means the Director-General within the meaning of section 2 of the Survey Act 1986
 
-<details><summary>Amendment history</summary>
-
-- “Director-General”: substituted, as from 1 July 1996, by section 5 Survey Amendment Act 1996 (1996 No 55).
-
-</details>
-
 **Minister** means the Minister of the Crown for the time being responsible for the administration of this Act.
 
 1883 No 31 s 2
 
 <details><summary>Amendment history</summary>
 
-- Section 2 was substituted, as from 1 April 1987, by section 81(1) Survey Act 1986 (1986 N0 123).
-- Section 2 was substituted, as from 1 February 1990, by section 6 of 1989 No 139 (Survey Amendment Act (No 3) 1989).
+- Section 2: substituted, on 1 February 1990, by section 6 of the Survey Amendment Act (No 3) 1989 (1989 No 139).
+- Section 2 **Director-General**: substituted, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
 
 </details>
 
-<a id="DLM139512"></a>
-
-## Part Issue of grants
+### Issue of grants
 
 <a id="DLM139513"></a>
 
@@ -75,7 +73,7 @@ No Crown grant of any land shall be issued unless and until a Director-General h
 
 <details><summary>Amendment history</summary>
 
-- Sections 3 and 4 were amended by section 81(1) of 1986 No 123.
+- Section 3: amended, on 1 April 1987, by section 81(1) of the Survey Act 1986 (1986 No 123).
 
 </details>
 
@@ -89,7 +87,7 @@ The Chief Surveyor shall superintend the preparation, custody, and delivery of C
 
 <details><summary>Amendment history</summary>
 
-- Sections 3 and 4 were amended by section 81(1) of 1986 No 123.
+- Section 4: amended, on 1 April 1987, by section 81(1) of the Survey Act 1986 (1986 No 123).
 
 </details>
 
@@ -119,7 +117,7 @@ Where a correction of the plan on a grant is required under this Act, the expens
 
 <details><summary>Amendment history</summary>
 
-- Section 7 was amended by section 81(1) of 1986 No 123.
+- Section 7: amended, on 1 April 1987, by section 81(1) of the Survey Act 1986 (1986 No 123).
 
 </details>
 
@@ -145,19 +143,17 @@ Where a correction of the plan on a grant is required under this Act, the expens
 
 #### 9 Date of grant
 
-Every Crown grant shall be dated as of the day whereon it is signed by the Governor-General, and such date shall be deemed to be the day of the issue thereof .
+Every Crown grant shall be dated as of the day whereon it is signed by the Governor-General, and such date shall be deemed to be the day of the issue thereof.
 
 1883 No 31 s 9
 
 <details><summary>Amendment history</summary>
 
-- The words “and every such grant shall be entered of record in the office of the Minister” were omitted by section 2 of the Crown Grants Amendment Act 1965.
+- Section 9: amended, on 27 October 1965, by section 2 of the Crown Grants Amendment Act 1965 (1965 No 78).
 
 </details>
 
-<a id="DLM139525"></a>
-
-## Part Duplicate grants
+### Duplicate grants
 
 <a id="DLM139526"></a>
 
@@ -173,13 +169,11 @@ Every Crown grant shall be dated as of the day whereon it is signed by the Gover
 
 <details><summary>Amendment history</summary>
 
-- In subsection (1) the word “Public” was omitted by section [8](../1977/1-seal-of-new-zealand-act-1977.md#DLM442181) of the Seal of New Zealand Act 1977.
+- Section 10(1): amended, on 28 February 1977, by [section 8](../1977/1-seal-of-new-zealand-act-1977.md#DLM442181) of the Seal of New Zealand Act 1977 (1977 No 1).
 
 </details>
 
-<a id="DLM139528"></a>
-
-## Part Correction or cancellation of grants
+### Correction or cancellation of grants
 
 <a id="DLM139529"></a>
 
@@ -193,7 +187,7 @@ Every Crown grant shall be dated as of the day whereon it is signed by the Gover
 
 <details><summary>Amendment history</summary>
 
-- Section 11(2) was amended by section 81(1) of 1986 No 123.
+- Section 11(2): amended, on 1 April 1987, by section 81(1) of the Survey Act 1986 (1986 No 12).
 - In subsection (1) the reference to “Her Majesty” has been updated from a reference to “His Majesty”.
 
 </details>
@@ -212,8 +206,9 @@ Every Crown grant shall be dated as of the day whereon it is signed by the Gover
 
 <details><summary>Amendment history</summary>
 
-- Section 12(2) and (3) were amended by section 81(1) of 1986 No 123.
-- In subsection (3) the reference to the “Maori Land Court” was substituted for a reference to the “Native Land Court” by section [9(2)(a)](../1947/59-maori-purposes-act-1947.md#DLM245856) of the Maori Purposes Act 1947
+- Section 12(2): amended, on 1 April 1987, by section 81(1) of the Survey Act 1986 (1986 No 12).
+- Section 12(3): amended, on 1 April 1987, by section 81(1) of the Survey Act 1986 (1986 No 12).
+- Section 12(3): amended, on 27 November 1947, by [section 9(2)(a)](../1947/59-maori-purposes-act-1947.md#DLM245856) of the Maori Purposes Act 1947 (1947 No 59).
 
 </details>
 
@@ -235,7 +230,7 @@ In every case under the 3 last preceding sections the Chief Surveyor, or other o
 
 <details><summary>Amendment history</summary>
 
-- Section 14 was amended by section 81(1) of 1986 No 123.
+- Section 14: amended, on 1 April 1987, by section 81(1) of the Survey Act 1986 (1986 No 12).
 
 </details>
 
@@ -255,9 +250,7 @@ The Governor-General, in special cases on the recommendation of the Minister, or
 
 1883 No 31 s 16
 
-<a id="DLM139540"></a>
-
-## Part Effect of cancellation
+### Effect of cancellation
 
 <a id="DLM139541"></a>
 
@@ -265,7 +258,7 @@ The Governor-General, in special cases on the recommendation of the Minister, or
 
 (1) For the purpose of cancelling any grant a statement that the same is cancelled shall be written on the face of the copy thereof filed in the register of grants in the Minister's office, which statement shall be signed by the Governor-General and countersigned by the Minister, and sealed with the Minister's official seal.
 
-(2) Such cancellation shall annul and make void the cancelled grant as effectually as if the same were repealed under section [19](#DLM139544) hereof.
+(2) Such cancellation shall annul and make void the cancelled grant as effectually as if the same were repealed under [section 19](#DLM139544).
 
 (3) Before cancellation of the register copy of any grant the grant itself shall be delivered to the Minister, and after such cancellation the same shall be destroyed.
 
@@ -275,15 +268,13 @@ The Governor-General, in special cases on the recommendation of the Minister, or
 
 #### 18 Certain cancelled grants declared void *ab initio*
 
-(1) Every grant purporting to have been cancelled prior to the 8th day of October 1866 (being the date of the passing of the Crown Grants Act 1866) under the authority of any Governor of New Zealand, and every grant, whether formally cancelled or not, of any land of which a new grant has been duly issued prior to that date by any such Governor, and recorded in the proper office for the record of the same, shall be deemed to be and to have been absolutely void *ab initio* to all intents and purposes.
+(1) Every grant purporting to have been cancelled prior to 8 October 1866 (being the date of the passing of the Crown Grants Act 1866) under the authority of any Governor of New Zealand, and every grant, whether formally cancelled or not, of any land of which a new grant has been duly issued prior to that date by any such Governor, and recorded in the proper office for the record of the same, shall be deemed to be and to have been absolutely void *ab initio* to all intents and purposes.
 
 (2) No grant issued in lieu of any such previous grant shall be void, or voidable, or liable to be set aside in any Court or by any process of law, on the ground of the prior issue or existence of the previous grant.
 
 1883 No 31 s 20
 
-<a id="DLM139543"></a>
-
-## Part Repeal of grants
+### Repeal of grants
 
 <a id="DLM139544"></a>
 
@@ -295,13 +286,11 @@ Grants from the Crown under the Seal of New Zealand may be repealed by any proce
 
 <details><summary>Amendment history</summary>
 
-- The words “Supreme Court” have been changed to “High Court” pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- Section 19: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
-<a id="DLM139546"></a>
-
-## Part Antevesting of the legal estate
+### Antevesting of the legal estate
 
 <a id="DLM139547"></a>
 
@@ -319,12 +308,12 @@ Grants from the Crown under the Seal of New Zealand may be repealed by any proce
 
 (1) The dates whereon grantees shall be deemed respectively to become entitled to receive Crown grants of their lands shall be,—
 
-- (a) In the case of grantees of land purchased from the Crown under any Land Act or regulations for the time being in force where payment of the purchase money alone entitles the grantee to a grant, then the date of payment of such purchase money or of the last instalment thereof:
-- (b) In the case of grantees of land the title to which is acquired by residence or occupation for a specified term, or by making improvements to a certain extent and of a certain value upon the land occupied, or by the fulfilment of any other conditions, whether in addition to or without the payment of purchase money, then the date on which (the purchase money, if any, having been paid) the prescribed term of residence or occupation is completed and the prescribed conditions fulfilled:
-- (c) In the case of grantees of land the title to which has been determined by the Maori Land Court, or any other authority lawfully empowered to direct the issue of a Crown grant of Maori land, then the date of the certificate or order issued by that Court or authority in respect of that land:
-- (d) In any case where any specified block or section of land has been sold before being surveyed under the Act or land regulations affecting the same, and, after the sale thereof, has been found to contain a greater number of acres than it was supposed to contain at the time of the sale, and the acreage in excess has been paid for in accordance with the said Act or regulations, then the date, with respect to the whole of such block or section, of the original purchase of the portion thereof:
-- (e) In the case where a fresh grant has been issued in lieu of any grant cancelled as aforesaid, then the date whereon the legal estate in the land granted vested in the grantee, or was intended to vest in him, under the cancelled grant:
-- (f) In any case not included in this section, but within the provisions of section 23 of the Crown Grants Act 1883, then the date provided for by that section.
+- (a) in the case of grantees of land purchased from the Crown under any Land Act or regulations for the time being in force where payment of the purchase money alone entitles the grantee to a grant, then the date of payment of such purchase money or of the last instalment thereof:
+- (b) in the case of grantees of land the title to which is acquired by residence or occupation for a specified term, or by making improvements to a certain extent and of a certain value upon the land occupied, or by the fulfilment of any other conditions, whether in addition to or without the payment of purchase money, then the date on which (the purchase money, if any, having been paid) the prescribed term of residence or occupation is completed and the prescribed conditions fulfilled:
+- (c) in the case of grantees of land the title to which has been determined by the Maori Land Court, or any other authority lawfully empowered to direct the issue of a Crown grant of Maori land, then the date of the certificate or order issued by that Court or authority in respect of that land:
+- (d) in any case where any specified block or section of land has been sold before being surveyed under the Act or land regulations affecting the same, and, after the sale thereof, has been found to contain a greater number of acres than it was supposed to contain at the time of the sale, and the acreage in excess has been paid for in accordance with the said Act or regulations, then the date, with respect to the whole of such block or section, of the original purchase of the portion thereof:
+- (e) in the case where a fresh grant has been issued in lieu of any grant cancelled as aforesaid, then the date whereon the legal estate in the land granted vested in the grantee, or was intended to vest in him, under the cancelled grant:
+- (f) in any case not included in this section, but within the provisions of section 23 of the Crown Grants Act 1883, then the date provided for by that section.
 
 (2) In any case where under any Act or regulations heretofore in force a date is prescribed upon which a grantee became entitled to receive a Crown grant of land, but the grant has not issued before the coming into operation of this Act, then the same shall be issued in accordance with such Act or regulations.
 
@@ -332,7 +321,8 @@ Grants from the Crown under the Seal of New Zealand may be repealed by any proce
 
 <details><summary>Amendment history</summary>
 
-- In subsection (1)(c) the reference to the “Maori Land Court” was substituted for a reference to the “Native Land Court” by section [9(2)(a)](../1947/59-maori-purposes-act-1947.md#DLM245856) of the Maori Purposes Act 1947, and the term “Maori” was substituted for the term “Native” by section [2(2)](../1947/59-maori-purposes-act-1947.md#DLM245843) of that Act.
+- Section 21(1)(c): amended, on 27 November 1947, by [section 9(2)(a)](../1947/59-maori-purposes-act-1947.md#DLM245856) of the Maori Purposes Act 1947 (11 GEO VI 1947 No 59).
+- Section 21(1)(c): amended, on 27 November 1947, by [section 2(2)](../1947/59-maori-purposes-act-1947.md#DLM245843) of the Maori Purposes Act 1947 (11 GEO VI 1947 No 59)
 
 </details>
 
@@ -350,7 +340,8 @@ Grants from the Crown under the Seal of New Zealand may be repealed by any proce
 
 <details><summary>Amendment history</summary>
 
-- Section 22(2) and (3) was amended by section 81(1) of 1986 No 123.
+- Section 22(2): amended, by section 81(1) of the Survey Act 1986 (1986 No 12).
+- Section 22(3): amended, by section 81(1) of the Survey Act 1986 (1986 No 12).
 
 </details>
 
@@ -358,7 +349,7 @@ Grants from the Crown under the Seal of New Zealand may be repealed by any proce
 
 #### 23 Entry of date in *habendum* of grant
 
-(1) In all the foregoing cases the Chief Surveyor or other officer charged with the preparation of Crown grants may insert in the *habendum* of any grant of land with respect to which it is desired to antevest the legal estate as aforesaid, the date in each case as ascertained and certified with respect to the class of cases to which such grant may belong, and the date so inserted shall, for the purposes of section [21](#DLM139548) hereof, be deemed to be the date whereon the grantee became entitled to a Crown grant of the lands comprised therein.
+(1) In all the foregoing cases the Chief Surveyor or other officer charged with the preparation of Crown grants may insert in the *habendum* of any grant of land with respect to which it is desired to antevest the legal estate as aforesaid, the date in each case as ascertained and certified with respect to the class of cases to which such grant may belong, and the date so inserted shall, for the purposes of [section 21](#DLM139548), be deemed to be the date whereon the grantee became entitled to a Crown grant of the lands comprised therein.
 
 (2) Where a grantee becomes entitled at different times to grants of 2 or more blocks or sections of land, and all such blocks or sections are comprised in one and the same grant, the dates whereon he acquired title to the said blocks or sections respectively may be inserted in the *habendum* of the grant, together with references to the said blocks or sections respectively; and every such insertion shall have the same force and effect to all intents and purposes, as regards the particular block or section to which it refers, as the insertion of one date would have had as regards the whole of the land had the grantee acquired title to the whole of the land at the same date.
 
@@ -366,7 +357,7 @@ Grants from the Crown under the Seal of New Zealand may be repealed by any proce
 
 <details><summary>Amendment history</summary>
 
-- Section 23(1) was amended by section 81(1) of 1986 No 123.
+- Section 23(1): amended, by section 81(1) of the Survey Act 1986 (1986 No 12).
 
 </details>
 
@@ -396,7 +387,7 @@ Where the Chief Surveyor makes a statutory declaration to the effect that an err
 
 <details><summary>Amendment history</summary>
 
-- Section 26 was amended by section 81(1) of 1986 No 123.
+- Section 26: amended, by section 81(1) of the Survey Act 1986 (1986 No 12).
 
 </details>
 
@@ -412,7 +403,7 @@ Where the Chief Surveyor makes a statutory declaration to the effect that an err
 
 <details><summary>Amendment history</summary>
 
-- Section 27 was amended by section 81(1) of 1986 No 123.
+- Section 27: amended, by section 81(1) of the Survey Act 1986 (1986 No 12).
 
 </details>
 
@@ -424,9 +415,7 @@ Every endorsement made under the 2 last preceding sections shall be as effectual
 
 1883 No 31 s 32
 
-<a id="DLM139561"></a>
-
-## Part Registration and delivery of grants
+### Registration and delivery of grants
 
 <a id="DLM139562"></a>
 
@@ -434,16 +423,16 @@ Every endorsement made under the 2 last preceding sections shall be as effectual
 
 In every case where a Crown grant has been executed the following provisions shall apply:
 
-- (a) The Chief Surveyor shall forward the grant to the Registrar of Deeds for the registration district in which the land is situate, and shall notify in the *Gazette* the fact that it has been so forwarded and is there ready for delivery to the person entitled on payment of fees and on registration:
-- (b) On full payment of all custody and registration fees payable in respect of the grant, the Registrar of Deeds shall register it and deliver it to the person entitled:
-- (c) Where the land is situate in more districts than one, the Chief Surveyor shall forward it to the Registrar for such one of the districts as he thinks fit. Such Registrar, after payment to him of all fees as aforesaid, shall register the grant in his own books and then forward it to the Registrar of the other district, who shall register it and return it to the first-mentioned Registrar for delivery to the person entitled.
+- (a) the Chief Surveyor shall forward the grant to the Registrar of Deeds for the registration district in which the land is situate, and shall notify in the *Gazette* the fact that it has been so forwarded and is there ready for delivery to the person entitled on payment of fees and on registration:
+- (b) on full payment of all custody and registration fees payable in respect of the grant, the Registrar of Deeds shall register it and deliver it to the person entitled:
+- (c) where the land is situate in more districts than one, the Chief Surveyor shall forward it to the Registrar for such one of the districts as he thinks fit. Such Registrar, after payment to him of all fees as aforesaid, shall register the grant in his own books and then forward it to the Registrar of the other district, who shall register it and return it to the first-mentioned Registrar for delivery to the person entitled.
 
 1883 No 31 s 33
 
 <details><summary>Amendment history</summary>
 
-- Section 29(a) was amended by section 81(1) of 1986 No 123.
-- Section 29(c) was amended by section 81(1) of 1986 No 123. *See* also section [9](40-deeds-registration-act-1908.md#DLM141163) et seq of the [Deeds Registration Act 1908](40-deeds-registration-act-1908.md#DLM141134)
+- Section 29(a): amended, by section 81(1) of the Survey Act 1986 (1986 No 12).
+- Section 29(c): amended, by section 81(1) of the Survey Act 1986 (1986 No 12).
 
 </details>
 
@@ -479,7 +468,7 @@ Where a dispute arises as to the person to whom any Crown grant of land ought to
 
 <details><summary>Amendment history</summary>
 
-- Section 32(1) was amended by section 81(1) of 1986 No 123.
+- Section 32(1): amended, by section 81(1) of the Survey Act 1986 (1986 No 12).
 - The Land Transfer Act 1952 has been substituted for the repealed Land Transfer Act 1908.
 
 </details>
@@ -488,7 +477,7 @@ Where a dispute arises as to the person to whom any Crown grant of land ought to
 
 #### 33 Entries by Registrar where grant cancelled
 
-(1) Where a grant has been cancelled under section [11](#DLM139529) hereof by reason of the name of any person not entitled to the land having been inserted therein by mistake, every entry in the books of a Registrar of Deeds relating to such land shall be cancelled by writing opposite thereto, or across the face thereof, a memorandum in the words “Cancelled by authority of the Crown Grants Act 1908”.
+(1) Where a grant has been cancelled under [section 11](#DLM139529) by reason of the name of any person not entitled to the land having been inserted therein by mistake, every entry in the books of a Registrar of Deeds relating to such land shall be cancelled by writing opposite thereto, or across the face thereof, a memorandum in the words “Cancelled by authority of the Crown Grants Act 1908”.
 
 (2) Such memorandum shall be signed by the Registrar; and such entry shall be thereby cancelled, and shall thereafter be of no force or effect.
 
@@ -498,13 +487,11 @@ Where a dispute arises as to the person to whom any Crown grant of land ought to
 
 #### 34 Entries may be amended where new grant issued
 
-Where a grant has been cancelled under section [12](#DLM139532) hereof by reason of any error in the name of the grantee, the Registrar may, at his discretion, in lieu of cancelling the entries in his books relating to the land comprised in the grant, correct the name of the grantee, wherever it occurs in such entries, in accordance with the name in the new grant issued in lieu of the cancelled grant; and every entry so corrected shall be of the same force and effect as if it had been originally made in such corrected form.
+Where a grant has been cancelled under [section 12](#DLM139532) by reason of any error in the name of the grantee, the Registrar may, at his discretion, in lieu of cancelling the entries in his books relating to the land comprised in the grant, correct the name of the grantee, wherever it occurs in such entries, in accordance with the name in the new grant issued in lieu of the cancelled grant; and every entry so corrected shall be of the same force and effect as if it had been originally made in such corrected form.
 
 1883 No 31 s 36
 
-<a id="DLM139572"></a>
-
-## Part Effect of grants
+### Effect of grants
 
 <a id="DLM139573"></a>
 
@@ -532,13 +519,13 @@ Where in any grant the ocean, sea, or any sound, bay, or creek, or any part ther
 
 #### 36A Reservation of land for railways and other public works
 
-Whenever in any Crown grant there has been or hereafter may be reserved rights at any time to take part of the land comprised therein for railways or other public works of any kind, the provisions of section [36](#DLM139574) of this Act shall apply as if references in that section to roads were references to railways or those other public works, as the case may be:
+Whenever in any Crown grant there has been or hereafter may be reserved rights at any time to take part of the land comprised therein for railways or other public works of any kind, the provisions of [section 36](#DLM139574) shall apply as if references in that section to roads were references to railways or those other public works, as the case may be:
 
-Provided that, where before the commencement of this section any land was taken for railways or other public works after the period of 5 years from the issue of the grant, no compensation shall be claimed by or paid to the owner of the land.
+provided that, where before the commencement of this section any land was taken for railways or other public works after the period of 5 years from the issue of the grant, no compensation shall be claimed by or paid to the owner of the land.
 
 <details><summary>Amendment history</summary>
 
-- This section was inserted by section 2 of the Crown Grants Amendment Act 1955.
+- Section 36A: inserted, by section 2 of the Crown Grants Amendment Act 1955 (1955 No 69).
 
 </details>
 
@@ -550,7 +537,7 @@ Where any reservation in any Crown grant to take part of the land for roads or r
 
 <details><summary>Amendment history</summary>
 
-- This section was inserted by section 3 of the Crown Grants Amendment Act 1955.
+- Section 36B: inserted, by section 3 of the Crown Grants Amendment Act 1955 (1955 No 69).
 
 </details>
 
@@ -564,13 +551,11 @@ Where, by express words in any grant, or by implication from the exercise of any
 
 <details><summary>Amendment history</summary>
 
-- The words “Parliament of New Zealand” were substituted, as from 1 January 1987, for the words “General Assembly” by section [29(2)](../1986/114-constitution-act-1986.md#DLM94263) Constitution Act 1986 (1986 No 114).
+- Section 37: amended, on 1 January 1987, by [section 29(2)](../1986/114-constitution-act-1986.md#DLM94263) of the Constitution Act 1986 (1986 No 114).
 
 </details>
 
-<a id="DLM139581"></a>
-
-## Part Evidence of grants
+### Evidence of grants
 
 <a id="DLM139582"></a>
 
@@ -578,13 +563,11 @@ Where, by express words in any grant, or by implication from the exercise of any
 
 Every copy of a Crown grant kept as of record, purporting to be a copy of any grant from the Crown of any land situate in New Zealand, and every copy certified under the hand of the Minister to be a true and faithful transcript of any such copy kept as of record, shall be admitted in evidence for all purposes for which the original grant might have been so admitted:
 
-Provided that no copy purporting to be certified as aforesaid shall be admitted in evidence without proof of the Minister's signature appearing on the certificate, but his appointment as Minister need not be proved.
+provided that no copy purporting to be certified as aforesaid shall be admitted in evidence without proof of the Minister's signature appearing on the certificate, but his appointment as Minister need not be proved.
 
 1883 No 31 ss 37, 38
 
-<a id="DLM139583"></a>
-
-## Part Fees on grants
+### Fees on grants
 
 <a id="DLM139584"></a>
 
@@ -596,8 +579,8 @@ There shall be paid to the Director-General, or other officer appointed to recei
 
 <details><summary>Amendment history</summary>
 
-- Section 39 was amended by section 81(1) of 1986 No 123.
-- The words “50 hectares, and upon every Crown grant of land exceeding that area an additional fee of 1 cent for every hectare in excess of 50 hectares” were substituted for the words “100 acres, and upon every Crown grant of land exceeding that acreage an additional fee of one farthing for every acre in excess of 100 acres” by section 2 of the Crown Grants Amendment Act 1972.
+- Section 39: amended, by section 81(1) of the Survey Act 1986 (1986 No 12).
+- Section 39: amended, by section 2 of the Crown Grants Amendment Act 1972 (1972 No 52).
 
 </details>
 
@@ -617,10 +600,10 @@ There shall be paid to the Director-General, or other officer appointed to recei
 
 (1) There shall be paid to the Director-General upon all grants not delivered but remaining in the charge or custody of a Chief Surveyor or other officer charged with the delivery of the same, a custody fee of 2.5 cents for every month during which they have so remained or so remain—
 
-- (a) Subsequent to the month of December 1866 in the case of grants issued prior to the passing of the Crown Grants Act 1866; and
-- (b) In the case of all other grants, after the expiration of 3 months from the date of a public notice by the Commissioner or other authorised officer that such grants are ready for delivery.
+- (a) subsequent to the month of December 1866 in the case of grants issued prior to the passing of the Crown Grants Act 1866; and
+- (b) in the case of all other grants, after the expiration of 3 months from the date of a public notice by the Commissioner or other authorised officer that such grants are ready for delivery.
 
-(1A) The maximum sum payable under subsection [(1)](#DLM139588) of this section in respect of custody fees on any one grant shall not exceed $2.
+(1A) The maximum sum payable under subsection (1) in respect of custody fees on any 1 grant shall not exceed $2.
 
 (2) *\[Repealed\]*
 
@@ -628,10 +611,10 @@ There shall be paid to the Director-General, or other officer appointed to recei
 
 <details><summary>Amendment history</summary>
 
-- Section 41(1) (that part before paragraph (a)) was amended by section 81(1) of 1986 No 123.
-- A proviso to subsection (1) was repealed by section 12(2) of the Finance Act 1938.
-- Subsection (2) was repealed by section 12(2) of the Finance Act 1938.
-- New section 41(1A) was inserted by section 2(1) of 1979 No 82.
+- Section 41(1): amended, by section 81(1) of the Survey Act 1986 (1986 No 12).
+- Section 41(1) proviso: repealed, by section 12(2) of the Finance Act 1938 (1938 No 13).
+- Section 41(2): repealed, by section 12(2) of the Finance Act 1938 (1938 No 13).
+- Section 41(1A): inserted, by section 2(1) of the Crown Grants Amendment Act 1979 (1979 No 82).
 
 </details>
 
@@ -645,7 +628,8 @@ No grants issued or to be issued under any order of the Maori Land Court, or any
 
 <details><summary>Amendment history</summary>
 
-- The reference to the “Maori Land Court” was substituted for a reference to the “Native Land Court” by section [9(2)(a)](../1947/59-maori-purposes-act-1947.md#DLM245856) of the Maori Purposes Act 1947, and the term “Maori” was substituted for the term “Native” by section [2(2)](../1947/59-maori-purposes-act-1947.md#DLM245843) of that Act.
+- Section 42: amended, by [section 9(2)(a)](../1947/59-maori-purposes-act-1947.md#DLM245856) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 42: amended, by [section 2(2)](../1947/59-maori-purposes-act-1947.md#DLM245843)of the Maori Purposes Act 1947 (1947 No 59).
 
 </details>
 
@@ -657,9 +641,7 @@ There shall be paid upon every certified copy of the record copy of a Crown gran
 
 1883 No 31 s 51
 
-<a id="DLM139596"></a>
-
-## Part Recovery of fees and expenses
+### Recovery of fees and expenses
 
 <a id="DLM139597"></a>
 
@@ -675,29 +657,23 @@ All unpaid fees, expenses, and other charges payable or required to be paid unde
 
 (1) The following persons are jointly and severally liable to pay the fees due in respect of any Crown grant, as well as the fees payable on the registration thereof under the [Deeds Registration Act 1908](40-deeds-registration-act-1908.md#DLM141134):
 
-- (a) The grantees named therein; and
-- (b) All persons in whom any legal estate of inheritance in the whole or any part of the land comprised therein is vested, whether as beneficial owners, or as trustees, or as mortgagees.
+- (a) the grantees named therein; and
+- (b) all persons in whom any legal estate of inheritance in the whole or any part of the land comprised therein is vested, whether as beneficial owners, or as trustees, or as mortgagees.
 
 (2) A certificate signed by the Registrar of Deeds stating that, upon inspection of the Crown grant and of the books in his office, it appears that any such legal estate as aforesaid in all the land comprised in the grant appears to be vested in any persons, shall, for the purposes of this Act, be conclusive proof that such persons are jointly and severally liable to pay the said fees.
 
-(3) Such certificate may be in the form numbered [(1)](#DLM139809) in Schedule 2 hereto, and it shall be admitted in evidence without proof of the signature or official position of the officer whose signature it purports to bear.
+(3) Such certificate may be in the [form numbered (1)](#DLM139809) in Schedule 2, and it shall be admitted in evidence without proof of the signature or official position of the officer whose signature it purports to bear.
 
-(4) The said fees are recoverable in a summary way by the Director-General on complaint before—
+(4) *\[Repealed\]*
 
-- (a) A District Court Judge; or
-- (b) Any 2 Justices who, for the purpose of hearing any such complaint, have the same powers and jurisdiction in all respects as Justices have in the case of complaints made under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742); or
-- (c) Any one or more Community Magistrates who, for the purpose of hearing any such complaint, have the same powers and jurisdiction in all respects as 2 or more Justices have in the case of complaints made under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
-
-(5) Such complaint may be in the form numbered [(2)](#DLM139811) in Schedule 2 hereto, and may be laid at any time after the matter of the complaint arose, anything in the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) to the contrary notwithstanding.
+(5) *\[Repealed\]*
 
 1883 No 31 ss 53-56
 
 <details><summary>Amendment history</summary>
 
-- Subsection (4) was amended by section [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125) by substituting the words “District Court Judge” for the word “Magistrate”.
-- Subsection (4) was further amended by section 81(1) Survey Act 1986 (1986 No 123) by substituting the expression “Director-General” for the expression “Receiver of Land Revenue”.
-- Subsection (4) was substituted, as from 30 June 1998, by section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) District Courts Amendment Act 1998 (1998 No 76).
-- In subsection (5) the “Summary Proceedings Act 1957” has been substituted for the repealed “Justices of the Peace Act 1908”.
+- Section 45(4): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 45(5): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -705,14 +681,15 @@ All unpaid fees, expenses, and other charges payable or required to be paid unde
 
 #### 46 Recovery of fees, etc, in case of Maori land grants
 
-The power of recovering expenses given to the Chief Surveyor by section [7](#DLM139519) hereof, and all powers of recovering fees given by this Act to the Director-General, are hereby, in so far as regards any Crown grant issued under an order of the Maori Land Court or any other authority lawfully empowered to direct the issue of a Crown grant of Maori land, conferred on the Surveyor-General, who may, by himself or by any person duly authorised by him in that behalf, at any time exercise the same.
+The power of recovering expenses given to the Chief Surveyor by [section 7](#DLM139519), and all powers of recovering fees given by this Act to the Director-General, are hereby, in so far as regards any Crown grant issued under an order of the Maori Land Court or any other authority lawfully empowered to direct the issue of a Crown grant of Maori land, conferred on the Surveyor-General, who may, by himself or by any person duly authorised by him in that behalf, at any time exercise the same.
 
 1883 No 31 s 57
 
 <details><summary>Amendment history</summary>
 
-- Section 46 was amended by section 81(1) of 1986 No 123.
-- The reference to the “Maori Land Court” was substituted for a reference to the “Native Land Court” by section [9(2)(a)](../1947/59-maori-purposes-act-1947.md#DLM245856) of the Maori Purposes Act 1947, and the term “Maori” was substituted for the term “Native” by section [2(2)](../1947/59-maori-purposes-act-1947.md#DLM245843) of that Act.
+- Section 46: amended, by section 81(1) of the Survey Act 1986 (1986 No 12).
+- Section 46: amended, by [section 9(2)(a)](../1947/59-maori-purposes-act-1947.md#DLM245856) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 46: amended, by [section 2(2)](../1947/59-maori-purposes-act-1947.md#DLM245843) of the Maori Purposes Act 1947 (1947 No 59).
 
 </details>
 
@@ -720,7 +697,7 @@ The power of recovering expenses given to the Chief Surveyor by section [7](#DLM
 
 #### 47 Trustee or mortgagee paying fees may charge the same
 
-(1) Every trustee or mortgagee who pays on any Crown grant any fees payable by him under section [45](#DLM139598) hereof shall be entitled to charge the same as part of the necessary expenses of fulfilling his trust, or to add the same to the mortgage debt, as the case may be.
+(1) Every trustee or mortgagee who pays on any Crown grant any fees payable by him under [section 45](#DLM139598) shall be entitled to charge the same as part of the necessary expenses of fulfilling his trust, or to add the same to the mortgage debt, as the case may be.
 
 (2) Every person who pays any fees in respect of a Crown grant shall have a lien thereon for the fees so paid.
 
@@ -730,34 +707,58 @@ The power of recovering expenses given to the Chief Surveyor by section [7](#DLM
 
 ## Schedule 1 Enactments consolidated
 
-Section [1(2)](#DLM139501)
+[s 1(2)](#DLM139501)
 
-- 1883, No 31—The Crown Grants Act 1883.
-- 1903, No 27—The Crown Grants Act Amendment Act 1903.
+<a id="DLM4512911"></a>
+
+#### Crown Grants Act 1883 (1883 No 31)
+
+<a id="DLM4512912"></a>
+
+#### Crown Grants Act Amendment Act 1903 (1903 No 27)
 
 <a id="DLM139808"></a>
 
 ## Schedule 2
 
-Section [45(3)](#DLM139598)
+[s 45(3)](#DLM139598)
 
 <a id="DLM139809"></a>
 
-### (1) Certificate of registrar of deeds
+### Form 1 Certificate of registrar of deeds
 
-![Image](33-crown-grants-act-1908/act_nzl_pub.1908_033_end_sch.second_frm.1_gph.49_v1.jpg) I HEREBY certify that, on inspection of the Crown grant of \[State the numbers of the sections or blocks of land and the land district, as appearing in the grant\], dated the day of 19 , and the books in the office of the Registrar of Deeds at , it appears that a legal estate of inheritance in the whole of the lands comprised in the said grant is vested in \[State names and descriptions of persons in whom such legal estate appears to be vested\]. Dated this day of 19 . E F, \[Deputy\] Registrar of Deeds for the Registration District of .
+I HEREBY certify that, on inspection of the Crown grant of \[*state the numbers of the sections or blocks of land and the land district, as appearing in the grant*\], dated the  \_\_\_\_ day of \_\_\_\_  19 \_\_\_\_ , and the books in the office of the Registrar of Deeds at , it appears that a legal estate of inheritance in the whole of the lands comprised in the said grant is vested in \[*state names and descriptions of persons in whom such legal estate appears to be vested*\].
+
+Dated this  \_\_\_\_ day of \_\_\_\_  19 \_\_\_\_ .
+
+E F,
+
+\[Deputy\] Registrar of Deeds for the Registration District of \_\_\_\_ .
 
 <a id="DLM139811"></a>
 
-### (2) Complaint
+### Form 2 Complaint
 
-Section [45(5)](#DLM139598)
-
-![Image](33-crown-grants-act-1908/act_nzl_pub.1908_033_end_sch.second_frm.2_gph.50_v1.jpg) THE complaint of R L, Receiver of Land Revenue for the Land District of , who comes before me, J S Esquire, a Justice of the Peace \[or Community Magistrate\] in and for New Zealand \[or a Community Magistrate\], this day of 19 , and complains that certain fees, amounting in the whole to the sum of $ , are now due and payable in respect of a certain Crown grant of \[Describe land by numbers of sections or blocks, and name of land district, as in grant\], and that A B, of , is \[or are\] the grantee \[or grantees, or one of the grantees\] named in the said grant \[or, and that a legal estate of inheritance in the land comprised in the said grant is now vested in A B, of , and C D (or A B, of , and others)\]. Taken before me, on the day and year first above written, at . J S, Justice of the Peace \[or Community Magistrate\].
+[s 45(5)](#DLM139598)
 
 <details><summary>Amendment history</summary>
 
-- Form (2) in Schedule 2 was amended, as from 30 June 1998, by section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) District Courts Amendment Act 1998 (1998 No 76), by inserting, after the words “New Zealand”, the words “or a Community Magistrate”.
-- Form (2) in Schedule 2 was amended, as from 30 June 1988, by section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) District Courts Amendment Act 1998 (1998 No 76), by adding, after the words “Justice of the Peace” , the words “or Community Magistrate”.
+- Schedule 2 form 2: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Crown Grants Act 1908. The eprint incorporates all the amendments to the Act as at 1 July 2013. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
