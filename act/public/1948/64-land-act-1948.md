@@ -9,9 +9,9 @@ assent: "1948-12-02"
 
 # Land Act 1948
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1948/64-land-act-1948.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1948/64-land-act-1948.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1948/64-land-act-1948.md) · [Official version](https://www.legislation.govt.nz/act/public/1948/64/en/2012-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1948/64-land-act-1948.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1948/64-land-act-1948.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1948/64-land-act-1948.md) · [Official version](https://www.legislation.govt.nz/act/public/1948/64/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 2 December 1948
 
@@ -585,7 +585,7 @@ The Commissioner may, under [section 41](https://github.com/joshmcarthur/nz-legi
 
 (2) Subject to any general or special directions given by the Board, the Commissioner may delegate to any officer of the department any of the powers set out in the last preceding subsection. The provisions of subsections (3), (4), (5), and (6) of [section 15](#DLM251161) shall apply, with the necessary modifications, to any delegation by the Commissioner under this subsection.
 
-(3) All actions and proceedings by or on behalf of Her Majesty respecting Crown land within any district or respecting any contract relating thereto, or any breach of any such contract, or any trespass thereon, or any damages accruing by reason of trespass thereon, or for the recovery of any rents, purchase moneys, or other moneys in respect of Crown land, or in respect of any damages or wrongs whatsoever in any way suffered by the Crown in respect of Crown land, and any proceedings for the breach of any provision of this Act, may be commenced, prosecuted, and carried on by and in the name of the Commissioner on behalf of Her Majesty, and the Commissioner may be plaintiff, or defendant, or informant, as the case may require, in any such action or proceeding.
+(3) All actions and proceedings by or on behalf of Her Majesty respecting Crown land within any district or respecting any contract relating thereto, or any breach of any such contract, or any trespass thereon, or any damages accruing by reason of trespass thereon, or for the recovery of any rents, purchase moneys, or other moneys in respect of Crown land, or in respect of any damages or wrongs whatsoever in any way suffered by the Crown in respect of Crown land, and any proceedings for the breach of any provision of this Act, may be commenced, prosecuted, and carried on by and in the name of the Commissioner on behalf of Her Majesty, and the Commissioner may be plaintiff, or defendant, or prosecutor, as the case may require, in any such action or proceeding.
 
 (4) All documents which require to be executed for the purposes of this Act by or on behalf of Her Majesty, or by or on behalf of the Board, may, unless otherwise provided by this Act, be executed by the Commissioner and, if so executed, shall be as valid and effectual as if executed by or on behalf of Her Majesty, or by or on behalf of the Board, as the case may be.
 
@@ -594,6 +594,7 @@ The Commissioner may, under [section 41](https://github.com/joshmcarthur/nz-legi
 <details><summary>Amendment history</summary>
 
 - Section 24(1)(e): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+- Section 24(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -4045,7 +4046,7 @@ but shall not include any lands which are subject to the [Forests Act 1949](../1
 - (e) *\[Repealed\]*
 - (f) uses, sells, or otherwise disposes of any wood, timber, bark, flax, mineral, gravel, guano, or other substance whatever knowing the same to have been removed unlawfully from lands of the Crown.
 
-(3) No person shall be convicted under this section except on the information of the Commissioner or of some person appointed in writing by him.
+(3) Only the Commissioner, or some person appointed in writing by the Commissioner, may file a charging document for an offence under this section.
 
 (4) If any person is found on any lands of the Crown having in his possession any live or dead timber, trees, bark, flax, mineral, gravel, guano, or other substance, he shall for the purposes of this section be deemed, in the absence of proof to the contrary, to have cut, stripped, dug, or removed the same from the lands of the Crown, and the onus shall lie on him of proving that he did not do so or that he had authority to do so.
 
@@ -4067,7 +4068,7 @@ but shall not include any lands which are subject to the [Forests Act 1949](../1
 
 - Section 176(1): amended, on 1 January 1950, pursuant to [section 73(1)](../1949/19-forests-act-1949.md#DLM257423) of the Forests Act 1949 (1949 No 19).
 - Section 176(2)(e): repealed, on 20 October 1955, by section 62(1) of the Forest and Rural Fires Act 1955 (1955 No 44).
-- Section 176(3): amended, on 21 November 1977, by [section 8(2)](../1977/51-land-amendment-act-1977.md#DLM442945) of the Land Amendment Act 1977 (1977 No 51).
+- Section 176(3): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 176(7): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 
 </details>
@@ -4156,16 +4157,17 @@ provided that in any such case the claim shall be settled in the manner provided
 
 #### 182 Offences
 
-(1) Except where otherwise provided in this Act, every person who commits an offence against this Act is liable on summary conviction to a fine not exceeding $400 or to imprisonment for any term not exceeding 1 year, and, where the offence is a continuing one, to a further fine not exceeding $10 for every day during which the offence continues.
+(1) Except where otherwise provided in this Act, every person who commits an offence against this Act is liable on conviction to a fine not exceeding $400 or to imprisonment for any term not exceeding 1 year, and, where the offence is a continuing one, to a further fine not exceeding $10 for every day during which the offence continues.
 
-(2) Notwithstanding [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, any information in respect of any offence against this Act may be laid at any time within 1 year from the time when the matter of the information arose.
+(2) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this Act ends on the date that is 12 months after the date on which the offence was committed.
 
 1924 No 31 s 388
 
 <details><summary>Amendment history</summary>
 
+- Section 182(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 182(1): amended, on 1 January 1955, pursuant to section 40(1) of the Criminal Justice Act 1954 (1954 No 50).
-- Section 182(2): inserted, on 21 November 1977, by [section 8(1)](../1977/51-land-amendment-act-1977.md#DLM442945) of the Land Amendment Act 1977 (1977 No 51).
+- Section 182(2): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -4718,7 +4720,7 @@ Signature:<br>(Director-General within the meaning of section 2 of the Survey Ac
 
 ### 1 General
 
-This is a reprint of the Land Act 1948. The reprint incorporates all the amendments to the Act as at 30 June 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Act 1948. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -4760,6 +4762,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45): [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033287)
 
