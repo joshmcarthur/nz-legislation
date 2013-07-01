@@ -10,9 +10,9 @@ gazetted: "1974-07-04"
 
 # Food Hygiene Regulations 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1974/169/en/2009-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1974/169/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2009
+**Version as at:** 1 July 2013
 
 Denis Blundell, Governor-General
 
@@ -22,9 +22,9 @@ At the Government House at Wellington this 1st day of July 1974
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Health.
 
@@ -90,7 +90,7 @@ Pursuant to the [Health Act 1956](../../../act/public/1956/65-health-act-1956.md
 
 **occupier** means—
 
-- (a) in relation to registered premises, the person whose name appears in the record of registration kept by the local authority pursuant to [regulation 8](../1966/73-health-registration-of-premises-regulations-1966.md#DLM23794) of the Health (Registration of Premises) Regulations 1966 as the holder of the certificate of registration issued in respect of those premises:
+- (a) in relation to registered premises, the person whose name appears in the record of registration kept by the local authority pursuant to [regulation 8](../1966/73-health-registration-of-premises-regulations-1966.md#DLM23794) of the Health (Registration of Premises) Regulations 1966 (SR 1966/73) as the holder of the certificate of registration issued in respect of those premises:
 - (b) in relation to food premises (other than a movable stall, or a part of a ship or aircraft) that are not registered premises within the meaning of these regulations, but are registered or licensed under any other enactment, the person in whose name the premises are so registered or licensed:
 - (c) in relation to any movable stall that is not for the time being situated within other food premises, the person in charge of the stall:
 - (d) in relation to any part of a ship or aircraft, the captain of the ship or aircraft:
@@ -114,7 +114,7 @@ Pursuant to the [Health Act 1956](../../../act/public/1956/65-health-act-1956.md
 
 **readily perishable food** means food for sale that consists wholly or partly of milk, milk products, eggs, meat, poultry, fish, or shellfish, or ingredients that are capable of supporting the progressive growth of microbiological organisms that can cause food poisoning or other food-borne illness
 
-**registered premises** means premises (within the meaning of [Part 1](#DLM42924)) that are registered under the [Health (Registration of Premises) Regulations 1966](../1966/73-health-registration-of-premises-regulations-1966.md#DLM23779) pursuant to [regulation 4](#DLM42925)
+**registered premises** means premises (within the meaning of [Part 1](#DLM42924)) that are registered under the [Health (Registration of Premises) Regulations 1966](../1966/73-health-registration-of-premises-regulations-1966.md#DLM23779) (SR 1966/73) pursuant to [regulation 4](#DLM42925)
 
 **sealed containers** includes all forms of containers that are hermetically sealed, sealed jars with anchor and crown type closures, milk bottles sealed with aluminium caps, glass jars and bottles with screw caps, and cans and similar containers with or without hermetic seals
 
@@ -142,7 +142,7 @@ only that part of the room or place shall be deemed for the purposes of these re
 
 (4) No 2 or more rooms or places shall be deemed to be separate food premises for the purposes of these regulations by reason only of the fact that any operation of manufacturing, preparing, packing, storing, handling, or selling food is carried out in one room or place while any other of those operations is or are carried out in another room or place or other rooms or places.
 
-(5) For the purposes of these regulations, and without limiting the meaning of the expression for sale, food shall be deemed to be **for sale** if, having been ordered, purchased, or sold, it is held for delivery to the purchaser or is in the process of delivery to the purchaser by the vendor or by any employee or agent of the vendor.
+(5) For the purposes of these regulations, and without limiting the meaning of the expression for sale, food shall be deemed to be for sale if, having been ordered, purchased, or sold, it is held for delivery to the purchaser or is in the process of delivery to the purchaser by the vendor or by any employee or agent of the vendor.
 
 <details><summary>Amendment history</summary>
 
@@ -150,7 +150,7 @@ only that part of the room or place shall be deemed for the purposes of these re
 - Regulation 2(1) **Director-General**: inserted, on 1 July 2002, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/26-food-amendment-act-2002.md) of the Food Amendment Act 2002 (2002 No 26).
 - Regulation 2(1) **frozen confection**: inserted, on 1 June 2006, by [section 11(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md) of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
 - Regulation 2(1) **inspector**: replaced, on 1 July 2002, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/26-food-amendment-act-2002.md) of the Food Amendment Act 2002 (2002 No 26).
-- Regulation (1) **liquor**: amended, on 1 April 1990, pursuant to [section 230(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Sale of Liquor Act 1989 (1989 No 63).
+- Regulation 2(1) **liquor**: amended, on 1 April 1990, pursuant to [section 230(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Sale of Liquor Act 1989 (1989 No 63).
 - Regulation 2(1) **milk**: replaced, on 1 June 2006, by [section 11(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md) of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
 - Regulation 2(1) **readily perishable food**: amended, on 1 June 2006, by [section 11(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md) of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
 
@@ -190,7 +190,7 @@ None of the provisions of these regulations, other than [regulations 82](#DLM437
 
 #### 4 Premises to be registered
 
-(1) No person shall use any premises for the manufacture, preparation, packing, or storage of any food for sale, unless the premises are registered under the [Health (Registration of Premises) Regulations 1966](../1966/73-health-registration-of-premises-regulations-1966.md#DLM23779) by a local authority and he is the holder of the certificate of registration.
+(1) No person shall use any premises for the manufacture, preparation, packing, or storage of any food for sale, unless the premises are registered under the [Health (Registration of Premises) Regulations 1966](../1966/73-health-registration-of-premises-regulations-1966.md#DLM23779) (SR 1966/73) by a local authority and he or she is the holder of the certificate of registration.
 
 (2) No person shall use any premises—
 
@@ -205,7 +205,7 @@ None of the provisions of these regulations, other than [regulations 82](#DLM437
 - (i) for the operation of a food vending machine; or
 - (j) as an auction mart where food is handled for sale—
 
-unless the premises are registered under the [Health (Registration of Premises) Regulations 1966](../1966/73-health-registration-of-premises-regulations-1966.md#DLM23779) by a local authority and he is the holder of the certificate of registration.
+unless the premises are registered under the [Health (Registration of Premises) Regulations 1966](../1966/73-health-registration-of-premises-regulations-1966.md#DLM23779) (SR 1966/73) by a local authority and he or she is the holder of the certificate of registration.
 
 (3) In subclause (1), the term **packing** does not include—
 
@@ -237,9 +237,9 @@ unless the premises are registered under the [Health (Registration of Premises) 
   - (i) together with accommodation; or
   - (ii) incidentally to the rendering of any service in consideration of an inclusive charge for the food and the service.
 
-(5) On issuing a certificate of registration or noting any change in the occupation of any premises a local authority shall, if requested to do so by the applicant, deliver to him a copy of these regulations.
+(5) On issuing a certificate of registration or noting any change in the occupation of any premises a local authority shall, if requested to do so by the applicant, deliver to him or her a copy of these regulations.
 
-(6) Notwithstanding subclause (5), a local authority may decline to deliver a copy of these regulations to any person unless he first pays to the local authority such reasonable charge as it may specify for the copy.
+(6) Notwithstanding subclause (5), a local authority may decline to deliver a copy of these regulations to any person unless he or she first pays to the local authority such reasonable charge as it may specify for the copy.
 
 <details><summary>Amendment history</summary>
 
@@ -278,11 +278,11 @@ unless the premises are registered under the [Health (Registration of Premises) 
 
 [Schedule 1](#DLM43749) shall apply as if—
 
-- (i) for paragraph (a) of clause 2 there were replaced the following paragraph:
-  - (“(a) the floors shall be constructed of impervious and easily cleaned material that is resistant to wear and corrosion, or of wood with the boards laid on a firm foundation and tightly cramped together; and”:
+- (i) for paragraph (a) of [clause 2](#DLM43752) there were replaced the following paragraph:
+- (“(a) the floors shall be constructed of impervious and easily cleaned material that is resistant to wear and corrosion, or of wood with the boards laid on a firm foundation and tightly cramped together; and”:
 - (ii) [clauses 3](#DLM43754) and [4](#DLM43759), and (in the case only of any part of any premises to which paragraph (d) applies) [clauses 5](#DLM43763) and [6](#DLM43764), were omitted.
 
-(5) Nothing in [subclauses 2 to 4](#DLM43752)  of Schedule 1 shall apply to any part of any premises in which, in the opinion of a designated officer, food is manufactured or prepared in a system or plant that is adequately sealed or closed, or in which the food is adequately protected to avoid contamination, if no food is otherwise manufactured or prepared in that part, and no other food is packed therein.
+(5) Nothing in [clauses 2 to 4](#DLM43752) of Schedule 1 shall apply to any part of any premises in which, in the opinion of a designated officer, food is manufactured or prepared in a system or plant that is adequately sealed or closed, or in which the food is adequately protected to avoid contamination, if no food is otherwise manufactured or prepared in that part, and no other food is packed therein.
 
 (6) Nothing in [clause 2](#DLM43752) of Schedule 1 shall prevent the carpeting of any area of any retail premises that is regularly used by customers.
 
@@ -323,8 +323,8 @@ unless the premises are registered under the [Health (Registration of Premises) 
 
 (10) A certificate of exemption shall cease to have effect in respect of any premises, notwithstanding that the period or extended period of effect specified in it has not expired,—
 
-- (a) when the occupier in his lifetime terminates his occupancy of the premises; or
-- (b) on the expiration of a period of 6 months after the date of his death.
+- (a) when the occupier in his or her lifetime terminates his or her occupancy of the premises; or
+- (b) on the expiration of a period of 6 months after the date of his or her death.
 
 (11) Notwithstanding any other provision in this regulation, the local authority may grant a certificate of exemption in respect of any premises after any other certificate of exemption has ceased to have effect in respect of those premises.
 
@@ -422,6 +422,7 @@ No person shall use any premises as food premises except in accordance with the 
 <details><summary>Amendment history</summary>
 
 - Regulation 10A: inserted, on 1 January 1981, by regulation 2 of the Food Hygiene Regulations 1974, Amendment No 2 (SR 1980/266).
+- Regulation 10A(2): amended, on 22 October 1981, pursuant to section 56(1) of the Meat Act 1981 (1981 No 56).
 - Regulation 10A(3): inserted, on 1 November 1999, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
 
 </details>
@@ -433,7 +434,7 @@ No person shall use any premises as food premises except in accordance with the 
 (1) Every occupier of food premises shall ensure that—
 
 - (a) these regulations are complied with in respect of those premises; and
-- (b) the requirements of the building code set out in Schedule 1 of the Building Regulations 1992 concerning buildings, drainage, and sanitation are complied with in respect of those premises; and
+- (b) the requirements of the [building code](../1992/150-building-regulations-1992.md#DLM162576) set out in Schedule 1 of the Building Regulations 1992 concerning buildings, drainage, and sanitation are complied with in respect of those premises; and
 - (c) the premises are cleaned sufficiently often and at regular intervals; and
 - (d) there is adequate supervision of the workers on the premises to prevent as far as practicable any breach of the requirements of these regulations; and
 - (e) no animal is permitted on the premises (except as otherwise provided in the Dog Control Act 1996); and
@@ -601,7 +602,7 @@ except in accordance with the requirements of subclause (2).
   - (i) more than 1 per millilitre of containing capacity; or
   - (ii) more than 1 per square centimetre of surface area—
 
-whichever calculation is the more appropriate for the particular bottle, jar, or jug.
+  whichever calculation is the more appropriate for the particular bottle, jar, or jug.
 
 (4) It shall not be necessary for the cleaning of containers and receptacles under this regulation to be carried out on food premises if the cleaning is carried out in any other place approved by an inspector, and the containers and receptacles are properly stored after cleaning to protect them from contamination until they are used.
 
@@ -628,12 +629,12 @@ whichever calculation is the more appropriate for the particular bottle, jar, or
 
 (4) No person shall store, display, or exhibit, for sale, in any food premises, any unwrapped food that is ordinarily consumed in the state in which it is sold, unless the food is adequately protected against contamination by customers and all other sources by means of an effective and easily cleaned cabinet, display case, container, or cover, or other protective equipment, system, or device.
 
-(5) Every person packing, preparing, or serving food for sale shall avoid any unnecessary contact with the food while doing so, and in particular he—
+(5) Every person packing, preparing, or serving food for sale shall avoid any unnecessary contact with the food while doing so, and in particular he or she—
 
-- (a) shall not serve any unwrapped sweets or sticky substances with his fingers, but shall instead use a scoop or other suitable implement for the purpose; and
-- (b) shall not serve with his fingers any cheese, cooked meat, cooked or smoked fish, bakers' smallgoods, cakes, pastry, sandwiches, or other similar foods ordinarily consumed in the state in which they are sold, but shall instead use a fork, tongs, or other suitable implement for the purpose; and
+- (a) shall not serve any unwrapped sweets or sticky substances with his or her fingers, but shall instead use a scoop or other suitable implement for the purpose; and
+- (b) shall not serve with his or her fingers any cheese, cooked meat, cooked or smoked fish, bakers' smallgoods, cakes, pastry, sandwiches, or other similar foods ordinarily consumed in the state in which they are sold, but shall instead use a fork, tongs, or other suitable implement for the purpose; and
 - (c) shall not blow into any bag or wrapper; and
-- (d) shall take all reasonable steps to prevent any customer from handling before sale any food that the worker himself is prohibited by these regulations from handling; and
+- (d) shall take all reasonable steps to prevent any customer from handling before sale any food that the worker himself or herself is prohibited by these regulations from handling; and
 - (e) shall not (except as may be necessary to comply with a direction given by the responsible Minister of the Crown under section 108 of the Commerce Act 1975) place any ticket, label, or other article of display in such a position that it will come into contact with any food for sale.
 
 (6) No person shall expose or display, for sale,—
@@ -672,9 +673,9 @@ any food that is ordinarily consumed in the state in which it is sold, unless th
 (1) Subject to subclause (2), every person engaged in the manufacture, preparation, packing, or handling of food for sale shall wear—
 
 - (a) a light-coloured, outer overall, or a light-coloured smock worn over clothing; and
-- (b) effective apparel, where necessary for the purpose, to restrain his hair from touching any food and food contact surfaces, which shall be a clean, washable, light-coloured head covering or a disposable type head covering:
+- (b) effective apparel, where necessary for the purpose, to restrain his or her hair from touching any food and food contact surfaces, which shall be a clean, washable, light-coloured head covering or a disposable type head covering:
 
-provided that an inspector may permit the wearing of any alternative clothing that he considers appropriate.
+provided that an inspector may permit the wearing of any alternative clothing that he or she considers appropriate.
 
 (2) Every person engaged on premises used for the retail sale of food shall wear—
 
@@ -689,19 +690,19 @@ provided that this subclause shall not apply to partially exempted premises or o
 
 (5) Every person engaged in the manufacture, preparation, packing, handling, or serving of food for sale, or the sale of food, shall—
 
-- (a) when so engaged, keep his hands and his body and clothing clean; and
-- (b) before commencing work, and on every occasion after using any toilet and before resuming work, wash his hands thoroughly.
+- (a) when so engaged, keep his or her hands and his or her body and clothing clean; and
+- (b) before commencing work, and on every occasion after using any toilet and before resuming work, wash his or her hands thoroughly.
 
 (6) No worker shall spit, or smoke, use, or chew tobacco—
 
 - (a) in any food premises other than registered premises; or
 - (b) in any part of registered premises in which the manufacture, preparation, packing, storage, or handling of food for sale, or the sale of food, is carried on.
 
-(7) If any occupier of food premises has reason to believe or suspect that any person, whether suffering from a communicable disease or not, is likely to transmit disease-producing organisms to any food, the occupier shall ensure that the person is excluded from working in any food premises until the person furnishes a certificate from a medical practitioner that he is free from infection and from any condition causing a discharge of pus or serum from any part of the head, neck, hands, or arms.
+(7) If any occupier of food premises has reason to believe or suspect that any person, whether suffering from a communicable disease or not, is likely to transmit disease-producing organisms to any food, the occupier shall ensure that the person is excluded from working in any food premises until the person furnishes a certificate from a medical practitioner that he or she is free from infection and from any condition causing a discharge of pus or serum from any part of the head, neck, hands, or arms.
 
 (8) On being required to do so by an inspector, an occupier of food premises shall forthwith produce to the inspector any certificate that has been furnished to the occupier under subclause (7).
 
-(9) Every person engaged in the manufacture, preparation, packing, handling, or service of food for sale, or in the sale of food, shall keep his finger nails short and clean.
+(9) Every person engaged in the manufacture, preparation, packing, handling, or service of food for sale, or in the sale of food, shall keep his or her fingernails short and clean.
 
 (10) The requirements of this regulation are additional to the requirements of the Venereal Diseases Regulations 1982 (SR 1982/215).
 
@@ -832,11 +833,11 @@ No person shall use any premises as a bakehouse or cake kitchen, except in accor
   - (ii) then wiped over all surfaces with a cloth dipped in a bactericidal solution; and
 - (d) all knives, cutting boards, and slicing machines used on the premises shall in any event be thoroughly washed and rendered hygienic at least once each working day.
 
-(2) No person who works in any delicatessen shall handle any cooked meat, cooked pastry containing meat, meat pasties, meat savouries, cooked poultry, cooked fish, or similar food containing meat, after handling any other raw food or article that would be likely to contaminate the first-mentioned food, unless he has first washed his hands thoroughly.
+(2) No person who works in any delicatessen shall handle any cooked meat, cooked pastry containing meat, meat pasties, meat savouries, cooked poultry, cooked fish, or similar food containing meat, after handling any other raw food or article that would be likely to contaminate the first-mentioned food, unless he or she has first washed his or her hands thoroughly.
 
 (3) *\[Revoked\]*
 
-(4) No person shall remove cooked poultry from a rotisserie or similar apparatus in any delicatessen unless, immediately before doing so, he has washed his hands thoroughly.
+(4) No person shall remove cooked poultry from a rotisserie or similar apparatus in any delicatessen unless, immediately before doing so, he or she has washed his or her hands thoroughly.
 
 <details><summary>Amendment history</summary>
 
@@ -879,7 +880,7 @@ In this Part,—
 (1) Subject to subclauses (2) and (3),—
 
 - (a) no person shall on or after 1 January 1976 use any premises as an eatinghouse unless they conform with the requirements of [Schedule 1](#DLM43749), whether or not the premises are required by [regulation 4](#DLM42925) to be registered; and
-- (b) the provisions of  subclauses (3) and (4) of [regulation 5](#DLM42937), subclauses (3) to (11) of [regulation 6](#DLM42941), and [regulations 7](#DLM42947) and [8](#DLM42949) (except paragraph (a) of the said regulation 7) shall apply in respect of every eatinghouse that is not required to be registered under [regulation 4](#DLM42925) as they apply in respect of registered premises, and for that purpose references in any of those provisions to an occupier of registered premises shall be deemed to include references to an occupier of an eatinghouse.
+- (b) the provisions of subclauses (3) and (4) of [regulation 5](#DLM42937), subclauses (3) to (11) of [regulation 6](#DLM42941), and [regulations 7](#DLM42947) and [8](#DLM42949) (except paragraph (a) of the said regulation 7) shall apply in respect of every eatinghouse that is not required to be registered under [regulation 4](#DLM42925) as they apply in respect of registered premises, and for that purpose references in any of those provisions to an occupier of registered premises shall be deemed to include references to an occupier of an eatinghouse.
 
 (2) Nothing in subclause (1) shall apply in respect of any eatinghouse—
 
@@ -918,10 +919,10 @@ No person shall use any premises as an eatinghouse, except in accordance with th
 
 (2) No person engaged in preparing, handling, or serving food in an eatinghouse shall—
 
-- (a) serve any food with his fingers, except to the extent that it is impracticable to serve the food in any other manner; or
-- (b) wipe his hands on his clothing or on anything except a clean towel; or
+- (a) serve any food with his or her fingers, except to the extent that it is impracticable to serve the food in any other manner; or
+- (b) wipe his or her hands on his or her clothing or on anything except a clean towel; or
 - (c) place, carry, or store any food in such a manner that the bottom side of any plate, dish, or container comes into contact with food in a lower plate, dish, or container; or
-- (d) handle any spoon, knife, fork, or drinking utensil in such a manner as to permit the transfer of bacteria from his fingers to the mouth of any person using such article; or
+- (d) handle any spoon, knife, fork, or drinking utensil in such a manner as to permit the transfer of bacteria from his or her fingers to the mouth of any person using such article; or
 - (e) carry any spoon, knife, or fork in the pocket of any garment or apron.
 
 (3) Every person serving food in an eatinghouse shall for that purpose use a fork or other suitable implement unless it is impracticable to serve the food by such means.
@@ -949,7 +950,7 @@ Every occupier of an eatinghouse shall carry on the eatinghouse in accordance wi
 
 (1) No person shall display or serve food in any eatinghouse, except in accordance with the following requirements:
 
-- (a) where any food is set out for individual selection by customers, the food shall not be so placed as to require the customer, in obtaining it, to extend his arm directly over any other food; and
+- (a) where any food is set out for individual selection by customers, the food shall not be so placed as to require the customer, in obtaining it, to extend his or her arm directly over any other food; and
 - (b) sufficient tongs, forks, spoons, picks, spatulas, scoops, or other suitable utensils shall be provided for use by workers and customers to prevent unnecessary handling of food; and
 - (c) there shall be in attendance a worker whose duty shall be to ensure that the utensils referred to in paragraph (b) are used, and that all necessary actions and precautions are taken to prevent contamination of any food on display; and
 - (d) where, in the opinion of an inspector, the arrangement of the food and the protection provided against contamination is inadequate, such additional precautions as the inspector may direct shall be taken to protect the food against contamination.
@@ -972,7 +973,7 @@ No person shall, while food is being prepared, served, or consumed in any room i
 
 #### 35 Cleaning of utensils in eatinghouses
 
-Every occupier of an eatinghouse shall cause all utensils, other than single service articles, used in the service or consumption of food in the eatinghouse to be scraped to remove gross particles of food and then to be effectively cleaned and rendered hygienic by 1 of the following methods:
+Every occupier of an eatinghouse shall cause all utensils, other than single service articles, used in the service or consumption of food in the eatinghouse to be scraped to remove gross particles of food and then to be effectively cleaned and rendered hygienic by one of the following methods:
 
 - (a) by washing them in a washing machine containing water at a temperature of not less than 60°C, containing an adequate amount of soap or other detergent, and then by rinsing for not less than 10 seconds in clean water at a temperature of not less than 77°C:
 
@@ -1042,7 +1043,7 @@ For the purposes of [regulations 35](#DLM43309) and [36](#DLM43313), every chlor
 
 <details><summary>Amendment history</summary>
 
-- Regulation 37A: replaced (not applying to hot water rinsing machines that have been ordered or acquired before 1 July 1982), on 1 January 1982, by regulation 4 of the Food Hygiene Regulations 1974, Amendment No 3 (SR 1981/326).
+- Regulation 37A: inserted (not applying to hot water rinsing machines that have been ordered or acquired before 1 July 1982), on 1 January 1982, by regulation 4 of the Food Hygiene Regulations 1974, Amendment No 3 (SR 1981/326).
 - Regulation 37A(f) proviso: amended, on 1 July 2002, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/26-food-amendment-act-2002.md) of the Food Amendment Act 2002 (2002 No 26).
 
 </details>
@@ -1066,12 +1067,12 @@ For the purposes of [regulations 35](#DLM43309) and [36](#DLM43313), every chlor
 
   whichever is the greater; and
 
-- (c) the area shall in any event have sufficient floor space to enable every worker engaged in it to carry out his duties efficiently, and to permit easy access for cleaning.
+- (c) the area shall in any event have sufficient floor space to enable every worker engaged in it to carry out his or her duties efficiently, and to permit easy access for cleaning.
 
 (3) No person shall use any fixed premises as a refreshment room, unless every part of the premises used in connection with the cooking or reheating of food or the making of sandwiches has a floor area, clear of furniture, fittings, and stored goods, that—
 
 - (a) is not less than the multiple of the number of workers engaged in such part by 3 square metres; and
-- (b) in any event, is sufficient to enable every worker engaged in that part to carry out his duties efficiently.
+- (b) in any event, is sufficient to enable every worker engaged in that part to carry out his or her duties efficiently.
 
 (4) No person shall serve in any eatinghouse any food that has been cooked or prepared elsewhere than in the eatinghouse or on licensed premises or registered premises.
 
@@ -1085,7 +1086,7 @@ For the purposes of [regulations 35](#DLM43309) and [36](#DLM43313), every chlor
 
 #### 39 Stalls
 
-No person shall use a stall as an eatinghouse unless he also provides, for use together with the stall,—
+No person shall use a stall as an eatinghouse unless he or she also provides, for use together with the stall,—
 
 - (a) suitable premises of a permanent nature approved in writing for the purpose by the local authority, and equipped and provided with facilities for the cleaning of utensils and of the contrivances of the stall, and with adequate, additional space for the storage of food, utensils, and equipment; and
 - (b) adequate means for the disposal of waste water; and
@@ -1184,7 +1185,7 @@ or to anything done in such a place.
 - (g) subject to paragraph (h), the floor of every meat processing room or fish processing room—
   - (i) shall be finished with a hard surface to prevent the absorption of grease, blood, and fish slime; and
   - (ii) shall not be covered or spread with sawdust or any similar product; and
-  - (iii) shall be thoroughly cleaned with hot water at least once each working day, and shall at all times be kept in a reasonable state of cleanliness:
+  - (iii) shall be thoroughly cleaned with hot water at least once each working day, and shall at all times be kept in a reasonable state of cleanliness;
 - (h) the floor of any meat processing room or other area in which meat is prepared for sale may, if the floor is in existence at the date of commencement of these regulations and is covered with vinyl or any other material that, in the opinion of an inspector, may render the floor dangerous, be spread with sawdust if the following conditions are complied with:
   - (i) the quantity of sawdust used shall not exceed 5 grams per square metre of floor area:
   - (ii) the sawdust shall be of a coarse texture and free from dust, toxic chemicals, and foreign matter:
@@ -1238,7 +1239,7 @@ provided further that this subclause shall not apply to any substance that—
 
 - (i) contains not less than 25% by weight of common salt, and not more than 10% by weight of nitrite; and
 - (ii) is in the form of a finely divided intimate mixture; and
-- (iii) has been sufficiently coloured to remove the appearance of whiteness by the use, in a proportion not exceeding 100 ppm, of any colouring substance specified in subclause (2) of regulation 18 of the Food and Drug Regulations 1973.
+- (iii) has been sufficiently coloured to remove the appearance of whiteness by the use, in a proportion not exceeding 100 ppm, of any colouring substance specified in subclause (2) of regulation 18 of the Food and Drug Regulations 1973 (SR 1973/79).
 
 (3) All brine tanks used in the course of processing meat shall be constructed of smooth, impervious materials that will resist corrosion. The tanks shall be—
 
@@ -1294,7 +1295,7 @@ provided further that this subclause shall not apply to any substance that—
 
 **carcass** means the body and head of any slaughtered animal (other than poultry and rabbits) after bleeding and dressing
 
-**dressing** has the same meaning as the term **dress** in section 2(1) of the Meat Act 1981
+**dressing** has the same meaning as the term dress in section 2(1) of the Meat Act 1981
 
 **portion of a carcass** means the head, sides, and quarters of a carcass.
 
@@ -1323,7 +1324,7 @@ provided that this subclause shall not apply to any vehicle if a designated offi
 
 (8) No person shall convey any inedible offal, refuse meat, bone, or other rejected material from premises used for the sale of meat or fish, in any vehicle used for the conveyance of meat or fish for sale, unless the offal, refuse meat, bone, or other material is carried in a separate container constructed of impervious material, with a close-fitting lid or other effective means of closing, and the container, if not a single service article, is cleaned immediately after each such use and is kept clean and in good repair.
 
-(9) Every person engaged in the handling or conveyance of meat for sale shall wear protective coverings, made of light-coloured material, on his head, neck, and shoulders to prevent the meat from coming into direct contact with his head and neck, and shall ensure that the coverings are maintained in a clean condition, and are sufficient for the purpose.
+(9) Every person engaged in the handling or conveyance of meat for sale shall wear protective coverings, made of light-coloured material, on his or her head, neck, and shoulders to prevent the meat from coming into direct contact with his or her head and neck, and shall ensure that the coverings are maintained in a clean condition, and are sufficient for the purpose.
 
 (10) No person shall use any vehicle for the conveyance of meat or fish for retail sale, unless the vehicle—
 
@@ -1378,11 +1379,11 @@ This Part shall not apply to partially exempted premises.
 
 (1) No person shall sell milk by retail in a sealed container, except in accordance with the following requirements:
 
-- (a) he shall not, while engaged in the sale of milk, have in his possession any appliance or device capable of sealing the container; and
+- (a) he shall not, while engaged in the sale of milk, have in his or her possession any appliance or device capable of sealing the container; and
 - (b) no seal of any container shall be tampered with before sale; and
 - (c) no milk shall be sold otherwise than in the form, quantity, and container in which it was received on the premises from which it is sold.
 
-(2) No person shall deposit any substance other than milk into any container that, to his knowledge or belief, is likely to be used to contain milk for sale:
+(2) No person shall deposit any substance other than milk into any container that, to his or her knowledge or belief, is likely to be used to contain milk for sale:
 
 provided that this subclause shall not apply to the bottling in a milk treatment station of fruit drink or yoghurt for retail sale.
 
@@ -1523,7 +1524,7 @@ No person shall use any premises for the manufacture or packing of any frozen co
 
 No person engaged in the manufacture or packing of any frozen confection for sale shall—
 
-- (a) allow his hands or arms or any part of his clothing to come into contact with the frozen confection; or
+- (a) allow his or her hands or arms or any part of his or her clothing to come into contact with the frozen confection; or
 - (b) make, store, or deposit the frozen confection, or store or deposit its ingredients, in any container that is not clean; or
 - (c) deposit any substance, other than frozen confections, in any container that is intended to be used again for containing frozen confections; or
 - (d) use any container for transporting frozen confections unless—
@@ -1533,6 +1534,7 @@ No person engaged in the manufacture or packing of any frozen confection for sal
 <details><summary>Amendment history</summary>
 
 - Regulation 59 heading: amended, on 1 June 2006, by [section 11(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md) of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
+- Regulation 59: amended, on 1 June 2006, by [section 11(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md) of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
 - Regulation 59(a): amended, on 1 June 2006, by [section 11(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md) of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
 - Regulation 59(b): amended, on 1 June 2006, by [section 11(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md) of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
 - Regulation 59(c): amended, on 1 June 2006, by [section 11(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md) of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
@@ -1571,7 +1573,7 @@ No person shall sell any ice cream or frozen confection, except in accordance wi
 
 (2) No person engaged in the sale of ice cream or frozen confections shall—
 
-- (a) allow his hands or arms or any part of his clothing to come in contact with any ice cream or frozen confection; or
+- (a) allow his or her hands or arms or any part of his or her clothing to come in contact with any ice cream or frozen confection; or
 - (b) sell any ice cream or frozen confection that, having been once frozen, has run down or melted and has been again frozen; or
 - (c) re-fill with ice cream or any frozen confection any used package that is made wholly or partly of wood, paper, cardboard, or similar absorbent material.
 
@@ -1688,7 +1690,7 @@ No person shall provide for use any food vending machine, except in accordance w
 Every person filling a container or servicing a food vending machine shall—
 
 - (a) wear clean, washable, outer garments while so engaged; and
-- (b) wash his hands thoroughly before placing any food in the food vending machine.
+- (b) wash his or her hands thoroughly before placing any food in the food vending machine.
 
 <a id="DLM43715"></a>
 
@@ -1749,7 +1751,7 @@ No person shall carry on a brewery, except in accordance with the following requ
 
 #### 74 Beer not to be syphoned by mouth
 
-No person engaged in a brewery in the manufacture, preparation, casking, or bottling of beer for sale shall apply to his mouth any syphon tube from a vessel containing beer.
+No person engaged in a brewery in the manufacture, preparation, casking, or bottling of beer for sale shall apply to his or her mouth any syphon tube from a vessel containing beer.
 
 <a id="DLM43722"></a>
 
@@ -1825,7 +1827,7 @@ No person shall use any tap or pipe for the drawing of wine for sale unless that
 
 #### 78 Wine not to be syphoned by mouth
 
-No person engaged in the manufacture, storage, casking, or bottling of wine for sale shall apply to his mouth any syphon tube from a vessel containing wine.
+No person engaged in the manufacture, storage, casking, or bottling of wine for sale shall apply to his or her mouth any syphon tube from a vessel containing wine.
 
 <a id="DLM43729"></a>
 
@@ -1862,7 +1864,7 @@ No person shall use any premises for the retail sale of liquor unless all beer d
 
 #### 82 Closure of premises
 
-(1) Where any food premises are, by reason of their situation, construction, disrepair, or state, in such a condition that any food in the premises may be exposed to contamination or taint, or deteriorate or become dirty, a designated officer may serve a notice in writing on the occupier of the premises requiring him—
+(1) Where any food premises are, by reason of their situation, construction, disrepair, or state, in such a condition that any food in the premises may be exposed to contamination or taint, or deteriorate or become dirty, a designated officer may serve a notice in writing on the occupier of the premises requiring him or her—
 
 - (a) to clean, reconstruct, or repair the premises in a manner to be specified in the notice, within a period (not being less than 7 days) to be specified in the notice; or
 - (b) to clean, reconstruct, or repair the premises in a manner to be specified in the notice, and to cease to use the premises as food premises until the cleaning, reconstruction or repair has been completed to the satisfaction of a designated officer; or
@@ -1919,9 +1921,9 @@ No person shall use any premises for the retail sale of liquor unless all beer d
 
 (2) The Director-General or designated officer may confirm, reverse, or modify the decision or requirement.
 
-(3) An uncompleted appeal to a Medical Officer of Health under the former [regulation 84](#DLM43738) may, at the Director-General's discretion, be completed—
+(3) An uncompleted appeal to a Medical Officer of Health under the former regulation 84 may, at the Director-General's discretion, be completed—
 
-- (a) by the Medical Officer of Health, as if the former [regulation 84](#DLM43738) had not been replaced by this regulation; or
+- (a) by the Medical Officer of Health, as if the former regulation 84 had not been replaced by this regulation; or
 - (b) by the Director-General, or a designated officer authorised under subclause (1A).
 
 <details><summary>Amendment history</summary>
@@ -1941,9 +1943,9 @@ No person shall use any premises for the retail sale of liquor unless all beer d
 
 may appeal against that decision or requirement to a District Court within 14 days after being notified in writing of the decision or requirement.
 
-(2) No appeal shall lie under subclause (1) against a refusal to register any premises, or to renew or revoke the registration of any premises, in accordance with the Health (Registration of Premises) Regulations 1966.
+(2) No appeal shall lie under subclause (1) against a refusal to register any premises, or to renew or revoke the registration of any premises, in accordance with the Health (Registration of Premises) Regulations 1966 (SR 1966/73).
 
-(3) An appeal under this regulation shall be made by way of originating application in accordance with the District Courts Rules 2009 (SR 2009/257), and shall be filed in the office of the court nearest to the place of business or employment of the appellant.
+(3) An appeal under this regulation shall be made by way of originating application in accordance with the District Courts Rules 2009, and shall be filed in the office of the court nearest to the place of business or employment of the appellant.
 
 (4) On hearing an appeal brought under this regulation, the court may confirm, reverse, or modify the decision or requirement concerned, and the decision of the court on the appeal shall be final.
 
@@ -1962,9 +1964,15 @@ may appeal against that decision or requirement to a District Court within 14 da
 
 #### 86 Offences and penalties
 
-(1) Every person commits an offence against these regulations, and is liable accordingly under [sections 136](../../../act/public/1956/65-health-act-1956.md#DLM308720) and [137](../../../act/public/1956/65-health-act-1956.md#DLM308723) of the Health Act 1956, who contravenes or fails to comply with any of the provisions of [Part 1](#DLM42924) or the requirements of any notice served on him under [regulation 82](#DLM43734).
+(1) Every person commits an offence against these regulations, and is liable accordingly under [sections 136](../../../act/public/1956/65-health-act-1956.md#DLM308720) and [137](../../../act/public/1956/65-health-act-1956.md#DLM308723) of the Health Act 1956, who contravenes or fails to comply with any of the provisions of [Part 1](#DLM42924) or the requirements of any notice served on him or her under [regulation 82](#DLM43734).
 
-(2) Every person commits an offence against these regulations who contravenes or fails to comply with any of the provisions of these regulations (other than those of [Part 1](#DLM42924)), and is liable on summary conviction to a fine not exceeding $200 and, where the offence is a continuing one, to a further fine not exceeding $10 for every day or part of a day during which the offence has continued.
+(2) Every person commits an offence against these regulations who contravenes or fails to comply with any of the provisions of these regulations (other than those of [Part 1](#DLM42924)), and is liable on conviction to a fine not exceeding $200 and, where the offence is a continuing one, to a further fine not exceeding $10 for every day or part of a day during which the offence has continued.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 86(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM43748"></a>
 
@@ -2063,14 +2071,14 @@ The premises shall be well constructed. They shall be in good repair. As far as 
   - (iii) for the removal of objectionable odours, fumes, and impurities from the premises.
 - (c) If the premises do not have adequate natural ventilation for the purposes of paragraphs (a) and (b), they shall be provided with a mechanical ventilation system that obtains air flow from a clean area.
 - (d) Where the premises are provided with a mechanical ventilation system, it shall discharge air (including any vapours, gases, and other products produced during any cooking or similar food preparation process or any food manufacturing process) in a manner that does not create a nuisance.
-- (e) Where the premises are provided with a mechanical ventilation system, an inspector may require that it shall include such canopies, air ducts, fans, and other similar appliances as he considers necessary for the proper operation of the system in accordance with this clause. The canopies, air ducts, fans, and other appliances shall be designed and constructed of material that will facilitate cleaning and prevent grease and condensate from dripping on to food and on to food preparation surfaces.
+- (e) Where the premises are provided with a mechanical ventilation system, an inspector may require that it shall include such canopies, air ducts, fans, and other similar appliances as he or she considers necessary for the proper operation of the system in accordance with this clause. The canopies, air ducts, fans, and other appliances shall be designed and constructed of material that will facilitate cleaning and prevent grease and condensate from dripping on to food and on to food preparation surfaces.
 
 <a id="DLM43765"></a>
 
 #### 7 Space
 
 - (a) The premises shall contain sufficient floor space—
-  - (i) to enable every person working there to carry out his work efficiently; and
+  - (i) to enable every person working there to carry out his or her work efficiently; and
   - (ii) to allow easy access for cleaning purposes.
 - (b) Every working space, aisle, passageway, or area on the premises, to which it is intended that customers shall have access, shall be unobstructed and shall be sufficiently spacious to allow movement by workers and customers without contamination of food or food contact surfaces by clothing or personal contact.
 
@@ -2093,7 +2101,7 @@ The premises shall be well constructed. They shall be in good repair. As far as 
 
 #### 9 Toilet accommodation
 
-- (a) The premises shall be provided with sufficient toilet accommodation, in accordance with the building code set out in Schedule 1 of the Building Regulations 1992, for the workers on the premises.
+- (a) The premises shall be provided with sufficient toilet accommodation, in accordance with the [building code](../1992/150-building-regulations-1992.md#DLM162576) set out in Schedule 1 of the Building Regulations 1992, for the workers on the premises.
 - (b) All toilet accommodation shall be convenient to the places where the workers for whom it is provided are engaged in their work.
 
 <details><summary>Amendment history</summary>
@@ -2137,7 +2145,7 @@ The premises shall be provided to the satisfaction of an inspector with sinks, s
 
 #### 14 Sewage disposal
 
-The premises shall be provided with sufficient, suitable drains to carry away the whole of the sewage and liquid wastes from the premises to a sewer, sewage tank, or other outfall, in accordance with the requirements of the building code set out in Schedule 1 of the Building Regulations 1992.
+The premises shall be provided with sufficient, suitable drains to carry away the whole of the sewage and liquid wastes from the premises to a sewer, sewage tank, or other outfall, in accordance with the requirements of the [building code](../1992/150-building-regulations-1992.md#DLM162576) set out in Schedule 1 of the Building Regulations 1992.
 
 <details><summary>Amendment history</summary>
 
@@ -2194,56 +2202,29 @@ The premises shall be provided with sufficient, suitable drains to carry away th
 
 P G Millen,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 4 July 1974.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Food Hygiene Regulations 1974. The reprint incorporates all the amendments to the regulations as at 1 November 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Food Hygiene Regulations 1974 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
-
-District Court Rules 2009 (SR 2009/257): [rule 17.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+District Courts Rules 2009 (SR 2009/257): [rule 17.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27): [section 11(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md)
 
@@ -2272,6 +2253,8 @@ Venereal Diseases Regulations 1982 (SR 1982/215): [regulation 15(a)](https://git
 Wine Makers Regulations 1982 (SR 1982/63): regulation 19
 
 Food Hygiene Regulations 1974, Amendment No 3 (SR 1981/326)
+
+Meat Act 1981 (1981 No 56): section 56(1)
 
 Food Hygiene Regulations 1974, Amendment No 2 (SR 1980/266)
 
