@@ -9,9 +9,9 @@ assent: "1947-11-27"
 
 # Patriotic and Canteen Funds Act 1947
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/63-patriotic-and-canteen-funds-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/63-patriotic-and-canteen-funds-act-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1947/63-patriotic-and-canteen-funds-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/63/en/2005-05-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/63-patriotic-and-canteen-funds-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/63-patriotic-and-canteen-funds-act-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1947/63-patriotic-and-canteen-funds-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/63/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 May 2005
+**Version as at:** 1 July 2013
 
 **Assent:** 27 November 1947
 
@@ -867,13 +867,14 @@ Nothing contained in [sections 46](#DLM247500) and [47](#DLM247503) shall operat
 
 (3) Every person who commits any breach of the provisions of this Act, or of any order or direction of any person authorised under this Act to make or give that order or direction, or who, for the benefit of himself or any other person makes any misleading statement to or otherwise misleads or attempts to mislead any person duly acting for any purpose under this Act, commits an offence against this Act.
 
-(4) Every person who commits an offence against this Act shall be liable on summary conviction to a fine not exceeding $100, and, where the offence is a continuing one, to a further fine not exceeding $10 for every day during which the offence continues.
+(4) Every person who commits an offence against this Act shall be liable on conviction to a fine not exceeding $100, and, where the offence is a continuing one, to a further fine not exceeding $10 for every day during which the offence continues.
 
 <details><summary>Amendment history</summary>
 
 - Section 49(1): amended, on 17 May 2005, by [section 19(a)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348931) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
 - Section 49(1): amended, on 17 May 2005, by [section 19(b)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348931) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
 - Section 49(1): amended, on 1 October 1987, by [section 5(1)](../1987/4-patriotic-and-canteen-funds-amendment-act-1987.md#DLM100574) of the Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4).
+- Section 49(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -948,7 +949,7 @@ The Governor-General may by Order in Council make regulations making provision f
 
 ### 1 General
 
-This is a reprint of the Patriotic and Canteen Funds Act 1947. The reprint incorporates all the amendments to the Act as at 17 May 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Patriotic and Canteen Funds Act 1947. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -988,6 +989,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Patriotic and Canteen Funds Amendment Act 2005](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348909) (2005 No 65)
 
