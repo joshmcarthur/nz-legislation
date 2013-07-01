@@ -9,9 +9,9 @@ assent: "2000-05-15"
 
 # Energy Efficiency and Conservation Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/14-energy-efficiency-and-conservation-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/14-energy-efficiency-and-conservation-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/14-energy-efficiency-and-conservation-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/14/en/2005-04-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/14-energy-efficiency-and-conservation-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/14-energy-efficiency-and-conservation-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/14-energy-efficiency-and-conservation-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/14/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 April 2005
+**Version as at:** 1 July 2013
 
 **Assent:** 15 May 2000
 
@@ -309,7 +309,7 @@ A strategy must be consistent with any national policy statement for the time be
 
 - (a) *\[Repealed\]*
 - (b) make grants, awards, or loans of money; and
-- (c) enter into agreements for the administration of grants; and
+- (c) enter into agreements for the administration of grants.
 - (d) *\[Repealed\]*
 
 (3) This section does not limit [sections 16](../2004/115-crown-entities-act-2004.md#DLM329930) and [17](../2004/115-crown-entities-act-2004.md#DLM329931) of the Crown Entities Act 2004.
@@ -553,7 +553,13 @@ Every transferred employee becomes, on his or her transfer, an employee of the A
 
 #### 39 Offence
 
-Every person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 who, without lawful excuse, publishes or discloses, otherwise than in accordance with [section 38](#DLM55730), any information to which that section applies.
+Every person commits an offence and is liable on conviction to a fine not exceeding $10,000 who, without lawful excuse, publishes or discloses, otherwise than in accordance with [section 38](#DLM55730), any information to which that section applies.
+
+<details><summary>Amendment history</summary>
+
+- Section 39: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Related amendments to other Acts
 
@@ -1110,7 +1116,7 @@ Every person commits an offence and is liable on summary conviction to a fine no
 
 ### 1 General
 
-This is a reprint of the Energy Efficiency and Conservation Act 2000. The reprint incorporates all the amendments to the Act as at 21 April 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Energy Efficiency and Conservation Act 2000. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -1150,6 +1156,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Public Records Act 2005 (2005 No 40): [section 67(1)](../2005/40-public-records-act-2005.md#DLM346105)
 
