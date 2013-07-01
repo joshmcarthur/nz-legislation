@@ -9,9 +9,9 @@ assent: "1955-10-27"
 
 # Marriage Act 1955
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/92-marriage-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/92-marriage-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/92-marriage-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/92/en/2012-02-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/92-marriage-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/92-marriage-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/92-marriage-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/92/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 February 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 27 October 1955
 
@@ -918,13 +918,14 @@ With his prior consent, notice of an intended marriage may be given to the Regis
 
 (1) *\[Repealed\]*
 
-(2) Any person having lawful custody of a register book shall keep the book safely, and any such person who negligently loses the book, or wilfully or negligently destroys or defaces any entry in the book, or wilfully or negligently allows any entry in the book to be destroyed or defaced while the book is in his custody, commits an offence and shall be liable on summary conviction to a fine not exceeding 50 pounds.
+(2) Any person having lawful custody of a register book shall keep the book safely, and any such person who negligently loses the book, or wilfully or negligently destroys or defaces any entry in the book, or wilfully or negligently allows any entry in the book to be destroyed or defaced while the book is in his custody, commits an offence and shall be liable on conviction to a fine not exceeding $100.
 
 1908 No 113 ss 36(1), 39
 
 <details><summary>Amendment history</summary>
 
 - Section 35(1): repealed, on 1 September 1995, by [section 96](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995 (1995 No 16).
+- Section 35(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1285,7 +1286,7 @@ A service marriage shall be deemed to have been and to be as valid as if it had 
 
 #### 56 Offence to deny or impugn validity of lawful marriage
 
-(1) Every person commits an offence against this Act, and shall be liable on summary conviction to a fine not exceeding 100 pounds, who—
+(1) Every person commits an offence against this Act, and shall be liable on conviction to a fine not exceeding $200, who—
 
 - (a) alleges, expressly or by implication, that any persons lawfully married are not truly and sufficiently married; or
 - (b) alleges, expressly or by implication, that the issue of any lawful marriage is illegitimate or born out of true wedlock.
@@ -1296,22 +1297,35 @@ A service marriage shall be deemed to have been and to be as valid as if it had 
 
 1920 No 65 s 7
 
+<details><summary>Amendment history</summary>
+
+- Section 56(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM292616"></a>
 
 #### 57 Offence to alter register book without authority
 
-Any person who without the authority of the Registrar-General makes any alteration in a register book, or any person having lawful custody of a register book who permits any such alteration, commits an offence and shall be liable on summary conviction to a fine not exceeding 50 pounds.
+Any person who without the authority of the Registrar-General makes any alteration in a register book, or any person having lawful custody of a register book who permits any such alteration, commits an offence and shall be liable on conviction to a fine not exceeding $100.
+
+<details><summary>Amendment history</summary>
+
+- Section 57: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM292617"></a>
 
 #### 58 Offence to solemnize marriage contrary to provisions of this Act
 
-Every Registrar who knowingly and wilfully issues any marriage licence or solemnizes any marriage contrary to the provisions of this Act, or where there is any other lawful impediment to the marriage, and every marriage celebrant who knowingly and wilfully solemnizes any marriage contrary to the provisions of this Act, or where there is any other lawful impediment to the marriage, commits an offence and shall be liable on conviction on indictment to imprisonment for a term not exceeding 5 years, or to a fine not exceeding 300 pounds, or to both.
+Every Registrar who knowingly and wilfully issues any marriage licence or solemnizes any marriage contrary to the provisions of this Act, or where there is any other lawful impediment to the marriage, and every marriage celebrant who knowingly and wilfully solemnizes any marriage contrary to the provisions of this Act, or where there is any other lawful impediment to the marriage, commits an offence and shall be liable on conviction to imprisonment for a term not exceeding 5 years, or to a fine not exceeding $600, or to both.
 
 1908 No 113 s 55
 
 <details><summary>Amendment history</summary>
 
+- Section 58: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 58: amended, on 1 January 1977, by [section 2(1)](../1976/8-marriage-amendment-act-1976.md#DLM437925) of the Marriage Amendment Act 1976 (1976 No 8).
 
 </details>
@@ -1320,13 +1334,14 @@ Every Registrar who knowingly and wilfully issues any marriage licence or solemn
 
 #### 59 Offence to solemnize marriage falsely pretending to be marriage celebrant
 
-Every person who falsely pretends to be a marriage celebrant and solemnizes any marriage, knowingly and wilfully so doing, commits an offence and shall be liable on conviction on indictment to imprisonment for a term not exceeding 5 years.
+Every person who falsely pretends to be a marriage celebrant and solemnizes any marriage, knowingly and wilfully so doing, commits an offence and shall be liable on conviction to imprisonment for a term not exceeding 5 years.
 
 1908 No 113 s 54
 
 <details><summary>Amendment history</summary>
 
 - Section 59 heading: amended, on 1 January 1977, by [section 2(1)](../1976/8-marriage-amendment-act-1976.md#DLM437925) of the Marriage Amendment Act 1976 (1976 No 8).
+- Section 59: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 59: amended, on 1 January 1977, by [section 2(1)](../1976/8-marriage-amendment-act-1976.md#DLM437925) of the Marriage Amendment Act 1976 (1976 No 8).
 
 </details>
@@ -1335,13 +1350,19 @@ Every person who falsely pretends to be a marriage celebrant and solemnizes any 
 
 #### 60 Offences in connection with false statements and improper solemnization of marriages
 
-Every person commits an offence and shall be liable on conviction on indictment to imprisonment for a term not exceeding 2 years, or to a fine not exceeding 200 pounds, or to both, who knowingly and wilfully—
+Every person commits an offence and shall be liable on conviction to imprisonment for a term not exceeding 2 years, or to a fine not exceeding $400, or to both, who knowingly and wilfully—
 
 - (a) makes or causes to be made any false declaration for the purposes of this Act; or
 - (b) makes or causes to be made, for the purpose of being inserted in any register book, a false statement of any of the particulars required to be known and registered under the provisions of this Act; or
 - (c) notifies any Registrar of the lodgment of a caveat under [section 25](#DLM292314) if in fact no such caveat has been lodged.
 
 1908 No 113 s 53
+
+<details><summary>Amendment history</summary>
+
+- Section 60: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM292620"></a>
 
@@ -1777,7 +1798,7 @@ In this schedule, a reference to a stepfather or stepmother is a reference to a 
 
 ### 1 General
 
-This is a reprint of the Marriage Act 1955. The reprint incorporates all the amendments to the Act as at 25 February 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Marriage Act 1955. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1819,6 +1840,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Marriage Amendment Act 2012](../2012/13-marriage-amendment-act-2012.md#DLM4014502) (2012 No 13)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Marriage Amendment Act 2010 (2010 No 71)
 
