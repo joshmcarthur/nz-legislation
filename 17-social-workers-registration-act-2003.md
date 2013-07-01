@@ -9,9 +9,9 @@ assent: "2003-04-09"
 
 # Social Workers Registration Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/17-social-workers-registration-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/17-social-workers-registration-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/17-social-workers-registration-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/17/en/2009-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/17-social-workers-registration-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/17-social-workers-registration-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/17-social-workers-registration-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/17/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 January 2009
+**Version as at:** 1 July 2013
 
 **Assent:** 9 April 2003
 
@@ -1685,12 +1685,18 @@ On any appeal under this Part, a District Court may order the person or body who
 
 (2) The appeal must be heard and determined in accordance with rules of court.
 
-(3) [Part 4](../1957/87-summary-proceedings-act-1957.md#DLM312656) of the Summary Proceedings Act 1957 (together with the other provisions of that Act that are applied in that Part) applies to the appeal—
+(3) [Part 6](../2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Criminal Procedure Act 2011 applies to the appeal—
 
 - (a) so far as it is applicable and with all necessary modifications; but
 - (b) only so far as it relates to appeals on questions of law.
 
 (4) Subsection (3) overrides subsection (2).
+
+<details><summary>Amendment history</summary>
+
+- Section 96(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM190281"></a>
 
@@ -2469,20 +2475,20 @@ Nothing in this Act requires the Board to make available to any person any infor
 
 #### 148 Offences
 
-(1) Every person commits an offence, and is liable on summary conviction to imprisonment for a term not exceeding 12 months or a fine not exceeding $10,000 or both, who, for the purpose of obtaining registration or a practising certificate (for himself or herself or for any other person),—
+(1) Every person commits an offence, and is liable on conviction to imprisonment for a term not exceeding 12 months or a fine not exceeding $10,000 or both, who, for the purpose of obtaining registration or a practising certificate (for himself or herself or for any other person),—
 
 - (a) makes an oral or written declaration or representation that, to his or her knowledge, is false or misleading in a material particular; or
 - (b) produces a document to the Board, or otherwise uses a document, knowing that it contains a declaration or representation that, to his or her knowledge, is false or misleading in a material particular; or
 - (c) produces a document to the Board, or otherwise uses a document, knowing that it is not genuine.
 
-(2) Every person commits an offence, and is liable on summary conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $10,000 or both, who holds himself or herself out as a registered social worker when—
+(2) Every person commits an offence, and is liable on conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $10,000 or both, who holds himself or herself out as a registered social worker when—
 
 - (a) he or she is not a registered social worker; or
 - (b) he or she is a registered social worker, but his or her registration is suspended.
 
-(3) Every registered social worker commits an offence, and is liable on summary conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $10,000 or both, who is engaged or employed as a social worker contrary to [section 25](#DLM189994).
+(3) Every registered social worker commits an offence, and is liable on conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $10,000 or both, who is engaged or employed as a social worker contrary to [section 25](#DLM189994).
 
-(4) Every person commits an offence, and is liable on summary conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $10,000 or both, who holds an employee or professional associate out as a registered social worker, knowing that the employee or associate—
+(4) Every person commits an offence, and is liable on conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $10,000 or both, who holds an employee or professional associate out as a registered social worker, knowing that the employee or associate—
 
 - (a) is not a registered social worker; or
 - (b) is a registered social worker—
@@ -2490,7 +2496,7 @@ Nothing in this Act requires the Board to make available to any person any infor
   - (ii) who does not hold a current practising certificate; or
   - (iii) who holds a current practising certificate that is suspended.
 
-(5) Every registered social worker commits an offence, and is liable on summary conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $10,000 or both, who—
+(5) Every registered social worker commits an offence, and is liable on conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $10,000 or both, who—
 
 - (a) holds himself or herself out as holding a current practising certificate when—
   - (i) he or she does not hold a current practising certificate; or
@@ -2498,6 +2504,16 @@ Nothing in this Act requires the Board to make available to any person any infor
 - (b) fails or refuses to comply with—
   - (i) a restriction or condition on his or her registration; or
   - (ii) a condition on his or her practising certificate.
+
+<details><summary>Amendment history</summary>
+
+- Section 148(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 148(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 148(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 148(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 148(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Consequential amendments
 
@@ -3496,7 +3512,7 @@ The enactments specified in [Schedule 3](#DLM191216) are amended in the manner i
 
 #### 10 Witnesses' allowances
 
-(1) A witness attending before the Tribunal to give evidence pursuant to a summons is entitled to be paid witnesses' fees, allowances, and travelling expenses according to the scales for the time being prescribed by regulations under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), and those regulations (with any necessary modifications) apply accordingly.
+(1) A witness attending before the Tribunal to give evidence pursuant to a summons is entitled to be paid witnesses' fees, allowances, and travelling expenses according to the scales for the time being prescribed by regulations under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902), and those regulations (with any necessary modifications) apply accordingly.
 
 (2) Each time the Tribunal issues a witness summons, it must fix an amount that, on the service of the summons or at some other reasonable time before the day on which the witness is required to attend, must be paid or tendered to the witness.
 
@@ -3508,6 +3524,12 @@ The enactments specified in [Schedule 3](#DLM191216) are amended in the manner i
 
 - (a) form part of the costs of the proceedings; or
 - (b) be paid out of the funds of the Board.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 10(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM191209"></a>
 
@@ -3534,17 +3556,23 @@ The enactments specified in [Schedule 3](#DLM191216) are amended in the manner i
 - (b) without reasonable excuse, fails to comply with any requirement of the Tribunal or any authorised person made under paragraph (b) or paragraph (c) of [clause 7(1)](#DLM191205); or
 - (c) without reasonable excuse, acts in contravention of, or fails to comply with, any order made by the Tribunal under [clause 7(3)](#DLM191205) or any term or condition of such an order.
 
-(4) Every person who commits an offence against this clause is liable on summary conviction to a fine not exceeding $1,500.
+(4) Every person who commits an offence against this clause is liable on conviction to a fine not exceeding $1,500.
 
 (5) No person summoned to attend before the Tribunal may be convicted of an offence against subclause (1) unless travelling expenses were tendered or paid to him or her in accordance with [clause 10](#DLM191208).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 12(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM191211"></a>
 
 #### 13 Contempt of Tribunal
 
-(1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $2,000 who assaults, threatens, or intimidates, or intentionally insults, the Tribunal or any member of it or any special adviser to or officer of the Tribunal, during a sitting of the Tribunal, or in going to, or returning from, any sitting.
+(1) Every person commits an offence and is liable on conviction to a fine not exceeding $2,000 who assaults, threatens, or intimidates, or intentionally insults, the Tribunal or any member of it or any special adviser to or officer of the Tribunal, during a sitting of the Tribunal, or in going to, or returning from, any sitting.
 
-(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who—
+(2) Every person commits an offence and is liable on conviction to a fine not exceeding $1,000 who—
 
 - (a) intentionally interrupts the proceedings of the Tribunal or otherwise misbehaves while the Tribunal is sitting; or
 - (b) intentionally and without lawful excuse disobeys an order or direction of a member of the Tribunal in the course of any proceedings before the Tribunal.
@@ -3553,6 +3581,8 @@ The enactments specified in [Schedule 3](#DLM191216) are amended in the manner i
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 clause 13(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Schedule 2 clause 13(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Schedule 2 clause 13(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -3625,7 +3655,7 @@ A member of the Tribunal is not personally liable for any act or omission done i
 
 ### 1 General
 
-This is a reprint of the Social Workers Registration Act 2003. The reprint incorporates all the amendments to the Act as at 24 January 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Social Workers Registration Act 2003. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -3665,6 +3695,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
 
