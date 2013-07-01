@@ -9,9 +9,9 @@ assent: "2006-08-29"
 
 # Coroners Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/38-coroners-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/38-coroners-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/38-coroners-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/38/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/38-coroners-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/38-coroners-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/38-coroners-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/38/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2010
+**Version as at:** 1 July 2013
 
 **Assent:** 29 August 2006
 
@@ -1993,7 +1993,7 @@ The Governor-General may appoint another coroner to act as chief coroner until t
 
 #### 117 Coroners' powers and immunities generally
 
-(1) For the purpose of performing or exercising a function, power, or duty under this Act, a coroner has the same powers, privileges, authorities, and immunities as a District Court Judge exercising jurisdiction under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
+(1) For the purpose of performing or exercising a function, power, or duty under this Act, a coroner has the same powers, privileges, authorities, and immunities as a District Court Judge exercising jurisdiction under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902).
 
 (2) Despite subsection (1), a coroner who is not a District Court Judge has, at all times, the same immunities as a Judge of the High Court.
 
@@ -2008,13 +2008,20 @@ The Governor-General may appoint another coroner to act as chief coroner until t
 
 (4) Subsection (3) does not limit subsection (1).
 
-(5) The [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), so far as it is applicable and with the necessary modifications, applies to the powers, privileges, authorities, and immunities conferred on coroners by this section.
+(5) The [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902), so far as it is applicable and with the necessary modifications, applies to the powers, privileges, authorities, and immunities conferred on coroners by this section.
 
 (6) Evidence given by a person (whether at an inquest or otherwise) on oath or affirmation administered by a coroner under this section must, for the purposes of [section 108](../1961/43-crimes-act-1961.md#DLM328793) of the Crimes Act 1961 (which relates to perjury), be treated as having been given as evidence in a judicial proceeding on oath.
 
 (7) Nothing in this section limits any power of a coroner under any other enactment or the application of the [Inferior Courts Procedure Act 1909](../1909/13-inferior-courts-procedure-act-1909.md#DLM176584) (which makes further provision for the validity of the judicial proceedings of inferior courts notwithstanding technical or formal errors) in respect of the exercise by a coroner of any judicial authority conferred on the coroner by this Act.
 
 1947 No 16 [s 119](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md); 1988 No 111 [s 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 117(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 117(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM377872"></a>
 
@@ -2263,15 +2270,21 @@ A warrant under [section 128](#DLM377883) authorises a member of the police exec
 
 #### 134 Failure to supply information or documents or other things as required by coroner's notice under section 120
 
-Every person commits an offence against this section, and is liable on summary conviction to a fine not exceeding $1,000, who, without reasonable excuse, fails to comply with a notice under [section 120](#DLM377874) (coroner may by written notice require person to supply information or documents or other things) to the extent that the person is capable of complying with it.
+Every person commits an offence against this section, and is liable on conviction to a fine not exceeding $1,000, who, without reasonable excuse, fails to comply with a notice under [section 120](#DLM377874) (coroner may by written notice require person to supply information or documents or other things) to the extent that the person is capable of complying with it.
 
 1999 No 10 [s 8](../1999/10-nuclear-test-ban-act-1999.md#DLM20109)
+
+<details><summary>Amendment history</summary>
+
+- Section 134: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM377891"></a>
 
 #### 135 False or misleading statements and omissions in certain documents
 
-(1) Every person commits an offence against this section, and is liable on summary conviction to a fine not exceeding $1,000, who, in any document to which subsection (2) applies, makes a statement or omits any matter knowing that, or being reckless as to whether, the statement or omission makes the document false or misleading in a material particular.
+(1) Every person commits an offence against this section, and is liable on conviction to a fine not exceeding $1,000, who, in any document to which subsection (2) applies, makes a statement or omits any matter knowing that, or being reckless as to whether, the statement or omission makes the document false or misleading in a material particular.
 
 (2) This subsection applies to the following documents:
 
@@ -2282,49 +2295,79 @@ Every person commits an offence against this section, and is liable on summary c
 
 1999 No 10 [s 9](../1999/10-nuclear-test-ban-act-1999.md#DLM20110)
 
+<details><summary>Amendment history</summary>
+
+- Section 135(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM377892"></a>
 
 #### 136 Non-compliance with direction about removal of body
 
-Every person commits an offence against this section, and is liable on summary conviction to a fine not exceeding $2,000, who—
+Every person commits an offence against this section, and is liable on conviction to a fine not exceeding $2,000, who—
 
 - (a) fails or refuses to comply with a direction about the removal of a body under [section 20](#DLM377540); or
 - (b) hinders or prevents any person from complying with a direction about the removal of a body under [section 20](#DLM377540).
 
 1988 No 111 [s 43(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 136: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM377893"></a>
 
 #### 137 Failure or refusal to give report required
 
-Every pathologist or doctor commits an offence against this section, and is liable on summary conviction to a fine not exceeding $1,000, who, without reasonable excuse, fails or refuses to give to a coroner a report required under—
+Every pathologist or doctor commits an offence against this section, and is liable on conviction to a fine not exceeding $1,000, who, without reasonable excuse, fails or refuses to give to a coroner a report required under—
 
 - (a) [section 31(6)](#DLM377553) (coroner may direct post-mortem); or
 - (b) [section 40](#DLM377573) (coroner may require person's doctor to report).
 
 1988 No 111 [s 43(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 137: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM377894"></a>
 
 #### 138 False or misleading statement for purposes of section 64(3)
 
-Every person commits an offence against this section, and is liable on conviction on indictment to imprisonment for a term not exceeding 7 years, who makes a written statement as to the identity of a person for the purposes of [section 64(3)](#DLM377800) (duties of coroner who decides not to open inquiry)—
+Every person commits an offence against this section, and is liable on conviction to imprisonment for a term not exceeding 7 years, who makes a written statement as to the identity of a person for the purposes of [section 64(3)](#DLM377800) (duties of coroner who decides not to open inquiry)—
 
 - (a) knowing the statement to be false; and
 - (b) intending to mislead people who might rely upon it.
 
 1988 No 111 [s 43(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 138: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM377895"></a>
 
 #### 139 Publication of information in contravention of section 71 or prohibition under section 74
 
-Every person commits an offence against this section, and is liable on summary conviction to a fine not exceeding $5,000 in the case of a body corporate, or $1,000 in any other case, who publishes or permits to be published any information in contravention of—
+Every person commits an offence against this section, and is liable on conviction to a fine not exceeding $5,000 in the case of a body corporate, or $1,000 in any other case, who publishes or permits to be published any information in contravention of—
 
 - (a) [section 71](#DLM377809) (which relates to restrictions on the making public of details of self-inflicted deaths); or
 - (b) a prohibition under [section 74](#DLM377816) (which empowers the coroner to prohibit the making public of evidence given at any part of inquiry proceedings).
 
 1988 No 111 [s 43(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 139: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Technical provisions
 
@@ -2820,7 +2863,7 @@ Heading to [section 19](../2004/59-visiting-forces-act-2004.md#DLM302835): omit 
 
 ### 1 General
 
-This is a reprint of the Coroners Act 2006. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Coroners Act 2006. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2860,6 +2903,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Coroners Amendment Act 2010](../2010/56-coroners-amendment-act-2010.md#DLM3041000) (2010 No 56)
 
