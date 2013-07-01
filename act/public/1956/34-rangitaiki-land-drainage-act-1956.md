@@ -9,9 +9,9 @@ assent: "1956-10-25"
 
 # Rangitaiki Land Drainage Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/34-rangitaiki-land-drainage-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/34-rangitaiki-land-drainage-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/34-rangitaiki-land-drainage-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/34/en/1996-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/34-rangitaiki-land-drainage-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/34-rangitaiki-land-drainage-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/34-rangitaiki-land-drainage-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/34/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 1996
+**Version as at:** 1 July 2013
 
 **Assent:** 25 October 1956
 
@@ -147,7 +147,7 @@ provided that the debenture shall not be secured over any special rates made as 
 
 (3) Any notice given under this section may be at any time in like manner amended or revoked.
 
-(4) Every person who does or causes or permits to be done any act prohibited by a notice given to him under this section commits an offence and is liable on summary conviction to a fine not exceeding 100 pounds.
+(4) Every person who does or causes or permits to be done any act prohibited by a notice given to him under this section commits an offence and is liable on conviction to a fine not exceeding 100 pounds.
 
 (5) The Board may from time to time do such things as it deems necessary for the purposes of filling in any drain on any land in respect of which a notice has been given under this section and of remedying any other interference with the surface of any such land, whether the drain was constructed or the interference was made before or after the commencement of this Act or before or after the giving of the notice.
 
@@ -164,6 +164,12 @@ provided that the debenture shall not be secured over any special rates made as 
 (11) Except as otherwise expressly provided in this section, no compensation shall be payable under the Public Works Act 1928 or any other Act in respect of any damage suffered from the exercise of any powers conferred on the Board by this section.
 
 (12) Notwithstanding anything to the contrary in the [Impounding Act 1955](../1955/108-impounding-act-1955.md#DLM293863), or any other Act, and notwithstanding that any stopbank along the Tarawera River may not be on fenced land, the Board may claim and recover as a debt from the owner of any stock full satisfaction for any actual damage caused by the stock to the stopbank. For the purposes of this subsection the terms **fenced land** and **stock** have the same meanings as in the [Impounding Act 1955](../1955/108-impounding-act-1955.md#DLM293863).
+
+<details><summary>Amendment history</summary>
+
+- Section 10(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Rates
 
@@ -397,7 +403,7 @@ All that area in the South Auckland Land District situate in Blocks IV and V, Wh
 
 ### 1 General
 
-This is a reprint of the Rangitaiki Land Drainage Act 1956. The reprint incorporates all the amendments to the Act as at 1 July 1996, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Rangitaiki Land Drainage Act 1956. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -437,6 +443,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Survey Amendment Act 1996 (1996 No 55): section 5
 
