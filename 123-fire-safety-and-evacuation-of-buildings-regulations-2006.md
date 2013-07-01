@@ -10,9 +10,9 @@ gazetted: "2006-05-18"
 
 # Fire Safety and Evacuation of Buildings Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/123-fire-safety-and-evacuation-of-buildings-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/123-fire-safety-and-evacuation-of-buildings-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/123-fire-safety-and-evacuation-of-buildings-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/123/en/2008-11-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/123-fire-safety-and-evacuation-of-buildings-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/123-fire-safety-and-evacuation-of-buildings-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/123-fire-safety-and-evacuation-of-buildings-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/123/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 November 2008
+**Version as at:** 1 July 2013
 
 Silvia Cartwright, Governor-General
 
@@ -250,10 +250,16 @@ Every tenant of a building must, in a fire emergency requiring evacuation of the
 
 #### 14 Offences
 
-Every person who breaches a provision of this Part commits an offence and is liable on summary conviction—
+Every person who breaches a provision of this Part commits an offence and is liable on conviction—
 
 - (a) to a fine not exceeding $200; and
 - (b) if the offence is a continuing offence, to a further fine not exceeding $20 for each day or part of a day that the offence continues.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM382068"></a>
 
@@ -757,7 +763,7 @@ Date of notification in *Gazette*: 18 May 2006.
 
 ### 1 General
 
-This is a reprint of the Fire Safety and Evacuation of Buildings Regulations 2006. The reprint incorporates all the amendments to the regulations as at 6 November 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fire Safety and Evacuation of Buildings Regulations 2006. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -797,5 +803,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Fire Safety and Evacuation of Buildings Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/382-fire-safety-and-evacuation-of-buildings-amendment-regulations-2008.md) (SR 2008/382)
