@@ -10,9 +10,9 @@ gazetted: "1999-09-23"
 
 # Kiwifruit Export Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/310-kiwifruit-export-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/310-kiwifruit-export-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/310-kiwifruit-export-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/310/en/2005-01-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/310-kiwifruit-export-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/310-kiwifruit-export-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/310-kiwifruit-export-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/310/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 January 2005
+**Version as at:** 1 July 2013
 
 Michael Hardie Boys, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry of Agriculture and Forestry.
+These regulations are administered by the Ministry for Primary Industries.
 
 Pursuant to [Part 2](../../../act/public/1999/95-kiwifruit-industry-restructuring-act-1999.md#DLM38640) of the Kiwifruit Industry Restructuring Act 1999, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council and on the recommendation of the Minister of Food, Fibre, Biosecurity and Border Control, makes the following regulations.
 
@@ -126,7 +126,13 @@ prepared in accordance with generally accepted accounting practice (within the m
 
 (1) No person may export kiwifruit otherwise than for consumption in Australia except as authorised or approved by the Board in accordance with these regulations.
 
-(2) Every person commits an offence, and is liable on summary conviction to a fine not exceeding $50,000, who knowingly and without lawful excuse contravenes subclause (1).
+(2) Every person commits an offence, and is liable on conviction to a fine not exceeding $50,000, who knowingly and without lawful excuse contravenes subclause (1).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM294408"></a>
 
@@ -962,7 +968,7 @@ Date of notification in *Gazette*: 23 September 1999.
 
 ### 1 General
 
-This is a reprint of the Kiwifruit Export Regulations 1999. The reprint incorporates all the amendments to the regulations as at 25 January 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Kiwifruit Export Regulations 1999. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -1002,6 +1008,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Public Finance Amendment Act 2004 (2004 No 113): [section 37(1)](../../../act/public/2004/113-public-finance-amendment-act-2004.md#DLM328867)
 
