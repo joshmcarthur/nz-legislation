@@ -9,11 +9,19 @@ assent: "2012-12-11"
 
 # Cultural Property (Protection in Armed Conflict) Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/118-cultural-property-protection-in-armed-conflict-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/118-cultural-property-protection-in-armed-conflict-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/118-cultural-property-protection-in-armed-conflict-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/118/en/2012-12-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/118-cultural-property-protection-in-armed-conflict-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/118-cultural-property-protection-in-armed-conflict-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/118-cultural-property-protection-in-armed-conflict-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/118/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2013
 
 **Assent:** 11 December 2012
 
 **Commencement:** see section 2
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry for Culture and Heritage.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -36,6 +44,12 @@ OIC SR 2013/192 2013-07-01
 [Cultural Property (Protection in Armed Conflict) Act 2012](#DLM1559800)
 
 This Act brought into force on 1 July 2013 by SR 2013/192.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): this Act brought into force, on 1 July 2013, by the [Cultural Property (Protection in Armed Conflict) Act Commencement Order 2013](../../../secondary-legislation/pco-drafted/2013/192-cultural-property-protection-in-armed-conflict-act-commencement-order-2013.md#DLM5192200) (SR 2013/192).
+
+</details>
 
 <a id="DLM1559812"></a>
 
@@ -245,7 +259,7 @@ This Act binds the Crown.
 
 #### 12 Penalties for Part 2 offences
 
-(1) A person who commits an offence mentioned in subsection (2) is liable on conviction on indictment,—
+(1) A person who commits an offence mentioned in subsection (2) is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 14 years:
 - (b) in the case of a body corporate, to a fine not exceeding $500,000.
@@ -255,7 +269,7 @@ This Act binds the Crown.
 - (a) a grave violation offence:
 - (b) an offence against [section 8(1)](#DLM1559845) where the offence aided, abetted, incited, counselled, or procured is a grave violation offence.
 
-(3) A person who commits an offence mentioned in subsection (4) is liable on conviction on indictment,—
+(3) A person who commits an offence mentioned in subsection (4) is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 7 years:
 - (b) in the case of a body corporate, to a fine not exceeding $200,000.
@@ -266,10 +280,18 @@ This Act binds the Crown.
 - (b) an offence against [section 8(1)](#DLM1559845) where the offence aided, abetted, incited, counselled, or procured is a serious violation offence other than a grave violation offence:
 - (c) an offence against [section 8(2)(a)](#DLM1559845).
 
-(5) A person who commits an offence against [section 8(2)(b) or (c)](#DLM1559845) is liable on conviction on indictment,—
+(5) A person who commits an offence against [section 8(2)(b) or (c)](#DLM1559845) is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding half the maximum term to which the individual would have been liable if he or she had committed the serious violation offence in question:
 - (b) in the case of a body corporate, to a fine not exceeding half the maximum fine to which the body would have been liable if it had committed the serious violation offence in question.
+
+<details><summary>Amendment history</summary>
+
+- Section 12(1): amended, on 1 July 2013, by [section 44(2)](#DLM4916306).
+- Section 12(3): amended, on 1 July 2013, by [section 44(2)](#DLM4916306).
+- Section 12(5): amended, on 1 July 2013, by [section 44(2)](#DLM4916306).
+
+</details>
 
 ### Extradition
 
@@ -427,7 +449,7 @@ In this Part, unless the context otherwise requires,—
 
 #### 18 Penalties for Part 3 offences
 
-(1) A person who commits an enhanced protection offence is liable on conviction on indictment,—
+(1) A person who commits an enhanced protection offence is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 5 years or to a fine not exceeding $100,000, or to both:
 - (b) in the case of a body corporate, to a fine not exceeding $200,000.
@@ -438,7 +460,7 @@ In this Part, unless the context otherwise requires,—
 - (b) an offence against [section 16(1)](#DLM1559871) where the offence aided, abetted, incited, counselled, or procured is an offence against [section 15(1)](#DLM1559870); or
 - (c) an offence against [section 16(2)(a)](#DLM1559871) where the offence that the person conspired to commit is an offence against [section 15(1)](#DLM1559870).
 
-(3) A person who commits a non-enhanced protection offence is liable on conviction on indictment,—
+(3) A person who commits a non-enhanced protection offence is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 3 years or to a fine not exceeding $50,000, or to both:
 - (b) in the case of a body corporate, to a fine not exceeding $100,000.
@@ -449,7 +471,15 @@ In this Part, unless the context otherwise requires,—
 - (b) an offence against [section 16(1)](#DLM1559871) where the offence aided, abetted, incited, counselled, or procured is an offence against [section 15(2)](#DLM1559870); or
 - (c) an offence against [section 16(2)(a)](#DLM1559871) where the offence that the person conspired to commit is an offence against [section 15(2)](#DLM1559870).
 
-(5) A person who commits an offence against [section 16(2)(b) or (c)](#DLM1559871) is liable on conviction on indictment to not more than half the maximum punishment to which the person would have been liable if the person had committed the removal offence in question.
+(5) A person who commits an offence against [section 16(2)(b) or (c)](#DLM1559871) is liable on conviction to not more than half the maximum punishment to which the person would have been liable if the person had committed the removal offence in question.
+
+<details><summary>Amendment history</summary>
+
+- Section 18(1): amended, on 1 July 2013, by [section 44(3)](#DLM4916306).
+- Section 18(3): amended, on 1 July 2013, by [section 44(3)](#DLM4916306).
+- Section 18(5): amended, on 1 July 2013, by [section 44(3)](#DLM4916306).
+
+</details>
 
 ### Search, seizure, and forfeiture
 
@@ -863,10 +893,16 @@ In this Part, **Convention emblem** means the distinctive emblem of the Conventi
 
 #### 38 Penalties for Part 4 offences
 
-A person who commits an offence against [section 36(1) or (3)](#DLM1559913) is liable on summary conviction,—
+A person who commits an offence against [section 36(1) or (3)](#DLM1559913) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000:
 - (b) in the case of a body corporate, to a fine not exceeding $50,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 38: amended, on 1 July 2013, by [section 44(4)](#DLM4916306).
+
+</details>
 
 <a id="DLM1559918"></a>
 
@@ -2109,18 +2145,51 @@ In faith whereof the undersigned, duly authorized, have signed the present Proto
 
 Done at The Hague, this twenty-sixth day of March 1999, in a single copy which shall be deposited in the archives of the UNESCO, and certified true copies of which shall be delivered to all the High Contracting Parties.
 
-**Legislative history**
+**Notes**
 
-2008-08-26 Introduction (Bill 275–1)
+### 1 General
 
-2008-09-02 First reading and referral to Government Administration Committee
+This is a reprint of the Cultural Property (Protection in Armed Conflict) Act 2012. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
-2009-05-29 Reported from Government Administration Committee (Bill 275–2)
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-2009-08-20 Second reading
+### 2 Status of reprints
 
-2012-12-05 Committee stage and third reading
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-2012-12-11 Royal assent
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
 
-This Act is administered by the Ministry for Culture and Heritage.
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Cultural Property (Protection in Armed Conflict) Act Commencement Order 2013](../../../secondary-legislation/pco-drafted/2013/192-cultural-property-protection-in-armed-conflict-act-commencement-order-2013.md#DLM5192200) (SR 2013/192)
+
+Cultural Property (Protection in Armed Conflict) Act 2012 (2012 No 118): [section 44(2)–(4)](#DLM4916306)
