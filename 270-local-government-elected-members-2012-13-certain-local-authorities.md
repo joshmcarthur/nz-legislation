@@ -10,13 +10,19 @@ gazetted: "2012-09-06"
 
 # Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/270-local-government-elected-members-2012-13-certain-local-authorities.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/270-local-government-elected-members-2012-13-certain-local-authorities.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/270-local-government-elected-members-2012-13-certain-local-authorities.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/270/en/2013-06-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/270-local-government-elected-members-2012-13-certain-local-authorities.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/270-local-government-elected-members-2012-13-certain-local-authorities.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/270-local-government-elected-members-2012-13-certain-local-authorities.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/270/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 June 2013
+**Version as at:** 1 July 2013
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+<details><summary>Amendment history</summary>
+
+- Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012: expired, on 1 July 2013, by [clause 3](#DLM4711852).
+
+</details>
 
 Pursuant to [clause 6](../../../act/public/2002/84-local-government-act-2002.md#DLM175653) of Schedule 7 of the Local Government Act 2002 and to the [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM15636), the Remuneration Authority makes the following determination (to which is appended an explanatory memorandum).
 
@@ -2652,7 +2658,7 @@ Date of notification in *Gazette*: 6 September 2012.
 
 ### 1 General
 
-This is a reprint of the Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012. The reprint incorporates all the amendments to the determination as at 21 June 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012. The reprint incorporates all the amendments to the determination as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2696,3 +2702,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 [Local Government Elected Members (2012/2013) (Certain Local Authorities) Determination 2012 Amendment Determination 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/279-local-government-elected-members-2012-2013-certain-local-authorities.md) (SR 2013/279)
 
 [Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/423-local-government-elected-members-2012-13-certain-local-authorities.md) (SR 2012/423)
+
+Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 (SR 2012/270): [clause 3](#DLM4711852)
