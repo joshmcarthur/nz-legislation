@@ -2,16 +2,16 @@
 title: "Family Benefits (Home Ownership) Act 1964"
 work: "act/public/1964/32"
 number: "1964 No 32"
-assent: "1964-11-03"
+assent: "1964-11-02"
 ---
 
 <a id="DLM351688"></a>
 
 # Family Benefits (Home Ownership) Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/32-family-benefits-home-ownership-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/32-family-benefits-home-ownership-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/32-family-benefits-home-ownership-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/32/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/32-family-benefits-home-ownership-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/32-family-benefits-home-ownership-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/32-family-benefits-home-ownership-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/32/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2008
+**Version as at:** 1 July 2013
 
 **Assent:** 3 November 1964
 
@@ -121,9 +121,9 @@ Subject to the provisions of [section 7](#DLM351958), the following purposes are
 
 #### 4 Administration
 
-(1) This Act shall be administered in the department by the chief executive, and the chief executive shall administer this Act and shall exercise all the powers conferred on it by this Act under the general direction and control of the Minister.
+(1) This Act shall be administered in the department by the chief executive, and the chief executive shall administer this Act and shall exercise all the powers conferred on him or her by this Act under the general direction and control of the Minister.
 
-(2) In the exercise of its powers, functions, and discretions under this Act the chief executive shall comply with any general or special directions given to it in writing by the Minister. As soon as practicable after giving any such direction, the Minister shall publish in the *Gazette* and lay before Parliament a copy of the direction.
+(2) In the exercise of its powers, functions, and discretions under this Act the chief executive shall comply with any general or special directions given to him or her in writing by the Minister. As soon as practicable after giving any such direction, the Minister shall publish in the *Gazette* and lay before Parliament a copy of the direction.
 
 SR 1959/37 r 3
 
@@ -139,7 +139,7 @@ SR 1959/37 r 3
 
 #### 5 Delegation of powers of chief executive
 
-(1) With the written consent of the Minister, the chief executive may from time to time, either generally or particularly, delegate to any Registrar or other officer of the department such of its powers under this Act or under any regulations under this Act as the chief executive determines.
+(1) With the written consent of the Minister, the chief executive may from time to time, either generally or particularly, delegate to any Registrar or other officer of the department such of his of her powers under this Act or under any regulations under this Act as the chief executive determines.
 
 (2) Subject to the provisions of this section and to any general or special directions given or conditions attached by the chief executive, the officer to whom any powers are delegated under this section may exercise those powers in the same manner and with the same effect as if they had been conferred on him directly by this section and not by delegation.
 
@@ -151,7 +151,7 @@ SR 1959/37 r 3
 
 (6) Any applicant or beneficiary affected by any decision made by any officer in the exercise of any powers conferred on him by delegation under this section may, within 3 months after the communication of the decision to him, appeal therefrom to the chief executive.
 
-(7) The chief executive shall review every decision appealed from as aforesaid, and may at any time, of its own motion, review any other decision made by any officer in the exercise of any powers conferred on him by delegation under this section, and in any such case the chief executive may confirm, vary, or revoke the decision.
+(7) The chief executive shall review every decision appealed from as aforesaid, and may at any time, of his or her own motion, review any other decision made by any officer in the exercise of any powers conferred on him by delegation under this section, and in any such case the chief executive may confirm, vary, or revoke the decision.
 
 <details><summary>Amendment history</summary>
 
@@ -170,7 +170,7 @@ SR 1959/37 r 3
 
 #### 6 Advances for housing purposes
 
-Subject to the provisions of this Act, and notwithstanding anything in the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), on the application of a beneficiary who pursuant to [section 10](#DLM351968) of this Act is eligible to receive such an advance, the chief executive may, in its discretion, authorise the making of an advance for any housing purpose to the beneficiary of an amount not exceeding the capitalised value of the family benefit or benefits payable to the beneficiary:
+Subject to the provisions of this Act, and notwithstanding anything in the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), on the application of a beneficiary who pursuant to [section 10](#DLM351968) of this Act is eligible to receive such an advance, the chief executive may, in his or her discretion, authorise the making of an advance for any housing purpose to the beneficiary of an amount not exceeding the capitalised value of the family benefit or benefits payable to the beneficiary:
 
 provided that—
 
@@ -541,7 +541,7 @@ and shall be an amount equal to the capitalised value of the benefit in respect 
 
 (1) Where an order is made under paragraph (a) of subsection (2) of [section 18](#DLM351992) declaring that the unpaid balance of an advance became repayable on the death of the child, the unpaid balance of the advance shall bear interest from that date at the rate of 5 pounds per cent per annum.
 
-(2) In all other cases the chief executive, in its discretion, may determine the rate of interest (if any) payable on the unpaid balance of the advance, but in no case shall that rate be higher than 5 pounds per cent per annum.
+(2) In all other cases the chief executive, in his or her discretion, may determine the rate of interest (if any) payable on the unpaid balance of the advance, but in no case shall that rate be higher than 5 pounds per cent per annum.
 
 SR 1959/37 r 12; SR 1961/141 r 8
 
@@ -625,15 +625,17 @@ SR 1959/37 r 14
   - (ii) supplies any such information knowing it to be false or misleading in any material particular; or
 - (c) except in a case to which paragraph (a) or paragraph (b) applies, wilfully fails to comply with any of the requirements of subsection (4) of [section 8](#DLM351961).
 
-(2) Any person who commits an offence against paragraph (a) or paragraph (b) of subsection (1) is liable on summary conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding 100 pounds.
+(2) Any person who commits an offence against paragraph (a) or paragraph (b) of subsection (1) is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding 100 pounds.
 
-(3) Every person who commits an offence against paragraph (c) of subsection (1) is liable on summary conviction to a fine not exceeding 50 pounds.
+(3) Every person who commits an offence against paragraph (c) of subsection (1) is liable on conviction to a fine not exceeding 50 pounds.
 
 SR 1959/37 r 16
 
 <details><summary>Amendment history</summary>
 
 - Section 26(1)(b)(i): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 26(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 26(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1370,7 +1372,7 @@ Date:
 
 ### 1 General
 
-This is a reprint of the Family Benefits (Home Ownership) Act 1964. It incorporates all the amendments to the Act as at 1 January 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Family Benefits (Home Ownership) Act 1964. It incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1410,6 +1412,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
 
