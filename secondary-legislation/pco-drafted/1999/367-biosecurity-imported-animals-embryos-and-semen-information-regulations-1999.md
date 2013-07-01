@@ -10,9 +10,9 @@ gazetted: "1999-10-21"
 
 # Biosecurity (Imported Animals, Embryos, and Semen Information) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/367-biosecurity-imported-animals-embryos-and-semen-information-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/367-biosecurity-imported-animals-embryos-and-semen-information-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/367-biosecurity-imported-animals-embryos-and-semen-information-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/367/en/1999-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/367-biosecurity-imported-animals-embryos-and-semen-information-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/367-biosecurity-imported-animals-embryos-and-semen-information-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/367-biosecurity-imported-animals-embryos-and-semen-information-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/367/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 October 1999
+**Version as at:** 1 July 2013
 
 Michael Hardie Boys, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry of Agriculture and Forestry.
+These regulations are administered by the Ministry for Primary Industries.
 
 Pursuant to [section 165](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316753) of the Biosecurity Act 1993, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
 
@@ -163,28 +163,15 @@ A notification required by [regulation 3](#DLM300756) must be given,—
 - (c) fails to make records available, in the time required, for inspection by the Director-General or by an inspector or authorised person appointed under [section 103(1)(a)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316059) of the Act; or
 - (d) fails to allow any person authorised by the Director-General, or any inspector or authorised person appointed under [section 103(1)(a)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316059) of the Act, to inspect and make copies of records at any reasonable time.
 
-(3) Every person who commits an offence against these regulations is liable on summary conviction to the appropriate fine set out in [section 157(6)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316723) of the Act.
+(3) Every person who commits an offence against these regulations is liable on conviction to the appropriate fine set out in [section 157(6)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316723) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9(3): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 Marie Shroff,<br>Clerk of the Executive Council.
-
-<a id="DLM300764"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on the 28th day after the date of their notification in the *Gazette*, require certain persons to provide the Director-General with information relating to—
-
-- specified animals that are imported or originate from imported embryos
-- imported animal genetic material.
-
-*[Regulations 3](#DLM300756), [4](#DLM300757), and [5](#DLM300758)* impose notification and reporting requirements on owners or persons in charge of sheep, goats, cattle, and deer that are imported.
-
-*[Regulation 6](#DLM300759)* requires owners or persons in charge of any sheep, goats, cattle, and deer that originate from an imported embryo to keep records, make them available for inspection when requested by the Director-General or by an inspector or authorised person under [section 103(1)(a)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316059) of the Biosecurity Act 1993, and allow access to those records.
-
-*[Regulations 7](#DLM300760) and [8](#DLM300761)* require persons in charge of stocks of imported animal genetic material, and technicians who perform artificial insemination or embryo transfer using imported animal genetic material, to keep records, make them available for inspection when requested by the Director-General or by an inspector or authorised person under [section 103(1)(a)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316059) of the Biosecurity Act 1993, and allow access to those records.
-
-*[Regulation 9](#DLM300762)* creates various offences. The penalties for these offences are set out in [section 157(6)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316723) of the Biosecurity Act 1993. That section provides for a fine not exceeding $5,000 where the offence is committed by an individual and a fine not exceeding $15,000 where the offence is committed by a corporation.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
@@ -194,9 +181,9 @@ Date of notification in *Gazette*: 21 October 1999.
 
 ### 1 General
 
-This is a reprint of the Biosecurity (Imported Animals, Embryos, and Semen Information) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 22 October 1999, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Biosecurity (Imported Animals, Embryos, and Semen Information) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -206,7 +193,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -234,3 +221,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
