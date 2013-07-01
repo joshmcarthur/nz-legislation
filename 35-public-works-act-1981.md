@@ -9,9 +9,9 @@ assent: "1981-10-03"
 
 # Public Works Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/35-public-works-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/35-public-works-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/35-public-works-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/35/en/2013-06-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/35-public-works-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/35-public-works-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/35-public-works-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/35/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 June 2013
+**Version as at:** 1 July 2013
 
 **Assent:** 3 October 1981
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Transport (Part 14), the Ministry for Primary Industries (Part 19), and Land Information New Zealand.
+This Act is administered by the Ministry for Primary Industries (Part 19) and Land Information New Zealand.
 
 An Act to consolidate and amend the law relating to public works
 
@@ -3152,7 +3152,7 @@ and, in relation to a road, means the authority having control of the road
 - (b) the date of the court's order, if an application to set aside the notice has been made and it has not been set aside; or
 - (c) the date on which any application to the court has been withdrawn by the applicant—
 
-whichever is the later, and shall be liable on summary conviction to a fine not exceeding $5 for every day or part of a day during which the offence has continued; and the authority, by its employees or agents, may enter on the land in respect of which the requirement was made, carry out the required work, and recover the cost from the owner.
+whichever is the later, and shall be liable on conviction to a fine not exceeding $5 for every day or part of a day during which the offence has continued; and the authority, by its employees or agents, may enter on the land in respect of which the requirement was made, carry out the required work, and recover the cost from the owner.
 
 (8) All costs and expenses incurred by an authority in carrying out any work under subsection (7) may be recovered from the person who failed to comply with the requirement as a debt due to the authority.
 
@@ -3163,6 +3163,7 @@ whichever is the later, and shall be liable on summary conviction to a fine not 
 <details><summary>Amendment history</summary>
 
 - Section 133(1) **authority** paragraph (a): substituted, on 1 April 1988, by section 36 of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 133(7): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3921,9 +3922,15 @@ There shall be for every local railway on which passengers are carried an office
 - (b) until 30 days after notice in writing has been given by such proprietors to the Minister of the time when the railway or portion of railway will be in their opinion sufficiently completed for the safe conveyance of passengers and ready for inspection; and
 - (c) unless and until the Minister has given notice in writing to such proprietors that he has received from the person appointed under [section 178](#DLM47783) a certificate that the railway or the portion of it, as the case may be, is safe and fit for traffic.
 
-(2) The proprietors of any local railway or portion of any local railway who open it or cause it to be opened without such notices having been duly given, commit an offence and shall be liable on summary conviction to a fine not exceeding $1,000 for every day or part of a day during which the railway or portion continues open until the said notices are duly given and the Minister has given his notice under subsection (1)(c) to the proprietors.
+(2) The proprietors of any local railway or portion of any local railway who open it or cause it to be opened without such notices having been duly given, commit an offence and shall be liable on conviction to a fine not exceeding $1,000 for every day or part of a day during which the railway or portion continues open until the said notices are duly given and the Minister has given his notice under subsection (1)(c) to the proprietors.
 
 1928 No 21 s 245
+
+<details><summary>Amendment history</summary>
+
+- Section 179(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM47785"></a>
 
@@ -3942,9 +3949,15 @@ the Minister may from time to time—
 
 (2) The proprietors shall be entitled to a copy of the report on which any such order is founded.
 
-(3) If any order made by the Minister under this section is not complied with by the proprietors of any local railway affected by it, they commit an offence and shall be liable on summary conviction to a fine not exceeding $1,000 for every day or part of a day during which the order is not complied with.
+(3) If any order made by the Minister under this section is not complied with by the proprietors of any local railway affected by it, they commit an offence and shall be liable on conviction to a fine not exceeding $1,000 for every day or part of a day during which the order is not complied with.
 
 1928 No 21 s 246
+
+<details><summary>Amendment history</summary>
+
+- Section 180(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM47786"></a>
 
@@ -3952,9 +3965,15 @@ the Minister may from time to time—
 
 (1) The General Manager of every local railway shall, within 48 hours after the occurrence upon the railway under his management of any accident which causes serious personal injury to any member of the public or to any person employed on the railway or which causes serious damage to the line, appliances, rolling stock, or plant, give notice of the accident by telegram or telephone to the Minister.
 
-(2) If any such General Manager wilfully omits to give such a notice he commits an offence and shall be liable on summary conviction to a fine not exceeding $100.
+(2) If any such General Manager wilfully omits to give such a notice he commits an offence and shall be liable on conviction to a fine not exceeding $100.
 
 1928 No 21 s 247
+
+<details><summary>Amendment history</summary>
+
+- Section 181(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM47787"></a>
 
@@ -3965,9 +3984,15 @@ the Minister may from time to time—
 - (a) make such alterations as are necessary in the construction or equipment of the railway or the rolling stock, plant, or machinery used on or in connection with it, or in the method of working it; and
 - (b) discontinue the working of the railway, or the use of such rolling stock, plant, or machinery, or the method of working them, as the case may require, until such alteration has been made.
 
-(2) If any such direction is not complied with, the proprietors of the local railway commit an offence and shall be liable on summary conviction to a fine not exceeding $1,000 for every day or part of a day during which the non-compliance continues.
+(2) If any such direction is not complied with, the proprietors of the local railway commit an offence and shall be liable on conviction to a fine not exceeding $1,000 for every day or part of a day during which the non-compliance continues.
 
 1928 No 21 s 248
+
+<details><summary>Amendment history</summary>
+
+- Section 182(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM47788"></a>
 
@@ -3977,9 +4002,15 @@ the Minister may from time to time—
 
 (2) Such returns shall be made up in such form and manner as the Minister considers necessary with a view to the public safety.
 
-(3) If any such returns are not so delivered within 14 days after they have been required, the General Manager commits an offence and shall be liable on summary conviction to a fine not exceeding $50 for every day or part of a day during which he neglects to deliver them.
+(3) If any such returns are not so delivered within 14 days after they have been required, the General Manager commits an offence and shall be liable on conviction to a fine not exceeding $50 for every day or part of a day during which he neglects to deliver them.
 
 1928 No 21 s 249
+
+<details><summary>Amendment history</summary>
+
+- Section 183(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM47789"></a>
 
@@ -4006,9 +4037,15 @@ The Crown is hereby empowered to construct and maintain any defence work in acco
 
 #### 185 Destroying or altering defence works
 
-Every person commits an offence and shall be liable on summary conviction to a fine not exceeding $1,000 who, on land held by the Crown, mutilates, defaces, takes away, destroys, or alters the position of, any defence work, survey peg, mark, block, post, or pole set up or affixed thereon, or who wilfully obstructs any officer, surveyor, or his assistants or employees engaged in carrying out any defence work, or any survey of any land to be taken, acquired, or held for the purposes of a defence work.
+Every person commits an offence and shall be liable on conviction to a fine not exceeding $1,000 who, on land held by the Crown, mutilates, defaces, takes away, destroys, or alters the position of, any defence work, survey peg, mark, block, post, or pole set up or affixed thereon, or who wilfully obstructs any officer, surveyor, or his assistants or employees engaged in carrying out any defence work, or any survey of any land to be taken, acquired, or held for the purposes of a defence work.
 
 1928 No 21 s 259
+
+<details><summary>Amendment history</summary>
+
+- Section 185: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM47795"></a>
 
@@ -5251,7 +5288,13 @@ Every person who wilfully obstructs any engineer, overseer, employee, or other p
 
 (1) Every person commits an offence against this Act who acts in contravention of or fails to comply in any respect with any provision of this Act or of any regulations or bylaws for the time being in force under this Act.
 
-(2) Every person who commits an offence against this Act for which no penalty is provided elsewhere than in this section shall be liable on summary conviction to a fine not exceeding $500 and, if the offence is a continuing one, to a further fine not exceeding $20 for every day or part of a day during which the offence has continued.
+(2) Every person who commits an offence against this Act for which no penalty is provided elsewhere than in this section shall be liable on conviction to a fine not exceeding $500 and, if the offence is a continuing one, to a further fine not exceeding $20 for every day or part of a day during which the offence has continued.
+
+<details><summary>Amendment history</summary>
+
+- Section 242(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM48385"></a>
 
@@ -5513,9 +5556,7 @@ Sum claimed for injurious affection:
 
 \[*Give full particulars.*\]
 
-|  |
-| --- |
-| **Total claim:** |
+**Total claim:**
 
 Dated at \[*place*, *date*\].
 
@@ -6039,7 +6080,7 @@ Principal Administrative Officer:
 
 ### 1 General
 
-This is a reprint of the Public Works Act 1981. The reprint incorporates all the amendments to the Act as at 13 June 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Public Works Act 1981. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -6051,7 +6092,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -6083,6 +6124,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 Land Transport Management Amendment Act 2013 (2013 No 35): [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359)
 
 Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45): [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3): [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476)
 
