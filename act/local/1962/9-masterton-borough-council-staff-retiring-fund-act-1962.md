@@ -2,16 +2,16 @@
 title: "Masterton Borough Council Staff Retiring Fund Act 1962"
 work: "act/local/1962/9"
 number: "1962 No 9"
-assent: "1962-10-26"
+assent: "1962-10-25"
 ---
 
 <a id="DLM59474"></a>
 
 # Masterton Borough Council Staff Retiring Fund Act 1962
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1962/9-masterton-borough-council-staff-retiring-fund-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1962/9-masterton-borough-council-staff-retiring-fund-act-1962.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1962/9-masterton-borough-council-staff-retiring-fund-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/local/1962/9/en/2002-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1962/9-masterton-borough-council-staff-retiring-fund-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1962/9-masterton-borough-council-staff-retiring-fund-act-1962.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1962/9-masterton-borough-council-staff-retiring-fund-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/local/1962/9/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2002
+**Version as at:** 1 July 2013
 
 **Assent:** 26 October 1962
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-An Act to empower the Masterton Borough Council to establish a Staff Retiring Fund, to appropriate money from its General Account for that purpose, to make payments therefrom to certain employees, and to validate the payment of money already made to such Fund and the payments made thereform
+An Act to empower the Masterton Borough Council to establish a Staff Retiring Fund, to appropriate money from its General Account for that purpose, to make payments therefrom to certain employees, and to validate the payment of money already made to such Fund and the payments made therefrom
 
 <a id="DLM59478"></a>
 
@@ -160,16 +160,17 @@ Not later than 6 months after the retirement from the service of the Council or 
 - (a) makes any payment into the Fund otherwise than in accordance with [section 8](#DLM59495); or
 - (b) makes any payment from the Fund in excess of or otherwise than in accordance with the provisions of this Act in that behalf,—
 
-every member of the Council who consents thereto commits an offence, and is liable on summary conviction to a fine not exceeding 100 pounds.
+every member of the Council who consents thereto commits an offence, and is liable on conviction to a fine not exceeding 100 pounds.
 
-(2) The Auditor-General shall, if it considers that the circumstances warrant it, institute the necessary proceedings against any member liable to any such penalty.
+(2) The Auditor-General shall, if he or she considers that the circumstances warrant it, institute the necessary proceedings against any member liable to any such penalty.
 
 (3) All costs incurred by the Auditor-General in any such proceedings shall be paid by the Council out of its General Account; and, subject to the provisions of section 109 of the Public Revenues Act 1953 (as substituted by section 3 of the Public Revenues Amendment Act 1958), all money recovered for fines and costs shall be deemed to be part of the General Account of the Council, and shall be paid into the General Account accordingly.
 
 <details><summary>Amendment history</summary>
 
-- Section 6(2): amended, on 1 July 2001, pursuant to [section 52](../../public/2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
-- Section 6(3): amended, on 1 July 2001, pursuant to [section 52](../../public/2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
+- Section 14(1): amended, on 1 July 2013, by [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 14(2): amended, on 1 July 2001, pursuant to [section 52](../../public/2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
+- Section 14(3): amended, on 1 July 2001, pursuant to [section 52](../../public/2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
 
 </details>
 
@@ -208,7 +209,7 @@ every member of the Council who consents thereto commits an offence, and is liab
 
 ### 1 General
 
-This is a reprint of the Masterton Borough Council Staff Retiring Fund Act 1962. The reprint incorporates all the amendments to the Act as at 1 March 2002, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Masterton Borough Council Staff Retiring Fund Act 1962. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -248,6 +249,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Public Trust Act 2001 (2001 No 100): [section 170(2)](../../public/2001/100-public-trust-act-2001.md#DLM124529)
 
