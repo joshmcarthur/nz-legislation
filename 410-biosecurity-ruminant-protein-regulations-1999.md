@@ -10,9 +10,9 @@ gazetted: "1999-11-25"
 
 # Biosecurity (Ruminant Protein) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/410-biosecurity-ruminant-protein-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/410-biosecurity-ruminant-protein-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/410-biosecurity-ruminant-protein-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/410/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/410-biosecurity-ruminant-protein-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/410-biosecurity-ruminant-protein-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/410-biosecurity-ruminant-protein-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/410/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 1 July 2013
 
 Michael Hardie Boys, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry of Agriculture and Forestry.
+These regulations are administered by the Ministry for Primary Industries.
 
 Pursuant to [section 165](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316753) of the Biosecurity Act 1993, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -326,7 +326,7 @@ A ruminant protein control programme must—
 (2) A person to whom this regulation applies must pay the processing costs for registration of the relevant programme—
 
 - (a) in accordance with item 23 of the [Schedule](../2010/135-biosecurity-costs-regulations-2010.md#DLM3000565) of the Biosecurity (Costs) Regulations 2010; and
-- (b) as if the person who processes the programme were a biosecurity adviser as defined in section 3 of the Biosecurity (Costs) Regulations 2010.
+- (b) as if the person who processes the programme were a biosecurity adviser as defined in [regulation 3](../2010/135-biosecurity-costs-regulations-2010.md#DLM3000506) of the Biosecurity (Costs) Regulations 2010.
 
 <details><summary>Amendment history</summary>
 
@@ -519,13 +519,14 @@ A label required by [regulation 13](#DLM1726) must—
 
 - (a) with the leave of the court; or
 - (b) if—
-  - (i) the defendant has served on the informant a notice in writing identifying the event or cause relied on by the defendant; and
+  - (i) the defendant has served on the prosecutor a notice in writing identifying the event or cause relied on by the defendant; and
   - (ii) the notice in subparagraph (i) is served not later than 14 days before the date on which the hearing of the proceedings begins.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 18AA: inserted, on 7 October 2004, by [regulation 8](../2004/301-biosecurity-ruminant-protein-amendment-regulations-2004.md#DLM286802) of the Biosecurity (Ruminant Protein) Amendment Regulations 2004 (SR 2004/301).
 - Regulation 18AA(1): amended, on 1 July 2011, by [regulation 10](../2010/136-biosecurity-ruminant-protein-amendment-regulations-2010.md#DLM3000860) of the Biosecurity (Ruminant Protein) Amendment Regulations 2010 (SR 2010/136).
+- Regulation 18AA(4)(b)(i): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -552,7 +553,7 @@ Date of notification in *Gazette*: 25 November 1999.
 
 ### 1 General
 
-This is a reprint of the Biosecurity (Ruminant Protein) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Biosecurity (Ruminant Protein) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -592,6 +593,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Biosecurity (Ruminant Protein) Amendment Regulations 2010 (SR 2010/136)](../2010/136-biosecurity-ruminant-protein-amendment-regulations-2010.md#DLM3000827)(SR 2010/136)
 
