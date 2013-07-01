@@ -10,7 +10,9 @@ gazetted: "2009-12-17"
 
 # Court of Appeal (Access to Court Documents) Rules 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/401-court-of-appeal-access-to-court-documents-rules-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/401-court-of-appeal-access-to-court-documents-rules-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/401-court-of-appeal-access-to-court-documents-rules-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/401/en/2009-12-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/401-court-of-appeal-access-to-court-documents-rules-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/401-court-of-appeal-access-to-court-documents-rules-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/401-court-of-appeal-access-to-court-documents-rules-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/401/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2013
 
 Anand Satyanand, Governor-General
 
@@ -19,6 +21,12 @@ Anand Satyanand, Governor-General
 At Wellington this 14th day of December 2009
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These rules are administered by the Ministry of Justice.
 
 Pursuant to [section 51C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Right Honourable the Chief Justice and at least 2 other members of the Rules Committee (of whom at least 1 was a Judge of the High Court), makes the following rules.
 
@@ -50,12 +58,16 @@ In these rules, unless the context otherwise requires,—
 
 **court file** means a collection of documents that relate to an appeal and are in the custody or control of the court
 
-**defendant** includes an accused person
-
 **document**—
 
-- (a) means any written material in the custody or control of the court that relates to an appeal, whether or not kept on a court file; and
-- (b) includes documentary exhibits, video recordings, records in electronic form, films, photographs, and images in electronic form; but
+- (a) means a document in any form (including, without limitation, an electronic form) in the custody or control of the court that relates to an appeal, whether or not kept on a court file; and
+- (b) includes, without limitation, any of the following:
+  - (i) any writing on any material:
+  - (ii) information recorded or stored by means of a tape recorder, computer, or other device:
+  - (iii) material subsequently derived from information recorded or stored in the manner described in subparagraph (ii):
+  - (iv) labels, markings, or other writing that identifies or describes any thing of which it forms part, or to which it is attached by any means:
+  - (v) books, maps, plans, graphs, or drawings:
+  - (vi) photographs, films, negatives, tapes, or any other device in which 1 or more visual images are embodied so as to be capable (with or without the aid of some other equipment) of being reproduced; but
 - (c) excludes—
   - (i) notes made by or for a Judge for his or her personal use; and
   - (ii) any material that relates to the administration of the court
@@ -83,6 +95,13 @@ In these rules, unless the context otherwise requires,—
 
 1908 No 89 Schedule 2 r 3.5
 
+<details><summary>Amendment history</summary>
+
+- Rule 3 **defendant**: revoked, on 1 July 2013, by [rule 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/174-court-of-appeal-access-to-court-documents-amendment-rules-2013.md) of the Court of Appeal (Access to Court Documents) Amendment Rules 2013 (SR 2013/174).
+- Rule 3 **document**: replaced, on 1 July 2013, by [rule 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/174-court-of-appeal-access-to-court-documents-amendment-rules-2013.md) of the Court of Appeal (Access to Court Documents) Amendment Rules 2013 (SR 2013/174).
+
+</details>
+
 <a id="DLM2619933"></a>
 
 #### 4 Application
@@ -107,16 +126,23 @@ In these rules, unless the context otherwise requires,—
 
 #### 6 Right of parties to access court file or documents
 
-(1) The parties to an appeal and their counsel may at any time, under the supervision of an officer of the court,—
-
-- (a) search and inspect the court file or any document relating to the appeal without payment of a fee; and
-- (b) copy any part or parts of the court file or any document relating to the appeal on payment of any prescribed fee.
+(1) The parties to an appeal and their lawyers may access the court file or any document relating to the appeal at any time.
 
 (2) Despite subclause (1), a record of court proceedings in electronic form may be copied only with the permission of the court.
 
-(3) Despite subclause (1), a Judge may direct that the court file or any document relating to the appeal not be accessed by the parties or their counsel without the permission of the court.
+(3) Despite subclause (1), a Judge may direct that the court file or any document relating to the appeal not be accessed by the parties or their lawyers without the permission of the court.
+
+(4) The right under this rule of a party that is a corporation to access the court file or any document relating to the appeal may be exercised by a representative of the party who has been appointed in accordance with [section 12](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865710) of the Criminal Procedure Act 2011.
 
 1908 No 89 [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) r 3.8
+
+<details><summary>Amendment history</summary>
+
+- Rule 6(1): replaced, on 1 July 2013, by [rule 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/174-court-of-appeal-access-to-court-documents-amendment-rules-2013.md) of the Court of Appeal (Access to Court Documents) Amendment Rules 2013 (SR 2013/174).
+- Rule 6(3): amended, on 1 July 2013, by [rule 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/174-court-of-appeal-access-to-court-documents-amendment-rules-2013.md) of the Court of Appeal (Access to Court Documents) Amendment Rules 2013 (SR 2013/174).
+- Rule 6(4): inserted, on 1 July 2013, by [rule 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/174-court-of-appeal-access-to-court-documents-amendment-rules-2013.md) of the Court of Appeal (Access to Court Documents) Amendment Rules 2013 (SR 2013/174).
+
+</details>
 
 <a id="DLM2619936"></a>
 
@@ -135,19 +161,19 @@ In these rules, unless the context otherwise requires,—
 
 (3) Despite subclause (2), a Judge may, on his or her initiative or on request, direct that any document, or part of a document, relating to the appeal not be accessed without the permission of a Judge.
 
-(4) A request for access to a document under this rule is made informally to the Registrar by letter that—
+(4) A request for access to a document under this rule is made informally to the Registrar in writing that—
 
 - (a) identifies the requested document; and
 - (b) gives the reasons for the request.
 
 (5) The following provisions apply when a request for access to a document is made under subclause (4):
 
-- (a) the Registrar must promptly give the parties or their counsel a copy of the request:
-- (b) a party who wishes to object must, before the relevant deadline (within the meaning of [rule 8](#DLM2619938)), give written notice of the objection to the Registrar, to the person who made the request, and to the other parties or their counsel:
+- (a) the Registrar must promptly give the parties or their lawyers a copy of the request:
+- (b) a party who wishes to object must, before the relevant deadline (within the meaning of [rule 8](#DLM2619938)), give written notice of the objection to the Registrar, to the person who made the request, and to the other parties or their lawyers:
 - (c) on receipt of an objection, the Registrar must promptly refer the objection and the request to a Judge for determination:
-- (d) unless the document is subject to a direction given under subclause (3) or to a restriction stated in rule 11, the Registrar must give the person who made the request access to the document—
-  - (i) if the Registrar receives no objection before the expiry of the relevant deadline (within the meaning of rule 8); or
-  - (ii) if the parties or their counsel earlier agree that the person be given access to the document:
+- (d) unless the document is subject to a direction given under subclause (3) or to a restriction stated in [rule 11](#DLM2619942), the Registrar must give the person who made the request access to the document—
+  - (i) if the Registrar receives no objection before the expiry of the relevant deadline (within the meaning of [rule 8](#DLM2619938)); or
+  - (ii) if the parties or their lawyers earlier agree that the person be given access to the document:
 - (e) every request that relates to a document that is subject to a direction given under subclause (3) or to a restriction stated in [rule 11](#DLM2619942) is taken to be a request for the permission of a Judge, and must be promptly referred to a Judge by the Registrar.
 
 (6) A Judge may determine an objection referred to the Judge under subclause (5)(c) or a request for permission under subclause (3) or (5)(e) in any manner the Judge considers just.
@@ -156,21 +182,37 @@ In these rules, unless the context otherwise requires,—
 
 1908 No 89 [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) r 3.9
 
+<details><summary>Amendment history</summary>
+
+- Rule 7(4): amended, on 1 July 2013, by [rule 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/174-court-of-appeal-access-to-court-documents-amendment-rules-2013.md) of the Court of Appeal (Access to Court Documents) Amendment Rules 2013 (SR 2013/174).
+- Rule 7(5)(a): amended, on 1 July 2013, by [rule 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/174-court-of-appeal-access-to-court-documents-amendment-rules-2013.md) of the Court of Appeal (Access to Court Documents) Amendment Rules 2013 (SR 2013/174).
+- Rule 7(5)(b): amended, on 1 July 2013, by [rule 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/174-court-of-appeal-access-to-court-documents-amendment-rules-2013.md) of the Court of Appeal (Access to Court Documents) Amendment Rules 2013 (SR 2013/174).
+- Rule 7(5)(d)(ii): amended, on 1 July 2013, by [rule 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/174-court-of-appeal-access-to-court-documents-amendment-rules-2013.md) of the Court of Appeal (Access to Court Documents) Amendment Rules 2013 (SR 2013/174).
+
+</details>
+
 <a id="DLM2619938"></a>
 
 #### 8 Meaning of relevant deadline in rule 7
 
-(1) For the purposes of [rule 7](#DLM2619936), where a party or counsel receives a copy of a request given to the party or counsel under that rule, **relevant deadline** means whichever of the following times is applicable:
+(1) For the purposes of [rule 7](#DLM2619936), where a party or lawyer receives a copy of a request given to the party or lawyer under that rule, **relevant deadline** means whichever of the following times is applicable:
 
 - (a) if the copy of the request is received on a day on which the appeal is proceeding, 3 pm on the first working day after the day on which the copy is received:
 - (b) if the copy of the request is received on any other day, 3 pm on the third working day after the day on which the copy is received.
 
 (2) For the purposes of subclause (1), a person is deemed to receive a request—
 
-- (a) on the day on which it is emailed, faxed, or handed to the person:
+- (a) on the day on which it is sent electronically or handed to the person:
 - (b) on the day after the day on which it is posted to the person.
 
 1908 No 89 [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) r 3.10
+
+<details><summary>Amendment history</summary>
+
+- Rule 8(1): amended, on 1 July 2013, by [rule 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/174-court-of-appeal-access-to-court-documents-amendment-rules-2013.md) of the Court of Appeal (Access to Court Documents) Amendment Rules 2013 (SR 2013/174).
+- Rule 8(2)(a): amended, on 1 July 2013, by [rule 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/174-court-of-appeal-access-to-court-documents-amendment-rules-2013.md) of the Court of Appeal (Access to Court Documents) Amendment Rules 2013 (SR 2013/174).
+
+</details>
 
 <a id="DLM2619940"></a>
 
@@ -186,7 +228,7 @@ If a person is not eligible to access a document, court file, or any part of the
 
 (1) This rule applies if—
 
-- (a) a Judge is to determine, but has not yet determined, a request or an objection under rule 7, or an application under rule 12, that relates to a prior document; and
+- (a) a Judge is to determine, but has not yet determined, a request or an objection under [rule 7](#DLM2619936), or an application under [rule 12](#DLM2619943), that relates to a prior document; and
 - (b) the Judge considers that it is more appropriate for the court or tribunal that originally received the prior document to determine whether the person who made the request or application be given access to the prior document.
 
 (2) The Judge may direct that the request, objection, or application, so far as it relates to the prior document, be transferred to that court or tribunal.
@@ -213,7 +255,7 @@ If a person is not eligible to access a document, court file, or any part of the
 
 (4) The documents are,—
 
-- (a) in the case of an appeal arising out of a criminal proceeding to which [section 375A](../../../act/public/1961/43-crimes-act-1961.md#DLM331778) of the Crimes Act 1961 applies,—
+- (a) in the case of an appeal arising out of a criminal proceeding to which [section 375A](../../../act/public/1961/43-crimes-act-1961.md#DLM331778) of the Crimes Act 1961 or [section 199](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360343) of the Criminal Procedure Act 2011 applies,—
   - (i) a written statement by, or a transcript of the evidence of, a person who is a complainant or who gives, or is intended to give, propensity evidence:
   - (ii) videotaped records or records in any electronic form of interviews with any person who is a complainant or who gives, or is intended to give, propensity evidence:
   - (iii) photographs or images in any electronic form of any person who is a complainant, or who gives, or is intended to give, propensity evidence:
@@ -245,13 +287,19 @@ If a person is not eligible to access a document, court file, or any part of the
 
 1908 No 89 [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) r 3.12; SR 2009/134 r 12(3)
 
+<details><summary>Amendment history</summary>
+
+- Rule 11(4)(a): amended, on 1 July 2013, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/174-court-of-appeal-access-to-court-documents-amendment-rules-2013.md) of the Court of Appeal (Access to Court Documents) Amendment Rules 2013 (SR 2013/174).
+
+</details>
+
 <a id="DLM2619943"></a>
 
 #### 12 Applications for permission to access documents, court file, or formal court record other than at hearing stage
 
 (1) This rule applies whenever the permission of the court is necessary under these rules and is sought to access a document, court file, or any part of the formal court record relating to an appeal, except where access may be sought under [rule 7](#DLM2619936).
 
-(2) An application under this rule is made informally to the Registrar by a letter that—
+(2) An application under this rule is made informally to the Registrar in writing that—
 
 - (a) identifies the document, court file, or part of the formal court record that the applicant seeks to access; and
 - (b) gives the reasons for the application.
@@ -260,15 +308,27 @@ If a person is not eligible to access a document, court file, or any part of the
 
 1908 No 89 [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) r 3.13(1), (2), (4)
 
+<details><summary>Amendment history</summary>
+
+- Rule 12(2): amended, on 1 July 2013, by [rule 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/174-court-of-appeal-access-to-court-documents-amendment-rules-2013.md) of the Court of Appeal (Access to Court Documents) Amendment Rules 2013 (SR 2013/174).
+
+</details>
+
 <a id="DLM2619944"></a>
 
 #### 13 Giving of notice
 
-(1) The applicant must give notice of the application to any person who, in the opinion of the Judge or Registrar, is adversely affected by the application.
+(1) The applicant must give notice of the application to any person who, in the opinion of the Judge or Registrar, may be adversely affected by the application.
 
 (2) The Judge or Registrar may dispense with the giving of notice under subclause (1) if it would be impracticable to require notice to be given.
 
 1908 No 89 [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) r 3.13(5), (6)
+
+<details><summary>Amendment history</summary>
+
+- Rule 13(1): amended, on 1 July 2013, by [rule 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/174-court-of-appeal-access-to-court-documents-amendment-rules-2013.md) of the Court of Appeal (Access to Court Documents) Amendment Rules 2013 (SR 2013/174).
+
+</details>
 
 <a id="DLM2619945"></a>
 
@@ -314,55 +374,53 @@ In determining an application under [rule 12](#DLM2619943), or a request for per
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM2619950"></a>
-
-## Explanatory note
-
-*This note is not part of the rules, but is intended to indicate their general effect.*
-
-These rules, which come into force on 1 February 2010, allow documents held by the Court of Appeal to be accessed by parties to appeals and by members of the public. The rules are largely based on the corresponding provisions in the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), which came into force on 12 June 2009, together with rules governing access to documents held by courts in the exercise of their criminal jurisdiction in respect of indictable offences ([Criminal Proceedings (Access to Court Documents) Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/134-criminal-proceedings-access-to-court-documents-rules-2009.md) (SR 2009/134)).
-
-*Rule 3* defines terms used in the rules.
-
-*Rule 4* limits the application of the rules to the time that they are in the custody or control of the Court of Appeal and until they are transferred to Archives New Zealand.
-
-*Rule 5* gives general access to the formal court record kept in the registry of the Court of Appeal. The term formal court record includes judgments given by the Court.
-
-*Rule 6* gives the parties to an appeal and their counsel the right to access the court file or any document relating to the appeal. Inspection of the file by the parties or their counsel does not attract a fee.
-
-*Rules 7 and 8* provide for a simplified form of access to certain documents during the substantive hearing stage of an appeal. This stage starts with the hearing of the appeal and ends 20 working days after the Court of Appeal has given the final judgment on the appeal. If an appeal is abandoned, the period ends with the abandonment.
-
-The documents that may be accessed under *rule 7* are—
-
-- the case on appeal:
-- affidavits, depositions, or other written statements admitted into evidence for the purpose of the appeal:
-- affidavits, documents, or depositions admitted into evidence for the purposes of the appeal:
-- if any evidence given orally at the hearing of the appeal has been transcribed, a transcript of that evidence.
-
-Requests for access are made by letter to the Registrar. The request must identify the requested document and the reasons for the request. The Registrar must promptly give the parties or their counsel a copy of the request. A party who wishes to object must, before the relevant deadline, give the written objection to the Registrar, to the requester, and to the other parties. If a party receives a copy of the request when the appeal is proceeding, the relevant deadline for objecting is 3 pm on the first working day after receipt of the copy of the request. In any other case, the relevant deadline is 3 pm on the third working day after receipt of the copy of the request. If no objection is received by the relevant deadline or if the parties accede to the request before that deadline, the Registrar must give the requester access to the requested document unless the document is subject to a specific restriction directed by a Judge or subject to a general restriction stated in *rule 11*. If there is an objection or if the document is subject to a restriction, the Registrar must promptly refer the matter to a Judge for determination.
-
-*Rule 9* allows a person who is not eligible to access court documents under any of the previous rules to access those documents with the permission of the court, given on an application made under *rule 12*.
-
-*Rule 10* allows a Judge of the Court of Appeal to transfer an access request or application to the court or tribunal that originally received the document concerned for the purposes of the proceeding to which the appeal relates.
-
-*Rule 11* concerns restrictions to access. The rules are subject to enactments, court orders, or directions limiting or prohibiting access or publication. Where regulations prescribe fees for accessing court documents, access is subject to the payment of those fees.
-
-The rule also imposes restrictions on proceedings under specified statutes. When another court has given a direction limiting access to a document, the direction operates, on receipt of the document by the Court of Appeal, as if the direction had been given by the Court of Appeal. The rule specifies particular types of documents that may be accessed only with the permission of a Judge. The restricted types of documents are, in the case of criminal appeals, the same classes of documents as those specified in the [Criminal Proceedings (Access to Court Documents) Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/134-criminal-proceedings-access-to-court-documents-rules-2009.md) and, in the case of civil appeals, the same classes of documents specified in the High Court Rules.
-
-*Rules 12 to 16* provide for applications for the Court’s permission to access documents that cannot be accessed under any of the previous rules. Applications are made informally to the Registrar by a letter that identifies the document and the reasons for the application. The application is heard and determined by a Judge or by the Registrar if a Judge so directs. The applicant may be directed to file an interlocutory application or originating application. Applications can be dealt with on the papers or at an oral hearing or in any other manner the Judge or Registrar considers just. The Judge or Registrar may refuse an application or grant it in whole or in part without conditions or subject to any conditions that the Judge or Registrar thinks appropriate. Any decision by a Registrar is subject to review by a Judge.
-
-*Rule 17* provides for the matters that have to be taken into account when decisions on access are made under these rules. The Judge or Registrar must consider the nature of, and the reasons for, the application or request and take into account the following matters:
-
-- in the case of a criminal appeal brought before the trial or where the defendant may be retried, the right of the defendant to a fair hearing:
-- the orderly and fair administration of justice:
-- the protection of confidentiality, privacy interests (including those of children and other vulnerable members of the community), and any privilege held by, or available to, any person:
-- the principle of open justice, namely, encouraging fair and accurate reporting of, and comment on, hearings and decisions:
-- the freedom to seek, receive, and impart information:
-- whether a document to which the application or request relates is subject to any restriction under *rule 11*:
-- any other matter that the Judge or Registrar thinks just.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 17 December 2009.
 
-These rules are administered by the Ministry of Justice.
+**Notes**
+
+### 1 General
+
+This is a reprint of the Court of Appeal (Access to Court Documents) Rules 2009. The reprint incorporates all the amendments to the rules as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Court of Appeal (Access to Court Documents) Amendment Rules 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/174-court-of-appeal-access-to-court-documents-amendment-rules-2013.md) (SR 2013/174)
