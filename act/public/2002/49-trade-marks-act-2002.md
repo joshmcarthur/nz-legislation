@@ -9,9 +9,9 @@ assent: "2002-12-04"
 
 # Trade Marks Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/49-trade-marks-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/49-trade-marks-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/49-trade-marks-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/49/en/2013-04-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/49-trade-marks-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/49-trade-marks-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/49-trade-marks-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/49/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 April 2013
+**Version as at:** 1 July 2013
 
 **Assent:** 4 December 2002
 
@@ -1854,7 +1854,13 @@ If the court decides that no order should be made under [section 110](#DLM165011
 
 (1) No proceeding may be commenced for any offence against any of [sections 120 to 124](#DLM165024) that was committed before the actual date of registration of the trade mark concerned.
 
-(2) Despite [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, an information for an offence against any of [sections 120 to 124](#DLM165024) may be laid at any time within 3 years after the time when the matter of the information arose.
+(2) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 117(2): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM165021"></a>
 
@@ -4494,7 +4500,7 @@ An Order in Council made under section 72 of the Trade Marks Act 1953 has effect
 
 ### 1 General
 
-This is a reprint of the Trade Marks Act 2002. The reprint incorporates all the amendments to the Act as at 29 April 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Trade Marks Act 2002. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -4536,6 +4542,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Trade Marks Amendment Act 2012](../2012/20-trade-marks-amendment-act-2012.md#DLM4015202) (2012 No 20)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Trade Marks Amendment Act 2011](../2011/71-trade-marks-amendment-act-2011.md#DLM2290000) (2011 No 71)
 
