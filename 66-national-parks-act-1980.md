@@ -9,9 +9,9 @@ assent: "1980-12-17"
 
 # National Parks Act 1980
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/66-national-parks-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/66-national-parks-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/66-national-parks-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/66/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/66-national-parks-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/66-national-parks-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/66-national-parks-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/66/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 17 December 1980
 
@@ -1554,7 +1554,7 @@ that ranger or other person may seize that dog.
 
 #### 56I Offences
 
-(1) Every person commits an offence against this Act and is liable on summary conviction to imprisonment for a term not exceeding 12 months or to a fine not exceeding $10,000 or to both who,—
+(1) Every person commits an offence against this Act and is liable on conviction to imprisonment for a term not exceeding 12 months or to a fine not exceeding $10,000 or to both who,—
 
 - (a) being the owner of a dog or a person in charge of a dog, allows that dog, in contravention of [section 56A](#DLM38250), to be in a national park; or
 - (b) being a person who is authorised, by or under this Act, to take a dog into a national park, fails to keep under proper control a dog that he or she has taken into a national park; or
@@ -1565,6 +1565,7 @@ that ranger or other person may seize that dog.
 <details><summary>Amendment history</summary>
 
 - Section 56I: inserted, on 2 May 1996, by section 3 of the National Parks Amendment Act (No 2) 1996 (1996 No 15).
+- Section 56I(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1574,7 +1575,7 @@ that ranger or other person may seize that dog.
 
 (1) Any ranger may, for the purposes of dog control in any national park request any person who is in that national park and who appears to be in charge of any dog to state his or her own name, address, and date of birth, and, where that person claims not to be the owner of the dog, to state the name and address of the owner of the dog.
 
-(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,500 who, without reasonable excuse, fails or refuses to comply with any lawful request under subsection (1), or wilfully states a false name or address or date of birth in response to such a request.
+(2) Every person commits an offence and is liable on conviction to a fine not exceeding $1,500 who, without reasonable excuse, fails or refuses to comply with any lawful request under subsection (1), or wilfully states a false name or address or date of birth in response to such a request.
 
 (3) Any ranger who is a constable and who—
 
@@ -1587,6 +1588,7 @@ may arrest that person without a warrant.
 <details><summary>Amendment history</summary>
 
 - Section 56J: inserted, on 2 May 1996, by section 3 of the National Parks Amendment Act (No 2) 1996 (1996 No 15).
+- Section 56J(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1722,7 +1724,7 @@ Any local authority may from time to time make contributions out of its general 
 
 (7) Any person convicted of an offence under this section shall, in addition to any penalty for which he may be liable for the offence and in addition to any costs for which he may be liable under subsection (6), be liable to pay twice the full market value of any animal or substance removed from the park if the District Court Judge is satisfied that the animal or substance was so removed in the course of committing such an offence for commercial or other gain.
 
-(8) For the purposes of subsections (6) and (7), the cost or value shall be assessed by a District Court Judge, and shall be recoverable summarily in like manner as a fine.
+(8) For the purposes of subsections (6) and (7), the cost or value shall be assessed by a District Court Judge, and shall be recoverable in like manner as a fine.
 
 1952 No 54 s 54; 1955 No 75 s 2; 1968 No 136 s 5(2)(d); 1974 No 69 s 10; 1977 No 82 ss 7(1), (3), 8(1), 9
 
@@ -1734,6 +1736,7 @@ Any local authority may from time to time make contributions out of its general 
 - Section 60(2)(a): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 60(2)(c): amended, on 1 July 1996, by [section 10(3)(a)](../1996/4-national-parks-amendment-act-1996.md#DLM373633) of the National Parks Amendment Act 1996 (1996 No 4).
 - Section 60(2)(d): amended, on 1 July 1996, by [section 10(3)(b)](../1996/4-national-parks-amendment-act-1996.md#DLM373633) of the National Parks Amendment Act 1996 (1996 No 4).
+- Section 60(8): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1745,7 +1748,7 @@ Any local authority may from time to time make contributions out of its general 
 
 (2) *\[Repealed\]*
 
-(3) If, in any case to which paragraph (a) or (b) applies, no proceedings are taken in respect of that offence within 6 months after that seizure, or in proceedings taken within that period the information is dismissed, then, despite [subpart 6](../2012/24-search-and-surveillance-act-2012.md#DLM2136860) of Part 4 of the Search and Surveillance Act 2012,—
+(3) If, in any case to which paragraph (a) or (b) applies, no proceedings are taken in respect of that offence within 6 months after that seizure, or in proceedings taken within that period the charge is dismissed, then, despite [subpart 6](../2012/24-search-and-surveillance-act-2012.md#DLM2136860) of Part 4 of the Search and Surveillance Act 2012,—
 
 - (a) in any case where the item seized is protected wildlife or the nest or egg of any protected wildlife or the body of any protected wildlife, or any part thereof, it shall be dealt with under the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813):
 - (b) in any case where the item seized is a protected New Zealand object, it shall be dealt with as follows:
@@ -1778,6 +1781,7 @@ Any local authority may from time to time make contributions out of its general 
 <details><summary>Amendment history</summary>
 
 - Section 61(2): repealed, on 1 October 2012, by [section 285(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2137043) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 61(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 61(3): amended, on 1 October 2012, by [section 285(3)(a)](../2012/24-search-and-surveillance-act-2012.md#DLM2137043) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 61(3): amended, on 1 October 2012, by [section 285(3)(b)](../2012/24-search-and-surveillance-act-2012.md#DLM2137043) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 61(3): amended, on 1 October 2012, by [section 285(3)(c)](../2012/24-search-and-surveillance-act-2012.md#DLM2137043) of the Search and Surveillance Act 2012 (2012 No 24).
@@ -1818,7 +1822,7 @@ calling on the owner or reputed owner to remove the animal from the park or from
 - (b) the expenses of mustering, keeping, destroying, selling, or otherwise disposing of the animal in accordance with this section; and
 - (c) the cost of repairing or restoring any damage done to the park by the animal.
 
-(6) The costs and expenses referred to in subsection (5) shall be assessed by a District Court Judge and shall be recoverable summarily in like manner as a fine.
+(6) The costs and expenses referred to in subsection (5) shall be assessed by a District Court Judge and shall be recoverable in like manner as a fine.
 
 (7) All money received by the Minister under this section shall be paid into a Crown Bank Account and dealt with in accordance with [section 57](#DLM38275).
 
@@ -1828,6 +1832,7 @@ calling on the owner or reputed owner to remove the animal from the park or from
 
 <details><summary>Amendment history</summary>
 
+- Section 62(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 62(7): amended, on 25 January 2005, pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
 - Section 62(8): inserted, on 25 November 1994, by section 6 of the National Parks Amendment Act 1994 (1994 No 112).
 
@@ -1916,21 +1921,29 @@ Every person commits an offence against this Act who—
 
 #### 67 Proceedings in respect of offences
 
-(1) All offences against this Act or any bylaws under this Act shall be punishable on summary conviction on the information of the Director-General, or some person appointed by him or by the Minister.
+(1) Only the Director-General, or some person appointed by the Director-General or by the Minister, may file a charging document for an offence against this Act or any bylaws made under this Act.
 
-(2) Any appointment under subsection (1) may be for the purpose of laying an information in respect of a particular offence, or may be a general appointment to lay informations in respect of offences.
+(2) An appointment under subsection (1) may be for the purpose of filing a charging document in respect of a particular offence, or may be a general appointment to file charging documents in respect of offences.
 
-(3) Any officer of the Department, although not the informant, may appear and conduct the prosecution in any proceedings for offences against this Act or any bylaws made under this Act.
+(3) Any officer in the department, although not the person who filed the charging document, may appear and conduct the prosecution in any proceedings for offences against this Act or any bylaws made under this Act.
 
-1952 No 54 s 56
+<details><summary>Amendment history</summary>
+
+- Section 67: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM38509"></a>
 
-#### 68 Time within which information may be laid
+#### 68 Time for filing charging document
 
-Notwithstanding anything in the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), any information in respect of any offence against this Act may be laid at any time within 12 months after the date of the discovery of the offence.
+Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this Act or against any bylaws made under it ends on the date that is 12 months after the date on which the offence is discovered.
 
-1952 No 54 s 55; 1965 No 98 s 3
+<details><summary>Amendment history</summary>
+
+- Section 68: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM38510"></a>
 
@@ -1952,12 +1965,18 @@ Notwithstanding anything in the [Summary Proceedings Act 1957](../1957/87-summar
 
 #### 70 Penalty for offences
 
-Every person who commits an offence against this Act for which no penalty is prescribed elsewhere in this Act is liable on summary conviction,—
+Every person who commits an offence against this Act for which no penalty is prescribed elsewhere in this Act is liable on conviction,—
 
 - (a) where the offence was committed by an individual, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $2,500, and where the offence is a continuing one, to a further fine not exceeding $250 for every day on which the offence has continued:
 - (b) where the offence was committed by a corporation, to a fine not exceeding $25,000, and, where the offence is a continuing one to a further fine not exceeding $2,500 for every day on which the offence has continued.
 
 1952 No 54 s 54(3); 1977 No 82 s 8(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 70: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM38513"></a>
 
@@ -2356,88 +2375,11 @@ An Act to amend the National Parks Act 1980
 
 (2) Except as provided in section 17W of the Conservation Act 1987, section 49 of the principal Act (as so substituted) does not affect any lease, licence, permit, or easement granted before the commencement of that section, but that section shall apply to every renewal of such a lease, licence, permit, or easement.
 
-**Search and Surveillance Act 2012**
-
-2012-04-05
-
-see section 2
-
-<a id="DLM4847542"></a>
-
-#### 1 Title
-
-This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
-
-<a id="DLM4847543"></a>
-
-#### 2 Commencement
-
-(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
-
-(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
-
-(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
-
-(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
-
-<details><summary>Amendment history</summary>
-
-- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
-
-</details>
-
-<a id="DLM4847546"></a>
-
-## Part 1 General provisions
-
-<a id="DLM4847547"></a>
-
-#### 5 Purpose
-
-The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
-
-- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
-- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
-- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
-
-<a id="DLM4847548"></a>
-
-## Part 5 Amendments, repeals, and miscellaneous provisions
-
-<a id="DLM4847549"></a>
-
-### Subpart 4 Regulation-making powers, transitional provisions, and review provision
-
-### Transitional provisions
-
-<a id="DLM4847551"></a>
-
-#### 351 Transitional provision relating to provisions brought into force under section 2
-
-(1) Despite any amendment in Part 5 of this Act,—
-
-- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
-
-(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
-
-(3) In this section,—
-
-**authorising Act** means an Act amended by Part 5
-
-**continuing warrant** means a warrant or other authority issued under an authorising Act—
-
-- (a) before the relevant commencement; or
-- (b) on or after that date on an application made before that date
-
-**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
-
 **Notes**
 
 ### 1 General
 
-This is a reprint of the National Parks Act 1980. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the National Parks Act 1980. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2479,6 +2421,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 285](../2012/24-search-and-surveillance-act-2012.md#DLM2137043)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [National Parks Amendment Act 2010](../2010/73-national-parks-amendment-act-2010.md#DLM3043000) (2010 No 73)
 
@@ -2524,7 +2468,7 @@ Resource Management Act 1991 (1991 No 69): [section 362](../1991/69-resource-man
 
 Civil Aviation Act 1990 (1990 No 98): [section 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
-Conservation Law Reform Act 1990 (1990 No 31): [sections 109](../1990/31-conservation-law-reform-act-1990.md#DLM209189), [111](../1990/31-conservation-law-reform-act-1990.md#DLM209198), [112(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209199), [113](../1990/31-conservation-law-reform-act-1990.md#DLM209400), [114(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209401), [115](../1990/31-conservation-law-reform-act-1990.md#DLM209402), [116](../1990/31-conservation-law-reform-act-1990.md#DLM209403), [117](../1990/31-conservation-law-reform-act-1990.md#DLM209404), [118](../1990/31-conservation-law-reform-act-1990.md#DLM209407), [119](../1990/31-conservation-law-reform-act-1990.md#DLM209409), [121(1)(a), (2)](../1990/31-conservation-law-reform-act-1990.md#DLM209412), [124](../1990/31-conservation-law-reform-act-1990.md#DLM209418), [125](../1990/31-conservation-law-reform-act-1990.md#DLM209419), [126](../1990/31-conservation-law-reform-act-1990.md#DLM209420)
+Conservation Law Reform Act 1990 (1990 No 31): [sections 109](../1990/31-conservation-law-reform-act-1990.md#DLM209189), [111](../1990/31-conservation-law-reform-act-1990.md#DLM209198), [112(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209199), [113](../1990/31-conservation-law-reform-act-1990.md#DLM209400), [114(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209401), [115–119](../1990/31-conservation-law-reform-act-1990.md#DLM209402), [121(1)(a), (2)](../1990/31-conservation-law-reform-act-1990.md#DLM209412), [124–126](../1990/31-conservation-law-reform-act-1990.md#DLM209418)
 
 Ministry of Energy (Abolition) Act 1989 (1989 No 140): [section 4(a)](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM194766)
 
