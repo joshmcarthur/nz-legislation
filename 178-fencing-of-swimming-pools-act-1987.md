@@ -9,9 +9,9 @@ assent: "1987-07-20"
 
 # Fencing of Swimming Pools Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/178-fencing-of-swimming-pools-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/178-fencing-of-swimming-pools-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/178-fencing-of-swimming-pools-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/178/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/178-fencing-of-swimming-pools-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/178-fencing-of-swimming-pools-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/178-fencing-of-swimming-pools-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/178/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 1 July 2013
 
 **Assent:** 20 July 1987
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Department of Building and Housing.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 An Act to promote the safety of young children by requiring the fencing of certain swimming pools
 
@@ -145,7 +145,7 @@ Nothing in this Act shall apply in respect of—
 
 #### 9 Offence
 
-(1) Every person who, without reasonable cause, fails to comply with any obligation imposed by [section 7](#DLM124473) or [section 8](#DLM124476) commits an offence and is liable on summary conviction to a fine not exceeding $500 and, where the failure is a continuing one, to a further fine not exceeding $50 for every day on which the failure has continued.
+(1) Every person who, without reasonable cause, fails to comply with any obligation imposed by [section 7](#DLM124473) or [section 8](#DLM124476) commits an offence and is liable on conviction to a fine not exceeding $500 and, where the failure is a continuing one, to a further fine not exceeding $50 for every day on which the failure has continued.
 
 (2) Where the owner or person entitled to possession or control of a pool to which this Act applies is not entitled to possession of the property on which the pool is situated or the immediate pool area (whether because of any tenancy agreement, agreement to occupy a hotel room, motel, or camping ground, or otherwise) it shall be a defence to any proceedings for any offence described in subsection (1) in relation to [section 8](#DLM124476) if the court is satisfied that the owner took all reasonable steps—
 
@@ -153,6 +153,12 @@ Nothing in this Act shall apply in respect of—
 - (b) to ensure that the persons in possession of the property or entitled or likely to be in the immediate pool area are made aware of the existence of the pool.
 
 (3) Where any person is convicted of the offence described in subsection (1) in relation to [section 8](#DLM124476) the court may order that the pool be drained of water and be kept empty until the pool is fenced in a manner that complies with this Act or any condition imposed under [section 6(2)](#DLM124472) is met, as the case may require.
+
+<details><summary>Amendment history</summary>
+
+- Section 9(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM124480"></a>
 
@@ -419,7 +425,7 @@ Where any building forms part of a fence and the pool is not contained within th
 
 ### 1 General
 
-This is a reprint of the Fencing of Swimming Pools Act 1987. The reprint incorporates all the amendments to the Act as at 1 April 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fencing of Swimming Pools Act 1987. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -459,6 +465,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
 
