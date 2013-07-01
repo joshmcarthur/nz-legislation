@@ -9,9 +9,9 @@ assent: "1953-11-26"
 
 # Designs Act 1953
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/65-designs-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/65-designs-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/65-designs-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/65/en/2011-04-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/65-designs-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/65-designs-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/65-designs-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/65/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 April 2011
+**Version as at:** 1 July 2013
 
 **Assent:** 26 November 1953
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Economic Development.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 An Act to consolidate and amend certain enactments relating to designs
 
@@ -1049,17 +1049,18 @@ Where by this Act any act has to be done by or to any person in connection with 
 
 #### 42 Offences in respect of designs required to be kept secret
 
-(1) Every person who fails to comply with any direction given under [section 9](#DLM281720), or who makes or causes to be made an application for the registration of a design in contravention of that section, commits an offence and shall be liable on conviction on indictment to imprisonment for a term not exceeding 2 years or to a fine not exceeding 500 pounds, or to both such imprisonment and such fine.
+(1) Every person who fails to comply with any direction given under [section 9](#DLM281720), or who makes or causes to be made an application for the registration of a design in contravention of that section, commits an offence and shall be liable on conviction to imprisonment for a term not exceeding 2 years or to a fine not exceeding $1,000, or to both such imprisonment and such fine.
 
 (2) Where an offence against [section 9](#DLM281720) is committed by a body corporate, every person who at the time of the commission of the offence is a director, general manager, secretary, or other similar officer of the body corporate, or is purporting to act in any such capacity, shall be deemed to have committed that offence unless he proves that the offence was committed by the body corporate without his consent or connivance and that he exercised all such diligence to prevent the commission of the offence by the body corporate as he ought to have exercised having regard to the nature of his functions in that capacity and to all the circumstances.
 
-(3) *\[Repealed\]*
+(3) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011 a charging document may be filed at any time in respect of an offence under subsection (1).
 
 Registered Designs Act 1949 s 33 (UK)
 
 <details><summary>Amendment history</summary>
 
-- Section 42(3): repealed, on 1 April 1958, by [section 214(1)](../1957/87-summary-proceedings-act-1957.md#DLM314306) of the Summary Proceedings Act 1957 (1957 No 87).
+- Section 42(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 42(3): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1067,15 +1068,16 @@ Registered Designs Act 1949 s 33 (UK)
 
 #### 43 Falsification of register, etc
 
-(1) Every person who makes or causes to be made a false entry in the register of designs, or a writing falsely purporting to be a copy of an entry in that register, or produces or tenders or causes to be produced or tendered in evidence any such writing, knowing the entry or writing to be false, commits an offence and shall be liable on conviction on indictment to imprisonment for a term not exceeding 2 years.
+(1) Every person who makes or causes to be made a false entry in the register of designs, or a writing falsely purporting to be a copy of an entry in that register, or produces or tenders or causes to be produced or tendered in evidence any such writing, knowing the entry or writing to be false, commits an offence and shall be liable on conviction to imprisonment for a term not exceeding 2 years.
 
-(2) *\[Repealed\]*
+(2) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011 a charging document may be filed at any time in respect of an offence under subsection (1).
 
 1921–22 No 18 s 143(1); Registered Designs Act 1949 s 34 (UK)
 
 <details><summary>Amendment history</summary>
 
-- Section 43(2): repealed, on 1 April 1958, by [section 214(1)](../1957/87-summary-proceedings-act-1957.md#DLM314306) of the Summary Proceedings Act 1957 (1957 No 87).
+- Section 43(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 43(2): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1083,11 +1085,18 @@ Registered Designs Act 1949 s 33 (UK)
 
 #### 44 Fine for falsely representing a design as registered
 
-(1) Every person who falsely represents that a design applied to any article sold by him is registered in New Zealand in respect of that article commits an offence and shall be liable on summary conviction to a fine not exceeding 20 pounds; and for the purposes of this provision a person who sells an article having stamped, engraved, or impressed thereon or otherwise applied thereto the words “registered in New Zealand” or any other words expressing or implying that the design applied to the article is registered in New Zealand shall be deemed to represent that the design applied to the article is registered in respect of that article.
+(1) Every person who falsely represents that a design applied to any article sold by him is registered in New Zealand in respect of that article commits an offence and shall be liable on conviction to a fine not exceeding $40; and for the purposes of this provision a person who sells an article having stamped, engraved, or impressed thereon or otherwise applied thereto the words “registered in New Zealand” or any other words expressing or implying that the design applied to the article is registered in New Zealand shall be deemed to represent that the design applied to the article is registered in respect of that article.
 
-(2) Every person who after the copyright in a registered design has expired, marks any article to which the design has been applied with the words “registered in New Zealand” or any word or words implying that there is subsisting copyright in the design in New Zealand or causes any such article to be so marked commits an offence and shall be liable on summary conviction to a fine not exceeding 20 pounds.
+(2) Every person who after the copyright in a registered design has expired, marks any article to which the design has been applied with the words “registered in New Zealand” or any word or words implying that there is subsisting copyright in the design in New Zealand or causes any such article to be so marked commits an offence and shall be liable on conviction to a fine not exceeding $40.
 
 1921–22 No 18 s 143(3), (4); Registered Designs Act 1949 s 35 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 44(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 44(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Supplemental
 
@@ -1270,7 +1279,7 @@ Registered Designs Act 1949 s 48 (UK)
 
 ### 1 General
 
-This is a reprint of the Designs Act 1953. The reprint incorporates all the amendments to the Act as at 19 April 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Designs Act 1953. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1311,6 +1320,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
+
 [Designs Amendment Act 2010](../2010/15-designs-amendment-act-2010.md#DLM2852840) (2010 No 15)
 
 Personal Property Securities Act 1999 (1999 No 126): [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639)
@@ -1340,7 +1351,5 @@ Designs Amendment Act 1972 (1972 No 53)
 Administration Act 1969 (1969 No 52): [section 84(1)](../1969/52-administration-act-1969.md#DLM393346)
 
 Crimes Act 1961 (1961 No 43): [section 412(2)](../1961/43-crimes-act-1961.md#DLM332403)
-
-Summary Proceedings Act 1957 (1957 No 87): [section 214(1)](../1957/87-summary-proceedings-act-1957.md#DLM314306)
 
 [Designs Act Commencement Order 1954](../../../secondary-legislation/pco-drafted/1954/225-designs-act-commencement-order-1954.md#DLM8546) (SR 1954/225)
