@@ -10,9 +10,9 @@ gazetted: "1983-12-21"
 
 # Freshwater Fish Farming Regulations 1983
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/278-freshwater-fish-farming-regulations-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1983/278-freshwater-fish-farming-regulations-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1983/278-freshwater-fish-farming-regulations-1983.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1983/278/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/278-freshwater-fish-farming-regulations-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1983/278-freshwater-fish-farming-regulations-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1983/278-freshwater-fish-farming-regulations-1983.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1983/278/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 1 July 2013
 
 David Beattie, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry of Agriculture and Forestry.
+These regulations are administered by the Ministry for Primary Industries.
 
 Pursuant to the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -144,13 +144,15 @@ Except with the consent of the Minister of Conservation, no licence shall be iss
 
 #### 5 Applicant to obtain right to take or discharge water required by Water and Soil Conservation Act 1967
 
-(1) Before any person applies for a fish-farm licence, he shall obtain under the provisions of the Water and Soil Conservation Act 1967 any right required by that Act in respect of any water required for, or affected by, the proposed fish farm. Forthwith after making application for any such right, he shall give notice in writing thereof to the Fish and Game Council within the meaning of the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609) in whose district the proposed fish farm will be situated and each Fish and Game Council within the meaning of the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609) into whose district water from the proposed farm may be discharged.
+(1) Before any person applies for a fish-farm licence, he shall obtain under the provisions of the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) any right required by that Act in respect of any water required for, or affected by, the proposed fish farm. Forthwith after making application for any such right, he shall give notice in writing thereof to the Fish and Game Council within the meaning of the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609) in whose district the proposed fish farm will be situated and each Fish and Game Council within the meaning of the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609) into whose district water from the proposed farm may be discharged.
 
-(2) Where any person is granted any right referred to in subclause (1), the Fish and Game Council within the meaning of the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609) may, within 21 days after public notification is made under the Water and Soil Conservation Act 1967 of the granting of that right, make written submissions to the Director-General in relation to the application for a fish-farm licence.
+(2) Where any person is granted any right referred to in subclause (1), the Fish and Game Council within the meaning of the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609) may, within 21 days after public notification is made under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) of the granting of that right, make written submissions to the Director-General in relation to the application for a fish-farm licence.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 5(1): amended, on 1 October 1991, pursuant to [section 361(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM239392) of the Resource Management Act 1991 (1991 No 69).
 - Regulation 5(1): amended, on 10 April 1990, pursuant to [section 39(1)(b)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Regulation 5(2): amended, on 1 October 1991, pursuant to [section 361(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM239392) of the Resource Management Act 1991 (1991 No 69).
 - Regulation 5(2): amended, on 10 April 1990, pursuant to [section 39(1)(b)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
 
 </details>
@@ -230,7 +232,13 @@ provided that before determining any application for a licence, the Minister sha
 
 #### 9 Conditions as to discharge of effluents
 
-Without limiting the provisions of [regulation 8(4)](#DLM94112), the Minister shall, where practicable, make it a condition of every fish-farm licence that, subject to compliance by the licensee with any requirements of the Water and Soil Conservation Act 1967, and with the terms of any right granted under that Act to the licensee, all effluents from the fish farm shall, after being treated as mentioned in paragraph (b) of regulation 8(3), be discharged into the sea or into estuarine waters or, where that is not practicable, shall be further treated and disposed of in a manner specified by the Minister.
+Without limiting the provisions of [regulation 8(4)](#DLM94112), the Minister shall, where practicable, make it a condition of every fish-farm licence that, subject to compliance by the licensee with any requirements of the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264), and with the terms of any right granted under that Act to the licensee, all effluents from the fish farm shall, after being treated as mentioned in paragraph (b) of regulation 8(3), be discharged into the sea or into estuarine waters or, where that is not practicable, shall be further treated and disposed of in a manner specified by the Minister.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9: amended, on 1 October 1991, pursuant to [section 361(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM239392) of the Resource Management Act 1991 (1991 No 69).
+
+</details>
 
 <a id="DLM94115"></a>
 
@@ -402,7 +410,7 @@ Subject to these regulations, it shall be lawful for—
 - (a) taken by the person from any waters; or
 - (b) acquired by the person from any person who holds—
   - (i) a lease or licence granted under the Marine Farming Act 1971; or
-  - (ii) a marine farming permit or spat catching permit issued under the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), or
+  - (ii) a marine farming permit or spat catching permit issued under the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md); or
   - (iii) a fish receiver's licence issued under the Fisheries (Licensed Fish Receivers) Regulations 1986; or
   - (iv) a fishing permit issued under [section 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983.
 
@@ -659,12 +667,14 @@ Every person commits an offence against these regulations who obstructs, hinders
 
 (2) Every person who commits an offence against—
 
-- (a) these regulations (other than [regulation 25(1) or (3)](#DLM94150)) is liable on summary conviction to a fine not exceeding $10,000:
-- (b) [regulation 25(1) or (3)](#DLM94150) is liable on summary conviction to a fine not exceeding $100,000.
+- (a) these regulations (other than [regulation 25(1) or (3)](#DLM94150)) is liable on conviction to a fine not exceeding $10,000:
+- (b) [regulation 25(1) or (3)](#DLM94150) is liable on conviction to a fine not exceeding $100,000.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 35(2): substituted, on 1 October 2001, by [regulation 3](../2001/275-freshwater-fish-farming-amendment-regulations-no-2-2001.md#DLM84077) of the Freshwater Fish Farming Amendment Regulations (No 2) 2001 (SR 2001/275).
+- Regulation 35(2)(a): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Regulation 35(2)(b): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -710,7 +720,7 @@ Date of notification in *Gazette*: 21 December 1983.
 
 ### 1 General
 
-This is a reprint of the Freshwater Fish Farming Regulations 1983. The reprint incorporates all the amendments to the regulations as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Freshwater Fish Farming Regulations 1983. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -751,6 +761,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
+
 [State Sector (Application of Certain Provisions to Transfer of Functions from Ministry of Fisheries to Ministry of Agriculture and Forestry) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/136-state-sector-application-of-certain-provisions-to-transfer-of-functions-from.md) (SR 2011/136)
 
 Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): [section 25](../../../act/public/2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404079)
@@ -772,6 +784,8 @@ Fishing Industry Board Repeal Act 2001 (2001 No 34): [section 5(6)](../../../act
 Freshwater Fish Farming Amendment Regulations 1997 (SR 1997/191)
 
 Freshwater Fish Farming Regulations 1983, Amendment No 4 (SR 1996/275)
+
+Resource Management Act 1991 (1991 No 69): [section 361(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM239392)
 
 Conservation Law Reform Act 1990 (1990 No 31): [section 39(1)(b)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752)
 
