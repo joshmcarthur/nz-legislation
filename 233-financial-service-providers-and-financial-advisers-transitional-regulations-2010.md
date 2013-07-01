@@ -10,9 +10,9 @@ gazetted: "2010-08-12"
 
 # Financial Service Providers and Financial Advisers Transitional Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/233-financial-service-providers-and-financial-advisers-transitional-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/233-financial-service-providers-and-financial-advisers-transitional-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/233-financial-service-providers-and-financial-advisers-transitional-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/233/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/233-financial-service-providers-and-financial-advisers-transitional-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/233-financial-service-providers-and-financial-advisers-transitional-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/233-financial-service-providers-and-financial-advisers-transitional-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/233/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 1 July 2013
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,13 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry of Economic Development.
+These regulations are administered by the Ministry of Business, Innovation and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Financial Service Providers and Financial Advisers Transitional Regulations 2010: revoked, on 1 July 2013, pursuant to [section 154(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
+
+</details>
 
 Pursuant to [section 154(1)(r) and (s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Commerce made after consultation with the Securities Commission and in accordance with section 154(6) of that Act, makes the following regulations.
 
@@ -92,7 +98,7 @@ Date of notification in *Gazette*: 12 August 2010.
 
 ### 1 General
 
-This is a reprint of the Financial Service Providers and Financial Advisers Transitional Regulations 2010. The reprint incorporates all the amendments to the regulations as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Financial Service Providers and Financial Advisers Transitional Regulations 2010. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -134,3 +140,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Financial Service Providers and Financial Advisers Transitional Regulations 2010 (SR 2010/233): [regulations 4(2)](#DLM3145310), [5(2)](#DLM3145333)
+
+Financial Advisers Act 2008 (2008 No 91): [section 154(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
