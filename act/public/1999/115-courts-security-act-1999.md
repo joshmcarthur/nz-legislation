@@ -9,9 +9,9 @@ assent: "1999-10-14"
 
 # Courts Security Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/115-courts-security-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/115-courts-security-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/115-courts-security-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/115/en/2013-06-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/115-courts-security-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/115-courts-security-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/115-courts-security-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/115/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 June 2013
+**Version as at:** 1 July 2013
 
 **Assent:** 14 October 1999
 
@@ -596,9 +596,15 @@ A court security officer may not exercise any of the powers or duties in [sectio
 - (a) a court security officer who is exercising any of the powers or duties in [sections 12 to 23](#DLM43421) or [26](#DLM43437) or [28](#DLM43440); or
 - (b) a person who is helping a court security officer to exercise any such power or duty.
 
-(2) A person who commits an offence against this section is liable on summary conviction by a court presided over by a District Court Judge or 2 or more justices to a fine not exceeding $300 or to imprisonment for a term not exceeding 3 months.
+(2) A person who commits an offence against this section is liable on conviction by a court presided over by a District Court Judge or 2 or more justices to a fine not exceeding $300 or to imprisonment for a term not exceeding 3 months.
 
 1957 No 87 [s 192(9)](../1957/87-summary-proceedings-act-1957.md#DLM313771)
+
+<details><summary>Amendment history</summary>
+
+- Section 30(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Immunities
 
@@ -682,6 +688,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Corrections Amendment Act 2013 (2013 No 5): [section 47](../2013/5-corrections-amendment-act-2013.md#DLM4036044)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(vii)](../2008/72-policing-act-2008.md#DLM1102349)
 
