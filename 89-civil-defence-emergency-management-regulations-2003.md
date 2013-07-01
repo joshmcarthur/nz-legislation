@@ -10,9 +10,9 @@ gazetted: "2003-05-02"
 
 # Civil Defence Emergency Management Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/89-civil-defence-emergency-management-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/89-civil-defence-emergency-management-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/89-civil-defence-emergency-management-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/89/en/2012-03-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/89-civil-defence-emergency-management-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/89-civil-defence-emergency-management-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/89-civil-defence-emergency-management-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/89/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 March 2012
+**Version as at:** 1 July 2013
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -79,11 +79,12 @@ In these regulations, unless the context otherwise requires, **Act** means the [
 - (a) uses the civil defence logo without authorisation; or
 - (b) conceals, removes, alters, defaces, or obliterates a civil defence logo.
 
-(4) A person who commits an offence under subclause (3) is liable on summary conviction to a fine not exceeding $500.
+(4) A person who commits an offence under subclause (3) is liable on conviction to a fine not exceeding $500.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 4(1A): inserted, on 1 August 2010, by [regulation 4](../2010/176-civil-defence-emergency-management-amendment-regulations-2010.md#DLM3014719) of the Civil Defence Emergency Management Amendment Regulations 2010 (SR 2010/176).
+- Regulation 4(4): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -628,7 +629,7 @@ Date of notification in *Gazette*: 2 May 2003.
 
 ### 1 General
 
-This is a reprint of the Civil Defence Emergency Management Regulations 2003. The reprint incorporates all the amendments to the regulations as at 25 March 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Civil Defence Emergency Management Regulations 2003. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -670,6 +671,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Civil Defence Emergency Management Amendment Act 2012 (2012 No 6): [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/6-civil-defence-emergency-management-amendment-act-2012.md)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Civil Defence Emergency Management Amendment Regulations 2010](../2010/176-civil-defence-emergency-management-amendment-regulations-2010.md#DLM3014712) (SR 2010/176)
 
