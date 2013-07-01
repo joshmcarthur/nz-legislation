@@ -9,9 +9,9 @@ assent: "1951-12-05"
 
 # Christchurch District Drainage Act 1951
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1951/21-christchurch-district-drainage-act-1951.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1951/21-christchurch-district-drainage-act-1951.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1951/21-christchurch-district-drainage-act-1951.md) · [Official version](https://www.legislation.govt.nz/act/local/1951/21/en/2003-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1951/21-christchurch-district-drainage-act-1951.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1951/21-christchurch-district-drainage-act-1951.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1951/21-christchurch-district-drainage-act-1951.md) · [Official version](https://www.legislation.govt.nz/act/local/1951/21/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2003
+**Version as at:** 1 July 2013
 
 **Assent:** 5 December 1951
 
@@ -170,15 +170,15 @@ provided that the Board in office at the commencement of this Act and elected in
 
 (1) In each of the several subdistricts of the district of the Board, the electors shall for their subdistrict elect a person or persons (being an elector of any parliamentary electorate whether within or outside the district who is not disqualified by virtue of section 12(3) of the Local Elections and Polls Act 1976 or [section 8A](#DLM54447) of this Act and not being a person who is disqualified for election by section 112 of the Local Elections and Polls Act 1976) to be a member of the Board. The number of persons to be so elected in respect of the several subdistricts shall be as follows:
 
-for the City Subdistrict, 9 persons:
+for the City subdistrict, 9 persons:
 
-for the Waimairi Subdistrict, 3 persons:
+for the Waimairi subdistrict, 3 persons:
 
-for the Paparua Subdistrict, 1 person:
+for the Paparua subdistrict, 1 person:
 
-for the Heathcote Halswell Subdistrict, 1 person:
+for the Heathcote  subdistrict, 1 person:
 
-for the Riccarton Middleton Subdistrict, 1 person.
+for the Riccarton Middleton subdistrict, 1 person.
 
 (2) Notwithstanding the provisions of [section 1](#DLM54093), the Board shall have power from time to time, after the passing of this Act, to appoint an Electoral Commission consisting of 3 commissioners for the purposes of—
 
@@ -206,6 +206,7 @@ provided that where any such election is to be made by electors of 2 or more loc
 - Section 8: replaced, on 12 October 1968, by section 4 of the Christchurch District Drainage Amendment Act 1967 (1967 No 14 (L)).
 - Section 8(1): amended, on 17 June 1986, by section 12 of the Local Government Amendment Act 1986 (1986 No 21).
 - Section 8(1): amended, on 21 October 1982, by section 33 of the Local Elections and Polls Amendment Act 1982 (1982 No 33).
+- Section 8(1): amended, on 13 June 1968, pursuant to the *Gazette* 1968, p 1021.
 - Section 8(4): amended, on 1 April 1977, pursuant to section 124(1) of the Local Elections And Polls Act 1976 (1976 No 144).
 - Section 8(6): replaced, on 1 April 1977, by section 124(5) of the Local Elections and Polls Act 1976 (1976 No 144).
 - Section 8(6): amended, on 1 July 2001, pursuant to [section 52](../../public/2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
@@ -271,12 +272,13 @@ During any vacancy in the Board the continuing members may act, and no act of th
 - (a) the disqualification shall not take effect until the expiration of the time for appealing against conviction and, in the event of an appeal against conviction, until the appeal is determined; and
 - (b) the member concerned shall be deemed to have been granted leave of absence until the expiration of that time, and shall not be capable of acting as a member during the period of that leave of absence.
 
-(3) If any person does any act as a member after the person's office has become vacant under this section (other than under subsection (1)(c)) or while on leave of absence under subsection (2), the person commits an offence and shall be liable on summary conviction to a fine not exceeding $100.
+(3) If any person does any act as a member after the person's office has become vacant under this section (other than under subsection (1)(c)) or while on leave of absence under subsection (2), the person commits an offence and shall be liable on conviction to a fine not exceeding $100.
 
 <details><summary>Amendment history</summary>
 
 - Section 12: replaced, on 17 June 1986, by section 12 of the Local Government Amendment Act 1986 (1986 No 21).
 - Section 12(1)(c): amended, on 1 November 1992, pursuant to [section 137(1)](../../public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM264250) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
+- Section 12(3): amended, on 1 July 2013, by [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -783,7 +785,7 @@ provided that no offence shall arise under this section in respect of any varied
 - (b) connects any private drain to; or
 - (c) stops or obstructs—
 
-any watercourse, sewer, drain vested in the Board, or private drain commits an offence and is liable on summary conviction to a fine not exceeding $500.
+any watercourse, sewer, drain vested in the Board, or private drain commits an offence and is liable on conviction to a fine not exceeding $500.
 
 (2) The Board may cause any drain, connection, stoppage, or obstruction made or caused in contravention of subsection (1) to be disconnected, remade, or removed in such manner as it thinks fit.
 
@@ -792,6 +794,7 @@ any watercourse, sewer, drain vested in the Board, or private drain commits an o
 <details><summary>Amendment history</summary>
 
 - Section 39: replaced, on 22 November 1985, by section 5 of the Christchurch District Drainage Amendment Act 1985 (1985 No 6 (L)).
+- Section 39(1): amended, on 1 July 2013, by [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1599,7 +1602,13 @@ Every person who at any time obstructs the Board or any person appointed by it i
 
 #### 89 How fines recoverable
 
-Every offence hereby made punishable by a fine may be prosecuted, and all fines imposed by this Act shall be recoverable, in a summary way before any 2 Justices in the manner provided by the Justices of the Peace Act 1927.
+Every offence hereby made punishable by a fine may be prosecuted, and all fines imposed by this Act shall be recoverable, in accordance with [Part 3](../../public/1957/87-summary-proceedings-act-1957.md#DLM311863) of the Summary Proceedings Act 1957.
+
+<details><summary>Amendment history</summary>
+
+- Section 89: amended, on 1 July 2013, by [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM55502"></a>
 
@@ -1882,7 +1891,7 @@ This Act may be cited as the Christchurch District Drainage Amendment Act 1975, 
 
 ### 1 General
 
-This is a reprint of the Christchurch District Drainage Act 1951. The reprint incorporates all the amendments to the Act as at 1 July 2003, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Christchurch District Drainage Act 1951. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1922,6 +1931,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Local Government (Rating) Act 2002 (2002 No 6): [section 137(1)](../../public/2002/6-local-government-rating-act-2002.md#DLM133500)
 
