@@ -9,11 +9,17 @@ assent: "1910-12-03"
 
 # Secret Commissions Act 1910
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1910/40-secret-commissions-act-1910.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1910/40-secret-commissions-act-1910.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1910/40-secret-commissions-act-1910.md) · [Official version](https://www.legislation.govt.nz/act/public/1910/40/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1910/40-secret-commissions-act-1910.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1910/40-secret-commissions-act-1910.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1910/40-secret-commissions-act-1910.md) · [Official version](https://www.legislation.govt.nz/act/public/1910/40/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2013
 
 **Assent:** 3 December 1910
 
-This Act is administered by the Ministry of Justice
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+This Act is administered by the Ministry of Justice.
 
 An Act for the prohibition of secret commissions
 
@@ -21,7 +27,7 @@ An Act for the prohibition of secret commissions
 
 #### 1 Short Title and commencement
 
-This Act may be cited as the Secret Commissions Act 1910, and shall come into operation on the 1st day of January 1911.
+This Act may be cited as the Secret Commissions Act 1910, and shall come into operation on 1 January 1911.
 
 <a id="DLM177648"></a>
 
@@ -29,11 +35,11 @@ This Act may be cited as the Secret Commissions Act 1910, and shall come into op
 
 In this Act, unless a contrary intention appears,—
 
-**Agent** includes any person who is or has been, or desires or intends to be, employed by or acting for any other person, whether as agent, servant, broker, auctioneer, architect, solicitor, director, or in any other capacity whatever, either alone or jointly with any other person
+**agent** includes any person who is or has been, or desires or intends to be, employed by or acting for any other person, whether as agent, servant, broker, auctioneer, architect, solicitor, director, or in any other capacity whatever, either alone or jointly with any other person
 
-**Principal** includes any person by whom an agent is or has been, or intends or desires to be, employed, or for whom an agent acts or has acted, or intends or desires to act
+**principal** includes any person by whom an agent is or has been, or intends or desires to be, employed, or for whom an agent acts or has acted, or intends or desires to act
 
-**Consideration** means valuable consideration of any kind; and particularly includes discounts, commissions, rebates, bonuses, deductions, percentages, employment, payment of money (whether by way of loan, gift, or otherwise howsoever), and forbearance to demand any money or valuable thing.
+**consideration** means valuable consideration of any kind; and particularly includes discounts, commissions, rebates, bonuses, deductions, percentages, employment, payment of money (whether by way of loan, gift, or otherwise howsoever), and forbearance to demand any money or valuable thing.
 
 <a id="DLM177655"></a>
 
@@ -45,7 +51,7 @@ In this Act, unless a contrary intention appears,—
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was amended, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “civil union partner, de facto partner,” after the word “wife,”.
+- Section 3(2): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
 
@@ -69,7 +75,7 @@ In this Act, unless a contrary intention appears,—
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was amended, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “civil union partner, de facto partner,” after the word “wife,”.
+- Section 5(2): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
 
@@ -117,21 +123,30 @@ Every person is guilty of an offence who, with or without authority, does on beh
 
 #### 12 Consent of Attorney-General necessary for prosecution
 
-(1) No prosecution for an offence against this Act shall be commenced without the leave of the Attorney-General; and the Attorney-General shall, in granting leave to institute a prosecution, determine whether the offence shall be dealt with as an indictable offence or as one punishable on summary conviction, and the prosecution shall take place accordingly and not otherwise.
+(1) No prosecution for an offence against this Act may be commenced without the leave of the Attorney-General.
 
-(2) The leave of the Attorney-General may be granted without notice to the defendant, and it shall not be necessary in any information or indictment to state that such leave has been granted, or the terms thereof. Objections to an information or indictment for want of such leave or for want of conformity to the terms thereof shall be taken before the District Court Judge, or by motion to quash the indictment, before the defendant is given in charge to the jury upon his trial, and not otherwise; and if the District Court Judge or Judge is satisfied that such leave has not been granted, or that the terms thereof have not been conformed to, the information or indictment shall be dismissed or quashed, as the case may be.
+(2) The leave of the Attorney-General may be granted without notice to the defendant and it is not necessary in the charge to state that leave has been granted, or to state the terms of that leave.
+
+(3) Objections to a charge for want of leave, or for want of conformity to the terms of leave, must be made before a District Court Judge before the trial, and if the District Court Judge is satisfied that leave has not been granted, or that the terms thereof have not been conformed to, the District Court Judge must either—
+
+- (a) permit the prosecutor to withdraw the charge; or
+- (b) dismiss the charge.
+
+<details><summary>Amendment history</summary>
+
+- Section 12: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM177667"></a>
 
 #### 13 Penalty on conviction
 
-(1) Any person convicted on indictment of an offence against this Act is liable, if a corporation, to a fine not exceeding $2,000; and if any other person, to imprisonment for any period not exceeding 2 years or to a fine not exceeding $1,000.
-
-(2) Any person convicted summarily of an offence against this Act is liable, if a corporation, to a fine not exceeding $200; and if any other person, to imprisonment for any period not exceeding 3 months or to a fine not exceeding $100.
+Any person convicted of an offence against this Act is liable, if a corporation, to a fine not exceeding $2,000; and if any other person, to imprisonment for any period not exceeding 2 years or to a fine not exceeding $1,000.
 
 <details><summary>Amendment history</summary>
 
-- Subsections (1) and (2) amended by section 40(1) Criminal Justice Act 1954 (1954 No 5) (RS 1)) by omitting the words “with or without hard labour”.
+- Section 13: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -139,7 +154,13 @@ Every person is guilty of an offence who, with or without authority, does on beh
 
 #### 14 Proceedings to be before District Court Judge only
 
-An information under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) for an offence against this Act, whether the proceedings are by way of summary conviction or otherwise, shall be taken and heard before a District Court Judge only.
+<details><summary>Amendment history</summary>
+
+- Section 14: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM177670"></a>
 
@@ -153,15 +174,31 @@ No person shall in any civil or criminal proceedings be excused from answering a
 
 (1) For the purposes of this Act—
 
-- (a) Every officer of a corporation and every member of a governing body of a corporation shall be deemed to be an agent of the corporation:
-- (b) Every officer or member of any local authority, Board, Council, committee, or other body of persons, whether incorporated or unincorporated, charged by statute with any public functions shall be deemed to be an agent of that local authority, Board, Council, committee, or other body:
-- (c) Every person in the service of the Crown, or acting for or on behalf of the Crown, or holding any office in the public service, shall be deemed to be an agent of the Crown:
-- (d) Every partner in a firm shall be deemed to be an agent of the firm:
-- (e) An executor, administrator, or trustee shall be deemed to be an agent of the beneficiaries under the will, intestacy, or trust:
-- (f) The committee of the estate of a person of unsound mind shall be deemed to be the agent of that person:
-- (g) An arbitrator, umpire, or valuer shall be deemed to be an agent of every party to the arbitration or valuation:
-- (h) A liquidator of a company shall be deemed to be an agent of the company.
+- (a) every officer of a corporation and every member of a governing body of a corporation shall be deemed to be an agent of the corporation:
+- (b) every officer or member of any local authority, Board, Council, committee, or other body of persons, whether incorporated or unincorporated, charged by statute with any public functions shall be deemed to be an agent of that local authority, Board, Council, committee, or other body:
+- (c) every person in the service of the Crown, or acting for or on behalf of the Crown, or holding any office in the public service, shall be deemed to be an agent of the Crown:
+- (d) every partner in a firm shall be deemed to be an agent of the firm:
+- (e) an executor, administrator, or trustee shall be deemed to be an agent of the beneficiaries under the will, intestacy, or trust:
+- (f) the committee of the estate of a person of unsound mind shall be deemed to be the agent of that person:
+- (g) an arbitrator, umpire, or valuer shall be deemed to be an agent of every party to the arbitration or valuation:
+- (h) a liquidator of a company shall be deemed to be an agent of the company.
 
 (2) If by virtue of the provisions of this Act any agent is deemed to be the agent of 2 or more principals in respect of the same matter, this Act shall apply to each of those principals in the same manner as if he was the sole principal.
 
 (3) Nothing in this section shall be so construed as to restrict in any manner the meaning of the terms **agent** or **principal** as used in this Act.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Secret Commissions Act 1910. The eprint incorporates all the amendments to the Act as at 1 July 2013. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
