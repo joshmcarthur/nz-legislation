@@ -9,9 +9,9 @@ assent: "1986-12-17"
 
 # Fair Trading Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/121-fair-trading-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/121-fair-trading-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/121-fair-trading-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/121/en/2012-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/121-fair-trading-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/121-fair-trading-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/121-fair-trading-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/121/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 17 December 1986
 
@@ -928,26 +928,28 @@ In accordance with this Part, a Disputes Tribunal established under [section 4](
 
 #### 40 Contraventions of provisions of Part 1, Part 2, Part 3, and Part 4 an offence
 
-(1) Every person who contravenes any of the provisions of [Part 1](#DLM96901) (except [sections 9](#DLM96903), [14(2)](#DLM96911), [23](#DLM96949), and [24](#DLM96950)), or [Part 2](#DLM96958), or [Part 3](#DLM96963) or [Part 4](#DLM96972), commits an offence and is liable on summary conviction—
+(1) Every person who contravenes any of the provisions of [Part 1](#DLM96901) (except [sections 9](#DLM96903), [14(2)](#DLM96911), [23](#DLM96949), and [24](#DLM96950)), or [Part 2](#DLM96958), or [Part 3](#DLM96963) or [Part 4](#DLM96972), commits an offence and is liable on conviction—
 
 - (a) in the case of a person other than a body corporate, to a fine not exceeding $60,000; and
 - (b) in the case of a body corporate, to a fine not exceeding $200,000.
 
-(1A) Every person who contravenes [section 24](#DLM96950) commits an offence and is liable on summary conviction to a fine not exceeding $200,000.
+(1A) Every person who contravenes [section 24](#DLM96950) commits an offence and is liable on conviction to a fine not exceeding $200,000.
 
 (2) Where a person is convicted, whether in the same or separate proceedings, of 2 or more offences in respect of contraventions of the same provisions of this Act and those contraventions are of the same or a substantially similar nature and occurred at or about the same time, the aggregate amount of any fines imposed on that person in respect of those convictions shall not exceed the amount of the maximum fine that may be imposed in respect of a conviction for a single offence.
 
-(3) Despite [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, proceedings under this section may be commenced at any time within 3 years after the matter giving rise to the contravention was discovered or ought reasonably to have been discovered.
+(3) *\[Repealed\]*
 
 Trade Practices Act 1974 s 79(3) (Aust)
 
 <details><summary>Amendment history</summary>
 
+- Section 40(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 40(1): amended, on 8 July 2003, by [section 8(1)(a)](../2003/31-fair-trading-amendment-act-2003.md#DLM198382) of the Fair Trading Amendment Act 2003 (2003 No 31).
 - Section 40(1)(a): amended, on 8 July 2003, by [section 8(1)(b)](../2003/31-fair-trading-amendment-act-2003.md#DLM198382) of the Fair Trading Amendment Act 2003 (2003 No 31).
 - Section 40(1)(b): amended, on 8 July 2003, by [section 8(1)(c)](../2003/31-fair-trading-amendment-act-2003.md#DLM198382) of the Fair Trading Amendment Act 2003 (2003 No 31).
 - Section 40(1A): inserted, on 8 July 2003, by [section 8(2)](../2003/31-fair-trading-amendment-act-2003.md#DLM198382) of the Fair Trading Amendment Act 2003 (2003 No 31).
-- Section 40(3): substituted, on 8 July 2003, by [section 8(3)](../2003/31-fair-trading-amendment-act-2003.md#DLM198382) of the Fair Trading Amendment Act 2003 (2003 No 31).
+- Section 40(1A): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 40(3): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1128,7 +1130,7 @@ Trade Practices Act 1974 s 87(1), (1A), (2) (Aust)
 - (a) a servant or agent of the defendant; or
 - (b) where the defendant is a body corporate, a director, servant or agent of the defendant.
 
-(3) A defendant is not, without the leave of the District Court, entitled to rely on the defence provided by subsection (1)(b) that the contravention was due to reasonable reliance on information supplied by another person, or by subsection (1)(c)(i) that the contravention was due to the act or default of another person, unless the defendant has, not later than 7 days before the date on which the hearing of the proceedings commences, served on the informant a notice in writing identifying that person.
+(3) A defendant is not, without the leave of the District Court, entitled to rely on the defence provided by subsection (1)(b) that the contravention was due to reasonable reliance on information supplied by another person, or by subsection (1)(c)(i) that the contravention was due to the act or default of another person, unless the defendant has, not later than 7 days before the date on which the hearing of the proceedings commences, served on the prosecutor a notice in writing identifying that person.
 
 (4) It is a defence to a prosecution for an offence against [section 40](#DLM96990), or to any other proceedings under this Part, in relation to a contravention of a provision of this Act committed by the publication of an advertisement, if the defendant proves—
 
@@ -1140,13 +1142,15 @@ Trade Practices Act 1974 s 87(1), (1A), (2) (Aust)
 - (a) that the goods to which the proceedings relate were acquired by the defendant for the purpose of resupply from a person (not being an agent of a person outside New Zealand) who carried on in New Zealand the business of supplying such goods; and
 - (b) that the defendant did not know, and could not with reasonable diligence have ascertained, that the goods did not comply with the consumer information standard or that the defendant had not complied with that standard in relation to the goods, as the case may be, or that the defendant relied in good faith on a representation by the person from whom the defendant acquired the goods that a consumer information standard had not been prescribed for those goods.
 
-(6) A defendant is not, without the leave of the District Court, entitled to rely on any defence provided by subsection (5) unless the defendant has, not later than 7 days before the date on which the hearing of the proceedings commences, served, in the case of proceedings for an offence, on the informant, and in the case of any other proceedings, on the person commencing those proceedings, a notice in writing identifying the person by whom the goods were supplied.
+(6) A defendant is not, without the leave of the District Court, entitled to rely on any defence provided by subsection (5) unless the defendant has, not later than 7 days before the date on which the hearing of the proceedings commences, served, in the case of proceedings for an offence, on the prosecutor, and in the case of any other proceedings, on the person commencing those proceedings, a notice in writing identifying the person by whom the goods were supplied.
 
 Trade Practices Act 1974 s 85(1)–(5) (Aust)
 
 <details><summary>Amendment history</summary>
 
+- Section 44(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 44(5): amended, on 8 July 2003, by [section 12](../2003/31-fair-trading-amendment-act-2003.md#DLM198387) of the Fair Trading Amendment Act 2003 (2003 No 31).
+- Section 44(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1289,11 +1293,12 @@ Trade Practices Act 1974 s 83 (Aust)
 
 #### 47F Offence
 
-Every person who resists, obstructs, or delays any authorised person acting pursuant to a warrant issued under [section 47](#DLM97320) commits an offence and is liable on summary conviction to a fine not exceeding $10,000 in the case of an individual, or $30,000 in the case of a body corporate.
+Every person who resists, obstructs, or delays any authorised person acting pursuant to a warrant issued under [section 47](#DLM97320) commits an offence and is liable on conviction to a fine not exceeding $10,000 in the case of an individual, or $30,000 in the case of a body corporate.
 
 <details><summary>Amendment history</summary>
 
 - Section 47F: inserted, on 1 July 1990, by section 3 of the Fair Trading Amendment Act 1990 (1990 No 42).
+- Section 47F: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1379,15 +1384,17 @@ Every person who resists, obstructs, or delays any authorised person acting purs
 - (a) without reasonable excuse, refuse or fail to comply with a notice under [section 47G](#DLM97337); or
 - (b) in purported compliance with the notice, supply information, or supply a document, knowing it to be false or misleading.
 
-(2) Every person who contravenes subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $10,000 in the case of an individual, or $30,000 in the case of a body corporate.
+(2) Every person who contravenes subsection (1) commits an offence and is liable on conviction to a fine not exceeding $10,000 in the case of an individual, or $30,000 in the case of a body corporate.
 
-(3) Proceedings for an offence against subsection (2) may be commenced within 6 months after the matter giving rise to the contravention was discovered or ought reasonably to have been discovered.
+(3) *\[Repealed\]*
 
 1986 No 5 [s 103](5-commerce-act-1986.md#DLM89951)
 
 <details><summary>Amendment history</summary>
 
 - Section 47J: inserted, on 8 July 2003, by [section 15](../2003/31-fair-trading-amendment-act-2003.md#DLM198390) of the Fair Trading Amendment Act 2003 (2003 No 31).
+- Section 47J(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 47J(3): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1876,104 +1883,11 @@ Nothing in [sections 48B to 48L](#DLM97327) or any co-operation arrangement prev
 
 #### Footwear Marking Order 1955 (SR 1955/208)
 
-**Fair Trading Amendment Act 1997**
-
-1997-07-28
-
-28 July 1997
-
-#### 1 Short Title
-
-This Act may be cited as the [Fair Trading Amendment Act 1997](../1997/43-fair-trading-amendment-act-1997.md#DLM410335), and is part of the Fair Trading Act 1986 (“the principal Act”).
-
-#### 6 Transitional provisions relating to regulations in force before commencement of this Act
-
-(1) Regulations made under section 27 or section 28 of the principal Act (as in force before the commencement of this Act) and that were in force immediately before the commencement of this Act are deemed to have been made under section 27 of the principal Act (as substituted by this Act).
-
-(2) Regulations made under section 29 or section 30 or under both sections 29 and 30 of the principal Act (as in force before the commencement of this Act) and that were in force immediately before the commencement of this Act are deemed to have been made under section 29 of the principal Act (as substituted by this Act).
-
-**Search and Surveillance Act 2012**
-
-2012-04-05
-
-see section 2
-
-<a id="DLM4850621"></a>
-
-#### 1 Title
-
-This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
-
-<a id="DLM4850622"></a>
-
-#### 2 Commencement
-
-(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
-
-(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
-
-(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
-
-(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
-
-<details><summary>Amendment history</summary>
-
-- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
-
-</details>
-
-<a id="DLM4850625"></a>
-
-## Part 1 General provisions
-
-<a id="DLM4850626"></a>
-
-#### 5 Purpose
-
-The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
-
-- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
-- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
-- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
-
-<a id="DLM4850627"></a>
-
-## Part 5 Amendments, repeals, and miscellaneous provisions
-
-<a id="DLM4850628"></a>
-
-### Subpart 4 Regulation-making powers, transitional provisions, and review provision
-
-### Transitional provisions
-
-<a id="DLM4850630"></a>
-
-#### 351 Transitional provision relating to provisions brought into force under section 2
-
-(1) Despite any amendment in Part 5 of this Act,—
-
-- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
-
-(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
-
-(3) In this section,—
-
-**authorising Act** means an Act amended by Part 5
-
-**continuing warrant** means a warrant or other authority issued under an authorising Act—
-
-- (a) before the relevant commencement; or
-- (b) on or after that date on an application made before that date
-
-**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
-
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Fair Trading Act 1986. The reprint incorporates all the amendments to the Act as at 24 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fair Trading Act 1986. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2019,6 +1933,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 [Fair Trading (Soliciting on Behalf of Charities) Amendment Act 2012](../2012/48-fair-trading-soliciting-on-behalf-of-charities-amendment-act-2012.md#DLM2571100) (2012 No 48)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 316](../2012/24-search-and-surveillance-act-2012.md#DLM2137105)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Financial Markets Authority Act 2011 (2011 No 5): [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793)
 
