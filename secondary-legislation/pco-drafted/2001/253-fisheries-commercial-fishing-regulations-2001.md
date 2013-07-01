@@ -10,9 +10,9 @@ gazetted: "2001-09-20"
 
 # Fisheries (Commercial Fishing) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/253/en/2011-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/253/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2011
+**Version as at:** 1 July 2013
 
 Silvia Cartwright, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry of Fisheries.
+These regulations are administered by the Ministry for Primary Industries.
 
 Pursuant to [section 297](../../../act/public/1996/88-fisheries-act-1996.md#DLM399599) of the Fisheries Act 1996, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -1840,19 +1840,23 @@ SR 1986/215 r 56A
 
 #### 85 Penalties
 
-(1) A person who commits an offence against a regulation listed in [regulation 84(1)](#DLM78068) is liable on summary conviction to a fine not exceeding $10,000.
+(1) A person who commits an offence against a regulation listed in [regulation 84(1)](#DLM78068) is liable on conviction to a fine not exceeding $10,000.
 
-(2) A person who commits an offence against a regulation listed in [regulation 84(2)](#DLM78068) is liable on summary conviction to a fine not exceeding $20,000.
+(2) A person who commits an offence against a regulation listed in [regulation 84(2)](#DLM78068) is liable on conviction to a fine not exceeding $20,000.
 
-(3) A person is liable on summary conviction to a fine not exceeding $100,000 if—
+(3) A person is liable on conviction to a fine not exceeding $100,000 if—
 
 - (a) that person has been convicted of 2 or more offences against the regulations specified in [regulation 84(1) or (2)](#DLM78068); and
 - (b) the offences were committed on more than 1 occasion within a period of 3 consecutive years.
 
-(4) Any person who commits an offence against a regulation listed in [regulation 84(3)](#DLM78068) is liable on summary conviction to a fine not exceeding $100,000.
+(4) Any person who commits an offence against a regulation listed in [regulation 84(3)](#DLM78068) is liable on conviction to a fine not exceeding $100,000.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 85(1): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Regulation 85(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Regulation 85(3): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Regulation 85(4): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Regulation 85(4): amended, on 31 March 2003, by [regulation 3](../2003/29-fisheries-commercial-fishing-amendment-regulations-2003.md#DLM183467) of the Fisheries (Commercial Fishing) Amendment Regulations 2003 (SR 2003/29).
 
 </details>
@@ -2043,9 +2047,7 @@ No further fee is payable for the cancellation of the original boat authority or
 
 |  | **$** |
 | --- | --- |
-| - (1) The fee payable by the operator of a vessel in respect of which a greenweight conversion factor certificate is given under [section 188(2)](../../../act/public/1996/88-fisheries-act-1996.md#DLM398372) of the Act | 27 |
-| - (2) No fee is payable under this clause if the conversion factor certificate increases the greenweight conversion factor that applies to the vessel |  |
-| - (3) The chief executive may waive the fee payable under this clause if the conversion factor certificate is issued for the purpose of making minor amendments to a previous certificate that applies to the vessel |  |
+| - (1) The fee payable by the operator of a vessel in respect of which a greenweight conversion factor certificate is given under [section 188(2)](../../../act/public/1996/88-fisheries-act-1996.md#DLM398372) of the Act<br>- (2) No fee is payable under this clause if the conversion factor certificate increases the greenweight conversion factor that applies to the vessel<br>- (3) The chief executive may waive the fee payable under this clause if the conversion factor certificate is issued for the purpose of making minor amendments to a previous certificate that applies to the vessel | 27 |
 
 <a id="DLM78615"></a>
 
@@ -2086,8 +2088,7 @@ A fee of $571.65 (excluding GST) per observer, per day or part of a day, is paya
 
 |  | **$** |
 | --- | --- |
-| - (1) For each occasion on which fish are returned to, or abandoned in, the sea, the fee payable for supervision by an observer, as authorised under [section 72(5)](../../../act/public/1996/88-fisheries-act-1996.md#DLM396514) of the Act | 28 |
-| - (2) A fee payable under this clause is payable by the holder of the fishing permit under which the fish were taken |  |
+| - (1) For each occasion on which fish are returned to, or abandoned in, the sea, the fee payable for supervision by an observer, as authorised under [section 72(5)](../../../act/public/1996/88-fisheries-act-1996.md#DLM396514) of the Act<br>- (2) A fee payable under this clause is payable by the holder of the fishing permit under which the fish were taken | 28 |
 
 <details><summary>Amendment history</summary>
 
@@ -2101,8 +2102,7 @@ A fee of $571.65 (excluding GST) per observer, per day or part of a day, is paya
 
 |  | **$** |
 | --- | --- |
-| - (1) The fee payable in respect of the grant of a type approval for an automatic location communicator must be calculated as follows:<br>- (a) labour supplied by the Ministry in respect of the approval must be charged at the rate of $50 per hour; and<br>- (b) the actual and reasonable costs of the Ministry for equipment and materials supplied or used in relation to the approval must be added to the amount payable under paragraph (a) |  |
-| - (2) *\[Revoked\]* |  |
+| - (1) The fee payable in respect of the grant of a type approval for an automatic location communicator must be calculated as follows:<br>- (a) labour supplied by the Ministry in respect of the approval must be charged at the rate of $50 per hour; and<br>- (b) the actual and reasonable costs of the Ministry for equipment and materials supplied or used in relation to the approval must be added to the amount payable under paragraph (a)<br>- (2) *\[Revoked\]* |  |
 
 <details><summary>Amendment history</summary>
 
@@ -2136,8 +2136,7 @@ A fee of $571.65 (excluding GST) per observer, per day or part of a day, is paya
 
 |  | **$** |
 | --- | --- |
-| - (1) The fee payable to inspect the register of marine farming permits that is kept under [section 67J(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the 1983 Act | 133.88 |
-| - (2) The fee for a photocopy of the register of marine farming permits is 20 cents for each page photocopied |  |
+| - (1) The fee payable to inspect the register of marine farming permits that is kept under [section 67J(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the 1983 Act<br>- (2) The fee for a photocopy of the register of marine farming permits is 20 cents for each page photocopied | 133.88 |
 
 <details><summary>Amendment history</summary>
 
@@ -2462,7 +2461,7 @@ Date of notification in *Gazette*: 20 September 2001.
 
 ### 1 General
 
-This is a reprint of the Fisheries (Commercial Fishing) Regulations 2001. The reprint incorporates all the amendments to the regulations as at 1 October 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (Commercial Fishing) Regulations 2001. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2474,7 +2473,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -2502,6 +2501,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Fisheries Amendment Act 2011 (2011 No 68): [section 27(1)](../../../act/public/2011/68-fisheries-amendment-act-2011.md#DLM3960773)
 
