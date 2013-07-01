@@ -9,9 +9,9 @@ assent: "2007-08-28"
 
 # Major Events Management Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/35-major-events-management-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/35-major-events-management-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/35-major-events-management-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/35/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/35-major-events-management-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/35-major-events-management-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/35-major-events-management-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/35/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 28 August 2007
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry for Primary Industries.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 <a id="DLM411990"></a>
 
@@ -315,9 +315,15 @@ The content of the supplement and the advertising within it does not breach sect
 - (b) sells those goods, or exposes those goods for sale; or
 - (c) possesses those goods for the purpose of trade or manufacture.
 
-(3) Every person who commits an offence against subsection (1) or (2) is liable on summary conviction to a fine not exceeding $150,000.
+(3) Every person who commits an offence against subsection (1) or (2) is liable on conviction to a fine not exceeding $150,000.
 
 2002 No 49 [ss 124](../2002/49-trade-marks-act-2002.md#DLM165032), [125](../2002/49-trade-marks-act-2002.md#DLM165033)
+
+<details><summary>Amendment history</summary>
+
+- Section 13(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM413051"></a>
 
@@ -624,7 +630,13 @@ This is not a breach of section 18, 19, or 20 because of the exceptions in secti
 
 (1) Every person commits an offence who knowingly breaches any of [sections 17 to 20](#DLM413057).
 
-(2) Every person who commits an offence against subsection (1) is liable on summary conviction to a fine not exceeding $150,000.
+(2) Every person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding $150,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 23(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM413067"></a>
 
@@ -659,9 +671,15 @@ It is a defence to an action or a prosecution for a breach of any of [sections 1
 
 (1) Every person commits an offence who knowingly sells or trades a ticket to a major event activity in breach of [section 25](#DLM413069).
 
-(2) A person who commits an offence against this section is liable on summary conviction to a fine not exceeding $5,000.
+(2) A person who commits an offence against this section is liable on conviction to a fine not exceeding $5,000.
 
 1981 No 47 [s 24](../1981/47-flags-emblems-and-names-protection-act-1981.md#DLM52248)
+
+<details><summary>Amendment history</summary>
+
+- Section 26(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM413075"></a>
 
@@ -684,7 +702,13 @@ It is a defence to an action or a prosecution for a breach of any of [sections 1
 
 **propels** means intentionally setting an object in motion in any manner, including, for example, throwing, kicking, dropping, or rolling.
 
-(3) A person who commits an offence against this section is liable on summary conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $5,000.
+(3) A person who commits an offence against this section is liable on conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $5,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 27(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM413083"></a>
 
@@ -740,9 +764,15 @@ Every person commits an offence who, without the written authorisation of the Ne
 
 #### 31 Penalty for offence against section 28
 
-Every person who commits an offence against [section 28](#DLM413084) is liable on summary conviction to a fine not exceeding $150,000.
+Every person who commits an offence against [section 28](#DLM413084) is liable on conviction to a fine not exceeding $150,000.
 
 1981 No 47 [s 24](../1981/47-flags-emblems-and-names-protection-act-1981.md#DLM52248)
+
+<details><summary>Amendment history</summary>
+
+- Section 31: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM413088"></a>
 
@@ -876,9 +906,15 @@ The chief executive of the Ministry of Economic Development may appoint enforcem
 
 (4) A person who ceases to be an enforcement officer must return the person's warrant of appointment.
 
-(5) A person who fails to comply with subsection (4) commits an offence and is liable on summary conviction to a fine not exceeding $1,000.
+(5) A person who fails to comply with subsection (4) commits an offence and is liable on conviction to a fine not exceeding $1,000.
 
 2003 No 51 [s 331](../2003/51-gambling-act-2003.md#DLM210279)
+
+<details><summary>Amendment history</summary>
+
+- Section 39(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM413203"></a>
 
@@ -1239,11 +1275,17 @@ If the court decides that no order should be made under [section 57](#DLM413226)
 
 <a id="DLM413234"></a>
 
-#### 64 When criminal proceedings may be commenced
+#### 64 Time for filing charging document for offence against section 26 or 28
 
-Despite [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, an information for an offence against [section 13](#DLM413050), [23](#DLM413066), [26](#DLM413074), or [28](#DLM413084) may be laid at any time within 3 years after the time when the matter of the information arose.
+(1) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against [section 26](#DLM413074) or [28](#DLM413084) of this Act ends on the date that is 3 years after the date on which the offence was committed.
 
-2002 No 49 [s 117](../2002/49-trade-marks-act-2002.md#DLM165020)
+(2) Nothing in subsection (1) affects the application of [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011 in relation to any offence not mentioned in that subsection.
+
+<details><summary>Amendment history</summary>
+
+- Section 64: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM413235"></a>
 
@@ -1453,13 +1495,19 @@ If a body corporate is convicted of an offence against any of [sections 13](#DLM
 
 (1) If any person is convicted in any proceedings for an offence relating to any thing for which a warrant has been issued, and any order is made under [section 76](#DLM413247) or [77](#DLM413248), the operation of the order is suspended,—
 
-- (a) in any case, until the expiration of the time prescribed by the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) for the filing of a notice of appeal or an application for leave to appeal; and
+- (a) in any case, until the expiration of the time prescribed by the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) for the filing of a notice of appeal or an application for leave to appeal; and
 - (b) if a notice of appeal is filed within the time so prescribed, until the determination of the appeal; and
 - (c) if application for leave to appeal is filed within the time so prescribed, until the application is determined, and, if leave to appeal is granted, until the determination of the appeal.
 
 (2) If the operation of an order under [section 76](#DLM413247) or [77](#DLM413248) is suspended until the determination of the appeal, the court determining the appeal may, by order, cancel or vary the order.
 
 2003 No 12 [s 140](../2003/12-motor-vehicle-sales-act-2003.md#DLM188934)
+
+<details><summary>Amendment history</summary>
+
+- Section 78(1)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM413250"></a>
 
@@ -1682,88 +1730,11 @@ Olympic Gold
 - (3) Any abbreviation, extension, or derivation of a word or words in clause 1 or 2.
 - (4) Words that have the same meaning as, or a similar meaning to, a word or words in clause 1 or 2.
 
-**Search and Surveillance Act 2012**
-
-2012-04-05
-
-see section 2
-
-<a id="DLM4846155"></a>
-
-#### 1 Title
-
-This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
-
-<a id="DLM4846156"></a>
-
-#### 2 Commencement
-
-(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
-
-(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
-
-(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
-
-(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
-
-<details><summary>Amendment history</summary>
-
-- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
-
-</details>
-
-<a id="DLM4846159"></a>
-
-## Part 1 General provisions
-
-<a id="DLM4846160"></a>
-
-#### 5 Purpose
-
-The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
-
-- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
-- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
-- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
-
-<a id="DLM4846161"></a>
-
-## Part 5 Amendments, repeals, and miscellaneous provisions
-
-<a id="DLM4846162"></a>
-
-### Subpart 4 Regulation-making powers, transitional provisions, and review provision
-
-### Transitional provisions
-
-<a id="DLM4846164"></a>
-
-#### 351 Transitional provision relating to provisions brought into force under section 2
-
-(1) Despite any amendment in Part 5 of this Act,—
-
-- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
-
-(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
-
-(3) In this section,—
-
-**authorising Act** means an Act amended by Part 5
-
-**continuing warrant** means a warrant or other authority issued under an authorising Act—
-
-- (a) before the relevant commencement; or
-- (b) on or after that date on an application made before that date
-
-**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
-
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Major Events Management Act 2007. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Major Events Management Act 2007. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1809,5 +1780,7 @@ Charities Amendment Act (No 2) 2012 (2012 No 43): [section 16(2)](../2012/43-cha
 [Major Events Management (Olympic Games and Commonwealth Games Emblems and Words) Order 2012](../../../secondary-legislation/pco-drafted/2012/80-major-events-management-olympic-games-and-commonwealth-games-emblems-and-words.md#DLM4416500) (SR 2012/80)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 272](../2012/24-search-and-surveillance-act-2012.md#DLM2137019)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
