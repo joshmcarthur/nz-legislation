@@ -9,9 +9,9 @@ assent: "1987-07-10"
 
 # Parental Leave and Employment Protection Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/129/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/129/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 10 July 1987
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Department of Labour.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 Title
 
@@ -229,7 +229,7 @@ An employee's entitlement to rights and benefits in respect of parental leave an
 
 #### 2AC Multiple employments of teachers
 
-(1) For the purposes of determining the entitlement of a teacher to rights and benefits in respect of parental leave and parental leave payment, if, during a 12-month period (or 6-month period as the case may be), the teacher is employed by more than 1 Board of Trustees to work in more than 1 State school or integrated school (whether concurrently or consecutively), those employments must be treated as 1 employment.
+(1) For the purposes of determining the entitlement of a teacher to rights and benefits in respect of parental leave and parental leave payment, if, during a 12-month period (or 6-month period as the case may be), the teacher is employed by more than 1 board of trustees to work in more than 1 State school or integrated school (whether concurrently or consecutively), those employments must be treated as 1 employment.
 
 (2) In subsection (1),—
 
@@ -619,7 +619,6 @@ shall be entitled to partner's/paternity leave in accordance with this Act.
 <details><summary>Amendment history</summary>
 
 - Section 18 heading: amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 18: amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 18(1): amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 18(1)(a): amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
 - Section 18(1)(a): amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7) .
@@ -965,7 +964,8 @@ Notwithstanding anything contained in any other provision of this Act, no employ
 - Section 31(3)(c): amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
 - Section 31(3)(c): amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 31(3)(c)(i): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 31(3)(c)(i): amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 31(3)(c)(i): amended, on 1 July 2002, by [section 10](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134931) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 31(3)(c)(ii): amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
 - Section 31(3)(c)(ii): amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 
 </details>
@@ -1969,7 +1969,7 @@ In this Part, unless the context otherwise requires,—
 - Section 71C **eligible self-employed person**: inserted, on 1 July 2006, by [section 22(1)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373260) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 71C **employee's average weekly earnings**: inserted, on 1 July 2006, by [section 22(1)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373260) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 71C **net income**: inserted, on 1 July 2006, by [section 22(1)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373260) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
-- Section 71C **net income**: amended (effective for 2008–09 income year and later income years, except when the context requires otherwise), on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 71C **net income**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 71C **ordinary weekly pay**: inserted, on 1 July 2006, by [section 22(1)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373260) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 71C **parental leave**: substituted, on 1 July 2006, by [section 22(2)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373260) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 71C **self-employed person's average weekly earnings**: added, on 1 July 2006, by [section 22(1)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373260) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
@@ -2688,9 +2688,9 @@ The department may not recover any payment or part of a payment under this Part 
 
 (2) The purpose is for that person or another person to receive or to continue to receive any payment or entitlement under this Part.
 
-(3) A person who commits an offence against this section is liable on summary conviction to a fine not exceeding $5,000.
+(3) A person who commits an offence against this section is liable on conviction to a fine not exceeding $5,000.
 
-(4) An information in respect of an offence against this section may be laid at any time within 6 months after the earlier of—
+(4) A charging document in respect of an offence against this section may be filed at any time within 6 months after the earlier of—
 
 - (a) the date when the alleged offence first became known to the department; and
 - (b) the date when the alleged offence should reasonably have become known to the department.
@@ -2701,7 +2701,9 @@ The department may not recover any payment or part of a payment under this Part 
 
 - Section 71Z: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 71Z(1)(b): amended, on 1 July 2006, by [section 42(1)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373507) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+- Section 71Z(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 71Z(4): added, on 1 July 2006, by [section 42(2)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373507) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+- Section 71Z(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3241,7 +3243,7 @@ This Act is the [Parental Leave and Employment Protection (Paid Parental Leave f
 
 ### 1 General
 
-This is a reprint of the Parental Leave and Employment Protection Act 1987. The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Parental Leave and Employment Protection Act 1987. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3284,6 +3286,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2012 (SR 2012/104): [regulations 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/104-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md), [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/104-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md)
 
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
+
 Holidays Amendment Act 2010 (2010 No 126): [section 18](../2010/126-holidays-amendment-act-2010.md#DLM3172356)
 
 Accident Compensation Amendment Act 2010 (2010 No 1): [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701)
@@ -3311,7 +3315,5 @@ Employment Relations Act 2000 (2000 No 24): [section 240](../2000/24-employment-
 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16): [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md)
 
 Parental Leave and Employment Protection Amendment Act 1991 (1991 No 28)
-
-Labour Department Act Repeal Act 1989 (1989 No 82): [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/82-labour-department-act-repeal-act-1989.md)
 
 Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
