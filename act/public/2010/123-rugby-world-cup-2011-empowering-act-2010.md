@@ -9,9 +9,9 @@ assent: "2010-11-22"
 
 # Rugby World Cup 2011 (Empowering) Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/123-rugby-world-cup-2011-empowering-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/123-rugby-world-cup-2011-empowering-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/123-rugby-world-cup-2011-empowering-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/123/en/2013-06-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/123-rugby-world-cup-2011-empowering-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/123-rugby-world-cup-2011-empowering-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/123-rugby-world-cup-2011-empowering-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/123/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 June 2013
+**Version as at:** 1 July 2013
 
 **Assent:** 22 November 2010
 
@@ -283,11 +283,11 @@ This Act binds the Crown.
 
 Parts 4 & 5 expire
 
-OIC
+OIC LI 2014/342 2014-12-04
 
 [Rugby World Cup 2011 (Empowering) Act 2010](#DLM2902200)
 
-Everything except Parts 4 & 5 expire on OIC made under section 15 of this Act.
+Everything except Parts 4 & 5 expire on OIC made under section 15 of this Act. See Explanatory Note of LI 2014/342
 
 <a id="DLM2902304"></a>
 
@@ -1032,11 +1032,17 @@ An approval, a declaration, a test approval or declaration, or a change to the c
 
 (2) In an enactment that would apply, but for this Part, a reference to an approval that could be granted, given, or authorised under that enactment is to be read as a reference to an approval given under this Part.
 
-(3) Every person who breaches an interim injunctive order commits an offence and is liable, on summary conviction, to a fine,—
+(3) Every person who breaches an interim injunctive order commits an offence and is liable, on conviction, to a fine,—
 
 - (a) in the case of a natural person, not exceeding $300,000; and
 - (b) in the case of a person other than a natural person, not exceeding $600,000; and
 - (c) in each case, if the offence is a continuing offence, not exceeding $10,000 for every day or part of a day during which the offence continues.
+
+<details><summary>Amendment history</summary>
+
+- Section 47(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2902360"></a>
 
@@ -2217,7 +2223,7 @@ The Registrar of the High Court must set the appeal down for hearing as soon as 
 
 ### 1 General
 
-This is a reprint of the Rugby World Cup 2011 (Empowering) Act 2010. The reprint incorporates all the amendments to the Act as at 13 June 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Rugby World Cup 2011 (Empowering) Act 2010. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2259,5 +2265,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Land Transport Management Amendment Act 2013 (2013 No 35): [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Rugby World Cup 2011 (Empowering) Act 2010 (2010 No 123): [section 9(1)](#DLM2902227)
