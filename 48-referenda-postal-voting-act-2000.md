@@ -9,9 +9,9 @@ assent: "2000-11-14"
 
 # Referenda (Postal Voting) Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/48-referenda-postal-voting-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/48-referenda-postal-voting-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/48-referenda-postal-voting-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/48/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/48-referenda-postal-voting-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/48-referenda-postal-voting-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/48-referenda-postal-voting-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/48/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 14 November 2000
 
@@ -1295,13 +1295,13 @@ At the end of a hearing, the court must do one of the following:
 
 #### 64 Rolls
 
-(1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $2,000—
+(1) Every person commits an offence and is liable on conviction to a fine not exceeding $2,000—
 
 - (a) who removes a copy of a printed preliminary referendum roll from any place where it is kept under [section 17(1) or (3)](#DLM74585), except for the purpose of returning it to the Registrar for the district; or
 - (b) who fails, without reasonable excuse, to comply with [section 17(5)](#DLM74585); or
 - (c) who fails, without reasonable excuse, to comply with [section 18(4)](#DLM74586).
 
-(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $50,000—
+(2) Every person commits an offence and is liable on conviction to a fine not exceeding $50,000—
 
 - (a) who knowingly copies the whole or any part of a copy of a printed preliminary referendum roll; or
 - (b) who knowingly supplies or receives the whole or any part of a copy of a printed preliminary referendum roll, except for the purposes of [section 17(3)](#DLM74585) or [section 18(3)](#DLM74586); or
@@ -1311,22 +1311,37 @@ At the end of a hearing, the court must do one of the following:
   - (iii) encouraging persons qualified to be on it, whether or not they are, to apply for registration as electors under the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518); or
 - (d) who fails, without reasonable excuse, to comply with [section 27(2)](#DLM74599).
 
-(3) Every person commits an offence and is liable on summary conviction to a fine not exceeding $100,000 who, except for the purposes of the referendum, knowingly copies, supplies, receives, or uses—
+(3) Every person commits an offence and is liable on conviction to a fine not exceeding $100,000 who, except for the purposes of the referendum, knowingly copies, supplies, receives, or uses—
 
 - (a) the whole or any part of an unprinted preliminary referendum roll, the referendum roll, or the supplementary referendum roll, including any mark made under any of [sections 26(6)](#DLM74596), [34(3)(b)](#DLM74608), [35(5)](#DLM74609), or [42(2)(b)](#DLM74618); or
 - (b) the whole or any part of any copy of an unprinted preliminary referendum roll, the referendum roll, or the supplementary referendum roll, including any mark made under any of [sections 26(6)](#DLM74596), [34(3)(b)](#DLM74608), [35(5)](#DLM74609), or [42(2)(b)](#DLM74618).
 
 1997 No 13 [s 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 64(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 64(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 64(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM74658"></a>
 
 #### 65 Official publicity campaign
 
-(1) Every person who knowingly copies, supplies, receives, or uses any information supplied under [section 28(1)](#DLM74600) or (3), except for the purposes of the official publicity campaign, commits an offence and is liable on summary conviction to a fine not exceeding $100,000.
+(1) Every person who knowingly copies, supplies, receives, or uses any information supplied under [section 28(1) or (3)](#DLM74600), except for the purposes of the official publicity campaign, commits an offence and is liable on conviction to a fine not exceeding $100,000.
 
-(2) Every person who fails, without reasonable excuse, to comply with [section 28(4) or (5)](#DLM74600)commits an offence and is liable on summary conviction to a fine not exceeding $50,000.
+(2) Every person who fails, without reasonable excuse, to comply with [section 28(4) or (5)](#DLM74600)commits an offence and is liable on conviction to a fine not exceeding $50,000.
 
 1997 No 13 [s 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 65(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 65(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM74659"></a>
 
@@ -1337,7 +1352,7 @@ At the end of a hearing, the court must do one of the following:
 - (a) that is or purports to be an imitation of the voting paper, together with any direction or indication as to the response for which any person should or should not vote; or
 - (b) that is or purports to be an imitation of the voting paper and that has on it any matter likely to influence any vote.
 
-(2) Every such person commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
+(2) Every such person commits an offence and is liable on conviction to a fine not exceeding $5,000.
 
 (3) Nothing in this section applies to anything said or done—
 
@@ -1349,13 +1364,25 @@ At the end of a hearing, the court must do one of the following:
 
 1997 No 13 [s 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 66(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM74660"></a>
 
 #### 67 Advertisers
 
-Every person to whom [section 51](#DLM74637) applies commits an offence and is liable on summary conviction to a fine not exceeding $20,000 who fails, without reasonable excuse, to comply with that section.
+Every person to whom [section 51](#DLM74637) applies commits an offence and is liable on conviction to a fine not exceeding $20,000 who fails, without reasonable excuse, to comply with that section.
 
 1997 No 13 [s 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 67: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM74661"></a>
 
@@ -1370,7 +1397,7 @@ Every person to whom [section 51](#DLM74637) applies commits an offence and is l
   - (i) in use for the purposes of the referendum; or
   - (ii) kept after the declaration of the result as a record of the referendum.
 
-(2) Every person who commits an offence against this section is liable on conviction on indictment,—
+(2) Every person who commits an offence against this section is liable on conviction,—
 
 - (a) if the Returning Officer, or any person employed or engaged under [section 9](#DLM74574), or any person acting under a delegation under [section 11](#DLM74576), to imprisonment for a term not exceeding 2 years:
 - (b) if any other person, to imprisonment for a term not exceeding 6 months.
@@ -1378,6 +1405,12 @@ Every person to whom [section 51](#DLM74637) applies commits an offence and is l
 (3) Every person who commits an offence against this section is guilty of a corrupt practice for the purposes of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518).
 
 1997 No 13 [s 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 68(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM74662"></a>
 
@@ -1518,21 +1551,29 @@ Every person to whom [section 51](#DLM74637) applies commits an offence and is l
 
 #### 74 Voting
 
-(1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who—
+(1) Every person commits an offence and is liable on conviction to a fine not exceeding $1,000 who—
 
 - (a) is present in accordance with [section 38(3)](#DLM74613) when a voter votes; and
 - (b) communicates at any time to any person any information obtained as to the response for which the voter is about to vote or has voted.
 
-(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $5,000—
+(2) Every person commits an offence and is liable on conviction to a fine not exceeding $5,000—
 
 - (a) who—
   - (i) is authorised by a voter to mark the voting paper under [section 38(3)(b)](#DLM74613); or
   - (ii) is the Returning Officer or a person acting under a delegation under [section 11(1)](#DLM74576) and marks a voting paper under [section 38(4)](#DLM74613); and
 - (b) who does not mark the voting paper in accordance with the voter's instructions.
 
-(3) Every person who, except for a lawful purpose, interferes with or attempts to interfere with a voter marking his or her voting paper at the referendum commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
+(3) Every person who, except for a lawful purpose, interferes with or attempts to interfere with a voter marking his or her voting paper at the referendum commits an offence and is liable on conviction to a fine not exceeding $5,000.
 
 1997 No 13 [s 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 74(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 74(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 74(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM74669"></a>
 
@@ -1554,9 +1595,9 @@ Every person to whom [section 51](#DLM74637) applies commits an offence and is l
 
 #### 76 Processing
 
-(1) Every person who, without the express authorisation of the Returning Officer, enters the office of the Returning Officer or any other premises when the sign referred to in [section 45(1)(b)](#DLM74621) is in place commits an offence and is liable on summary conviction to a fine not exceeding $2,000.
+(1) Every person who, without the express authorisation of the Returning Officer, enters the office of the Returning Officer or any other premises when the sign referred to in [section 45(1)(b)](#DLM74621) is in place commits an offence and is liable on conviction to a fine not exceeding $2,000.
 
-(2) If the Returning Officer, or a person acting under a delegation under [section 11(1)](#DLM74576), fails to take all reasonable steps as required by [section 45(2)](#DLM74621), with the result that any returned voting paper is removed from his or her custody, he or she commits an offence and is liable on summary conviction to a fine not exceeding $2,000.
+(2) If the Returning Officer, or a person acting under a delegation under [section 11(1)](#DLM74576), fails to take all reasonable steps as required by [section 45(2)](#DLM74621), with the result that any returned voting paper is removed from his or her custody, he or she commits an offence and is liable on conviction to a fine not exceeding $2,000.
 
 (3) Every person commits an offence who is present at the processing of voting papers and—
 
@@ -1566,6 +1607,13 @@ Every person to whom [section 51](#DLM74637) applies commits an offence and is l
 (4) Every person who commits an offence against subsection (3) is guilty of a corrupt practice for the purposes of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518).
 
 1997 No 13 [s 61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 76(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 76(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Miscellaneous
 
@@ -1944,7 +1992,7 @@ In the matter of a referendum held on \[*date*\] on \[*describe proposal or ques
 
 ### 1 General
 
-This is a reprint of the Referenda (Postal Voting) Act 2000. The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Referenda (Postal Voting) Act 2000. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1956,7 +2004,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1984,6 +2032,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Electoral (Administration) Amendment Act 2011 (2011 No 57): [section 60](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367699)
 
