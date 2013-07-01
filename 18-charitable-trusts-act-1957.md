@@ -9,9 +9,9 @@ assent: "1957-10-04"
 
 # Charitable Trusts Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/18-charitable-trusts-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/18-charitable-trusts-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/18-charitable-trusts-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/18/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/18-charitable-trusts-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/18-charitable-trusts-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/18-charitable-trusts-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/18/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2010
+**Version as at:** 1 July 2013
 
 **Assent:** 4 October 1957
 
@@ -136,7 +136,7 @@ In this Part, unless the context otherwise requires,—
 - (a) if the society is itself incorporated under this Part or under any other Act or otherwise:
 - (b) unless they are authorised to do so by the society.
 
-(3) Every such application for incorporation shall be in form 1 of [Schedule 2](#DLM310208), or to the like effect and shall be signed by a majority of the trustees.
+(3) Every such application for incorporation shall be in [form 1](#DLM3549700) of Schedule 2, or to the like effect and shall be signed by a majority of the trustees.
 
 1908 No 164 s 5
 
@@ -152,7 +152,7 @@ In this Part, unless the context otherwise requires,—
 - (b) if the trustees for the general purposes of the society are themselves incorporated under this Part or any other Act or otherwise:
 - (c) unless the application is authorised by the society.
 
-(3) Every such application for incorporation shall be in form 2 of [Schedule 2](#DLM310208), or to the like effect, and shall be signed by not less than 5 members of the society or by a majority of the trustees of the society.
+(3) Every such application for incorporation shall be in [form 2](#DLM3549701) of Schedule 2, or to the like effect, and shall be signed by not less than 5 members of the society or by a majority of the trustees of the society.
 
 1908 No 164 s 5
 
@@ -245,7 +245,7 @@ Every board shall have perpetual succession and a common seal, and (subject to t
 - (a) the words “Trust Board”:
 - (b) any of the following words, namely, “Trust”, “Board”, “Society”, and “Incorporated”.
 
-1955 No 63 s 31(1)(a); 1908 No 212 [s 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md)
+1908 No 212 [s 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md); 1955 No 63 s 31(1)(a)
 
 <a id="DLM309934"></a>
 
@@ -335,9 +335,15 @@ provided that no board incorporated under this Part shall be incorporated under 
 
 (2) If any alteration is made in the rules or other documents providing for the constitution of any board, and the alteration is made in accordance with [section 61](#DLM309994) and affects the trusts on which any property is held or is to be held, or if any board desires to alter the address of its registered office, notice of the alteration or desired alteration shall be given to the Registrar within 1 month from the date thereof. Where any board gives notice under this subsection of its desire to alter the address of its registered office and specifies a new address for its registered office with sufficient particularity to enable documents to be served by hand and served by post, the Registrar shall forthwith alter the registered address accordingly.
 
-(3) If in any case the requirements of this section are not complied with within any such period of 1 month, each of the trustees for the time being incorporated as the board, or each member of the committee or other governing body of the society incorporated as the board, and each officer of the board, commits an offence and shall be liable on summary conviction to a fine not exceeding 1 shilling for every day thereafter during which the default continues.
+(3) If in any case the requirements of this section are not complied with within any such period of 1 month, each of the trustees for the time being incorporated as the board, or each member of the committee or other governing body of the society incorporated as the board, and each officer of the board, commits an offence and shall be liable on conviction to a fine not exceeding 1 shilling for every day thereafter during which the default continues.
 
 (4) Where any board has been incorporated before the commencement of this Act, the board may at any time lodge with the Registrar all or any of the documents or copies and declarations which it would be required to lodge with the Registrar on an application for incorporation made after the commencement of this Act; and (if the Registrar so requests) the memorial and all other documents and copies which were filed in connection with the incorporation of the board may be transferred to the Registrar.
+
+<details><summary>Amendment history</summary>
+
+- Section 23(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM309942"></a>
 
@@ -607,7 +613,7 @@ In this Part, unless the context otherwise requires, the term **charitable purpo
 - (g) the promotion of athletic sports and wholesome recreations and amusements:
 - (h) contributions towards losses by fire and other inevitable accidents:
 - (i) encouragement of skill, industry, and thrift:
-- (j) rewards for acts of courage and self sacrifice:
+- (j) rewards for acts of courage and self-sacrifice:
 - (k) the erection, laying out, maintenance, or repair of buildings and places for the furtherance of any of the purposes mentioned in this section.
 
 1908 No 164 s 31; 1928 No 55 s 3
@@ -667,7 +673,7 @@ then, whether or not there is any general charitable intention, the money and th
 
 #### 43 Convening meeting of contributors
 
-The moving contributor or money holder (in this Part referred to as the **convener**) may call together a meeting of the contributors of money or goods as aforesaid by advertisement in a form approved by the Attorney-General and in the following manner:
+The moving contributor or money holder (in this Part referred to as the convener) may call together a meeting of the contributors of money or goods as aforesaid by advertisement in a form approved by the Attorney-General and in the following manner:
 
 - (a) the advertisement shall identify the money, and shall specify every newly proposed charitable purpose and every proposal for extending or varying the powers of the trustees or of prescribing or varying the mode of administering the trust and shall state the reason for every proposal relating to any new charitable purpose or to the powers of the trustees or the mode of administering the trust:
 - (b) the advertisement shall draw attention to the right conferred on contributors by [section 49](#DLM309980):
@@ -827,7 +833,7 @@ Where application for approval of any scheme is made to the court under [Part 3]
 
 #### 54 Approval of scheme or refusal by court to approve scheme to be gazetted
 
-Notice of any approval of a scheme under [Part 3](#DLM309953) or [Part 4](#DLM309966), or of the refusal of the court to approve any scheme under [Part 3](#DLM309953) or [Part 4](#DLM309966), shall be published by the Registrar of the court in the *Gazette* as soon as practicable after the date thereof, together (in the case of a refusal) with a statement of the reason for the refusal.
+Notice of any approval of a scheme under [Part 3](#DLM309953) or [Part 4](#DLM309966), or of the refusal of the court to approve any scheme under Part 3 or Part 4, shall be published by the Registrar of the court in the *Gazette* as soon as practicable after the date thereof, together (in the case of a refusal) with a statement of the reason for the refusal.
 
 1908 No 164 ss 24, 25, 42
 
@@ -866,9 +872,15 @@ No fee shall be payable to the Registrar in respect of any application, scheme, 
 
 (2) The Attorney-General may, instead of himself making any such inquiry or examination, from time to time appoint an officer of the Government service or any person to make the inquiry or examination in any specified case or cases; and it shall be lawful for the officer or person so appointed to examine and inquire into the charity or charities in New Zealand to which his appointment relates, including trusts for charitable purposes within the meaning of [Part 4](#DLM309966), and the nature and objects, administration, management, and results thereof, and to examine and inquire into the value, condition, management, and application of the property and income belonging thereto.
 
-(3) It shall be the duty of all trustees and persons acting or having any concern in the management or administration of any such charity into which any such examination or inquiry is being made, or of the property or income thereof, on request, to produce to the Attorney-General or to the officer or person making the examination or inquiry all books, papers, writings, and documents in relation to the charity or the property and income thereof, or to the administration, management, value, condition, and application of that property and income, and to answer all questions and give all assistance in connection with the examination or inquiry which they are reasonably able to answer or give. Every person who acts in contravention of or fails to comply in any respect with any provision of this subsection commits an offence and shall be liable on summary conviction to a fine not exceeding 20 pounds.
+(3) It shall be the duty of all trustees and persons acting or having any concern in the management or administration of any such charity into which any such examination or inquiry is being made, or of the property or income thereof, on request, to produce to the Attorney-General or to the officer or person making the examination or inquiry all books, papers, writings, and documents in relation to the charity or the property and income thereof, or to the administration, management, value, condition, and application of that property and income, and to answer all questions and give all assistance in connection with the examination or inquiry which they are reasonably able to answer or give. Every person who acts in contravention of or fails to comply in any respect with any provision of this subsection commits an offence and shall be liable on conviction to a fine not exceeding 20 pounds.
 
 (4) Without restricting the generality of the foregoing provisions of this section, it is hereby declared that for the purposes of any such inquiry or examination the provisions of the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130) shall, so far as they are applicable and with the necessary modifications, apply as if the Attorney-General or the officer or person were a commission of inquiry appointed under that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 58(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM309992"></a>
 
@@ -1044,11 +1056,11 @@ EF
 
 ## Schedule 2 Forms of application for incorporation as a board
 
-[s 7(3)](#DLM309925)
-
 <a id="DLM3549700"></a>
 
 ### 1 Application for incorporation of trustees as a board
+
+[s 7(3)](#DLM309925)
 
 Charitable Trusts Act 1957
 
@@ -1100,7 +1112,7 @@ Dated:
 
 ### 1 General
 
-This is a reprint of the Charitable Trusts Act 1957. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Charitable Trusts Act 1957. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1112,7 +1124,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1141,6 +1153,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
+
 [Charitable Trusts Amendment Act 2010](../2010/51-charitable-trusts-amendment-act-2010.md#DLM3040200) (2010 No 51)
 
 [Charitable Trusts Amendment Act 2007](../2007/45-charitable-trusts-amendment-act-2007.md#DLM968110) (2007 No 45)
@@ -1155,11 +1169,13 @@ Regulations (Disallowance) Act 1989 (1989 No 143): [section 11](https://github.c
 
 Public Finance Act 1989 (1989 No 44): [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167)
 
+Constitution Act 1986 (1986 No 114): [section 29(2)](../1986/114-constitution-act-1986.md#DLM94263)
+
 Judicature Amendment Act 1979 (1979 No 124): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md)
 
 Finance Act 1978 (1978 No 56): [section 8](../1978/56-finance-act-1978.md#DLM22164)
 
-Stamp and Cheque Duties Act 1971 (1971 No 51): [section 101](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM401040)
+Stamp and Cheque Duties Act 1971 (1971 No 51): [section 101(1)](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM401040)
 
 Charitable Trusts Amendment Act 1963 (1963 No 21)
 
