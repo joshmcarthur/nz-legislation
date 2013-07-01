@@ -10,9 +10,9 @@ gazetted: "2011-03-31"
 
 # Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/79/en/2013-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/79/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2013
+**Version as at:** 1 July 2013
 
 Anand Satyanand, Governor-General
 
@@ -1500,10 +1500,16 @@ A person commits an offence if the person removes, obscures, or renders indistin
 
 #### 92 Fines
 
-A person who commits an offence against a provision of these regulations is liable on summary conviction—
+A person who commits an offence against a provision of these regulations is liable on conviction—
 
 - (a) in the case of an individual, to a fine not exceeding the amount specified in relation to that offence in the third column of the table in [Schedule 6](#DLM2938492):
 - (b) in the case of a body corporate, to a fine not exceeding the amount specified in relation to that offence in the fourth column of that table.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 92: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2938453"></a>
 
@@ -1973,7 +1979,7 @@ In this schedule, **total piston displacement**, in relation to the motor of a m
 
 [rr 92–94](#DLM2938452)
 
-| **Provision** | **Brief description** | **Maximum penalty on summary conviction for individual**<br>**($)** | **Maximum penalty on summary conviction for body corporate**<br>**($)** | **Infringement fee for individual**<br>**($)** | **Infringement fee for body corporate**<br>**($)** |
+| **Provision** | **Brief description** | **Maximum penalty on conviction for individual**<br>**($)** | **Maximum penalty on conviction for body corporate**<br>**($)** | **Infringement fee for individual**<br>**($)** | **Infringement fee for body corporate**<br>**($)** |
 | --- | --- | --- | --- | --- | --- |
 | [74](#DLM2938427) | Using personal information in breach of authorisation | 10,000 | 50,000 | — | — |
 | [75](#DLM2938428) | Impersonating someone to apply for his or her owner information | 10,000 | — | — | — |
@@ -2006,6 +2012,7 @@ In this schedule, **total piston displacement**, in relation to the motor of a m
 
 <details><summary>Amendment history</summary>
 
+- Schedule 6: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Schedule 6: amended, on 1 October 2012, by [regulation 20(1)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687670) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
 - Schedule 6: amended, on 1 October 2012, by [regulation 20(2)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687670) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
 - Schedule 6: amended, on 1 October 2012, by [regulation 20(3)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687670) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
@@ -2075,7 +2082,7 @@ Date of notification in *Gazette*: 31 March 2011.
 
 ### 1 General
 
-This is a reprint of the Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011. The reprint incorporates all the amendments to the regulations as at 1 January 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2121,5 +2128,7 @@ Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012
 [Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687619)
 
 Subordinate Legislation (Confirmation and Validation) Act 2011 (2011 No 96): [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/96-subordinate-legislation-confirmation-and-validation-act-2011.md)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011 (SR 2011/79): [regulation 99](#DLM3612738)
