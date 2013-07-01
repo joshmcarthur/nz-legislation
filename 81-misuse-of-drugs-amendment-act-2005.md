@@ -9,15 +9,17 @@ assent: "2005-06-21"
 
 # Misuse of Drugs Amendment Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/81-misuse-of-drugs-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/81-misuse-of-drugs-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/81-misuse-of-drugs-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/81/en/2011-08-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/81-misuse-of-drugs-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/81-misuse-of-drugs-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/81-misuse-of-drugs-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/81/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 August 2011
+**Version as at:** 1 July 2013
 
 **Assent:** 21 June 2005
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
 A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+This Act is administered by the Ministry of Health.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -39,7 +41,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 <a id="DLM356229"></a>
 
-## Part 1 Substantive amendments to [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100) and consequential amendments
+## Part 1 Substantive amendments to Misuse of Drugs Act 1975 and consequential amendments
 
 <a id="DLM356230"></a>
 
@@ -84,7 +86,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 <a id="DLM356232"></a>
 
-#### 5 Procedure for bringing Order in Council made under section [4(1)](../1975/116-misuse-of-drugs-act-1975.md#DLM436192) into force
+#### 5 Procedure for bringing Order in Council made under section 4(1) into force
 
 (1) The heading to section [4A](../1975/116-misuse-of-drugs-act-1975.md#DLM436201) of the principal Act is amended by inserting, after the expression “section 4(1)”, the expression “or (1B)”.
 
@@ -92,7 +94,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 <a id="DLM356233"></a>
 
-#### 6 Matters to which Minister must have regard before recommending Order in Council under section [4(1)](../1975/116-misuse-of-drugs-act-1975.md#DLM436192)
+#### 6 Matters to which Minister must have regard before recommending Order in Council under section 4(1)
 
 (1) The heading to section [4B](../1975/116-misuse-of-drugs-act-1975.md#DLM436206) of the principal Act is amended by adding, after the expression “section 4(1)”, the expression “or (1B)”.
 
@@ -144,7 +146,7 @@ Section [10(1)](../1975/116-misuse-of-drugs-act-1975.md#DLM436266) of the princi
 
 <a id="DLM356237"></a>
 
-#### 10 New sections [12AB](../1975/116-misuse-of-drugs-act-1975.md#DLM436281) and [12AC](../1975/116-misuse-of-drugs-act-1975.md#DLM436283) inserted
+#### 10 New sections 12AB and 12AC inserted
 
 The principal Act is amended by inserting, after section [12A](../1975/116-misuse-of-drugs-act-1975.md#DLM436279), the following sections:
 
@@ -268,7 +270,7 @@ Section [35C(1)](../1975/116-misuse-of-drugs-act-1975.md#DLM436551) of the princ
 
 <a id="DLM356258"></a>
 
-#### 19 New section [36](../1975/116-misuse-of-drugs-act-1975.md#DLM436557) substituted
+#### 19 New section 36 substituted
 
 The principal Act is amended by repealing section [36](../1975/116-misuse-of-drugs-act-1975.md#DLM436557), and substituting the following section:
 
@@ -283,13 +285,13 @@ The principal Act is amended by repealing section [36](../1975/116-misuse-of-dru
 
 <a id="DLM356260"></a>
 
-#### 20 New Part 3 added to Schedule [4](#DLM356877) of principal Act
+#### 20 New Part 3 added to Schedule 4 of principal Act
 
 Schedule [4](../1975/116-misuse-of-drugs-act-1975.md#DLM436770) of the principal Act is amended by adding the Part 3 set out in Schedule [1](#DLM356861) of this Act.
 
 <a id="DLM356261"></a>
 
-#### 21 Schedule [4](../1975/116-misuse-of-drugs-act-1975.md#DLM436770) of principal Act amended
+#### 21 Schedule 4 of principal Act amended
 
 Schedule [4](../1975/116-misuse-of-drugs-act-1975.md#DLM436770) of the principal Act is amended—
 
@@ -310,7 +312,7 @@ The enactments listed in Schedule [3](#DLM356866) are consequentially amended in
 
 <a id="DLM356264"></a>
 
-## Part 2 Amendments to [Misuse of Drugs Amendment Act 1978](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23069)
+## Part 2 Amendments to Misuse of Drugs Amendment Act 1978
 
 <a id="DLM356265"></a>
 
@@ -328,7 +330,7 @@ The enactments listed in Schedule [3](#DLM356866) are consequentially amended in
 
 <a id="DLM356266"></a>
 
-#### 25 New sections [12A to 12D](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23453) inserted
+#### 25 New sections 12A to 12D inserted
 
 The amendment Act is amended by inserting, after section [12](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23443), the following sections:
 
@@ -394,7 +396,7 @@ The amendment Act is amended by inserting, after section [12](../1978/65-misuse-
 
 <a id="DLM356272"></a>
 
-#### 26 New sections [13EA to 13EE](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23484) inserted
+#### 26 New sections 13EA to 13EE inserted
 
 The amendment Act is amended by inserting, after section [13E](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23482), the following sections:
 
@@ -503,7 +505,7 @@ Section [13M](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23613) of the 
 
 <a id="DLM356282"></a>
 
-#### 29 Schedule [2](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM24056) amended
+#### 29 Schedule 2 amended
 
 Schedule [2](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM24056) of the amendment Act is amended by inserting, before the heading “SUPERVISING LAWYER AND DOCTOR” the heading “Searches” and the words “If a detention warrant is issued there are certain circumstances in which a member of the police or a Customs officer may undertake a rub-down search or strip search, or both.”
 
@@ -591,7 +593,7 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 <a id="DLM356807"></a>
 
-#### 33 Amendment to Schedule [4](#DLM356877)
+#### 33 Amendment to Schedule 4
 
 (1) The Governor-General may, by Order in Council, in accordance with a recommendation of the Minister, amend Schedule [4](#DLM356877) by—
 
@@ -631,7 +633,7 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 <a id="DLM356809"></a>
 
-#### 35 Matters to which Minister must have regard before recommending Order in Council under section [33(1)](#DLM356807)
+#### 35 Matters to which Minister must have regard before recommending Order in Council under section 33(1)
 
 (1) Before recommending to the Governor-General that an Order in Council be made under section [33(1)](#DLM356807), the Minister must, in respect of each substance referred to in the proposed Order in Council,—
 
@@ -661,9 +663,15 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 (1) No person may sell a restricted substance to a person who is under the age of 18 years.
 
-(2) Every person who contravenes subsection [(1)](#DLM356811) commits an offence and is liable on summary conviction to a fine not exceeding $2,000.
+(2) Every person who contravenes subsection [(1)](#DLM356811) commits an offence and is liable on conviction to a fine not exceeding $2,000.
 
 1990 No 108 s [30(1)](../1990/108-smoke-free-environments-act-1990.md#DLM224315)
+
+<details><summary>Amendment history</summary>
+
+- Section 36(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM356812"></a>
 
@@ -696,7 +704,13 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 (1) No person may sell a restricted substance unless that person is of or over the age of 18 years.
 
-(2) Every person who contravenes subsection [(1)](#DLM356813) commits an offence and is liable on summary conviction to a fine not exceeding $2,000.
+(2) Every person who contravenes subsection [(1)](#DLM356813) commits an offence and is liable on conviction to a fine not exceeding $2,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 38(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM356814"></a>
 
@@ -707,13 +721,19 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 - (a) who is under the age of 18 years; or
 - (b) with the intention that it be supplied (directly or indirectly) to a person who is under the age of 18 years.
 
-(2) Every person who contravenes subsection [(1)](#DLM356814) commits an offence and is liable on summary conviction to a fine not exceeding $2,000.
+(2) Every person who contravenes subsection [(1)](#DLM356814) commits an offence and is liable on conviction to a fine not exceeding $2,000.
 
 (3) Nothing in subsections [(1)](#DLM356814) or [(2)](#DLM356814) applies to a person who is acting in pursuance of a duty, function, or power under this Part or any other enactment.
 
 (4) Subsection [(1)](#DLM356814) applies irrespective of any liability that may attach to a person who has sold the restricted substance concerned to any other person.
 
 1990 No 108 s [30AA(1)](../1990/108-smoke-free-environments-act-1990.md#DLM224318), [(5)](../1990/108-smoke-free-environments-act-1990.md#DLM224318)
+
+<details><summary>Amendment history</summary>
+
+- Section 39(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM356815"></a>
 
@@ -743,7 +763,13 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 (1) No person may sell or supply a restricted substance to which a prescribed restriction relating to place of sale or supply applies from a place or premises that do not comply with that restriction.
 
-(2) Every person who contravenes subsection [(1)](#DLM356816) commits an offence and is liable on summary conviction to a fine not exceeding $2,000.
+(2) Every person who contravenes subsection [(1)](#DLM356816) commits an offence and is liable on conviction to a fine not exceeding $2,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 41(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM356817"></a>
 
@@ -768,12 +794,18 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 - (a) with the authority of the Director-General of Health, the Commissioner of Police, or some other person authorised for the purpose by the Director-General or the Commissioner; and
 - (b) for the purpose of monitoring compliance with the provisions of this Part.
 
-(4) Every person who contravenes subsection [(1)](#DLM356817) or [(2)](#DLM356817) commits an offence and is liable on summary conviction,—
+(4) Every person who contravenes subsection [(1)](#DLM356817) or [(2)](#DLM356817) commits an offence and is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000; and
 - (b) in the case of a body corporate, to a fine not exceeding $10,000.
 
 1990 No 108 s [28](../1990/108-smoke-free-environments-act-1990.md#DLM224305)
+
+<details><summary>Amendment history</summary>
+
+- Section 42(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Advertising restrictions and requirements
 
@@ -792,10 +824,16 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 (3) Every person who advertises a restricted substance to which a prescribed requirement relating to advertising applies must advertise the restricted substance in a way that complies with that requirement.
 
-(4) Every person who contravenes subsection [(1)](#DLM356819), [(2)](#DLM356819), or [(3)](#DLM356819) commits an offence and is liable on summary conviction,—
+(4) Every person who contravenes subsection [(1)](#DLM356819), [(2)](#DLM356819), or [(3)](#DLM356819) commits an offence and is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000; and
 - (b) in the case of a body corporate, to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 43(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Labelling restrictions and requirements
 
@@ -807,12 +845,18 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 (2) Every person who sells or supplies a restricted substance to which a prescribed requirement relating to labelling applies must sell or supply the restricted substance with a label that complies with that requirement.
 
-(3) Every person who contravenes subsection [(1)](#DLM356821) or [(2)](#DLM356821) commits an offence and is liable on summary conviction,—
+(3) Every person who contravenes subsection [(1)](#DLM356821) or [(2)](#DLM356821) commits an offence and is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000; and
 - (b) in the case of a body corporate, to a fine not exceeding $10,000.
 
 1990 No 108 s [32(1)](../1990/108-smoke-free-environments-act-1990.md#DLM224335)
+
+<details><summary>Amendment history</summary>
+
+- Section 44(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Packaging restrictions and requirements
 
@@ -824,10 +868,16 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 (2) Every person who sells or supplies a restricted substance to which a prescribed requirement relating to packaging applies must sell or supply the restricted substance in a package that complies with that requirement.
 
-(3) Every person who contravenes subsection [(1)](#DLM356823) or [(2)](#DLM356823) commits an offence and is liable on summary conviction,—
+(3) Every person who contravenes subsection [(1)](#DLM356823) or [(2)](#DLM356823) commits an offence and is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000; and
 - (b) in the case of a body corporate, to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 45(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Health warning requirements
 
@@ -837,10 +887,16 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 (1) Every person who sells or supplies a restricted substance to which a prescribed requirement relating to a health warning applies must sell or supply the restricted substance with the necessary health warning required to comply with that requirement.
 
-(2) Every person who contravenes subsection [(1)](#DLM356825) commits an offence and is liable on summary conviction,—
+(2) Every person who contravenes subsection [(1)](#DLM356825) commits an offence and is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000; and
 - (b) in the case of a body corporate, to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 46(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Signage requirements
 
@@ -850,7 +906,13 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 (1) Every person who sells a restricted substance to which a prescribed requirement relating to signage applies must display the signage required to comply with that requirement.
 
-(2) Every person who contravenes subsection [(1)](#DLM356827) commits an offence and is liable on summary conviction to a fine not exceeding $2,000.
+(2) Every person who contravenes subsection [(1)](#DLM356827) commits an offence and is liable on conviction to a fine not exceeding $2,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 47(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Quantity, dosage, form, and serving restrictions and requirements
 
@@ -862,10 +924,16 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 (2) Every person who sells or supplies a restricted substance in relation to which a prescribed requirement relating to quantity, dosage, form, or serving applies must sell or supply the restricted substance in a quantity, dose, form, or serving that complies with that requirement.
 
-(3) Every person who contravenes subsection [(1)](#DLM356829) or [(2)](#DLM356829) commits an offence and is liable on summary conviction,—
+(3) Every person who contravenes subsection [(1)](#DLM356829) or [(2)](#DLM356829) commits an offence and is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000; and
 - (b) in the case of a body corporate, to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 48(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Storage and display restrictions and requirements
 
@@ -877,10 +945,16 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 (2) Every person who sells or supplies a restricted substance to which a prescribed requirement relating to storage or display applies must store or display the restricted substance in a way that complies with that requirement.
 
-(3) Every person who contravenes subsection [(1)](#DLM356831) or [(2)](#DLM356831) commits an offence and is liable on summary conviction,—
+(3) Every person who contravenes subsection [(1)](#DLM356831) or [(2)](#DLM356831) commits an offence and is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000; and
 - (b) in the case of a body corporate, to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 49(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Manufacturing requirement
 
@@ -890,10 +964,16 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 (1) Every person who manufactures a restricted substance to which a code of manufacturing practice applies must manufacture the restricted substance in accordance with that code.
 
-(2) Every person who contravenes subsection [(1)](#DLM356833) commits an offence and is liable on summary conviction,—
+(2) Every person who contravenes subsection [(1)](#DLM356833) commits an offence and is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000; and
 - (b) in the case of a body corporate, to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 50(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM356834"></a>
 
@@ -901,10 +981,16 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 (1) No person may import into New Zealand a restricted substance to which a code of manufacturing practice applies unless the restricted substance meets or exceeds the minimum standards established by the code.
 
-(2) Every person who contravenes subsection [(1)](#DLM356834) commits an offence and is liable on summary conviction,—
+(2) Every person who contravenes subsection [(1)](#DLM356834) commits an offence and is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000; and
 - (b) in the case of a body corporate, to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 51(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Recall
 
@@ -925,12 +1011,18 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 - (a) on receipt of a recall order, advise the Minister of the details of the manner in which that person proposes to comply with the order; and
 - (b) when the recall order has been complied with, give written notice of that fact to the Minister.
 
-(4) Every person who fails to comply, in any respect, with any of the provisions of this section or any order issued under this section commits an offence and is liable on summary conviction,—
+(4) Every person who fails to comply, in any respect, with any of the provisions of this section or any order issued under this section commits an offence and is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $10,000.
 
 1981 No 45 s [40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 52(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Record-keeping requirement
 
@@ -943,12 +1035,18 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 - (a) keep, in some place of security at that person's place of business, any records required to be kept by that person by any regulations made under this Part; and
 - (b) retain those records for the period of time prescribed in the regulations.
 
-(2) Every person who fails to comply with subsection [(1)](#DLM356839) commits an offence and is liable on summary conviction,—
+(2) Every person who fails to comply with subsection [(1)](#DLM356839) commits an offence and is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $10,000.
 
 1981 No 45 s [41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 53(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Certain persons prohibited from selling or manufacturing restricted substances
 
@@ -983,9 +1081,15 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 (4) Every person who contravenes an order made under subsection [(2)](#DLM356841) commits an offence.
 
-(5) Every person who commits an offence under subsection [(4)](#DLM356841) is liable on summary conviction to a fine not exceeding $2,000.
+(5) Every person who commits an offence under subsection [(4)](#DLM356841) is liable on conviction to a fine not exceeding $2,000.
 
 1990 No 108 s [30AB](../1990/108-smoke-free-environments-act-1990.md#DLM224320)
+
+<details><summary>Amendment history</summary>
+
+- Section 54(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Enforcement officers
 
@@ -1032,7 +1136,7 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 #### 56 Entry and inspection for purposes of ensuring compliance with this Part
 
-(1) An enforcement officer or a member of the police may enter a place, if he or she believes there is a restricted substance in that place, to—
+(1) An enforcement officer or a constable may enter a place, if he or she believes there is a restricted substance in that place, to—
 
 - (a) find out whether this Part is being complied with in relation to that restricted substance:
 - (b) find out the extent to which this Part is not being complied with in relation to that restricted substance:
@@ -1040,7 +1144,7 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 (2) Subsection [(1)](#DLM356845) does not apply to a dwellinghouse or other residential accommodation.
 
-(3) An enforcement officer or a member of the police who enters a place under subsection [(1)](#DLM356845) may do any or all of the following things:
+(3) An enforcement officer or a constable who enters a place under subsection [(1)](#DLM356845) may do any or all of the following things:
 
 - (a) inspect the place:
 - (b) take photographs or videos of the place:
@@ -1048,31 +1152,41 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 - (d) exercise the powers given by section [58](#DLM356847):
 - (e) inspect any article or material (for example, advertising material and display signage) in relation to which a restriction or requirement is imposed by or under this Part.
 
-(4) Nothing in subsection [(2)](#DLM356845) prevents an enforcement officer or a member of the police from entering a dwellinghouse or other residential accommodation and exercising the powers referred to in subsection [(3)](#DLM356845)—
+(4) Nothing in subsection [(2)](#DLM356845) prevents an enforcement officer or a constable from entering a dwellinghouse or other residential accommodation and exercising the powers referred to in subsection [(3)](#DLM356845)—
 
 - (a) under authority given by or under an enactment (including another section of this Part); or
 - (b) with the occupier's consent.
 
-(5) An enforcement officer or a member of the police who is exercising powers under this section in respect of or in a place, must,—
+(5) An enforcement officer or a constable who is exercising powers under this section in respect of or in a place, must,—
 
-- (a) if a person in charge of the place is present on initial entry, identify himself or herself to the person in charge as an enforcement officer or a member of the police; and
+- (a) if a person in charge of the place is present on initial entry, identify himself or herself to the person in charge as an enforcement officer or a constable; and
 - (b) in the case of an enforcement officer who is asked by a person in charge to do so, produce to the person evidence of identity, his or her instrument of appointment as an enforcement officer, or both; and
 - (c) explain to that person that the authority to enter is under this section.
 
 1990 No 108 s [41A](../1990/108-smoke-free-environments-act-1990.md#DLM224718)
 
+<details><summary>Amendment history</summary>
+
+- Section 56(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 56(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 56(4): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 56(5): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 56(5)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
+
 <a id="DLM356846"></a>
 
 #### 57 Powers of entry and inspection if reasonable grounds to believe offence committed under this Part
 
-(1) An enforcement officer or a member of the police may enter a place if he or she has reasonable grounds to believe that—
+(1) An enforcement officer or a constable may enter a place if he or she has reasonable grounds to believe that—
 
 - (a) there is a restricted substance in that place; and
 - (b) an offence has been, is being, or will be committed under this Part in relation to that restricted substance in that place.
 
 (2) Subsection [(1)](#DLM356846) does not apply to a dwellinghouse or other residential accommodation.
 
-(3) An enforcement officer or a member of the police who enters a place under subsection [(1)](#DLM356846) may do any or all of the following things:
+(3) An enforcement officer or a constable who enters a place under subsection [(1)](#DLM356846) may do any or all of the following things:
 
 - (a) inspect the place:
 - (b) take photographs or videos of the place:
@@ -1080,78 +1194,119 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 - (d) copy any documents or records (of any kind) relating to the restricted substance:
 - (e) exercise the powers given by section [58](#DLM356847).
 
-(4) Nothing in subsection [(2)](#DLM356846) prevents a member of the police from entering a dwellinghouse or other residential accommodation and exercising the powers referred to in subsection [(3)](#DLM356846)—
+(4) Nothing in subsection [(2)](#DLM356846) prevents a constable from entering a dwellinghouse or other residential accommodation and exercising the powers referred to in subsection [(3)](#DLM356846)—
 
 - (a) with the consent of an occupier; or
 - (b) under authority given by or under an enactment (including another section of this Part, for example, pursuant to a warrant issued under subsection [(5)](#DLM356846)).
 
-(5) A District Court Judge may issue to a member of the police a warrant to enter any part of a dwellinghouse or other residential accommodation, if satisfied that there are reasonable grounds for believing that—
+(5) A District Court Judge may issue to a constable a warrant to enter any part of a dwellinghouse or other residential accommodation, if satisfied that there are reasonable grounds for believing that—
 
 - (a) there is a restricted substance in the dwellinghouse or residential accommodation; and
 - (b) an offence has been, is being, or will be committed under this Part in relation to that restricted substance in that dwellinghouse or residential accommodation.
 
 (6) A warrant issued under subsection [(5)](#DLM356846) must state a period during which the warrant may be executed, which must not exceed 14 days from the date of its issue.
 
-(7) An enforcement officer or a member of the police exercising powers under this section in respect of or in a place must,—
+(7) An enforcement officer or a constable exercising powers under this section in respect of or in a place must,—
 
-- (a) if a person in charge of the place is present on initial entry, identify himself or herself to the person in charge as an enforcement officer or a member of the police; and
+- (a) if a person in charge of the place is present on initial entry, identify himself or herself to the person in charge as an enforcement officer or a constable; and
 - (b) in the case of an enforcement officer who is asked by a person in charge to do so, produce to the person evidence of identity, his or her instrument of appointment as an enforcement officer, or both; and
 - (c) explain to that person that the authority to enter is under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 57(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 57(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 57(4): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 57(5): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 57(7): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 57(7)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM356847"></a>
 
 #### 58 Requirement to give identifying information
 
-(1) Subsection [(2)](#DLM356847) applies to an enforcement officer or a member of the police who at any time believes on reasonable grounds that within the previous 14 days a restricted substance was sold to a person under the age of 18 years in a place.
+(1) Subsection [(2)](#DLM356847) applies to an enforcement officer or a constable who at any time believes on reasonable grounds that within the previous 14 days a restricted substance was sold to a person under the age of 18 years in a place.
 
-(2) An enforcement officer or a member of the police to whom this subsection applies may,—
+(2) An enforcement officer or a constable to whom this subsection applies may,—
 
-- (a) if he or she believes on reasonable grounds that the person who sold the restricted substance is in the place, require that person to give the enforcement officer or a member of the police his or her name and address; and
-- (b) if the person who sold the restricted substance is not present, require any other person in the place who appears to be in charge of it or any part of it, to give the enforcement officer or a member of the police the name and address of (or, if the address is not within the person's knowledge, the name and any other identifying information within the person's knowledge relating to) the person the enforcement officer or a member of the police believes on reasonable grounds sold the restricted substance.
+- (a) if he or she believes on reasonable grounds that the person who sold the restricted substance is in the place, require that person to give the enforcement officer or a constable his or her name and address; and
+- (b) if the person who sold the restricted substance is not present, require any other person in the place who appears to be in charge of it or any part of it, to give the enforcement officer or a constable the name and address of (or, if the address is not within the person's knowledge, the name and any other identifying information within the person's knowledge relating to) the person the enforcement officer or a constable believes on reasonable grounds sold the restricted substance.
 
-(3) An enforcement officer or a member of the police who suspects that a person is under the age of 17 years must not under subsection [(2)(a)](#DLM356847) require the person to give the enforcement officer or member of the police his or her name and address unless—
+(3) An enforcement officer or a constable who suspects that a person is under the age of 17 years must not under subsection [(2)(a)](#DLM356847) require the person to give the enforcement officer or constable his or her name and address unless—
 
 - (a) there is no other person in the place concerned who appears to be in charge of it; or
 - (b) there is another person in the place who appears to be in charge of it, but the enforcement officer suspects that that person is also under the age of 17 years.
 
-(4) An enforcement officer or a member of the police who suspects that a person is under the age of 17 years must not under subsection [(2)(b)](#DLM356847) require the person to give the enforcement officer or a member of the police the name and address of (or name and other identifying information relating to) any other person if the other person is in the place concerned and appears to be of or over the age of 17 years.
+(4) An enforcement officer or a constable who suspects that a person is under the age of 17 years must not under subsection [(2)(b)](#DLM356847) require the person to give the enforcement officer or a constable the name and address of (or name and other identifying information relating to) any other person if the other person is in the place concerned and appears to be of or over the age of 17 years.
 
-(5) The powers given by this section must be used only for, and only to the extent necessary for, finding out the name and address of (or, if the address is not within the knowledge of the person asked, the name and any other identifying information within the person's knowledge relating to) a person the enforcement officer or member of the police concerned believes to have sold a restricted substance to a person under the age of 18 years.
+(5) The powers given by this section must be used only for, and only to the extent necessary for, finding out the name and address of (or, if the address is not within the knowledge of the person asked, the name and any other identifying information within the person's knowledge relating to) a person the enforcement officer or constable concerned believes to have sold a restricted substance to a person under the age of 18 years.
 
 1990 No 108 s [41B](../1990/108-smoke-free-environments-act-1990.md#DLM224720) and [41C(2)](../1990/108-smoke-free-environments-act-1990.md#DLM224722)
 
+<details><summary>Amendment history</summary>
+
+- Section 58(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 58(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 58(2)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 58(2)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 58(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 58(4): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 58(5): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
+
 <a id="DLM356848"></a>
 
-#### 59 Information laid under this Part
+#### 59 Time for filing charging document under this Part
 
-(1) An information in respect of an offence against this Part may be laid at any time within 1 year after the time the matter it relates to arose.
+Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this Part ends on the date that is 12 months after the date on which the offence was committed.
 
-(2) Subsection [(1)](#DLM356848) overrides section [14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
+<details><summary>Amendment history</summary>
 
-1990 No 108 s [41F(2)](../1990/108-smoke-free-environments-act-1990.md#DLM224728), [(3)](../1990/108-smoke-free-environments-act-1990.md#DLM224728)
+- Section 59: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Offences relating to enforcement
 
 <a id="DLM356850"></a>
 
-#### 60 Offence to obstruct enforcement officer or member of police under this Part
+#### 60 Offence to obstruct enforcement officer or constable under this Part
 
-(1) A person who obstructs an enforcement officer or a member of the police in the execution of any power or duty under this Part commits an offence.
+(1) A person who obstructs an enforcement officer or a constable in the execution of any power or duty under this Part commits an offence.
 
-(2) Every person who commits an offence under subsection [(1)](#DLM356850) is liable on summary conviction to a fine not exceeding $1,000.
+(2) Every person who commits an offence under subsection [(1)](#DLM356850) is liable on conviction to a fine not exceeding $1,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 60 heading: amended, on 1 October 2008, pursuant to [section 116(a)(i)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 60(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 60(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM356851"></a>
 
-#### 61 Offence to make false statement to enforcement officer or member of police under this Part
+#### 61 Offence to make false statement to enforcement officer or constable under this Part
 
 (1) A person commits an offence if—
 
-- (a) he or she makes a declaration or statement to an enforcement officer or a member of the police executing any power or fulfilling any duty under this Part; and
+- (a) he or she makes a declaration or statement to an enforcement officer or a constable executing any power or fulfilling any duty under this Part; and
 - (b) he or she knows that the declaration or statement is false.
 
-(2) Every person who commits an offence under subsection [(1)](#DLM356851) is liable on summary conviction to a fine not exceeding $1,000.
+(2) Every person who commits an offence under subsection [(1)](#DLM356851) is liable on conviction to a fine not exceeding $1,000.
 
 1975 No 116 s [15](../1975/116-misuse-of-drugs-act-1975.md#DLM436423)
+
+<details><summary>Amendment history</summary>
+
+- Section 61 heading: amended, on 1 October 2008, pursuant to [section 116(a)(i)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 61(1)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 61(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Regulations
 
@@ -1288,7 +1443,7 @@ The following enactments in the principal Act do not apply to restricted substan
 
 <a id="DLM356859"></a>
 
-#### 66 Application of section [31](../1975/116-misuse-of-drugs-act-1975.md#DLM436508) of principal Act to this Part
+#### 66 Application of section 31 of principal Act to this Part
 
 For the purposes of this Part, section [31(2)](../1975/116-misuse-of-drugs-act-1975.md#DLM436508) of the principal Act applies as if there were inserted,—
 
@@ -1303,7 +1458,7 @@ This Part is administered in the Ministry of Health.
 
 <a id="DLM356861"></a>
 
-## Schedule 1 New Part 3 added to Schedule [4](../1975/116-misuse-of-drugs-act-1975.md#DLM436770) of principal Act
+## Schedule 1 New Part 3 added to Schedule 4 of principal Act
 
 s [20](#DLM356260)
 
@@ -1317,7 +1472,7 @@ s [20](#DLM356260)
 
 <a id="DLM356863"></a>
 
-## Schedule 2 New Schedule [5](../1975/116-misuse-of-drugs-act-1975.md#DLM436784) added to principal Act
+## Schedule 2 New Schedule 5 added to principal Act
 
 s [22](#DLM356262)
 
@@ -1412,7 +1567,7 @@ s [31](#DLM356285), s [33(1)](#DLM356807)
 
 ### 1 General
 
-This is an eprint of the Misuse of Drugs Amendment Act 2005. The eprint incorporates all the amendments to the Act as at 9 August 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Misuse of Drugs Amendment Act 2005. The eprint incorporates all the amendments to the Act as at 1 July 2013. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -1422,9 +1577,13 @@ This eprint has not been officialised. For more information about eprints and of
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
+
 Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54): [section 15](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM3924308)
 
 Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [section 861](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401902)
+
+Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
 
 Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5): [section 8](../2008/5-misuse-of-drugs-classification-of-bzp-amendment-act-2008.md#DLM1152235)
 
