@@ -9,9 +9,9 @@ assent: "2003-09-18"
 
 # Gambling Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/51-gambling-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/51-gambling-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/51-gambling-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/51/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/51-gambling-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/51-gambling-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/51-gambling-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/51/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 18 September 2003
 
@@ -638,7 +638,7 @@ No compensation is payable by the Crown to any person for any loss or damage ari
 
 (1) A person conducting gambling must not offer or provide credit if the person knows or ought to know that the credit is intended to be used for gambling.
 
-(2) Every person who commits an offence against subsection (1) is liable on summary conviction to a fine not exceeding $10,000.
+(2) Every person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding $10,000.
 
 (3) Subsection (1) does not apply to credit offered or provided by the holder of a casino operator’s licence to a person in circumstances that have been approved by—
 
@@ -646,6 +646,12 @@ No compensation is payable by the Crown to any person for any loss or damage ari
 - (b) the Gambling Commission under subsection (4).
 
 (4) The Gambling Commission may approve circumstances in which an offer or provision of credit may be made by the holder of a casino operator’s licence to a person.
+
+<details><summary>Amendment history</summary>
+
+- Section 15(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM208240"></a>
 
@@ -661,9 +667,15 @@ No compensation is payable by the Crown to any person for any loss or damage ari
 - (d) an advertisement for gambling equipment intended for distribution only to buyers of gambling equipment; or
 - (e) an overseas gambling advertisement in which the publicising or promotion of gambling or a gambling operator is incidental to the purpose of the advertisement.
 
-(3) A person who contravenes subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+(3) A person who contravenes subsection (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 (4) The Governor-General may, by Order in Council, restrict the application of this section, if satisfied that an order is necessary to enable New Zealand to comply with its international obligations relating to trade in services that are or will become binding on New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 16(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM208241"></a>
 
@@ -708,12 +720,19 @@ A sales promotion scheme is authorised by this Act.
   - (iii) to invite the public to commit money for illegal gambling or to seek information about opportunities to commit money for illegal gambling:
 - (j) provides or installs gambling equipment if the person knows or ought to know that it is intended to be used for illegal gambling.
 
-(2) Every person who commits an offence against subsection (1)(a) or (b) is liable on summary conviction to a fine not exceeding $1,000.
+(2) Every person who commits an offence against subsection (1)(a) or (b) is liable on conviction to a fine not exceeding $1,000.
 
-(3) Every person who commits an offence against subsection (1)(c) to (j) is liable on summary conviction,—
+(3) Every person who commits an offence against subsection (1)(c) to (j) is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 1 year or to a fine not exceeding $20,000:
 - (b) in the case of a body corporate, to a fine not exceeding $50,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 19(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 19(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM208244"></a>
 
@@ -2030,7 +2049,13 @@ A class 4 venue licence is not transferable.
 - (a) on a sign in the immediate area where gaming machines are located; and
 - (b) on a sign that can be easily read by persons immediately outside each principal entrance.
 
-(4) The holder of a class 4 venue licence who fails to comply with this section commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
+(4) The holder of a class 4 venue licence who fails to comply with this section commits an offence and is liable on conviction to a fine not exceeding $5,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 82(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM208638"></a>
 
@@ -2041,7 +2066,13 @@ A class 4 venue licence is not transferable.
 - (a) the means of disposal; and
 - (b) the name of the acquirer of the gaming machine and the details necessary to contact the acquirer with ease.
 
-(2) The holder of a class 4 operator’s licence who contravenes this section commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
+(2) The holder of a class 4 operator’s licence who contravenes this section commits an offence and is liable on conviction to a fine not exceeding $5,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 83(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM208639"></a>
 
@@ -2049,7 +2080,13 @@ A class 4 venue licence is not transferable.
 
 (1) On and from the date that is 6 months after the commencement of this section, the holder of a class 4 venue licence must not operate, or allow to be operated, at the class 4 venue a gaming machine that is able to accept banknotes with a denomination greater than $20.
 
-(2) The holder of a class 4 venue licence who fails to comply with this section commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+(2) The holder of a class 4 venue licence who fails to comply with this section commits an offence and is liable on conviction to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 84(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Disabling gambling equipment and electronic monitoring of gaming machines
 
@@ -2419,13 +2456,14 @@ On request from a territorial authority, the Secretary must provide—
 - (a) must take immediate steps to disconnect all gaming machines at the class 4 venue and advise the Secretary of the disconnection; and
 - (b) must not reconnect the gaming machines at the venue until the gaming machine profits have been banked.
 
-(4) A person who contravenes subsection (1) or (3) commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
+(4) A person who contravenes subsection (1) or (3) commits an offence and is liable on conviction to a fine not exceeding $5,000.
 
 (5) In this section and [section 105](#DLM208667), **gaming machine profits** for a specified period means the turnover of the class 4 gambling in that period minus the total prizes paid in that period.
 
 <details><summary>Amendment history</summary>
 
 - Section 104(2): time frame specified as within 5 working days beginning on the day that the profits are, or ought to be, calculated, on 6 April 2006, by [regulation 4](../../../secondary-legislation/pco-drafted/2006/40-gambling-class-4-banking-regulations-2006.md#DLM370002) of the Gambling (Class 4 Banking) Regulations 2006 (SR 2006/40).
+- Section 104(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 104(5): substituted, on 15 December 2005, by [section 7](../2005/104-gambling-amendment-act-no-2-2005.md#DLM361755) of the Gambling Amendment Act (No 2) 2005 (2005 No 104).
 
 </details>
@@ -2443,7 +2481,13 @@ On request from a territorial authority, the Secretary must provide—
 - (a) to meet the costs of the class 4 gambling operation; or
 - (b) to an authorised purpose.
 
-(4) A holder of a class 4 operator’s licence who contravenes this section commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
+(4) A holder of a class 4 operator’s licence who contravenes this section commits an offence and is liable on conviction to a fine not exceeding $5,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 105(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM208668"></a>
 
@@ -2451,7 +2495,7 @@ On request from a territorial authority, the Secretary must provide—
 
 (1) A corporate society must apply or distribute the net proceeds from class 4 gambling only to or for an authorised purpose specified in the corporate society’s licence.
 
-(2) A corporate society that fails to comply with subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+(2) A corporate society that fails to comply with subsection (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 (3) A court that convicts a corporate society of an offence under this section may—
 
@@ -2462,6 +2506,12 @@ On request from a territorial authority, the Secretary must provide—
 
 - (a) the class 4 operator’s licence and all class 4 venue licences held by the corporate society are cancelled; and
 - (b) the corporate society does not have a right to appeal the cancellation.
+
+<details><summary>Amendment history</summary>
+
+- Section 106(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM208669"></a>
 
@@ -2539,12 +2589,18 @@ A corporate society that operates mainly to distribute net proceeds to the commu
 - (b) the amount of net proceeds from class 4 gambling granted, if any, in each case; and
 - (c) the results of the corporate society’s annual review of the criteria, methods, systems, and policies it uses for considering the distribution of net proceeds from class 4 gambling.
 
-(5) A corporate society that fails to comply with this section commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
+(5) A corporate society that fails to comply with this section commits an offence and is liable on conviction to a fine not exceeding $5,000.
 
 (6) For the purposes of this section, **publish** means—
 
 - (a) publish in at least 1 newspaper; and
 - (b) as specified by regulations made under [section 114](#DLM208681).
+
+<details><summary>Amendment history</summary>
+
+- Section 110(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM208678"></a>
 
@@ -2557,7 +2613,13 @@ A corporate society that operates mainly to distribute net proceeds to the commu
   - (i) the turnover of the gambling, and proceeds from the sale of fittings, chattels, and gambling equipment purchased from that turnover or investment return; and
   - (ii) the final application or distribution of net proceeds from class 4 gambling under this section.
 
-(2) A corporate society that fails to comply with this section commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+(2) A corporate society that fails to comply with this section commits an offence and is liable on conviction to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 111(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM208679"></a>
 
@@ -2591,9 +2653,16 @@ A corporate society that operates mainly to distribute net proceeds to the commu
 - (d) provide, or be involved in decisions about who will provide, goods or services to recipients of grants of net proceeds from class 4 gambling conducted by a corporate society at the venue if the goods or services constitute at least part of the authorised purpose for which net proceeds were granted; or
 - (e) be involved in decisions about who will provide goods or services to recipients of grants of net proceeds from class 4 gambling conducted by a corporate society that operates at the venue (whether or not the net proceeds derive from that venue) if the goods or services constitute at least part of the authorised purpose for which net proceeds were granted.
 
-(2) A key person in relation to a venue who contravenes this section commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+(2) A key person in relation to a venue who contravenes this section commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
-(3) A key person in relation to an operator’s licence or the holder of a class 4 operator’s licence who knowingly allows a key person in relation to a venue to contravene this section commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+(3) A key person in relation to an operator’s licence or the holder of a class 4 operator’s licence who knowingly allows a key person in relation to a venue to contravene this section commits an offence and is liable on conviction to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 113(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 113(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM208681"></a>
 
@@ -2621,7 +2690,13 @@ A corporate society that operates mainly to distribute net proceeds to the commu
 
 (1) The payment of, or receipt of, commission by any person for conducting class 4 gambling is prohibited.
 
-(2) A person who contravenes subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+(2) A person who contravenes subsection (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 115(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM208683"></a>
 
@@ -2674,7 +2749,13 @@ A corporate society that operates mainly to distribute net proceeds to the commu
 
 (4) The Secretary may recover the costs of investigating or auditing from the holder of class 4 operator’s licences in accordance with regulations made under [section 370](#DLM210731).
 
-(5) A person who fails to comply with this section commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
+(5) A person who fails to comply with this section commits an offence and is liable on conviction to a fine not exceeding $5,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 117(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM208685"></a>
 
@@ -2701,12 +2782,18 @@ A corporate society that operates mainly to distribute net proceeds to the commu
 - (b) do not exceed the limits in [section 116](#DLM208683); and
 - (c) are otherwise lawful.
 
-(5) A person who contravenes this section commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+(5) A person who contravenes this section commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 (6) To avoid doubt, this section applies whether—
 
 - (a) the condition is attached either before or after the money is received by the person concerned; or
 - (b) any money is actually received by the person concerned.
+
+<details><summary>Amendment history</summary>
+
+- Section 118(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM208686"></a>
 
@@ -2749,7 +2836,13 @@ A casino may be operated only by a person who holds a casino operator’s licenc
 
 (4) This section does not override other laws affecting branding and use of words and get-up.
 
-(5) A person who contravenes subsection (1) or subsection (3) commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+(5) A person who contravenes subsection (1) or subsection (3) commits an offence and is liable on conviction to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 121(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM208691"></a>
 
@@ -3568,9 +3661,15 @@ If the holder of a certificate of approval is employed in a casino or engaged by
 - (a) must surrender the certificate of approval to the Secretary if the Secretary cancels or suspends it; or
 - (b) may surrender the certificate of approval to the Secretary by notice accompanied by the certificate of approval.
 
-(2) A person who fails to comply with subsection (1)(a) commits an offence and is liable on summary conviction to a fine not exceeding $500.
+(2) A person who fails to comply with subsection (1)(a) commits an offence and is liable on conviction to a fine not exceeding $500.
 
 1990 No 62 s 94
+
+<details><summary>Amendment history</summary>
+
+- Section 169(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM209348"></a>
 
@@ -3581,9 +3680,15 @@ If the holder of a certificate of approval is employed in a casino or engaged by
 - (a) gamble; or
 - (b) solicit or accept tips, gratuities, or other benefits from a player or customer.
 
-(2) A person who fails to comply with this section is liable on summary conviction to a fine not exceeding $5,000.
+(2) A person who fails to comply with this section is liable on conviction to a fine not exceeding $5,000.
 
 1990 No 62 s 65
+
+<details><summary>Amendment history</summary>
+
+- Section 170(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM209349"></a>
 
@@ -3622,13 +3727,19 @@ If the holder of a certificate of approval is employed in a casino or engaged by
 
 (1) A holder of a casino licence must not conduct casino gambling on Christmas Day, Good Friday, or on Anzac Day between the hours of 3 am and 1 pm.
 
-(2) A holder of a casino licence who contravenes subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+(2) A holder of a casino licence who contravenes subsection (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 (3) The Governor-General may, by Order in Council, make regulations prescribing the days on, and the hours during, which a licensed casino may conduct casino gambling and the activities that may be undertaken.
 
 (4) Regulations made under subsection (3) must not override subsection (1) but may impose restrictions that are additional to the restrictions in that subsection.
 
 1990 No 62 s 61
+
+<details><summary>Amendment history</summary>
+
+- Section 172(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM209352"></a>
 
@@ -3660,9 +3771,15 @@ Despite the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legisla
 
 (2) If a person in a casino asks for a copy of the game rules for a game, the holder of the casino operator’s licence must make a copy available for examination without delay.
 
-(3) The holder of a casino licence who fails to comply with this section commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
+(3) The holder of a casino licence who fails to comply with this section commits an offence and is liable on conviction to a fine not exceeding $5,000.
 
 1990 No 62 s 69
+
+<details><summary>Amendment history</summary>
+
+- Section 175(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM209355"></a>
 
@@ -3678,9 +3795,15 @@ Despite the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legisla
 
 (5) The Secretary may exempt an employee or class of employees from this section.
 
-(6) The holder of a casino operator’s licence who contravenes this section commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
+(6) The holder of a casino operator’s licence who contravenes this section commits an offence and is liable on conviction to a fine not exceeding $5,000.
 
 1990 No 62 s 71
+
+<details><summary>Amendment history</summary>
+
+- Section 176(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM209356"></a>
 
@@ -3726,7 +3849,13 @@ Despite the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legisla
 - (a) the method of disposal:
 - (b) the name of the acquirer and the details necessary to contact the acquirer with ease.
 
-(2) The holder of a casino operator’s licence who contravenes this section commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
+(2) The holder of a casino operator’s licence who contravenes this section commits an offence and is liable on conviction to a fine not exceeding $5,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 179(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM209359"></a>
 
@@ -3734,7 +3863,13 @@ Despite the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legisla
 
 (1) On and from the date that is 6 months after the commencement of this section, the holder of a casino licence must not operate, or allow to be operated, at the casino a gaming machine that is able to accept banknotes with a denomination greater than $20.
 
-(2) The holder of a casino licence who fails to comply with this section commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+(2) The holder of a casino licence who fails to comply with this section commits an offence and is liable on conviction to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 180(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM209360"></a>
 
@@ -3883,11 +4018,17 @@ Despite the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legisla
 
 (1) A licensed promoter must not promote a class 3 gambling activity on behalf of a society unless the promoter believes on reasonable grounds that the society has obtained a class 3 operator’s licence to conduct the gambling activity under [section 37](#DLM208278).
 
-(2) A person who contravenes subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
+(2) A person who contravenes subsection (1) commits an offence and is liable on conviction to a fine not exceeding $5,000.
 
 (3) In addition to any penalty that may be imposed under subsection (2), a court may order that the licensed promoter forfeit to the Crown all reward paid to the licensed promoter by the society for promoting the class 3 gambling activity.
 
 1977 No 84 s 38
+
+<details><summary>Amendment history</summary>
+
+- Section 189(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM209371"></a>
 
@@ -3915,9 +4056,15 @@ Despite [section 375](#DLM210736), an existing licensed promoter’s licence hel
 
 (3) A person must not apply for, or obtain, a licensed promoter’s licence knowing that the person is not eligible to do so.
 
-(4) A person who contravenes subsection (3) commits an offence and is liable on summary conviction to a fine not exceeding $2,000.
+(4) A person who contravenes subsection (3) commits an offence and is liable on conviction to a fine not exceeding $2,000.
 
 1977 No 84 s 39(1), (2), (4)
+
+<details><summary>Amendment history</summary>
+
+- Section 191(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM209374"></a>
 
@@ -4160,13 +4307,14 @@ The Secretary may appoint an administrator—
 - (a) the right to appeal the decision; and
 - (b) the process to be followed for an appeal under [section 209](#DLM209396).
 
-(6) A licensed promoter who contravenes subsection (2)(c) commits an offence and is liable on summary conviction to a fine not exceeding $1,000.
+(6) A licensed promoter who contravenes subsection (2)(c) commits an offence and is liable on conviction to a fine not exceeding $1,000.
 
 1977 No 84 s 58
 
 <details><summary>Amendment history</summary>
 
 - Section 203(5): amended, on 15 December 2005, by [section 9](../2005/104-gambling-amendment-act-no-2-2005.md#DLM361758) of the Gambling Amendment Act (No 2) 2005 (2005 No 104).
+- Section 203(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -4351,11 +4499,17 @@ The Secretary may appoint an administrator—
 - (b) be attached or taken in execution under an order or process of a court:
 - (c) pass to the Official Assignee if the licensed promoter or a key person of the licensed promoter is adjudged bankrupt.
 
-(5) A person who knowingly contravenes subsection (3) or subsection (4) commits an offence and is liable on summary conviction to a fine not exceeding $2,000.
+(5) A person who knowingly contravenes subsection (3) or subsection (4) commits an offence and is liable on conviction to a fine not exceeding $2,000.
 
 (6) This section does not prevent money raised by, or paid to, a licensed promoter being paid into the society’s bank account if the payment is permitted by the licensed promoter’s agreement with the society.
 
 1977 No 84 s 55
+
+<details><summary>Amendment history</summary>
+
+- Section 211(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM209700"></a>
 
@@ -4393,9 +4547,15 @@ A licensed promoter’s trust account must be audited by a chartered accountant 
 - (a) within 7 days of a request from the society to do so; or
 - (b) if no request has been made, within 28 days if the licensed promoter has ceased to act for the society.
 
-(5) A person who knowingly contravenes this section commits an offence and is liable on summary conviction to a fine not exceeding $2,000.
+(5) A person who knowingly contravenes this section commits an offence and is liable on conviction to a fine not exceeding $2,000.
 
 1977 No 84 s 57
+
+<details><summary>Amendment history</summary>
+
+- Section 213(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Other matters
 
@@ -4992,11 +5152,17 @@ The Secretary and the Auditor-General must exercise the scrutiny that they deter
 
 (2) No person, other than a broadcaster with whom the Lotteries Commission specifically contracts for the purpose, may publish or broadcast the announced results of a New Zealand lottery before the official result is announced or displayed under subsection (1)(b).
 
-(3) A person who contravenes subsection (2) commits an offence and is liable on summary conviction to a fine not exceeding $200.
+(3) A person who contravenes subsection (2) commits an offence and is liable on conviction to a fine not exceeding $200.
 
 (4) In this section, **official result** means the result of drawing a New Zealand lottery under this Act.
 
 1977 No 84 s 98
+
+<details><summary>Amendment history</summary>
+
+- Section 251(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM209757"></a>
 
@@ -5224,7 +5390,7 @@ The Lotteries Commission is exempt from the payment of income tax.
 - (a) trade or carry on business under the name “New Zealand Lotteries Commission” unless that person has carried on business continuously under the name of “New Zealand Lotteries Commission” since any date before 1 November 1986; or
 - (b) trade or carry on business under any other name, knowing that the name so resembles the name of the Lotteries Commission that it is likely to mislead any person.
 
-(3) A person who contravenes subsection (2) commits an offence and is liable on summary conviction to,—
+(3) A person who contravenes subsection (2) commits an offence and is liable on conviction to,—
 
 - (a) in the case of an individual,—
   - (i) a fine not exceeding $5,000; and
@@ -5232,6 +5398,12 @@ The Lotteries Commission is exempt from the payment of income tax.
 - (b) in the case of a body corporate,—
   - (i) a fine not exceeding $50,000; and
   - (ii) in the case of a continuing offence, a further fine not exceeding $5,000 for every day or part of a day during which the offence has continued.
+
+<details><summary>Amendment history</summary>
+
+- Section 267(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM209781"></a>
 
@@ -5242,7 +5414,7 @@ The Lotteries Commission is exempt from the payment of income tax.
 - (a) under the product names specified in subsection (3); or
 - (b) under any other name, knowing that the name so resembles a product name specified in subsection (3) that it is likely to mislead any person.
 
-(2) A person who contravenes subsection (1) commits an offence and is liable on summary conviction to,—
+(2) A person who contravenes subsection (1) commits an offence and is liable on conviction to,—
 
 - (a) in the case of an individual, a fine not exceeding $5,000:
 - (b) in the case of a body corporate,—
@@ -5254,6 +5426,12 @@ The Lotteries Commission is exempt from the payment of income tax.
 (4) Nothing in this section prevents the use by any person of the words “Lotto”, “Combo”, “Instant”, “Golden”, or “Kiwi” separately.
 
 1977 No 84 ss 115A, 139
+
+<details><summary>Amendment history</summary>
+
+- Section 268(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM209782"></a>
 
@@ -5787,8 +5965,8 @@ The transfers under [section 298](#DLM210228)—
 
 (6) Every person who commits an offence—
 
-- (a) against subsection (1) is liable on summary conviction to a fine not exceeding $500:
-- (b) against subsection (2) or subsection (3) is liable on summary conviction to a fine not exceeding $1,000.
+- (a) against subsection (1) is liable on conviction to a fine not exceeding $500:
+- (b) against subsection (2) or subsection (3) is liable on conviction to a fine not exceeding $1,000.
 
 (7) A notice issued by the Minister under subsection (1)(c)—
 
@@ -5796,6 +5974,13 @@ The transfers under [section 298](#DLM210228)—
 - (b) is not a regulation for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 1977 No 84 s 116ZE
+
+<details><summary>Amendment history</summary>
+
+- Section 301(6)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 301(6)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM210236"></a>
 
@@ -5818,9 +6003,17 @@ The transfers under [section 298](#DLM210228)—
 
 (7) Every person who commits an offence—
 
-- (a) against subsection (1) is liable on summary conviction to a fine not exceeding $500:
-- (b) against subsection (2) is liable on summary conviction to a fine not exceeding $5,000:
-- (c) against subsection (3) is liable on summary conviction to a fine not exceeding $1,000.
+- (a) against subsection (1) is liable on conviction to a fine not exceeding $500:
+- (b) against subsection (2) is liable on conviction to a fine not exceeding $5,000:
+- (c) against subsection (3) is liable on conviction to a fine not exceeding $1,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 302(7)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 302(7)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 302(7)(c): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM210237"></a>
 
@@ -5842,10 +6035,17 @@ The transfers under [section 298](#DLM210228)—
 
 (5) Every person who commits an offence—
 
-- (a) against subsection (1) is liable on summary conviction to a fine not exceeding $500:
-- (b) against subsection (2) is liable on summary conviction to a fine not exceeding $5,000.
+- (a) against subsection (1) is liable on conviction to a fine not exceeding $500:
+- (b) against subsection (2) is liable on conviction to a fine not exceeding $5,000.
 
 1990 No 62 s 105
+
+<details><summary>Amendment history</summary>
+
+- Section 303(5)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 303(5)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM210238"></a>
 
@@ -5862,7 +6062,7 @@ The transfers under [section 298](#DLM210228)—
 
 (4) If a person persists in failing to give particulars or, without reasonable excuse, fails to provide satisfactory verification of those particulars after having received a warning under subsection (3), a constable may arrest the person without warrant.
 
-(5) Every person commits an offence and is liable on summary conviction to a fine not exceeding $500, who—
+(5) Every person commits an offence and is liable on conviction to a fine not exceeding $500, who—
 
 - (a) fails to give particulars if required to do so; or
 - (b) fails, without reasonable excuse, to provide satisfactory verification of those particulars if required to do so; or
@@ -5878,6 +6078,7 @@ The transfers under [section 298](#DLM210228)—
 - Section 304(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 304(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 304(4): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 304(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -5941,7 +6142,13 @@ If a person is convicted under [section 301(1)](#DLM210235) or [section 302(1)](
 
 (4) The persons required by subsection (1) to develop a policy for identifying problem gamblers must take all reasonable steps to use that policy to identify actual or potential problem gamblers.
 
-(5) A venue manager, or holder of a casino operator’s licence, who contravenes subsection (3) commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
+(5) A venue manager, or holder of a casino operator’s licence, who contravenes subsection (3) commits an offence and is liable on conviction to a fine not exceeding $5,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 308(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM210245"></a>
 
@@ -6001,8 +6208,15 @@ If a person is convicted under [section 301(1)](#DLM210235) or [section 302(1)](
 
 (4) Every person who commits an offence—
 
-- (a) against subsection (1) is liable on summary conviction to a fine not exceeding $500:
-- (b) against subsection (2) or subsection (3) is liable on summary conviction to a fine not exceeding $10,000.
+- (a) against subsection (1) is liable on conviction to a fine not exceeding $500:
+- (b) against subsection (2) or subsection (3) is liable on conviction to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 312(4)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 312(4)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM210249"></a>
 
@@ -6375,9 +6589,15 @@ The Secretary may appoint gambling inspectors, on a permanent or temporary basis
 
 (4) A person who ceases to be a gambling inspector must return the person’s warrant of appointment.
 
-(5) A person who fails to comply with subsection (4) commits an offence and is liable on summary conviction to a fine not exceeding $1,000.
+(5) A person who fails to comply with subsection (4) commits an offence and is liable on conviction to a fine not exceeding $1,000.
 
 1977 No 84 s 134; 1990 No 62 s 82
+
+<details><summary>Amendment history</summary>
+
+- Section 331(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM210280"></a>
 
@@ -6639,12 +6859,18 @@ A constable who is executing, or assisting in the execution of, a search warrant
 - (c) refuses, except on the grounds of self-incrimination, to provide the information that a gambling inspector has demanded from the person under [section 334(3)](#DLM210282); or
 - (d) otherwise intentionally obstructs or attempts to obstruct a gambling inspector in the execution of a power or duty.
 
-(2) Every person who commits an offence against subsection (1) is liable on summary conviction,—
+(2) Every person who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $2,000:
 - (b) in the case of a holder of a class 3 operator’s licence, class 4 operator’s licence, or casino licence, to a fine not exceeding $5,000.
 
 1990 No 62 s 109
+
+<details><summary>Amendment history</summary>
+
+- Section 346(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM210299"></a>
 
@@ -6664,8 +6890,14 @@ A constable who is executing, or assisting in the execution of, a search warrant
 
 (3) A person who fails to comply with this section,—
 
-- (a) in the case of a person specified in subsection (2)(a) or (b), commits an offence and is liable on summary conviction to a fine not exceeding $5,000; and
+- (a) in the case of a person specified in subsection (2)(a) or (b), commits an offence and is liable on conviction to a fine not exceeding $5,000; and
 - (b) in the case of a person specified in subsection (2)(c) or (d), must be treated as having breached the code of conduct (if any) issued under [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+
+<details><summary>Amendment history</summary>
+
+- Section 347(3)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM210700"></a>
 
@@ -6683,9 +6915,15 @@ A constable who is executing, or assisting in the execution of, a search warrant
 - (c) a gambling inspector:
 - (d) an employee or class of employee of the Department specified by the Secretary.
 
-(3) A person who fails to comply with this section commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
+(3) A person who fails to comply with this section commits an offence and is liable on conviction to a fine not exceeding $5,000.
 
 1990 No 62 s 108
+
+<details><summary>Amendment history</summary>
+
+- Section 348(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM210701"></a>
 
@@ -6721,9 +6959,15 @@ Every person who, immediately before the commencement of this section, held offi
 
 (1) Every person commits the offence of cheating in a casino venue who knowingly contravenes the rules of a game with the intention of obtaining a pecuniary advantage (whether directly or indirectly) on the person’s own behalf or on behalf of any other person.
 
-(2) Every person who commits an offence against subsection (1) is liable on summary conviction to a term of imprisonment not exceeding 1 year or to a fine not exceeding $20,000.
+(2) Every person who commits an offence against subsection (1) is liable on conviction to a term of imprisonment not exceeding 1 year or to a fine not exceeding $20,000.
 
 1990 No 62 s 102
+
+<details><summary>Amendment history</summary>
+
+- Section 351(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM210706"></a>
 
@@ -6731,9 +6975,15 @@ Every person who, immediately before the commencement of this section, held offi
 
 (1) Every person commits an offence who has in the person’s possession any equipment, instrument, or device that is capable of being used for cheating in a casino venue in circumstances that show an intention to use the equipment, instrument, or device to cheat.
 
-(2) Every person who commits an offence against subsection (1) is liable on summary conviction to a fine not exceeding $10,000.
+(2) Every person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding $10,000.
 
 1990 No 62 s 103
+
+<details><summary>Amendment history</summary>
+
+- Section 352(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM210707"></a>
 
@@ -6753,10 +7003,17 @@ Every person who, immediately before the commencement of this section, held offi
 
 (4) Every person who commits an offence—
 
-- (a) against subsection (1) is liable on conviction on indictment to a term of imprisonment not exceeding 3 years or to a fine not exceeding $100,000:
-- (b) against subsection (2) or subsection (3) is liable on conviction on indictment to a term of imprisonment not exceeding 1 year or to a fine not exceeding $50,000.
+- (a) against subsection (1) is liable on conviction to a term of imprisonment not exceeding 3 years or to a fine not exceeding $100,000:
+- (b) against subsection (2) or subsection (3) is liable on conviction to a term of imprisonment not exceeding 1 year or to a fine not exceeding $50,000.
 
 1990 No 62 s 104
+
+<details><summary>Amendment history</summary>
+
+- Section 353(4)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 353(4)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM210708"></a>
 
@@ -6772,17 +7029,13 @@ To avoid doubt, this Part does not prevent the Secretary from exercising his or 
 
 #### 355 Proceedings for offences
 
-(1) Except as provided in [section 353](#DLM210707), every offence against this Act is punishable on summary conviction.
+(1) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this Act or any regulations made under it ends on the date that is 2 years after the date on which the offence was committed.
 
-(2) Despite [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, an information relating to an offence against this Act or against any regulations made under this Act may be laid at any time within 2 years after the time when the matter of the information arose.
-
-(3) No prosecution for an offence against this Act may be commenced except on the information of a gambling inspector or constable.
-
-1977 No 84 ss 119, 120; 1990 No 62 s 113
+(2) Only a gambling inspector or a constable may file a charging document for an offence against this Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 355(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 355: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -6794,10 +7047,16 @@ To avoid doubt, this Part does not prevent the Secretary from exercising his or 
 
 (1) If a person is alleged to have committed an infringement offence, the person may either—
 
-- (a) be prosecuted summarily for the alleged offence; or
+- (a) be proceeded against by filing a charging document under [section 14](../2011/81-criminal-procedure-act-2011.md#DLM3360057) of the Criminal Procedure Act 2011; or
 - (b) be served with an infringement notice as provided in [section 357](#DLM210713).
 
-(2) Despite anything in [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, leave of a District Court Judge or Registrar to lay an information is not necessary where an infringement offence is proceeded with summarily.
+(2) Despite [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, leave of a District Court Judge or Registrar to file a charging document is not necessary if proceedings for an infringement offence are commenced by filing a charging document under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902).
+
+<details><summary>Amendment history</summary>
+
+- Section 356: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM210713"></a>
 
@@ -6810,7 +7069,7 @@ To avoid doubt, this Part does not prevent the Secretary from exercising his or 
 - (a) by delivering it, or a copy of it, personally to the person alleged to have committed the infringement offence; or
 - (b) by sending it, or a copy of it, by post addressed to the person at his or her last known place of residence or business or postal address.
 
-(3) For the purposes of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), an infringement notice that is sent to a person by post under subsection (2)(b) is served on the person when it would have been delivered in the ordinary course of post.
+(3) An infringement notice that is sent to a person by post under subsection (2)(b) is served on the person when it would have been delivered in the ordinary course of post.
 
 (4) An infringement notice must be in the prescribed form and must contain the following particulars:
 
@@ -6828,6 +7087,7 @@ To avoid doubt, this Part does not prevent the Secretary from exercising his or 
 <details><summary>Amendment history</summary>
 
 - Section 357(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 357(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -8482,88 +8742,11 @@ Insert in [section 87(5)(a)(i)](../1994/166-tax-administration-act-1994.md#DLM35
 
 *Amendment(s) incorporated in the [Act(s)](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM411389)*.
 
-**Search and Surveillance Act 2012**
-
-2012-04-05
-
-see section 2
-
-<a id="DLM4843244"></a>
-
-#### 1 Title
-
-This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
-
-<a id="DLM4843245"></a>
-
-#### 2 Commencement
-
-(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
-
-(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
-
-(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
-
-(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
-
-<details><summary>Amendment history</summary>
-
-- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
-
-</details>
-
-<a id="DLM4843248"></a>
-
-## Part 1 General provisions
-
-<a id="DLM4843249"></a>
-
-#### 5 Purpose
-
-The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
-
-- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
-- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
-- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
-
-<a id="DLM4843250"></a>
-
-## Part 5 Amendments, repeals, and miscellaneous provisions
-
-<a id="DLM4843251"></a>
-
-### Subpart 4 Regulation-making powers, transitional provisions, and review provision
-
-### Transitional provisions
-
-<a id="DLM4843253"></a>
-
-#### 351 Transitional provision relating to provisions brought into force under section 2
-
-(1) Despite any amendment in Part 5 of this Act,—
-
-- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
-
-(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
-
-(3) In this section,—
-
-**authorising Act** means an Act amended by Part 5
-
-**continuing warrant** means a warrant or other authority issued under an authorising Act—
-
-- (a) before the relevant commencement; or
-- (b) on or after that date on an application made before that date
-
-**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
-
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Gambling Act 2003. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Gambling Act 2003. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -8605,6 +8788,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 254](../2012/24-search-and-surveillance-act-2012.md#DLM2136991)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Financial Reporting Amendment Act 2011 (2011 No 22): [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759)
 
