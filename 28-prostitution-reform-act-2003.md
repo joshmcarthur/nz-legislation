@@ -9,9 +9,9 @@ assent: "2003-06-27"
 
 # Prostitution Reform Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/28-prostitution-reform-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/28-prostitution-reform-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/28-prostitution-reform-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/28/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/28-prostitution-reform-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/28-prostitution-reform-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/28-prostitution-reform-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/28/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 27 June 2003
 
@@ -141,11 +141,17 @@ No contract for the provision of, or arranging the provision of, commercial sexu
 - (d) not state or imply that a medical examination of a sex worker means the sex worker is not infected, or likely to be infected, with a sexually transmissible infection; and
 - (e) take all other reasonable steps to minimise the risk of sex workers or clients acquiring or transmitting sexually transmissible infections.
 
-(2) Every person who contravenes subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+(2) Every person who contravenes subsection (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 (3) The obligations in this section apply only in relation to commercial sexual services provided for the business and to sex workers and clients in connection with those services.
 
 (4) In this section, **health information** means information on safer sex practices and on services for the prevention and treatment of sexually transmissible infections.
+
+<details><summary>Amendment history</summary>
+
+- Section 8(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM197855"></a>
 
@@ -157,7 +163,13 @@ No contract for the provision of, or arranging the provision of, commercial sexu
 
 (3) A person who provides or receives commercial sexual services must take all other reasonable steps to minimise the risk of acquiring or transmitting sexually transmissible infections.
 
-(4) Every person who contravenes subsection (1), subsection (2), or subsection (3) commits an offence and is liable on summary conviction to a fine not exceeding $2,000.
+(4) Every person who contravenes subsection (1), subsection (2), or subsection (3) commits an offence and is liable on conviction to a fine not exceeding $2,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 9(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM197856"></a>
 
@@ -179,12 +191,18 @@ No contract for the provision of, or arranging the provision of, commercial sexu
 - (b) published in a newspaper or periodical, except in the classified advertisements section of the newspaper or periodical; or
 - (c) screened at a public cinema.
 
-(2) A person who does any of the things described in subsection (1), or who authorises any of the things described in that subsection to be done, commits an offence and is liable on summary conviction to,—
+(2) A person who does any of the things described in subsection (1), or who authorises any of the things described in that subsection to be done, commits an offence and is liable on conviction to,—
 
 - (a) in the case of a body corporate, a fine not exceeding $50,000; and
 - (b) in any other case, a fine not exceeding $10,000.
 
 (3) In this section, **advertisement** means any words, or any pictorial or other representation, used to notify the availability of, or promote the sale of, commercial sexual services, either generally or specifically.
+
+<details><summary>Amendment history</summary>
+
+- Section 11(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Territorial authority may make bylaws
 
@@ -255,7 +273,13 @@ Without limiting [section 145](../2002/84-local-government-act-2002.md#DLM172978
   - (iii) that any person is unlawfully in New Zealand:
 - (d) supply, or withhold supply of, any controlled drug within the meaning of the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100).
 
-(3) Every person who contravenes subsection (1) commits an offence and is liable on conviction on indictment to imprisonment for a term not exceeding 14 years.
+(3) Every person who contravenes subsection (1) commits an offence and is liable on conviction to imprisonment for a term not exceeding 14 years.
+
+<details><summary>Amendment history</summary>
+
+- Section 16(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM197867"></a>
 
@@ -335,11 +359,17 @@ No person may receive a payment or other reward that he or she knows, or ought r
 
 #### 23 Offence to breach prohibitions on use in prostitution of persons under 18 years
 
-(1) Every person who contravenes [section 20](#DLM197873), [section 21](#DLM197874), or [section 22](#DLM197875) commits an offence and is liable on conviction on indictment to imprisonment for a term not exceeding 7 years.
+(1) Every person who contravenes [section 20](#DLM197873), [section 21](#DLM197874), or [section 22](#DLM197875) commits an offence and is liable on conviction to imprisonment for a term not exceeding 7 years.
 
 (2) No person contravenes [section 20](#DLM197873) merely by providing legal advice, counselling, health advice, or any medical services to a person under 18 years of age.
 
 (3) No person under 18 years of age may be charged as a party to an offence committed on or with that person against this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 23(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Powers to enter and inspect compliance with health and safety requirements
 
@@ -439,7 +469,13 @@ No person may receive a payment or other reward that he or she knows, or ought r
 
 #### 29 Obstructing inspectors
 
-Every person commits an offence, and is liable on summary conviction to a fine not exceeding $2,000, who intentionally obstructs, hinders, or deceives an inspector in the execution of a power or duty under this Act.
+Every person commits an offence, and is liable on conviction to a fine not exceeding $2,000, who intentionally obstructs, hinders, or deceives an inspector in the execution of a power or duty under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 29: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Powers of entry
 
@@ -513,11 +549,17 @@ Every person commits an offence, and is liable on summary conviction to a fine n
 
 (1) Every operator of a business of prostitution (other than a company) must hold a certificate issued under [section 35](#DLM197891).
 
-(2) Every person who, while required by subsection (1) to hold a certificate, does not hold a certificate commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+(2) Every person who, while required by subsection (1) to hold a certificate, does not hold a certificate commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 (3) If a person who is charged under subsection (2) claims that he or she is not an operator because he or she is a sex worker at a small owner-operated brothel and is not an operator of any other business of prostitution, it is for the person charged to prove that assertion on the balance of probabilities.
 
 (4) Despite subsection (2), no person may be convicted of an offence under that subsection if the period during which the person does not hold a certificate is the first 6 months after this section comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Section 34(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM197891"></a>
 
@@ -638,7 +680,13 @@ Every person commits an offence, and is liable on summary conviction to a fine n
 
 (2) The cancellation of the certificate takes effect 5 days after notification of the cancellation is sent to the certificate holder at the address supplied in his or her application for a certificate.
 
-(3) A person whose certificate is cancelled commits an offence, and is liable on summary conviction to a fine not exceeding $2,000, if he or she fails to return the certificate to a District Court within 1 month of the cancellation of the certificate.
+(3) A person whose certificate is cancelled commits an offence, and is liable on conviction to a fine not exceeding $2,000, if he or she fails to return the certificate to a District Court within 1 month of the cancellation of the certificate.
+
+<details><summary>Amendment history</summary>
+
+- Section 39(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM197897"></a>
 
@@ -646,11 +694,12 @@ Every person commits an offence, and is liable on summary conviction to a fine n
 
 (1) A constable may, on producing evidence that he or she is a constable, require any person whom the member believes on reasonable grounds is an operator to produce that person's certificate for inspection, and the person must produce his or her certificate to the member, or to another constable at a local Police station, within 24 hours of the request.
 
-(2) If a request under subsection (1) is made to the holder of a certificate, that holder commits an offence, and is liable on summary conviction to a fine not exceeding $2,000, if he or she fails without reasonable excuse to produce his or her certificate as required by that subsection.
+(2) If a request under subsection (1) is made to the holder of a certificate, that holder commits an offence, and is liable on conviction to a fine not exceeding $2,000, if he or she fails without reasonable excuse to produce his or her certificate as required by that subsection.
 
 <details><summary>Amendment history</summary>
 
 - Section 40(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 40(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -666,7 +715,13 @@ Every person commits an offence, and is liable on summary conviction to a fine n
 
 (2) Nothing in this section limits the power of the Registrar to prepare and supply (whether for use by the Department for Courts or any other purpose) statistical information about applicants for certificates, applicants for waiver of disqualification, and certificate holders, as long as the information is supplied in a form that does not identify individual applicants or certificate holders.
 
-(3) A person who, in contravention of this section, obtains or uses information that is sourced from, or purports to be sourced from, the court records referred to in this section commits an offence and is liable on summary conviction to a fine not exceeding $2,000.
+(3) A person who, in contravention of this section, obtains or uses information that is sourced from, or purports to be sourced from, the court records referred to in this section commits an offence and is liable on conviction to a fine not exceeding $2,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 41(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM197899"></a>
 
@@ -841,88 +896,11 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 *Amendments incorporated in the [Regulations](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1987/68-fees-regulations-1987.md).*
 
-**Search and Surveillance Act 2012**
-
-2012-04-05
-
-see section 2
-
-<a id="DLM4847448"></a>
-
-#### 1 Title
-
-This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
-
-<a id="DLM4847449"></a>
-
-#### 2 Commencement
-
-(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
-
-(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
-
-(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
-
-(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
-
-<details><summary>Amendment history</summary>
-
-- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
-
-</details>
-
-<a id="DLM4847452"></a>
-
-## Part 1 General provisions
-
-<a id="DLM4847453"></a>
-
-#### 5 Purpose
-
-The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
-
-- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
-- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
-- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
-
-<a id="DLM4847454"></a>
-
-## Part 5 Amendments, repeals, and miscellaneous provisions
-
-<a id="DLM4847455"></a>
-
-### Subpart 4 Regulation-making powers, transitional provisions, and review provision
-
-### Transitional provisions
-
-<a id="DLM4847457"></a>
-
-#### 351 Transitional provision relating to provisions brought into force under section 2
-
-(1) Despite any amendment in Part 5 of this Act,—
-
-- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
-
-(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
-
-(3) In this section,—
-
-**authorising Act** means an Act amended by Part 5
-
-**continuing warrant** means a warrant or other authority issued under an authorising Act—
-
-- (a) before the relevant commencement; or
-- (b) on or after that date on an application made before that date
-
-**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
-
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Prostitution Reform Act 2003. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Prostitution Reform Act 2003. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -964,6 +942,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 293](../2012/24-search-and-surveillance-act-2012.md#DLM2137057)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
