@@ -9,9 +9,9 @@ assent: "1981-10-23"
 
 # New Zealand Railways Corporation Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/119/en/2013-06-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/119/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 June 2013
+**Version as at:** 1 July 2013
 
 **Assent:** 23 October 1981
 
@@ -521,11 +521,17 @@ provided that nothing in this Act shall impose on the Corporation any liability 
 
 (7) The Corporation may enter into any kind of contract for the carriage of goods described in [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) of the [Carriage of Goods Act 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md).
 
-(8) Every person who makes or procures to be made any false statement in regard to any goods delivered upon the railway (whether in respect of their nature, quantity, weight, measurement, value, or otherwise howsoever) in any consignment note, waybill, or other document delivered in respect of those goods, commits an offence and shall, in respect of each offence, be liable on summary conviction to imprisonment for a term not exceeding 6 months, or to a fine not exceeding $2,000.
+(8) Every person who makes or procures to be made any false statement in regard to any goods delivered upon the railway (whether in respect of their nature, quantity, weight, measurement, value, or otherwise howsoever) in any consignment note, waybill, or other document delivered in respect of those goods, commits an offence and shall, in respect of each offence, be liable on conviction to imprisonment for a term not exceeding 6 months, or to a fine not exceeding $2,000.
 
 (9) If in any such document there is any understatement of the quantity, weight, measurement, or value of the goods, or any misdescription of their nature, which if undetected might lead to their being charged for at less than the proper rate, then, in lieu of charges at the ordinary rate, and irrespective of any person's liability under the last preceding subsection, and whether the understatement or misdescription is wilful or not, charges at a special rate to be fixed by the Corporation, not exceeding double the ordinary rate on the whole consignment, shall be payable in respect of the goods.
 
 1949 No 40 ss 23, 25; 1979 No 43 [s 31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 18(8): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM57636"></a>
 
@@ -2176,7 +2182,7 @@ Notwithstanding the definition of Government service in [section 2](../1956/47-s
   provided that the validity of any regulation, or the liability of any person under any regulation, shall not be affected by any non-compliance with this provision:
 
 - (c) regulations may be so made as to apply generally to all railways and other services lawfully carried on by the Corporation or to any particular railway or service or part of a railway or service:
-- (d) every person who acts in contravention of any regulation under this section commits an offence and shall be liable on summary conviction to a fine not exceeding $100:
+- (d) every person who acts in contravention of any regulation under this section commits an offence and shall be liable on conviction to a fine not exceeding $100:
 - (e) if in the opinion of the Corporation the breach of any regulation would cause or be likely to cause danger or annoyance to the public or hindrance to the proper use or working of a railway, the Corporation may authorise any employee, whether in person or otherwise, summarily to interfere or othewise take all proper steps to prevent the occurrence of the danger, annoyance, or hindrance, or the continuance or repetition thereof; and the taking of any such steps shall not relieve any person from any penalty to which he may be liable in respect of the breach of any such regulation.
 
 1949 No 40 s 32; 1953 No 63 s 7; 1980 No 15 s 5
@@ -2184,6 +2190,7 @@ Notwithstanding the definition of Government service in [section 2](../1956/47-s
 <details><summary>Amendment history</summary>
 
 - Section 110(1A): inserted, on 1 July 1985, by section 4 of the New Zealand Railways Corporation Amendment Act 1985 (1985 No 105).
+- Section 110(2)(d): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2300,7 +2307,7 @@ provided that, with respect to any of those matters for which special scales of 
 - (l) uses or attempts to use any ticket which is not transferable and has not been issued to him or to some person on his behalf; or
 - (m) makes or procures to be made to any employee, or to any agent of the Corporation, or in any document delivered to any such employee or agent, any false statement respecting the age or occupation of any person, or respecting any other matter on which the charge for any ticket is dependent,—
 
-that person commits an offence and shall, in respect of each offence, be liable on summary conviction to imprisonment for a term not exceeding 6 months, or to a fine not exceeding $2,000.
+that person commits an offence and shall, in respect of each offence, be liable on conviction to imprisonment for a term not exceeding 6 months, or to a fine not exceeding $2,000.
 
 (2) If any person knowingly does, or causes or procures to be done, any of the following things,—
 
@@ -2309,13 +2316,15 @@ that person commits an offence and shall, in respect of each offence, be liable 
 - (c) writes, draws, affixes, impresses, or exhibits any placard, bill, statement, word, picture, drawing, or sign on any railway, or sells or attempts to sell any articles on any railway, without being authorised to do so by the Corporation; or
 - (d) neglects to shut any gate or slip panel in any fence forming the boundary of, or upon adjoining, any railway,—
 
-that person commits an offence and shall, in respect of each offence, be liable on summary conviction to a fine not exceeding $500.
+that person commits an offence and shall, in respect of each offence, be liable on conviction to a fine not exceeding $500.
 
 1949 No 40 ss 26, 27, 28; 1968 No 40 s 3(2)
 
 <details><summary>Amendment history</summary>
 
+- Section 115(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 115(1)(m): amended, on 16 December 1983, by section 5 of the New Zealand Railways Corporation Amendment Act (No 2) 1983 (1983 No 127).
+- Section 115(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2331,9 +2340,15 @@ If any person not having lawful authority or the written permission of the Corpo
 - (d) interferes with or diverts any ditch, drain, or watercourse so as to damage or injure any such land or other property of the Corporation; or
 - (e) fells or removes any tree, shrub, or timber growing on any such land,—
 
-that person commits an offence and shall, in respect of each offence, be liable on summary conviction to a fine not exceeding in the case of a body corporate $2,000, and in every other case $500, for every day upon which the offence is committed or suffered to continue, and a further sum equal to the cost incurred in removing any such encroachment or obstruction, or in repairing any such injury done to any such land, ditch, drain, watercourse, or other property of the Corporation, or in replacing any such tree, shrub, or timber.
+that person commits an offence and shall, in respect of each offence, be liable on conviction to a fine not exceeding in the case of a body corporate $2,000, and in every other case $500, for every day upon which the offence is committed or suffered to continue, and a further sum equal to the cost incurred in removing any such encroachment or obstruction, or in repairing any such injury done to any such land, ditch, drain, watercourse, or other property of the Corporation, or in replacing any such tree, shrub, or timber.
 
 1949 No 40 s 30
+
+<details><summary>Amendment history</summary>
+
+- Section 116: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM58268"></a>
 
@@ -2615,7 +2630,7 @@ As the same are delineated on the plan marked MD 10168 deposited in the office o
 
 ### 1 General
 
-This is a reprint of the New Zealand Railways Corporation Act 1981. The reprint incorporates all the amendments to the Act as at 13 June 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the New Zealand Railways Corporation Act 1981. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2661,6 +2676,8 @@ Land Transport Management Amendment Act 2013 (2013 No 35): [section 72](../2013/
 [New Zealand Railways Corporation Amendment Act 2012](../2012/15-new-zealand-railways-corporation-amendment-act-2012.md#DLM4014600) (2012 No 15)
 
 Road User Charges Act 2012 (2012 No 1): [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
