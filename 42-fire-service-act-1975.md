@@ -9,9 +9,9 @@ assent: "1975-09-19"
 
 # Fire Service Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/42-fire-service-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/42-fire-service-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/42/en/2012-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/42-fire-service-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/42-fire-service-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/42/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 19 September 1975
 
@@ -3729,11 +3729,18 @@ provided that where an appeal is commenced under subsection (3), the appellant s
 
 #### 89 Penalties
 
-(1) Every person who commits an offence under any of the provisions of paragraphs (a) to (c) of [section 88(1)](#DLM434080) shall be liable on summary conviction to imprisonment for a period not exceeding 3 months or to a fine not exceeding $500 or both.
+(1) Every person who commits an offence under any of the provisions of paragraphs (a) to (c) of [section 88(1)](#DLM434080) shall be liable on conviction to imprisonment for a period not exceeding 3 months or to a fine not exceeding $500 or both.
 
-(2) Every person who commits an offence under any other provision of this Act, being a provision in respect of which no penalty is otherwise provided for, shall be liable on summary conviction to a fine not exceeding $200 and, if the offence is a continuing one, to a further fine not exceeding $20 for every day during which the offence continues.
+(2) Every person who commits an offence under any other provision of this Act, being a provision in respect of which no penalty is otherwise provided for, shall be liable on conviction to a fine not exceeding $200 and, if the offence is a continuing one, to a further fine not exceeding $20 for every day during which the offence continues.
 
 1972 No 119 s 97
+
+<details><summary>Amendment history</summary>
+
+- Section 89(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 89(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM434086"></a>
 
@@ -3786,7 +3793,7 @@ provided that where an appeal is commenced under subsection (3), the appellant s
 - (nf) prescribing the form of—
   - (i) applications under [sections 21C](#DLM433233) and [21H](#DLM433244); and
   - (ii) notifications under [section 21E](#DLM433237):
-- (o) prescribing offences for breaches of any such regulations, or for failure to comply with any lawful direction thereunder, and prescribing, on summary conviction, a fine not exceeding $200 in respect of any such offence, and, if the offence is a continuing one, to a further fine not exceeding $20 for every day during which the offence continues:
+- (o) prescribing offences for breaches of any such regulations, or for failure to comply with any lawful direction thereunder, and prescribing, on conviction, a fine not exceeding $200 in respect of any such offence, and, if the offence is a continuing one, to a further fine not exceeding $20 for every day during which the offence continues:
 - (p) providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for the due administration thereof.
 
 (3) *\[Repealed\]*
@@ -3819,6 +3826,7 @@ provided that where an appeal is commenced under subsection (3), the appellant s
 - Section (2)(nd): inserted, on 1 October 2006, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/52-fire-service-amendment-act-2005.md) of the Fire Service Amendment Act 2005 (2005 No 52).
 - Section (2)(ne): inserted, on 1 October 2006, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/52-fire-service-amendment-act-2005.md) of the Fire Service Amendment Act 2005 (2005 No 52).
 - Section (2)(nf): inserted, on 1 October 2006, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/52-fire-service-amendment-act-2005.md) of the Fire Service Amendment Act 2005 (2005 No 52).
+- Section 92(2)(o): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 92(3): repealed, on 1 October 2006, by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/52-fire-service-amendment-act-2005.md) of the Fire Service Amendment Act 2005 (2005 No 52).
 - Section 92(4): repealed, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
 - Section 92(6): repealed, on 10 December 1976, by section 2 of the Fire Service Amendment Act 1976 (1976 No 90).
@@ -3945,7 +3953,7 @@ provided that where an appeal is commenced under subsection (3), the appellant s
 
 ### 1 General
 
-This is a reprint of the Fire Service Act 1975. The reprint incorporates all the amendments to the Act as at 1 August 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fire Service Act 1975. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3987,6 +3995,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Road User Charges Act 2012 (2012 No 1): [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Environmental Protection Authority Act 2011 (2011 No 14): [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997)
 
