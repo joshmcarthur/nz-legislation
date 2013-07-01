@@ -9,9 +9,9 @@ assent: "2003-04-01"
 
 # Government Communications Security Bureau Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/9-government-communications-security-bureau-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/9-government-communications-security-bureau-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/9/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/9-government-communications-security-bureau-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/9-government-communications-security-bureau-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/9/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2010
+**Version as at:** 1 July 2013
 
 **Assent:** 1 April 2003
 
@@ -112,12 +112,14 @@ In this Act, unless the context otherwise requires,—
 
 **serious crime** means,—
 
-- (a) in relation to New Zealand, any indictable offence; and
-- (b) in relation to an overseas country, any offence that, if it occurred in New Zealand, would be an indictable offence.
+- (a) in relation to New Zealand, any offence punishable by 2 or more years' imprisonment; and
+- (b) in relation to an overseas country, any offence that, if it occurred in New Zealand, would be an offence punishable by 2 or more years' imprisonment.
 
 <details><summary>Amendment history</summary>
 
 - Section 4 **permanent resident**: amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 4 **serious crime** paragraph (a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 4 **serious crime** paragraph (b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -215,9 +217,15 @@ This Act binds the Crown.
 
 (1) A person who is or was an employee of the Bureau may not disclose or use any information gained by or conveyed to the person through the person’s connection with the Bureau except in the strict course of the person’s official duties or as authorised by the Minister.
 
-(2) Every person commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 2 years or to a fine not exceeding $2,000 who contravenes subsection (1).
+(2) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 2 years or to a fine not exceeding $2,000 who contravenes subsection (1).
 
 1969 No 24 [s 12A(1), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 11(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM187833"></a>
 
@@ -411,9 +419,15 @@ Despite [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/a
 - (a) the protection or advancement of 1 or more of the interests specified in [section 7(1)(a)](#DLM187828); or
 - (b) any of the Bureau’s functions under [section 8](#DLM187829).
 
-(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who knowingly fails to comply with subsection (1).
+(2) Every person commits an offence and is liable on conviction to a fine not exceeding $1,000 who knowingly fails to comply with subsection (1).
 
 1969 No 24 [s 4G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 23(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM187854"></a>
 
@@ -505,7 +519,7 @@ The Crimes (Exemption of Listening Device) Order 1997 (SR 1997/145) is revoked.
 
 ### 1 General
 
-This is a reprint of the Government Communications Security Bureau Act 2003. The reprint incorporates all the amendments to the Act as at 29 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Government Communications Security Bureau Act 2003. The reprint incorporates all the amendments to the Act as at 1 July 2013 as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -545,6 +559,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Immigration Act 2009 (2009 No 51):[section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
