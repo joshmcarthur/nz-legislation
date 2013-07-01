@@ -9,9 +9,9 @@ assent: "1967-07-04"
 
 # Hutt Valley Drainage Act 1967
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1967/3-hutt-valley-drainage-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1967/3-hutt-valley-drainage-act-1967.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1967/3-hutt-valley-drainage-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/local/1967/3/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1967/3-hutt-valley-drainage-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1967/3-hutt-valley-drainage-act-1967.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1967/3-hutt-valley-drainage-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/local/1967/3/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 1 July 2013
 
 **Assent:** 4 July 1967
 
@@ -237,9 +237,15 @@ After each triennial general election of members of constituent authorities and 
 
   provided that he shall not thereby go out of office until his successor has been duly appointed.
 
-(2) Every person who does any act as a member of the Board after his office has become vacant under this section, commits an offence and is liable on summary conviction to a fine not exceeding 50 pounds.
+(2) Every person who does any act as a member of the Board after his office has become vacant under this section, commits an offence and is liable on conviction to a fine not exceeding $100.
 
 (3) Any vacancy occurring under this section shall be deemed an extraordinary vacancy.
+
+<details><summary>Amendment history</summary>
+
+- Section 10(2): amended, on 1 July 2013, by [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM65050"></a>
 
@@ -745,7 +751,7 @@ provided that where any such officer or agent proposes to take any sample as afo
 - (d) regulating and controlling methods of connecting sewerage reticulation works with a main sewer or main drain:
 - (e) prescribing charges to be paid in respect of connections to any sewer of the Board by persons and authorities other than local authorities.
 
-(2) The Board may, by any bylaw made under this section, provide a penalty for every breach thereof which shall be in the discretion of the court imposing the penalty, but which shall in no case exceed the sum of 50 pounds for a single offence or the sum of 5 pounds for every day during which the offence has continued.
+(2) The Board may, by any bylaw made under this section, provide a penalty for every breach thereof which shall be in the discretion of the court imposing the penalty, but which shall in no case exceed the sum of $100 for a single offence or the sum of $10 for every day during which the offence has continued.
 
 (3) Any bylaw made by the Board under this section shall, within the district, override any bylaws on the same subject made by any constituent authority.
 
@@ -851,7 +857,13 @@ If any action is commenced or prosecuted touching or concerning the right, title
 
 #### 53 Penalty for damaging sewer or drain
 
-Any sewer or drain constructed, controlled, operated or maintained by the Board shall be deemed to be the property of the Board, and any person doing any act whereby such sewer may be damaged or its efficiency impaired commits an offence and is liable on summary conviction to a fine not exceeding 50 pounds, without prejudice to the right of the Board to recover damages by action for any trespass or damage to the sewer.
+Any sewer or drain constructed, controlled, operated or maintained by the Board shall be deemed to be the property of the Board, and any person doing any act whereby such sewer may be damaged or its efficiency impaired commits an offence and is liable on conviction to a fine not exceeding $100, without prejudice to the right of the Board to recover damages by action for any trespass or damage to the sewer.
+
+<details><summary>Amendment history</summary>
+
+- Section 53: amended, on 1 July 2013, by [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM65220"></a>
 
@@ -859,7 +871,13 @@ Any sewer or drain constructed, controlled, operated or maintained by the Board 
 
 (1) The Board and its officers and employees may enter any land or premises for the purpose of examining as to the existence of any nuisance thereon affecting the functions of the Board or as to the breach of any provisions of this Act or the bylaws of the Board (with power to examine any drain or other sanitary apparatus or appliances), or for the purposes of enforcing the provisions of this Act and the bylaws, or for the purpose of executing, providing, or doing any works, materials, or things which the Board is authorised or empowered to execute, provide, or do under or by virtue of this Act or the bylaws.
 
-(2) Every owner or occupier of land or premises who refuses to permit or allow the Board or any of its officers or employees to enter thereon for any of the purposes referred to in subsection (1) or for the performance of anything which it or he is empowered or required to do under this Act, and every person who obstructs the Board or any of its officers or employees in the exercise of any of the powers referred to in the said subsection (1), commits an offence and is liable on summary conviction to a fine not exceeding 50 pounds for each such offence.
+(2) Every owner or occupier of land or premises who refuses to permit or allow the Board or any of its officers or employees to enter thereon for any of the purposes referred to in subsection (1) or for the performance of anything which it or he is empowered or required to do under this Act, and every person who obstructs the Board or any of its officers or employees in the exercise of any of the powers referred to in the said subsection (1), commits an offence and is liable on conviction to a fine not exceeding $100 for each such offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 54(2): amended, on 1 July 2013, by [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM65222"></a>
 
@@ -1121,7 +1139,13 @@ The Board shall provide and keep books of accounts and shall enter therein full 
 
 (1) The books of accounts referred to in [section 72](#DLM65257) shall at all reasonable times be open to inspection by any member of the Board or of any constituent authority or any person appointed by it, who may take copies of or extracts from the books.
 
-(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding 5 pounds who, having the custody of the books of accounts, fails or refuses or neglects, on the reasonable demand of any member of the Board or of any constituent authority or any person appointed by it, to permit him to inspect or take copies of or extracts from the books.
+(2) Every person commits an offence and is liable on conviction to a fine not exceeding $10 who, having the custody of the books of accounts, fails or refuses or neglects, on the reasonable demand of any member of the Board or of any constituent authority or any person appointed by it, to permit him to inspect or take copies of or extracts from the books.
+
+<details><summary>Amendment history</summary>
+
+- Section 73(2): amended, on 1 July 2013, by [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM65260"></a>
 
@@ -1178,7 +1202,7 @@ The treasurer shall forthwith after such audit make out a full abstract of the a
 
 (2) The imprest account may be held jointly in the names of and be operated on by the treasurer and 1 other person appointed in that behalf by the Board, or may, with the express approval in writing of the Auditor-General, but not otherwise, be in the sole name of and be operated on by the treasurer or any other approved officer of the Board. Where the imprest account is held jointly in the names of the treasurer and 1 other person, that other person shall be either a responsible officer of the Board or a member of the Board.
 
-(3) The Board shall from time to time, by resolution, fix the maximum amount that may be held at any time in the imprest account, not exceeding 75 pounds in any case where the imprest account may be operated on by 1 person acting alone, and not exceeding such amount as the Auditor-General may approve in any other case.
+(3) The Board shall from time to time, by resolution, fix the maximum amount that may be held at any time in the imprest account, not exceeding $150 in any case where the imprest account may be operated on by 1 person acting alone, and not exceeding such amount as the Auditor-General may approve in any other case.
 
 (4) Money in the imprest account shall be available only for the payment of salaries and wages and emergency expenditure. A statement of every payment made from the account shall be submitted to the Board for confirmation at its first ordinary meeting after the date of payment.
 
@@ -1197,9 +1221,17 @@ The treasurer shall forthwith after such audit make out a full abstract of the a
 
 #### 79 Recovery of fines
 
-All fines imposed by this Act or by any bylaw made by the Board under the authority of this Act or any other Act may be recovered in a summary manner under the [Summary Proceedings Act 1957](../../public/1957/87-summary-proceedings-act-1957.md#DLM310742):
+(1) All fines imposed by this Act or by any bylaw made by the Board under the authority of this Act or any other Act may be recovered in accordance with [Part 3](../../public/1957/87-summary-proceedings-act-1957.md#DLM311863) of the Summary Proceedings Act 1957.
 
-provided that any information in respect of an offence against this Act or under any such bylaw may be laid at any time within 12 months after the time when the matter of the information arose.
+(2) Despite anything to the contrary in [section 25](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this Act or any bylaw made under it ends on the date that is 12 months after the date on which the offence was committed.
+
+<details><summary>Amendment history</summary>
+
+- Section 79(1): amended, on 1 July 2013, by [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 79(1) proviso: repealed, on 1 July 2013, by [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 79(2): inserted, on 1 July 2013, by [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM65269"></a>
 
@@ -1217,9 +1249,15 @@ Any main sewer (excluding any pumping station) the property of the Board, whethe
 
 #### 81 Offences
 
-Any contributing authority or other person doing anything contrary to the provisions of this Act or of any bylaw made by the Board under the authority of this Act or any other Act, or omitting or failing to perform any duty imposed on it or him by or arising under this Act or under any such bylaw, commits an offence, and, in cases where no other penalty is provided, shall be liable on summary conviction to a fine not exceeding 50 pounds; and whenever such act or omission is of a continuing nature a further offence shall be deemed to have been committed on each day on which it has continued; and whenever power is given by this Act or by any such bylaw to order anything to be done or omitted, an offence shall be deemed to have been committed on each day on which any contributing authority or other person has disobeyed or failed to comply with any such order; and in all cases in which property is damaged, destroyed, or lost, or pecuniary loss is suffered by reason of an offence, the court may add to the fine compensation for any loss which the Board may have sustained:
+Any contributing authority or other person doing anything contrary to the provisions of this Act or of any bylaw made by the Board under the authority of this Act or any other Act, or omitting or failing to perform any duty imposed on it or him by or arising under this Act or under any such bylaw, commits an offence, and, in cases where no other penalty is provided, shall be liable on conviction to a fine not exceeding $100; and whenever such act or omission is of a continuing nature a further offence shall be deemed to have been committed on each day on which it has continued; and whenever power is given by this Act or by any such bylaw to order anything to be done or omitted, an offence shall be deemed to have been committed on each day on which any contributing authority or other person has disobeyed or failed to comply with any such order; and in all cases in which property is damaged, destroyed, or lost, or pecuniary loss is suffered by reason of an offence, the court may add to the fine compensation for any loss which the Board may have sustained:
 
 provided that such compensation shall not, except as to the amount thereof, relieve such contributing authority or other person of any civil liability in respect of its or his act or omission.
+
+<details><summary>Amendment history</summary>
+
+- Section 81: amended, on 1 July 2013, by [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM65273"></a>
 
@@ -1269,7 +1307,7 @@ At any time before or after the day appointed for the holding of any meeting of 
 
 (10) In this section the expression **the court** means—
 
-- (a) in any case where any order or notice relates to any sum of money not exceeding 2,000 pounds, or to any property the value of which does not exceed the sum of 7,000 pounds, a District Court:
+- (a) in any case where any order or notice relates to any sum of money not exceeding $4,000, or to any property the value of which does not exceed the sum of $14,000, a District Court:
 - (b) in any other case, the High Court.
 
 <details><summary>Amendment history</summary>
@@ -1329,7 +1367,7 @@ That portion of the County of Hutt bounded by a line commencing at the north-wes
 
 ### 1 General
 
-This is a reprint of the Hutt Valley Drainage Act 1967. The reprint incorporates all the amendments to the Act as at 1 August 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Hutt Valley Drainage Act 1967. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1369,6 +1407,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 47(1)(c)](../../public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313614)
 
