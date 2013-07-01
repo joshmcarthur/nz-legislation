@@ -10,9 +10,9 @@ gazetted: "1999-05-27"
 
 # Biosecurity (Animal Identification Systems) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/125-biosecurity-animal-identification-systems-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/125-biosecurity-animal-identification-systems-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/125-biosecurity-animal-identification-systems-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/125/en/2001-10-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/125-biosecurity-animal-identification-systems-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/125-biosecurity-animal-identification-systems-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/125-biosecurity-animal-identification-systems-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/125/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 October 2001
+**Version as at:** 1 July 2013
 
 Michael Hardie Boys, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry of Agriculture and Forestry.
+These regulations are administered by the Ministry for Primary Industries.
 
 Pursuant to [sections 50](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315356), [165(c)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316753), and 165(x) of the Biosecurity Act 1993, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
 
@@ -46,8 +46,6 @@ Pursuant to [sections 50](../../../act/public/1993/95-biosecurity-act-1993.md#DL
 
 In these regulations, unless the context otherwise requires,—
 
-**Animal Health Board identification system** means the Animal Health Board (AHB) Identification System approved by the chief technical officer on 3 October 1999 and notified in the *Gazette*, 1999, at page 3579 (or any other identification system that is approved in its place)
-
 **cattle** means any member of the Bovidae family; and **cattle beast** has a corresponding meaning
 
 **herd** means—
@@ -55,79 +53,43 @@ In these regulations, unless the context otherwise requires,—
 - (a) a group of cattle, or deer, or cattle and deer, that is managed as 1 unit;
 - (b) a group of cattle, or deer, or cattle and deer, that is kept within the same enclosure or behind the same fence
 
-**herd of origin** means the herd with which a cattle beast or a deer is, for the time being, grazing
-
-**identification device** means a device that forms part of an identification system and is used for the purpose of identifying cattle or deer
-
 **identification system** means any system approved under [section 50(1)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315356) of the Biosecurity Act 1993 and notified in the *Gazette* in accordance with section 50(5) of that Act
 
-**supplier**, in relation to an identification device, means a person authorised by the relevant system administrator to supply the device
+**system administrator**, for an identification system, means the person specified in the *Gazette* notice under [section 50](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315356) as the person administering the system
 
-**system administrator**, for an identification system, means the person specified in the *Gazette* notice under [section 50](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315356) as the person administering the system.
+**TB identification system** means the identification system approved by the Director, Preparedness and Partnerships, on 22 June 2012 for the purposes of bovine tuberculosis control, marking the presence or absence in organisms of particular qualities, and meeting the certification requirements of overseas authorities and notified in the *Gazette* on 28 June 2012 at 2074 (or any other identification system that is approved in its place).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 2 **Animal Health Board identification system**: inserted, on 24 August 2000, by [regulation 3](../2000/136-biosecurity-animal-identification-systems-amendment-regulations-2000.md#DLM6288) of the Biosecurity (Animal Identification Systems) Amendment Regulations 2000 (SR 2000/136).
-- Regulation 2 **identification device**: inserted, on 24 August 2000, by [regulation 3](../2000/136-biosecurity-animal-identification-systems-amendment-regulations-2000.md#DLM6288) of the Biosecurity (Animal Identification Systems) Amendment Regulations 2000 (SR 2000/136).
-- Regulation 2 **supplier**: inserted, on 24 August 2000, by [regulation 3](../2000/136-biosecurity-animal-identification-systems-amendment-regulations-2000.md#DLM6288) of the Biosecurity (Animal Identification Systems) Amendment Regulations 2000 (SR 2000/136).
+- Regulation 2 **Animal Health Board identification system**: revoked, on 1 July 2013, by [regulation 4(1)](../2013/199-biosecurity-animal-identification-systems-amendment-regulations-2013.md#DLM5203619) of the Biosecurity (Animal Identification Systems) Amendment Regulations 2013 (SR 2013/199).
+- Regulation 2 **herd of origin**: revoked, on 1 July 2013, by [regulation 4(1)](../2013/199-biosecurity-animal-identification-systems-amendment-regulations-2013.md#DLM5203619) of the Biosecurity (Animal Identification Systems) Amendment Regulations 2013 (SR 2013/199).
+- Regulation 2 **identification device**: revoked, on 1 July 2013, by [regulation 4(1)](../2013/199-biosecurity-animal-identification-systems-amendment-regulations-2013.md#DLM5203619) of the Biosecurity (Animal Identification Systems) Amendment Regulations 2013 (SR 2013/199).
+- Regulation 2 **supplier**: revoked, on 1 July 2013, by [regulation 4(1)](../2013/199-biosecurity-animal-identification-systems-amendment-regulations-2013.md#DLM5203619) of the Biosecurity (Animal Identification Systems) Amendment Regulations 2013 (SR 2013/199).
+- Regulation 2 **TB identification system**: inserted, on 1 July 2013, by [regulation 4(2)](../2013/199-biosecurity-animal-identification-systems-amendment-regulations-2013.md#DLM5203619) of the Biosecurity (Animal Identification Systems) Amendment Regulations 2013 (SR 2013/199).
 
 </details>
 
 <a id="DLM284414"></a>
 
-#### 3 Requirement to use identification system for cattle for bovine tuberculosis control
+#### 3 Requirement to use TB identification system for cattle for bovine tuberculosis control
 
-(1) Every person who owns or is in charge of a cattle beast aged 30 days or more must use an identification system, approved for the purpose of enabling the identification of cattle, to identify each cattle beast in the following circumstances:
-
-- (a) when the cattle beast is moved to a herd, a place of slaughter, or a place of show—
-  - (i) from the herd of origin; or
-  - (ii) from the place or establishment at which the cattle beast is being kept:
-- (b) when the ownership of a herd of cattle is wholly or partially transferred, whether by sale, lease, gift, or other means and that herd is moved from the place or establishment at which it is kept.
-
-(2) The cattle beast must be identified in accordance with an identification system before it is moved in accordance with subclause (1).
-
-(3) This regulation does not apply to a cattle beast when moved from a transitional facility to a herd, or the place or establishment at which the cattle beast will be kept.
-
-(4) Until 1 July 2001, this regulation does not apply to a cattle beast born before 1 July 1999.
-
-(5) Until 1 July 2004, this regulation does not apply to a cattle beast if—
-
-- (a) the cattle beast was born before 1 July 1999; and
-- (b) the cattle beast is being moved directly to a place of slaughter from its herd of origin or from the place or establishment at which it is being kept.
+Every person who owns or is in charge of a cattle beast aged 181 days or more must use the TB identification system to identify each cattle beast.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 3(5): added, on 12 October 2001, by [regulation 3](../2001/308-biosecurity-animal-identification-systems-amendment-regulations-2001.md#DLM87083) of the Biosecurity (Animal Identification Systems) Amendment Regulations 2001 (SR 2001/308).
+- Regulation 3: replaced, on 1 July 2013, by [regulation 5](../2013/199-biosecurity-animal-identification-systems-amendment-regulations-2013.md#DLM5203626) of the Biosecurity (Animal Identification Systems) Amendment Regulations 2013 (SR 2013/199).
 
 </details>
 
 <a id="DLM284416"></a>
 
-#### 4 Requirement to use identification system for deer for bovine tuberculosis control
+#### 4 Requirement to use TB identification system for deer for bovine tuberculosis control
 
-(1) Every person who owns or is in charge of a deer aged 30 days or more must use an identification system, approved for the purpose of enabling the identification of deer, to identify each deer in the following circumstances:
-
-- (a) when the deer is moved to a herd, a place of slaughter, or a place of show—
-  - (i) from the herd of origin; or
-  - (ii) from the place or establishment at which the deer is being kept:
-- (b) when the ownership of a herd of deer is wholly or partially transferred, whether by sale, lease, gift, or other means and that herd is moved from the place or establishment at which it is kept.
-
-(2) The deer must be identified in accordance with an identification system before it is moved in accordance with subclause (1).
-
-(3) This regulation does not apply to a deer when moved from a transitional facility to a herd, or the place or establishment at which the deer will be kept.
-
-(4) This regulation does not apply to a deer when that deer is moved to a hunting estate (as defined in the National Bovine Tuberculosis Pest Management Strategy operational plan in force on 1 July 1999).
-
-(5) Until 1 July 2001, this regulation does not apply to a deer born before 1 July 1999.
-
-(6) Until 1 July 2004, this regulation does not apply to a deer if—
-
-- (a) the deer was born before 1 July 1999; and
-- (b) the deer is being moved directly to a place of slaughter from its herd of origin or from the place or establishment at which it is being kept.
+Every person who owns or is in charge of a deer aged 181 days or more must use the TB identification system to identify each deer.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 4(6): added, on 12 October 2001, by [regulation 4](../2001/308-biosecurity-animal-identification-systems-amendment-regulations-2001.md#DLM87084) of the Biosecurity (Animal Identification Systems) Amendment Regulations 2001 (SR 2001/308).
+- Regulation 4: replaced, on 1 July 2013, by [regulation 5](../2013/199-biosecurity-animal-identification-systems-amendment-regulations-2013.md#DLM5203626) of the Biosecurity (Animal Identification Systems) Amendment Regulations 2013 (SR 2013/199).
 
 </details>
 
@@ -135,89 +97,73 @@ In these regulations, unless the context otherwise requires,—
 
 #### 4A Charge payable on certain identification devices
 
-(1) A charge (of an amount set by [regulation 4C](#DLM284422) or varied under [regulation 4D](#DLM284424)) is payable, on every identification device that forms part of the Animal Health Board identification system, to the Animal Health Board (Incorporated).
-
-(2) The charge must be paid by suppliers of the identification devices and may be recovered by suppliers from purchasers as part of the purchase price of the devices.
-
-(3) The charge accrues at the time of sale of the devices by suppliers and is payable as required by the Animal Health Board (Incorporated).
-
 <details><summary>Amendment history</summary>
 
-- Regulation 4A: inserted, on 24 August 2000, by [regulation 4](../2000/136-biosecurity-animal-identification-systems-amendment-regulations-2000.md#DLM6295) of the Biosecurity (Animal Identification Systems) Amendment Regulations 2000 (SR 2000/136).
+- Regulation 4A: revoked, on 1 July 2013, by [regulation 5](../2013/199-biosecurity-animal-identification-systems-amendment-regulations-2013.md#DLM5203626) of the Biosecurity (Animal Identification Systems) Amendment Regulations 2013 (SR 2013/199).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM284420"></a>
 
 #### 4B Waiver of charge
 
-The Animal Health Board (Incorporated) may waive, in part or in full, the amount of the charge payable on the sale of 1 or more identification devices where, in the opinion of the Board, there are special circumstances that justify granting the waiver.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 4B: inserted, on 24 August 2000, by [regulation 4](../2000/136-biosecurity-animal-identification-systems-amendment-regulations-2000.md#DLM6295) of the Biosecurity (Animal Identification Systems) Amendment Regulations 2000 (SR 2000/136).
+- Regulation 4B: revoked, on 1 July 2013, by [regulation 5](../2013/199-biosecurity-animal-identification-systems-amendment-regulations-2013.md#DLM5203626) of the Biosecurity (Animal Identification Systems) Amendment Regulations 2013 (SR 2013/199).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM284422"></a>
 
 #### 4C Amount of charge
 
-The amount of the charge payable on identification devices at the commencement of these regulations is 5 cents for each device, exclusive of any goods and services tax.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 4C: inserted, on 24 August 2000, by [regulation 4](../2000/136-biosecurity-animal-identification-systems-amendment-regulations-2000.md#DLM6295) of the Biosecurity (Animal Identification Systems) Amendment Regulations 2000 (SR 2000/136).
+- Regulation 4C: revoked, on 1 July 2013, by [regulation 5](../2013/199-biosecurity-animal-identification-systems-amendment-regulations-2013.md#DLM5203626) of the Biosecurity (Animal Identification Systems) Amendment Regulations 2013 (SR 2013/199).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM284424"></a>
 
 #### 4D Variation of amount of charge
 
-The Animal Health Board (Incorporated) may vary the amount of the charge imposed on identification devices, subject to the following qualifications:
-
-- (a) in no case may the charge on an identification device exceed 5 cents for each device, exclusive of any goods and services tax:
-- (b) before varying the amount of the charge payable on an identification device, the Animal Health Board (Incorporated) must give reasonable notice to suppliers of—
-  - (i) the amount of the proposed new charge; and
-  - (ii) the date from which the new charge will be payable:
-- (c) the amount of the new charge must be calculated on the basis of the estimated costs to the Animal Health Board (Incorporated) of 1 or more of the matters listed in [regulation 4F](#DLM284428).
-
 <details><summary>Amendment history</summary>
 
-- Regulation 4D: inserted, on 24 August 2000, by [regulation 4](../2000/136-biosecurity-animal-identification-systems-amendment-regulations-2000.md#DLM6295) of the Biosecurity (Animal Identification Systems) Amendment Regulations 2000 (SR 2000/136).
+- Regulation 4D: revoked, on 1 July 2013, by [regulation 5](../2013/199-biosecurity-animal-identification-systems-amendment-regulations-2013.md#DLM5203626) of the Biosecurity (Animal Identification Systems) Amendment Regulations 2013 (SR 2013/199).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM284426"></a>
 
 #### 4E Matters in respect of which funds may be spent
 
-Funds collected under [regulation 4A](#DLM284418) may be applied by the Animal Health Board (Incorporated) only to meet the costs to the Board of 1 or more of the matters listed in [regulation 4F](#DLM284428).
-
 <details><summary>Amendment history</summary>
 
-- Regulation 4E: inserted, on 24 August 2000, by [regulation 4](../2000/136-biosecurity-animal-identification-systems-amendment-regulations-2000.md#DLM6295) of the Biosecurity (Animal Identification Systems) Amendment Regulations 2000 (SR 2000/136).
+- Regulation 4E: revoked, on 1 July 2013, by [regulation 5](../2013/199-biosecurity-animal-identification-systems-amendment-regulations-2013.md#DLM5203626) of the Biosecurity (Animal Identification Systems) Amendment Regulations 2013 (SR 2013/199).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM284428"></a>
 
 #### 4F Basis and application of charge
 
-The matters referred to in [regulations 4D(c)](#DLM284424) and [4E](#DLM284426) are as follows:
-
-- (a) administration of the Animal Health Board identification system:
-- (b) administration of any national register of cattle or deer:
-- (c) any matters relating to the authorisation of suppliers:
-- (d) any matters relating to the approval of identification devices:
-- (e) co-ordination of any national identification programme for cattle or deer.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 4F: inserted, on 24 August 2000, by [regulation 4](../2000/136-biosecurity-animal-identification-systems-amendment-regulations-2000.md#DLM6295) of the Biosecurity (Animal Identification Systems) Amendment Regulations 2000 (SR 2000/136).
+- Regulation 4F: revoked, on 1 July 2013, by [regulation 5](../2013/199-biosecurity-animal-identification-systems-amendment-regulations-2013.md#DLM5203626) of the Biosecurity (Animal Identification Systems) Amendment Regulations 2013 (SR 2013/199).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM284430"></a>
 
@@ -294,7 +240,7 @@ Date of notification in *Gazette*: 27 May 1999.
 
 ### 1 General
 
-This is a reprint of the Biosecurity (Animal Identification Systems) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 12 October 2001, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Biosecurity (Animal Identification Systems) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -335,6 +281,4 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-[Biosecurity (Animal Identification Systems) Amendment Regulations 2001](../2001/308-biosecurity-animal-identification-systems-amendment-regulations-2001.md#DLM87076) (SR 2001/308)
-
-[Biosecurity (Animal Identification Systems) Amendment Regulations 2000](../2000/136-biosecurity-animal-identification-systems-amendment-regulations-2000.md#DLM6281) (SR 2000/136)
+[Biosecurity (Animal Identification Systems) Amendment Regulations 2013](../2013/199-biosecurity-animal-identification-systems-amendment-regulations-2013.md#DLM5203611) (SR 2013/199)
