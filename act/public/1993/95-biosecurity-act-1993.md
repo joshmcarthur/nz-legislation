@@ -9,9 +9,9 @@ assent: "1993-08-26"
 
 # Biosecurity Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2013-06-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 June 2013
+**Version as at:** 1 July 2013
 
 **Assent:** 26 August 1993
 
@@ -2208,7 +2208,7 @@ compliance with those regulations shall be deemed to be a sufficient compliance 
 
 #### 36 Movement of risk goods
 
-Any person who moves  risk goods within a biosecurity control area shall comply with all reasonable directions given to that person by an inspector concerning the movement of those goods.
+Any person who moves risk goods within a biosecurity control area shall comply with all reasonable directions given to that person by an inspector concerning the movement of those goods.
 
 <details><summary>Amendment history</summary>
 
@@ -9291,7 +9291,7 @@ Where it is proved in any proceeding under this Act or the regulations that a pe
 
 #### 157 Penalties
 
-(1) Every person who commits an offence against any of [section 154O(1) to (15)](#DLM4759462) is liable on conviction on indictment,—
+(1) Every person who commits an offence against any of [section 154O(1) to (15)](#DLM4759462) is liable on conviction,—
 
 - (a) in the case of an individual person, to imprisonment for a term not exceeding 5 years, a fine not exceeding $100,000, or both:
 - (b) in the case of a corporation, to a fine not exceeding $200,000.
@@ -9301,36 +9301,42 @@ Where it is proved in any proceeding under this Act or the regulations that a pe
 - (a) in the case of an individual person, to imprisonment for a term not exceeding 5 years, a fine not exceeding $100,000, or both:
 - (b) in the case of a corporation, to a fine not exceeding $200,000.
 
-(3) Every person who commits an offence against any of [section 154N(6) or (7)](#DLM4759461) or [154O(16) to (18)](#DLM4759462) is liable on summary conviction,—
+(3) Every person who commits an offence against any of [section 154N(6) or (7)](#DLM4759461) or [154O(16) to (18)](#DLM4759462) is liable on conviction,—
 
 - (a) in the case of an individual person, to imprisonment for a term not exceeding 12 months, a fine not exceeding $50,000, or both:
 - (b) in the case of a corporation, to a fine not exceeding $100,000.
 
-(4) Every person who commits an offence against [section 154N(8) to (11)](#DLM4759461) is liable on summary conviction,—
+(4) Every person who commits an offence against [section 154N(8) to (11)](#DLM4759461) is liable on conviction,—
 
 - (a) in the case of an individual person, to imprisonment for a term not exceeding 3 months, a fine not exceeding $50,000, or both:
 - (b) in the case of a corporation, to a fine not exceeding $100,000.
 
-(5) Every person who commits an offence against any of [section 154M](#DLM4759460), [154N(12) to (20)](#DLM4759461), or [154O(19) to (21)](#DLM4759462) is liable on summary conviction,—
+(5) Every person who commits an offence against any of [section 154M](#DLM4759460), [154N(12) to (20)](#DLM4759461), or [154O(19) to (21)](#DLM4759462) is liable on conviction,—
 
 - (a) in the case of an individual person, to a fine not exceeding $5,000:
 - (b) in the case of a corporation, to a fine not exceeding $15,000.
 
-(6) Every person who commits an offence against any regulations made under this Act is liable on summary conviction,—
+(6) Every person who commits an offence against any regulations made under this Act is liable on conviction,—
 
 - (a) in the case of an individual person, to a fine not exceeding $5,000:
 - (b) in the case of a corporation, to a fine not exceeding $15,000.
 
-(7) Every person who commits an offence against [section 154N(21)](#DLM4759461) is liable on summary conviction to a fine not exceeding $1,000.
+(7) Every person who commits an offence against [section 154N(21)](#DLM4759461) is liable on conviction to a fine not exceeding $1,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 157: substituted, on 26 November 1997, by [section 103](../1997/89-biosecurity-amendment-act-1997.md#DLM417005) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 157(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 157(1): amended, on 18 September 2012, by [section 67(1)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388482) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 157(2): amended, on 18 September 2012, by [section 67(2)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388482) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 157(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 157(3): amended, on 18 September 2012, by [section 67(3)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388482) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 157(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 157(4): amended, on 18 September 2012, by [section 67(4)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388482) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 157(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 157(5): amended, on 18 September 2012, by [section 67(5)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388482) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 157(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 157(7): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 157(7): amended, on 18 September 2012, by [section 67(6)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388482) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 157(7): amended, on 22 April 2010, by [section 5](../2009/66-biosecurity-amendment-act-2009.md#DLM2307015) of the Biosecurity Amendment Act 2009 (2009 No 66).
 - Section 157(7): amended, on 7 May 1999, by [section 3](../1999/29-biosecurity-amendment-act-1999.md#DLM23930) of the Biosecurity Amendment Act 1999 (1999 No 29).
@@ -9360,7 +9366,7 @@ Where it is proved in any proceeding under this Act or the regulations that a pe
 - (a) an inspector has reason to believe that a defendant has committed an infringement offence:
 - (b) an authorised person has reason to believe that a defendant has committed an infringement offence that the authorised person may deal with within his or her terms of appointment under [section 103(1)(b), (2), or (3)](#DLM316059).
 
-(1B) Proceedings may be taken against the defendant under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
+(1B) Proceedings may be taken against the defendant by filing a charging document under [section 14](../2011/81-criminal-procedure-act-2011.md#DLM3360057) of the Criminal Procedure Act 2011.
 
 (1C) Alternatively, the inspector or the authorised person may issue an infringement notice to the defendant. In that case,—
 
@@ -9370,7 +9376,7 @@ Where it is proved in any proceeding under this Act or the regulations that a pe
 (2) Any inspector (not necessarily the inspector who issued the notice), the authorised person (the authorised person who issued the notice), or an authorised person appointed by the same appointer as appointed the authorised person who issued the notice—
 
 - (a) may deliver it (or a copy of it) to the defendant personally; or
-- (b) may send it (or a copy of it) to the defendant by post addressed to the defendant's last known place of residence or business; and in that case, for the purposes of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), it (or the copy) shall be deemed to have been served on the defendant when it was posted.
+- (b) may send it (or a copy of it) to the defendant by post addressed to the defendant's last known place of residence or business; and in that case it (or the copy) shall be deemed to have been served on the defendant when it was posted.
 
 (3) Every infringement notice shall be in a form prescribed by regulations made under this Act; and shall specify—
 
@@ -9390,8 +9396,10 @@ Where it is proved in any proceeding under this Act or the regulations that a pe
 - Section 159(1): replaced, on 18 September 2012, by [section 69(2)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388483) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 159(1A): inserted, on 18 September 2012, by [section 69(2)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388483) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 159(1B): inserted, on 18 September 2012, by [section 69(2)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388483) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 159(1B): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 159(1C): inserted, on 18 September 2012, by [section 69(2)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388483) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 159(2): amended, on 18 September 2012, by [section 69(3)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388483) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 159(2)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 159(3)(b): substituted, on 22 April 2010, by [section 6(3)](../2009/66-biosecurity-amendment-act-2009.md#DLM2307016) of the Biosecurity Amendment Act 2009 (2009 No 66).
 
 </details>
@@ -9402,7 +9410,7 @@ Where it is proved in any proceeding under this Act or the regulations that a pe
 
 (1) This section applies when an inspector has reason to believe that a defendant has committed a border infringement offence.
 
-(1A) Proceedings may be taken against the defendant under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
+(1A) Proceedings may be taken against the defendant by filing a charging document under [section 14](../2011/81-criminal-procedure-act-2011.md#DLM3360057) of the Criminal Procedure Act 2011.
 
 (1B) Alternatively, the inspector may issue an infringement notice to the defendant. In that case,—
 
@@ -9459,6 +9467,7 @@ Where it is proved in any proceeding under this Act or the regulations that a pe
 - Section 159A heading: substituted, on 22 April 2010, by [section 7(1)](../2009/66-biosecurity-amendment-act-2009.md#DLM2307017) of the Biosecurity Amendment Act 2009 (2009 No 66).
 - Section 159A(1): replaced, on 18 September 2012, by [section 70](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388485) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 159A(1A): inserted, on 18 September 2012, by [section 70](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388485) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 159A(1A): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 159A(1B): inserted, on 18 September 2012, by [section 70](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388485) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 159A(4)(b): substituted, on 22 April 2010, by [section 7(3)](../2009/66-biosecurity-amendment-act-2009.md#DLM2307017) of the Biosecurity Amendment Act 2009 (2009 No 66).
 - Section 159A(6): substituted, on 1 March 2007, by [section 31](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372294) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
@@ -9477,7 +9486,7 @@ Where it is proved in any proceeding under this Act or the regulations that a pe
 
 - (a) a person is convicted of an offence under this Act; and
 - (b) the court imposes a fine; and
-- (c) the information for the offence was laid on behalf of the Ministry.
+- (c) the charging document for the offence was filed on behalf of the Ministry.
 
 (2) If the court considers that the act or omission that constituted the offence was a material cause of a need to undertake a response activity, the court must order that all or part of the fine be paid to the departmental bank account of the Ministry.
 
@@ -9487,7 +9496,7 @@ Where it is proved in any proceeding under this Act or the regulations that a pe
 
 - (a) a person is convicted of an offence under this Act; and
 - (b) the court imposes a fine; and
-- (c) the information for the offence was laid on behalf of a management agency.
+- (c) the charging document for the offence was filed on behalf of a management agency.
 
 (4) The court must—
 
@@ -9527,6 +9536,8 @@ Where it is proved in any proceeding under this Act or the regulations that a pe
 <details><summary>Amendment history</summary>
 
 - Section 160: replaced, on 18 September 2012, by [section 71](../2012/73-biosecurity-law-reform-act-2012.md#DLM3842250) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 160(1)(c): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 160(3)(c): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -9606,9 +9617,22 @@ Where it is proved in any proceeding under this Act or the regulations that a pe
 
 <a id="DLM316741"></a>
 
-#### 162 Time for laying informations
+#### 162 Time for filing charging document for certain offences
 
-Notwithstanding [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, an information in respect of an offence against this Act or any regulations made under it may be laid at any time within 2 years of the time when the matter of the information arose.
+(1) This section applies to—
+
+- (a) an offence against any of [sections 154M](#DLM4759460), [154N(8) to (21)](#DLM4759461), and [154O(19) to (21)](#DLM4759462):
+- (b) an offence against any regulations made under this Act.
+
+(2) The limitation period for the offence ends on the date that is 2 years after the date on which the offence was committed.
+
+(3) [Section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011 does not apply to the offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 162: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM4759718"></a>
 
@@ -10390,7 +10414,7 @@ from any requirement of those regulations, or any other regulations made under t
 
 #### 170 Savings of Plants Act 1970 for limited administrative purposes
 
-Notwithstanding [section 167(1)](#DLM316768) of this Act, the [Plants Act 1970](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md) shall continue in full effect to the extent necessary for the proper administration of  [sections 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md), and [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md) of that Act in relation to the export of plants.
+Notwithstanding [section 167(1)](#DLM316768) of this Act, the [Plants Act 1970](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md) shall continue in full effect to the extent necessary for the proper administration of [sections 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md), and [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md) of that Act in relation to the export of plants.
 
 <details><summary>Amendment history</summary>
 
@@ -11261,13 +11285,9 @@ Despite section 8, no biosecurity clearance may be given under section 26 of the
 
 see section 2
 
-<a id="DLM4759497"></a>
-
 #### 1 Title
 
 This Act is the [Biosecurity Law Reform Act 2012](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388102).
-
-<a id="DLM4759498"></a>
 
 #### 2 Commencement
 
@@ -11277,13 +11297,9 @@ This Act is the [Biosecurity Law Reform Act 2012](../2012/73-biosecurity-law-ref
 
 ## Part 1 Amendments to Biosecurity Act 1993
 
-<a id="DLM4759721"></a>
-
 #### 3 Principal Act amended
 
 This Part amends the Biosecurity Act 1993.
-
-<a id="DLM4759702"></a>
 
 #### 81 Transitional provision on import health standards
 
@@ -11301,8 +11317,6 @@ This Part amends the Biosecurity Act 1993.
 
 (3) If the process is to continue, it must continue from the provision in sections 23 to 24A that most accurately describes the stage that the process reached under section 22 or section 22A.
 
-<a id="DLM4759711"></a>
-
 #### 82 Saving of independent review panel *Gazette* notice
 
 (1) This section applies to the Biosecurity (Process for Establishing Independent Review Panel) Notice 2008 (*Gazette* 2008, p 2765).
@@ -11310,8 +11324,6 @@ This Part amends the Biosecurity Act 1993.
 (2) The notice is unaffected by the repeal of section 22A of the principal Act by section 20 of this Act.
 
 (3) The notice may be amended, revoked and replaced, or revoked as if section 22A of the principal Act had not been repealed by section 20 of this Act.
-
-<a id="DLM4759712"></a>
 
 #### 83 Transitional provision on pest management
 
@@ -11382,8 +11394,6 @@ This Part amends the Biosecurity Act 1993.
 
 (23) A small-scale management programme declared under section 100 of the principal Act in force on the day on which this section commences is deemed to have been made under section 100V as substituted by section 39 of this Act.
 
-<a id="DLM4759713"></a>
-
 #### 84 Transitional provision on import health standards on ballast water or biofouling
 
 (1) The import health standard entitled “Importing Ballast Water from all Countries”, and any import health standard issued under the principal Act that relates to biofouling, is valid until replaced by an appropriate craft risk management standard made under section 24G of the principal Act as inserted by section 20 of this Act.
@@ -11392,15 +11402,11 @@ This Part amends the Biosecurity Act 1993.
 
 (3) In subsection (2), **arrive in the EEZ** has the meaning given to it by section 162AA(2) of the principal Act as inserted by section 66 of this Act.
 
-<a id="DLM4759715"></a>
-
 #### 85 Saving of provision on compensation
 
 Section 162A of the principal Act, as it was immediately before its repeal by section 74 of this Act, applies in the case of a person whose eligibility for compensation under it arose before the commencement of this section.
 
 ## Part 3 Related amendments to other enactments
-
-<a id="DLM4764900"></a>
 
 #### 92 Transitional provision on wallabies and possums
 
@@ -11425,88 +11431,11 @@ Section 162A of the principal Act, as it was immediately before its repeal by se
 
 (7) The Director-General, as defined in the Biosecurity Act 1993, may exercise any or all of the powers under the Wild Animal Control Act 1977 to amend, suspend, revoke, or renew a permission.
 
-**Search and Surveillance Act 2012**
-
-2012-04-05
-
-see section 2
-
-<a id="DLM4839528"></a>
-
-#### 1 Title
-
-This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
-
-<a id="DLM4839529"></a>
-
-#### 2 Commencement
-
-(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
-
-(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
-
-(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
-
-(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
-
-<details><summary>Amendment history</summary>
-
-- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
-
-</details>
-
-<a id="DLM4839532"></a>
-
-## Part 1 General provisions
-
-<a id="DLM4839533"></a>
-
-#### 5 Purpose
-
-The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
-
-- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
-- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
-- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
-
-<a id="DLM4839534"></a>
-
-## Part 5 Amendments, repeals, and miscellaneous provisions
-
-<a id="DLM4839535"></a>
-
-### Subpart 4 Regulation-making powers, transitional provisions, and review provision
-
-### Transitional provisions
-
-<a id="DLM4839537"></a>
-
-#### 351 Transitional provision relating to provisions brought into force under section 2
-
-(1) Despite any amendment in Part 5 of this Act,—
-
-- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
-
-(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
-
-(3) In this section,—
-
-**authorising Act** means an Act amended by Part 5
-
-**continuing warrant** means a warrant or other authority issued under an authorising Act—
-
-- (a) before the relevant commencement; or
-- (b) on or after that date on an application made before that date
-
-**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
-
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Biosecurity Act 1993. The reprint incorporates all the amendments to the Act as at 28 June 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Biosecurity Act 1993. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -11547,13 +11476,15 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72): [sections 169](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM4670816), [170](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM4670817)
-
 Biosecurity Law Reform Act 2012 (2012 No 73): [Part 1](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388109)
+
+Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72): [sections 169](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM4670816), [170](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM4670817)
 
 [Biosecurity Amendment Act 2012](../2012/26-biosecurity-amendment-act-2012.md#DLM4330600) (2012 No 26)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 203](../2012/24-search-and-surveillance-act-2012.md#DLM2136929)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Environmental Protection Authority Act 2011 (2011 No 14): [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997)
 
