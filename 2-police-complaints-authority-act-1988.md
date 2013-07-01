@@ -9,9 +9,9 @@ assent: "1988-03-10"
 
 # Independent Police Conduct Authority Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/2-police-complaints-authority-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/2-police-complaints-authority-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/2-police-complaints-authority-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/2/en/2011-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/2-police-complaints-authority-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/2-police-complaints-authority-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/2-police-complaints-authority-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/2/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2011
+**Version as at:** 1 July 2013
 
 **Former title:** Police Complaints Authority Act 1988
 
@@ -619,12 +619,13 @@ The Authority may at any time—
 
 (5) Where the attendance of any person is required by the Authority under [section 24](#DLM126298), the person shall be entitled to the same fees, allowances, and expenses as if the person were a witness in a court and, for the purpose,—
 
-- (a) the provisions of any regulations in that behalf under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) shall apply accordingly; and
+- (a) the provisions of any regulations in that behalf under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) shall apply accordingly; and
 - (b) the Authority shall have the powers of a court under any such regulations to fix or disallow, in whole or in part, or to increase, any amounts payable under the regulations.
 
 <details><summary>Amendment history</summary>
 
 - Section 25(5): amended, on 29 November 2007, by [section 20](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967957) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 25(5)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -828,7 +829,7 @@ whether or not the matters dealt with in the report have been the subject of a r
 
 #### 37 Offences
 
-Every person commits an offence under this Act and is liable on summary conviction to a fine not exceeding $2,000 who,—
+Every person commits an offence under this Act and is liable on conviction to a fine not exceeding $2,000 who,—
 
 - (a) without reasonable excuse, obstructs, hinders, or resists the Authority or any person in the exercise of their powers under this Act:
 - (b) without reasonable excuse, refuses or fails to comply with any requirement of the Authority or any person under this Act:
@@ -836,6 +837,7 @@ Every person commits an offence under this Act and is liable on summary convicti
 
 <details><summary>Amendment history</summary>
 
+- Section 37: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 37(a): amended, on 29 November 2007, by [section 24](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967961) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Section 37(b): amended, on 29 November 2007, by [section 24](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967961) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Section 37(c): amended, on 29 November 2007, by [section 24](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967961) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
@@ -1009,7 +1011,7 @@ On the commencement of the [Independent Police Conduct Authority Amendment Act 2
 
 ### 1 General
 
-This is a reprint of the Independent Police Conduct Authority Act 1988. The reprint incorporates all the amendments to the Act as at 1 February 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Independent Police Conduct Authority Act 1988. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1049,6 +1051,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Public Records Amendment Act (No 2) 2010 (2010 No 133): [section 19](../2010/133-public-records-amendment-act-no-2-2010.md#DLM3431136)
 
