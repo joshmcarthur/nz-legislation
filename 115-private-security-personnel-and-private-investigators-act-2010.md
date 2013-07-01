@@ -9,11 +9,19 @@ assent: "2010-09-20"
 
 # Private Security Personnel and Private Investigators Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/115/en/2010-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/115/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2013
 
 **Assent:** 20 September 2010
 
 **Commencement:** see section 2
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Justice.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -369,10 +377,16 @@ Nothing in this Act—
 - (f) a personal guard:
 - (g) a crowd controller.
 
-(2) Every person who contravenes this section commits an offence and is liable on summary conviction,—
+(2) Every person who contravenes this section commits an offence and is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $40,000:
 - (b) in the case of a body corporate, to a fine not exceeding $60,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 23(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Applying for licence
 
@@ -647,11 +661,18 @@ The Licensing Authority must, after issuing a licence, notify the Commissioner o
 - (a) the officer is of or over the age of 18 years; and
 - (b) no ground of disqualification under [section 62](#DLM2840738) applies to the officer or, if 1 or more grounds do apply, that this does not make the company unsuitable to hold the licence.
 
-(5) Every person who contravenes subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $20,000.
+(5) Every person who contravenes subsection (1) commits an offence and is liable on conviction to a fine not exceeding $20,000.
 
-(6) Every licensee who, being a company, employs any person or permits any person to act as an officer of the company in contravention of subsection (1), commits an offence and is liable on summary conviction to a fine not exceeding $20,000.
+(6) Every licensee who, being a company, employs any person or permits any person to act as an officer of the company in contravention of subsection (1), commits an offence and is liable on conviction to a fine not exceeding $20,000.
 
 1974 No 48 [s 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/48-private-investigators-and-security-guards-act-1974.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 40(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 40(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1594554"></a>
 
@@ -714,12 +735,18 @@ The Licensing Authority must, after issuing a licence, notify the Commissioner o
 - (f) a personal guard employee:
 - (g) a crowd controller employee.
 
-(2) A person commits an offence and is liable on summary conviction to a fine not exceeding $20,000 who—
+(2) A person commits an offence and is liable on conviction to a fine not exceeding $20,000 who—
 
 - (a) is employed, engaged as a contractor, acts, or holds himself or herself out to any person or to the public as a person of any kind specified in subsection (1); and
 - (b) does not hold a certificate of approval authorising him or her as a responsible employee of that kind.
 
 (3) This section is subject to section 61.
+
+<details><summary>Amendment history</summary>
+
+- Section 44(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1594560"></a>
 
@@ -729,11 +756,17 @@ The Licensing Authority must, after issuing a licence, notify the Commissioner o
 
 (2) No person, not being the holder of a licence, may employ, engage as a contractor, or permit to act as a crowd controller employee any individual who does not hold a certificate of approval as a crowd controller employee.
 
-(3) A person who contravenes this section commits an offence and is liable on summary conviction to a fine not exceeding $20,000.
+(3) A person who contravenes this section commits an offence and is liable on conviction to a fine not exceeding $20,000.
 
 (4) It is a defence in any prosecution for an offence against this section if the defendant proves that he or she took all reasonable steps to ascertain whether the person who was employed, engaged, or permitted to act held a certificate of approval.
 
 (5) This section is subject to [section 61](#DLM2840733).
+
+<details><summary>Amendment history</summary>
+
+- Section 45(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Applying for certificate of approval
 
@@ -1057,9 +1090,15 @@ The grounds of disqualification for an individual applicant for a licence, or an
 
 (2) If the licensee is a company, it is sufficient compliance with the requirements of subsection (1) if the licence is kept in the company's registered office and is made available for inspection on demand by any of the persons referred to in that subsection.
 
-(3) A licensee who knowingly contravenes subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $2,000.
+(3) A licensee who knowingly contravenes subsection (1) commits an offence and is liable on conviction to a fine not exceeding $2,000.
 
 1974 No 48 [s 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/48-private-investigators-and-security-guards-act-1974.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 65(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1594588"></a>
 
@@ -1074,9 +1113,15 @@ The grounds of disqualification for an individual applicant for a licence, or an
 
 (2) A certificate holder must, on demand by any person specified in subsection (1), inform that person of the name and address of the person by whom the holder is employed or engaged as a responsible employee.
 
-(3) A certificate holder who knowingly contravenes subsection (1) or (2) commits an offence and is liable on summary conviction to a fine not exceeding $2,000.
+(3) A certificate holder who knowingly contravenes subsection (1) or (2) commits an offence and is liable on conviction to a fine not exceeding $2,000.
 
 1974 No 48 [s 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/48-private-investigators-and-security-guards-act-1974.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 66(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2840743"></a>
 
@@ -1090,7 +1135,13 @@ The grounds of disqualification for an individual applicant for a licence, or an
 
 (4) Despite subsections (1) and (2), no licensee or certificate holder is required to wear an identification badge if the licensee or certificate holder reasonably believes that wearing it would threaten his or her safety or the safety of any person.
 
-(5) A licensee or certificate holder who intentionally contravenes this section commits an offence and is liable on summary conviction to a fine not exceeding $2,000.
+(5) A licensee or certificate holder who intentionally contravenes this section commits an offence and is liable on conviction to a fine not exceeding $2,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 67(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2840744"></a>
 
@@ -1111,7 +1162,13 @@ The grounds of disqualification for an individual applicant for a licence, or an
 
 #### 69 Licensee and certificate holder to keep records
 
-A licensee or certificate holder or person who employs or engages any crowd controller employee commits an offence and is liable on summary conviction to a fine not exceeding $2,000 who fails without reasonable excuse to comply with any requirement to keep records that is prescribed in regulations made under [section 114](#DLM1594649).
+A licensee or certificate holder or person who employs or engages any crowd controller employee commits an offence and is liable on conviction to a fine not exceeding $2,000 who fails without reasonable excuse to comply with any requirement to keep records that is prescribed in regulations made under [section 114](#DLM1594649).
+
+<details><summary>Amendment history</summary>
+
+- Section 69: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1594591"></a>
 
@@ -1127,7 +1184,13 @@ A licensee or certificate holder or person who employs or engages any crowd cont
 - (a) give a receipt for the record or document or specified part of it; and
 - (b) return it within 2 hours.
 
-(3) A licensee or certificate holder or person who employs or engages any crowd controller employee commits an offence and is liable on summary conviction to a fine not exceeding $2,000 if the licensee or certificate holder or person fails without reasonable excuse to comply with subsection (1).
+(3) A licensee or certificate holder or person who employs or engages any crowd controller employee commits an offence and is liable on conviction to a fine not exceeding $2,000 if the licensee or certificate holder or person fails without reasonable excuse to comply with subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 70(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1594593"></a>
 
@@ -1756,16 +1819,28 @@ If a party to proceedings before the District Court under [section 102](#DLM1594
 - (a) refuses or fails to supply the particulars or evidence; or
 - (b) knowingly or recklessly supplies any particulars or evidence that are false in a material respect.
 
-(5) A person who commits an offence under this section is liable on summary conviction to a fine not exceeding $20,000.
+(5) A person who commits an offence under this section is liable on conviction to a fine not exceeding $20,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 104(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1594638"></a>
 
 #### 105 Providing false information
 
-A person commits an offence, and is liable on summary conviction to a fine not exceeding $20,000, who—
+A person commits an offence, and is liable on conviction to a fine not exceeding $20,000, who—
 
 - (a) is required by or under this Act to provide information to the Licensing Authority, a person authorised by the chief investigator of the Complaints, Investigation, and Prosecution Unit, or a constable; and
 - (b) gives false information knowing that it is false or being reckless as to whether it is false.
+
+<details><summary>Amendment history</summary>
+
+- Section 105: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1594639"></a>
 
@@ -1777,7 +1852,13 @@ If a company commits an offence against this Act, every officer of the company i
 
 #### 107 General penalty for offences
 
-A person who commits an offence under this Act, or against any regulations made under this Act, for which no penalty is otherwise provided by this Act or by the regulations, is liable on summary conviction to a fine not exceeding $2,000.
+A person who commits an offence under this Act, or against any regulations made under this Act, for which no penalty is otherwise provided by this Act or by the regulations, is liable on conviction to a fine not exceeding $2,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 107: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1594641"></a>
 
@@ -1805,9 +1886,15 @@ A person who commits an offence under this Act, or against any regulations made 
 - (c) either orally or in writing describe or refer to himself or herself as a detective or by any other expression or term containing the word “detective”; or
 - (d) wear any article of clothing, badge, or other article, that is likely to cause any member of the public to believe that the holder of the licence or certificate of approval is a constable.
 
-(3) Every person who contravenes subsection (2) commits an offence and is liable on summary conviction to a fine not exceeding $20,000.
+(3) Every person who contravenes subsection (2) commits an offence and is liable on conviction to a fine not exceeding $20,000.
 
 1974 No 48 [s 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/48-private-investigators-and-security-guards-act-1974.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 109(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM1594645"></a>
 
@@ -2203,20 +2290,49 @@ s 121(2)
 
 [Rule 7.4(4)(c)](../../../secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md#DLM303622): omit “security guard's licence issued under the Private Investigators and Security Guards Act 1974” and substitute “licence as a property guard under the Private Security Personnel and Private Investigators Act 2010”.
 
-**Legislative history**
+**Notes**
 
-2008-09-11 Introduction (Bill 297–1)
+### 1 General
 
-2009-04-29 First reading and referral to Justice and Electoral Committee
+This is a reprint of the Private Security Personnel and Private Investigators Act 2010. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
-2010-03-29 Reported from Justice and Electoral Committee (Bill 297–2)
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-2010-09-07 Second reading
+### 2 Status of reprints
 
-2010-09-09 Committee of the whole House (Bill 297–3)
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-2010-09-15 Third reading
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
 
-2010-09-20 Royal assent
+### 3 How reprints are prepared
 
-This Act is administered by the Ministry of Justice.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
