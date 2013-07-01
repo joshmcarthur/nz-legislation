@@ -9,9 +9,9 @@ assent: "1957-10-24"
 
 # Oaths and Declarations Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/88-oaths-and-declarations-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/88-oaths-and-declarations-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/88-oaths-and-declarations-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/88/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/88-oaths-and-declarations-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/88-oaths-and-declarations-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/88-oaths-and-declarations-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/88/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2009
+**Version as at:** 1 July 2013
 
 **Assent:** 24 October 1957
 
@@ -45,7 +45,7 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 
 In this Act, unless the context otherwise requires,—
 
-**Commonwealth** means the British Commonwealth of Nations; and includes every territory for whose international relations the government of any Commonwealth country is responsible; and also includes the Republic of Ireland as if that country were a member of the British Commonwealth of Nations
+**Commonwealth** means the British Commonwealth of Nations; and includes every territory for whose international relations the Government of any Commonwealth country is responsible; and also includes the Republic of Ireland as if that country were a member of the British Commonwealth of Nations
 
 **Commonwealth representative** means any Ambassador, High Commissioner, Commissioner, Minister, Counsellor, Chargé d'Affaires, Head of Mission, Consular Officer, Pro-consul, Trade Commissioner, or Tourist Commissioner of a Commonwealth country (including New Zealand); and includes any person lawfully acting for any such officer; and also includes any diplomatic secretary on the staff of any such Ambassador, High Commissioner, Commissioner, Minister, Counsellor, Chargé d'Affaires, or Head of Mission
 
@@ -121,7 +121,7 @@ Where an oath has been duly administered and taken, the fact that the person to 
 
 (1) No person shall administer, or cause or allow to be administered, or cause or allow to be received, any oath, affidavit, or affirmation relating to any matter or thing in respect of which that person has not jurisdiction or cognisance by some law in force for the time being.
 
-(2) Every person who wilfully acts in contravention of subsection (1) commits an offence, and is liable on summary conviction to a fine not exceeding 50 pounds.
+(2) Every person who wilfully acts in contravention of subsection (1) commits an offence, and is liable on conviction to a fine not exceeding $100.
 
 (3) Nothing in this section shall extend to any oath, affidavit, or affirmation before any Justice of the Peace or Community Magistrate relating to the preservation of the peace or the prosecution, trial, or punishment of offences, or relating to any proceedings before the House of Representatives or before any Committee thereof, or to any oath, affidavit, or affirmation for the purpose of legal proceedings in any other country or required by the laws of any other country to give validity to any instrument in writing designed to be used in that country.
 
@@ -129,6 +129,7 @@ Where an oath has been duly administered and taken, the fact that the person to 
 
 <details><summary>Amendment history</summary>
 
+- Section 6(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 6(3): amended, on 30 June 1998, by [section 2](../1998/81-oaths-and-declarations-amendment-act-1998.md#DLM428142) of the Oaths and Declarations Amendment Act 1998 (1998 No 81).
 
 </details>
@@ -544,7 +545,7 @@ The Governor-General may, by Order in Council, make regulations prescribing te r
 
 [s 9](#DLM314584)
 
-I, AB, of \[*insert place of abode and occupation*\], solemnly and sincerely declare that \[*insert facts*\].
+I, AB, of \[*place of abode and occupation*\], solemnly and sincerely declare that \[*insert facts*\].
 
 And I make this solemn declaration conscientiously believing the same to be true and by virtue of the Oaths and Declarations Act 1957.
 
@@ -594,7 +595,7 @@ Referees of the Disputes Tribunals established under the [Disputes Tribunals Act
 
 - Schedule 2: amended, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
 - Schedule 2: amended, on 1 July 2009, by [section 35](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001866) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
-- Schedule 2: amended, on 20 May 2004, pursuant to [section 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/45-hazardous-substances-identification-amendment-regulations-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+- Schedule 2: amended, on 20 May 2004, pursuant to [section 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
 - Schedule 2: amended, on 7 May 1999, by [section 2](../1999/43-oaths-and-declarations-amendment-act-1999.md#DLM24757) of the Oaths and Declarations Amendment Act 1999 (1999 No 43).
 - Schedule 2: amended, on 30 June 1998, by [section 3](../1998/81-oaths-and-declarations-amendment-act-1998.md#DLM428143) of the Oaths and Declarations Amendment Act 1998 (1998 No 81).
 - Schedule 2: amended, on 1 March 1989, by [section 82(2)](../1988/110-disputes-tribunals-act-1988.md#DLM134169) of the Disputes Tribunals Act 1988 (1988 No 110).
@@ -772,7 +773,7 @@ Statutory Declarations Act 1835 (5 and 6 Will 4, Ch 62)
 
 ### 1 General
 
-This is a reprint of the Oaths and Declarations Act 1957. The reprint incorporates all the amendments to the Act as at 1 July 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Oaths and Declarations Act 1957. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -813,6 +814,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
+
 Policing Act 2008 (2008 No 72): [section 130(4)](../2008/72-policing-act-2008.md#DLM1102383)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
@@ -825,7 +828,7 @@ Evidence Act 2006 (2006 No 69): [section 216](../2006/69-evidence-act-2006.md#DL
 
 Lawyers and Conveyancers Act 2006 (2006 No 1): [section 349](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367851)
 
-Judicature Amendment Act 2004 (2004 No 45): [section 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/45-hazardous-substances-identification-amendment-regulations-2004.md)
+Judicature Amendment Act 2004 (2004 No 45): [section 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md)
 
 Supreme Court Act 2003 (2003 No 53): [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md)
 
@@ -855,7 +858,7 @@ Judicature Amendment Act 1986 (1986 No 93): section 7(1)
 
 Acts Interpretation Amendment Act 1983 (1983 No 22): section 5(b)
 
-Maori Purposes Act 1982 (1982 No 124): [section 5](../1982/124-maori-purposes-act-1982.md#DLM63926)
+Maori Purposes Act 1982 (1982 No 124): [section 5(6)](../1982/124-maori-purposes-act-1982.md#DLM63926)
 
 District Courts Amendment Act 1979 (1979 No 125): [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md)
 
