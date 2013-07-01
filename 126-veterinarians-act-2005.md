@@ -9,9 +9,9 @@ assent: "2005-12-21"
 
 # Veterinarians Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/126-veterinarians-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/126-veterinarians-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/126-veterinarians-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/126/en/2012-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/126-veterinarians-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/126-veterinarians-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/126-veterinarians-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/126/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 December 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 21 December 2005
 
@@ -479,17 +479,25 @@ A person whose registration is cancelled or suspended must deliver his or her ce
 
 #### 21 Offences relating to registration
 
-(1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 who, for the purpose of obtaining registration (either for himself or herself or for any other person),—
+(1) Every person commits an offence and is liable on conviction to a fine not exceeding $10,000 who, for the purpose of obtaining registration (either for himself or herself or for any other person),—
 
 - (a) either orally or in writing makes a declaration or representation knowing it to be false or misleading in relation to a material particular; or
 - (b) provides to the Council or makes use of any document knowing it to contain a declaration or representation that is false or misleading in relation to a material particular; or
 - (c) provides to the Council or makes use of any document knowing that it is not genuine.
 
-(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 who claims to be registered under [section 12(2)](#DLM364242) if he or she is registered under [section 14](#DLM364245).
+(2) Every person commits an offence and is liable on conviction to a fine not exceeding $10,000 who claims to be registered under [section 12(2)](#DLM364242) if he or she is registered under [section 14](#DLM364245).
 
-(3) Every person who breaches [section 19](#DLM364252) without reasonable excuse commits an offence and is liable on summary conviction to a fine not exceeding $2,000.
+(3) Every person who breaches [section 19](#DLM364252) without reasonable excuse commits an offence and is liable on conviction to a fine not exceeding $2,000.
 
 1994 No 107 ss 24, 62(2)
+
+<details><summary>Amendment history</summary>
+
+- Section 21(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 21(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 21(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### Register of veterinarians and other registered persons
 
@@ -556,9 +564,15 @@ A person whose registration is cancelled or suspended must deliver his or her ce
 
 (4) A notification under subsection (3) must be in writing (which may include by way of fax, email, or other electronic means) and made no later than 1 month after the information in the register is no longer current.
 
-(5) Every person who breaches subsection (3) without reasonable excuse commits an offence and is liable on summary conviction to a fine not exceeding $500.
+(5) Every person who breaches subsection (3) without reasonable excuse commits an offence and is liable on conviction to a fine not exceeding $500.
 
 1994 No 107 s 18
+
+<details><summary>Amendment history</summary>
+
+- Section 23(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM364259"></a>
 
@@ -686,11 +700,18 @@ A person whose practising certificate is cancelled or suspended must deliver his
 
 #### 31 Offences relating to practising certificates
 
-(1) Every registered person who practises as a veterinarian without holding a current practising certificate commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+(1) Every registered person who practises as a veterinarian without holding a current practising certificate commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
-(2) Every person who breaches [section 29](#DLM364266) without reasonable excuse commits an offence and is liable on summary conviction to a fine not exceeding $2,000.
+(2) Every person who breaches [section 29](#DLM364266) without reasonable excuse commits an offence and is liable on conviction to a fine not exceeding $2,000.
 
 1994 No 107 ss 6(2), 62(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 31(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 31(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM364270"></a>
 
@@ -706,9 +727,15 @@ A person whose practising certificate is cancelled or suspended must deliver his
 - (b) any words, initials, or abbreviations that are intended to cause, or that may reasonably cause, any person to believe that the person using those words, initials, or abbreviations is a veterinarian; or
 - (c) the word “veterinary” with any words, initials, or abbreviations that are intended to cause, or that may reasonably cause, any person to believe that the person using the word “veterinary” with those words, initials, or abbreviations is a veterinarian.
 
-(2) Every person who breaches subsection (1) commits an offence, and is liable on summary conviction to a fine not exceeding $10,000.
+(2) Every person who breaches subsection (1) commits an offence, and is liable on conviction to a fine not exceeding $10,000.
 
 1994 No 107 s 4
+
+<details><summary>Amendment history</summary>
+
+- Section 32(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM364272"></a>
 
@@ -716,9 +743,15 @@ A person whose practising certificate is cancelled or suspended must deliver his
 
 (1) No person, other than a specialist, may use in connection with his or her business, trade, employment, calling, or profession any words, initials, or abbreviations of the title “specialist” that are intended to cause, or that may reasonably cause, any person to believe that the person using those words, initials, or abbreviations is a specialist.
 
-(2) Every person who breaches subsection (1) commits an offence, and is liable on summary conviction to a fine not exceeding $10,000.
+(2) Every person who breaches subsection (1) commits an offence, and is liable on conviction to a fine not exceeding $10,000.
 
 1994 No 107 s 5
+
+<details><summary>Amendment history</summary>
+
+- Section 33(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM364273"></a>
 
@@ -855,12 +888,18 @@ In the performance and exercise of its decision-making functions and powers unde
 
 (3) No person is required to produce to a committee any papers, records, documents, or things if compliance with that requirement would be in breach of an obligation of secrecy or non-disclosure imposed on the person by an enactment (other than the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)).
 
-(4) Every person commits an offence, and is liable on summary conviction to a fine not exceeding $10,000, who, when required to comply with a notice given under [section 41](#DLM364285),—
+(4) Every person commits an offence, and is liable on conviction to a fine not exceeding $10,000, who, when required to comply with a notice given under [section 41](#DLM364285),—
 
 - (a) refuses or fails without reasonable excuse to comply with the notice; or
 - (b) knowingly or recklessly provides information that is false or misleading in any material particular.
 
 2003 No 48 [s 78](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203884)
+
+<details><summary>Amendment history</summary>
+
+- Section 42(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM364287"></a>
 
@@ -1053,9 +1092,15 @@ For the purposes of a disciplinary hearing, the Council has the powers of a comm
 
 (4) Subsection (2)(b)(iii) does not apply in relation to the publication of the effect of an order under [section 54(2)](#DLM364604).
 
-(5) Every person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 who, without lawful excuse, breaches any order made by the Council under subsection (2).
+(5) Every person commits an offence and is liable on conviction to a fine not exceeding $10,000 who, without lawful excuse, breaches any order made by the Council under subsection (2).
 
 1994 No 107 s 34
+
+<details><summary>Amendment history</summary>
+
+- Section 49(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM364297"></a>
 
@@ -1472,7 +1517,7 @@ On an appeal under [section 64](#DLM364620), the District Court may order any pa
 
 (2) The appeal must be heard and determined in accordance with the appropriate rules of court.
 
-(3) [Part 4](../1957/87-summary-proceedings-act-1957.md#DLM312656) of the Summary Proceedings Act 1957 (together with the other provisions of that Act that are applied in that Part) applies to the appeal—
+(3) [Part 6](../2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Criminal Procedure Act 2011 applies to the appeal—
 
 - (a) so far as it is applicable and with all necessary modifications; but
 - (b) only so far as it relates to appeals on questions of law.
@@ -1480,6 +1525,12 @@ On an appeal under [section 64](#DLM364620), the District Court may order any pa
 (4) Subsection (3) overrides subsection (2).
 
 1994 No 107 s 60
+
+<details><summary>Amendment history</summary>
+
+- Section 72(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM364629"></a>
 
@@ -2384,7 +2435,7 @@ The Council, for the purpose of providing superannuation or retirement allowance
 
 ### 1 General
 
-This is a reprint of the Veterinarians Act 2005. The reprint incorporates all the amendments to the Act as at 12 December 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Veterinarians Act 2005. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -2426,6 +2477,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Veterinarians Amendment Act 2012](../2012/116-veterinarians-amendment-act-2012.md#DLM4989116) (2012 No 116)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
 
