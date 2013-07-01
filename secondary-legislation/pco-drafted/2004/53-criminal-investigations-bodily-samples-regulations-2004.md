@@ -10,9 +10,9 @@ gazetted: "2004-03-18"
 
 # Criminal Investigations (Bodily Samples) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/53-criminal-investigations-bodily-samples-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/53-criminal-investigations-bodily-samples-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/53-criminal-investigations-bodily-samples-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/53/en/2011-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/53-criminal-investigations-bodily-samples-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/53-criminal-investigations-bodily-samples-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/53-criminal-investigations-bodily-samples-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/53/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2011
+**Version as at:** 1 July 2013
 
 Silvia Cartwright, Governor-General
 
@@ -368,7 +368,7 @@ I consent to give a bodily sample (please write “yes” or “no”)
 
 You and your parent\* are being asked to consent to the taking of a bodily sample from you because—
 
-- it is believed that you have or may have committed the indictable offence of \[*specify indictable offence*\]; and
+- it is believed that you have or may have committed the offence of \[*specify offence*\]; and
 - there are reasonable grounds to believe that analysis of a bodily sample would tend to confirm or disprove your involvement in the commission of that offence.
 
 |  |
@@ -548,6 +548,7 @@ I consent to a bodily sample being taken from \[*specify name of suspect*\] (ple
 
 <details><summary>Amendment history</summary>
 
+- Schedule form 2: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Schedule form 2: amended, on 5 December 2011, by [regulation 4](../2011/314-criminal-investigations-bodily-samples-amendment-regulations-2011.md#DLM3983305) of the Criminal Investigations (Bodily Samples) Amendment Regulations 2011 (SR 2011/314).
 - Schedule form 2: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Schedule form 2: amended, on 1 October 2008, pursuant to [section 116(a)(vii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
@@ -1059,7 +1060,7 @@ Dated at \[*place*\] this \[*date*\] day of \[*month*\] 20
 
 You and your parent\* are being asked to consent to the taking of a mouth swab from you in order to obtain a buccal sample because—
 
-- it is believed that you have or may have committed the indictable offence of \[*specify indictable offence*\] for which you may not be lawfully prosecuted; and
+- it is believed that you have or may have committed the offence of \[*specify offence*\] for which you may not be lawfully prosecuted; and
 - there are reasonable grounds to believe that analysis of a buccal sample would tend to confirm or disprove your involvement in the commission of that offence.
 
 |  |
@@ -1179,6 +1180,7 @@ I consent to the taking of a buccal sample from \[*specify name of suspect*\] (p
 
 <details><summary>Amendment history</summary>
 
+- Schedule form 5: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Schedule form 5: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Schedule form 5: amended, on 1 October 2008, pursuant to [section 116(a)(vii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Schedule form 5: amended, on 1 October 2008, pursuant to [section 116(d)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
@@ -2432,7 +2434,7 @@ Date of notification in *Gazette*: 18 March 2004.
 
 ### 1 General
 
-This is a reprint of the Criminal Investigations (Bodily Samples) Regulations 2004. The reprint incorporates all the amendments to the regulations as at 5 December 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Criminal Investigations (Bodily Samples) Regulations 2004. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2472,6 +2474,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Criminal Investigations (Bodily Samples) Amendment Regulations 2011](../2011/314-criminal-investigations-bodily-samples-amendment-regulations-2011.md#DLM3983331) (SR 2011/314)
 
