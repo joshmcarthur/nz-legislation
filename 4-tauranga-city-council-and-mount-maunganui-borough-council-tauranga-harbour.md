@@ -9,9 +9,9 @@ assent: "1972-09-14"
 
 # Tauranga City Council and Mount Maunganui Borough Council (Tauranga Harbour Bridge) Empowering Act 1972
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1972/4-tauranga-city-council-and-mount-maunganui-borough-council-tauranga-harbour.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1972/4-tauranga-city-council-and-mount-maunganui-borough-council-tauranga-harbour.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1972/4-tauranga-city-council-and-mount-maunganui-borough-council-tauranga-harbour.md) · [Official version](https://www.legislation.govt.nz/act/local/1972/4/en/1985-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1972/4-tauranga-city-council-and-mount-maunganui-borough-council-tauranga-harbour.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1972/4-tauranga-city-council-and-mount-maunganui-borough-council-tauranga-harbour.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1972/4-tauranga-city-council-and-mount-maunganui-borough-council-tauranga-harbour.md) · [Official version](https://www.legislation.govt.nz/act/local/1972/4/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 April 1985
+**Version as at:** 1 July 2013
 
 **Assent:** 14 September 1972
 
@@ -422,7 +422,13 @@ All disputes arising from time to time between the united Authorities and any lo
 
 #### 25 Offences
 
-Every person commits an offence against this Act and shall be liable on summary conviction to a fine not exceeding $100 who without lawful excuse acts in contravention of or fails to comply in any respect with any provision of this Act or of any regulations or bylaws for the time being in force under this Act.
+Every person commits an offence against this Act and shall be liable on conviction to a fine not exceeding $100 who without lawful excuse acts in contravention of or fails to comply in any respect with any provision of this Act or of any regulations or bylaws for the time being in force under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 25: amended, on 1 July 2013, by [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM71345"></a>
 
@@ -600,7 +606,7 @@ This Act may be cited as the Tauranga City Council and Mount Maunganui Borough C
 
 ### 1 General
 
-This is a reprint of the Tauranga City Council and Mount Maunganui Borough Council (Tauranga Harbour Bridge) Empowering Act 1972. The reprint incorporates all the amendments to the Act as at 4 April 1985, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Tauranga City Council and Mount Maunganui Borough Council (Tauranga Harbour Bridge) Empowering Act 1972. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -640,5 +646,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Tauranga City Council and Mount Maunganui Borough Council (Tauranga Harbour Bridge) Empowering Amendment Act 1985 (1985 No 3 (L))
