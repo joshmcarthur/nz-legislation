@@ -10,9 +10,9 @@ gazetted: "2010-08-12"
 
 # Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2013-02-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 February 2013
+**Version as at:** 1 July 2013
 
 Anand Satyanand, Governor-General
 
@@ -1302,6 +1302,7 @@ Citizens of the following countries, but only if the person concerned is seeking
 - (8) Bulgaria:
 - (9) Canada:
 - (10) Chile:
+- (10A) Croatia:
 - (11) Cyprus:
 - (12) Czech Republic:
 - (13) Denmark:
@@ -1352,6 +1353,7 @@ Citizens of the following countries, but only if the person concerned is seeking
 - Schedule 2 heading: amended, at 2 am on 29 November 2010, by [regulation 33(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317351) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 - Schedule 2 heading: substituted, at 2 am on 29 November 2010, by [regulation 33(2)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317351) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 - Schedule 2 clause 4: substituted, at 2 am on 29 November 2010, by [regulation 33(3)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317351) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Schedule 2 clause 8: amended, on 1 July 2013, by [regulation 4](../2013/229-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM5207517) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2013 (SR 2013/229).
 
 </details>
 
@@ -1539,7 +1541,7 @@ Date of notification in *Gazette*: 12 August 2010.
 
 ### 1 General
 
-This is a reprint of the Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010. The reprint incorporates all the amendments to the regulations as at 19 February 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1579,6 +1581,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2013](../2013/229-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM5207509) (SR 2013/229)
 
 [Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2013](../2013/6-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2013.md#DLM5017906) (SR 2013/6)
 
