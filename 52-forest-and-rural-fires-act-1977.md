@@ -9,9 +9,9 @@ assent: "1977-11-21"
 
 # Forest and Rural Fires Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/52-forest-and-rural-fires-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/52-forest-and-rural-fires-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/52/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/52-forest-and-rural-fires-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/52-forest-and-rural-fires-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/52/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2011
+**Version as at:** 1 July 2013
 
 **Assent:** 21 November 1977
 
@@ -1543,7 +1543,7 @@ Every Fire Authority of a rural fire district shall periodically cause an estima
 
 (1) Any person—
 
-- (a) upon whom a levy is imposed under [section 45](#DLM443520) or [section 46](#DLM443524) or [section 46A](#DLM443528), or who is liable to meet the levy; or
+- (a) upon whom a levy is imposed under [section 45](#DLM443520) or [section 46](#DLM443524) or [section 46A](#DLM443528), or who is liable to meet the levy—
 - (b) *\[Repealed\]*
 
 may at any time within 1 month after notice of the levy or determination has been given to him, request the National Rural Fire Officer to appoint a Rural Fire Mediator to give in the public interest a final decision regarding the requirements of the levy or determination.
@@ -1671,7 +1671,7 @@ provided that nothing in this subsection shall relieve any of them against or in
 
 - (a) that the provisions made were in accordance with—
   - (i) a fire plan approved by the Crown or by the Fire Authority; or
-  - (ii) an operational instruction issued pursuant to [section 27A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Fire Service Act 1975; or
+  - (ii) an operational instruction issued pursuant to [section 27A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Fire Service Act 1975; and
   - (iii) *\[Repealed\]*
 - (b) that the officers, servants, members, or employees had complied with all relevant requirements and instructions of the Crown or the National Commander or the National Rural Fire Officer or the Fire Authority or the brigade.
 
@@ -1827,22 +1827,22 @@ Any local authority or other public body which owns or controls any land on whic
 - (f) fails without reasonable excuse to provide any information or deliver any return as and when required by the National Rural Fire Officer, pursuant to any provision of this Act:
 - (g) provides any information or makes any return pursuant to this Act which to that person's knowledge is false in any material particular.
 
-(2) Every person who commits an offence against [section 20](#DLM443328) or [section 21](#DLM443332) shall be liable on summary conviction—
+(2) Every person who commits an offence against [section 20](#DLM443328) or [section 21](#DLM443332) shall be liable on conviction—
 
 - (a) in the case of an individual, to imprisonment for a period not exceeding 6 months, or to a fine not exceeding $2,000; and, if the offence is a continuing one, to a further fine not exceeding $200 for every day during which the offence continues:
 - (b) in the case of a body corporate, to a fine not exceeding $10,000, and, if the offence is a continuing one, to a further fine not exceeding $1,000 for every day during which the offence continues.
 
-(3) Every person who commits an offence against any of [sections 23](#DLM443337), [25](#DLM443353), [26](#DLM443362) and [40](#DLM443507) shall be liable on summary conviction—
+(3) Every person who commits an offence against any of [sections 23](#DLM443337), [25](#DLM443353), [26](#DLM443362) and [40](#DLM443507) shall be liable on conviction—
 
 - (a) in the case of an individual, to imprisonment for a period not exceeding 2 months, or to a fine not exceeding $1,500; and, if the offence is a continuing one, to a further fine not exceeding $150 for every day during which the offence continues:
 - (b) in the case of a body corporate, to a fine not exceeding $7,500, and, if the offence is a continuing one, to a further fine not exceeding $750 for every day during which the offence continues.
 
-(4) Every person who commits an offence under any other provision of this Act, being a provision in respect of which no penalty is otherwise provided for, shall be liable on summary conviction—
+(4) Every person who commits an offence under any other provision of this Act, being a provision in respect of which no penalty is otherwise provided for, shall be liable on conviction—
 
 - (a) in the case of an individual, to imprisonment for a period not exceeding 1 month, or to a fine not exceeding $400, or to both such imprisonment and such fine; and, if the offence is a continuing one, to a further fine not exceeding $40 for every day during which the offence continues:
 - (b) in the case of a body corporate, to a fine not exceeding $2,000, and, if the offence is a continuing one, to a further fine not exceeding $200 for every day during which the offence continues.
 
-(5) Every person who is convicted of any offence against this Act shall be liable for any costs, loss, damage or expense that is incurred or suffered by any Fire Authority and is caused by the act constituting the offence in addition to the penalty for the offence, and the amount payable in respect of that liability may, on application to the court by the informant or Fire Authority, be awarded by the court in fixing the penalty and may be recovered as a fine. In assessing the amount so payable the court may take into account the costs and other expenses incurred in the investigation of the act constituting the offence and in remedying the damage caused by that act and all other relevant factors.
+(5) Every person who is convicted of any offence against this Act shall be liable for any costs, loss, damage or expense that is incurred or suffered by any Fire Authority and is caused by the act constituting the offence in addition to the penalty for the offence, and the amount payable in respect of that liability may, on application to the court by the prosecutor or Fire Authority, be awarded by the court in fixing the penalty and may be recovered as a fine. In assessing the amount so payable the court may take into account the costs and other expenses incurred in the investigation of the act constituting the offence and in remedying the damage caused by that act and all other relevant factors.
 
 (6) Where any money is recovered under section 58 of the National Parks Act 1952 or under [section 105](66-reserves-act-1977.md#DLM445023) of the Reserves Act 1977 or under any other enactment in respect of any costs, loss, damage or expense incurred or suffered by a Fire Authority in extinguishing or attempting to extinguish any fire, the money so recovered shall be paid to the Fire Authority.
 
@@ -1860,6 +1860,10 @@ Any local authority or other public body which owns or controls any land on whic
 - Section 61(1)(f): added, on 1 December 1989, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/120-forest-and-rural-fires-amendment-act-1989.md) of the Forest and Rural Fires Amendment Act 1989 (1989 No 120).
 - Section 61(1)(f): amended, on 2 September 1996, by section 19(b) of the Forest and Rural Fires Amendment Act 1996 (1996 No 123).
 - Section 61(1)(g): added, on 1 December 1989, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/120-forest-and-rural-fires-amendment-act-1989.md) of the Forest and Rural Fires Amendment Act 1989 (1989 No 120).
+- Section 61(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 61(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 61(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 61(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 61(6): amended, on 1 April 1978, pursuant to [section 125(1)](66-reserves-act-1977.md#DLM445092) of the Reserves Act 1977 (1977 No 66).
 - Section 61(7): repealed, on 1 April 1987, by [section 32(1)](../1986/124-state-owned-enterprises-act-1986.md#DLM98437) of the State-Owned Enterprises Act 1986 (1986 No 124).
 
@@ -1867,11 +1871,15 @@ Any local authority or other public body which owns or controls any land on whic
 
 <a id="DLM443603"></a>
 
-#### 62 Time within which information may be laid
+#### 62 Time within which charging document must be filed
 
-Notwithstanding anything in the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), any information in respect of any offence against this Act or any regulation under this Act may be laid at any time within 12 months from the date of the discovery of the offence.
+Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this Act or any regulations made under it ends on the date that is 12 months after the date on which the offence was discovered.
 
-1955 No 44 s 58
+<details><summary>Amendment history</summary>
+
+- Section 62: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM443604"></a>
 
@@ -1988,7 +1996,7 @@ The New Zealand Fire Service Commission shall, in its annual report under [secti
 
 (1) The Governor-General may from time to time, by Order in Council, make regulations for any purpose for which regulations are contemplated by this Act, and may make all such other regulations as may be necessary or expedient for giving effect to this Act and for the due administration thereof:
 
-provided that where no such regulations have been made, and in cases where any such regulations do not apply, the National Rural Fire Authority may give such directions by way of fire control measures as he considers necessary and appropriate, and such directions shall have the force of regulations under this Act.
+provided that where no such regulations have been made, and in cases where any such regulations do not apply, the National Rural Fire Authority may give such directions by way of fire control measures as it considers necessary and appropriate, and such directions shall have the force of regulations under this Act.
 
 (2) Without limiting the general power hereinbefore conferred, it is hereby declared that regulations may be made under this section for all or any of the following purposes:
 
@@ -2062,7 +2070,7 @@ The following enactments are hereby repealed:
 
 ### 1 General
 
-This is a reprint of the Forest and Rural Fires Act 1977. The reprint incorporates all the amendments to the Act as at 1 April 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Forest and Rural Fires Act 1977. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2102,6 +2110,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3): [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476)
 
