@@ -10,9 +10,9 @@ gazetted: "2000-02-29"
 
 # Fisheries (South Tasman Rise Orange Roughy Fishery) Regulations 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/11-fisheries-south-tasman-rise-orange-roughy-fishery-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/11-fisheries-south-tasman-rise-orange-roughy-fishery-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/11-fisheries-south-tasman-rise-orange-roughy-fishery-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/11/en/2000-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/11-fisheries-south-tasman-rise-orange-roughy-fishery-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/11-fisheries-south-tasman-rise-orange-roughy-fishery-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/11-fisheries-south-tasman-rise-orange-roughy-fishery-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/11/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2000
+**Version as at:** 1 July 2013
 
 Michael Hardie Boys, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry of Fisheries.
+These regulations are administered by the Ministry for Primary Industries.
 
 Pursuant to [section 297](../../../act/public/1996/88-fisheries-act-1996.md#DLM399599) of the Fisheries Act 1996, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -239,7 +239,13 @@ The chief executive may require an applicant to provide, in such form as the chi
 - (d) the person fails to comply with any conditions of an authorisation issued under [regulation 16](#DLM2459); or
 - (e) the person engages in trawling or other demersal fishing in the high seas area of the South Tasman Rise while the fishery is closed under [regulation 7](#DLM2450).
 
-(2) A person who commits an offence against this regulation is liable on summary conviction to a fine not exceeding $100,000.
+(2) A person who commits an offence against this regulation is liable on conviction to a fine not exceeding $100,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM2462"></a>
 
@@ -268,24 +274,6 @@ The Fisheries (South Tasman Rise Orange Roughy Fishery) Regulations 1999 (SR 199
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-<a id="DLM2469"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 March 2000, are intended to give effect to the Arrangement Between the Government of New Zealand and the Government of Australia for the Conservation and Management of Orange Roughy on the South Tasman Rise.
-
-The regulations give effect to the Arrangement by—
-
-- setting out the annual catch limit agreed by the Parties for the season beginning on 1 March 2000, which is 500 greenweight tonnes:
-- providing for the chief executive to notify in the *Gazette* the annual catch limit for subsequent seasons:
-- providing for the chief executive to notify in the same way any agreed variations to an annual catch limit:
-- prohibiting trawling and other demersal fishing in the high seas area of the South Tasman Rise without an authorisation issued under *[regulation 16](#DLM2459)* or issued by a Party other than New Zealand:
-- prohibiting the landing in New Zealand of fish or aquatic life taken by trawling or other demersal fishing in the high seas area of the South Tasman Rise without an authorisation issued under *[regulation 16](#DLM2459)* or issued by a Party other than New Zealand:
-- prohibiting the transhipment, other than in port, of fish or aquatic life taken by trawling or other demersal fishing in the high seas area of the South Tasman Rise:
-- providing a fine not exceeding $100,000 for offences against the regulations.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 29 February 2000.
@@ -294,9 +282,9 @@ Date of notification in *Gazette*: 29 February 2000.
 
 ### 1 General
 
-This is a reprint of the Fisheries (South Tasman Rise Orange Roughy Fishery) Regulations 2000. The reprint incorporates all the amendments to the regulations as at 1 March 2000, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (South Tasman Rise Orange Roughy Fishery) Regulations 2000. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -306,7 +294,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -334,3 +322,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
