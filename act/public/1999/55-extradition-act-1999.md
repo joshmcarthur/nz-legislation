@@ -9,9 +9,9 @@ assent: "1999-05-20"
 
 # Extradition Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/55-extradition-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/55-extradition-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/55-extradition-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/55/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/55-extradition-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/55-extradition-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/55-extradition-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/55/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 20 May 1999
 
@@ -477,7 +477,7 @@ must be transmitted to the Minister of Justice.
 
 (3) Despite [section 46(1) and (2)](../1957/87-summary-proceedings-act-1957.md#DLM311662) of the Summary Proceedings Act 1957 (as applied by [section 157](../1957/87-summary-proceedings-act-1957.md#DLM313185) of that Act) and [section 28(2)](../2000/38-bail-act-2000.md#DLM68942) of the Bail Act 2000, a decision under this Part to remand a person in custody or on bail may be made only by a Judge.
 
-(4) *\[Repealed\]*
+(4) The enactments (other than this Act, its provisions, Parts, and regulations made under it) specified in this section must be read as they read immediately before the commencement date as defined in [section 394](../2011/81-criminal-procedure-act-2011.md#DLM3865811) of the Criminal Procedure Act 2011.
 
 1965 No 44 s 8(1), (4)
 
@@ -488,7 +488,7 @@ must be transmitted to the Minister of Justice.
 - Section 22(1)(b)(iii): substituted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 22(3): substituted, on 19 December 2002, by [section 6](../2002/64-extradition-amendment-act-no-2-2002.md#DLM168760) of the Extradition Amendment Act (No 2) 2002 (2002 No 64).
 - Section 22(3): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
-- Section 22(4): repealed, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
+- Section 22(4): inserted, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -517,11 +517,17 @@ must be transmitted to the Minister of Justice.
 
 - (d) the court may from time to time, in its discretion, extend any time fixed by it under paragraph (c)(ii).
 
+(5) In subsection (3),—
+
+- (a) [section 31](../2000/38-bail-act-2000.md#DLM68947) of the Bail Act 2000 must be read as it read immediately before [section 7](../2011/82-bail-amendment-act-2011.md#DLM4057411) of the Bail Amendment Act 2011 came into force; and
+- (b) [section 49](../2000/38-bail-act-2000.md#DLM68989) of the Bail Act 2000 must be read as it read immediately before the commencement date as defined in [section 394](../2011/81-criminal-procedure-act-2011.md#DLM3865811) of the Criminal Procedure Act 2011.
+
 1965 No 44 s 8(2), (3)
 
 <details><summary>Amendment history</summary>
 
 - Section 23(3): substituted, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
+- Section 23(5): inserted, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -625,6 +631,13 @@ the court may adjourn the hearing for such period as it considers reasonable to 
 
 (4) If the court is not satisfied under [section 24](#DLM26227) that the person is eligible for surrender, it must discharge the person unless under [section 70(1)](#DLM26755) it orders that the person continue to be detained, or issues a warrant for the arrest and detention of the person, pending the determination of an appeal under [Part 8](#DLM26746).
 
+(5) Enactments other than this Act and its provisions that are specified in subsection (1)(a) must be read as they read immediately before the commencement date as defined in [section 394](../2011/81-criminal-procedure-act-2011.md#DLM3865811) of the Criminal Procedure Act 2011.
+
+(6) In subsection (3),—
+
+- (a) [section 31](../2000/38-bail-act-2000.md#DLM68947) of the Bail Act 2000 must be read as it read immediately before [section 7](../2011/82-bail-amendment-act-2011.md#DLM4057411) of the Bail Amendment Act 2011 came into force; and
+- (b) [section 52](../2000/38-bail-act-2000.md#DLM68993) of the Bail Act 2000 must be read as it read immediately before the commencement date as defined in [section 394](../2011/81-criminal-procedure-act-2011.md#DLM3865811) of the Criminal Procedure Act 2011.
+
 1965 No 44 s 10
 
 <details><summary>Amendment history</summary>
@@ -632,6 +645,8 @@ the court may adjourn the hearing for such period as it considers reasonable to 
 - Section 26(1)(a): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Section 26(1)(a): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 26(3): substituted, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
+- Section 26(5): inserted, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 26(6): inserted, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -679,6 +694,13 @@ until such time as the person can, without such danger or risk, be detained in a
 
 (6) If the court grants bail to the person, the court may impose any conditions of bail that the court thinks fit in addition to any conditions that the court may impose under subsections (1) to (3) of [section 31](../2000/38-bail-act-2000.md#DLM68947) of the Bail Act 2000 (as applied by [section 52](../2000/38-bail-act-2000.md#DLM68993) of that Act).
 
+(7) Enactments other than this Act and its provisions that are specified in subsection (2)(a) must be read as they read immediately before the commencement date as defined in [section 394](../2011/81-criminal-procedure-act-2011.md#DLM3865811) of the Criminal Procedure Act 2011.
+
+(8) In subsection (6),—
+
+- (a) [section 31](../2000/38-bail-act-2000.md#DLM68947) of the Bail Act 2000 must be read as it read immediately before [section 7](../2011/82-bail-amendment-act-2011.md#DLM4057411) of the Bail Amendment Act 2011 came into force; and
+- (b) [section 52](../2000/38-bail-act-2000.md#DLM68993) of the Bail Act 2000 must be read as it read immediately before the commencement date as defined in [section 394](../2011/81-criminal-procedure-act-2011.md#DLM3865811) of the Criminal Procedure Act 2011.
+
 Extradition Act 1988 s 18 (Aust)
 
 <details><summary>Amendment history</summary>
@@ -686,6 +708,8 @@ Extradition Act 1988 s 18 (Aust)
 - Section 28(2)(a): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Section 28(2)(a): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 28(6): substituted, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
+- Section 28(7): inserted, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 28(8): inserted, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1078,30 +1102,23 @@ Fugitive Offenders Act 1881 s 16 (Imp); Extradition Act 1988 s 29 (Aust)
 
 (1) In proceedings under this Part, except as expressly provided in this Act or in regulations made under [section 102](#DLM27318),—
 
-- (a) the court has the same jurisdiction and powers, and must conduct the proceedings in the same manner, as if the person were charged with a summary offence alleged to have been committed within the jurisdiction of New Zealand; and
+- (a) the court has the same jurisdiction and powers under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) as if the proceedings were in respect of a charge for a category 2 offence committed within the jurisdiction of New Zealand:
 - (b) the following provisions apply to the proceedings, so far as applicable and with the necessary modifications:
-  - (i) [Part 2](../1957/87-summary-proceedings-act-1957.md#DLM311185) and [sections 203](../1957/87-summary-proceedings-act-1957.md#DLM314068), [204](../1957/87-summary-proceedings-act-1957.md#DLM314078), and [206](../1957/87-summary-proceedings-act-1957.md#DLM314081) of the Summary Proceedings Act 1957:
-  - (ii) [Parts 1](../2000/38-bail-act-2000.md#DLM68901) (except [sections 9 to 12](../2000/38-bail-act-2000.md#DLM68906)), [2](../2000/38-bail-act-2000.md#DLM68930), and [3](../2000/38-bail-act-2000.md#DLM68985) of the Bail Act 2000:
+  - (i) [sections 14](../2011/81-criminal-procedure-act-2011.md#DLM3360057), [35](../2011/81-criminal-procedure-act-2011.md#DLM3360079), [157 to 175](../2011/81-criminal-procedure-act-2011.md#DLM3360268), [subpart 3](../2011/81-criminal-procedure-act-2011.md#DLM3360327) of Part 5, and [sections 365](../2011/81-criminal-procedure-act-2011.md#DLM3360580) and [379](../2011/81-criminal-procedure-act-2011.md#DLM3360596) of the Criminal Procedure Act 2011 and any relevant rules of court (including those relating to service) made under that Act:
+  - (ii) [Parts 1](../2000/38-bail-act-2000.md#DLM68901) (except [sections 9 to 12](../2000/38-bail-act-2000.md#DLM68906)), [2](../2000/38-bail-act-2000.md#DLM68930), and [3](../2000/38-bail-act-2000.md#DLM68938) of the Bail Act 2000:
   - (iii) [sections 38 to 44](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224509) of the Criminal Procedure (Mentally Impaired Persons) Act 2003.
 
-(2) Despite [section 4](../1957/87-summary-proceedings-act-1957.md#DLM311140) of the Summary Proceedings Act 1957, a District Court presided over by 1 or more Justices or 1 or more Community Magistrates does not have jurisdiction to conduct proceedings under this Part.
+(2) A District Court presided over by 1 or more Justices or 1 or more Community Magistrates does not have jurisdiction to conduct proceedings under this Part.
 
-(3) Despite [section 46(1) and (2)](../1957/87-summary-proceedings-act-1957.md#DLM311662) of the Summary Proceedings Act 1957 and [section 28(2)](../2000/38-bail-act-2000.md#DLM68942) of the Bail Act 2000, a decision under this Part to remand a person in custody or on bail may be made only by a Judge.
+(3) Despite [section 168](../2011/81-criminal-procedure-act-2011.md#DLM3360288) of the Criminal Procedure Act 2011, and [section 27(2)](../2000/38-bail-act-2000.md#DLM68940) of the Bail Act 2000, a decision under this Part to remand a person in custody or on bail may be made only by a Judge.
 
-(4) *\[Repealed\]*
-
-(5) [Section 184T](../1957/87-summary-proceedings-act-1957.md#DLM2185875) of the Summary Proceedings Act 1957 and [sections 52 to 54](../2000/38-bail-act-2000.md#DLM68993) of the Bail Act 2000 apply, so far as applicable and with the necessary modifications, to a person who is detained under any of [sections 46](#DLM26287), [53](#DLM26706), or [54](#DLM26710).
+(4) [Sections 167 to 169](../2011/81-criminal-procedure-act-2011.md#DLM3360287) of the Criminal Procedure Act 2011 and [sections 28](../2000/38-bail-act-2000.md#DLM68942), [30 to 33](../2000/38-bail-act-2000.md#DLM68944), [35](../2000/38-bail-act-2000.md#DLM68957), [37 to 39](../2000/38-bail-act-2000.md#DLM68959), [44](../2000/38-bail-act-2000.md#DLM68977), [45](../2000/38-bail-act-2000.md#DLM68979), and [52](../2000/38-bail-act-2000.md#DLM68993) of the Bail Act 2000 apply, so far as applicable and with the necessary modifications, to a person who is detained under any of [sections 46](#DLM26287), [53](#DLM26706), or [54](#DLM26710).
 
 Fugitive Offenders Act 1881 s 5 (Imp)
 
 <details><summary>Amendment history</summary>
 
-- Section 43(1)(b): substituted, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
-- Section 43(1)(b)(iii): substituted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
-- Section 43(3): substituted, on 19 December 2002, by [section 13](../2002/64-extradition-amendment-act-no-2-2002.md#DLM168768) of the Extradition Amendment Act (No 2) 2002 (2002 No 64).
-- Section 43(4): repealed, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
-- Section 43(5): substituted, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
-- Section 43(5): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 43: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1116,7 +1133,7 @@ Fugitive Offenders Act 1881 s 5 (Imp)
 - (a) is not bailable as of right; and
 - (b) may not go at large without bail.
 
-(3) If the court remands the person on bail, the court may impose any conditions of bail that the court thinks fit in addition to any conditions that the court may impose under subsections (1) to (3) of [section 31](../2000/38-bail-act-2000.md#DLM68947) of the Bail Act 2000.
+(3) If the court remands the person on bail, the court may impose any conditions of bail that the court thinks fit in addition to any conditions that the court may impose under [section 30(1), (2), and (4)](../2000/38-bail-act-2000.md#DLM68944) of the Bail Act 2000.
 
 (4) If a person has been arrested on a provisional arrest warrant and no warrant issued in the extradition country has been endorsed under [section 41](#DLM26273), the following provisions apply:
 
@@ -1128,6 +1145,7 @@ Fugitive Offenders Act 1881 s 16 (Imp); Extradition Act 1988 ss 32, 33 (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 44(3): substituted, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
+- Section 44(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1171,7 +1189,7 @@ Extradition Act 1988 s 34(4) (Aust)
 
 (1) If the court is satisfied that the person is eligible for surrender, the court must—
 
-- (a) issue a warrant for the detention of the person in a prison or other place authorised in accordance with [section 52](#DLM26702) of this Act or [section 184T(3)](../1957/87-summary-proceedings-act-1957.md#DLM2185875) of the Summary Proceedings Act 1957 pending the surrender of the person to the extradition country or the person's discharge according to law; and
+- (a) issue a warrant for the detention of the person in a prison or other place authorised in accordance with [section 52](#DLM26702) of this Act or [section 169](../2011/81-criminal-procedure-act-2011.md#DLM3360289) of the Criminal Procedure Act 2011 pending the surrender of the person to the extradition country or the person's discharge according to law; and
 - (b) inform the person that,—
   - (i) subject to [section 71](#DLM26756), the person will not be surrendered until the expiration of 15 days after the date of the issue of the warrant; and
   - (ii) during that time the person has the right to make an application for a writ of habeas corpus; and
@@ -1179,15 +1197,16 @@ Extradition Act 1988 s 34(4) (Aust)
 
 (2) If the court issues a warrant under subsection (1), the court may grant bail to the person.
 
-(3) If the court grants bail to the person, the court may impose any conditions of bail that the court thinks fit in addition to any conditions that the court may impose under subsections (1) to (3) of [section 31](../2000/38-bail-act-2000.md#DLM68947) of the Bail Act 2000 (as applied by [section 52](../2000/38-bail-act-2000.md#DLM68993) of that Act).
+(3) If the court grants bail to the person, the court may impose any conditions of bail that the court thinks fit in addition to any conditions that the court may impose under [section 30(1), (2), and (4)](../2000/38-bail-act-2000.md#DLM68944) of the Bail Act 2000.
 
 (4) If the court is not satisfied that the person is eligible for surrender, it must discharge the person, unless under [section 70(1)](#DLM26755) it orders that the person continue to be detained, or issues a warrant for the arrest and detention of the person, pending the determination of an appeal under [Part 8](#DLM26746).
 
 <details><summary>Amendment history</summary>
 
-- Section 46(1)(a): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 46(1)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 46(1)(a): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 46(3): substituted, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
+- Section 46(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1354,7 +1373,7 @@ until such time as the person can, without such danger or risk, be detained in a
 
 - (a) make a surrender order in respect of the person; or
 - (b) if the court is required to refer the case to the Minister under [section 48(1)](#DLM26292),—
-  - (i) issue a warrant for the detention of the person in a prison or other place authorised in accordance with [section 52](#DLM26702) of this Act or [section 184T(3)](../1957/87-summary-proceedings-act-1957.md#DLM2185875) of the Summary Proceedings Act 1957 pending surrender; and
+  - (i) issue a warrant for the detention of the person in a prison or other place authorised in accordance with [section 52](#DLM26702) of this Act or [section 169](../2011/81-criminal-procedure-act-2011.md#DLM3360289) of the Criminal Procedure Act 2011 pending surrender; and
   - (ii) record in writing the offence or offences in respect of which the person has consented to surrender; and
   - (iii) send to the Minister a copy of the warrant of detention and the record made under subparagraph (ii), together with a copy of the warrant and all other documents before the court in the case, and such report on the case as the court thinks fit.
 
@@ -1372,7 +1391,7 @@ Extradition Act 1988 s 33A (Aust)
 
 <details><summary>Amendment history</summary>
 
-- Section 53(2)(b)(i): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 53(2)(b)(i): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 53(2)(b)(i): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 
 </details>
@@ -1392,7 +1411,7 @@ but the person is liable to be detained in a prison because of a sentence of imp
 
 (2) If this subsection applies, the court must—
 
-- (a) issue a warrant for the detention of the person in a prison or other place authorised in accordance with [section 52](#DLM26702) of this Act or [section 184T(3)](../1957/87-summary-proceedings-act-1957.md#DLM2185875) of the Summary Proceedings Act 1957 pending the surrender of the person to the extradition country or the person's discharge according to law; and
+- (a) issue a warrant for the detention of the person in a prison or other place authorised in accordance with [section 52](#DLM26702) of this Act or [section 169](../2011/81-criminal-procedure-act-2011.md#DLM3360289) of the Criminal Procedure Act 2011 pending the surrender of the person to the extradition country or the person's discharge according to law; and
 - (b) record in writing the extradition offence or extradition offences in relation to which the court has determined that the person is eligible for surrender; and
 - (c) send to the Minister a copy of the warrant of detention and the record made under paragraph (b), together with a copy of all other documents before the court in the case, and such report of the case as the court thinks fit,—
 
@@ -1426,7 +1445,7 @@ but the person is liable to be detained in a prison because of a sentence of imp
 <details><summary>Amendment history</summary>
 
 - Section 54(1): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
-- Section 54(2)(a): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 54(2)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 54(2)(a): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 54(3): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 54(6): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
@@ -1731,49 +1750,31 @@ Extradition Act 1988 s 26(1) (Aust)
 
 <a id="DLM26747"></a>
 
-#### 68 Appeal on question of law only by way of case stated
+#### 68 Appeal on question of law only
 
-(1) This section applies if a District Court determines under [section 24](#DLM26227) or [section 45](#DLM26286) that a person is or is not eligible for surrender in relation to any offence or offences for which surrender is sought, and either party considers the determination erroneous in point of law.
+(1) This section applies if a District Court determines under [section 24](#DLM26227) or [45](#DLM26286) that a person is or is not eligible for surrender in relation to any offence or offences for which surrender is sought, and either party considers the determination erroneous in point of law.
 
-(2) If this section applies, the party may appeal against the determination to the High Court by way of case stated for the opinion of the High Court on a question of law only.
+(2) If this section applies, the party may appeal against the determination to the High Court on a question of law only.
 
-(3) To lodge an appeal the party must, within 15 days after the determination, file in the office of the court that made the determination a notice of appeal in the prescribed form.
-
-1957 No 87 [s 107(1), (2)](../1957/87-summary-proceedings-act-1957.md#DLM312658)
-
-<a id="DLM26748"></a>
-
-#### 69 Application to appeal of certain provisions of Summary Proceedings Act 1957 and Bail Act 2000
-
-(1) The following provisions of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) and the [Bail Act 2000](../2000/38-bail-act-2000.md#DLM68379) apply with any necessary modifications to an appeal under this Part as if it were an appeal under [Part 4](../2000/38-bail-act-2000.md#DLM68985) of that Act against the determination by a District Court of an information or complaint:
-
-- (a) [section 107(3) to (8)](../1957/87-summary-proceedings-act-1957.md#DLM312658) (Appeal on question of law only by way of case stated):
-- (b) [section 108](../1957/87-summary-proceedings-act-1957.md#DLM312661) (No appeal on ground of improper admission or rejection of evidence):
-- (c) [section 109](../1957/87-summary-proceedings-act-1957.md#DLM312662) (District Court Judge or Justice may refuse a case if appeal frivolous):
-- (d) [section 110](../1957/87-summary-proceedings-act-1957.md#DLM312663) (Certiorari not to be required when appeal upon case stated):
-- (e) [section 111](../1957/87-summary-proceedings-act-1957.md#DLM312664) (Case may be sent back for amendment):
-- (f) [section 113](../1957/87-summary-proceedings-act-1957.md#DLM312666) (Appeal on point of law may be removed into Court of Appeal):
-- (g) [section 123](../1957/87-summary-proceedings-act-1957.md#DLM312919) (Powers of Judge of High Court as to extension of time):
-- (h) *\[Repealed\]*
-- (i) [section 129](../1957/87-summary-proceedings-act-1957.md#DLM312951) (Abandonment of appeal):
-- (j) [section 130](../1957/87-summary-proceedings-act-1957.md#DLM312952) (Presentation of case by party in custody):
-- (k) section 131 (Power of High Court to direct rehearing of information or complaint):
-- (l) section 133 (Dismissal of appeal for non-prosecution):
-- (m) [section 134](../1957/87-summary-proceedings-act-1957.md#DLM312962) (Registrar to certify decision on appeal):
-- (n) section 136 (Custody of person after determination of appeal):
-- (o) [section 143](../1957/87-summary-proceedings-act-1957.md#DLM313119) (No court fees payable on appeal by person sentenced to detention):
-- (p) [section 144](../1957/87-summary-proceedings-act-1957.md#DLM313122) (Appeal to Court of Appeal).
-- (q) *\[Repealed\]*
-
-(2) [Section 47](../2000/38-bail-act-2000.md#DLM68983) of the Bail Act 2000 (which relates to the surrender of an appellant released on bail) applies with any necessary modifications to an appeal under this Part as if it were an appeal under [Part 4](../1957/87-summary-proceedings-act-1957.md#DLM312656) of the Summary Proceedings Act 1957 against the determination by a District Court of an information or complaint.
+(3) To lodge an appeal the party must, within 15 days after the determination, file in the office of the court to which the appeal is being taken a notice of appeal in the prescribed form.
 
 <details><summary>Amendment history</summary>
 
-- Section 69 heading: amended, on 19 December 2002, by [section 17(1)](../2002/64-extradition-amendment-act-no-2-2002.md#DLM168774) of the Extradition Amendment Act (No 2) 2002 (2002 No 64).
-- Section 69(1): amended, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
-- Section 69(1)(h): repealed, on 19 December 2002, by [section 17(2)](../2002/64-extradition-amendment-act-no-2-2002.md#DLM168774) of the Extradition Amendment Act (No 2) 2002 (2002 No 64).
-- Section 69(1)(q): repealed, on 19 December 2002, by [section 17(2)](../2002/64-extradition-amendment-act-no-2-2002.md#DLM168774) of the Extradition Amendment Act (No 2) 2002 (2002 No 64).
-- Section 69(2): added, on 19 December 2002, by [section 17(3)](../2002/64-extradition-amendment-act-no-2-2002.md#DLM168774) of the Extradition Amendment Act (No 2) 2002 (2002 No 64).
+- Section 68: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
+<a id="DLM26748"></a>
+
+#### 69 Application to appeal of Bail Act 2000 and Criminal Procedure Act 2011
+
+(1) [Section 59](../2000/38-bail-act-2000.md#DLM69603) of the Bail Act 2000 (which relates to the surrender of an appellant released on bail) applies with any necessary modifications to an appeal under this Part as if it were an appeal under [subpart 8](../2011/81-criminal-procedure-act-2011.md#DLM3360482) of Part 6 of the Criminal Procedure Act 2011 against the determination by a District Court of a charge for an offence.
+
+(2) [Subpart 8](../2011/81-criminal-procedure-act-2011.md#DLM3360482) of Part 6 of the Criminal Procedure Act 2011 applies as far as applicable with the necessary modifications to every appeal under this Part.
+
+<details><summary>Amendment history</summary>
+
+- Section 69: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1908,19 +1909,17 @@ Nothing in [section 25](#DLM26229) or [sections 74 to 76](#DLM26760) prevents th
 
 <a id="DLM26765"></a>
 
-#### 79 Depositions taken in New Zealand for use overseas
+#### 79 Evidence taken in New Zealand for use overseas
 
-(1) For the purposes of any request made by New Zealand for the surrender of a person from another country, a District Court Judge may, in the absence of the person accused or convicted of an offence, take depositions in the same manner, so far as applicable, as if that person were present and the proceedings were the committal hearing for an information for an indictable offence.
+(1) For the purpose of any request made by New Zealand for the surrender of a person from another country, a District Court may, in the absence of the person accused or convicted of an offence, take evidence in the same manner, so far as applicable, as the procedure set out for the taking of oral evidence under [sections 95 to 99](../2011/81-criminal-procedure-act-2011.md#DLM2568018) of the Criminal Procedure Act 2011.
 
-(2) For the purpose of taking depositions under subsection (1), the District Court Judge has the same jurisdiction and powers as if the proceedings were a hearing described in that subsection.
+(2) For the purposes of taking evidence under subsection (1), the District Court Judge has the same jurisdiction and powers as if the proceedings were the taking of oral evidence under [subpart 8](../2011/81-criminal-procedure-act-2011.md#DLM3360482) of Part 3 of the Criminal Procedure Act 2011.
 
-(3) Nothing in this section authorises the reception of any depositions referred to in subsection (1) in evidence against any person on his or her trial for any offence.
-
-1965 No 44 s 15(2), (3)
+(3) Nothing in this section authorises the reception of any evidence referred to in subsection (1) in evidence against any person on his or her trial for any offence.
 
 <details><summary>Amendment history</summary>
 
-- Section 79(1): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 79: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2345,7 +2344,8 @@ An extradition treaty made between New Zealand and another country after the com
 - (g) [section 101B](#DLM27306) of this Act:
 - (ga) [section 69](../2002/34-terrorism-suppression-act-2002.md#DLM153351) of the Terrorism Suppression Act 2002:
 - (h) [section 21](../2004/69-mercenary-activities-prohibition-act-2004.md#DLM304868) of the Mercenary Activities (Prohibition) Act 2004:
-- (i) [section 145C](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314406) of the Films, Videos, and Publications Classification Act 1993.
+- (i) [section 145C](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314406) of the Films, Videos, and Publications Classification Act 1993:
+- (j) [section 13](../2012/118-cultural-property-protection-in-armed-conflict-act-2012.md#DLM1559852) of the Cultural Property (Protection in Armed Conflict) Act 2012.
 
 <details><summary>Amendment history</summary>
 
@@ -2357,6 +2357,7 @@ An extradition treaty made between New Zealand and another country after the com
 - Section 101A(2)(ga): added, on 5 December 2002, by [section 76](../2002/34-terrorism-suppression-act-2002.md#DLM153368) of the Terrorism Suppression Act 2002 (2002 No 34).
 - Section 101A(2)(h): added, on 22 October 2004, by [section 22](../2004/69-mercenary-activities-prohibition-act-2004.md#DLM304871) of the Mercenary Activities (Prohibition) Act 2004 (2004 No 69).
 - Section 101A(2)(i): added, on 22 February 2005, by [section 34(2)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM313470) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 101A(2)(j): inserted, on 1 July 2013, by [section 45](../2012/118-cultural-property-protection-in-armed-conflict-act-2012.md#DLM1559929) of the Cultural Property (Protection in Armed Conflict) Act 2012 (2012 No 118).
 
 </details>
 
@@ -2948,88 +2949,11 @@ The Acts specified in [Schedule 3](#DLM27379) are amended in the manner indicate
 
 *Amendment(s) incorporated in the [Act(s)](../1957/87-summary-proceedings-act-1957.md#DLM311183).*
 
-**Search and Surveillance Act 2012**
-
-2012-04-05
-
-see section 2
-
-<a id="DLM4842402"></a>
-
-#### 1 Title
-
-This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
-
-<a id="DLM4842403"></a>
-
-#### 2 Commencement
-
-(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
-
-(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
-
-(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
-
-(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
-
-<details><summary>Amendment history</summary>
-
-- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
-
-</details>
-
-<a id="DLM4842406"></a>
-
-## Part 1 General provisions
-
-<a id="DLM4842407"></a>
-
-#### 5 Purpose
-
-The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
-
-- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
-- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
-- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
-
-<a id="DLM4842408"></a>
-
-## Part 5 Amendments, repeals, and miscellaneous provisions
-
-<a id="DLM4842409"></a>
-
-### Subpart 4 Regulation-making powers, transitional provisions, and review provision
-
-### Transitional provisions
-
-<a id="DLM4842411"></a>
-
-#### 351 Transitional provision relating to provisions brought into force under section 2
-
-(1) Despite any amendment in Part 5 of this Act,—
-
-- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
-
-(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
-
-(3) In this section,—
-
-**authorising Act** means an Act amended by Part 5
-
-**continuing warrant** means a warrant or other authority issued under an authorising Act—
-
-- (a) before the relevant commencement; or
-- (b) on or after that date on an application made before that date
-
-**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
-
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Extradition Act 1999. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Extradition Act 1999. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3070,7 +2994,11 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+Cultural Property (Protection in Armed Conflict) Act 2012 (2012 No 118): [section 45](../2012/118-cultural-property-protection-in-armed-conflict-act-2012.md#DLM1559929)
+
 Search and Surveillance Act 2012 (2012 No 24): [section 240](../2012/24-search-and-surveillance-act-2012.md#DLM2136973)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
