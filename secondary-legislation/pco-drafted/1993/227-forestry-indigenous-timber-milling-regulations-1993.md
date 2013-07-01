@@ -10,9 +10,9 @@ gazetted: "1993-07-08"
 
 # Forestry (Indigenous Timber Milling) Regulations 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/227-forestry-indigenous-timber-milling-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/227-forestry-indigenous-timber-milling-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/227-forestry-indigenous-timber-milling-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/227/en/2012-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/227-forestry-indigenous-timber-milling-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/227-forestry-indigenous-timber-milling-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/227-forestry-indigenous-timber-milling-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/227/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2012
+**Version as at:** 1 July 2013
 
 Thomas Eichelbaum, Administrator of the Government
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry of Agriculture and Forestry.
+These regulations are administered by the Ministry for Primary Industries.
 
 Pursuant to [section 72](../../../act/public/1949/19-forests-act-1949.md#DLM257413) of the Forests Act 1949, His Excellency the Administrator of the Government, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -254,10 +254,16 @@ The fees payable in respect of inspections and registrations of sawmills pursuan
 - (a) with intent to deceive, makes any false or misleading statement or any material omission in any communication or application under these regulations; or
 - (b) neglects or fails to supply any information or particulars required by these regulations.
 
-(2) Every person who commits an offence against subclause (1) is liable on summary conviction,—
+(2) Every person who commits an offence against subclause (1) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $2,000:
 - (b) in the case of a body corporate, to a fine not exceeding $12,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM179626"></a>
 
@@ -293,7 +299,7 @@ Date of notification in *Gazette*: 8 July 1993.
 
 ### 1 General
 
-This is a reprint of the Forestry (Indigenous Timber Milling) Regulations 1993. The reprint incorporates all the amendments to the regulations as at 1 January 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Forestry (Indigenous Timber Milling) Regulations 1993. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -333,6 +339,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Forestry (Indigenous Timber Milling) Amendment Regulations 2011](../2011/344-forestry-indigenous-timber-milling-amendment-regulations-2011.md#DLM4054608) (SR 2011/344)
 
