@@ -10,9 +10,9 @@ gazetted: "1961-09-28"
 
 # Geothermal Energy Regulations 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1961/124-geothermal-energy-regulations-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1961/124-geothermal-energy-regulations-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1961/124-geothermal-energy-regulations-1961.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1961/124/en/1992-06-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1961/124-geothermal-energy-regulations-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1961/124-geothermal-energy-regulations-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1961/124-geothermal-energy-regulations-1961.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1961/124/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 June 1992
+**Version as at:** 1 July 2013
 
 Cobham, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry of Economic Development.
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to the Geothermal Energy Act 1953, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -831,7 +831,13 @@ provided that this subclause shall not apply where any interference with the sit
 
 (1) Every person commits an offence against these regulations who acts in contravention of or fails to comply in any respect with any provision of these regulations or any order, direction, requirement, condition, or restriction given or imposed by or pursuant to these regulations.
 
-(2) Every person who commits an offence against these regulations shall be liable on summary conviction to a fine not exceeding £50 and, if the offence is a continuing one, to a further fine not exceeding £5 for every day or part of a day during which the offence continues.
+(2) Every person who commits an offence against these regulations shall be liable on conviction to a fine not exceeding £50 and, if the offence is a continuing one, to a further fine not exceeding £5 for every day or part of a day during which the offence continues.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 36(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM16218"></a>
 
@@ -980,7 +986,7 @@ Date of notification in *Gazette*: 28 September 1961.
 
 ### 1 General
 
-This is a reprint of the Geothermal Energy Regulations 1961. The reprint incorporates all the amendments to the regulations as at 25 June 1992, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Geothermal Energy Regulations 1961. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1020,6 +1026,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Geothermal Energy Regulations 1961, Amendment No 6 (SR 1992/119)
 
