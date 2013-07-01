@@ -9,9 +9,9 @@ assent: "1988-03-12"
 
 # Protection of Personal and Property Rights Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/4/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/4/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2010
+**Version as at:** 1 July 2013
 
 **Assent:** 12 March 1988
 
@@ -877,13 +877,15 @@ Where a property order is made in respect of any person subject to a personal or
 
 (2A) Notwithstanding anything in subsections (1) and (2)(b), the court may specify both the period of 12 months that, in relation to any managership, is to constitute a year for the purposes of any statement required to be filed under subsection (2)(b) and the transitional arrangements that, in relation to statements required to be filed under subsection (2)(b), are to apply in relation to a change of balance date.
 
-(3) Every manager commits an offence and is liable upon conviction on indictment to imprisonment for a term not exceeding 3 years who, in a statement filed under this section, includes any particular knowing it to be false.
+(3) Every manager commits an offence and is liable upon conviction to imprisonment for a term not exceeding 3 years who, in a statement filed under this section, includes any particular knowing it to be false.
 
-(4) Every manager commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who fails to file a statement when required to do so by subsection (2).
+(4) Every manager commits an offence and is liable on conviction to a fine not exceeding $1,000 who fails to file a statement when required to do so by subsection (2).
 
 <details><summary>Amendment history</summary>
 
 - Section 45(2A): inserted, on 1 July 1994, by section 5 of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
+- Section 45(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 45(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1367,7 +1369,13 @@ The objectives of a pre-hearing conference shall be—
 
 (1) Where a person fails to comply with a request under [section 66](#DLM127093) to attend a pre-hearing conference, a District Court Judge may, on the request of the Registrar of the court, issue a summons requiring the person to attend a pre-hearing conference at a time and place to be specified in the summons.
 
-(2) Subsections (1), (2), (3), and (5) of [section 20](../1957/87-summary-proceedings-act-1957.md#DLM311316) of the Summary Proceedings Act 1957 shall apply to a summons under this section as if it were a witness summons issued under that section.
+(2) [Section 159](../2011/81-criminal-procedure-act-2011.md#DLM3360276) of the Criminal Procedure Act 2011 applies to a summons under this section as if it were a witness summons issued under that section.
+
+<details><summary>Amendment history</summary>
+
+- Section 71(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM127099"></a>
 
@@ -1470,12 +1478,13 @@ In any proceedings under this Act, whether by way of hearing in the first instan
 
 (3) A witness called by a court under this section may be examined and re-examined by the court, or by any barrister or solicitor assisting the court, and may be cross-examined by or on behalf of any party to the proceedings or the person in respect of whom the application is made.
 
-(4) [Sections 20](../1957/87-summary-proceedings-act-1957.md#DLM311316), [38](../1957/87-summary-proceedings-act-1957.md#DLM311638), and [39](../1957/87-summary-proceedings-act-1957.md#DLM311640) of the Summary Proceedings Act 1957, so far as they are applicable and with the necessary modifications, shall apply with respect to every person called as a witness by the court under this section as if that person had been called by a party to the proceedings.
+(4) [Sections 159](../2011/81-criminal-procedure-act-2011.md#DLM3360276) and [161 to 165](../2011/81-criminal-procedure-act-2011.md#DLM3360278) of the Criminal Procedure Act 2011, so far as they are applicable and with the necessary modifications, shall apply with respect to every person called as a witness by the court under this section as if that person had been called by a party to the proceedings.
 
 (5) The expenses of any witness called by a court under this section shall be paid in the first instance, in accordance with the prescribed scale of witnesses' expenses, out of public money appropriated by Parliament for the purpose.
 
 <details><summary>Amendment history</summary>
 
+- Section 78(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 78(5): amended, on 1 July 1989, by [section 86(1)](../1989/44-public-finance-act-1989.md#DLM163175) of the Public Finance Act 1989 (1989 No 44).
 
 </details>
@@ -2203,11 +2212,12 @@ An attorney must promptly comply with any request for information relating to th
 
 (1) An attorney under an enduring power of attorney in relation to a donor's property must keep records of each financial transaction entered into by the attorney under the enduring power of attorney while the donor is mentally incapable.
 
-(2) An attorney who fails without reasonable excuse to comply with subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $1,000.
+(2) An attorney who fails without reasonable excuse to comply with subsection (1) commits an offence and is liable on conviction to a fine not exceeding $1,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 99C: inserted, on 25 September 2008, by [section 14](../2007/90-protection-of-personal-and-property-rights-amendment-act-2007.md#DLM968931) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
+- Section 99C(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2406,13 +2416,14 @@ A person dealing with an attorney acting under an enduring power of attorney in 
   - (i) is signed by the attorney or, if the attorney is a corporation, an officer or employee of the corporation authorised by the corporation for the purposes of this subsection; and
   - (ii) is given immediately before, or any time after, the doing of a thing by the attorney.
 
-(7) A person who knowingly gives a false certificate commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
+(7) A person who knowingly gives a false certificate commits an offence and is liable on conviction to a fine not exceeding $5,000.
 
 (8) **An event revoking the power of attorney** means any event described in [section 106(1)](#DLM127569) in which the enduring power of attorney ceases to have effect.
 
 <details><summary>Amendment history</summary>
 
 - Section 103C: inserted, on 25 September 2008, by [section 18](../2007/90-protection-of-personal-and-property-rights-amendment-act-2007.md#DLM968941) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
+- Section 103C(7): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3115,7 +3126,7 @@ Date of notification in *Gazette*: 7 December 1989.
 
 ### 1 General
 
-This is a reprint of the Protection of Personal and Property Rights Act 1988. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Protection of Personal and Property Rights Act 1988. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3155,6 +3166,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Protection of Personal and Property Rights Amendment Act 2010](../2010/77-protection-of-personal-and-property-rights-amendment-act-2010.md#DLM3043400) (2010 No 77)
 
