@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Driver Licensing) Rule 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2013-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2013
+**Version as at:** 1 July 2013
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -119,6 +119,8 @@ Pursuant to the [Land Transport Act 1998](../../../act/public/1998/110-land-tran
 **combination vehicle** means any motor vehicle (other than a special-type vehicle) with a trailer attached or that has any pivot points to allow any part of the chassis of the vehicle to move or rotate in relation to any other part of the chassis of the vehicle
 
 **correcting lenses** includes glasses, contact lenses, and other aids to vision worn by a person
+
+**country** includes a State, territory, province, or other part of a country
 
 **course provider** means an individual or an organisation approved under this rule to provide a course that has been approved under this rule
 
@@ -317,6 +319,7 @@ but does not include any service specified as an exempt service in the Act or in
 - Clause 2(1) **Authority**: substituted, on 1 December 2004, by [section 19(2)](../../../act/public/2004/97-land-transport-management-amendment-act-2004.md#DLM321838) of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Clause 2(1) **Authority**: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 2(1) **combination vehicle**: amended, on 4 October 1999, by [clause 2(1)](302-land-transport-driver-licensing-amendment-rule-1999.md#DLM293670) of the Land Transport (Driver Licensing) Amendment Rule 1999 (SR 1999/302).
+- Clause 2(1) **country**: inserted, on 1 July 2013, by [clause 6](../2013/131-land-transport-driver-licensing-amendment-rule-no-2-2013.md#DLM5159809) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2013 (SR 2013/131).
 - Clause 2(1) **dangerous goods**: amended, on 1 October 2011, by [clause 6(1)](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956501) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
 - Clause 2(1) **dependant** paragraph (a): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Clause 2(1) **dependant** paragraph (a)(i): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -3024,12 +3027,16 @@ If a driver licence expires during the period while the licence is suspended, or
 - (a) the appropriate theory test is in respect of a Class 1 or Class 6 licence; and
 - (b) that person has held a valid overseas driver licence or permit issued in a country specified in [Schedule 7A](#DLM1573020).
 
-(4) A person to whom this clause applies is not required to sit the appropriate practical driving test required by [clause 89(2)(c)](#DLM281980) if that person has, for at least 2 years, held a valid overseas driver licence or permit issued in a country specified in [Schedule 8](#DLM282614).
+(4) A person to whom this clause applies is not required to sit the appropriate practical driving test required by [clause 89(2)(c)](#DLM281980) if—
+
+- (a) that person has, for at least 2 years, held a valid overseas driver licence or permit issued in a country specified in [Part 1](#DLM5432901) of Schedule 8; or
+- (b) that person has, for at least 2 years, held a valid overseas driver licence or permit issued in a country specified in [Part 2](#DLM5432903) of Schedule 8 and that person's application is for a Class 1 or Class 6 driver licence.
 
 <details><summary>Amendment history</summary>
 
 - Clause 89A: substituted, on 1 September 2008, by [clause 14](../2008/119-land-transport-driver-licensing-amendment-rule-2008.md#DLM1317920) of the Land Transport (Driver Licensing) Amendment Rule 2008 (SR 2008/119).
 - Clause 89A(2A): inserted, on 1 August 2011, by [section 100(4)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Clause 89A(4): replaced, on 1 July 2013, by [clause 7](../2013/131-land-transport-driver-licensing-amendment-rule-no-2-2013.md#DLM5159812) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2013 (SR 2013/131).
 
 </details>
 
@@ -3800,6 +3807,8 @@ Germany
 
 Greece
 
+Hong Kong Special Administrative Region of the People's Republic of China
+
 Ireland
 
 Italy
@@ -3811,6 +3820,8 @@ Luxembourg
 Norway
 
 Portugal
+
+Republic of Korea
 
 South Africa
 
@@ -3828,6 +3839,7 @@ United States of America
 
 <details><summary>Amendment history</summary>
 
+- Schedule 7A: amended, on 1 July 2013, by [clause 8](../2013/131-land-transport-driver-licensing-amendment-rule-no-2-2013.md#DLM5159813) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2013 (SR 2013/131).
 - Schedule 7A: amended, on 1 April 2009, by [clause 7](../2009/1-land-transport-driver-licensing-amendment-rule-no-2-2008.md#DLM1783613) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2008 (SR 2009/1).
 
 </details>
@@ -3842,6 +3854,16 @@ United States of America
 
 - Schedule 8: added, on 1 June 2006, by [clause 43](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376146) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Schedule 8 heading: amended, on 1 September 2008, by [clause 16](../2008/119-land-transport-driver-licensing-amendment-rule-2008.md#DLM1317923) of the Land Transport (Driver Licensing) Amendment Rule 2008 (SR 2008/119).
+
+</details>
+
+<a id="DLM5432901"></a>
+
+## Part 1 Holders may apply for any equivalent class of driver licence
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 Part 1 heading: inserted, on 1 July 2013, by [clause 9(1)](../2013/131-land-transport-driver-licensing-amendment-rule-no-2-2013.md#DLM5159814) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2013 (SR 2013/131).
 
 </details>
 
@@ -3891,9 +3913,23 @@ United States of America
 
 <details><summary>Amendment history</summary>
 
-- Schedule 8: amended, on 1 April 2009, by [clause 8](../2009/1-land-transport-driver-licensing-amendment-rule-no-2-2008.md#DLM1783614) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2008 (SR 2009/1).
+- Schedule 8 Part 1: amended, on 1 April 2009, by [clause 8](../2009/1-land-transport-driver-licensing-amendment-rule-no-2-2008.md#DLM1783614) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2008 (SR 2009/1).
 
 </details>
+
+<a id="DLM5432903"></a>
+
+## Part 2 Holders may apply for equivalent Class 1 or Class 6 driver licence only
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 Part 2: inserted, on 1 July 2013, by [clause 9(2)](../2013/131-land-transport-driver-licensing-amendment-rule-no-2-2013.md#DLM5159814) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2013 (SR 2013/131).
+
+</details>
+
+Hong Kong Special Administrative Region of the People's Republic of China
+
+Republic of Korea
 
 Dated at Wellington this 31st day of March 1999.
 
@@ -3948,11 +3984,48 @@ Steven Joyce,<br>Minister of Transport.
 
 Date of notification in *Gazette*: 1 September 2011.
 
+**Land Transport (Driver Licensing) Amendment Rule (No 2) 2013**
+
+Pursuant to sections 152, 154, and 158 of the Land Transport Act 1998, and after having had regard to the criteria specified in section 164(2) of that Act, the Associate Minister of Transport makes the following ordinary rule.
+
+**Rule**
+
+#### 1 Title
+
+This rule is the [Land Transport (Driver Licensing) Amendment Rule (No 2) 2013](../2013/131-land-transport-driver-licensing-amendment-rule-no-2-2013.md#DLM5159800).
+
+#### 2 Commencement
+
+This rule comes into force on 1 July 2013.
+
+#### 3 Principal rule
+
+This rule amends the Land Transport (Driver Licensing) Rule 1999 (the **principal rule**).
+
+#### 10 Transitional provision for applicants holding licences issued in Hong Kong or Republic of Korea
+
+(1) This clause applies to a person—
+
+- (a) who is the holder of a valid driver licence or permit issued in the Hong Kong Special Administrative Region of the People's Republic of China or in the Republic of Korea; and
+- (b) who, before the commencement of this clause, applied under clause 89 of the principal rule for a Class 1 or Class 6 driver licence, but had not passed all of the appropriate tests.
+
+(2) If, before the commencement of this clause, a person to whom this clause applies—
+
+- (a) passed the appropriate theory test under clause 45 of the principal rule and had not sat the appropriate practical driving test, that person is not required to sit the practical driving test:
+- (b) failed the appropriate theory test under clause 45 of the principal rule and had not sat the appropriate practical driving test, that person must pass that theory test but is not required to sit the appropriate practical driving test:
+- (c) failed the appropriate practical driving test, that person must pass that practical driving test.
+
+Dated at Wellington this 30th day of April 2013.
+
+Michael Woodhouse,<br>Associate Minister of Transport.
+
+Date of notification in *Gazette*: 9 May 2013.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Land Transport (Driver Licensing) Rule 1999. The reprint incorporates all the amendments to the rule as at 1 June 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport (Driver Licensing) Rule 1999. The reprint incorporates all the amendments to the rule as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3992,6 +4065,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Land Transport (Driver Licensing) Amendment Rule (No 2) 2013](../2013/131-land-transport-driver-licensing-amendment-rule-no-2-2013.md#DLM5159800) (SR 2013/131)
 
 [Land Transport (Driver Licensing) Amendment Rule 2013](../2013/100-land-transport-driver-licensing-amendment-rule-2013.md#DLM5102226) (SR 2013/100)
 
