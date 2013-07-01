@@ -9,9 +9,9 @@ assent: "1996-06-24"
 
 # Chemical Weapons (Prohibition) Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/37-chemical-weapons-prohibition-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/37-chemical-weapons-prohibition-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/37-chemical-weapons-prohibition-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/37/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/37-chemical-weapons-prohibition-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/37-chemical-weapons-prohibition-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/37-chemical-weapons-prohibition-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/37/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 24 June 1996
 
@@ -104,13 +104,19 @@ This Act binds the Crown.
 - (d) engages in any military preparations to use chemical weapons; or
 - (e) assists, encourages, or induces, in any way, any person to engage in any activity prohibited to a State Party under the Convention,—
 
-and is liable on conviction on indictment to imprisonment for life or a fine not exceeding $1,000,000.
+and is liable on conviction to imprisonment for life or a fine not exceeding $1,000,000.
 
 (2) Nothing in subsection (1) applies in respect of any seizure of chemical weapons by the Crown under the authority of this or any other Act.
 
 (3) Nothing in subsection (1)(e) limits the provisions of [Part 4](../1961/43-crimes-act-1961.md#DLM328505) of the Crimes Act 1961.
 
 Chemical Weapons (Prohibition) Act 1994 No 26 s 12 (Aust)
+
+<details><summary>Amendment history</summary>
+
+- Section 6(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM386884"></a>
 
@@ -126,15 +132,27 @@ If any chemical weapon is developed, produced, otherwise acquired, stockpiled, r
 
 #### 8 Riot control agents
 
-Every person commits an offence who intentionally or recklessly uses riot control agents as a method of warfare, and is liable on conviction on indictment to imprisonment for life or a fine not exceeding $1,000,000.
+Every person commits an offence who intentionally or recklessly uses riot control agents as a method of warfare, and is liable on conviction to imprisonment for life or a fine not exceeding $1,000,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 8: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM386886"></a>
 
 #### 9 Schedule 1 toxic chemicals
 
-(1) Every person commits an offence who intentionally or recklessly produces, acquires, retains, or uses any Schedule 1 chemical without the consent of the Secretary, and is liable on summary conviction to imprisonment for a term not exceeding 1 year or a fine not exceeding $100,000.
+(1) Every person commits an offence who intentionally or recklessly produces, acquires, retains, or uses any Schedule 1 chemical without the consent of the Secretary, and is liable on conviction to imprisonment for a term not exceeding 1 year or a fine not exceeding $100,000.
 
 (2) In determining whether or not to give consent, the Secretary shall be guided by the provisions of Part VI of the Verification Annex.
+
+<details><summary>Amendment history</summary>
+
+- Section 9(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM386887"></a>
 
@@ -144,7 +162,13 @@ Every person commits an offence who intentionally or recklessly uses riot contro
 
 (2) In determining whether or not to give consent, the Secretary shall be guided by the restrictions on transfer set out in Parts VI to VIII of the Verification Annex.
 
-(3) Every person commits an offence who imports or exports any chemical or precursor in contravention of subsection (1), and is liable on summary conviction to imprisonment for a term not exceeding 1 year or a fine not exceeding $100,000.
+(3) Every person commits an offence who imports or exports any chemical or precursor in contravention of subsection (1), and is liable on conviction to imprisonment for a term not exceeding 1 year or a fine not exceeding $100,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 10(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM386888"></a>
 
@@ -181,7 +205,13 @@ All the provisions of the [Customs and Excise Act 1996](https://github.com/joshm
 
 (2) The records and reports under subsection (1)(b) to (d) must be sufficient to satisfy the Minister that the Convention and the provisions of this Act and any regulations made under this Act are being complied with.
 
-(3) Every person who refuses or fails, without reasonable excuse, to comply with subsection (1) commits an offence, and is liable on summary conviction to imprisonment for a term not exceeding 1 year or a fine not exceeding $100,000.
+(3) Every person who refuses or fails, without reasonable excuse, to comply with subsection (1) commits an offence, and is liable on conviction to imprisonment for a term not exceeding 1 year or a fine not exceeding $100,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 13(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM386892"></a>
 
@@ -201,17 +231,29 @@ within such reasonable period and in such manner as is specified in the notice.
 
 (3) The Secretary may, by written notice given to a person, require the person to give to the Secretary particular documents, or documents of a particular kind, specified in the notice, within such reasonable period as is specified in the notice.
 
-(4) Every person who, without reasonable excuse, fails to comply with a notice under this section to the extent that the person is capable of complying with it commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 1 year or a fine not exceeding $100,000.
+(4) Every person who, without reasonable excuse, fails to comply with a notice under this section to the extent that the person is capable of complying with it commits an offence and is liable on conviction to imprisonment for a term not exceeding 1 year or a fine not exceeding $100,000.
 
 (5) The power of the Secretary under this section to require a person to give information or documents to the Secretary is in addition to any obligation to give information or documents that the person may have under [section 13](#DLM386891).
 
 Chemical Weapons (Prohibition) Act 1994 No 26 s 31 (Aust)
 
+<details><summary>Amendment history</summary>
+
+- Section 14(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM386893"></a>
 
 #### 15 False or misleading statements and documents
 
-Every person commits an offence who, in any document prepared pursuant to this Part, makes a statement or omits any matter knowing that, or being reckless as to whether, the statement or omission makes the document false or misleading in a material particular, and is liable on summary conviction to imprisonment for a term not exceeding 1 year or a fine not exceeding $100,000.
+Every person commits an offence who, in any document prepared pursuant to this Part, makes a statement or omits any matter knowing that, or being reckless as to whether, the statement or omission makes the document false or misleading in a material particular, and is liable on conviction to imprisonment for a term not exceeding 1 year or a fine not exceeding $100,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 15: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM386894"></a>
 
@@ -272,7 +314,13 @@ In order to facilitate inspections, an international inspector may be accompanie
 
 (1) The Minister may, by notice in writing, issue directions to any person for the purpose of facilitating any inspection under the Convention.
 
-(2) Every person commits an offence who wilfully fails to comply with any direction given by the Minister under this section, and is liable on summary conviction to a fine not exceeding $100,000.
+(2) Every person commits an offence who wilfully fails to comply with any direction given by the Minister under this section, and is liable on conviction to a fine not exceeding $100,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 20(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 ### New Zealand assistance with inspections
 
@@ -350,9 +398,15 @@ may issue a warrant authorising the entry of the place by the international insp
 
 #### 26 Obstruction of international inspectors
 
-(1) Every person commits an offence, and is liable on summary conviction to imprisonment for a term not exceeding 6 months or a fine not exceeding $20,000, who wilfully obstructs, hinders, resists, or deceives any international inspector who is exercising in New Zealand any function contemplated, or any power provided for, in the Convention.
+(1) Every person commits an offence, and is liable on conviction to imprisonment for a term not exceeding 6 months or a fine not exceeding $20,000, who wilfully obstructs, hinders, resists, or deceives any international inspector who is exercising in New Zealand any function contemplated, or any power provided for, in the Convention.
 
 (2) Nothing in this section applies to a refusal to give consent to entry by an international inspector who is not acting pursuant to a search warrant.
+
+<details><summary>Amendment history</summary>
+
+- Section 26(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM388311"></a>
 
@@ -370,7 +424,13 @@ may issue a warrant authorising the entry of the place by the international insp
 - (b) the enforcement of this Act; or
 - (c) dealing with an emergency involving public safety.
 
-(3) Every person who contravenes this section commits an offence, and is liable on summary conviction to imprisonment for a term not exceeding 1 year or a fine not exceeding $100,000.
+(3) Every person who contravenes this section commits an offence, and is liable on conviction to imprisonment for a term not exceeding 1 year or a fine not exceeding $100,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 27(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM388313"></a>
 
@@ -389,7 +449,7 @@ may issue a warrant authorising the entry of the place by the international insp
 (1) The Governor-General may from time to time, by Order in Council, make regulations—
 
 - (a) providing for any matter that is necessary or desirable for the purpose of implementing the Convention or any agreement that is concluded between New Zealand and the Organization pursuant to the Convention:
-- (b) prescribing offences in respect of the contravention of or non-compliance with any provision of any regulations made under this section, and prescribing fines, not exceeding $5,000, that may, on summary conviction, be imposed in respect of any such offence:
+- (b) prescribing offences in respect of the contravention of or non-compliance with any provision of any regulations made under this section, and prescribing fines, not exceeding $5,000, that may, on conviction, be imposed in respect of any such offence:
 - (c) providing for such other matters as are contemplated by or necessary for giving full effect to this Act and for its due administration.
 
 (2) The Governor-General may from time to time, by Order in Council,—
@@ -400,6 +460,12 @@ may issue a warrant authorising the entry of the place by the international insp
 (3) Any order made under subsection (2) shall be deemed to be a regulation for the purpose of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
 
 1968 No 36 [s 10A](../1968/36-diplomatic-privileges-and-immunities-act-1968.md#DLM388052); 1987 No 86 [s 26](../1987/86-new-zealand-nuclear-free-zone-disarmament-and-arms-control-act-1987.md#DLM115174); 1994 No 119 [s 55(2), (3)](../1994/119-antarctica-environmental-protection-act-1994.md#DLM343622)
+
+<details><summary>Amendment history</summary>
+
+- Section 29(1)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM388315"></a>
 
@@ -3000,88 +3066,11 @@ The following Schedules list toxic chemicals and their precursors. For the purpo
 - (22.) The Organization shall not be held liable for any breach of confidentiality committed by members of the Technical Secretariat.
 - (23.) For breaches involving both a State Party and the Organization, a “Commission for the settlement of disputes related to confidentiality”, set up as a subsidiary organ of the Conference, shall consider the case. This Commission shall be appointed by the Conference. Rules governing its composition and operating procedures shall be adopted by the Conference at its first session.
 
-**Search and Surveillance Act 2012**
-
-2012-04-05
-
-see section 2
-
-<a id="DLM4850408"></a>
-
-#### 1 Title
-
-This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
-
-<a id="DLM4850409"></a>
-
-#### 2 Commencement
-
-(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
-
-(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
-
-(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
-
-(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
-
-<details><summary>Amendment history</summary>
-
-- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
-
-</details>
-
-<a id="DLM4850412"></a>
-
-## Part 1 General provisions
-
-<a id="DLM4850413"></a>
-
-#### 5 Purpose
-
-The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
-
-- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
-- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
-- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
-
-<a id="DLM4850414"></a>
-
-## Part 5 Amendments, repeals, and miscellaneous provisions
-
-<a id="DLM4850415"></a>
-
-### Subpart 4 Regulation-making powers, transitional provisions, and review provision
-
-### Transitional provisions
-
-<a id="DLM4850417"></a>
-
-#### 351 Transitional provision relating to provisions brought into force under section 2
-
-(1) Despite any amendment in Part 5 of this Act,—
-
-- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
-
-(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
-
-(3) In this section,—
-
-**authorising Act** means an Act amended by Part 5
-
-**continuing warrant** means a warrant or other authority issued under an authorising Act—
-
-- (a) before the relevant commencement; or
-- (b) on or after that date on an application made before that date
-
-**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
-
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Chemical Weapons (Prohibition) Act 1996. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Chemical Weapons (Prohibition) Act 1996. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3123,6 +3112,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 312](../2012/24-search-and-surveillance-act-2012.md#DLM2137097)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
 
