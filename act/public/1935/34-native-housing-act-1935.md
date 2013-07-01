@@ -9,9 +9,9 @@ assent: "1935-10-26"
 
 # Maori Housing Act 1935
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1935/34-native-housing-act-1935.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1935/34-native-housing-act-1935.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1935/34-native-housing-act-1935.md) · [Official version](https://www.legislation.govt.nz/act/public/1935/34/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1935/34-native-housing-act-1935.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1935/34-native-housing-act-1935.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1935/34-native-housing-act-1935.md) · [Official version](https://www.legislation.govt.nz/act/public/1935/34/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2008
+**Version as at:** 1 July 2013
 
 **Former title:** Native Housing Act 1935
 
@@ -349,16 +349,18 @@ Any notice which, for the purposes of this Act, is required to be served on any 
 
 #### 14B False statements
 
-(1) Every person commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 12 months or a fine not exceeding $1,000 who, for the purpose of obtaining any advance under this Act, whether for that person or for any other person,—
+(1) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 12 months or a fine not exceeding $1,000 who, for the purpose of obtaining any advance under this Act, whether for that person or for any other person,—
 
 - (a) makes any statement or declaration knowing it to be false in any particular; or
 - (b) wilfully misleads or attempts to mislead any other person involved in the granting of advances under this Act.
 
-(2) Notwithstanding anything in [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), any information for an offence against this Act may be laid at any time within 12 months after the date of the alleged offence.
+(2) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this Act ends on the date that is 12 months after the date on which the offence was committed.
 
 <details><summary>Amendment history</summary>
 
 - Section 14B: inserted, on 30 July 1985, by section 4 of the Maori Housing Amendment Act 1985 (1985 No 115).
+- Section 14B(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 14B(2): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1021,7 +1023,7 @@ All acts of any nature done before the passing of this Act that by virtue of thi
 
 ### 1 General
 
-This is a reprint of the Maori Housing Act 1935. The reprint incorporates all the amendments to the Act as at 1 January 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Maori Housing Act 1935. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1061,6 +1063,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
 
