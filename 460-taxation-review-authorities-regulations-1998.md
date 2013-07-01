@@ -10,9 +10,9 @@ gazetted: "1998-12-22"
 
 # Taxation Review Authorities Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/460/en/2011-08-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/460/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 August 2011
+**Version as at:** 1 July 2013
 
 Michael Hardie Boys, Governor-General
 
@@ -202,11 +202,13 @@ A disputant must file 3 copies of a notice of claim with the Registrar of the Au
 
 #### 10 Filing fee
 
-The disputant must pay a filing fee of $400 to the Registrar at the time of filing a notice of claim.
+(1) The disputant must pay a filing fee of $410 to the Registrar at the time of filing a notice of claim.
+
+(2) The fee prescribed in subclause (1) includes goods and services tax; however, for a supply that is zero-rated under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034), the amount of the prescribed fee is reduced by an amount equal to the tax fraction of the fee under that Act.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 10: substituted, on 1 April 2008, by [regulation 4](../2008/83-taxation-review-authorities-amendment-regulations-2008.md#DLM1221207) of the Taxation Review Authorities Amendment Regulations 2008 (SR 2008/83).
+- Regulation 10: replaced, on 1 July 2013, by [regulation 4](../2013/224-taxation-review-authorities-fee-amendment-regulations-2013.md#DLM5186815) of the Taxation Review Authorities (Fee) Amendment Regulations 2013 (SR 2013/224).
 
 </details>
 
@@ -800,7 +802,7 @@ This Act is the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004
 
 ### 1 General
 
-This is a reprint of the Taxation Review Authorities Regulations 1998. The reprint incorporates all the amendments to the regulations as at 29 August 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Taxation Review Authorities Regulations 1998. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -840,6 +842,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Taxation Review Authorities (Fee) Amendment Regulations 2013](../2013/224-taxation-review-authorities-fee-amendment-regulations-2013.md#DLM5186808) (SR 2013/224)
 
 Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63): [sections 224–233](../../../act/public/2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389069)
 
