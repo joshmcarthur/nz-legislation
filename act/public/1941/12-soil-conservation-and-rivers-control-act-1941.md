@@ -9,9 +9,9 @@ assent: "1941-09-29"
 
 # Soil Conservation and Rivers Control Act 1941
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1941/12-soil-conservation-and-rivers-control-act-1941.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1941/12-soil-conservation-and-rivers-control-act-1941.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1941/12-soil-conservation-and-rivers-control-act-1941.md) · [Official version](https://www.legislation.govt.nz/act/public/1941/12/en/2013-05-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1941/12-soil-conservation-and-rivers-control-act-1941.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1941/12-soil-conservation-and-rivers-control-act-1941.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1941/12-soil-conservation-and-rivers-control-act-1941.md) · [Official version](https://www.legislation.govt.nz/act/public/1941/12/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 May 2013
+**Version as at:** 1 July 2013
 
 **Assent:** 29 September 1941
 
@@ -908,11 +908,11 @@ the appeal shall be, in all respects, ready for hearing and the Registrar shall 
 
 #### 33J Appeals to Court of Appeal
 
-The provisions of [section 144](../1957/87-summary-proceedings-act-1957.md#DLM313122) of the Summary Proceedings Act 1957 shall apply in respect of any determination of the High Court under [section 33B](#DLM231051) as if the determination were made under [section 107](../1957/87-summary-proceedings-act-1957.md#DLM312658) of the Summary Proceedings Act 1957.
+[Subpart 8](../2011/81-criminal-procedure-act-2011.md#DLM3360482) of Part 6 of the Criminal Procedure Act 2011 applies as far as applicable with the necessary modifications to a determination of the High Court under [section 33B](#DLM231051) as if the determination had been made under [section 300](../2011/81-criminal-procedure-act-2011.md#DLM3360489) of that Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 33J: inserted, on 16 December 1983, by section 13 of the Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
+- Section 33J: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1300,7 +1300,7 @@ The following persons shall not be capable of being elected or appointed as a me
 - (a) the disqualification shall not take effect until the expiration of the time for appealing against conviction and, in the event of an appeal against conviction, until the appeal is determined; and
 - (b) the member concerned shall be deemed to have been granted leave of absence until the expiration of that time, and shall not be capable of acting as a member during the period of that leave of absence.
 
-(3) If any person does any act as a member after the person's office has become vacant under this section (other than under subsection (1)(c)) or while on leave of absence under subsection (2), the person commits an offence and shall be liable on summary conviction to a fine not exceeding $100.
+(3) If any person does any act as a member after the person's office has become vacant under this section (other than under subsection (1)(c)) or while on leave of absence under subsection (2), the person commits an offence and shall be liable on conviction to a fine not exceeding $100.
 
 (4) For the purposes of subsection (1)—
 
@@ -1311,6 +1311,7 @@ The following persons shall not be capable of being elected or appointed as a me
 
 - Section 55: replaced, on 17 June 1986, by [section 12](../1986/21-local-government-amendment-act-1986.md#DLM92851) of the Local Government Amendment Act 1986 (1986 No 21).
 - Section 55(1)(c): replaced, on 10 September 2008, by [section 19(3)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404064) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 55(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 55(4): inserted, on 10 September 2008, by [section 19(4)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404064) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 
 </details>
@@ -2223,9 +2224,15 @@ Notwithstanding anything to the contrary in any other enactment, where (before o
 
 (2) He shall also render to the Board, within such time and in such manner as it directs, true and faithful accounts in writing under his hand of all moneys received by him, and of all moneys paid over by him, under this Act, and also a list of the names of all persons who have failed to pay any rate or money owing to the Board, with a statement of the moneys due from such persons respectively, and of the several periods and rates for or on account of which the same are due respectively.
 
-(3) If any such collector fails to render such accounts as aforesaid, or to produce and deliver up the vouchers and receipts relating to the same in his possession or power, or to pay the balance owing by him when thereunto required, or fails, for 5 days after being thereunto required by any officer of the Board, to deliver up to the Board, or to any person appointed by it to receive the same, all papers and writings, property, matters, and things in his possession or power relating to the execution of this Act or belonging to the Board, any 2 Justices may hear and determine the matter in a summary way, and may order such collector to render such accounts, or to deliver up such vouchers and receipts as aforesaid, or to pay over the balance owing by him, or to deliver up all such papers, writings, property, matters, and things; and if such collector fails to obey such order he may by those Justices or any 2 other Justices be committed to prison for any period not exceeding 6 months.
+(3) If any such collector fails to render such accounts as aforesaid, or to produce and deliver up the vouchers and receipts relating to the same in his possession or power, or to pay the balance owing by him when thereunto required, or fails, for 5 days after being thereunto required by any officer of the Board, to deliver up to the Board, or to any person appointed by it to receive the same, all papers and writings, property, matters, and things in his possession or power relating to the execution of this Act or belonging to the Board, any 2 Justices may hear and determine the matter, and may order such collector to render such accounts, or to deliver up such vouchers and receipts as aforesaid, or to pay over the balance owing by him, or to deliver up all such papers, writings, property, matters, and things; and if such collector fails to obey such order he may by those Justices or any 2 other Justices be committed to prison for any period not exceeding 6 months.
 
 (4) No such proceeding against or dealing with any collector as aforesaid shall deprive the Board of any remedy it may otherwise have against the collector or any surety for the collector.
+
+<details><summary>Amendment history</summary>
+
+- Section 113(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM232172"></a>
 
@@ -2979,7 +2986,7 @@ Any Board may purchase or otherwise acquire (but not by compulsory taking) any l
 
 (1) Every person who, without the written approval of the Minister or Board concerned, wilfully destroys or damages any watercourse or defence against water which is in any district or is under the control of the Minister or of any Board, or is constructed, established, or maintained under this Act by the Minister or by any Board, or who, without the written approval of the Minister or Board concerned, wilfully destroys or damages any plantation or work under the control of the Minister or of any Board, commits an offence and is liable to a fine not exceeding $10,000.
 
-(2) Every person who, without the written approval of the Minister or Board concerned, destroys or damages any watercourse or defence against water which is in any district or is under the control of the Minister or of any Board or is constructed, established, or maintained under this Act by the Minister or by any Board, or who, without the written approval of the Minister or Board concerned, destroys or damages any plantation or work under the control of the Minister or of any Board or who allows any animal which he owns or has under his control to damage or destroy any tree, shrub, or plant forming part of a defence against water, being a defence that is under the control of the Minister, Board, whether or not he has been guilty of an offence against this section, shall be liable to pay to the Minister or to the Board, as the case may be, the whole cost of restoring or repairing the damage or injury; and the amount thereof shall be recoverable as a debt due to the Minister or to the Board as the case may be.
+(2) Every person who, without the written approval of the Minister or Board concerned, destroys or damages any watercourse or defence against water which is in any district or is under the control of the Minister or of any Board or is constructed, established, or maintained under this Act by the Minister or by any Board, or who, without the written approval of the Minister or Board concerned, destroys or damages any plantation or work under the control of the Minister or of any Board or who allows any animal which he owns or has under his control to damage or destroy any tree, shrub, or plant forming part of a defence against water, being a defence that is under the control of the Minister or the Board, whether or not he has been guilty of an offence against this section, shall be liable to pay to the Minister or to the Board, as the case may be, the whole cost of restoring or repairing the damage or injury; and the amount thereof shall be recoverable as a debt due to the Minister or to the Board as the case may be.
 
 <details><summary>Amendment history</summary>
 
@@ -3009,23 +3016,24 @@ Any Board may purchase or otherwise acquire (but not by compulsory taking) any l
 
 #### 156 Offences punishable summarily
 
-All proceedings in respect of offences against this Act or against any regulations or bylaws made under this Act shall, unless the contrary is expressed, be taken in a summary way under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
-
 <details><summary>Amendment history</summary>
 
-- Section 156: amended, on 1 April 1958, pursuant to [section 214(1)](../1957/87-summary-proceedings-act-1957.md#DLM314306) of the Summary Proceedings Act 1957 (1957 No 87).
+- Section 156: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM232851"></a>
 
 #### 157 Time for prosecutions
 
-[Section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957 shall not apply with respect to any prosecution for an offence against this Act or against any regulation made under [Part 1](#DLM230641) of this Act.
+[Section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011 shall not apply with respect to any prosecution for an offence against this Act or against any regulation made under [Part 1](#DLM230641) of this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 157: replaced, on 21 October 1959, by [section 31](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) of the Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
+- Section 157: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -3239,7 +3247,7 @@ provided that this Act and the regulations and bylaws thereunder shall apply to 
 
 ### 1 General
 
-This is a reprint of the Soil Conservation and Rivers Control Act 1941. The reprint incorporates all the amendments to the Act as at 24 May 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Soil Conservation and Rivers Control Act 1941. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3281,6 +3289,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Crown Minerals Amendment Act 2013 (2013 No 14): [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): [section 19](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404064)
 
@@ -3373,8 +3383,6 @@ Soil Conservation and Rivers Control Amendment Act 1961 (1961 No 101)
 Public Bodies Contracts Act 1959 (1959 No 98): [section 5(2)](../1959/98-public-bodies-contracts-act-1959.md#DLM324234)
 
 [Soil Conservation and Rivers Control Amendment Act 1959](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323058) (1959 No 48)
-
-Summary Proceedings Act 1957 (1957 No 87): [section 214(1)](../1957/87-summary-proceedings-act-1957.md#DLM314306)
 
 Local Authorities (Members' Contracts) Amendment Act 1957 (1957 No 60): section 2(3)
 
