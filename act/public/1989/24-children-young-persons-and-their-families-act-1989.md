@@ -9,9 +9,9 @@ assent: "1989-05-27"
 
 # Children, Young Persons, and Their Families Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2012-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 December 2012
+**Version as at:** 1 July 2013
 
 **Assent:** 27 May 1989
 
@@ -124,8 +124,6 @@ An Act to reform the law relating to children and young persons who are in need 
 
 **guardianship** has the meaning given to it by [section 15](../2004/90-care-of-children-act-2004.md#DLM317411) of the Care of Children Act 2004; and **guardian** has a corresponding meaning
 
-**indictable offence** means an indictable offence within the meaning of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742)
-
 **iwi social service** means any incorporated body approved by the chief executive as an iwi social service pursuant to [section 396(1)](#DLM154552)
 
 **lay advocate** does not include any person who is a barrister or solicitor
@@ -142,8 +140,6 @@ An Act to reform the law relating to children and young persons who are in need 
 
 **psychologist** means a health practitioner who is, or is deemed to be, registered with the Psychologists Board continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of psychology
 
-**purely indictable offence** means any indictable offence other than an offence for which, by virtue of [section 6](../1957/87-summary-proceedings-act-1957.md#DLM311147) of the Summary Proceedings Act 1957, proceedings may be taken in a summary way in accordance with that Act
-
 **residence**—
 
 - (a) means any residential centre, family home, group home, foster home, family resource centre, or other premises or place, approved or recognised for the time being by the chief executive as a place of care or treatment for the purposes of this Act; and
@@ -157,8 +153,6 @@ An Act to reform the law relating to children and young persons who are in need 
 **secure care**, in relation to a child or young person in a residence established under [section 364](#DLM154320), means containment in that residence within a locked room or enclosure with visible physical barriers
 
 **social worker** means a person employed under [Part 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 in the department as a social worker
-
-**summary offence** means a summary offence within the meaning of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742)
 
 **traffic offence** means—
 
@@ -189,10 +183,10 @@ An Act to reform the law relating to children and young persons who are in need 
 but nothing in this subsection shall—
 
 - (c) require or authorise any family group conference in respect of the alleged offence before or at any stage of the proceedings if, at the time the conference would otherwise be required, that person has attained the age of 18 years; or
-- (d) require any proceedings to be taken in a Youth Court if, at the time the information is laid, that person has attained the age of 18 years; or
+- (d) require any proceedings to be taken in a Youth Court if, at the time the charging document is filed, that person has attained the age of 18 years; or
 - (e) derogate from the provisions of [section 6](../2002/9-sentencing-act-2002.md#DLM135540) of the Sentencing Act 2002 (which shall apply in respect of proceedings under [Part 4](#DLM152191) as if the proving of a charge was a conviction).
 
-(3) Where any information is laid in a District Court pursuant to subsection (2)(d), [section 322](#DLM154033) shall apply, with all necessary modifications, to the proceedings.
+(3) Where any charging document is filed in a District Court pursuant to subsection (2)(d), [section 322](#DLM154033) shall apply, with all necessary modifications, to the proceedings.
 
 (4) Where any proceedings have been taken under [Part 2](#DLM149452) in respect of any alleged incident, the age of any child or young person at the date of the alleged incident shall be that person's age for the purpose of the proceedings.
 
@@ -217,6 +211,7 @@ but nothing in this subsection shall—
 - Section 2(1) **enforcement officer** paragraph (b): substituted, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656)of the Land Transport Act 1998 (1998 No 110).
 - Section 2(1) **family group conference** paragraph (b): amended, on 8 January 1995, by [section 2(4)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343894) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 2(1) **guardianship**: amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
+- Section 2(1) **indictable offence**: repealed, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 2(1) **Iwi Authority**: repealed, on 8 January 1995, by [section 2(5)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343894) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 2(1) **iwi social service**: inserted, on 8 January 1995, by [section 2(5)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343894) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 2(1) **iwi social service**: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
@@ -226,6 +221,7 @@ but nothing in this subsection shall—
 - Section 2(1) **parent**: substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) **psychiatric hospital**: substituted, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2(1) **psychologist**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) **purely indictable offence**: repealed, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 2(1) **residence** paragraph (a): amended, on 1 October 2010, by [section 5](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM2581865) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 2(1) **residence** paragraph (a): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2(1) **residence** paragraph (c)(i): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
@@ -235,14 +231,17 @@ but nothing in this subsection shall—
 - Section 2(1) **Social Welfare District** or **District**: repealed, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2(1) **social worker**: substituted, on 1 April 1990, by [section 35(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
 - Section 2(1) **social worker**: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 2(1) **summary offence**: repealed, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 2(1) **traffic offence**: substituted, on 23 July 2011, by [section 4](../2011/33-children-young-persons-and-their-families-amendment-act-2011.md#DLM3555808) of the Children, Young Persons, and Their Families Amendment Act 2011 (2011 No 33).
 - Section 2(1) **traffic offence** paragraph (a): amended, on 1 August 2012, by [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
 - Section 2(1) **working day**: substituted, on 1 November 1999, by [section 6](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43940) of the Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999 (1999 No 116).
 - Section 2(1) **young person**: amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) **youth justice co-ordinator**: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2(2): substituted, on 8 January 1995, by [section 2(6)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343894) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 2(2)(d): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 2(2)(e): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
 - Section 2(3): added, on 8 January 1995, by [section 2(6)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343894) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 2(3): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 2(4): added, on 8 January 1995, by [section 2(6)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343894) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 
 </details>
@@ -911,10 +910,16 @@ unless it is clearly impracticable or clearly inconsistent with the principles s
 
 (3) In no case shall it be lawful to publish, in any report of the proceedings of any family group conference, any particulars that are identifiable by any person (other than the person to whom those particulars relate) as particulars relating to any particular person who was the subject of, or a participant in, that family group conference.
 
-(4) Every person who contravenes subsection (1) or subsection (3) commits an offence and is liable on summary conviction,—
+(4) Every person who contravenes subsection (1) or subsection (3) commits an offence and is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $2,000:
 - (b) in the case of a body corporate, to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 38(4): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+
+</details>
 
 ### Powers to remove child or young person
 
@@ -1341,7 +1346,13 @@ that social worker or constable may apply to the court for an order requiring th
 
 (2) The court may inspect any document for the purpose of determining whether to make an order under this section for the production of that document, and for that purpose may order that document to be produced to the court.
 
-(3) Every person commits an offence and is liable on summary conviction to a fine not exceeding $2,000 who, being a person who is ordered pursuant to this section to produce any document, refuses or fails to comply with that order.
+(3) Every person commits an offence and is liable on conviction to a fine not exceeding $2,000 who, being a person who is ordered pursuant to this section to produce any document, refuses or fails to comply with that order.
+
+<details><summary>Amendment history</summary>
+
+- Section 61(3): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+
+</details>
 
 <a id="DLM150045"></a>
 
@@ -1378,11 +1389,12 @@ A social worker or constable to whom a document is produced for inspection under
 - (a) shall make use of that document, and any copy of that document taken pursuant to [section 63(b)](#DLM150046), only for the purposes of this Part; and
 - (b) except for the purposes of this Part, shall not disclose that document, or any copy of that document taken pursuant to [section 63(b)](#DLM150046), to any other person.
 
-(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $2,000 who contravenes subsection (1).
+(2) Every person commits an offence and is liable on conviction to a fine not exceeding $2,000 who contravenes subsection (1).
 
 <details><summary>Amendment history</summary>
 
 - Section 64(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 64(2): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 
 </details>
 
@@ -1581,9 +1593,15 @@ Any fees charged by any counsellor in respect of any counselling carried out pur
 
 (1) No evidence shall be admissible in any court, or before any person acting judicially, of any information, statement, or admission disclosed or made to any person in the course of carrying out that person's functions as a counsellor pursuant to a direction made under [section 74](#DLM150063).
 
-(2) Except to the extent that it is necessary for a counsellor to do so in the proper discharge of that person's functions, every person who acts as a counsellor pursuant to a direction made under [section 74](#DLM150063) commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who discloses to any other person any information, statement, or admission received by or made to that person in the exercise of that person's functions pursuant to such a direction.
+(2) Except to the extent that it is necessary for a counsellor to do so in the proper discharge of that person's functions, every person who acts as a counsellor pursuant to a direction made under [section 74](#DLM150063) commits an offence and is liable on conviction to a fine not exceeding $1,000 who discloses to any other person any information, statement, or admission received by or made to that person in the exercise of that person's functions pursuant to such a direction.
 
 1980 No 94 [s 18](../1980/94-family-proceedings-act-1980.md#DLM40224)
+
+<details><summary>Amendment history</summary>
+
+- Section 77(2): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+
+</details>
 
 ### Custody of child or young person pending determination of proceedings
 
@@ -1864,7 +1882,13 @@ Where an application is made to the court for a declaration under [section 67](#
 
 #### 89 Offence to contravene restraining order or interim restraining order
 
-Every person commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 3 months, or to a fine not exceeding $2,000, who does any act in contravention of a restraining order or an interim restraining order.
+Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months, or to a fine not exceeding $2,000, who does any act in contravention of a restraining order or an interim restraining order.
+
+<details><summary>Amendment history</summary>
+
+- Section 89: amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+
+</details>
 
 <a id="DLM150099"></a>
 
@@ -3179,11 +3203,11 @@ Where any person cannot be served with an application in accordance with [sectio
 
 #### 156 Court may require party to attend hearing
 
-(1) Where the court considers that the presence of any person required to be served with an application under [section 152](#DLM151060) or [section 154](#DLM151066) or [section 207L](#DLM152127) or [section 207R](#DLM152141)  is necessary to enable the court to hear and determine that application, the court may direct the Registrar to issue a summons in a form prescribed by rules of court requiring the person to whom it is addressed to appear before the court at the time stated in the summons.
+(1) Where the court considers that the presence of any person required to be served with an application under [section 152](#DLM151060) or [section 154](#DLM151066) or [section 207L](#DLM152127) or [section 207R](#DLM152141) is necessary to enable the court to hear and determine that application, the court may direct the Registrar to issue a summons in a form prescribed by rules of court requiring the person to whom it is addressed to appear before the court at the time stated in the summons.
 
 (2) In any case where a summons under this section has been served on any person, a Family Court Judge may, if the person to whom the summons is issued does not appear to answer to it, direct the issue of a warrant to arrest that person and bring that person before the court.
 
-(3) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who, being required to appear before the court under this section, refuses or fails without reasonable excuse to appear.
+(3) Every person commits an offence and is liable on conviction to a fine not exceeding $1,000 who, being required to appear before the court under this section, refuses or fails without reasonable excuse to appear.
 
 1974 No 72 s 27(6), (8)–(11)
 
@@ -3191,6 +3215,7 @@ Where any person cannot be served with an application in accordance with [sectio
 
 - Section 156(1): amended, on 13 September 2002, by [section 6](../2000/65-family-courts-amendment-act-2000.md#DLM76831) of the Family Courts Amendment Act 2000 (2000 No 65).
 - Section 156(1): amended, on 1 November 1999, by [section 6](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43940) of the Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999 (1999 No 116).
+- Section 156(3): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 
 </details>
 
@@ -3198,13 +3223,13 @@ Where any person cannot be served with an application in accordance with [sectio
 
 #### 157 Court may require child or young person to attend hearing
 
-(1) Where the court considers that the presence of the child or young person in respect of whom any application is made under [Part 2](#DLM149452) or [Part 3A](#DLM151673)  is necessary to enable the court to hear and determine that application, the court may direct the Registrar to issue a summons in a form prescribed by rules of court requiring the person who has custody of the child or young person to ensure that the child or young person is present at the hearing.
+(1) Where the court considers that the presence of the child or young person in respect of whom any application is made under [Part 2](#DLM149452) or [Part 3A](#DLM151673) is necessary to enable the court to hear and determine that application, the court may direct the Registrar to issue a summons in a form prescribed by rules of court requiring the person who has custody of the child or young person to ensure that the child or young person is present at the hearing.
 
 (2) In any case where a summons under this section has been served on any person, a Family Court Judge may, if the child or young person in respect of whom the summons is issued does not appear at the hearing when required to do so, issue a warrant authorising any social worker or any constable or any other person named in the warrant to take possession of that child or young person and bring him or her before the court.
 
 (3) [Section 123](#DLM150482) shall apply, with all necessary modifications, in relation to every warrant issued under subsection (2) as if every such warrant were a warrant issued under [section 122](#DLM150481).
 
-(4) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who, being required pursuant to a summons issued under this section to ensure that a child or young person appears before the court, fails to take all reasonable steps to ensure that the child or young person so appears.
+(4) Every person commits an offence and is liable on conviction to a fine not exceeding $1,000 who, being required pursuant to a summons issued under this section to ensure that a child or young person appears before the court, fails to take all reasonable steps to ensure that the child or young person so appears.
 
 1974 No 72 s 27(6)
 
@@ -3214,6 +3239,7 @@ Where any person cannot be served with an application in accordance with [sectio
 - Section 157(1): amended, on 1 November 1999, by [section 6](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43940) of the Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999 (1999 No 116).
 - Section 157(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 157(3): amended, on 2 September 1996, by section 2(3) of the Children, Young Persons, and Their Families Amendment Act 1996 (1996 No 112).
+- Section 157(4): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 
 </details>
 
@@ -3577,9 +3603,15 @@ The objectives of a mediation conference are—
 
 (1) Where any person fails to comply with a request under [section 170(2)(b)](#DLM151604) to attend a mediation conference, a District Court Judge may, on the request of the Registrar of the court, issue a summons requiring the person to attend a mediation conference at a time and place to be specified in the summons.
 
-(2) Subsections (1) to (3) and (5) of [section 20](../1957/87-summary-proceedings-act-1957.md#DLM311316) of the Summary Proceedings Act 1957 shall apply to a summons under this section as if it were a witness summons issued under that section.
+(2) [Section 159](../2011/81-criminal-procedure-act-2011.md#DLM3360276) of the Criminal Procedure Act 2011 applies to a summons under this section as if it were a witness summons issued under that section.
 
 1988 No 4 [s 71](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127098)
+
+<details><summary>Amendment history</summary>
+
+- Section 175(2): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+
+</details>
 
 <a id="DLM151611"></a>
 
@@ -3916,12 +3948,18 @@ Subject to [section 198](#DLM151653), the standard of proof applying in any proc
 
 (1) The court shall not make a declaration under [section 67](#DLM150051) on the ground specified in [section 14(1)(e)](#DLM149457) unless—
 
-- (a) it would have found the child guilty of an offence if the proceedings had been pursuant to an information laid under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) charging the child with the offence; and
+- (a) it would have found the child guilty of an offence if the proceedings had been pursuant to a charging document filed under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) charging the child with the offence; and
 - (b) the court is satisfied that the child knew either that the act or omission constituting the offence was wrong or that it was contrary to law.
 
 (2) Nothing in [section 195](#DLM151643) or [section 197](#DLM151651) applies to any proceedings for a declaration under [section 67](#DLM150051) on the ground specified in [section 14(1)(e)](#DLM149457).
 
 1974 No 72 s 29(2)
+
+<details><summary>Amendment history</summary>
+
+- Section 198(1)(a): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+
+</details>
 
 <a id="DLM151654"></a>
 
@@ -3935,7 +3973,7 @@ Subject to [section 198](#DLM151653), the standard of proof applying in any proc
 
 (4) A witness called by the court under this section may be examined and re-examined by the court, or by any barrister or solicitor assisting the court, and may be cross-examined by or on behalf of any party to the proceedings or by any barrister or solicitor or lay advocate appointed to represent a child or young person to whom the proceedings relate.
 
-(5) [Sections 20](../1957/87-summary-proceedings-act-1957.md#DLM311316), [38](../1957/87-summary-proceedings-act-1957.md#DLM311638), and [39](../1957/87-summary-proceedings-act-1957.md#DLM311640) of the Summary Proceedings Act 1957, so far as they are applicable and with the necessary modifications, shall apply with respect to every person called as a witness by the court under this section as if that person had been called by a party to the proceedings.
+(5) [Sections 159](../2011/81-criminal-procedure-act-2011.md#DLM3360276) and [161 to 165](../2011/81-criminal-procedure-act-2011.md#DLM3360278) of the Criminal Procedure Act 2011, so far as they are applicable and with the necessary modifications, shall apply with respect to every person called as a witness by the court under this section as if that person had been called by a party to the proceedings.
 
 (6) The expenses of any witness called by the court under this section, in accordance with the prescribed scale of witnesses expenses, shall be paid in the first instance out of a Crown Bank Account from money appropriated by Parliament for the purpose.
 
@@ -3944,6 +3982,7 @@ Subject to [section 198](#DLM151653), the standard of proof applying in any proc
 <details><summary>Amendment history</summary>
 
 - Section 199(1): amended, on 1 October 1999, by [section 6](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43940) of the Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999 (1999 No 116).
+- Section 199(5): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 199(6): amended, on 25 January 2005, pursuant to [section 65R(3)](44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
 
 </details>
@@ -4062,7 +4101,7 @@ In any proceedings under [Part 2](#DLM149452) or [Part 3A](#DLM151673), the cour
 
 #### 206 Offence to take child or young person out of New Zealand where proceedings pending
 
-(1) Every person commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $2,000 who, without the leave of the court, takes or attempts to take any child or young person out of New Zealand knowing that an application for a declaration under [section 67](#DLM150051), or for an order under [section 207K](#DLM152124) or [section 207Q](#DLM152138), in respect of that child or young person is about to be made or that a determination of any such application is pending.
+(1) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $2,000 who, without the leave of the court, takes or attempts to take any child or young person out of New Zealand knowing that an application for a declaration under [section 67](#DLM150051), or for an order under [section 207K](#DLM152124) or [section 207Q](#DLM152138), in respect of that child or young person is about to be made or that a determination of any such application is pending.
 
 (2) No proceedings for contempt of court shall be taken against any person in respect of any act to which this section applies.
 
@@ -4070,6 +4109,7 @@ In any proceedings under [Part 2](#DLM149452) or [Part 3A](#DLM151673), the cour
 
 <details><summary>Amendment history</summary>
 
+- Section 206(1): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 206(1): amended, on 1 November 1999, by [section 6](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43940) of the Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999 (1999 No 116).
 
 </details>
@@ -4230,7 +4270,7 @@ In this Part, unless the context otherwise requires,—
   - (i) an order made under paragraph (c), or any of paragraphs (k) to (o), of [section 283](#DLM153436); or
   - (ii) a community-based sentence under the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341); or
   - (iii) a sentence of home detention imposed under [section 80A](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002; and
-- (g) neither the chief executive, nor any officer or employee of the department, knows of any information laid, or of any proceedings pending before a Youth Court or any other court, that could lead to the child or young person being made subject to an order or sentence referred to in paragraph (f).
+- (g) neither the chief executive, nor any officer or employee of the department, knows of any charging document filed, or of any proceedings pending before a Youth Court or any other court, that could lead to the child or young person being made subject to an order or sentence referred to in paragraph (f).
 
 (2) In determining whether a protection order to the same or a similar effect as the home order could be made under the child welfare law of a participating State, the chief executive must not take into account the maximum period for which such an order can have effect in that State.
 
@@ -4242,6 +4282,7 @@ In this Part, unless the context otherwise requires,—
 - Section 207D(1)(f)(ii): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 207D(1)(f)(ii): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
 - Section 207D(1)(f)(iii): added, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 207D(1)(g): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 
 </details>
 
@@ -4387,7 +4428,7 @@ Any review proceedings in respect of a decision to transfer a protection order�
   - (i) an order made under paragraph (c), or any of paragraphs (k) to (o), of [section 283](#DLM153436); or
   - (ii) a community-based sentence under the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341); or
   - (iii) a sentence of home detention imposed under [section 80A](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002; and
-- (f) the chief executive certifies that neither the chief executive, nor any officer or employee of the department, knows of any information laid, or of any proceedings pending before a Youth Court or any other court, that could lead to the child or young person being made subject to an order or sentence referred to in paragraph (e).
+- (f) the chief executive certifies that neither the chief executive, nor any officer or employee of the department, knows of any charging document filed, or of any proceedings pending before a Youth Court or any other court, that could lead to the child or young person being made subject to an order or sentence referred to in paragraph (e).
 
 (2) Before deciding whether to order the transfer of a protection order, the court may direct a care and protection co-ordinator to convene a family group conference for the purpose of considering whether the transfer should be ordered, and [sections 20 to 36](#DLM149478) apply, with any necessary modification, to the convening of such a family group conference.
 
@@ -4399,6 +4440,7 @@ Any review proceedings in respect of a decision to transfer a protection order�
 - Section 207K(1)(e)(ii): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 207K(1)(e)(ii): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
 - Section 207K(1)(e)(iii): added, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 207K(1)(f): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 
 </details>
 
@@ -4520,7 +4562,7 @@ The following provisions apply to an appeal to the High Court under [section 341
   - (i) an order made under paragraph (c), or any of paragraphs (k) to (o), of [section 283](#DLM153436); or
   - (ii) a community-based sentence under the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341); or
   - (iii) a sentence of home detention imposed under [section 80A](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002; and
-- (d) the chief executive certifies that neither the chief executive, nor any officer or employee of the department, knows of any information laid, or of any proceedings pending before a Youth Court or any other court, that could lead to the child or young person being made subject to an order or sentence referred to in paragraph (c).
+- (d) the chief executive certifies that neither the chief executive, nor any officer or employee of the department, knows of any charging document filed, or of any proceedings pending before a Youth Court or any other court, that could lead to the child or young person being made subject to an order or sentence referred to in paragraph (c).
 
 (2) Before deciding whether to order that protection proceedings be transferred, the court may direct a care and protection co-ordinator to convene a family group conference for the purpose of considering whether the transfer should be ordered, and [sections 20 to 36](#DLM149478) apply, with any necessary modification, to the convening of such a family group conference.
 
@@ -4530,6 +4572,7 @@ The following provisions apply to an appeal to the High Court under [section 341
 - Section 207Q(1)(c)(ii): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 207Q(1)(c)(ii): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
 - Section 207Q(1)(c)(iii): added, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 207Q(1)(d): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 
 </details>
 
@@ -5102,7 +5145,7 @@ Where, in respect of any offence alleged or admitted or proved to have been comm
 
 (2) Nothing in subsection (1) prevents a constable from arresting a child or young person without warrant on a charge of any offence where—
 
-- (a) the constable has reasonable cause to suspect that the child or young person has committed a purely indictable offence; and
+- (a) the constable has reasonable cause to suspect that the child or young person has committed a category 4 offence or category 3 offence for which the maximum penalty available is or includes imprisonment for life or for at least 14 years; and
 - (b) the constable believes, on reasonable grounds, that the arrest of the child or young person is required in the public interest.
 
 (3) Every enforcement officer who arrests a child or young person without warrant shall, within 3 days of making the arrest, furnish a written report—
@@ -5119,6 +5162,7 @@ Children's Services Ordinance 1986 s 31 (Australian Capital Territory)
 <details><summary>Amendment history</summary>
 
 - Section 214(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 214(2)(a): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 214(2)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 214(2)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 214(3)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
@@ -5624,11 +5668,12 @@ Subject to [section 244](#DLM152967), a child or young person to whom [section 2
 
 (1) Where a child or young person is released on bail pursuant to [section 238(1)(b)](#DLM152948), the court may impose as a condition of that child's or young person's release that the child or young person shall not during a specified period be absent from home or engage in a particular activity without the consent of the parents or guardians or other persons having the care of the child or young person.
 
-(2) The power conferred by subsection (1) is in addition to the powers conferred on a court by [section 31](../2000/38-bail-act-2000.md#DLM68947) of the Bail Act 2000.
+(2) The power conferred by subsection (1) is in addition to the powers conferred on a court by [section 30](../2000/38-bail-act-2000.md#DLM68944) of the Bail Act 2000.
 
 <details><summary>Amendment history</summary>
 
 - Section 240(2): substituted, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
+- Section 240(2): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 
 </details>
 
@@ -5693,17 +5738,26 @@ Nothing in [sections 214 to 243](#DLM152901) limits or affects any provision of 
 
 #### 245 Proceedings not to be instituted against young person unless youth justice co-ordinator consulted and family group conference held
 
-(1) Where a young person is alleged to have committed an offence, and the offence is such that if the young person is charged he or she will be required pursuant to [section 272](#DLM153418) to be brought before a Youth Court then, unless the young person has been arrested, no information in respect of that offence shall be laid unless—
+(1) Where a young person is alleged to have committed an offence, and the offence is such that if the young person is charged he or she will be required pursuant to [section 272](#DLM153418) to be brought before a Youth Court then, unless the young person has been arrested, no charging document in respect of that offence may be filed unless—
 
-- (a) the informant believes that the institution of criminal proceedings against the young person for that offence is required in the public interest; and
+- (a) the person intending to commence the proceedings believes that the institution of criminal proceedings against the young person for that offence is required in the public interest; and
 - (b) consultation in relation to the matter has taken place between—
-  - (i) the informant, or a person acting on the informant's behalf; and
+  - (i) the person intending to commence the proceedings or another person acting on that person's behalf; and
   - (ii) a youth justice co-ordinator; and
 - (c) the matter has been considered by a family group conference convened under this Part.
 
-(2) Notwithstanding anything in subparagraph (i) of paragraph (b) of subsection (1), where the informant is not an enforcement officer, the consultation required by that paragraph shall be consultation between a youth justice co-ordinator and an enforcement officer authorised in that behalf by the informant.
+(2) Notwithstanding anything in subparagraph (i) of paragraph (b) of subsection (1), where the person intending to commence the proceedings is not an enforcement officer, the consultation required by that paragraph shall be consultation between a youth justice co-ordinator and an enforcement officer authorised in that behalf by the person intending to commence the proceedings.
 
 1974 No 72 s 26; 1977 No 126 s 6(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 245(1): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 245(1)(a): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 245(1)(b)(i): replaced, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 245(2): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+
+</details>
 
 <a id="DLM152970"></a>
 
@@ -5723,12 +5777,18 @@ Where a young person is arrested for an offence (other than murder or manslaught
 Where—
 
 - (a) pursuant to [section 18(3)](#DLM149472), a youth justice co-ordinator is required to convene a family group conference; or
-- (b) after any consultations under [section 245(1)(b)](#DLM152969) in relation to any offence alleged to have been committed by a young person, a youth justice co-ordinator is notified by an enforcement officer that the intended informant desires that the young person be charged with that offence; or
+- (b) after any consultations under [section 245(1)(b)](#DLM152969) in relation to any offence alleged to have been committed by a young person, a youth justice co-ordinator is notified by an enforcement officer that the person intending to commence the proceedings desires that the young person be charged with that offence; or
 - (c) pursuant to [section 246(a)](#DLM152970), a young person denies a charge and the court makes an order under [section 238(1)(d)](#DLM152948) or (e) for the detention of the young person pending the determination of the charge; or
 - (d) pursuant to [section 246(b)(i)](#DLM152970), a youth justice co-ordinator is directed by a court to convene a family group conference; or
 - (e) a charge against a young person is proved before a Youth Court, and a family group conference has not had an opportunity to consider ways in which the court might deal with the young person for the offence that forms the basis of that charge,—
 
 a youth justice co-ordinator shall, subject to [sections 248 to 250](#DLM152972), fix the date on which and the time and place at which a family group conference is to be held.
+
+<details><summary>Amendment history</summary>
+
+- Section 247(b): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+
+</details>
 
 <a id="DLM152972"></a>
 
@@ -5830,13 +5890,14 @@ and, subject to subsection (2) and to [sections 249](#DLM152975) and [251](#DLM1
 - (a) any victim of the offence or alleged offence to which the conference relates; and
 - (b) either,—
   - (i) in the case of a conference required to be convened under [section 18(3)](#DLM149472), the applicant or intended applicant for a declaration under [section 67](#DLM150051) in relation to the child to whom the conference relates; or
-  - (ii) in the case of any other proceedings or proposed proceedings for the offence or alleged offence to which the conference relates, the informant or intended informant in those proceedings—
+  - (ii) in the case of any other proceedings or proposed proceedings for the offence or alleged offence to which the conference relates, the prosecutor of, or the person intending to commence those proceedings—
 
 in relation to the date on which, and the time and place at which, the conference is to be held, and, in convening the conference, shall take into account, in relation to those matters, the views of the person or persons consulted.
 
 <details><summary>Amendment history</summary>
 
 - Section 250: substituted, on 8 January 1995, by [section 36](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344628) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 250(2)(b)(ii): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 
 </details>
 
@@ -5851,8 +5912,8 @@ in relation to the date on which, and the time and place at which, the conferenc
   - (i) a parent or guardian of, or a person having the care of, that child or young person; or
   - (ii) a member of the family, whanau, or family group of that child or young person:
 - (c) the youth justice co-ordinator who is convening the conference, or any youth justice co-ordinator who is acting for that person:
-- (d) the informant or intended informant in the proceedings for the offence or alleged offence to which the conference relates, or a representative of that person:
-- (e) if the informant or intended informant in those proceedings is not an enforcement officer acting in that capacity, a representative of the appropriate enforcement agency:
+- (d) the prosecutor or the person intending to commence the proceedings for the offence or alleged offence to which the conference relates, or a representative of that person:
+- (e) if the prosecutor or the person intending to commence those proceedings is not an enforcement officer acting in that capacity, a representative of the appropriate enforcement agency:
 - (f) any victim of the offence or alleged offence to which the conference relates, or a representative of that victim:
 - (g) any barrister or solicitor or youth advocate or lay advocate representing the child or young person:
 - (h) a social worker, in any case where—
@@ -5881,6 +5942,8 @@ in relation to the date on which, and the time and place at which, the conferenc
 
 <details><summary>Amendment history</summary>
 
+- Section 251(1)(d): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 251(1)(e): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 251(1)(h)(i): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 251(1)(h)(ii): substituted, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
 - Section 251(1)(h)(iii): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
@@ -6061,7 +6124,7 @@ Every youth justice co-ordinator who convenes a family group conference shall ca
   - (i) communicate that decision, recommendation, or plan to that enforcement officer (or any person acting for that enforcement officer), and to every person who will be directly involved in the implementation of the decision, recommendation, or plan; and
   - (ii) seek the agreement of that enforcement officer (or any person acting for that enforcement officer), and of every other person to whom that decision, recommendation, or plan is communicated pursuant to subparagraph (i), to that decision, recommendation, or plan:
 - (b) where the conference was convened under [section 247(b)](#DLM152971) or (d) or (e),—
-  - (i) communicate that decision, recommendation, or plan to the informant or intended informant in the proceedings for the offence or alleged offence to which the conference relates (or to any person acting for that informant or intended informant), and to every person who will be directly involved in the implementation of the decision, recommendation, or plan; and
+  - (i) communicate that decision, recommendation, or plan to the prosecutor or the person intending to commence the proceedings for the offence or alleged offence to which the conference relates (or to any person acting for that person), and to every person who will be directly involved in the implementation of the decision, recommendation, or plan; and
   - (ii) seek the agreement of that person, and of every other person to whom that decision, recommendation, or plan is communicated pursuant to subparagraph (i), to that decision, recommendation, or plan:
 - (c) where the conference was convened under [section 247(c)](#DLM152971), communicate that decision, recommendation, or plan to the court.
 
@@ -6072,6 +6135,12 @@ Every youth justice co-ordinator who convenes a family group conference shall ca
 (4) Any family group conference reconvened under subsection (3) may confirm, rescind, or modify its previous decision, recommendation, or plan, or rescind its previous decision, recommendation, or plan and make or formulate a new decision, recommendation, or plan.
 
 (5) Any decision, recommendation, or plan confirmed or modified under subsection (4), and any new decision, recommendation, or plan made or formulated under that subsection, shall be deemed to have been made or formulated pursuant to [section 260](#DLM153401).
+
+<details><summary>Amendment history</summary>
+
+- Section 263(1)(b)(i): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+
+</details>
 
 <a id="DLM153405"></a>
 
@@ -6099,8 +6168,8 @@ the youth justice co-ordinator who convened the conference shall—
 - (a) the child or young person in respect of whom the conference was convened; and
 - (b) every person who is a parent or guardian of that child or young person or has the care of that child or young person; and
 - (c) any barrister or solicitor, youth advocate, or lay advocate representing the child or young person; and
-- (d) the informant or intended informant in the proceedings for the offence or alleged offence in respect of which the conference was held; and
-- (e) if the informant or intended informant in those proceedings is not an enforcement officer acting in that capacity, the appropriate enforcement agency; and
+- (d) the prosecutor or the person intending to commence the proceedings for the offence or alleged offence in respect of which the conference was held; and
+- (e) if the prosecutor or the person intending to commence those proceedings is not an enforcement officer acting in that capacity, the appropriate enforcement agency; and
 - (f) any victim of the offence or alleged offence in respect of which the conference was held; and
 - (g) any other person who is or will be directly affected by any decision, recommendation, or plan detailed in that record; and
 - (h) where there is an appropriate iwi social service or cultural social service with respect to the child or young person, that social service.
@@ -6109,6 +6178,8 @@ the youth justice co-ordinator who convened the conference shall—
 
 <details><summary>Amendment history</summary>
 
+- Section 265(1)(d): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 265(1)(e): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 265(1)(h): substituted, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 
 </details>
@@ -6229,7 +6300,7 @@ The chief executive may, from time to time, make such grants or provide such fin
 
 #### 272 Jurisdiction of Youth Courts and children's liability to be prosecuted for criminal offences
 
-(1) The following are the only 3 situations in which proceedings may lawfully be commenced under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) against a child alleged to have committed an offence:
+(1) The following are the only 3 situations in which proceedings may lawfully be commenced under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) against a child alleged to have committed an offence:
 
 - (a) where the child is of or over the age of 10 years, and the offence is murder or manslaughter:
 - (b) where the child is aged 12 or 13 years, and the offence is one (other than murder or manslaughter) for which the maximum penalty available is or includes imprisonment for life or for at least 14 years:
@@ -6246,15 +6317,12 @@ The chief executive may, from time to time, make such grants or provide such fin
 (1B) A child is a previous offender under this subsection for the purposes of subsection (1)(c) if—
 
 - (a) the child has been convicted by the High Court of murder or manslaughter; or
-- (b) the child, as a result of an election of jury trial made by the child in a Youth Court in accordance with [section 66](../1957/87-summary-proceedings-act-1957.md#DLM311786) of the Summary Proceedings Act 1957 (as applied by [section 272A](#DLM3274461)), has been convicted by a District Court or the High Court of 1 or more offences (other than murder or manslaughter) for which the maximum penalty available is or includes imprisonment for life or for at least 14 years; or
+- (b) the child, as a result of an election of jury trial made by the child in a Youth Court in accordance with [section 66](../1957/87-summary-proceedings-act-1957.md#DLM311786) of the Summary Proceedings Act 1957 or [section 50](../2011/81-criminal-procedure-act-2011.md#DLM3360100) of the Criminal Procedure Act 2011, has been convicted by a District Court or the High Court of 1 or more offences (other than murder or manslaughter) for which the maximum penalty available is or includes imprisonment for life or for at least 14 years; or
 - (c) the child has been charged with, and a Youth Court has found proved before it the charge against the child for, 1 or more offences (other than murder or manslaughter) for which the maximum penalty available is or includes imprisonment for life or for at least 14 years.”
 
-(2) If a child of or over the age of 10 years is charged with murder or manslaughter,—
+(2) If a child of or over the age of 10 years is charged with murder or manslaughter, the provisions of this Act (other than [sections 236](#DLM152945), [238(1)(e)](#DLM152948), [239(2)](#DLM152953), [242(2)](#DLM152963), [276](#DLM153423), [277](#DLM153424), and [365(1)](#DLM154326)), and of any regulations made under this Act, apply accordingly as if that child were a young person.
 
-- (a) the committal process for the charge must, subject to [section 274](#DLM153420), take place before a Youth Court; and
-- (b) the provisions of this Act (other than [sections 236](#DLM152945), [238(1)(e)](#DLM152948), [239(2)](#DLM152953), [242(2)](#DLM152963), [275](#DLM153422), [276](#DLM153423), and [365(1)](#DLM154326)), and of any regulations made under this Act, apply accordingly as if that child were a young person.
-
-(2A) If a child aged 12 or 13 years is charged with an offence specified in subsection (1)(b) or (c) and proceedings under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) are commenced against the child for the offence,—
+(2A) If a child aged 12 or 13 years is charged with an offence specified in subsection (1)(b) or (c) and proceedings under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) are commenced against the child for the offence,—
 
 - (a) the child must be brought before a Youth Court to be dealt with in accordance with the provisions of this Act; and
 - (b) the provisions of this Act, and of any regulations made under this Act, apply accordingly as if that child were a young person but subject to the modifications in [section 272A](#DLM3274461).
@@ -6265,11 +6333,11 @@ The chief executive may, from time to time, make such grants or provide such fin
 - (b) manslaughter; or
 - (c) a traffic offence not punishable by imprisonment—
 
-shall be brought before a Youth Court to be dealt with in accordance with the provisions of this Act irrespective of whether the offence is punishable on summary conviction or on indictment.
+shall be brought before a Youth Court to be dealt with in accordance with the provisions of this Act.
 
-(4) Where a young person is charged with murder or manslaughter the committal process for the charge shall, subject to [section 274](#DLM153420), take place before a Youth Court.
+(4) If a young person is charged with murder or manslaughter, [section 275](#DLM153422) applies.
 
-(5) Notwithstanding subsection (3)(c), where a young person is charged with a traffic offence not punishable by imprisonment, a Youth Court shall hear and determine the information for that offence if—
+(5) Notwithstanding subsection (3)(c), where a young person is charged with a traffic offence not punishable by imprisonment, a Youth Court shall hear and determine that charge if—
 
 - (a) the young person is charged with any other offence, being an offence in respect of which the young person is required to be brought before a Youth Court to be dealt with; and
 - (b) both offences arise out of the same event or series of events; and
@@ -6283,11 +6351,16 @@ shall be brought before a Youth Court to be dealt with in accordance with the pr
 
 - Section 272 heading: amended, on 1 October 2010, by [section 14(1)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837944) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 272(1): substituted, on 1 October 2010, by [section 14(2)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837944) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 272(1): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 272(1A): inserted, on 1 October 2010, by [section 14(2)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837944) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 272(1B): inserted, on 1 October 2010, by [section 14(2)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837944) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
-- Section 272(2): substituted, on 1 October 2010, by [section 14(2)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837944) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 272(1B)(b): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 272(2): replaced, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 272(2A): inserted, on 1 October 2010, by [section 14(2)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837944) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
-- Section 272(4): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 272(2A): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 272(3): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 272(4): replaced, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 272(5): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 
 </details>
 
@@ -6298,141 +6371,197 @@ shall be brought before a Youth Court to be dealt with in accordance with the pr
 (1) The modifications referred to in [section 272(2A)(b)](#DLM153418) in respect of a child aged 12 or 13 years charged with an offence specified in section 272(1)(b) or (c) are as follows:
 
 - (a) [sections 236](#DLM152945), [238(1)(e)](#DLM152948), [239(2)](#DLM152953), [242(2)](#DLM152963), and [365(1)](#DLM154326) (on Police custody and placements in residences) do not, despite those sections referring to a young person and [section 272(2A)(b)](#DLM153418), extend or apply to the child as if the child were a young person; and
-- (b) [sections 273 to 276](#DLM153419) (which specify procedures for dealing with offences) do not apply, and subsections (2) to (6) apply instead; and
-- (c) [section 282(1)](#DLM153435) applies as if it empowers a Youth Court to discharge an information charging the child with the offence even if it is a purely indictable offence; and
+- (b) [sections 276(1)(a)](#DLM153423) and [277](#DLM153424) do not extend or apply to the child as if the child were a young person; and
+- (c) [section 282(1)](#DLM153435) applies as if it empowers a Youth Court to discharge a charge even if the offence is a category 4 offence; and
 - (d) a reference in this Act or regulations under it to the charge against the child being proved before a Youth Court must be treated as including a requirement that the Youth Court is satisfied that the child knew either—
   - (i) that the act or omission constituting the offence charged was wrong; or
   - (ii) that it was contrary to law.
 
-(2) The Youth Court must hear and determine the information charging the child with the offence (whether it is a summary offence or an indictable offence (including a purely indictable offence)) unless—
+(2) *\[Repealed\]*
 
-- (a) the child under this section elects trial by jury and is committed for trial; or
-- (b) the court discharges the information under [section 282](#DLM153435).
+(3) *\[Repealed\]*
 
-(3) The child may under this section elect to be tried by a jury for the offence (whether it is a summary offence or an indictable offence (including a purely indictable offence)) and, if the child does so, the child's election must be made and dealt with in accordance with [section 66](../1957/87-summary-proceedings-act-1957.md#DLM311786) of the Summary Proceedings Act 1957, which applies with all necessary modifications.
+(4) *\[Repealed\]*
 
-(4) If the child elects trial by jury, the committal proceedings (including the standard committal, or committal hearing (if required)) must take place in accordance with [Part 5](../1957/87-summary-proceedings-act-1957.md#DLM313128) or [5A](../1957/87-summary-proceedings-act-1957.md#DLM313732) of the Summary Proceedings Act 1957, except that—
+(5) *\[Repealed\]*
 
-- (a) the committal proceedings must take place in a Youth Court which, for that purpose,—
-  - (i) has all the powers of a District Court; and
-  - (ii) must be presided over by a Youth Court Judge; and
-- (b) [sections 329](#DLM154045) and [438](#DLM155054) of this Act, and not [section 138](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985, apply in respect of the committal proceedings.
-
-(5) If the child elects trial by jury, the child may, without leave of the court, withdraw the election at any time before the child is committed for trial and, if the child does so, the proceedings continue in the Youth Court as if the child had not made the election.
-
-(6) If the child elects trial by jury and the Youth Court is required or proposes to commit the child for trial for the offence, or the child elects trial by jury and at any time before committal for trial indicates to the court that the child wishes to plead guilty to the offence,—
-
-- (a) the Youth Court must give the child the opportunity of forgoing the right to trial by jury and of electing to have the information heard and determined in a Youth Court by a Youth Court Judge; and
-- (b) if the child accepts that opportunity and elects to have the information heard and determined in a Youth Court by a Youth Court Judge, the Youth Court has the jurisdiction to hear and determine the information and otherwise deal with the child in accordance with this Act as if he or she were a young person (but subject to subsection (1)(a), (c), and (d)).
+(6) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 272A: inserted, on 1 October 2010, by [section 15](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837947) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 272A(1)(b): replaced, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 272A(1)(c): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 272A(2): repealed, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 272A(3): repealed, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 272A(4): repealed, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 272A(5): repealed, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 272A(6): repealed, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 
 </details>
 
 <a id="DLM153419"></a>
 
-#### 273 Manner of dealing with summary offences and indictable offences (other than purely indictable offences)
+#### 273 Manner of dealing with offences (other than murder or manslaughter)
 
-Where a young person is charged with a summary offence or an indictable offence (other than a purely indictable offence), a Youth Court shall, subject to [section 272](#DLM153418), hear and determine the information unless—
+(1) This section applies if a young person is charged with an offence other than murder or manslaughter.
 
-- (a) the offence is punishable by imprisonment for a term exceeding 3 months and the young person elects trial by jury under [section 66](../1957/87-summary-proceedings-act-1957.md#DLM311786) of the Summary Proceedings Act 1957; or
-- (b) the court discharges the information under [section 282](#DLM153435).
+(2) A Youth Court must hear and determine the charge unless—
+
+- (a) the offence is a category 3 or 4 offence and the young person elects trial by jury; or
+- (b) the court discharges the charge under [section 282](#DLM153435); or
+- (c) the charge is removed out of the Youth Court under [section 277](#DLM153424).
+
+(3) Subsection (2) is subject to [section 272](#DLM153418).
 
 1974 No 72 s 34(1)
 
+<details><summary>Amendment history</summary>
+
+- Section 273: replaced, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+
+</details>
+
 <a id="DLM153420"></a>
 
-#### 274 Manner of dealing with purely indictable offences or where person elects jury trial
+#### 274 Young person may elect trial by jury in certain cases
 
-(1) This section applies where—
+(1) If a young person is charged with a category 3 or 4 offence, other than murder or manslaughter, the young person may elect to be tried by a jury for that offence.
 
-- (a) a young person is charged with a purely indictable offence; or
-- (b) a young person elects trial by jury under [section 66](../1957/87-summary-proceedings-act-1957.md#DLM311786) of the Summary Proceedings Act 1957.
-
-(2) The committal proceedings (including the standard committal, or committal hearing (if required)) must take place in accordance with [Part 5](../1957/87-summary-proceedings-act-1957.md#DLM313128) or [5A](../1957/87-summary-proceedings-act-1957.md#DLM313732) of the Summary Proceedings Act 1957, except that—
-
-- (a) the committal proceedings must take place in a Youth Court which, for that purpose,—
-  - (i) has all the powers of a District Court; and
-  - (ii) must be presided over by a Youth Court Judge or, in the absence of a Youth Court Judge, by a District Court Judge or by 2 or more Justices or by 1 or more Community Magistrates; and
-- (b) [sections 329](#DLM154045) and [438](#DLM155054) of this Act, and not [section 138](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985, apply in respect of the committal proceedings.
-
-(3) This section is subject to [sections 275](#DLM153422) and [276](#DLM153423).
-
-1974 No 72 s 34(2)(a), (b)
+(2) The young person's election must be made and dealt with under [section 50](../2011/81-criminal-procedure-act-2011.md#DLM3360100) of the Criminal Procedure Act 2011, which applies with all necessary modifications.
 
 <details><summary>Amendment history</summary>
 
-- Section 274(2): substituted, on 1 October 2010, by [section 16(1)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1805201) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
-- Section 274(3): added, on 1 October 2010, by [section 16(1)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1805201) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 274: replaced, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 
 </details>
 
 <a id="DLM153422"></a>
 
-#### 275 Young person may forgo right to jury trial and elect to have proceedings determined by Youth Court
+#### 275 Manner of dealing with offence of murder or manslaughter, or where jury trial to be held
 
-(1) Where [section 274](#DLM153420) applies and the offence is not murder or manslaughter, if the Youth Court proposes to, or is to, commit the young person for trial for the offence, the Youth Court may give the young person an opportunity of forgoing the right to trial by jury and of electing to have the information heard and determined in a Youth Court by a Youth Court Judge.
+(1) This section applies if a young person—
 
-(1A) For the purposes of determining whether to exercise the power conferred by subsection (1), despite [section 177](../1957/87-summary-proceedings-act-1957.md#DLM313594) of the Summary Proceedings Act 1957, the Youth Court—
+- (a) is charged with murder or manslaughter; or
+- (b) is charged with a category 3 or 4 offence, other than murder or manslaughter, and elects to be tried by a jury; or
+- (c) is to have a jury trial and be tried with a person with whom he or she is jointly charged, in accordance with [section 277](#DLM153424).
 
-- (a) must consider the evidence produced by the prosecution for the purposes of the standard committal or committal hearing of the young person:
-- (b) must allow the prosecutor and the young person to make oral or written submissions as to whether the young person should be given the opportunity referred to in subsection (1):
-- (c) without limiting any other power of the court to adjourn proceedings, may adjourn the committal proceedings for a hearing at which the prosecutor and the young person may make those submissions.
+(2) All applicable pre-trial processes must take place before a Youth Court, up to and including—
 
-(2) If the young person accepts the opportunity given under subsection (1) and elects to have the information so heard and determined, the Youth Court shall have jurisdiction to hear and determine the information and otherwise deal with the young person in accordance with this Act.
+- (a) in the case of a charge relating to a category 3 offence or category 4 offence (other than murder or manslaughter), transferring to the trial court after an adjournment for trial callover in accordance with [section 57(3)(b)](../2011/81-criminal-procedure-act-2011.md#DLM3865730) of the Criminal Procedure Act 2011; and
+- (b) in the case of a charge of murder or manslaughter, transferring the proceeding to the High Court in accordance with [section 36(2)](../2011/81-criminal-procedure-act-2011.md#DLM3865717) of the Criminal Procedure Act 2011.
 
-1974 No 72 s 34(2)(c), (d); 1982 No 135 s 8
+(3) For the purposes of the pre-trial processes referred to in subsection (2),—
+
+- (a) a Youth Court has all the powers of a District Court; and
+- (b) the Youth Court must be presided over by a Youth Court Judge, or, in the absence of a Youth Court Judge, by a District Court Judge.
+
+(4) In this section, applicable pre-trial processes include all applicable processes under [subparts 1 to 4](../2011/81-criminal-procedure-act-2011.md#DLM3360081) of Part 3 of the Criminal Procedure Act 2011, any other provisions of that Act referred to in subsection (5); and those processes apply with the necessary modifications.
+
+(5) For the purpose of subsection (4), [sections 60 to 62(1)](../2011/81-criminal-procedure-act-2011.md#DLM3360114), [62(3) to 65](../2011/81-criminal-procedure-act-2011.md#DLM3360117), and [116](../2011/81-criminal-procedure-act-2011.md#DLM3360203) of that Act (which relate to sentence indications) apply despite [Schedule 1](#DLM155340) of this Act.
+
+(6) This section is subject to [section 276](#DLM153423).
+
+1974 No 72 s 34(2)(a), (b)
 
 <details><summary>Amendment history</summary>
 
-- Section 275 heading: amended, on 1 October 2010, by [section 17](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM2581870) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
-- Section 275(1): substituted, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
-- Section 275(1A): inserted, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 275: replaced, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 
 </details>
 
 <a id="DLM153423"></a>
 
-#### 276 Young person may plead guilty and elect to be dealt with by Youth Court
+#### 276 Child or young person may forgo right to jury trial and elect to have proceedings determined by Youth Court
 
-(1) Where [section 274](#DLM153420) applies and the offence is not murder or manslaughter, if, before the evidence has been given or while the evidence is being given or after all the evidence has been given, the young person indicates to the court that the young person desires to plead guilty to the offence, the court may give the young person an opportunity of forgoing the right to trial by jury and of electing to be dealt with in a Youth Court by a Youth Court Judge.
+(1) This section applies if—
 
-(2) If the young person accepts the opportunity given under subsection (1) and elects to be so dealt with, the Youth Court shall have jurisdiction to deal with the young person in accordance with this Act.
+- (a) a child aged 12 or 13 years charged with an offence specified in [section 272(1)(b) or (c)](#DLM153418) elects trial by jury; or
+- (b) a young person charged with a category 3 or 4 offence, other than murder or manslaughter, elects trial by jury.
 
-1974 No 72 s 34(2)(c), (d); 1982 No 135 s 8
+(2) The child or young person may, without leave of the court, withdraw that election at any time before the proceeding is transferred to the trial court after an adjournment for trial callover in accordance with [section 57(3)(b)](../2011/81-criminal-procedure-act-2011.md#DLM3865730) of the Criminal Procedure Act 2011 and, if the child or young person does so, the proceedings continue in the Youth Court as if he or she had not made that election.
+
+(3) If the Youth Court proposes to adjourn the proceeding for trial callover, or the child or young person at any time before the proceeding is adjourned for trial callover indicates to the court that he or she wishes to plead guilty to the offence, the Youth Court must give that child or young person the opportunity of forgoing the right to trial by jury and of electing to have the charge heard and determined in a Youth Court by a Youth Court Judge.
+
+(4) If a young person elects to have the charge heard and determined in a Youth Court by a Youth Court Judge, the Youth Court has the jurisdiction to hear and determine the charge and otherwise deal with the young person in accordance with this Act.
+
+(5) If a child elects to have the charge heard and determined in a Youth Court by a Youth Court Judge, the Youth Court has the jurisdiction to hear and determine the charge and otherwise deal with the child in accordance with this Act as if he or she were a young person (but subject to [section 272A(1)(a), (c), and (d)](#DLM3274461)).
 
 <details><summary>Amendment history</summary>
 
-- Section 276(1): amended, on 1 October 2010, by [section 18](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM2581871) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 276: replaced, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 
 </details>
 
 <a id="DLM153424"></a>
 
-#### 277 Provisions applicable where young person charged jointly with person who is not a young person
+#### 277 Provisions applicable where child, young person, or adult jointly charged
 
-(1) In any case where an information is laid charging a young person with any offence jointly with any other person or persons, the provisions of subsections (2) to (5) shall apply if 1 or more of the persons jointly charged is not a young person within the meaning of this Act.
+(1) If a child or young person is charged with any offence jointly with any other person or persons (whether 1 or more young persons, adults, or children), this section applies.
 
-(2) In any case to which subsection (1) applies, the information shall be submitted for the consideration of a Youth Court Judge, and the Youth Court Judge shall direct that the proceedings be heard in the Youth Court or elsewhere as the Youth Court Judge thinks fit.
+(2) If a child is jointly charged with any other person or persons, and that child is not charged with murder or manslaughter or does not elect jury trial, that child must be tried in the Youth Court along with any co-defendants who are also not to have a jury trial.
 
-(3) Where any such proceedings are directed to be heard in a Youth Court, the Youth Court Judge exercising jurisdiction in a Youth Court may, at any stage of the proceedings, make an order for their removal out of the Youth Court, and on the making of such an order the proceedings shall be held as if a Youth Court had not been established.
+(3) If a child is jointly charged with any other person or persons, and that child is to have a jury trial, that child must be tried in the same court as any co-defendants who are also to have a jury trial.
 
-(4) In any proceedings to which this section applies, the powers of any Youth Court Judge in respect of any accused person who is not a young person shall be limited to such powers as are exercisable by the Youth Court Judge as a District Court Judge elsewhere than in a Youth Court.
+(4) Subsection (5) applies if a young person is jointly charged with any 1 or more of—
 
-(5) Where any accused person, not being a young person, is convicted in a Youth Court,—
+- (a) an adult who is to have a jury trial; or
+- (b) another young person who is to have a jury trial; or
+- (c) a child who is to have a jury trial.
 
-- (a) any sentence imposed or order made shall be one that could have been imposed or made if that accused person had been convicted following a summary hearing in a District Court; and
-- (b) that accused person shall for all purposes, including [section 71(2)](../1957/87-summary-proceedings-act-1957.md#DLM311813) of the Summary Proceedings Act 1957, be deemed to have been convicted in a District Court.
+(5) Subject to subsections (2) and (3), the young person must be tried with the person or persons with whom he or she is jointly charged and who are to have a jury trial, and by the same court that is to try those persons unless the Youth Court, in the interests of justice, orders otherwise.
 
-(6) This section is subject to sections [272A](#DLM3274461) and [274](#DLM153420).
+(6) Subject to subsections (2) and (3), if an adult is jointly charged with 1 or more children or young persons, the following provisions apply:
 
-1974 No 72 s 34(3)–(7)
+- (a) if any of the co-defendants is to have a jury trial, the adult must be tried with that person in the same court; and
+- (b) if none of the co-defendants is to have a jury trial, and the adult either does not or is not eligible to elect to be tried by a jury, the adult must be tried with the co-defendants in the Youth Court, unless the Youth Court, in the interests of justice, orders otherwise.
+
+(7) If none of subsections (2), (3), (5), and (6) applies, the persons charged must be tried in a Youth Court by a Youth Court Judge.
+
+(8) In any proceedings to which this section applies, the powers of any Youth Court Judge in respect of any defendant who is not a child or young person are limited to such powers as are exercisable by the Youth Court Judge as a District Court Judge elsewhere than in a Youth Court.
+
+(9) If any defendant, not being a child or young person, is convicted in a Youth Court,—
+
+- (a) any sentence imposed or order made must be one that could have been imposed or made if that defendant had been convicted following a trial in a District Court; and
+- (b) that defendant must for all purposes, including [section 184](../2011/81-criminal-procedure-act-2011.md#DLM3360317) of the Criminal Procedure Act 2011, be deemed to have been convicted in a District Court.
+
+(10) If an adult is tried with a child or young person in the Youth Court under subsection (6)(b) or (7), the following apply in respect of the adult, with the necessary modifications:
+
+- (a) all applicable pre-trial processes under [subparts 1 to 3](../2011/81-criminal-procedure-act-2011.md#DLM3360081) of Part 3 of the Criminal Procedure Act 2011; and
+- (b) [sections 60 to 62(1)](../2011/81-criminal-procedure-act-2011.md#DLM3360114), [62(3) to 65](../2011/81-criminal-procedure-act-2011.md#DLM3360117), and [116](../2011/81-criminal-procedure-act-2011.md#DLM3360203) of that Act (which relate to sentence indications).
+
+(11) This section is subject to [sections 272A](#DLM3274461), [274](#DLM153420), and [275](#DLM153422).
 
 <details><summary>Amendment history</summary>
 
-- Section 277(6): added, on 1 October 2010, by [section 19](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM2581872) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 277: replaced, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+
+</details>
+
+<a id="DLM5330757"></a>
+
+#### 277A Place and level of trial court for jury trial
+
+(1) This section applies if a young person is to be tried by a jury.
+
+(2) If the offence with which the young person is charged is a category 4 offence, the trial must take place in the High Court at the place nearest to the Youth Court from which the proceedings are to be transferred.
+
+(3) If the offence with which the young person is charged is a category 3 offence,—
+
+- (a) the level of trial court is a District Court, unless an order is made under [section 68](../2011/81-criminal-procedure-act-2011.md#DLM3360130) or [70](../2011/81-criminal-procedure-act-2011.md#DLM3360133) of the Criminal Procedure Act 2011 that the trial be held in the High Court; and
+- (b) the place of trial is,—
+  - (i) in the case of a District Court trial, the District Court nearest to the Youth Court that adjourned the proceeding for trial callover in accordance with [section 57(3)(b)](../2011/81-criminal-procedure-act-2011.md#DLM3865730) of the Criminal Procedure Act 2011 that has jurisdiction to conduct jury trials; or
+  - (ii) in the case of a High Court trial, the High Court at the place nearest to the Youth Court that dealt with the pre-trial processes in accordance with [section 275(2)](#DLM153422).
+
+(4) This section is subject to—
+
+- (a) any order made under [section 4A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 or [section 157](../2011/81-criminal-procedure-act-2011.md#DLM3360268) of the Criminal Procedure Act 2011; and
+- (b) [section 139(1)](../2011/81-criminal-procedure-act-2011.md#DLM3360229) of the Criminal Procedure Act 2011; and
+- (c) any regulations made under [section 387](../2011/81-criminal-procedure-act-2011.md#DLM3360606) of the Criminal Procedure Act 2011 that prescribe a different place of trial.
+
+<details><summary>Amendment history</summary>
+
+- Section 277A: inserted, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 
 </details>
 
@@ -6440,11 +6569,11 @@ Where a young person is charged with a summary offence or an indictable offence 
 
 #### 278 Parent or guardian may be summoned to appear when young person charged with offence
 
-(1) Any Youth Court Judge or District Court Judge or Justice or Community Magistrate or Registrar (not being a constable) may, where an information is laid against a young person in respect of any offence, issue a summons to any parent, guardian, or person for the time being having the care of the young person, requiring that parent or guardian or person to appear before a Youth Court at a time to be named in the summons.
+(1) Any Youth Court Judge or District Court Judge or Justice or Community Magistrate or Registrar (not being a constable) may, where a charging document is filed against a young person in respect of any offence, issue a summons to any parent, guardian, or person for the time being having the care of the young person, requiring that parent or guardian or person to appear before a Youth Court at a time to be named in the summons.
 
 (2) At the hearing of the proceedings in respect of the offence any such parent or guardian or other person may be examined in respect of any matter relating to the proceedings.
 
-(3) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who, being required to appear before a Youth Court under this section, refuses or fails, without reasonable excuse, so to appear.
+(3) Every person commits an offence and is liable on conviction to a fine not exceeding $1,000 who, being required to appear before a Youth Court under this section, refuses or fails, without reasonable excuse, so to appear.
 
 (4) In any case where a person does not appear in answer to a summons that has been served under this section, a Youth Court Judge or District Court Judge may direct the issue of a warrant to arrest that person and bring that person before the court.
 
@@ -6452,8 +6581,10 @@ Where a young person is charged with a summary offence or an indictable offence 
 
 <details><summary>Amendment history</summary>
 
+- Section 278(1): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 278(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 278(1): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 278(3): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 
 </details>
 
@@ -6461,7 +6592,13 @@ Where a young person is charged with a summary offence or an indictable offence 
 
 #### 279 Court to consider recommendations of family group conference
 
-Where, in any proceedings under this Part in respect of any information laid against a young person for an offence, a family group conference has been held under [section 247(b)](#DLM152971) or (d) in respect of that offence, the court shall, before hearing that information, consider any decision, recommendation, or plan made or formulated by the family group conference in relation to that offence.
+Where, in any proceedings under this Part in respect of any charging document filed against a young person for an offence, a family group conference has been held under [section 247(b) or (d)](#DLM152971) in respect of that offence, the court shall, before hearing the charge, consider any decision, recommendation, or plan made or formulated by the family group conference in relation to that offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 279: amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+
+</details>
 
 <a id="DLM153428"></a>
 
@@ -6472,11 +6609,17 @@ Where, in any proceedings under this Part in respect of any information laid aga
 - (a) refer the matter to a care and protection co-ordinator under [section 19(1)(b)](#DLM149473); and
 - (b) adjourn the proceedings pending the outcome of that reference, and if an application for a declaration under [section 67](#DLM150051) is made in respect of the young person, may adjourn the proceedings until that application is determined.
 
-(2) Where any proceedings in respect of any information laid against a young person for an offence are adjourned pursuant to subsection (1), the court may, at any time, discharge the information under [section 282](#DLM153435).
+(2) Where any proceedings in respect of any charging document filed against a young person for an offence are adjourned pursuant to subsection (1), the court may, at any time, discharge the charge under [section 282](#DLM153435).
+
+<details><summary>Amendment history</summary>
+
+- Section 280(2): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+
+</details>
 
 <a id="DLM3275227"></a>
 
-#### 280A Court may refer case to informant to be dealt with as child offending care or protection proceeding under Part 2
+#### 280A Court may refer case to person who commenced proceeding to be dealt with as child offending care or protection proceeding under Part 2
 
 (1) This section applies to proceedings under this Part in respect of a child aged 12 or 13 years who is charged with an offence of the kind specified in [section 272(1)(b) or (c)](#DLM153418) if, at any stage of the proceedings before an order is made under [section 282](#DLM153435) or [283](#DLM153436), it appears to the court that—
 
@@ -6485,20 +6628,20 @@ Where, in any proceedings under this Part in respect of any information laid aga
 
 (2) The court—
 
-- (a) may refer the matter to the informant in the proceedings to consider whether to make an application for a declaration under [section 67](#DLM150051) on that ground in respect of the child and the offence or to deal with the matter in some other way; and
+- (a) may refer the matter to the person who commenced the proceedings to consider whether to make an application for a declaration under [section 67](#DLM150051) on that ground in respect of the child and the offence or to deal with the matter in some other way; and
 - (b) must, on making a referral under paragraph (a), adjourn the proceedings pending the outcome of that referral.
 
-(3) If the proceedings are in respect of an information laid against the child for an offence, and are adjourned under subsection (2),—
+(3) If the proceedings are in respect of a charging document filed against the child for an offence, and are adjourned under subsection (2),—
 
-- (a) the court may, at any time, discharge the information under [section 282](#DLM153435); but
-- (b) if not discharged earlier, the information is deemed to be discharged if, and when, an application for a declaration under [section 67](#DLM150051) on that ground in respect of the child and the offence first comes before a Family Court Judge.
+- (a) the court may, at any time, discharge the charge under [section 282](#DLM153435); but
+- (b) if not discharged earlier, the charge is deemed to be discharged if, and when, an application for a declaration under [section 67](#DLM150051) on that ground in respect of the child and the offence first comes before a Family Court Judge.
 
-(4) An informant to whom a matter in respect of a child is referred under subsection (2) must—
+(4) A person to whom a matter in respect of a child is referred under subsection (2) must—
 
 - (a) consider whether to make an application for a declaration under [section 67](#DLM150051) on that ground in respect of the child and offence or to deal with the matter in some other way; and
 - (b) give effect to his or her decision under paragraph (a), and ensure the Youth Court is advised promptly of the outcome of the referral.
 
-(5) Before referring a matter to the informant in the proceedings under subsection (2), the court may—
+(5) Before referring a matter to the person who commenced the proceedings under subsection (2), the court may—
 
 - (a) direct a youth justice co-ordinator to convene a family group conference for the purpose of considering whether the making of an application for a declaration under [section 67](#DLM150051) on that ground in respect of the child and the offence would serve the public interest better than the continuation of the proceedings under this Part (in which case [sections 250 to 259](#DLM152977) apply to the conference with all necessary modifications); and
 - (b) adjourn the proceedings until the conference has been held.
@@ -6508,6 +6651,13 @@ Where, in any proceedings under this Part in respect of any information laid aga
 <details><summary>Amendment history</summary>
 
 - Section 280A: inserted, on 1 October 2010, by [section 20](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837949) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 280A heading: amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 280A(2)(a): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 280A(3): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 280A(3)(a): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 280A(3)(b): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 280A(4): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 280A(5): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 
 </details>
 
@@ -6545,7 +6695,7 @@ unless a family group conference has first been convened to consider the matter,
 
 Where, in respect of any offence, the holding of a family group conference has been waived pursuant to [section 248](#DLM152972), the court shall,—
 
-- (a) before hearing the information for that offence; or
+- (a) before hearing the charge for that offence; or
 - (b) before making any order or exercising any power in any proceedings relating to or arising out of that offence, in any case where subsection (1) or subsection (2) of [section 281](#DLM153430) would otherwise require a family group conference to have been held in relation to the matter,—
 
 as the case may be, consider whether or not a family group conference should nevertheless be held in relation to the matter.
@@ -6553,6 +6703,7 @@ as the case may be, consider whether or not a family group conference should nev
 <details><summary>Amendment history</summary>
 
 - Section 281A: inserted, on 8 January 1995, by [section 38](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344630) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 281A(a): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 
 </details>
 
@@ -6572,25 +6723,22 @@ as the case may be, consider whether or not a family group conference should nev
 
 <a id="DLM153435"></a>
 
-#### 282 Power of court to discharge information
+#### 282 Power of court to discharge charge
 
-(1) Where an information is laid charging a young person with a summary offence or with an indictable offence (other than a purely indictable offence), a Youth Court, after inquiry into the circumstances of the case, may discharge the information.
+(1) If a charging document is filed charging a young person with an offence in category 1, 2, or 3, a Youth Court, after an inquiry into the circumstances of the case, may discharge the charge.
 
-(2) An information discharged under subsection (1) shall be deemed never to have been laid.
+(2) A charge discharged under subsection (1) is deemed never to have been filed.
 
-(3) If it is satisfied that the charge against the young person is proved, the court may make an order under any of the provisions of paragraphs (e) to (j) of [section 283](#DLM153435)—
+(3) If it is satisfied that the charge against the young person is proved, the court may make an order under any of the provisions of [section 283(e) to (j)](#DLM153436)—
 
-- (a) when it discharges the information; or
+- (a) when it discharges the charge; or
 - (b) at any earlier time after it completes the inquiry referred to in subsection (1).
 
 (4) The court must not exercise the power in subsection (3)(b) unless [section 281(1)](#DLM153430) is complied with.
 
-1974 No 72 s 35
-
 <details><summary>Amendment history</summary>
 
-- Section 282(3): substituted, on 1 October 2010, by [section 22](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM2581873) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
-- Section 282(4): added, on 1 October 2010, by [section 22](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM2581873) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 282: replaced, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 
 </details>
 
@@ -6608,17 +6756,17 @@ A Youth Court before which a charge against a young person is proved may, subjec
 **Group 2 responses**
 
 - (c) order that the young person come before the court, if called upon within 12 months after the order is made, so that the court may take further action under this section:
-- (d) impose a fine that could have been imposed by a District Court if the young person were an adult and had been convicted of the offence following a summary hearing in a District Court, and exercise any of the powers conferred on a District Court by [sections 81](../1957/87-summary-proceedings-act-1957.md#DLM311883) and [83](../1957/87-summary-proceedings-act-1957.md#DLM311891) of the Summary Proceedings Act 1957 (other than the power to impose a period of imprisonment in default of payment):
+- (d) impose a fine that could have been imposed by a District Court if the young person were an adult and had been convicted of the offence following a trial in a District Court, and exercise any of the powers conferred on a District Court by [sections 81](../1957/87-summary-proceedings-act-1957.md#DLM311883) and [83](../1957/87-summary-proceedings-act-1957.md#DLM311891) of the Summary Proceedings Act 1957 (other than the power to impose a period of imprisonment in default of payment):
 - (e) order the young person or, in the case of a young person who is under the age of 16 years, any parent or guardian of the young person to pay a sum towards the cost of the prosecution:
 - (f) order the young person or, in the case of a young person who is under the age of 16 years, any parent or guardian of the young person to pay to the person who suffered the emotional harm or the loss of, or damage to, property such sum as it thinks fit by way of reparation if the court is satisfied that any person (other than the young person) suffered, through or by means of the offence, either or both of the following:
   - (i) emotional harm:
   - (ii) loss of, or damage to, property:
-- (g) order the young person or, in the case of a young person who is under the age of 16 years, a parent or guardian of the young person to make restitution in accordance with [section 404](../1961/43-crimes-act-1961.md#DLM332179) of the Crimes Act 1961:
+- (g) order the young person or, in the case of a young person who is under the age of 16 years, a parent or guardian of the young person to make restitution in accordance with [section 377](../2011/81-criminal-procedure-act-2011.md#DLM3360594) of the Criminal Procedure Act 2011:
 - (h) make an order for the forfeiture of property to the Crown if the forfeiture of that property would have been obligatory or could have been ordered under an enactment applicable to the offence if the young person were an adult and had been convicted of that offence by a District Court:
 - (i) make an order under [section 293A](#DLM153459) (which relates to disqualification from driving):
 - (j) make an order that could have been made by a court other than a Youth Court under [section 128](../2002/9-sentencing-act-2002.md#DLM136850) or [129](../2002/9-sentencing-act-2002.md#DLM136853) of the Sentencing Act 2002 (which relate to confiscation of motor vehicles) if the young person were an adult and had been convicted of the offence in a court other than a Youth Court, and, if the court makes the order, the following sections of that Act apply (to the extent they are applicable and subject to any necessary modifications):
   - (i) [section 128](../2002/9-sentencing-act-2002.md#DLM136850) or [129](../2002/9-sentencing-act-2002.md#DLM136853) (as the case may be):
-  - (ii) sections 129EA, [130](../2002/9-sentencing-act-2002.md#DLM136859), [131 to 136](../2002/9-sentencing-act-2002.md#DLM136860), [137](../2002/9-sentencing-act-2002.md#DLM136866), and [138 to 142](../2002/9-sentencing-act-2002.md#DLM136867):
+  - (ii) [sections 129EA](../2002/9-sentencing-act-2002.md#DLM4640203), [130](../2002/9-sentencing-act-2002.md#DLM136859), [131 to 136](../2002/9-sentencing-act-2002.md#DLM136860), [137](../2002/9-sentencing-act-2002.md#DLM136866), and [138 to 142](../2002/9-sentencing-act-2002.md#DLM136867):
 
 **Group 3 responses**
 
@@ -6641,16 +6789,21 @@ A Youth Court before which a charge against a young person is proved may, subjec
 
 **Group 7 response**
 
-- (o) enter a conviction and order that the young person be brought before a District Court for sentence or decision, in which case the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341) applies accordingly if—
-  - (i) the young person is of or over the age of 15 years; or
-  - (ii) the young person is of or over the age of 14 years and under the age of 15 years and the charge proved against him or her is a charge in respect of a purely indictable offence.
+- (o) exercise the powers conferred by one of the following subparagraphs:
+  - (i) the court may order that the young person be brought before a District Court for sentence or decision, and may enter a conviction before doing so; and the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341) applies accordingly if—
+    - (A) the young person is of or over the age of 15 years; or
+    - (B) the young person is of or over the age of 14 years and under the age of 15 years and the charge proved against him or her is a charge in respect of a category 4 offence or category 3 offence for which the maximum penalty available is or includes imprisonment for life or for at least 14 years:
+  - (ii) the court may, in the case of a young person charged with a category 4 offence or an offence for which the maximum penalty available is or includes imprisonment for life and if the court considers that a sentence of imprisonment for life may be appropriate, order that the young person be brought before the High Court for sentence or decision and may enter a conviction before doing so; and the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341) applies accordingly if the young person is of or over the age of 14 years.
 
 1974 No 72 s 36(1); 1977 No 126 s 10; 1983 No 129 s 8(1)
 
 <details><summary>Amendment history</summary>
 
 - Section 283: substituted, on 1 October 2010, by [section 23](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837952) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 283(d): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 283(g): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 283(j): replaced, on 1 August 2012, by [section 5](../2011/33-children-young-persons-and-their-families-amendment-act-2011.md#DLM3555802) of the Children, Young Persons, and Their Families Amendment Act 2011 (2011 No 33).
+- Section 283(o): replaced, on 1 July 2013, by [section 4](../2011/81-criminal-procedure-act-2011.md#DLM3360594) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 
 </details>
 
@@ -6701,7 +6854,7 @@ A Youth Court before which a charge against a young person is proved may, subjec
 
 unless that other order or that sentence will expire not later than 14 days after the date of the making of the first-mentioned order.
 
-(6) The court may make an order under [section 283(o)](#DLM153436) (that the young person be brought before a District Court for sentence or decision) despite [section 289](#DLM153450) if,—
+(6) The court may make an order under [section 283(o)](#DLM153436) (that the young person be brought before a District Court or the High Court for sentence or decision) despite [section 289](#DLM153450) if,—
 
 - (a) but for subsection (5)(b), (ba), or (c), the court would have made an order under any of the following:
   - (i) [section 283(l)](#DLM153436) (community work order under [section 298](#DLM153478)):
@@ -6710,7 +6863,7 @@ unless that other order or that sentence will expire not later than 14 days afte
 - (b) the court considers that it would not be appropriate to make an order under any of paragraphs (a) to (k) of [section 283](#DLM153436) as an alternative to such an order; and
 - (c) the order is made in respect of a young person—
   - (i) who is of or over the age of 15 years; or
-  - (ii) who is of or over the age of 14 years and under the age of 15 years and against whom the charge proved is a purely indictable offence.
+  - (ii) who is of or over the age of 14 years and under the age of 15 years and against whom the charge proved is a category 4 offence or category 3 offence for which the maximum penalty available is or includes imprisonment for life or for at least 14 years.
 
 1974 No 72 s 36(1) proviso, (4); 1977 No 126 s 10(3)(a)
 
@@ -6721,6 +6874,8 @@ unless that other order or that sentence will expire not later than 14 days afte
 - Section 285(5)(ba): inserted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 285(5)(c): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
 - Section 285(6): substituted, on 1 October 2010, by [section 25](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837955) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 285(6): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 285(6)(c)(ii): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 
 </details>
 
@@ -6851,9 +7006,15 @@ A Judge exercising the jurisdiction of the court to make an order under [section
 
 <a id="DLM153453"></a>
 
-#### 291 Transfer of other charges to District Court for sentence
+#### 291 Transfer of other charges to District Court or High Court for sentence
 
 Where, in any proceedings before a Youth Court, the court makes an order under paragraph (o) of [section 283](#DLM153436) in respect of any charge proved against a young person, notwithstanding anything in [section 290](#DLM153451) the court may, at the same time, make an order under that paragraph in respect of any other charge proved against that young person in those proceedings and in respect of which the court is empowered to make an order under section 283.
+
+<details><summary>Amendment history</summary>
+
+- Section 291 heading: amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+
+</details>
 
 <a id="DLM153454"></a>
 
@@ -6928,11 +7089,12 @@ Where—
 - (a) a charge against a young person is proved before a Youth Court; and
 - (b) the offence is such that, if the offender were convicted in a District Court, the New Zealand Transport Agency would be obliged under [section 88](../1998/110-land-transport-act-1998.md#DLM435009) of the Land Transport Act 1998 to record demerit points in respect of the offender,—
 
-the young person is, unless the information is discharged under [section 282](#DLM153435), deemed, for the purposes of [sections 88 to 91](../1998/110-land-transport-act-1998.md#DLM435009) of the Land Transport Act 1998 and of any regulations made under [section 167(1)(g)](../1998/110-land-transport-act-1998.md#DLM435407) of that Act, to have been convicted of that offence, and the provisions of those sections of that Act and those regulations apply accordingly with all necessary modifications.
+the young person is, unless the charge is discharged under [section 282](#DLM153435), deemed, for the purposes of [sections 88 to 91](../1998/110-land-transport-act-1998.md#DLM435009) of the Land Transport Act 1998 and of any regulations made under [section 167(1)(g)](../1998/110-land-transport-act-1998.md#DLM435407) of that Act, to have been convicted of that offence, and the provisions of those sections of that Act and those regulations apply accordingly with all necessary modifications.
 
 <details><summary>Amendment history</summary>
 
 - Section 294: substituted, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
+- Section 294: amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 294(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 294(b): amended, on 1 December 2004, by [section 19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) of the Land Transport Management Amendment Act 2004 (2004 No 97).
 
@@ -7670,7 +7832,7 @@ Where the court makes an order under [section 283(k)](#DLM153436) placing a youn
 
 #### 308B Effect of judicial monitoring direction
 
-(1) A direction under [section 308A](#DLM3277606) requires the young person to whom it relates to appear before the Court at the times specified in the direction (or at any replacement times the court specifies) so that the court may—
+(1) A direction under [section 308A](#DLM3277606) requires the young person to whom it relates to appear before the court at the times specified in the direction (or at any replacement times the court specifies) so that the court may—
 
 - (a) monitor the young person's compliance with the conditions that are the subject of the direction; and
 - (b) review the young person's progress in achieving the goals of the plan prepared under [section 335](#DLM154056) in respect of the order the conditions of which are the subject of the direction.
@@ -8015,13 +8177,13 @@ No young person who has been placed in the custody of the chief executive pursua
 
 <a id="DLM154029"></a>
 
-#### 321 Application of District Courts Act 1947, Summary Proceedings Act 1957, Bail Act 2000, and Criminal Disclosure Act 2008
+#### 321 Application of Acts relating to bail, criminal disclosure, criminal procedure, and District Courts
 
 (1) Subject to the provisions of this Act, the provisions set out in [Schedule 1](#DLM155340) shall apply, with such modifications as are indicated in that schedule or are necessary, to Youth Courts and to proceedings in such courts, as the case may require.
 
 (2) For the purposes of [section 293](#DLM153456) every Youth Court and its officers shall have all the powers and duties of a District Court and its officers respectively, and [Part 3](../1957/87-summary-proceedings-act-1957.md#DLM311863) of the Summary Proceedings Act 1957 shall apply accordingly with all necessary modifications and the following specific modification, namely, that where any child or young person is examined as to the means of that child or young person under that Part of that Act any parent or guardian or other person having the care of that child or young person may be present.
 
-(3) In any provisions so applied the term **District Court Judge**, for the purposes of this Act, means a Youth Court Judge exercising jurisdiction in a Youth Court.
+(3) In any provisions so applied, **District Court Judge**, **Judge**, and **judicial officer**, for the purposes of this Act, mean a Youth Court Judge exercising jurisdiction in a Youth Court.
 
 (4) Any officer of a District Court may act as an officer of a Youth Court.
 
@@ -8034,7 +8196,8 @@ No young person who has been placed in the custody of the chief executive pursua
 
 <details><summary>Amendment history</summary>
 
-- Section 321 heading: amended, on 29 June 2009, by [section 40(1)](../2008/38-criminal-disclosure-act-2008.md#DLM1379000) of the Criminal Disclosure Act 2008 (2008 No 38).
+- Section 321 heading: replaced, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 321(3): replaced, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 321(5): added, on 8 January 1995, by [section 40](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344633) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 321(5): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
 
@@ -8044,9 +8207,15 @@ No young person who has been placed in the custody of the chief executive pursua
 
 #### 322 Time for instituting proceedings
 
-A Youth Court Judge may dismiss any information charging a young person with the commission of an offence if the Judge is satisfied that the time that has elapsed between the date of the commission of the alleged offence and the hearing has been unnecessarily or unduly protracted.
+A Youth Court Judge may dismiss any charge charging a young person with the commission of an offence if the Judge is satisfied that the time that has elapsed between the date of the commission of the alleged offence and the hearing has been unnecessarily or unduly protracted.
 
 1974 No 72 s 100
+
+<details><summary>Amendment history</summary>
+
+- Section 322: amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+
+</details>
 
 ### Youth advocates
 
@@ -8165,7 +8334,7 @@ Subsections (2) and (3) of [section 324](#DLM154036) shall apply, with all neces
 
 - (a) officers of the court:
 - (b) the child or young person:
-- (c) the informant and any person, including any barrister or solicitor, conducting the proceedings against the child or young person:
+- (c) the prosecutor and any person, including any barrister or solicitor, conducting the proceedings against the child or young person:
 - (d) the parents or guardians or other person having the care of the child or young person:
 - (e) where a family group conference has been held under [Part 4](#DLM152191) in relation to the child or young person, a representative appointed by that family group conference:
 - (f) any barrister or solicitor or youth advocate representing the child or young person:
@@ -8182,6 +8351,12 @@ Subsections (2) and (3) of [section 324](#DLM154036) shall apply, with all neces
 (3) Nothing in this section limits any other power of the court to hear proceedings in private or to exclude any person from the court.
 
 1974 No 72 s 23; 1980 No 94 [s 159(2), (3), (5)](../1980/94-family-proceedings-act-1980.md#DLM41830)
+
+<details><summary>Amendment history</summary>
+
+- Section 329(1)(c): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+
+</details>
 
 <a id="DLM154046"></a>
 
@@ -8333,7 +8508,7 @@ The provisions of [section 188](#DLM151634) shall apply with such modifications 
 The provisions of [sections 191 to 194](#DLM151637) shall apply with such modifications as may be necessary with respect to—
 
 - (a) every report furnished to the court pursuant to [section 296M](#DLM3275498) or [section 308C](#DLM3277608) or [section 314](#DLM154012) or [section 319A](#DLM3277654) or [section 320](#DLM154025) or [section 333](#DLM154051) or [section 334](#DLM154055) or [section 336](#DLM154058); and
-- (b) every plan furnished to the court pursuant to [section 296M](#DLM3275498) or [section 319A](#DLM3277654) or  [section 335](#DLM154056).
+- (b) every plan furnished to the court pursuant to [section 296M](#DLM3275498) or [section 319A](#DLM3277654) or [section 335](#DLM154056).
 
 <details><summary>Amendment history</summary>
 
@@ -8603,32 +8778,39 @@ Any parent or guardian or other person having the care of a young person may app
 
 #### 354 Appeal on a point of law only
 
-(1) Any person entitled to appeal under [section 351](#DLM154093) or [section 352](#DLM154094) or [section 353](#DLM154095) against any finding, sentence, or order of a Youth Court, may appeal against the finding, sentence, or order as being erroneous in point of law to the High Court by way of case stated for the opinion of the High Court on a question of law only.
+(1) Any person entitled to appeal under [section 351](#DLM154093) or [section 352](#DLM154094) or [section 353](#DLM154095) against any finding, sentence, or order of a Youth Court, may appeal against the finding, sentence, or order as being erroneous in point of law to the High Court on a question of law only.
 
-(2) The informant in any proceedings before a Youth Court may appeal against any finding, sentence, or order made in those proceedings as being erroneous in point of law to the High Court by way of case stated for the opinion of the High Court on a question of law only.
+(2) The prosecutor in any proceedings before a Youth Court may appeal against any finding, sentence, or order made in those proceedings as being erroneous in point of law to the High Court on a question of law only.
 
 1974 No 72 s 56
 
+<details><summary>Amendment history</summary>
+
+- Section 354(1): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 354(2): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+
+</details>
+
 <a id="DLM154097"></a>
 
-#### 355 Application of Part 4 of Summary Proceedings Act 1957
+#### 355 Application of Part 6 of Criminal Procedure Act 2011
 
-(1) Subject to the provisions of this Part, the provisions of [Part 4](../1957/87-summary-proceedings-act-1957.md#DLM312656) of the Summary Proceedings Act 1957 (including the other provisions of that Act that are applied in that Part), as far as they are applicable and with the necessary modifications,—
+(1) The provisions of [Part 6](../2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Criminal Procedure Act 2011,—
 
-- (a) so far as they relate to general appeals, shall apply with respect to every appeal under [section 351](#DLM154093) or [section 352](#DLM154094) or [section 353](#DLM154095):
-- (b) so far as they relate to appeals on points of law only by way of case stated, shall apply with respect to every appeal under [section 354](#DLM154096).
+- (a) so far as they relate to appeals against conviction and sentence, apply as far as applicable with the necessary modifications to every appeal under [section 351](#DLM154093), [352](#DLM154094), or [353](#DLM154095) of this Act:
+- (b) so far as they relate to appeals on questions of law only, apply as far as applicable with the necessary modifications to every appeal under [section 354](#DLM154096) of this Act.
 
-(2) In the application of the provisions of [Part 4](../1957/87-summary-proceedings-act-1957.md#DLM312656) of that Act, those provisions shall be read as if—
+(2) Subsection (1) is subject to this Part.
+
+(3) In the application of the provisions of [Part 6](../2011/81-criminal-procedure-act-2011.md#DLM3360366) of that Act, those provisions must be read as if—
 
 - (a) references to a District Court were references to a Youth Court; and
 - (b) the Registrar of the District Court of which the Youth Court in which the case was heard and determined is a division were the Registrar of that Youth Court; and
-- (c) references to a District Court Judge or Justice or Justices or Community Magistrate or Community Magistrates (except the references to those terms in [section 50(6)](../1957/87-summary-proceedings-act-1957.md#DLM311705) of the Summary Proceedings Act 1957) were references to a Youth Court Judge exercising jurisdiction in a Youth Court.
-
-1974 No 72 s 57; 1982 No 135 s 13(2)
+- (c) references to a District Court Judge or Justice or Justices or Community Magistrate or Community Magistrates were references to a Youth Court Judge exercising jurisdiction in a Youth Court.
 
 <details><summary>Amendment history</summary>
 
-- Section 355(2)(c): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 355: replaced, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 
 </details>
 
@@ -8699,9 +8881,9 @@ The provisions of [section 329](#DLM154045), with all necessary modifications, s
 
 (2) Where the decision of the High Court on any such appeal has been given, the Registrar of the High Court shall send to that principal manager a certificate setting out the result of the appeal.
 
-(3) Where under [section 107](../1957/87-summary-proceedings-act-1957.md#DLM312658) of the Summary Proceedings Act 1957 (as applied to appeals under this Part) a District Court Judge has certified that any such appeal has not been prosecuted, the Registrar of the District Court shall send a copy of that certificate to that principal manager.
+(3) If an appeal is abandoned under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902), the Registrar of the relevant appeal court must send a notice to that effect to the principal manager.
 
-(4) Where any such appeal has been dismissed for non-prosecution, the Registrar of the High Court shall send a certificate to that effect to that principal manager.
+(4) *\[Repealed\]*
 
 1974 No 72 s 62
 
@@ -8710,8 +8892,8 @@ The provisions of [section 329](#DLM154045), with all necessary modifications, s
 - Section 360 heading: amended, on 1 April 1992, pursuant to [section 4(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/15-social-security-amendment-act-1992.md) of the Social Security Amendment Act 1992 (1992 No 15).
 - Section 360(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 360(2): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 360(3): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 360(4): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 360(3): replaced, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 360(4): repealed, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 
 </details>
 
@@ -9150,13 +9332,13 @@ The hearing of an application under [section 371](#DLM154339) shall, where pract
 
 (4) Subject to subsection (5), an approval granted under subsection (1) shall be valid for a period of 14 days commencing on the day on which it is granted, or such shorter period as the court may specify.
 
-(5) Notwithstanding subsection (4), where an application under [section 371](#DLM154339) relates to a child or young person who is remanded, by the High Court or a District Court, in the custody of the chief executive pursuant to subsection (4B) or (5A) of [section 142](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985, the court may grant an approval under subsection (1) for such period (being more than 14 days but not more than 28 days) as the court shall specify, in any case where the court is satisfied that, because of the length of time for which the child or young person is likely to be detained in the chief executive's custody, the public interest so requires. Any approval so granted shall be valid for the specified period commencing on the day on which it is granted.
+(5) Notwithstanding subsection (4), where an application under [section 371](#DLM154339) relates to a child or young person who is remanded, by the High Court or a District Court, in the custody of the chief executive pursuant to [section 173(2)](../2011/81-criminal-procedure-act-2011.md#DLM3360302), [174(1)](../2011/81-criminal-procedure-act-2011.md#DLM3360303), or [175(2)](../2011/81-criminal-procedure-act-2011.md#DLM3360304) of the Criminal Procedure Act 2011, the court may grant an approval under subsection (1) for such period (being more than 14 days but not more than 28 days) as the court shall specify, in any case where the court is satisfied that, because of the length of time for which the child or young person is likely to be detained in the chief executive's custody, the public interest so requires. Any approval so granted shall be valid for the specified period commencing on the day on which it is granted.
 
 <details><summary>Amendment history</summary>
 
 - Section 376(4): amended, on 8 January 1995, by [section 42(1)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344635) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 376(5): added, on 8 January 1995, by [section 42(2)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344635) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
-- Section 376(5): amended, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
+- Section 376(5): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 376(5): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
 </details>
@@ -9573,7 +9755,7 @@ A child or young person who has had his or her mail inspected under [section 384
 
 (2) Any child or young person to whom this section applies may be detained without warrant by any constable or a social worker and returned to any residence or to the care of any person or organisation, as the case may be, or otherwise dealt with in accordance with this Act.
 
-(3) A child or young person to whom this section applies, unless that child or young person was being detained pursuant to [section 238(1)(d)](#DLM152948) or (e) or [section 142A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985, does not, by reason only of an act or omission referred to in subsection (1), commit an offence against [section 120](../1961/43-crimes-act-1961.md#DLM329014) of the Crimes Act 1961.
+(3) A child or young person to whom this section applies, unless that child or young person was being detained pursuant to [section 238(1)(d)](#DLM152948) or (e) or section 34A of the Corrections Act 2004, does not, by reason only of an act or omission referred to in subsection (1), commit an offence against [section 120](../1961/43-crimes-act-1961.md#DLM329014) of the Crimes Act 1961.
 
 (4) For the purpose of detaining without warrant any child or young person who leaves or is taken without authority from a residence under this Act, every member of the staff of any such residence shall, if it is administered by the Crown, have the powers conferred on a social worker by subsection (2).
 
@@ -9582,6 +9764,7 @@ A child or young person who has had his or her mail inspected under [section 384
 <details><summary>Amendment history</summary>
 
 - Section 385(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 385(3): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 
 </details>
 
@@ -10581,7 +10764,7 @@ Every District Court shall have a division to be known as a Youth Court.
 - (a) the provisions of any other enactment relating to the prohibition or regulation of the publication of reports or particulars relating to judicial proceedings; or
 - (b) the power of any court to punish any contempt of court.
 
-(5) Every person who contravenes this section commits an offence against this Act and is liable on summary conviction,—
+(5) Every person who contravenes this section commits an offence against this Act and is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $2,000:
 - (b) in the case of a body corporate, to a fine not exceeding $10,000.
@@ -10596,6 +10779,7 @@ Every District Court shall have a division to be known as a Youth Court.
 - Section 438(2)(a)(ii): amended, on 18 May 2009, by [section 9(3)(b)](../2008/76-children-young-persons-and-their-families-amendment-act-2008.md#DLM1301913) of the Children, Young Persons, and Their Families Amendment Act 2008 (2008 No 76).
 - Section 438(3): amended, on 18 May 2009, by [section 9(4)](../2008/76-children-young-persons-and-their-families-amendment-act-2008.md#DLM1301913) of the Children, Young Persons, and Their Families Amendment Act 2008 (2008 No 76).
 - Section 438(3)(d): amended, on 18 May 2009, by [section 9(5)](../2008/76-children-young-persons-and-their-families-amendment-act-2008.md#DLM1301913) of the Children, Young Persons, and Their Families Amendment Act 2008 (2008 No 76).
+- Section 438(5): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 
 </details>
 
@@ -10605,17 +10789,35 @@ Every District Court shall have a division to be known as a Youth Court.
 
 (1) No conviction or order or direction or other process or proceedings or action taken shall be held invalid by reason only that it related to a person who was not a child or young person if there were, at the time of conviction, order, direction, process, proceedings, or action, reasonable grounds for believing that that person was a child or young person.
 
-(2) Notwithstanding subsection (1), on the application of either party a rehearing of an information may be granted under the provisions of [section 75](../1957/87-summary-proceedings-act-1957.md#DLM311833) of the Summary Proceedings Act 1957 (as applied by [section 321](#DLM154029)) and where the proceedings should have been dealt with in a District Court the proceedings shall be remitted to a District Court to be reheard in that court.
+(2) Despite subsection (1), on the application of either party, a rehearing of a charge may be granted under [section 177](../2011/81-criminal-procedure-act-2011.md#DLM3865762) of the Criminal Procedure Act 2011.
+
+(3) For the purposes of this section, [section 177](../2011/81-criminal-procedure-act-2011.md#DLM3865762) of that Act must be treated as applying in relation to all offence categories.
+
+(4) If the proceedings should have been dealt with in a District Court or the High Court, the proceedings must be remitted to a District Court or the High Court, as the case may require, to be reheard in that court.
 
 1974 No 72 s 44
+
+<details><summary>Amendment history</summary>
+
+- Section 439(2): replaced, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 439(3): inserted, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 439(4): inserted, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+
+</details>
 
 <a id="DLM155056"></a>
 
 #### 440 Proceedings not to be questioned for want of form
 
-No information, summons, conviction, order, sentence, bond, warrant, or other document under this Act, and no application, proceedings, or process under this Act, shall be quashed, set aside, or held invalid by any court by reason only of any defect, irregularity, omission or want of form unless the court is satisfied that there has been a miscarriage of justice.
+No charging document, summons, conviction, order, sentence, bond, warrant, or other document under this Act, and no application, proceedings, or process under this Act, shall be quashed, set aside, or held invalid by any court by reason only of any defect, irregularity, omission or want of form unless the court is satisfied that there has been a miscarriage of justice.
 
 1974 No 72 s 45
+
+<details><summary>Amendment history</summary>
+
+- Section 440: amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+
+</details>
 
 <a id="DLM155057"></a>
 
@@ -10657,11 +10859,17 @@ No person who furnishes a report to any court for the purposes of any proceeding
 
 #### 445 Witnesses expenses
 
-(1) Where any person is required to give evidence before a Family Court or a Youth Court, that person may, if the court so directs, be paid fees, allowances, and expenses, and the provisions of any regulations in that behalf under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) and for the time being in force shall apply accordingly.
+(1) Where any person is required to give evidence before a Family Court or a Youth Court, that person may, if the court so directs, be paid fees, allowances, and expenses, and the provisions of any regulations in that behalf under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) and for the time being in force shall apply accordingly.
 
 (2) A Family Court or Youth Court, as the case may be, shall have the powers of a court under any such regulations to fix or disallow, in whole or in part, or increase the amounts payable under those regulations.
 
 1974 No 72 s 102
+
+<details><summary>Amendment history</summary>
+
+- Section 445(1): amended, on 1 July 2013, by section 4 of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+
+</details>
 
 ### Search warrants
 
@@ -10768,13 +10976,13 @@ Any warrant issued under any provision of this Act may be issued or executed at 
 
 #### 446 Offences
 
-(1) Every person commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 who—
+(1) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 who—
 
 - (a) knowingly hinders or obstructs any person in the execution of a warrant under [section 39](#DLM150002) or [section 40](#DLM150005) or [section 122](#DLM150481) or [section 157(2)](#DLM151074) or [section 205](#DLM151666) or [section 386](#DLM154515), or in the exercise of the power conferred by [section 42(1)](#DLM150010) or [section 105(2)](#DLM150432) or [section 318(1)](#DLM154020) or [section 401(1)(a)](#DLM154567) or [section 409(1)(a)](#DLM154586) (including the power conferred by [section 105(2)](#DLM150432) and applied in [sections 80](#DLM150075), [82(5)](#DLM150079), [104(3)(c)](#DLM150427), and [106(2)](#DLM150434)); or
 - (b) wilfully fails or refuses to afford to any person engaged in the execution of the warrant or the exercise of the power immediate entrance to any premises or any part of any premises; or
 - (c) without lawful authority removes from the custody of the chief executive any child or young person who has been placed in the custody of the chief executive pursuant to [section 39](#DLM150002) or [section 40](#DLM150005) or [section 42](#DLM150010).
 
-(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who—
+(2) Every person commits an offence and is liable on conviction to a fine not exceeding $1,000 who—
 
 - (a) incites or knowingly assists any child or young person to depart without proper authority from any residence under this Act, or from the custody and care of any person who for the time being has been lawfully entrusted under this Act with the custody or care of the child or young person:
 - (b) without lawful authority removes any child or young person from any residence under this Act, or from the custody or care of any person as aforesaid:
@@ -10785,7 +10993,9 @@ Any warrant issued under any provision of this Act may be issued or executed at 
 
 <details><summary>Amendment history</summary>
 
+- Section 446(1): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 446(1)(c): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 446(2): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 446(2)(d): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
 </details>
@@ -11006,10 +11216,10 @@ The enactments specified in [Schedule 2](#DLM155349) are hereby consequentially 
 
 (1) The purpose of [Part 1](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837936) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 is to amend this Act to—
 
-- (a) enable proceedings to be commenced under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) against—
+- (a) enable proceedings to be commenced under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) or the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) against—
   - (i) a child aged 12 or 13 years who is alleged to have committed an offence (other than murder or manslaughter) for which the maximum penalty available is or includes imprisonment for life or for at least 14 years; or
   - (ii) a child aged 12 or 13 years who is alleged to have committed an offence (other than murder or manslaughter) for which the maximum penalty available is or includes imprisonment for at least 10 years but less than 14 years and who is a previous offender; and
-- (b) require to be brought before a Youth Court to be dealt with in accordance with this Act, and provide certain protections for, a child of that kind against whom proceedings under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) have been commenced for an offence of that kind; and
+- (b) require to be brought before a Youth Court to be dealt with in accordance with this Act, and provide certain protections for, a child of that kind against whom proceedings under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) or the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) have been commenced for an offence of that kind; and
 - (c) strengthen and expand the orders available to a Youth Court sentencing or otherwise dealing with a child or young person against whom a charge is proved before a Youth Court, including by ensuring that measures for dealing with offending address the causes underlying the offending.
 
 (2) A child aged 12 or 13 years is a previous offender for the purposes of subsection (1)(a)(ii) if, in accordance with [section 272(1A) or (1B)](#DLM153418) (as substituted by [section 14(2)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837944) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010), he or she has been—
@@ -11029,11 +11239,14 @@ The enactments specified in [Schedule 2](#DLM155349) are hereby consequentially 
 (5) A reference in subsection (3) or (4) to an offence committed or alleged to have been committed includes a reference to each of the child's 1 or more earlier offences referred to in [section 272(1A)(b) or (1B)(a), (b), or (c)](#DLM153418) if—
 
 - (a) the offence is one of the kind specified in [section 272(1)(c)](#DLM153418) and one committed or alleged to have been committed by a child aged 12 or 13 years; and
-- (b) proceedings under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) against the child for the offence have been or are to be commenced in accordance with [section 272(1)(c)](#DLM153418).
+- (b) proceedings under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) or the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) against the child for the offence have been or are to be commenced in accordance with [section 272(1)(c)](#DLM153418).
 
 <details><summary>Amendment history</summary>
 
 - Section 456A: inserted, on 1 October 2010, by [section 54](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839113) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 456A(1)(a): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 456A(1)(b): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 456A(5)(b): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 
 </details>
 
@@ -11218,73 +11431,60 @@ The enactments specified in [Schedule 2](#DLM155349) are hereby consequentially 
 
 [s 321](#DLM154029)
 
-<a id="DLM155341"></a>
+<details><summary>Amendment history</summary>
+
+- Schedule 1: replaced, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+
+</details>
+
+<a id="DLM5331476"></a>
 
 #### 1
 
 The [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), except that—
 
-- (a) where any provisions of this Act conflict with any of the provisions of the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), the provisions of this Act shall prevail:
-- (b) nothing in [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 shall apply in respect of Youth Court Judges or the business of Youth Courts.
+- (a) where any provisions of this Act conflict with any of the provisions of the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), the provisions of this Act prevail:
+- (b) nothing in [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 applies in respect of Youth Court Judges or the business of Youth Courts.
 
-<details><summary>Amendment history</summary>
-
-- Schedule 1 clause 1(b): amended, on 2 September 1996, by section 3(4) of the District Courts Amendment Act 1996 (1996 No 119).
-
-</details>
-
-<a id="DLM155343"></a>
+<a id="DLM5331477"></a>
 
 #### 2
 
-[Part 2](../1957/87-summary-proceedings-act-1957.md#DLM311185) of the Summary Proceedings Act 1957, except that—
+[Section 10](../2011/81-criminal-procedure-act-2011.md#DLM3360053), [13](../2011/81-criminal-procedure-act-2011.md#DLM3865712), [Part 2](../2011/81-criminal-procedure-act-2011.md#DLM3360055), [subparts 1 to 4](../2011/81-criminal-procedure-act-2011.md#DLM3360081) of Part 3, [subparts 1](../2011/81-criminal-procedure-act-2011.md#DLM3360170) and [3](../2011/81-criminal-procedure-act-2011.md#DLM3360190) of Part 4, and [subparts 1](../2011/81-criminal-procedure-act-2011.md#DLM3360199) and [2](../2011/81-criminal-procedure-act-2011.md#DLM3360318) of Part 5 of the Criminal Procedure Act 2011, except that—
 
-- (a) informations against young persons shall continue to be filed in District Courts notwithstanding that they may be heard and determined in Youth Courts:
-- (b) [sections 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) and [31(1A)](../1957/87-summary-proceedings-act-1957.md#DLM311612) shall not apply:
-- (c) unless a District Court Judge otherwise orders, charges which are against young persons and which are within the jurisdiction of the Youth Court shall be heard and determined in the Youth Court that is a division of the District Court in which the information is filed:
-- (d) neither a Justice nor a Community Magistrate may exercise any of the powers conferred by [section 34(2)](../1957/87-summary-proceedings-act-1957.md#DLM311622):
-- (e) *\[Repealed\]*
-- (f) [sections 41](../1957/87-summary-proceedings-act-1957.md#DLM311642), [44](../1957/87-summary-proceedings-act-1957.md#DLM311650), [67(2)](../1957/87-summary-proceedings-act-1957.md#DLM311798), [68(1)](../1957/87-summary-proceedings-act-1957.md#DLM311803), [68(4)](../1957/87-summary-proceedings-act-1957.md#DLM311803), and [71](../1957/87-summary-proceedings-act-1957.md#DLM311813) shall not apply:
-- (g) [sections 75 to 77](../1957/87-summary-proceedings-act-1957.md#DLM311833) shall apply as if the proving of a charge were a conviction.
+- (a) charging documents against children or young persons must continue to be filed in District Courts even though they may be heard and determined in Youth Courts:
+- (b) unless a District Court Judge orders otherwise, charges that are within the jurisdiction of the Youth Court must be heard and determined in the Youth Court that is a division of the District Court in which the charging document is filed:
+- (c) [section 35](../2011/81-criminal-procedure-act-2011.md#DLM3360079) of that Act does not apply:
+- (d) [sections 37(4)](../2011/81-criminal-procedure-act-2011.md#DLM3865718), [38](../2011/81-criminal-procedure-act-2011.md#DLM3865719), and [40](../2011/81-criminal-procedure-act-2011.md#DLM3865721) of that Act do not apply:
+- (e) [section 53](../2011/81-criminal-procedure-act-2011.md#DLM3360103) of that Act does not apply:
+- (f) [sections 54 to 57](../2011/81-criminal-procedure-act-2011.md#DLM3865726) of that Act apply to a proceeding only if, and to the extent that, a Youth Court Judge directs that those provisions apply:
+- (g) [sections 60 to 62(1)](../2011/81-criminal-procedure-act-2011.md#DLM3360114), [62(3) to 65](../2011/81-criminal-procedure-act-2011.md#DLM3360117), and [116](../2011/81-criminal-procedure-act-2011.md#DLM3360203) of that Act (which relate to sentence indications) apply at the discretion of the Judge:
+- (h) [section 106](../2011/81-criminal-procedure-act-2011.md#DLM3360173) of that Act does not apply:
+- (i) [section 137](../2011/81-criminal-procedure-act-2011.md#DLM3360227) of that Act applies as if the proving of a charge were a conviction:
+- (j) [section 114(1)](../2011/81-criminal-procedure-act-2011.md#DLM3360201) of that Act does not apply, but section 114(2) of that Act applies only in respect of a defendant who pleads guilty to a charge of murder or manslaughter:
+- (k) [sections 119](../2011/81-criminal-procedure-act-2011.md#DLM3360209) and [121 to 130](../2011/81-criminal-procedure-act-2011.md#DLM4059604) of that Act (which relate to a defendant who does not appear) do not apply:
+- (l) [sections 139(2)](../2011/81-criminal-procedure-act-2011.md#DLM3360229) and [140](../2011/81-criminal-procedure-act-2011.md#DLM3865756) of that Act do not apply:
+- (m) [section 147(5)](../2011/81-criminal-procedure-act-2011.md#DLM3360237) of that Act does not apply:
+- (n) [section 177](../2011/81-criminal-procedure-act-2011.md#DLM3361368) of that Act applies to all offence categories as if the proving of a charge were a conviction:
+- (o) [section 178](../2011/81-criminal-procedure-act-2011.md#DLM3865763) of that Act applies as if the proving of a charge were a conviction:
+- (p) [section 184](../2011/81-criminal-procedure-act-2011.md#DLM3360317) of that Act does not apply.
 
-<details><summary>Amendment history</summary>
-
-- Schedule 1 clause 2(d): amended, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
-- Schedule 1 clause 2(d): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
-- Schedule 1 clause 2(e): repealed, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
-
-</details>
-
-<a id="DLM155347"></a>
+<a id="DLM5331478"></a>
 
 #### 3
 
 [Part 3](../2000/38-bail-act-2000.md#DLM68938) of the Bail Act 2000 except that—
 
-- (a) neither a Justice nor a Community Magistrate may exercise any of the powers conferred by [section 34](../2000/38-bail-act-2000.md#DLM68956):
-- (b) the provisions of [section 31](../2000/38-bail-act-2000.md#DLM68947) apply as if there were inserted in that section, as subsections (1A) and (1B), the following subsections:
+- (a) neither a Justice nor a Community Magistrate may exercise any of the powers conferred by [section 33](../2000/38-bail-act-2000.md#DLM68953):
+- (b) the provisions of [section 30](../2000/38-bail-act-2000.md#DLM68944) apply as if there were inserted in that section, as subsections (1A) and (1B), the following subsections:
+- (“(1A) Despite anything in subsection (1), if the hearing is adjourned for the purpose of enabling a family group conference to be held under the provisions of the Children, Young Persons, and Their Families Act 1989, the defendant must be excused from attending at the time and place to which the hearing is adjourned if, before that time, the Youth Justice Co-ordinator convening that conference notifies the court, in writing, that the proceedings of that family group conference will not be completed by that time.
+- (“(1B) If, under subsection (1A), the defendant is excused from attending any hearing, and the court adjourns that hearing, the Registrar must notify the defendant of the time and place to which the hearing is adjourned.”
 
-  > (1A) Despite anything in subsection (1), if the hearing is adjourned for the purpose of enabling a family group conference to be held under the provisions of the Children, Young Persons, and Their Families Act 1989, the defendant must be excused from attending at the time and place to which the hearing is adjourned if, before that time, the youth justice co-ordinator convening that conference notifies the court, in writing, that the proceedings of that family group conference will not be completed by that time.
-  >
-  > (1B) If, under subsection (1A), the defendant is excused from attending any hearing, and the court adjourns that hearing, the Registrar must notify the defendant of the time and place to which the hearing is adjourned.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1 clause 3: added, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
-
-</details>
-
-<a id="DLM2184910"></a>
+<a id="DLM5331479"></a>
 
 #### 4
 
-The Criminal Disclosure Act 2008.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1 clause 4: added, on 29 June 2009, by [section 40(1)](../2008/38-criminal-disclosure-act-2008.md#DLM1379000) of the Criminal Disclosure Act 2008 (2008 No 38).
-
-</details>
+The [Criminal Disclosure Act 2008](../2008/38-criminal-disclosure-act-2008.md#DLM1378802).
 
 <a id="DLM155349"></a>
 
@@ -11450,11 +11650,39 @@ The Criminal Disclosure Act 2008.
 
 *Amendment(s) incorporated in the [Act(s)](../1981/113-summary-offences-act-1981.md#DLM53756)*.
 
+**Children, Young Persons, and Their Families Amendment Act (No 2) 2011**
+
+2011-10-17
+
+see section 2
+
+#### 1 Title
+
+This Act is the [Children, Young Persons, and Their Families Amendment Act (No 2) 2011](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057503).
+
+#### 2 Commencement
+
+This Act comes into force on the day that is 2 years after the date on which this Act receives the Royal assent unless it is brought into force on an earlier date appointed by the Governor-General by Order in Council.
+
+<details><summary>Amendment history</summary>
+
+- Section 2: this Act brought into force, on 1 July 2013, by the [Children, Young Persons, and Their Families Amendment Act (No 2) 2011 Commencement Order 2013](../../../secondary-legislation/pco-drafted/2013/158-children-young-persons-and-their-families-amendment-act-no-2-2011-commencement.md#DLM5193536) (SR 2013/158).
+
+</details>
+
+#### 3 Principal Act amended
+
+This Act amends the Children, Young Persons, and Their Families Act 1989.
+
+#### 5 Application of amendments made by section 4
+
+The amendments made by section 4 apply in relation to a proceeding being dealt with in the Youth Court before section 4 came into force in accordance with the provisions of sections 397 and 399 to 401 of the Criminal Procedure Act 2011.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Children, Young Persons, and Their Families Act 1989. The reprint incorporates all the amendments to the Act as at 12 December 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Children, Young Persons, and Their Families Act 1989. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -11503,6 +11731,8 @@ Search and Surveillance Act 2012 (2012 No 24): [sections 207–209](../2012/24-s
 
 Road User Charges Act 2012 (2012 No 1): [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080)
 
+[Children, Young Persons, and Their Families Amendment Act (No 2) 2011](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057503) (2011 No 83)
+
 [Children, Young Persons, and Their Families Amendment Act 2011](../2011/33-children-young-persons-and-their-families-amendment-act-2011.md#DLM3555803) (2011 No 33)
 
 Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
@@ -11518,10 +11748,6 @@ Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2
 Policing Act 2008 (2008 No 72): [sections 116(a)(i), (ii), (b), (d)](../2008/72-policing-act-2008.md#DLM1102349), [130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
-
-Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41): [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050)
-
-Criminal Disclosure Act 2008 (2008 No 38): [section 40(1)](../2008/38-criminal-disclosure-act-2008.md#DLM1379000)
 
 [Children, Young Persons, and Their Families Amendment Act 2007](../2007/46-children-young-persons-and-their-families-amendment-act-2007.md#DLM968120) (2007 No 46)
 
@@ -11573,7 +11799,7 @@ Children's Health Camps Board Dissolution Act 1999 (1999 No 141): [section 8](ht
 
 [Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43453) (1999 No 116)
 
-Department of Child, Youth, and Family Services Act 1999 (1999 No 82): [sections 11(3)](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413), [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416)
+Department of Child, Youth, and Family Services Act 1999 (1999 No 82): [sections 11(3)](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413), [13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416)
 
 Land Transport Act 1998 (1998 No 110) [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656)
 
