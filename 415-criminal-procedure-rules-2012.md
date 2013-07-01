@@ -10,7 +10,9 @@ gazetted: "2012-12-20"
 
 # Criminal Procedure Rules 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/415/en/2012-12-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/415/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2013
 
 Jerry Mateparae, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 13th day of December 2012
 
 Present:<br>Hon Gerry Brownlee presiding in Council
 
-Pursuant to [section 386](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360605) of the Criminal Procedure Act 2011, [section 122(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, and section 51C of the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Right Honourable the Chief Justice, the Chief District Court Judge, and at least 2 other members of the Rules Committee established under [section 51B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 (of whom at least 1 was a Judge of the High Court and at least 1 was a District Court Judge), makes the following rules.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These rules are administered by the Ministry of Justice.
+
+Pursuant to [section 386](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360605) of the Criminal Procedure Act 2011, [section 122(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, and [section 51C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Right Honourable the Chief Justice, the Chief District Court Judge, and at least 2 other members of the Rules Committee established under [section 51B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 (of whom at least 1 was a Judge of the High Court and at least 1 was a District Court Judge), makes the following rules.
 
 **Rules**
 
@@ -50,14 +58,20 @@ These rules come into force on the first day on which the [Criminal Procedure Ac
 
 The Criminal Procedure Act 2011 was brought fully into force by SR 2013/162 on 1 July 2013
 
+<details><summary>Amendment history</summary>
+
+- Rule 1.2: these rules brought into force, on 1 July 2013, pursuant to the [Criminal Procedure Act Commencement Order 2013](../2013/162-criminal-procedure-act-commencement-order-2013.md#DLM5194836) (SR 2013/162).
+
+</details>
+
 <a id="DLM4913642"></a>
 
 #### 1.3 Objective
 
 The objective of these rules is to—
 
-- (a) regulate the practice and procedure of District Courts and the High Court in the exercise of their jurisdiction under the [Act](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902); and
-- (b) secure the just and timely determination of proceedings under the [Act](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902).
+- (a) regulate the practice and procedure of District Courts and the High Court in the exercise of their jurisdiction under the Act; and
+- (b) secure the just and timely determination of proceedings under the Act.
 
 <a id="DLM4914723"></a>
 
@@ -71,7 +85,7 @@ The objective of these rules is to—
 
 **address for service** means a postal address, an electronic address, or any other address for service provided in accordance with [rule 2.9](#DLM4913629)
 
-**chief executive** means the chief executive of the department for the time being responsible for the administration of the [Act](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902)
+**chief executive** means the chief executive of the department for the time being responsible for the administration of the Act
 
 **CRI** means a criminal reference number given to a proceeding by the Registry of a court
 
@@ -83,7 +97,7 @@ The objective of these rules is to—
 
 **electronic system used by the Registry** means an electronic system that is approved by the chief executive for any particular or general purpose.
 
-(2) Unless the context otherwise requires, any term or expression that is defined in the [Act](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902) and used, but not defined, in these rules has the meaning given by the Act.
+(2) Unless the context otherwise requires, any term or expression that is defined in the Act and used, but not defined, in these rules has the meaning given by the Act.
 
 <a id="DLM4914742"></a>
 
@@ -95,7 +109,7 @@ The objective of these rules is to—
 
 (1) These rules apply—
 
-- (a) to proceedings to which the [Act](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902) applies in a District Court or the High Court; and
+- (a) to proceedings to which the Act applies in a District Court or the High Court; and
 - (b) to related and incidental matters.
 
 (2) If these rules do not make provision or sufficient provision for a matter that arises in a proceeding, the court may give any directions or rulings about the matter that the court considers appropriate in the interests of justice.
@@ -169,7 +183,7 @@ The objective of these rules is to—
 
 #### 1.9 Speaking in Māori or using New Zealand Sign Language
 
-(1) Any person entitled to speak Māori under [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/176-maori-language-act-1987.md) of the Maori Language Act 1987 or to use New Zealand Sign Language under [section 7(1)](../../../act/public/2006/18-new-zealand-sign-language-act-2006.md#DLM372783) of the New Zealand Sign Language Act 2006 who intends to do so in any proceeding under the [Act](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902) must either—
+(1) Any person entitled to speak Māori under [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/176-maori-language-act-1987.md) of the Maori Language Act 1987 or to use New Zealand Sign Language under [section 7(1)](../../../act/public/2006/18-new-zealand-sign-language-act-2006.md#DLM372783) of the New Zealand Sign Language Act 2006 who intends to do so in any proceeding under the Act must either—
 
 - (a) file a notice under this rule of the person’s intention to speak Māori or use New Zealand Sign Language; or
 - (b) include notice of the person’s intention to speak Māori or use New Zealand Sign Language in the case management memorandum or trial callover memorandum.
@@ -216,21 +230,21 @@ The objective of these rules is to—
 
 #### 2.1 Content of documents
 
-(1) This rule applies to any document, other than a charging document, that is required by the [Act](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902) or these rules to be filed, served, or issued.
+(1) This rule applies to any document, other than a charging document, that is required by the Act or these rules to be filed, served, or issued.
 
-(2) The document must, in addition to the information required by the [Act](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902) or these rules, include (if known)—
+(2) The document must, in addition to the information required by the Act or these rules, include (if known)—
 
 - (a) the name and place of the court where proceedings to which the document relates will be heard; and
 - (b) the CRI or CRN; and
 - (c) the names of the parties to the proceeding; and
 - (d) the names of the prosecutor and any lawyer or representative conducting the defendant's case; and
-- (e) the section of the [Act](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902) or provision of the rules to which the document relates.
+- (e) the section of the Act or provision of the rules to which the document relates.
 
 <a id="DLM4913675"></a>
 
 #### 2.2 Authentication
 
-(1) Any document that is required by the [Act](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902) or these rules to be filed, served, or issued must be authenticated by the person responsible for its content.
+(1) Any document that is required by the Act or these rules to be filed, served, or issued must be authenticated by the person responsible for its content.
 
 (2) The person responsible for its content authenticates the document by—
 
@@ -288,7 +302,7 @@ The objective of these rules is to—
 - (c) an application for a witness summons under [section 159](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360276) or [160](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360277) of the Act; or
 - (d) an application for a warrant to arrest a witness under [section 161](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360278) of the Act.
 
-(3) Any summons requiring a person to appear in court under the [Act](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902) must be served on that person.
+(3) Any summons requiring a person to appear in court under the Act must be served on that person.
 
 (4) Service of a copy is to be treated as service of the document, unless another enactment expressly requires an original document to be served.
 
@@ -359,7 +373,7 @@ The objective of these rules is to—
 
 (3) If a summons is issued by the court or a Registrar under [section 33](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865716), [159](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360276), or [160](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360277) of the Act, the person or party who applied for the summons to be issued is responsible for serving the summons.
 
-(4) In the case of any other summons issued under the [Act](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902), a Registrar is responsible for serving the summons, unless [section 28](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360071) or [29](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360072) of the Act applies.
+(4) In the case of any other summons issued under the Act, a Registrar is responsible for serving the summons, unless [section 28](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360071) or [29](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360072) of the Act applies.
 
 (5) Any document may be served on behalf of the person or party responsible for serving that document by—
 
@@ -421,7 +435,7 @@ The objective of these rules is to—
 
 #### 2.11 Applications: general provisions
 
-(1) This subpart must be read subject to any requirements of the [Act](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902) relating to applications.
+(1) This subpart must be read subject to any requirements of the Act relating to applications.
 
 (2) Evidence relied on in support of an application must be given in a manner specified in [section 83](../../../act/public/2006/69-evidence-act-2006.md#DLM393914) of the Evidence Act 2006 or, if [section 85](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM2568006) of the Criminal Procedure Act 2011 applies, in the form of a formal statement.
 
@@ -649,9 +663,9 @@ A warrant for the detention of a defendant in a prison must include—
 
 #### 3.7 How to issue warrant
 
-(1) For the avoidance of doubt, any warrant issued under the [Act](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902) may be sent electronically to the person or persons to whom the warrant is directed by means of an electronic system used by the Registry.
+(1) For the avoidance of doubt, any warrant issued under the Act may be sent electronically to the person or persons to whom the warrant is directed by means of an electronic system used by the Registry.
 
-(2) For all legal purposes, the following documents must be treated as the warrant issued under the [Act](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902):
+(2) For all legal purposes, the following documents must be treated as the warrant issued under the Act:
 
 - (a) a copy of the original warrant:
 - (b) a printout, or copy of a printout, of a warrant sent in accordance with subclause (1).
@@ -823,7 +837,7 @@ When a proceeding is adjourned for case review under [section 54](../../../act/p
 
 #### 4.10 Notice of transfer of proceedings to different court or venue
 
-(1) This rule applies if a proceeding is transferred to a different court or venue under the [Act](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902).
+(1) This rule applies if a proceeding is transferred to a different court or venue under the Act.
 
 (2) A Registrar of the court or venue from which the proceeding is transferred must serve on the parties and witnesses a notice of the transfer and any other relevant details.
 
@@ -1075,7 +1089,7 @@ A decision made by a Judge under this Part is, for the purposes of this Part and
 
 #### 6.6 Access to documents during proceedings
 
-(1) This rule applies in relation to a criminal proceeding under the [Act](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902) from the commencement of the proceeding by the filing of a charging document until all applicable appeal periods for that proceeding have expired.
+(1) This rule applies in relation to a criminal proceeding under the Act from the commencement of the proceeding by the filing of a charging document until all applicable appeal periods for that proceeding have expired.
 
 (2) During the period to which this rule applies, any person other than a party may access any document only by making a request for access.
 
@@ -1170,7 +1184,7 @@ For the purposes of [rule 6.6](#DLM4037233), where a party or lawyer receives a 
 
 #### 7.1 Permanent court record to be kept for each court
 
-(1) For the purposes of the [Act](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902), a Registrar of a court at any place must keep a record called the permanent court record.
+(1) For the purposes of the Act, a Registrar of a court at any place must keep a record called the permanent court record.
 
 (2) The permanent court record may be kept in electronic or hardcopy form.
 
@@ -1290,7 +1304,7 @@ The permanent court record for a court at any place must record such of the foll
 - (b) particulars of the decision for which leave is being sought to appeal or that is being appealed, including the date and place at which it was made; and
 - (c) a copy of the decision against which the appeal is sought to be made (if available); and
 - (d) the grounds of the appeal; and
-- (e) the section of the [Act](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902) relied on for appeal or to be relied on if leave is granted.
+- (e) the section of the Act relied on for appeal or to be relied on if leave is granted.
 
 (2) In addition to the information required under subclause (1), the notice must also include particulars of such of the following as are applicable:
 
@@ -1555,156 +1569,53 @@ Before, when, or soon after you first appear in court, the prosecution must give
 
 Michael Webster,<br>for Clerk of the Executive Council.
 
-<a id="DLM4914807"></a>
-
-## Explanatory note
-
-*This note is not part of the rules, but is intended to indicate their general effect.*
-
-These rules, which come into force on the first day on which the [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902) is fully in force, regulate the practice and procedure of District Courts and the High Court in the exercise of their jurisdiction under the Criminal Procedure Act 2011 (the **Act**).
-
-*[Part 1](#DLM4914186)* relates to preliminary and general provisions. This Part includes provisions relating to the application of these rules, correcting errors, extending and shortening time, exhibits, speaking in and translating Māori, and the use of New Zealand Sign Language.
-
-*[Part 2](#DLM4914188)* sets out rules about the content of documents, authentication, the filing of documents, the service of documents, and applications.
-
-**Content of documents**
-
-The rules prescribe the content of documents that are to be filed, served, or issued under the [Act](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902) or the rules.
-
-**Authentication**
-
-All documents must be authenticated in accordance with *[rule 2.2](#DLM4913675)*. Any document that is required to be sworn must be signed and dated.
-
-**Filing**
-
-Documents must be filed in accordance with *[rule 2.3](#DLM4913667)*.
-
-**Service**
-
-Documents that have to be served must be served in accordance with *[rules 2.4 to 2.10](#DLM4913638)*. Generally, service can be done by personal service, posting, or electronic means. There are special provisions in *[rules 2.6](#DLM4913631) and [2.7](#DLM4913633)* for certain cases.
-
-**Applications**
-
-Applications must be made in accordance with *[rules 2.11 to 2.15](#DLM4913681)*. Generally, applications are made orally or by filing a notice and must be served on all parties. However, under *[rule 2.4](#DLM4913638)*, certain applications need not be served.
-
-*[Part 3](#DLM4913684)* sets out rules about charging documents, summonses, and warrants.
-
-**Charging documents**
-
-A charging document must include the information specified in *[rule 3.1](#DLM4913652)*. This information is additional to the information specified in [sections 16](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360058) and [17](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360059) of the Act.
-
-**Summonses**
-
-A summons to a defendant must include the information specified in *[rule 3.2](#DLM4913687)*.
-
-A summons to a witness must include the information specified in *[rule 3.3](#DLM4913689)*.
-
-**Warrants**
-
-A warrant to arrest a defendant must include the information specified in *[rule 3.4](#DLM4913648)*. Relevant sections of the Act are [34](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360077), [120](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360210), [121](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM4059604), [122](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM4059605), [123](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865748), [124](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360212), [130](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865754), [156](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360266), [179](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865764), and [182](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865765).
-
-A warrant to detain a defendant in a prison must include the information specified in *[rule 3.5](#DLM4913692)*. The relevant section of the Act is [section 168](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360288).
-
-A warrant to arrest a witness must include the information specified in *[rule 3.6](#DLM4913694)*. Relevant sections of the Act are [sections 161](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360278) and [165](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360284).
-
-*[Part 4](#DLM4913696)* sets out rules about the procedure before trial, including the timing of appearances, entering pleas, case management, sentence indications, changes in venue, Crown notices, and other notices.
-
-**Second appearance**
-
-If initial disclosure under [section 12(1)](../../../act/public/2008/38-criminal-disclosure-act-2008.md#DLM1378863) of the Criminal Disclosure Act 2008 has been made, a defendant's second appearance (for a category 1 or 2 offence) must occur not later than 10 working days after the first appearance, and (for a category 3 or 4 offence) not later than 15 working days after the first appearance.
-
-If initial disclosure has not been made, a defendant’s second appearance must occur not later than either 10 or 15 working days from the date on which initial disclosure is expected to be made (in relation to the applicable date under the [Criminal Disclosure Act 2008](../../../act/public/2008/38-criminal-disclosure-act-2008.md#DLM1378802)).
-
-**Case review**
-
-This must occur not later than 45 working days after the entry of a not guilty plea in the case of a category 4 offence, a category 3 offence jury trial, or where the Crown will assume responsibility for the prosecution before the case review hearing, and not later than 30 working days after the entry of a not guilty plea in other cases.
-
-**Trial callover**
-
-This must occur not later than 40 working days after the proceedings are adjourned for trial callover.
-
-**Pleas entered by notice**
-
-A notice under [section 37](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865718) or [38](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865719) of the Act must include the information specified in *[rule 4.4](#DLM4913698)*.
-
-**Case management**
-
-*[Rules 4.5 to 4.8](#DLM4914100)* set out additional procedural requirements for case management under [sections 54 to 59](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865726) of the Act.
-
-**Sentence indications**
-
-Before giving a sentence indication under [section 61](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360116) of the Act, the court may require any information specified in *[rule 4.9](#DLM4914102)*.
-
-**Change in court or venue**
-
-A Registrar is required to notify the parties and witnesses if a proceeding is transferred to a different court or venue.
-
-**Crown notices**
-
-Notices under [section 189 to 192](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360323) of the Act must include the information specified in *[rules 4.11](#DLM4914104) and [4.12](#DLM4914106)*.
-
-**Other notices**
-
-The *[Schedule](#DLM4914108)* contains information that *[rule 4.13](#DLM4914110)* requires a Registrar to give to an unrepresented defendant who is making his or her first appearance. (This information is also required to accompany a summons to a defendant under *[rule 3.2](#DLM4913687)*.)
-
-*[Part 5](#DLM4914113)* sets out rules about the procedure for trial. *[Subpart 1](#DLM4914115)* provides for Judge-alone trials. *[Subpart 2](#DLM4914117)* provides for jury trials and includes rules about commencing a jury trial.
-
-**Judge-alone trials**
-
-*[Rule 5.2](#DLM4914119)* provides that an application under [section 78(2)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360141) of the Act for a pre-trial order as to the admissibility of evidence must be made not later than at the case review hearing or, if full disclosure under [section 13(1)](../../../act/public/2008/38-criminal-disclosure-act-2008.md#DLM1378865) of the Criminal Disclosure Act 2008 has not been made at the case review hearing, not later than 10 working days after full disclosure.
-
-**Jury trials**
-
-*[Rule 5.4](#DLM4914121)* provides that pre-trial applications must be made not later than trial callover.
-
-*[Rule 5.5](#DLM4914123)* provides that the prosecutor's formal statements must be filed not later than 25 working days before trial callover.
-
-*[Rule 5.6](#DLM4914125)* provides that the prosecutor's trial callover memorandum must be filed not later than 15 working days before trial callover.
-
-*[Rule 5.7](#DLM4914127)* imposes requirements on Registrars in relation to trial callover. Relevant sections of the Act are [sections 87 to 89](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865742).
-
-*[Rule 5.8](#DLM4914129)* specifies the information to be included in a trial callover memorandum.
-
-*[Rule 5.9](#DLM4914131)* sets out the procedure for commencing a jury trial.
-
-*[Part 6](#DLM4914133)* sets out rules about access to court documents. This Part replaces the [Criminal Proceedings (Access to Court Documents) Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/134-criminal-proceedings-access-to-court-documents-rules-2009.md).
-
-*[Part 7](#DLM4914135)* provides for the permanent court record.
-
-*[Part 8](#DLM4914137)* provides for criminal appeals to a District Court or the High Court.
-
-**Departure from [Part 8](#DLM4914137) for reasons of urgency**
-
-An appeal court may depart from the requirements of *[Part 8](#DLM4914137)* for reasons of urgency under *[rule 8.2](#DLM4914141)*.
-
-**Notice of application for leave to appeal and notice of appeal**
-
-The notice must include the information specified in *[rule 8.4](#DLM4914143)*.
-
-**Reply memorandum**
-
-A respondent must file and serve a reply memorandum in accordance with *[rule 8.6](#DLM4039438)*.
-
-**Complaint against trial lawyer as ground of appeal**
-
-The requirements in *[rules 8.7](#DLM4039403) and [8.9](#DLM4039412)* must be complied with.
-
-**Fresh evidence**
-
-The requirements in *[rules 8.8](#DLM4039408) and [8.9](#DLM4039412)* must be complied with.
-
-**Hearings on papers**
-
-*[Rules 8.10 to 8.13](#DLM4914150)* relate to the hearing of applications for leave to appeal on the papers.
-
-**Oral hearings**
-
-*[Rules 8.14 to 8.16](#DLM4914152)* relate to oral hearings.
-
-*[Part 9](#DLM4914154)* revokes the [Criminal Proceedings (Access to Court Documents) Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/134-criminal-proceedings-access-to-court-documents-rules-2009.md).
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 20 December 2012.
 
-These rules are administered by the Ministry of Justice.
+**Notes**
+
+### 1 General
+
+This is a reprint of the Criminal Procedure Rules 2012. The reprint incorporates all the amendments to the rules as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Criminal Procedure Act Commencement Order 2013](../2013/162-criminal-procedure-act-commencement-order-2013.md#DLM5194836) (SR 2013/162)
