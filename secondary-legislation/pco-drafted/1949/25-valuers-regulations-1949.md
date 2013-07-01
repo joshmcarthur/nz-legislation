@@ -10,9 +10,9 @@ gazetted: "1949-03-10"
 
 # Valuers Regulations 1949
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1949/25-valuers-regulations-1949.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1949/25-valuers-regulations-1949.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1949/25-valuers-regulations-1949.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1949/25/en/2013-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1949/25-valuers-regulations-1949.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1949/25-valuers-regulations-1949.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1949/25-valuers-regulations-1949.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1949/25/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2013
+**Version as at:** 1 July 2013
 
 B C Freyberg, Governor-General
 
@@ -287,7 +287,13 @@ Any person may on payment of the prescribed fee obtain a copy, certified under t
 
 (1) Every certificate of registration and every annual practising certificate issued to any person whose name is removed from the Register as aforesaid shall be returned to the Registrar within 1 month from the date of the publication in the *Gazette* of the notification aforesaid.
 
-(2) Every such person who without just cause fails so to return any such certificate commits an offence and shall be liable on summary conviction to a fine not exceeding $10.
+(2) Every such person who without just cause fails so to return any such certificate commits an offence and shall be liable on conviction to a fine not exceeding $10.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM3948"></a>
 
@@ -841,7 +847,7 @@ Date of notification in Gazette: 25 October 2012.
 
 ### 1 General
 
-This is a reprint of the Valuers Regulations 1949. The reprint incorporates all the amendments to the regulations as at 1 January 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Valuers Regulations 1949. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -883,6 +889,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Valuers Amendment Regulations 2012](../2012/324-valuers-amendment-regulations-2012.md#DLM4802910) (SR 2012/324)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Public Audit Act 2001 (2001 No 10): [section 52](../../../act/public/2001/10-public-audit-act-2001.md#DLM88956)
 
