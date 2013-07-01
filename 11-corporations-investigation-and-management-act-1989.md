@@ -9,9 +9,9 @@ assent: "1989-03-22"
 
 # Corporations (Investigation and Management) Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/11/en/2011-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/11/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2011
+**Version as at:** 1 July 2013
 
 **Assent:** 22 March 1989
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Economic Development.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 An Act to enable the Registrar of Companies and the Financial Markets Authority to determine whether corporations are at risk, to enable action to be taken in relation to such corporations in appropriate cases, and to repeal the Companies Special Investigations Act 1958
 
@@ -834,7 +834,7 @@ The FMA shall not make a recommendation under [section 38](#DLM144942) in respec
 
 (1) Where a corporation is declared to be subject to statutory management, no person shall, except with the consent of the statutory manager, transfer, or remove from New Zealand, any property or assets of the corporation.
 
-(2) Any person who, after a corporation is declared to be subject to statutory management, except with the consent of the statutory manager, transfers, or removes from New Zealand, any property or assets of the corporation, commits an offence and is liable on conviction on indictment,—
+(2) Any person who, after a corporation is declared to be subject to statutory management, except with the consent of the statutory manager, transfers, or removes from New Zealand, any property or assets of the corporation, commits an offence and is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 3 years or to a fine not exceeding $50,000:
 - (b) in the case of a corporation, to a fine not exceeding $250,000.
@@ -842,6 +842,12 @@ The FMA shall not make a recommendation under [section 38](#DLM144942) in respec
 (3) Nothing in subsection (2) shall prevent the issue of an injunction or the making of any order to prevent such property or assets being removed from New Zealand.
 
 1964 No 134 s 38X; 1986 No 131 s 10
+
+<details><summary>Amendment history</summary>
+
+- Section 43(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM144954"></a>
 
@@ -1341,7 +1347,7 @@ the court may, if it considers it just and equitable to do so, order that any of
 
 (1) It shall be the duty of all persons having possession and control of any books or records or documents or other property belonging to any corporation subject to statutory management, forthwith after it becomes subject to statutory management, to deliver or yield up possession of those books, records, documents, or other property to the statutory manager in respect of the corporation.
 
-(2) If any person fails for 7 days to comply with the requirements of subsection (1), that person commits an offence, and is liable on summary conviction to a fine not exceeding $5,000 and to a further fine not exceeding $100 for every day after the expiration of those 7 days during which the offence has continued.
+(2) If any person fails for 7 days to comply with the requirements of subsection (1), that person commits an offence, and is liable on conviction to a fine not exceeding $5,000 and to a further fine not exceeding $100 for every day after the expiration of those 7 days during which the offence has continued.
 
 (3) If any person fails to comply with the requirements of subsection (1), the statutory manager may, at any time, certify the failure to the court (whether or not an offence has been committed under subsection (2)), and the court may inquire into the matter and, after hearing any witnesses who may be produced against, or by, or on behalf of the alleged offender, and after hearing any statement which may be offered in defence, may punish the offender in like manner as if the offender had been guilty of contempt of court.
 
@@ -1351,11 +1357,17 @@ the court may, if it considers it just and equitable to do so, order that any of
 
 1958 No 23 s 9
 
+<details><summary>Amendment history</summary>
+
+- Section 67(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 <a id="DLM145326"></a>
 
 #### 68 Offence to destroy, alter, or conceal records
 
-(1) Every director, officer, servant, or agent of any corporation subject to statutory management, or any other person, commits an offence, and is liable on conviction on indictment to imprisonment for a term not exceeding 2 years or to a fine not exceeding $50,000, who—
+(1) Every director, officer, servant, or agent of any corporation subject to statutory management, or any other person, commits an offence, and is liable on conviction to imprisonment for a term not exceeding 2 years or to a fine not exceeding $50,000, who—
 
 - (a) with intent to defeat the purposes of this Act, destroys, alters, or conceals any book, document, or record of, or relating to, a corporation that is subject to statutory management, or sends or attempts to send out of New Zealand any such book, document, or record; or
 - (b) fails or refuses to answer to the best of that person's knowledge and ability any question which that person may be asked by the statutory manager in relation to any such book or document or record or any property, or wilfully gives a false answer to any such question.
@@ -1366,6 +1378,7 @@ the court may, if it considers it just and equitable to do so, order that any of
 
 <details><summary>Amendment history</summary>
 
+- Section 68(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 68(1)(a): amended, on 1 July 1994, by section 3 of the Corporations (Investigation and Management) Amendment Act 1994 (1994 No 26).
 
 </details>
@@ -1382,10 +1395,16 @@ If it appears to any statutory manager appointed in respect of a corporation und
 
 #### 70 Penalties for offences
 
-Every person who commits an offence against this Act for which no penalty is provided elsewhere than in this section is liable on conviction on indictment,—
+Every person who commits an offence against this Act for which no penalty is provided elsewhere than in this section is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 12 months, or to a fine not exceeding $10,000:
 - (b) in the case of a corporation, to a fine not exceeding $25,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 70: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM145330"></a>
 
@@ -1530,7 +1549,7 @@ The Acts specified in the [Schedule](#DLM145344) are hereby consequentially repe
 
 ### 1 General
 
-This is a reprint of the Corporations (Investigation and Management) Act 1989. The reprint incorporates all the amendments to the Act as at 1 October 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Corporations (Investigation and Management) Act 1989. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1570,6 +1589,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10): [sections 58](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM3639905), [59](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651291)
 
