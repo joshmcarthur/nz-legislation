@@ -10,9 +10,9 @@ gazetted: "1949-03-31"
 
 # Land Act Regulations 1949
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1949/37-land-act-regulations-1949.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1949/37-land-act-regulations-1949.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1949/37-land-act-regulations-1949.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1949/37/en/2005-04-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1949/37-land-act-regulations-1949.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1949/37-land-act-regulations-1949.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1949/37-land-act-regulations-1949.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1949/37/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 April 2005
+**Version as at:** 1 July 2013
 
 B C Freyberg, Governor-General
 
@@ -319,7 +319,7 @@ In any mortgage securing advances made to any lessee under the last preceding re
 
 (15) No person shall leave in the reserve any litter or rubbish that is not either buried or completely burned in a fire lit in compliance with subclause (8).
 
-(16) Any person committing a breach of this regulation shall be liable on summary conviction to a fine not exceeding $200.
+(16) Any person committing a breach of this regulation shall be liable on conviction to a fine not exceeding $200.
 
 <details><summary>Amendment history</summary>
 
@@ -329,6 +329,7 @@ In any mortgage securing advances made to any lessee under the last preceding re
 - Regulation 17(6): amended, on 1 April 1987, by [section 65(3)](../../../act/public/1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Regulation 17(7): amended, on 1 April 1987, by [section 65(3)](../../../act/public/1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Regulation 17(12): amended, on 1 April 1987, by [section 65(3)](../../../act/public/1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Regulation 17(16): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Regulation 17(16): amended, on 5 December 1974, by regulation 4(1)(a) of the Land Act Regulations 1949, Amendment No 6 (SR 1974/283).
 
 </details>
@@ -365,14 +366,16 @@ In any mortgage securing advances made to any lessee under the last preceding re
 
 (2) Any person acting under the authority of the Board may, for the purpose of ascertaining whether water supplied from a waterworks to any land or building is being wasted or misused, enter on the land or into the building at any time, and if he is refused admittance or obstructed in his examination the Board may stop the supply of water in any manner it thinks fit.
 
-(3) Any person may remove any pipe or other appliance belonging to him connected with a waterworks after giving the Commissioner 14 days' notice in writing of his intention so to do and of the time of removal, but shall be liable for all damage done to any part of the waterworks by the removal; and if any person removes any such pipe or appliances without giving the notice as aforesaid he shall be liable on summary conviction to a fine not exceeding $200 and to pay all damage done to the waterworks by the removal.
+(3) Any person may remove any pipe or other appliance belonging to him connected with a waterworks after giving the Commissioner 14 days' notice in writing of his intention so to do and of the time of removal, but shall be liable for all damage done to any part of the waterworks by the removal; and if any person removes any such pipe or appliances without giving the notice as aforesaid he shall be liable on conviction to a fine not exceeding $200 and to pay all damage done to the waterworks by the removal.
 
-(4) If any person does any act whereby the waters of any river or stream, being part of any waterworks under the Act, are drawn off or diminished in quantity to the detriment of the said waterworks, and does not immediately on receiving notice in writing in that behalf from the Board restore that river or stream to the state in which it was in all respects before that act, he commits an offence against these regulations on every day during which the act continues, and shall be liable on summary conviction to a fine not exceeding $200 for every such offence; and the Board may, if it thinks fit, itself restore the river or stream to the said former state, and may recover from that person all the expenses incurred in so doing.
+(4) If any person does any act whereby the waters of any river or stream, being part of any waterworks under the Act, are drawn off or diminished in quantity to the detriment of the said waterworks, and does not immediately on receiving notice in writing in that behalf from the Board restore that river or stream to the state in which it was in all respects before that act, he commits an offence against these regulations on every day during which the act continues, and shall be liable on conviction to a fine not exceeding $200 for every such offence; and the Board may, if it thinks fit, itself restore the river or stream to the said former state, and may recover from that person all the expenses incurred in so doing.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 20(3): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Regulation 20(3): amended, on 1 February 1990, by section 7(1) of the Survey Amendment Act (No 3) 1989 (1989 No 139).
 - Regulation 20(3): amended, on 5 December 1974, by regulation 4(1)(c) of the Land Act Regulations 1949, Amendment No 6 (SR 1974/283).
+- Regulation 20(4): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Regulation 20(4): amended, on 5 December 1974, by regulation 4(1)(d) of the Land Act Regulations 1949, Amendment No 6 (SR 1974/283).
 
 </details>
@@ -381,12 +384,13 @@ In any mortgage securing advances made to any lessee under the last preceding re
 
 #### 21
 
-(1) Every person who throws or pours any foul liquid or matter into any water or watershed, being part of or taken or used for supplying water to any waterworks, or who suffers or allows any foul liquid or matter to fall or flow into any such water or watershed commits an offence and shall be liable on summary conviction to a fine not exceeding $200.
+(1) Every person who throws or pours any foul liquid or matter into any water or watershed, being part of or taken or used for supplying water to any waterworks, or who suffers or allows any foul liquid or matter to fall or flow into any such water or watershed commits an offence and shall be liable on conviction to a fine not exceeding $200.
 
 (2) After giving 24 hours' notice to the person carrying on or managing or having charge or control of any works, factory, or premises, the Board, by any authorised officer or servant, may enter thereupon and cause the same to be thoroughly examined in order to ascertain whether any foul liquid or matter therefrom is flowing into any such water or watershed or any waterworks; and if it appears upon examination that such is the case, the Board may recover from that person all the expenses incurred in making the examination.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 21(1): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Regulation 21(1): amended, on 5 December 1974, by regulation 4(1)(e) of the Land Act Regulations 1949, Amendment No 6 (SR 1974/283).
 
 </details>
@@ -437,12 +441,13 @@ In the event of non-payment on due date of any levy payable pursuant to the prov
 - (l) connects any pipe with a pipe of a waterworks except in the presence of or pursuant to the direction of an officer appointed by the Board to superintend the same unless that officer fails to attend at the time named in the notice, and provided that the connection is left open for subsequent inspection and approval by that officer; or
 - (m) connects with a pipe of a waterworks any pipe of a strength or material not approved by the Board.
 
-(2) Every person who commits an offence against this regulation shall be liable on summary conviction to a fine not exceeding $200.
+(2) Every person who commits an offence against this regulation shall be liable on conviction to a fine not exceeding $200.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 24(1)(j): amended, on 1 February 1990, by section 7(1) of the Survey Amendment Act (No 3) 1989 (1989 No 139).
 - Regulation 24(1)(k): amended, on 1 February 1990, by section 7(1) of the Survey Amendment Act (No 3) 1989 (1989 No 139).
+- Regulation 24(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Regulation 24(2): amended, on 5 December 1974, by regulation 4(1)(f) of the Land Act Regulations 1949, Amendment No 6 (SR 1974/283).
 
 </details>
@@ -1285,7 +1290,7 @@ Date of notification in *Gazette*: 31 March 1949.
 
 ### 1 General
 
-This is a reprint of the Land Act Regulations 1949. The reprint incorporates all the amendments to the regulations as at 26 April 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Act Regulations 1949. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1325,6 +1330,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Relationships (Statutory References) Act 2005 (2005 No 3): [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004)
 
