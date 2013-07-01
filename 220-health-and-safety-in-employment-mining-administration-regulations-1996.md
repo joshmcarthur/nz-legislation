@@ -10,9 +10,9 @@ gazetted: "1996-08-15"
 
 # Health and Safety in Employment (Mining Administration) Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/220-health-and-safety-in-employment-mining-administration-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/220-health-and-safety-in-employment-mining-administration-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/220-health-and-safety-in-employment-mining-administration-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/220/en/2011-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/220-health-and-safety-in-employment-mining-administration-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/220-health-and-safety-in-employment-mining-administration-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/220-health-and-safety-in-employment-mining-administration-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/220/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 January 2011
+**Version as at:** 1 July 2013
 
 Michael Hardie Boys, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Department of Labour.
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -563,7 +563,13 @@ A certificate or permit listed in column 1 of [Schedule 2](#DLM217738) and in fo
 
 (1) The provisions to which this regulation applies are [regulations 7(1)](#DLM217392), [8](#DLM217393), [9](#DLM217394), and [15](#DLM217701).
 
-(2) The provisions referred to in subclause (1) are hereby declared to be provisions to which [section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Act (which provides that every person who fails to comply with a provision to which that section is declared to apply commits an offence, and is liable on summary conviction to a fine) applies.
+(2) The provisions referred to in subclause (1) are hereby declared to be provisions to which [section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Act (which provides that every person who fails to comply with a provision to which that section is declared to apply commits an offence, and is liable on conviction to a fine) applies.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 32(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
 
 <a id="DLM217726"></a>
 
@@ -642,7 +648,7 @@ Date of notification in *Gazette*: 15 August 1996.
 
 ### 1 General
 
-This is a reprint of the Health and Safety in Employment (Mining Administration) Regulations 1996. The reprint incorporates all the amendments to the regulations as at 13 January 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Health and Safety in Employment (Mining Administration) Regulations 1996. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -682,6 +688,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Health and Safety in Employment (Mining Administration) Amendment Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/464-health-and-safety-in-employment-mining-administration-amendment-regulations-2010.md) (SR 2010/464)
 
