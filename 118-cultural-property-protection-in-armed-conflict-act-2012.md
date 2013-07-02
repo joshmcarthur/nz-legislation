@@ -9,9 +9,9 @@ assent: "2012-12-11"
 
 # Cultural Property (Protection in Armed Conflict) Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/118-cultural-property-protection-in-armed-conflict-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/118-cultural-property-protection-in-armed-conflict-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/118-cultural-property-protection-in-armed-conflict-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/118/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/118-cultural-property-protection-in-armed-conflict-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/118-cultural-property-protection-in-armed-conflict-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/118-cultural-property-protection-in-armed-conflict-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/118/en/2013-07-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 2 July 2013
 
 **Assent:** 11 December 2012
 
@@ -968,16 +968,6 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 #### 44 Consequential amendments to sections 12, 18, and 38
 
-(1) The purpose of this section is to make consequential amendments to [sections 12](#DLM1559850), [18](#DLM1559882), and [38](#DLM1559917) on the date when the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) comes fully into force.
-
-(2) In [section 12(1), (3), and (5)](#DLM1559850), delete “on indictment”.
-
-(3) In [section 18(1), (3), and (5)](#DLM1559882), delete “on indictment”.
-
-(4) In [section 38](#DLM1559917), delete “summary”.
-
-(5) This section expires and is repealed on the close of the day when the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) comes fully into force.
-
 OIC SR 2013/162 2013-07-01
 
 [Cultural Property (Protection in Armed Conflict) Act 2012](#DLM1559800)
@@ -989,6 +979,14 @@ OIC SR 2013/162 2013-07-02
 [Cultural Property (Protection in Armed Conflict) Act 2012](#DLM1559800)
 
 This section expires and is repealed on the close of the day when the Criminal Procedure Act 2011 comes fully into force (1 July 2013 as per SR 2013/162).
+
+<details><summary>Amendment history</summary>
+
+- Section 44: repealed, on 2 July 2013, by [section 44(5)](#DLM4916306).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1559929"></a>
 
@@ -2149,7 +2147,7 @@ Done at The Hague, this twenty-sixth day of March 1999, in a single copy which s
 
 ### 1 General
 
-This is a reprint of the Cultural Property (Protection in Armed Conflict) Act 2012. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Cultural Property (Protection in Armed Conflict) Act 2012. The reprint incorporates all the amendments to the Act as at 2 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2192,4 +2190,4 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 [Cultural Property (Protection in Armed Conflict) Act Commencement Order 2013](../../../secondary-legislation/pco-drafted/2013/192-cultural-property-protection-in-armed-conflict-act-commencement-order-2013.md#DLM5192200) (SR 2013/192)
 
-Cultural Property (Protection in Armed Conflict) Act 2012 (2012 No 118): [section 44(2)–(4)](#DLM4916306)
+Cultural Property (Protection in Armed Conflict) Act 2012 (2012 No 118): [section 44](#DLM4916306)
