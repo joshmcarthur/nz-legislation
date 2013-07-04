@@ -10,9 +10,9 @@ gazetted: "1990-02-01"
 
 # Horticultural Prescribed Products (Boysenberries) Order 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/18-horticultural-prescribed-products-boysenberries-order-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/18-horticultural-prescribed-products-boysenberries-order-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/18-horticultural-prescribed-products-boysenberries-order-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/18/en/2000-11-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/18-horticultural-prescribed-products-boysenberries-order-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/18-horticultural-prescribed-products-boysenberries-order-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/18-horticultural-prescribed-products-boysenberries-order-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/18/en/2013-07-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 November 2000
+**Version as at:** 4 July 2013
 
 Paul Reeves, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This order is administered by the Ministry of Agriculture and Forestry.
+This order is administered by the Ministry for Primary Industries.
 
 Pursuant to [section 24](../../../act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md#DLM117767) of the New Zealand Horticulture Export Authority Act 1987, His Excellency the Governor-General, acting on the recommendation of the Minister of Agriculture and the Minister of Overseas Trade and Marketing made in compliance with [section 25](../../../act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md#DLM117770) of that Act, and by and with the advice and consent of the Executive Council, hereby makes the following order.
 
@@ -68,7 +68,13 @@ Boysenberry, fruit of *Rubus* hybrid *Boysen*.
 
 #### 4 Boysenberries to be subject to export licensing
 
-Boysenberries are hereby declared to be subject to export licensing in accordance with [Part 3](../../../act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md#DLM118113) of the Act on and from 1 July 1990.
+<details><summary>Amendment history</summary>
+
+- Clause 4: revoked, on 4 July 2013, by [clause 4](../2013/240-horticultural-prescribed-products-boysenberries-amendment-order-2013.md#DLM5229107) of the Horticultural Prescribed Products (Boysenberries) Amendment Order 2013 (SR 2013/240).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM135422"></a>
 
@@ -92,7 +98,7 @@ Date of notification in *Gazette*: 1 February 1990.
 
 ### 1 General
 
-This is a reprint of the Horticultural Prescribed Products (Boysenberries) Order 1990. The reprint incorporates all the amendments to the order as at 10 November 2000, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Horticultural Prescribed Products (Boysenberries) Order 1990. The reprint incorporates all the amendments to the order as at 4 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -132,6 +138,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Horticultural Prescribed Products (Boysenberries) Amendment Order 2013](../2013/240-horticultural-prescribed-products-boysenberries-amendment-order-2013.md#DLM5229100) (SR 2013/240)
 
 [Horticultural Prescribed Products (Boysenberries) Amendment Order 2000](../2000/231-horticultural-prescribed-products-boysenberries-amendment-order-2000.md#DLM12903) (SR 2000/231)
 
