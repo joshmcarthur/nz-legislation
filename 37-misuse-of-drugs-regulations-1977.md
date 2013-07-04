@@ -10,9 +10,9 @@ gazetted: "1977-03-10"
 
 # Misuse of Drugs Regulations 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1977/37/en/2011-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1977/37/en/2013-07-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2011
+**Version as at:** 4 July 2013
 
 Denis Blundell, Governor-General
 
@@ -22,9 +22,9 @@ At the Government House at Wellington this 8th day of March 1977
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Health.
 
@@ -67,6 +67,11 @@ Pursuant to the [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-o
 **dealer's licence** means a licence authorising a person to deal in controlled drugs
 
 **dentist** means a health practitioner who is, or is deemed to be, registered with the Dental Council established by [section 114(2)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of dentistry
+
+**designated pharmacist prescriber** means a pharmacist who—
+
+- (a) is authorised to prescribe specified prescription medicines by regulations made under the [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md#DLM53789); and
+- (b) is acting within the scope of his or her practice
 
 **designated prescriber nurse** means a nurse authorised to prescribe a prescription medicine by regulations made under the [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md#DLM53789), and acting in the course of his or her practice or employment
 
@@ -116,14 +121,15 @@ Pursuant to the [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-o
 <details><summary>Amendment history</summary>
 
 - Regulation 2(1) **dentist**: inserted, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Regulation 2(1) **designated pharmacist prescriber**: inserted, on 4 July 2013, by [regulation 4](../2013/238-misuse-of-drugs-amendment-regulations-2013.md#DLM5227708) of the Misuse of Drugs Amendment Regulations 2013 (SR 2013/238).
 - Regulation 2(1) **designated prescriber nurse**: inserted, on 11 October 2001, by regulation 3 of the Misuse of Drugs Amendment Regulations 2001 (SR 2001/231).
-- Regulation 2(1) **hospital**: substituted, on 1 October 2002, by [section 58(3)](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
+- Regulation 2(1) **hospital**: replaced, on 1 October 2002, by [section 58(3)](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Regulation 2(1) **industrial hemp**: inserted, on 1 August 2006, by [regulation 4](../2006/164-misuse-of-drugs-amendment-regulations-2006.md#DLM390351) of the Misuse of Drugs Amendment Regulations 2006 (SR 2006/164).
 - Regulation 2(1) **manager**: inserted, on 1 July 1993, by regulation 2(1) of the Misuse of Drugs Regulations 1977, Amendment No 10 (SR 1993/157).
 - Regulation 2(1) **medical practitioner**: inserted, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Regulation 2(1) **midwife**: inserted, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Regulation 2(1) **nurse**: inserted, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Regulation 2(1) **partially exempted drug**: substituted, on 15 October 2004, by [regulation 3](../2004/315-misuse-of-drugs-ephedrine-and-pseudoephedrine-amendment-regulations-2004.md#DLM287559) of the Misuse of Drugs (Ephedrine and Pseudoephedrine) Amendment Regulations 2004 (SR 2004/315).
+- Regulation 2(1) **partially exempted drug**: replaced, on 15 October 2004, by [regulation 3](../2004/315-misuse-of-drugs-ephedrine-and-pseudoephedrine-amendment-regulations-2004.md#DLM287559) of the Misuse of Drugs (Ephedrine and Pseudoephedrine) Amendment Regulations 2004 (SR 2004/315).
 - Regulation 2(1) **pharmacist**: inserted, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Regulation 2(1) **pharmacy**: inserted, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Regulation 2(1) **pharmacy practice**: inserted, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
@@ -155,11 +161,11 @@ Pursuant to the [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-o
 
 (2) Every person who desires to obtain a licence under these regulations shall apply therefor to the Director-General on a form to be provided by the Ministry of Health, or, with the approval of the Medical Officer of Health, otherwise in writing.
 
-(3) The Director-General or the Medical Officer of Health may require any applicant for a licence to furnish information, by statutory declaration or otherwise, as to the nature of his business, the extent to which he proposes to deal in or otherwise utilise controlled drugs, and any other matter that appears to the Director-General or the Medical Officer of Health to be relevant.
+(3) The Director-General or the Medical Officer of Health may require any applicant for a licence to furnish information, by statutory declaration or otherwise, as to the nature of his or her business, the extent to which he or she proposes to deal in or otherwise utilise controlled drugs, and any other matter that appears to the Director-General or the Medical Officer of Health to be relevant.
 
-(4) Subject to [section 14](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436422) of the Act and to subclauses (2) to (4) of [regulation 7](#DLM55337), the Director-General, if he is satisfied as to the propriety of the application, and, in the case of an applicant other than a government department or a corporate body, as to the character of the applicant, and if he is also satisfied that the granting of a licence will not conflict with the international obligations of New Zealand, shall, upon the payment of the appropriate licence fee set out in [Schedule 1AA](#DLM55997), grant to the applicant a licence, for the purposes stated in the application, in terms required or permitted by these regulations and subject to such conditions, in addition to the conditions prescribed by or inserted in the licence pursuant to these regulations, as the Director-General sees fit to impose:
+(4) Subject to [section 14](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436422) of the Act and to subclauses (2) to (4) of [regulation 7](#DLM55337), the Director-General, if he or she is satisfied as to the propriety of the application, and, in the case of an applicant other than a government department or a corporate body, as to the character of the applicant, and if he or she is also satisfied that the granting of a licence will not conflict with the international obligations of New Zealand, shall, upon the payment of the appropriate licence fee set out in [Schedule 1AA](#DLM55997), grant to the applicant a licence, for the purposes stated in the application, in terms required or permitted by these regulations and subject to such conditions, in addition to the conditions prescribed by or inserted in the licence pursuant to these regulations, as the Director-General sees fit to impose:
 
-provided that the Director-General may, at his discretion, remit the whole or part of such fee in any particular case or class of cases or in relation to any particular licence or class of licences.
+provided that the Director-General may, at his or her discretion, remit the whole or part of such fee in any particular case or class of cases or in relation to any particular licence or class of licences.
 
 (5) Particulars of every licence shall be entered in a register kept for the purpose in the Ministry of Health.
 
@@ -171,7 +177,7 @@ provided that the Director-General may, at his discretion, remit the whole or pa
 
 <details><summary>Amendment history</summary>
 
-- Regulation 3(1): substituted, on 11 October 2001, by regulation 4 of the Misuse of Drugs Amendment Regulations 2001 (SR 2001/231).
+- Regulation 3(1): replaced, on 11 October 2001, by regulation 4 of the Misuse of Drugs Amendment Regulations 2001 (SR 2001/231).
 - Regulation 3(1A): inserted, on 11 October 2001, by regulation 4 of the Misuse of Drugs Amendment Regulations 2001 (SR 2001/231).
 - Regulation 3(2): amended, on 1 July 1993, by regulation 3(1) of the Misuse of Drugs Regulations 1977, Amendment No 10 (SR 1993/157).
 - Regulation 3(4): amended, on 21 August 2006, by [regulation 4](../2006/189-misuse-of-drugs-fees-amendment-regulations-2006.md#DLM396690) of the Misuse of Drugs (Fees) Amendment Regulations 2006 (SR 2006/189).
@@ -187,13 +193,13 @@ The fees fixed by these regulations are inclusive of goods and services tax unde
 
 <details><summary>Amendment history</summary>
 
-- First regulation 3A: inserted, on 21 August 2006, by [regulation 5](../2006/189-misuse-of-drugs-fees-amendment-regulations-2006.md#DLM396691) of the Misuse of Drugs (Fees) Amendment Regulations 2006 (SR 2006/189).
+- Regulation 3A: inserted, on 21 August 2006, by [regulation 5](../2006/189-misuse-of-drugs-fees-amendment-regulations-2006.md#DLM396691) of the Misuse of Drugs (Fees) Amendment Regulations 2006 (SR 2006/189).
 
 </details>
 
 <a id="DLM55329"></a>
 
-#### 3A Application to industrial hemp
+#### 3B Application to industrial hemp
 
 (1) No licence under these regulations may be issued in respect of industrial hemp.
 
@@ -201,7 +207,7 @@ The fees fixed by these regulations are inclusive of goods and services tax unde
 
 <details><summary>Amendment history</summary>
 
-- Second regulation 3A: inserted, on 1 August 2006, by [regulation 5](../2006/164-misuse-of-drugs-amendment-regulations-2006.md#DLM390354) of the Misuse of Drugs Amendment Regulations 2006 (SR 2006/164).
+- Regulation 3B: inserted, as regulation 3A, on 1 August 2006, by [regulation 5](../2006/164-misuse-of-drugs-amendment-regulations-2006.md#DLM390354) of the Misuse of Drugs Amendment Regulations 2006 (SR 2006/164).
 
 </details>
 
@@ -211,10 +217,10 @@ The fees fixed by these regulations are inclusive of goods and services tax unde
 
 (1) Without prejudice to the generality of the expression “the propriety of the application” in [regulation 3(4)](#DLM55322), the following matters shall be relevant to the propriety of any application for a dealer's licence:
 
-- (a) the necessity or expediency of the applicant holding a dealer's licence for the purpose of carrying on his lawful affairs:
+- (a) the necessity or expediency of the applicant holding a dealer's licence for the purpose of carrying on his or her lawful affairs:
 - (b) the situation and construction of the premises at which the applicant intends to deal in controlled drugs:
 - (c) the conditions under which the applicant intends to deal in controlled drugs:
-- (d) the kind or class of controlled drugs in which the applicant intends to deal and also, if he intends to manufacture controlled drugs, the amounts of the controlled drugs that he intends to manufacture.
+- (d) the kind or class of controlled drugs in which the applicant intends to deal and also, if he or she intends to manufacture controlled drugs, the amounts of the controlled drugs that he or she intends to manufacture.
 
 (2) Every dealer's licence—
 
@@ -227,10 +233,11 @@ The fees fixed by these regulations are inclusive of goods and services tax unde
 
 (4) A separate dealer's licence shall be necessary in respect of each different address at which the licensee intends to deal in controlled drugs, and no dealer's licence shall have the effect of authorising the licensee to deal in controlled drugs elsewhere than at the address specified in the licence.
 
-(5) Subject to [regulation 20](#DLM55362), no dealer's licence shall authorise the supply of a controlled drug otherwise than pursuant to a prescription or order issued by a practitioner, midwife, or designated prescriber nurse, or the administration of a controlled drug otherwise than in accordance with the advice of the practitioner, midwife, or designated prescriber nurse who supplied or prescribed it.
+(5) Subject to [regulation 20](#DLM55362), no dealer's licence shall authorise the supply of a controlled drug otherwise than pursuant to a prescription or order issued by a practitioner, midwife, designated pharmacist prescriber, or designated prescriber nurse, or the administration of a controlled drug otherwise than in accordance with the advice of the practitioner, midwife, designated pharmacist prescriber, or designated prescriber nurse who supplied or prescribed it.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 4(5): amended, on 4 July 2013, by [regulation 5](../2013/238-misuse-of-drugs-amendment-regulations-2013.md#DLM5227711) of the Misuse of Drugs Amendment Regulations 2013 (SR 2013/238).
 - Regulation 4(5): amended, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Regulation 4(5): amended, on 11 October 2001, by regulation 5 of the Misuse of Drugs Amendment Regulations 2001 (SR 2001/231).
 
@@ -240,11 +247,11 @@ The fees fixed by these regulations are inclusive of goods and services tax unde
 
 #### 5 Endorsements on dealers' licences
 
-(1) Every holder of a dealer's licence who wishes to deal in any controlled drug not specified in his licence, or to deal in any controlled drug in a manner not specified in his licence, shall apply in that behalf to the Director-General, and shall deliver his licence for endorsement.
+(1) Every holder of a dealer's licence who wishes to deal in any controlled drug not specified in his or her licence, or to deal in any controlled drug in a manner not specified in his or her licence, shall apply in that behalf to the Director-General, and shall deliver his or her licence for endorsement.
 
-(2) Every holder of a dealer's licence who wishes to deal in controlled drugs at any premises instead of the premises named in his licence shall apply in that behalf to the Director-General, specifying in his application the full address of the proposed substituted premises, and shall deliver his licence for endorsement.
+(2) Every holder of a dealer's licence who wishes to deal in controlled drugs at any premises instead of the premises named in his or her licence shall apply in that behalf to the Director-General, specifying in his or her application the full address of the proposed substituted premises, and shall deliver his or her licence for endorsement.
 
-(3) If the Director-General approves an application under subclause (1) or subclause (2), he shall endorse the licence accordingly and enter particulars of the endorsement in the register referred to in [regulation 3(5)](#DLM55322), and the licence thereafter shall have effect according to the tenor of the endorsement.
+(3) If the Director-General approves an application under subclause (1) or subclause (2), he or she shall endorse the licence accordingly and enter particulars of the endorsement in the register referred to in [regulation 3(5)](#DLM55322), and the licence thereafter shall have effect according to the tenor of the endorsement.
 
 (4) No fee shall be payable in respect of an application under this regulation.
 
@@ -258,9 +265,9 @@ The fees fixed by these regulations are inclusive of goods and services tax unde
 
 (3) If a licensee applies for a new licence not more than 3 months and not less than 1 month before the date of expiration of an existing licence that the new licence is intended to supersede, and the new licence is not granted before that date, the existing licence shall continue in force until the new licence is granted or refused.
 
-(4) Every holder of a dealer's licence who desires to be licensed in the same terms after the expiration of a current licence shall apply in that behalf to the Director-General and pay the appropriate licence fee set out in [Schedule 1AA](#DLM55997) at least 1 month before the expiration of his current licence, and it shall not be necessary to specify in the application the controlled drugs to which it is desired that the licence shall relate:
+(4) Every holder of a dealer's licence who desires to be licensed in the same terms after the expiration of a current licence shall apply in that behalf to the Director-General and pay the appropriate licence fee set out in [Schedule 1AA](#DLM55997) at least 1 month before the expiration of his or her current licence, and it shall not be necessary to specify in the application the controlled drugs to which it is desired that the licence shall relate:
 
-provided that the Director-General may, at his discretion, remit the whole or part of the licence fee in any particular case or class of cases, or in relation to any particular licence or class of licences.
+provided that the Director-General may, at his or her discretion, remit the whole or part of the licence fee in any particular case or class of cases, or in relation to any particular licence or class of licences.
 
 <details><summary>Amendment history</summary>
 
@@ -299,7 +306,7 @@ provided that the Director-General may, at his discretion, remit the whole or pa
 
 <details><summary>Amendment history</summary>
 
-- Regulation 7(2): substituted, on 11 October 2001, by regulation 6 of the Misuse of Drugs Amendment Regulations 2001 (SR 2001/231).
+- Regulation 7(2): replaced, on 11 October 2001, by regulation 6 of the Misuse of Drugs Amendment Regulations 2001 (SR 2001/231).
 - Regulation 7(2A): inserted, on 11 October 2001, by regulation 6 of the Misuse of Drugs Amendment Regulations 2001 (SR 2001/231).
 
 </details>
@@ -345,7 +352,7 @@ provided that the Director-General may, at his discretion, remit the whole or pa
 
 (1) No licence, and no right thereby conferred, shall be exercised by any person other than the licensee, or be assigned, charged, or alienated to or in favour of, or be capable of devolving upon, any person, whether by act of the parties or by operation of law.
 
-(2) Notwithstanding anything in subclause (1), where a licence is granted to an officer of a government department or other instrument of the Crown, or to a person pursuant to [regulation 9(1)(a)](#DLM55340), in the name of his office, any person holding or acting in that office for the time being, but no other person, shall be the licensee.
+(2) Notwithstanding anything in subclause (1), where a licence is granted to an officer of a government department or other instrument of the Crown, or to a person pursuant to [regulation 9(1)(a)](#DLM55340), in the name of his or her office, any person holding or acting in that office for the time being, but no other person, shall be the licensee.
 
 <a id="DLM55342"></a>
 
@@ -355,9 +362,9 @@ provided that the Director-General may, at his discretion, remit the whole or pa
 
 - (a) if the licensee is convicted of an offence against the Act or these regulations; or
 - (b) if the Minister is satisfied that the licensee has contravened or failed to comply with any condition contained in the licence whether imposed by these regulations or by the terms of that licence; or
-- (c) if it appears to the Minister that the licence has been granted in error or through any misrepresentation or fraud, or has been granted without his approval to a person to whom, or in respect of a controlled drug in relation to which, the licence should not have been granted without the approval of the Minister.
+- (c) if it appears to the Minister that the licence has been granted in error or through any misrepresentation or fraud, or has been granted without his or her approval to a person to whom, or in respect of a controlled drug in relation to which, the licence should not have been granted without the approval of the Minister.
 
-(2) Every person whose licence is revoked shall deliver his licence to the Director-General within 1 month after that revocation.
+(2) Every person whose licence is revoked shall deliver his or her licence to the Director-General within 1 month after that revocation.
 
 (3) Every person who fails to comply with subclause (2) commits an offence against these regulations.
 
@@ -385,7 +392,7 @@ provided that the Director-General may, at his discretion, remit the whole or pa
 
 <details><summary>Amendment history</summary>
 
-- Regulation 12A: substituted, on 1 November 2005, by [regulation 3](../2005/267-misuse-of-drugs-amendment-regulations-2005.md#DLM350369) of the Misuse of Drugs Amendment Regulations 2005 (SR 2005/267).
+- Regulation 12A: replaced, on 1 November 2005, by [regulation 3](../2005/267-misuse-of-drugs-amendment-regulations-2005.md#DLM350369) of the Misuse of Drugs Amendment Regulations 2005 (SR 2005/267).
 
 </details>
 
@@ -410,17 +417,31 @@ provided that the Director-General may, at his discretion, remit the whole or pa
 
 </details>
 
+<a id="DLM5461107"></a>
+
+#### 12C Authority for designated pharmacist prescribers to prescribe certain controlled drugs
+
+(1) A designated pharmacist prescriber is authorised, for the purposes of [section 8(2A)(a)](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436242) of the Act, to prescribe (including to supply and administer) a controlled drug specified in [Schedule 1B](#DLM5461161) for the treatment of a patient for a period not exceeding 3 days.
+
+(2) The authority given by subclause (1) is subject to [sections 22 to 25](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436453) of the Act and to any prohibitions, limitations, restrictions, or conditions imposed by or under those sections or by regulations made under the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12C: inserted, on 4 July 2013, by [regulation 6](../2013/238-misuse-of-drugs-amendment-regulations-2013.md#DLM5227712) of the Misuse of Drugs Amendment Regulations 2013 (SR 2013/238).
+
+</details>
+
 <a id="DLM55350"></a>
 
 #### 13 Manufacture and use in manufacture
 
 (1) Any person may use an exempted drug in the manufacture of another exempted drug, or of a product that is not a controlled drug.
 
-(2) Any medical practitioner or dentist may use any controlled drug in the manufacture of any other controlled drug required for the treatment of a patient under his care.
+(2) Any medical practitioner or dentist may use any controlled drug in the manufacture of any other controlled drug required for the treatment of a patient under his or her care.
 
-(3) Any veterinarian within the meaning of [section 4](../../../act/public/2005/126-veterinarians-act-2005.md#DLM363866) of the Veterinarians Act 2005 may use any controlled drug in the manufacture of any other controlled drug required for the treatment of an animal under his care.
+(3) Any veterinarian within the meaning of [section 4](../../../act/public/2005/126-veterinarians-act-2005.md#DLM363866) of the Veterinarians Act 2005 may use any controlled drug in the manufacture of any other controlled drug required for the treatment of an animal under his or her care.
 
-(4) Any pharmacist may use any controlled drug in the manufacture of any other controlled drug that he is authorised to produce or manufacture by [section 8(2)(b)](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436242) of the Act.
+(4) Any pharmacist may use any controlled drug in the manufacture of any other controlled drug that he or she is authorised to produce or manufacture by [section 8(2)(b)](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436242) of the Act.
 
 (5) Nothing in subclauses (2) to (4) shall apply to any practitioner or pharmacist who is for the time being prohibited under [section 23](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436458) of the Act from prescribing, producing, manufacturing, or supplying controlled drugs.
 
@@ -459,7 +480,7 @@ Without prejudice to any provision of [section 8(2)](../../../act/public/1975/11
 
 (1) This regulation applies to seeds and fruit, not being controlled drugs, of prohibited plants.
 
-(2) Any person in the service of the Crown may possess any seed or fruit to which this regulation for the time being applies for the purposes of and in connection with his official duties.
+(2) Any person in the service of the Crown may possess any seed or fruit to which this regulation for the time being applies for the purposes of and in connection with his or her official duties.
 
 (3) Any carrier, and any agent or servant of a carrier, may possess any seed or fruit to which this regulation for the time being applies in the course of carriage to such extent as is necessary or incidental to the business of the carrier.
 
@@ -467,7 +488,7 @@ Without prejudice to any provision of [section 8(2)](../../../act/public/1975/11
 
 #### 17 Special authority for masters of vessels
 
-(1) The master of any vessel for the time being within the territorial limits of New Zealand, and any person acting under his directions and on his behalf, may possess, import, export, and administer any controlled drug authorised or required to be carried on that vessel by any law to which that vessel is subject, and lawfully supplied to him.
+(1) The master of any vessel for the time being within the territorial limits of New Zealand, and any person acting under his or her directions and on his or her behalf, may possess, import, export, and administer any controlled drug authorised or required to be carried on that vessel by any law to which that vessel is subject, and lawfully supplied to him or her.
 
 (2) Nothing in subclause (1) shall authorise the master of any vessel or any other person—
 
@@ -478,7 +499,7 @@ Without prejudice to any provision of [section 8(2)](../../../act/public/1975/11
 
 #### 18 Special authority for captains of aircraft
 
-(1) The person in charge of any aircraft for the time being within the territorial limits of New Zealand, and any person acting under his directions and on his behalf, may possess, import, export, and, in any case where the administration of a controlled drug is expedient for the purpose of treating a sick or injured person in an emergency, administer to that person any controlled drug authorised or required to be carried on the aircraft by any law to which that aircraft is subject, and lawfully supplied to him.
+(1) The person in charge of any aircraft for the time being within the territorial limits of New Zealand, and any person acting under his or her directions and on his or her behalf, may possess, import, export, and, in any case where the administration of a controlled drug is expedient for the purpose of treating a sick or injured person in an emergency, administer to that person any controlled drug authorised or required to be carried on the aircraft by any law to which that aircraft is subject, and lawfully supplied to him or her.
 
 (2) Nothing in subclause (1) shall authorise the person for the time being in charge of any aircraft or any other person—
 
@@ -496,15 +517,15 @@ Without prejudice to any provision of [section 8(2)](../../../act/public/1975/11
 - (c) under the control of a person representing an organisation established for search and rescue in mountainous or isolated areas; or
 - (d) under the control of a person belonging to a class approved by the Director-General or under the control of any person in a place, locality, vessel, or vehicle so approved.
 
-(2) Any approval for the purposes of subclause (1) shall be deemed to be given upon and subject to such terms and conditions as may be specified therein, and may at any time be revoked by the Director-General, whether or not the approval was given by him.
+(2) Any approval for the purposes of subclause (1) shall be deemed to be given upon and subject to such terms and conditions as may be specified therein, and may at any time be revoked by the Director-General, whether or not the approval was given by him or her.
 
 (3) Subject to the provisions of this regulation and to any conditions that may from time to time be imposed by the Medical Officer of Health in any particular case, any person for the time being having control of an approved first-aid kit may possess and administer to any person any controlled drug lawfully contained in that kit.
 
 (4) Nothing in subclause (3) shall authorise any person to administer controlled drugs except for the purpose of treating a sick or injured person in an emergency arising in the locality, vessel, or vehicle for which the controlled drugs were supplied.
 
-(5) The permission conferred by subclause (3) shall extend to any person nominated in writing in that behalf by the person having the approved first-aid kit under his control.
+(5) The permission conferred by subclause (3) shall extend to any person nominated in writing in that behalf by the person having the approved first-aid kit under his or her control.
 
-(6) Every person in possession of controlled drugs by virtue of subclause (3) who, except as may be permitted by the Medical Officer of Health, keeps those controlled drugs, or causes or permits them to be kept, elsewhere than in an approved first-aid kit under his control or under the control of a person nominated in that behalf pursuant to subclause (5), or who contravenes or fails to comply with any condition imposed by the Medical Officer of Health under subclause (3), commits an offence against these regulations.
+(6) Every person in possession of controlled drugs by virtue of subclause (3) who, except as may be permitted by the Medical Officer of Health, keeps those controlled drugs, or causes or permits them to be kept, elsewhere than in an approved first-aid kit under his or her control or under the control of a person nominated in that behalf pursuant to subclause (5), or who contravenes or fails to comply with any condition imposed by the Medical Officer of Health under subclause (3), commits an offence against these regulations.
 
 (7) Every nomination under subclause (5), and any controlled drug possessed by virtue of this regulation, shall be available at any time for inspection by any constable or any officer.
 
@@ -547,7 +568,7 @@ Without prejudice to any provision of [section 8(2)](../../../act/public/1975/11
 <details><summary>Amendment history</summary>
 
 - Regulation 20(2)(a): amended, on 15 October 2004, by [regulation 5(1)](../2004/315-misuse-of-drugs-ephedrine-and-pseudoephedrine-amendment-regulations-2004.md#DLM287563) of the Misuse of Drugs (Ephedrine and Pseudoephedrine) Amendment Regulations 2004 (SR 2004/315).
-- Regulation 20(3): added, on 15 October 2004, by [regulation 5(2)](../2004/315-misuse-of-drugs-ephedrine-and-pseudoephedrine-amendment-regulations-2004.md#DLM287563) of the Misuse of Drugs (Ephedrine and Pseudoephedrine) Amendment Regulations 2004 (SR 2004/315).
+- Regulation 20(3): inserted, on 15 October 2004, by [regulation 5(2)](../2004/315-misuse-of-drugs-ephedrine-and-pseudoephedrine-amendment-regulations-2004.md#DLM287563) of the Misuse of Drugs (Ephedrine and Pseudoephedrine) Amendment Regulations 2004 (SR 2004/315).
 
 </details>
 
@@ -561,9 +582,9 @@ Without prejudice to any provision of [section 8(2)](../../../act/public/1975/11
 
 (1) Nothing in [section 8](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436242) of the Act or in these regulations, or in any licence granted under these regulations, shall authorise any dealing in a controlled drug contrary to any provision of these regulations or of [section 20](../../../act/public/1981/118-medicines-act-1981.md#DLM55054) or [section 24](../../../act/public/1981/118-medicines-act-1981.md#DLM55089) of the Medicines Act 1981.
 
-(2) No medical practitioner shall give a prescription for the supply of a controlled drug otherwise than for the medical treatment of a patient under his care, unless the medical practitioner is acting in the course of his employment in the service of the Crown.
+(2) No medical practitioner shall give a prescription for the supply of a controlled drug otherwise than for the medical treatment of a patient under his or her care, unless the medical practitioner is acting in the course of his or her employment in the service of the Crown.
 
-(3) No dentist shall give a prescription for the supply of a controlled drug otherwise than for the dental treatment of a patient under his care.
+(3) No dentist shall give a prescription for the supply of a controlled drug otherwise than for the dental treatment of a patient under his or her care.
 
 (4) No dentist shall give a prescription for the supply of a controlled drug in any quantity greater than the quantity reasonably required for the treatment of the patient for a period of 7 days.
 
@@ -575,7 +596,9 @@ Without prejudice to any provision of [section 8(2)](../../../act/public/1975/11
 - (b) in circumstances that are not cases of emergency; or
 - (c) in any quantity greater than the quantity reasonably required for the treatment of the patient for a period of 3 days.
 
-(5) No veterinarian within the meaning of [section 4](../../../act/public/2005/126-veterinarians-act-2005.md#DLM363866) of the Veterinarians Act 2005 shall give a prescription for the supply of a controlled drug otherwise than for administration to an animal under his care.
+(4C) No designated pharmacist prescriber may give a prescription for the supply of a controlled drug otherwise than for the treatment of a patient under his or her care.
+
+(5) No veterinarian within the meaning of [section 4](../../../act/public/2005/126-veterinarians-act-2005.md#DLM363866) of the Veterinarians Act 2005 shall give a prescription for the supply of a controlled drug otherwise than for administration to an animal under his or her care.
 
 (6) Paragraph (c) of [section 8(2)](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436242) of the Act shall not apply where the person for whose benefit the controlled drug is supplied or prescribed is in the course of being supplied with the same controlled drug for the same purpose by another practitioner, or pursuant to a prescription given by another practitioner, and does not disclose that fact to the practitioner referred to in that paragraph before the supply of the controlled drug, or the giving of the material prescription, by that practitioner.
 
@@ -585,6 +608,7 @@ Without prejudice to any provision of [section 8(2)](../../../act/public/1975/11
 - Regulation 21(4A): inserted, on 7 September 1990, by regulation 3 of the Misuse of Drugs Regulations 1977, Amendment No 9 (SR 1990/222).
 - Regulation 21(4A): amended, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Regulation 21(4B): inserted, on 11 October 2001, by regulation 8 of the Misuse of Drugs Amendment Regulations 2001 (SR 2001/231).
+- Regulation 21(4C): inserted, on 4 July 2013, by [regulation 7](../2013/238-misuse-of-drugs-amendment-regulations-2013.md#DLM5227714) of the Misuse of Drugs Amendment Regulations 2013 (SR 2013/238).
 - Regulation 21(5): amended, on 22 December 2005, pursuant to [section 95](../../../act/public/2005/126-veterinarians-act-2005.md#DLM364659) of the Veterinarians Act 2005 (2005 No 126).
 
 </details>
@@ -606,7 +630,7 @@ Without prejudice to any provision of [section 8(2)](../../../act/public/1975/11
 
 <details><summary>Amendment history</summary>
 
-- Regulation 22: substituted, on 11 October 2001, by regulation 9 of the Misuse of Drugs Amendment Regulations 2001 (SR 2001/231).
+- Regulation 22: replaced, on 11 October 2001, by regulation 9 of the Misuse of Drugs Amendment Regulations 2001 (SR 2001/231).
 
 </details>
 
@@ -621,12 +645,12 @@ Without prejudice to any provision of [section 8(2)](../../../act/public/1975/11
 - (c) specifying or describing the intended method of delivery to the person for whom the controlled drug is to be supplied; and
 - (d) signed by the person for whom the controlled drug is to be supplied:
 
-provided that in cases of emergency a controlled drug may be supplied without the written authority, but in that event the person to whom the controlled drug is supplied shall give the supplier the written authority within 48 hours after delivery, and, if the supplier fails to receive the authority within that period, he shall report the circumstances forthwith in writing to the Medical Officer of Health.
+provided that in cases of emergency a controlled drug may be supplied without the written authority, but in that event the person to whom the controlled drug is supplied shall give the supplier the written authority within 48 hours after delivery, and, if the supplier fails to receive the authority within that period, he or she shall report the circumstances forthwith in writing to the Medical Officer of Health.
 
 (2) Every person supplying a controlled drug pursuant to subclause (1) shall—
 
-- (a) before supplying the controlled drug (except where it is supplied pursuant to the proviso to that subclause) satisfy himself that the authority referred to in that subclause has been duly completed, and, in particular, that it has been signed by the person for whom the controlled drug is to be supplied; and
-- (b) endorse on the face of that authority at the time of supply or at the time when he receives the authority, as the case may require, above the signature of the person for whom the controlled drug is to be supplied, the name and address of the premises from which, and the date on which, the controlled drug is or was supplied; and
+- (a) before supplying the controlled drug (except where it is supplied pursuant to the proviso to that subclause) satisfy himself or herself that the authority referred to in that subclause has been duly completed, and, in particular, that it has been signed by the person for whom the controlled drug is to be supplied; and
+- (b) endorse on the face of that authority at the time of supply or at the time when he or she receives the authority, as the case may require, above the signature of the person for whom the controlled drug is to be supplied, the name and address of the premises from which, and the date on which, the controlled drug is or was supplied; and
 - (c) sign that endorsement; and
 - (d) retain that authority or cause that authority to be retained, in an orderly and consecutive manner in relation to other such authorities, at the premises from which the controlled drug was supplied for a period of 4 years from the date on which that controlled drug was supplied; and
 - (e) permit any constable and any officer to examine that authority and make copies thereof.
@@ -640,7 +664,7 @@ provided that in cases of emergency a controlled drug may be supplied without th
 - Regulation 23(1): amended, on 3 January 1980, by regulation 2 of the Misuse of Drugs Regulations 1977, Amendment No 3 (SR 1979/274).
 - Regulation 23(2)(e): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Regulation 23(3): amended, on 19 May 1978, by regulation 2(2) of the Misuse of Drugs Regulations 1977, Amendment No 2 (SR 1978/142).
-- Regulation 23(4): added, on 19 May 1978, by regulation 2(1) of the Misuse of Drugs Regulations 1977, Amendment No 2 (SR 1978/142).
+- Regulation 23(4): inserted, on 19 May 1978, by regulation 2(1) of the Misuse of Drugs Regulations 1977, Amendment No 2 (SR 1978/142).
 
 </details>
 
@@ -650,10 +674,10 @@ provided that in cases of emergency a controlled drug may be supplied without th
 
 (1) Subject to [regulation 30](#DLM55915), no person shall supply a controlled drug pursuant to a prescription that does not conform in all respects with [regulation 29](#DLM55901).
 
-(2) No person shall supply a controlled drug pursuant to a prescription otherwise than by delivery, by himself or by a person in his employment, to the person for whom the drug is intended or at the premises where that person resides, or by delivery by registered post, or by delivery through a carrier, unless—
+(2) No person shall supply a controlled drug pursuant to a prescription otherwise than by delivery, by himself or herself or by a person in his or her employment, to the person for whom the drug is intended or at the premises where that person resides, or by delivery by registered post, or by delivery through a carrier, unless—
 
-- (a) the person to whom he makes delivery gives to him a written authority in the terms that would have been required by [regulation 23(1)](#DLM55373) if the controlled drug had not been dispensed pursuant to a prescription; or
-- (b) he is otherwise satisfied that the person to whom he makes delivery has the care of the person for whom the controlled drug is intended or is authorised by the last-mentioned person to accept delivery of the controlled drug.
+- (a) the person to whom he or she makes delivery gives to him or her a written authority in the terms that would have been required by [regulation 23(1)](#DLM55373) if the controlled drug had not been dispensed pursuant to a prescription; or
+- (b) he is otherwise satisfied that the person to whom he or she makes delivery has the care of the person for whom the controlled drug is intended or is authorised by the last-mentioned person to accept delivery of the controlled drug.
 
 <a id="DLM55378"></a>
 
@@ -690,7 +714,7 @@ provided that in cases of emergency a controlled drug may be supplied without th
   - (i) the drug is contained in a safety container within the meaning of [regulation 2(1)](../1984/143-medicines-regulations-1984.md#DLM95672) of the Medicines Regulations 1984; and
   - (ii) the labelling of the safety container complies with the [Medicines Regulations 1984](../1984/143-medicines-regulations-1984.md#DLM95667).
 
-(3A) Subclause (1) shall not apply in respect of any controlled drug supplied pursuant to a prescription signed by a medical practitioner or a designated prescriber nurse or a dentist or a veterinarian within the meaning of [section 4](../../../act/public/2005/126-veterinarians-act-2005.md#DLM363866) of the Veterinarians Act 2005.
+(3A) Subclause (1) shall not apply in respect of any controlled drug supplied pursuant to a prescription signed by a medical practitioner, designated prescriber nurse, designated pharmacist prescriber, dentist, or veterinarian within the meaning of [section 4](../../../act/public/2005/126-veterinarians-act-2005.md#DLM363866) of the Veterinarians Act 2005.
 
 (4) No person shall, in the course of any profession or business, supply any controlled drug (other than an exempted drug) as a medicine for human use, with reference to the needs of a particular patient, unless the container of the controlled drug bears a label setting out the following:
 
@@ -718,12 +742,12 @@ provided that in cases of emergency a controlled drug may be supplied without th
 
 <details><summary>Amendment history</summary>
 
-- Regulation 25(3): substituted, on 15 October 2004, by regulation 6(1) of the Misuse of Drugs (Ephedrine and Pseudoephedrine) Amendment Regulations 2004 (SR 2004/315).
+- Regulation 25(3): replaced, on 15 October 2004, by regulation 6(1) of the Misuse of Drugs (Ephedrine and Pseudoephedrine) Amendment Regulations 2004 (SR 2004/315).
 - Regulation 25(3)(a)(i): amended, on 1 August 2011, by [regulation 30(2)](../2011/245-medicines-amendment-regulations-2011.md#DLM3856704) of the Medicines Amendment Regulations 2011 (SR 2011/245).
-- Regulation 25(3)(b)(ii): substituted, on 1 August 2011, by [regulation 30(3)](../2011/245-medicines-amendment-regulations-2011.md#DLM3856704) of the Medicines Amendment Regulations 2011 (SR 2011/245).
+- Regulation 25(3)(b)(ii): replaced, on 1 August 2011, by [regulation 30(3)](../2011/245-medicines-amendment-regulations-2011.md#DLM3856704) of the Medicines Amendment Regulations 2011 (SR 2011/245).
 - Regulation 25(3A): inserted, on 3 January 1980, by regulation 3 of the Misuse of Drugs Regulations 1977, Amendment No 3 (SR 1979/274).
+- Regulation 25(3A): amended, on 4 July 2013, by [regulation 8](../2013/238-misuse-of-drugs-amendment-regulations-2013.md#DLM5227715) of the Misuse of Drugs Amendment Regulations 2013 (SR 2013/238).
 - Regulation 25(3A): amended, on 22 December 2005, pursuant to [section 95](../../../act/public/2005/126-veterinarians-act-2005.md#DLM364659) of the Veterinarians Act 2005 (2005 No 126).
-- Regulation 25(3A): amended, on 11 October 2001, by regulation 10 of the Misuse of Drugs Amendment Regulations 2001 (SR 2001/231).
 
 </details>
 
@@ -770,7 +794,7 @@ provided that in cases of emergency a controlled drug may be supplied without th
 
 <details><summary>Amendment history</summary>
 
-- Regulation 26: substituted, on 9 May 1995, by regulation 2(1) of the Misuse of Drugs Regulations 1977, Amendment No 11 (SR 1995/75).
+- Regulation 26: replaced, on 9 May 1995, by regulation 2(1) of the Misuse of Drugs Regulations 1977, Amendment No 11 (SR 1995/75).
 - Regulation 26(1): revoked, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 
 </details>
@@ -800,7 +824,7 @@ provided that in cases of emergency a controlled drug may be supplied without th
 
 (2) In paragraph (a) and paragraph (c) of subclause (1) **approved type** means a type that, at the date of installation, has, for the time being been approved by the Medical Officer of Health after consultation with such constable as may be charged at that date with the function of advising the Medical Officer of Health for the purposes of that paragraph.
 
-(3) Subject to subclause (4), no person in possession, in circumstances to which subclause (1) applies, of a controlled drug that is kept for the time being within any building, ship, aircraft, or vehicle, shall leave that building, ship, aircraft, or vehicle unattended, unless he has taken all reasonable steps to secure that building, ship, aircraft, or vehicle, and the part of it in which the controlled drug is kept, against unlawful entry.
+(3) Subject to subclause (4), no person in possession, in circumstances to which subclause (1) applies, of a controlled drug that is kept for the time being within any building, ship, aircraft, or vehicle, shall leave that building, ship, aircraft, or vehicle unattended, unless he or she has taken all reasonable steps to secure that building, ship, aircraft, or vehicle, and the part of it in which the controlled drug is kept, against unlawful entry.
 
 (4) Nothing in this regulation shall apply with respect to—
 
@@ -826,13 +850,13 @@ provided that a room shall be deemed to be attended—
 
 <details><summary>Amendment history</summary>
 
-- Regulation 28(1)(c) proviso: added, on 3 January 1980, by regulation 4(1) of the Misuse of Drugs Regulations 1977, Amendment No 3 (SR 1979/274).
+- Regulation 28(1)(c) proviso: inserted, on 3 January 1980, by regulation 4(1) of the Misuse of Drugs Regulations 1977, Amendment No 3 (SR 1979/274).
 - Regulation 28(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Regulation 28(2): amended, on 3 January 1980, by regulation 4(2) of the Misuse of Drugs Regulations 1977, Amendment No 3 (SR 1979/274).
-- Regulation 28(4): substituted, on 1 June 1977, by regulation 3(1) of the Misuse of Drugs Regulations 1977, Amendment No 1 (SR 1977/135).
+- Regulation 28(4): replaced, on 1 June 1977, by regulation 3(1) of the Misuse of Drugs Regulations 1977, Amendment No 1 (SR 1977/135).
 - Regulation 28(4)(c): revoked, on 11 October 2001, by regulation 11 of the Misuse of Drugs Amendment Regulations 2001 (SR 2001/231).
-- Regulation 28(4)(d): added, on 19 May 1978, by regulation 3(1) of the Misuse of Drugs Regulations 1977, Amendment No 2 (SR 1978/142).
-- Regulation 28(4)(e): added, on 15 October 2004, by regulation 7 of the Misuse of Drugs (Ephedrine and Pseudoephedrine) Amendment Regulations 2004 (SR 2004/315).
+- Regulation 28(4)(d): inserted, on 19 May 1978, by regulation 3(1) of the Misuse of Drugs Regulations 1977, Amendment No 2 (SR 1978/142).
+- Regulation 28(4)(e): inserted, on 15 October 2004, by regulation 7 of the Misuse of Drugs (Ephedrine and Pseudoephedrine) Amendment Regulations 2004 (SR 2004/315).
 - Regulation 28(6): revoked, on 19 May 1978, by regulation 3(2) of the Misuse of Drugs Regulations 1977, Amendment No 2 (SR 1978/142).
 
 </details>
@@ -855,9 +879,9 @@ provided that a room shall be deemed to be attended—
 
 - (b) be legibly and indelibly written or, where the controlled drug prescribed is methadone and the prescription is given by a medical practitioner who works in a place for the time being specified by the Minister under [section 24(5)(b)](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436475) of the Act, be either legibly and indelibly written or in a form approved from time to time by the Director-General of Health:
 - (c) in the case of a controlled drug that is not a Class C controlled drug,—
-  - (i) be given by a practitioner, midwife, or designated prescriber nurse who is not for the time being prohibited under [section 23](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436458) of the Act from issuing prescriptions for the supply of controlled drugs; and
-  - (ii) be indelibly signed by the practitioner, midwife, or designated prescriber nurse giving it with his or her usual signature, personally and directly handwritten and not affixed by means of any stamping, stencilling, duplicating, or other contrivance; and
-  - (iii) except where it is given by a medical practitioner who works in a place for the time being specified by the Minister under [section 24(5)(b)](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436475) of the Act, be in the handwriting of the practitioner, midwife, or designated prescriber nurse giving it:
+  - (i) be given by a practitioner, midwife, designated pharmacist prescriber, or designated prescriber nurse who is not for the time being prohibited under [section 23](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436458) of the Act from issuing prescriptions for the supply of controlled drugs; and
+  - (ii) be indelibly signed by the practitioner, midwife, designated pharmacist prescriber, or designated prescriber nurse giving it with his or her usual signature, personally and directly handwritten and not affixed by means of any stamping, stencilling, duplicating, or other contrivance; and
+  - (iii) except where it is given by a medical practitioner who works in a place for the time being specified by the Minister under [section 24(5)(b)](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436475) of the Act, be in the handwriting of the practitioner, midwife, designated pharmacist prescriber, or designated prescriber nurse giving it:
 - (d) set out the date on which it is signed:
 - (e) set out the address of the person by whom it is signed:
 
@@ -871,28 +895,33 @@ provided that a room shall be deemed to be attended—
 - (k) not be written in cipher, or abbreviated, otherwise than by abbreviations recognised in the British Pharmacopoeia, the British Pharmaceutical Codex, or other standard reference books on materia medica or pharmacy:
 - (l) indicate the total amount of the controlled drug that may be sold or dispensed on the one occasion, or on each of the several occasions, authorised by that prescription:
 - (m) set out the dose and frequency of the dose, or, in the case of a controlled drug for external use, directions for use:
-- (n) where it prescribes an unusual dose, or what may be regarded as a dangerous dose, of any controlled drug, have the amount of the dose emphasised by being underlined, with the initials of the practitioner, midwife, or designated prescriber nurse set out in the margin opposite thereto.
+- (n) where it prescribes an unusual dose, or what may be regarded as a dangerous dose, of any controlled drug, have the amount of the dose emphasised by being underlined, with the initials of the practitioner, midwife, designated pharmacist prescriber, or designated prescriber nurse set out in the margin opposite thereto.
 
-(2) No person (other than a medical practitioner, midwife, or designated prescriber nurse, acting in a case of emergency under [regulation 34](#DLM55937)) may give a prescription for the supply of a controlled drug that does not conform to the requirements of subclause (1).
+(2) No person (other than a medical practitioner, midwife, designated pharmacist prescriber, or designated prescriber nurse, acting in a case of emergency under [regulation 34](#DLM55937)) may give a prescription for the supply of a controlled drug that does not conform to the requirements of subclause (1).
 
 (3) Nothing in this regulation shall apply in respect of exempted drugs or partially exempted drugs.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 29: substituted, on 9 May 1995, by regulation 3(1) of the Misuse of Drugs Regulations 1977, Amendment No 11 (SR 1995/75).
+- Regulation 29: replaced, on 9 May 1995, by regulation 3(1) of the Misuse of Drugs Regulations 1977, Amendment No 11 (SR 1995/75).
 - Regulation 29(1)(a)(ii): amended, on 1 December 2010, by [regulation 4](../2010/210-misuse-of-drugs-amendment-regulations-2010.md#DLM3114512) of the Misuse of Drugs Amendment Regulations 2010 (SR 2010/210).
+- Regulation 29(1)(c)(i): amended, on 4 July 2013, by [regulation 9](../2013/238-misuse-of-drugs-amendment-regulations-2013.md#DLM5227716) of the Misuse of Drugs Amendment Regulations 2013 (SR 2013/238).
 - Regulation 29(1)(c)(i): amended, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Regulation 29(1)(c)(i): amended, on 11 October 2001, by regulation 12(1) of the Misuse of Drugs Amendment Regulations 2001 (SR 2001/231).
+- Regulation 29(1)(c)(ii): amended, on 4 July 2013, by [regulation 9](../2013/238-misuse-of-drugs-amendment-regulations-2013.md#DLM5227716) of the Misuse of Drugs Amendment Regulations 2013 (SR 2013/238).
 - Regulation 29(1)(c)(ii): amended, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Regulation 29(1)(c)(ii): amended, on 11 October 2001, by regulation 12(1) of the Misuse of Drugs Amendment Regulations 2001 (SR 2001/231).
+- Regulation 29(1)(c)(iii): amended, on 4 July 2013, by [regulation 9](../2013/238-misuse-of-drugs-amendment-regulations-2013.md#DLM5227716) of the Misuse of Drugs Amendment Regulations 2013 (SR 2013/238).
 - Regulation 29(1)(c)(iii): amended, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Regulation 29(1)(c)(iii): amended, on 11 October 2001, by regulation 12(1) of the Misuse of Drugs Amendment Regulations 2001 (SR 2001/231).
 - Regulation 29(1)(f): amended, on 22 December 2005, pursuant to [section 95](../../../act/public/2005/126-veterinarians-act-2005.md#DLM364659) of the Veterinarians Act 2005 (2005 No 126).
 - Regulation 29(1)(h): amended, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Regulation 29(1)(i): amended, on 22 December 2005, pursuant to [section 95](../../../act/public/2005/126-veterinarians-act-2005.md#DLM364659) of the Veterinarians Act 2005 (2005 No 126).
+- Regulation 29(1)(n): amended, on 4 July 2013, by [regulation 9](../2013/238-misuse-of-drugs-amendment-regulations-2013.md#DLM5227716) of the Misuse of Drugs Amendment Regulations 2013 (SR 2013/238).
 - Regulation 29(1)(n): amended, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Regulation 29(1)(n): amended, on 11 October 2001, by regulation 12(2) of the Misuse of Drugs Amendment Regulations 2001 (SR 2001/231).
-- Regulation 29(2): substituted, on 11 October 2001, by regulation 12(3) of the Misuse of Drugs Amendment Regulations 2001 (SR 2001/231).
+- Regulation 29(2): replaced, on 11 October 2001, by regulation 12(3) of the Misuse of Drugs Amendment Regulations 2001 (SR 2001/231).
+- Regulation 29(2): amended, on 4 July 2013, by [regulation 9](../2013/238-misuse-of-drugs-amendment-regulations-2013.md#DLM5227716) of the Misuse of Drugs Amendment Regulations 2013 (SR 2013/238).
 - Regulation 29(2): amended, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 
 </details>
@@ -901,11 +930,12 @@ provided that a room shall be deemed to be attended—
 
 #### 30 Exemption for certain prescriptions
 
-If a condition prohibiting the acquisition of controlled drugs otherwise than pursuant to the prescription of a practitioner, midwife, or designated prescriber nurse (a **prescriber**), or of a particular prescriber, or of a prescriber belonging to a particular class of prescriber, is imposed on a licence, [regulations 21(2), (3), (4A), (4B), and (5)](#DLM55366) and [29(1)(f), (g), (h), (i), (m), and (n)](#DLM55901) do not apply to the extent that they are inconsistent with the terms of the licence in respect of anything done for the purpose of enabling compliance with that condition.
+If a condition prohibiting the acquisition of controlled drugs otherwise than pursuant to the prescription of a practitioner, midwife, designated pharmacist prescriber, or designated prescriber nurse (a **prescriber**), or of a particular prescriber, or of a prescriber belonging to a particular class of prescriber, is imposed on a licence, [regulations 21(2), (3), (4A), (4B), and (5)](#DLM55366) and [29(1)(f), (g), (h), (i), (m), and (n)](#DLM55901) do not apply to the extent that they are inconsistent with the terms of the licence in respect of anything done for the purpose of enabling compliance with that condition.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 30: substituted, on 11 October 2001, by regulation 13 of the Misuse of Drugs Amendment Regulations 2001 (SR 2001/231).
+- Regulation 30: replaced, on 11 October 2001, by regulation 13 of the Misuse of Drugs Amendment Regulations 2001 (SR 2001/231).
+- Regulation 30: amended, on 4 July 2013, by [regulation 10](../2013/238-misuse-of-drugs-amendment-regulations-2013.md#DLM5227717) of the Misuse of Drugs Amendment Regulations 2013 (SR 2013/238).
 - Regulation 30: amended, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 
 </details>
@@ -932,9 +962,9 @@ provided that in no case shall the total quantity supplied, having regard to the
 
 (3) A prescription for a Class C controlled drug shall not be dispensed on any occasion after 6 months have elapsed from the date on which it was written.
 
-(4) If, for special reasons relating to the protection of the patient, or for the purpose of limiting the quantity of any controlled drug in the possession of any person, the medical practitioner, midwife, or designated prescriber nurse signing a prescription directs on the prescription that the controlled drug is to be dispensed daily or at such other regular intervals as he or she considers necessary for a stated period not exceeding a period of 1 month, the controlled drug may be supplied on not more than the number of occasions indicated, and not more frequently than the intervals indicated by the medical practitioner, midwife, or designated prescriber nurse.
+(4) If, for special reasons relating to the protection of the patient, or for the purpose of limiting the quantity of any controlled drug in the possession of any person, the medical practitioner, midwife, designated pharmacist prescriber, or designated prescriber nurse signing a prescription directs on the prescription that the controlled drug is to be dispensed daily or at such other regular intervals as he or she considers necessary for a stated period not exceeding a period of 1 month, the controlled drug may be supplied on not more than the number of occasions indicated, and not more frequently than the intervals indicated by the medical practitioner, midwife, designated pharmacist prescriber, or designated prescriber nurse.
 
-(5) If a Medical Officer of Health has issued to a person a notice under [section 25](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436488) of the Act authorising him to supply a controlled drug for a named patient on more than 2 occasions on any prescription, that person may supply the controlled drug in such quantity, at such frequency, and for such period as the notice shall specify.
+(5) If a Medical Officer of Health has issued to a person a notice under [section 25](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436488) of the Act authorising him or her to supply a controlled drug for a named patient on more than 2 occasions on any prescription, that person may supply the controlled drug in such quantity, at such frequency, and for such period as the notice shall specify.
 
 (6) If the prescription has been given orally in accordance with [regulation 34](#DLM55937) the prescription shall not be dispensed on more than 1 occasion before the written confirmation is received by the person who dispensed the prescription.
 
@@ -952,11 +982,12 @@ provided that in no case shall the total quantity supplied, having regard to the
 
 - Regulation 31(1): amended, on 10 March 1983, by regulation 2 of the Misuse of Drugs Regulations 1977, Amendment No 6 (SR 1983/19).
 - Regulation 31(1): amended, on 1 June 1977, by regulation 4(1) of the Misuse of Drugs Regulations 1977, Amendment No 1 (SR 1977/135).
-- Regulation 31(2): substituted, on 1 June 1977, by regulation 4(2) of the Misuse of Drugs Regulations 1977, Amendment No 1 (SR 1977/135).
+- Regulation 31(2): replaced, on 1 June 1977, by regulation 4(2) of the Misuse of Drugs Regulations 1977, Amendment No 1 (SR 1977/135).
 - Regulation 31(2)(a): amended, on 10 March 1983, by regulation 2 of the Misuse of Drugs Regulations 1977, Amendment No 6 (SR 1983/19).
 - Regulation 31(2A): inserted, on 7 September 1990, by regulation 5(1) of the Misuse of Drugs Regulations 1977, Amendment No 9 (SR 1990/222).
 - Regulation 31(2A): amended, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Regulation 31(3): substituted, on 1 June 1977, by regulation 4(2) of the Misuse of Drugs Regulations 1977, Amendment No 1 (SR 1977/135).
+- Regulation 31(3): replaced, on 1 June 1977, by regulation 4(2) of the Misuse of Drugs Regulations 1977, Amendment No 1 (SR 1977/135).
+- Regulation 31(4): amended, on 4 July 2013, by [regulation 11](../2013/238-misuse-of-drugs-amendment-regulations-2013.md#DLM5227718) of the Misuse of Drugs Amendment Regulations 2013 (SR 2013/238).
 - Regulation 31(4): amended, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Regulation 31(4): amended, on 11 October 2001, by regulation 14 of the Misuse of Drugs Amendment Regulations 2001 (SR 2001/231).
 - Regulation 31(4): amended, on 7 September 1990, by regulation 5(2)(b) of the Misuse of Drugs Regulations 1977, Amendment No 9 (SR 1990/222).
@@ -967,26 +998,30 @@ provided that in no case shall the total quantity supplied, having regard to the
 
 #### 32 Verification of prescriptions
 
-(1) No person may supply a controlled drug pursuant to a prescription purporting to be signed by a practitioner, midwife, or designated prescriber nurse, with whose signature the person is not acquainted, until the person has satisfied himself or herself that the signature is genuine.
+(1) No person may supply a controlled drug pursuant to a prescription purporting to be signed by a practitioner, midwife, designated pharmacist prescriber, or designated prescriber nurse, with whose signature the person is not acquainted, until the person has satisfied himself or herself that the signature is genuine.
 
 (2) No person may—
 
-- (a) alter any prescription appearing to be signed by a practitioner, midwife, or designated prescriber nurse, that purports to authorise the supply of any controlled drug; or
+- (a) alter any prescription appearing to be signed by a practitioner, midwife, designated pharmacist prescriber, or designated prescriber nurse, that purports to authorise the supply of any controlled drug; or
 - (b) alter any prescription in such a manner that it purports to authorise the supply of any controlled drug.
 
-(3) However, subclause (2) does not apply to an alteration made by a practitioner, midwife, or designated prescriber nurse in a prescription given by him or her if, in accordance with [regulation 29(1)(c)(ii)](#DLM55901), there is written beside the alteration the signature of the practitioner, midwife, or designated prescriber nurse.
+(3) However, subclause (2) does not apply to an alteration made by a practitioner, midwife, designated pharmacist prescriber, or designated prescriber nurse in a prescription given by him or her if, in accordance with [regulation 29(1)(c)(ii)](#DLM55901), there is written beside the alteration the signature of the practitioner, midwife, designated pharmacist prescriber, or designated prescriber nurse.
 
 (4) A person authorised to deal in controlled drugs must keep a prescription purporting to authorise the supply of a controlled drug and notify immediately the officer in charge of the nearest Police station or the Medical Officer of Health if the person believes on reasonable grounds—
 
-- (a) that any signature purporting to be that of a practitioner, midwife, or designated prescriber nurse, and appearing on the prescription, is not genuine; or
+- (a) that any signature purporting to be that of a practitioner, midwife, designated pharmacist prescriber, or designated prescriber nurse, and appearing on the prescription, is not genuine; or
 - (b) that the prescription has been altered by an unauthorised person.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 32: substituted, on 11 October 2001, by regulation 15 of the Misuse of Drugs Amendment Regulations 2001 (SR 2001/231).
+- Regulation 32: replaced, on 11 October 2001, by regulation 15 of the Misuse of Drugs Amendment Regulations 2001 (SR 2001/231).
+- Regulation 32(1): amended, on 4 July 2013, by [regulation 12](../2013/238-misuse-of-drugs-amendment-regulations-2013.md#DLM5227719) of the Misuse of Drugs Amendment Regulations 2013 (SR 2013/238).
 - Regulation 32(1): amended, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Regulation 32(2)(a): amended, on 4 July 2013, by [regulation 12](../2013/238-misuse-of-drugs-amendment-regulations-2013.md#DLM5227719) of the Misuse of Drugs Amendment Regulations 2013 (SR 2013/238).
 - Regulation 32(2)(a): amended, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Regulation 32(3): amended, on 4 July 2013, by [regulation 12](../2013/238-misuse-of-drugs-amendment-regulations-2013.md#DLM5227719) of the Misuse of Drugs Amendment Regulations 2013 (SR 2013/238).
 - Regulation 32(3): amended, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Regulation 32(4)(a): amended, on 4 July 2013, by [regulation 12](../2013/238-misuse-of-drugs-amendment-regulations-2013.md#DLM5227719) of the Misuse of Drugs Amendment Regulations 2013 (SR 2013/238).
 - Regulation 32(4)(a): amended, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 
 </details>
@@ -995,7 +1030,7 @@ provided that in no case shall the total quantity supplied, having regard to the
 
 #### 33 Retention of prescriptions
 
-(1) No person shall supply any controlled drug (other than a Class C controlled drug) pursuant to any written prescription except on condition that the prescription is retained by him.
+(1) No person shall supply any controlled drug (other than a Class C controlled drug) pursuant to any written prescription except on condition that the prescription is retained by him or her.
 
 (2) Every person so supplying any such controlled drug shall retain the prescription for a period of 4 years from the date on which the controlled drug is supplied, or, if the controlled drug is supplied pursuant to the same prescription on more than 1 occasion, from the last of the dates on which it is so supplied. All such prescriptions shall be retained on the premises in an orderly and consecutive manner, and shall at all times be available to any constable or any officer, who may inspect them and make copies thereof:
 
@@ -1011,15 +1046,17 @@ provided that, if the proprietor of the business from which the controlled drug 
 
 #### 34 Emergencies
 
-(1) In cases of emergency, a pharmacist may, at the direction of a medical practitioner, midwife, or designated prescriber nurse personally known to him or her, supply to any person a controlled drug that is dispensed pursuant to a prescription communicated by that medical practitioner, midwife, or designated prescriber nurse orally or by telephone.
+(1) In cases of emergency, a pharmacist may, at the direction of a medical practitioner, midwife, designated pharmacist prescriber, or designated prescriber nurse personally known to him or her, supply to any person a controlled drug that is dispensed pursuant to a prescription communicated by that medical practitioner, midwife, designated pharmacist prescriber, or designated prescriber nurse orally or by telephone.
 
-(2) Every medical practitioner, midwife, or designated prescriber nurse who communicates orally or by telephone to a pharmacist a prescription for the supply of a controlled drug shall forthwith reduce the prescription to writing so as to comply with [regulation 29](#DLM55901), and shall, within 2 business days, deliver it to the pharmacist whom he or she authorised to dispense it, with an indication written thereon to the effect that it is intended only in confirmation of a prescription already communicated orally or by telephone on a date stated in that indication; and thereupon the prescription, and the pharmacist in respect thereof, shall be subject to all the provisions of these regulations relating to prescriptions for the supply of controlled drugs and to the duties of persons in respect of such prescriptions.
+(2) Every medical practitioner, midwife, designated pharmacist prescriber, or designated prescriber nurse who communicates orally or by telephone to a pharmacist a prescription for the supply of a controlled drug shall forthwith reduce the prescription to writing so as to comply with [regulation 29](#DLM55901), and shall, within 2 business days, deliver it to the pharmacist whom he or she authorised to dispense it, with an indication written thereon to the effect that it is intended only in confirmation of a prescription already communicated orally or by telephone on a date stated in that indication; and thereupon the prescription, and the pharmacist in respect thereof, shall be subject to all the provisions of these regulations relating to prescriptions for the supply of controlled drugs and to the duties of persons in respect of such prescriptions.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 34(1): amended, on 4 July 2013, by [regulation 13](../2013/238-misuse-of-drugs-amendment-regulations-2013.md#DLM5227720) of the Misuse of Drugs Amendment Regulations 2013 (SR 2013/238).
 - Regulation 34(1): amended, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Regulation 34(1): amended, on 11 October 2001, by regulation 16 of the Misuse of Drugs Amendment Regulations 2001 (SR 2001/231).
 - Regulation 34(1): amended, on 7 September 1990, by regulation 7(b) of the Misuse of Drugs Regulations 1977, Amendment No 9 (SR 1990/222).
+- Regulation 34(2): amended, on 4 July 2013, by [regulation 13](../2013/238-misuse-of-drugs-amendment-regulations-2013.md#DLM5227720) of the Misuse of Drugs Amendment Regulations 2013 (SR 2013/238).
 - Regulation 34(2): amended, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Regulation 34(2): amended, on 11 October 2001, by regulation 16 of the Misuse of Drugs Amendment Regulations 2001 (SR 2001/231).
 - Regulation 34(2): amended, on 7 September 1990, by regulation 7(c) of the Misuse of Drugs Regulations 1977, Amendment No 9 (SR 1990/222).
@@ -1030,12 +1067,12 @@ provided that, if the proprietor of the business from which the controlled drug 
 
 #### 35 Duty to supply information
 
-(1) Every practitioner, midwife, or designated prescriber nurse shall answer in writing, to the best of his or her knowledge and belief, any questions addressed to him or her by the Medical Officer of Health with respect to his or her prescribing, administering, or supplying controlled drugs and in respect of the identification of the person for whom they were prescribed or to whom they were administered or supplied.
+(1) Every practitioner, midwife, designated pharmacist prescriber, or designated prescriber nurse shall answer in writing, to the best of his or her knowledge and belief, any questions addressed to him or her by the Medical Officer of Health with respect to his or her prescribing, administering, or supplying controlled drugs and in respect of the identification of the person for whom they were prescribed or to whom they were administered or supplied.
 
-(2) Every person who supplies a controlled drug (not being a Class C controlled drug) on the prescription of a practitioner, midwife, or designated prescriber nurse, shall ensure that the Medical Officer of Health is advised, within 1 month after the date of the supply, of—
+(2) Every person who supplies a controlled drug (not being a Class C controlled drug) on the prescription of a practitioner, midwife, designated pharmacist prescriber, or designated prescriber nurse, shall ensure that the Medical Officer of Health is advised, within 1 month after the date of the supply, of—
 
 - (a) the name and address of the person for whom the controlled drug is supplied:
-- (b) the name and address of the prescribing practitioner, midwife, or designated prescriber nurse:
+- (b) the name and address of the prescribing practitioner, midwife, designated pharmacist prescriber, or designated prescriber nurse:
 - (c) the date of the prescription:
 - (d) the name or description of the controlled drug supplied:
 - (e) the amount of the controlled drug supplied on the occasion or on each of the occasions of supply:
@@ -1043,20 +1080,24 @@ provided that, if the proprietor of the business from which the controlled drug 
 
 (3) It shall be sufficient compliance with the requirements of subclause (2) if the person supplying the controlled drug provides the Medical Officer of Health, within 1 month after the date of the supply or, if the prescription authorises the supply of a controlled drug on more occasions than 1, the date of the first supply, with a copy of the prescription to which the supply relates.
 
-(4) In this regulation **prescription** includes any written authority, order, or request for the supply of controlled drugs signed by a practitioner, midwife, or designated prescriber nurse, not being an authority, order, or request relating to a disposal by wholesale within the meaning of [regulation 47](#DLM55975); and **prescribing** has a corresponding meaning:
+(4) In this regulation **prescription** includes any written authority, order, or request for the supply of controlled drugs signed by a practitioner, midwife, designated pharmacist prescriber, or designated prescriber nurse, not being an authority, order, or request relating to a disposal by wholesale within the meaning of [regulation 47](#DLM55975); and **prescribing** has a corresponding meaning:
 
 provided that subclause (2)(a) shall not apply to any such authority, order, or request not having reference to a particular patient.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 35(1): amended, on 4 July 2013, by [regulation 14](../2013/238-misuse-of-drugs-amendment-regulations-2013.md#DLM5227721) of the Misuse of Drugs Amendment Regulations 2013 (SR 2013/238).
 - Regulation 35(1): amended, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Regulation 35(1): amended, on 11 October 2001, by regulation 17 of the Misuse of Drugs Amendment Regulations 2001 (SR 2001/231).
 - Regulation 35(1): amended, on 7 September 1990, by regulation 8(b) of the Misuse of Drugs Regulations 1977, Amendment No 9 (SR 1990/222).
-- Regulation 35(2): substituted, on 1 July 1993, by regulation 8(1) of the Misuse of Drugs Regulations 1977, Amendment No 10 (SR 1993/157).
+- Regulation 35(2): replaced, on 1 July 1993, by regulation 8(1) of the Misuse of Drugs Regulations 1977, Amendment No 10 (SR 1993/157).
+- Regulation 35(2): amended, on 4 July 2013, by [regulation 14](../2013/238-misuse-of-drugs-amendment-regulations-2013.md#DLM5227721) of the Misuse of Drugs Amendment Regulations 2013 (SR 2013/238).
 - Regulation 35(2): amended, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Regulation 35(2): amended, on 11 October 2001, by regulation 17 of the Misuse of Drugs Amendment Regulations 2001 (SR 2001/231).
+- Regulation 35(2)(b): amended, on 4 July 2013, by [regulation 14](../2013/238-misuse-of-drugs-amendment-regulations-2013.md#DLM5227721) of the Misuse of Drugs Amendment Regulations 2013 (SR 2013/238).
 - Regulation 35(2)(b): amended, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Regulation 35(2)(b): amended, on 11 October 2001, by regulation 17 of the Misuse of Drugs Amendment Regulations 2001 (SR 2001/231).
+- Regulation 35(4): amended, on 4 July 2013, by [regulation 14](../2013/238-misuse-of-drugs-amendment-regulations-2013.md#DLM5227721) of the Misuse of Drugs Amendment Regulations 2013 (SR 2013/238).
 - Regulation 35(4): amended, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Regulation 35(4): amended, on 11 October 2001, by regulation 17 of the Misuse of Drugs Amendment Regulations 2001 (SR 2001/231).
 - Regulation 35(4): amended, on 1 July 1993, by regulation 8(2) of the Misuse of Drugs Regulations 1977, Amendment No 10 (SR 1993/157).
@@ -1067,18 +1108,20 @@ provided that subclause (2)(a) shall not apply to any such authority, order, or 
 
 #### 36 Special provisions for hospitals
 
-(1) Where a controlled drug is required for the treatment of a patient for the time being maintained in a hospital or other institution, the medical practitioner, midwife, or designated prescriber nurse attending the patient may, instead of writing a prescription, enter on the patient's chart, or other clinical record appertaining to the patient, the particulars required by paragraphs (d), (j), and (m) of subclause (1) of [regulation 29](#DLM55901) in the manner required and subject to the limitations imposed by paragraphs (b), (c), (k), and (n) of that subclause, and such entry shall have the same effect as a prescription.
+(1) Where a controlled drug is required for the treatment of a patient for the time being maintained in a hospital or other institution, the medical practitioner, midwife, designated pharmacist prescriber, or designated prescriber nurse attending the patient may, instead of writing a prescription, enter on the patient's chart, or other clinical record appertaining to the patient, the particulars required by paragraphs (d), (j), and (m) of subclause (1) of [regulation 29](#DLM55901) in the manner required and subject to the limitations imposed by paragraphs (b), (c), (k), and (n) of that subclause, and such entry shall have the same effect as a prescription.
 
-(2) In the case of a maternity hospital, the medical superintendent, if any, may generally, and any medical practitioner, midwife, or designated prescriber nurse attending a patient may in relation to any patient or patients attended by him or her, by an instruction in writing recorded in a book set aside for the purpose containing the same particulars and written in the like manner as are required in the case of an entry under subclause (1), authorise the administration, in the absence of complications requiring the presence of a medical practitioner or midwife, of a controlled drug (being a controlled drug that, if there is no medical superintendent of the hospital, the manager of the hospital is authorised to possess) to a maternity patient between the commencement and the termination of labour.
+(2) In the case of a maternity hospital, the medical superintendent, if any, may generally, and any medical practitioner, midwife, designated pharmacist prescriber, or designated prescriber nurse attending a patient may in relation to any patient or patients attended by him or her, by an instruction in writing recorded in a book set aside for the purpose containing the same particulars and written in the like manner as are required in the case of an entry under subclause (1), authorise the administration, in the absence of complications requiring the presence of a medical practitioner or midwife, of a controlled drug (being a controlled drug that, if there is no medical superintendent of the hospital, the manager of the hospital is authorised to possess) to a maternity patient between the commencement and the termination of labour.
 
 (3) Every instruction given under subclause (2) shall cease to have effect on the expiration of 6 months from the date on which it is given or renewed, as the case may require.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 36(1): amended, on 4 July 2013, by [regulation 15](../2013/238-misuse-of-drugs-amendment-regulations-2013.md#DLM5227722) of the Misuse of Drugs Amendment Regulations 2013 (SR 2013/238).
 - Regulation 36(1): amended, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Regulation 36(1): amended, on 11 October 2001, by regulation 18(1) of the Misuse of Drugs Amendment Regulations 2001 (SR 2001/231).
 - Regulation 36(1): amended, on 9 May 1995, by regulation 4(3)(a) of the Misuse of Drugs Regulations 1977, Amendment No 11 (SR 1995/75).
 - Regulation 36(1): amended, on 9 May 1995, by regulation 4(3)(b) of the Misuse of Drugs Regulations 1977, Amendment No 11 (SR 1995/75).
+- Regulation 36(2): amended, on 4 July 2013, by [regulation 15](../2013/238-misuse-of-drugs-amendment-regulations-2013.md#DLM5227722) of the Misuse of Drugs Amendment Regulations 2013 (SR 2013/238).
 - Regulation 36(2): amended, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Regulation 36(2): amended, on 11 October 2001, by regulation 18(2) of the Misuse of Drugs Amendment Regulations 2001 (SR 2001/231).
 - Regulation 36(2): amended, on 7 September 1990, by regulation 9(a) of the Misuse of Drugs Regulations 1977, Amendment No 9 (SR 1990/222).
@@ -1097,7 +1140,7 @@ provided that subclause (2)(a) shall not apply to any such authority, order, or 
 (1) This regulation shall apply to every person authorised by or under these regulations to deal in controlled drugs who is—
 
 - (a) a pharmacist; or
-- (b) a practitioner who dispenses his own medicines but does not deal in any controlled drug except by supply or administration to patients or animals under his care and by the compounding and dispensing of prescriptions containing controlled drugs; or
+- (b) a practitioner who dispenses his or her own medicines but does not deal in any controlled drug except by supply or administration to patients or animals under his or her care and by the compounding and dispensing of prescriptions containing controlled drugs; or
 - (c) a person who is licensed to supply controlled drugs on prescription.
 
 (2) Subject to these regulations, every person to whom this regulation applies shall keep—
@@ -1110,7 +1153,7 @@ provided that subclause (2)(a) shall not apply to any such authority, order, or 
 - (a) the surname, initials of the first names, and address of the person for whose use the controlled drug is intended:
 - (b) the surname, initials of the first names, and address of the person prescribing the controlled drug:
 - (c) the proportion and total amount of the controlled drug so dispensed:
-- (d) the date on which the controlled drug was delivered to the person for whose use it was dispensed or to some other authorised person on his behalf.
+- (d) the date on which the controlled drug was delivered to the person for whose use it was dispensed or to some other authorised person on his or her behalf.
 
 (4) In the case of every pharmacy, the Controlled Drugs Register and the Prescription Book kept under subclause (2) shall be retained continuously, subject to [regulation 42](#DLM55966), on the premises as a permanent record of the business carried on there.
 
@@ -1124,7 +1167,7 @@ provided that subclause (2)(a) shall not apply to any such authority, order, or 
 
 #### 38 Other dealers
 
-Every person who is licensed to deal in or to possess controlled drugs shall keep, in any premises at which he is licensed to deal in or possess controlled drugs, a Controlled Drugs Register in [form 1](#DLM56105) of Schedule 1 in the manner required by [regulation 37(2)(a)](#DLM55960).
+Every person who is licensed to deal in or to possess controlled drugs shall keep, in any premises at which he or she is licensed to deal in or possess controlled drugs, a Controlled Drugs Register in [form 1](#DLM56105) of Schedule 1 in the manner required by [regulation 37(2)(a)](#DLM55960).
 
 <a id="DLM55963"></a>
 
@@ -1138,7 +1181,7 @@ Every person who is licensed to deal in or to possess controlled drugs shall kee
 
 #### 40 Entries in Controlled Drugs Register and Prescription Book
 
-(1) Every person who is required under this Part to maintain a Controlled Drugs Register or a Prescription Book shall enter therein, legibly and indelibly, the particulars indicated in [form 1](#DLM56105) of Schedule 1 or in [regulation 37(3)](#DLM55960), as the case may require, in relation to all controlled drugs dealt in, possessed, or dispensed by him; and the appropriate entries relating to any matter shall be made therein not later than the ordinary business day next following the day on which that matter arose.
+(1) Every person who is required under this Part to maintain a Controlled Drugs Register or a Prescription Book shall enter therein, legibly and indelibly, the particulars indicated in [form 1](#DLM56105) of Schedule 1 or in [regulation 37(3)](#DLM55960), as the case may require, in relation to all controlled drugs dealt in, possessed, or dispensed by him or her; and the appropriate entries relating to any matter shall be made therein not later than the ordinary business day next following the day on which that matter arose.
 
 (2) No person shall make or cause or permit to be made in any Controlled Drugs Register or Prescription Book any entry that is untrue in any particular, unless it is forthwith corrected as hereinafter provided, or obliterate, or cancel, or alter, or cause or permit to be obliterated, or cancelled, or altered, any entry made in any such register or book.
 
@@ -1150,7 +1193,7 @@ Every person who is licensed to deal in or to possess controlled drugs shall kee
 
 #### 41 Exemption of practitioners
 
-(1) Notwithstanding anything in [regulation 37](#DLM55960), that regulation shall not bind any practitioner until he is notified by the Director-General in writing that that regulation shall apply in his case.
+(1) Notwithstanding anything in [regulation 37](#DLM55960), that regulation shall not bind any practitioner until he or she is notified by the Director-General in writing that that regulation shall apply in his or her case.
 
 (2) The Director-General may at any time withdraw any notification under subclause (1) and thereupon the said [regulation 37](#DLM55960) shall cease to bind that practitioner.
 
@@ -1158,9 +1201,9 @@ Every person who is licensed to deal in or to possess controlled drugs shall kee
 
 #### 42 Retention of records
 
-(1) Subject to the provisions of this Part, every person who is required to maintain a Controlled Drugs Register or a Prescription Book shall keep that register or book in a neat and orderly manner in some place of security at the premises at which he is for the time being authorised to deal in or possess controlled drugs or at such other place as may be approved from time to time by the Director-General, and shall so keep every such register or book for a period of 4 years following the date of the last entry made therein:
+(1) Subject to the provisions of this Part, every person who is required to maintain a Controlled Drugs Register or a Prescription Book shall keep that register or book in a neat and orderly manner in some place of security at the premises at which he or she is for the time being authorised to deal in or possess controlled drugs or at such other place as may be approved from time to time by the Director-General, and shall so keep every such register or book for a period of 4 years following the date of the last entry made therein:
 
-provided that if he ceases to be so authorised he shall deliver every such register and book to, or deposit them at a place approved by, the Director-General for custody, or, after the expiration of the said period of 4 years, for destruction.
+provided that if he or she ceases to be so authorised he or she shall deliver every such register and book to, or deposit them at a place approved by, the Director-General for custody, or, after the expiration of the said period of 4 years, for destruction.
 
 (2) Every person who is required to maintain a Controlled Drugs Register or Prescription Book shall at all times permit any constable or any officer to inspect that register or book and to make copies of any entries appearing therein.
 
@@ -1178,13 +1221,13 @@ provided that if he ceases to be so authorised he shall deliver every such regis
 (1) Every person who is required to maintain a Controlled Drugs Register under this Part shall—
 
 - (a) as at the close of business on 30 June and 31 December in every year; and
-- (b) as at the date on which he transfers the stock in his possession at the place where he carries on his profession, calling, or business to any other person,—
+- (b) as at the date on which he or she transfers the stock in his or her possession at the place where he or she carries on his or her profession, calling, or business to any other person,—
 
-record the actual stock of all controlled drugs in his possession at that date, and prepare a quantity stock account covering the period since the previous stocktaking, and enter in the stock account a proper explanation of any variation between the calculated balance and the actual stock.
+record the actual stock of all controlled drugs in his or her possession at that date, and prepare a quantity stock account covering the period since the previous stocktaking, and enter in the stock account a proper explanation of any variation between the calculated balance and the actual stock.
 
 (2) The stock record, quantity stock account, and explanation of variations shall be entered on the page of the Controlled Drug Register appropriate to the controlled drug or form of controlled drug to which the information refers, and shall be completed within 14 days after the date as at which stock is taken.
 
-(3) Where any person transfers his stock to another person the record of stock shall, as far as is practicable, be verified by the signatures of both such persons.
+(3) Where any person transfers his or her stock to another person the record of stock shall, as far as is practicable, be verified by the signatures of both such persons.
 
 (4) An arrangement whereby a person who is authorised by or under these regulations to deal in a controlled drug carries on a practice or business on behalf of another person who is so authorised and who is temporarily absent therefrom, shall not constitute a transfer of stock within the meaning of this regulation, but in any such case the first-mentioned person shall, for the purposes of these regulations, be deemed to be the servant of the last-mentioned person in respect of that practice or business during the currency of that arrangement.
 
@@ -1203,7 +1246,7 @@ record the actual stock of all controlled drugs in his possession at that date, 
 
 <details><summary>Amendment history</summary>
 
-- Regulation 44(1): substituted, on 1 July 1993, by regulation 9 of the Misuse of Drugs Regulations 1977, Amendment No 10 (SR 1993/157).
+- Regulation 44(1): replaced, on 1 July 1993, by regulation 9 of the Misuse of Drugs Regulations 1977, Amendment No 10 (SR 1993/157).
 
 </details>
 
@@ -1220,7 +1263,7 @@ Every person upon whom the duty of ensuring that a Ward Book is kept is imposed 
 
 <details><summary>Amendment history</summary>
 
-- Regulation 45: substituted, on 1 July 1993, by regulation 10 of the Misuse of Drugs Regulations 1977, Amendment No 10 (SR 1993/157).
+- Regulation 45: replaced, on 1 July 1993, by regulation 10 of the Misuse of Drugs Regulations 1977, Amendment No 10 (SR 1993/157).
 
 </details>
 
@@ -1241,7 +1284,7 @@ provided that [regulation 47](#DLM55975) shall apply only in respect of controll
 - (a) export or supply by a person licensed under these regulations to deal in controlled drugs:
 - (b) supply to any person (other than a practitioner) who is authorised to use in manufacture, supply, or export controlled drugs or is licensed under [regulation 9(1)(a)](#DLM55340), or is authorised by any of [regulations 17 to 19](#DLM55357), to possess controlled drugs.
 
-(2) Every person who is authorised to supply controlled drugs shall, immediately upon the disposal by wholesale of any controlled drug, and in addition to any entry required by these regulations to be made in a register, enter in 2 documents, each being in [form 2](#DLM56106) of Schedule 1 or in such other form as may be approved from time to time by the Director-General, the particulars relating to that disposal indicated in that form, and shall, within 7 days after the end of each month, forward one of those documents, verified by his signature or the signature of his employee, to the Medical Officer of Health:
+(2) Every person who is authorised to supply controlled drugs shall, immediately upon the disposal by wholesale of any controlled drug, and in addition to any entry required by these regulations to be made in a register, enter in 2 documents, each being in [form 2](#DLM56106) of Schedule 1 or in such other form as may be approved from time to time by the Director-General, the particulars relating to that disposal indicated in that form, and shall, within 7 days after the end of each month, forward one of those documents, verified by his or her signature or the signature of his or her employee, to the Medical Officer of Health:
 
 provided that—
 
@@ -1266,7 +1309,7 @@ provided that—
 
 <details><summary>Amendment history</summary>
 
-- Regulation 48(2): substituted, on 3 January 1980, by regulation 5(1) of the Misuse of Drugs Regulations 1977, Amendment No 3 (SR 1979/274).
+- Regulation 48(2): replaced, on 3 January 1980, by regulation 5(1) of the Misuse of Drugs Regulations 1977, Amendment No 3 (SR 1979/274).
 
 </details>
 
@@ -1381,7 +1424,7 @@ The regulations specified in [Schedule 2](#DLM56109) are hereby revoked.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1A: substituted, on 1 November 2005, by [regulation 4](../2005/267-misuse-of-drugs-amendment-regulations-2005.md#DLM350371) of the Misuse of Drugs Amendment Regulations 2005 (SR 2005/267).
+- Schedule 1A: replaced, on 1 November 2005, by [regulation 4](../2005/267-misuse-of-drugs-amendment-regulations-2005.md#DLM350371) of the Misuse of Drugs Amendment Regulations 2005 (SR 2005/267).
 
 </details>
 
@@ -1431,6 +1474,46 @@ The regulations specified in [Schedule 2](#DLM56109) are hereby revoked.
 | 41 | Temazepam |
 | 42 | Triazolam |
 
+<a id="DLM5461161"></a>
+
+## Schedule 1B Controlled drugs that designated pharmacist prescribers may prescribe
+
+[r 12C](#DLM5461107)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1B: inserted, on 4 July 2013, by [regulation 16](../2013/238-misuse-of-drugs-amendment-regulations-2013.md#DLM5227723) of the Misuse of Drugs Amendment Regulations 2013 (SR 2013/238).
+
+</details>
+
+A reference in this schedule to a substance is a reference to the substance in every compound, form, mixture, or preparation that is declared to be a controlled drug under the Act.
+
+- (1) Alprazolam
+- (2) Buprenorphine
+- (3) Clobazam
+- (4) Clonazepam
+- (5) Codeine
+- (6) Diazepam
+- (7) Dihydrocodeine
+- (8) Diphenoxylate
+- (9) Fentanyl
+- (10) Hydromorphone
+- (11) Lorazepam
+- (12) Lormetazepam
+- (13) Methadone
+- (14) Midazolam
+- (15) Morphine
+- (16) Nitrazepam
+- (17) Oxazepam
+- (18) Oxycodone
+- (19) Pethidine
+- (20) Phenobarbital
+- (21) Phentermine
+- (22) Pholcodine
+- (23) Temazepam
+- (24) Tetrahydrocannabinol when a Class B1 controlled drug
+- (25) Triazolam
+
 <a id="DLM56104"></a>
 
 ## Schedule 1
@@ -1445,6 +1528,7 @@ Name and form of controlled drug (1 kind and 1 strength only to each page).
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |  |  |  |
 | **Date** | **Name and address of person from whom received; or**<br>**Name of patient; or**<br>**Name and address of person supplied; or**<br>**Form from which or into which made; or**<br>**Declaration: “Physical stocktaking”** | **Prescription or order number or time** | **In** | **Out** | **Balance** | **Name of authority** | **Issued, dispensed, or administered by** | **Initials of person making entry or checking balance** |
 |  |  |  |  |  |  |  |  |  |
 
@@ -1473,7 +1557,7 @@ Signature:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form 2: substituted, on 10 March 1983, by regulation 3(1) of the Misuse of Drugs Regulations 1977, Amendment No 6 (SR 1983/19).
+- Schedule 1 form 2: replaced, on 10 March 1983, by regulation 3(1) of the Misuse of Drugs Regulations 1977, Amendment No 6 (SR 1983/19).
 
 </details>
 
@@ -1513,50 +1597,23 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in *Gazette*: 10 March 1977.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Misuse of Drugs Regulations 1977. The reprint incorporates all the amendments to the regulations as at 1 August 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Misuse of Drugs Regulations 1977 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Misuse of Drugs Amendment Regulations 2013](../2013/238-misuse-of-drugs-amendment-regulations-2013.md#DLM5227700) (SR 2013/238)
 
 Medicines Amendment Regulations 2011 (SR 2011/245): [regulations 30](../2011/245-medicines-amendment-regulations-2011.md#DLM3856704)
 
