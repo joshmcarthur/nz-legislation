@@ -10,9 +10,9 @@ gazetted: "2007-07-12"
 
 # Commodity Levies (Avocados) Order 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/189-commodity-levies-avocados-order-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/189-commodity-levies-avocados-order-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/189-commodity-levies-avocados-order-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/189/en/2007-07-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/189-commodity-levies-avocados-order-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/189-commodity-levies-avocados-order-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/189-commodity-levies-avocados-order-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/189/en/2013-07-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 July 2007
+**Version as at:** 9 July 2013
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,13 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Commodity Levies (Avocados) Order 2007 is administered by the Ministry of Agriculture and Forestry.
+This order is administered by the Ministry for Primary Industries.
+
+<details><summary>Amendment history</summary>
+
+- Commodity Levies (Avocados) Order 2007: revoked, on 9 July 2013, by [section 13(1)](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227338) of the Commodity Levies Act 1990 (1990 No 127).
+
+</details>
 
 Pursuant to [section 4](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227326) of the Commodity Levies Act 1990, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
 
@@ -47,6 +53,12 @@ This order comes into force on 6 August 2007.
 2013-07-09
 
 [Explanatory note](#DLM442346)
+
+<details><summary>Amendment history</summary>
+
+- Order: confirmed, on 27 November 2007, by [section 8(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/103-subordinate-legislation-confirmation-and-validation-act-2007.md) of the Subordinate Legislation (Confirmation and Validation) Act 2007 (2007 No 103).
+
+</details>
 
 <a id="DLM442354"></a>
 
@@ -519,7 +531,7 @@ Date of notification in *Gazette*: 12 July 2007.
 
 ### 1 General
 
-This is a reprint of the Commodity Levies (Avocados) Order 2007. The reprint incorporates all the amendments to the Commodity Levies (Avocados) Order 2007 as at 12 July 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Commodity Levies (Avocados) Order 2007. The reprint incorporates all the amendments to the Commodity Levies (Avocados) Order 2007 as at 9 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -559,3 +571,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Subordinate Legislation (Confirmation and Validation) Act 2007 (2007 No 103): [section 8(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/103-subordinate-legislation-confirmation-and-validation-act-2007.md)
+
+Commodity Levies Act 1990 (1990 No 127): [section 13(1)](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227338)
