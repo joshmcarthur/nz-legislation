@@ -9,9 +9,9 @@ assent: "1983-12-16"
 
 # Minimum Wage Act 1983
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/115-minimum-wage-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/115-minimum-wage-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/115-minimum-wage-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/115/en/2013-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/115-minimum-wage-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/115-minimum-wage-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/115-minimum-wage-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/115/en/2013-07-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2013
+**Version as at:** 15 July 2013
 
 **Assent:** 16 December 1983
 
@@ -137,7 +137,10 @@ This Act shall bind the Crown.
 - (b) emergency benefit:
 - (c) independent youth benefit:
 - (d) invalid's benefit:
+- (da) jobseeker support:
 - (e) sickness benefit:
+- (ea) sole parent support:
+- (eb) supported living payment:
 - (f) unemployment benefit:
 - (g) widow's benefit:
 - (h) young parent payment:
@@ -146,6 +149,9 @@ This Act shall bind the Crown.
 <details><summary>Amendment history</summary>
 
 - Section 4A: inserted, on 1 May 2013, by [section 4](../2013/8-minimum-wage-starting-out-wage-amendment-act-2013.md#DLM4752315) of the Minimum Wage (Starting-out Wage) Amendment Act 2013 (2013 No 8).
+- Section 4A(6) **specified social security benefit** paragraph (da): inserted, on 15 July 2013, by [section 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 4A(6) **specified social security benefit** paragraph (ea): inserted, on 15 July 2013, by [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 4A(6) **specified social security benefit** paragraph (eb): inserted, on 15 July 2013, by [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -493,7 +499,7 @@ This Act amends the Minimum Wage Act 1983 (the **principal Act**).
 
 ### 1 General
 
-This is a reprint of the Minimum Wage Act 1983. The reprint incorporates all the amendments to the Act as at 1 May 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Minimum Wage Act 1983. The reprint incorporates all the amendments to the Act as at 15 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -533,6 +539,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13): [sections 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), [97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), [129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md)
 
 [Minimum Wage (Starting-out Wage) Amendment Act 2013](../2013/8-minimum-wage-starting-out-wage-amendment-act-2013.md#DLM4752301) (2013 No 8)
 
