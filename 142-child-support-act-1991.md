@@ -9,9 +9,9 @@ assent: "1991-12-18"
 
 # Child Support Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2013-07-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 15 July 2013
 
 **Assent:** 18 December 1991
 
@@ -173,13 +173,13 @@ An Act—
 
 **social security benefit** means—
 
-- (a) a domestic purposes benefit granted under [section 27B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964:
+- (a) sole parent support granted under section 20D of the Social Security Act 1964:
 - (b) an unsupported child's benefit granted under [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964:
 - (c) where the person is a sole parent within the meaning of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and the application for the benefit was made after 24 July 1990,—
-  - (i) a widow's benefit granted under [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act:
-  - (ii) an invalid's benefit granted under [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act:
-  - (iii) an unemployment benefit:
-  - (iv) a sickness benefit:
+  - (i) *\[Repealed\]*
+  - (ii) a supported living payment granted under section 40B on the ground of sickness, injury, disability, or total blindness of that Act:
+  - (iii) jobseeker support:
+  - (iv) *\[Repealed\]*
   - (v) young parent payment:
 - (d) where the person is a sole parent within the meaning of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and the application for the benefit was made on or after 1 August 1991, an emergency benefit granted under [section 61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act,—
 
@@ -247,8 +247,12 @@ and **social security beneficiary** means a person who is in receipt of one of t
 - Section 2(1) **payee** paragraph (b): amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 2(1) **proceeding**: amended, on 26 September 2006, by [section 4(1)(b)](../2006/42-child-support-amendment-act-2006.md#DLM380676) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 2(1) **proceeding**: amended (with effect on 1 July 1994), on 15 July 1994, by [section 6(1)](../1994/74-child-support-amendment-act-1994.md#DLM332915) of the Child Support Amendment Act 1994 (1994 No 74).
+- Section 2(1) **social security benefit** paragraph (a): amended, on 15 July 2013, by [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 2(1) **social security benefit** paragraph (c)(i): repealed, on 15 July 2013, by [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 2(1) **social security benefit** paragraph (c)(ii): amended, on 15 July 2013, by [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 2(1) **social security benefit** paragraph (c)(iii): substituted, on 1 July 2001, by [section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 2(1) **social security benefit** paragraph (c)(iv): substituted, on 1 July 2001, by [section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 2(1) **social security benefit** paragraph (c)(iii): amended, on 15 July 2013, by [section 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 2(1) **social security benefit** paragraph (c)(iv): repealed, on 15 July 2013, by [section 114](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 2(1) **social security benefit** paragraph (c)(v): replaced, on 20 August 2012, by [section 27(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 2(1) **source deduction payment**: substituted, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) **spousal maintenance**: repealed, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
@@ -900,18 +904,18 @@ Child Support (Assessment) Act 1989 s 151 (Aust)
 - (a) is not living with another person in a marriage, civil union or de facto relationship; and
 - (b) has no dependent children—
 
-shall be entitled to a living allowance for the child support year of an amount equal to the gross single rate of invalid's benefit in force on 1 January in the immediately preceding child support year.
+shall be entitled to a living allowance for the child support year of an amount equal to the gross single rate of supported living payment in force on 1 January in the immediately preceding child support year.
 
 (3) A liable parent who—
 
 - (a) is living with another person in a marriage, civil union or de facto relationship; and
 - (b) has no dependent children—
 
-shall be entitled to a living allowance for the child support year of an amount equal to the gross married rate of unemployment benefit in force on 1 January in the immediately preceding child support year.
+shall be entitled to a living allowance for the child support year of an amount equal to the gross couple rate of jobseeker support in force on 1 January in the immediately preceding child support year.
 
 (4) A liable parent who has 1 or more dependent children is entitled to a living allowance for the child support year of an amount equal to the aggregate of—
 
-- (a) an amount equal to the gross married rate of invalid's benefit in force on 1 January in the immediately preceding child support year; and
+- (a) an amount equal to the gross couple rate of supported living payment in force on 1 January in the immediately preceding child support year; and
 - (b) in relation to not more than the eldest 4 such children, the sum of the amounts provided in subsection (4A) or in subsection (4B) (as the case may be).
 
 (4A) For the child support year commencing on 1 April 2005, the living allowance allowed under subsection (4) is $2,444 in respect of each dependent child.
@@ -929,30 +933,36 @@ shall be entitled to a living allowance for the child support year of an amount 
 - (e) who is under 19 years of age; and
 - (f) who is not living with another person in a marriage, civil union or de facto relationship
 
-**gross married rate of invalid's benefit**, in relation to any child support year, means the rate (as specified in paragraph (f) of [Schedule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 and before any diminution based on income) of invalid's benefit in force on 1 January in the immediately preceding child support year, increased by the total amount of income tax deductions that would be required to make the rate a gross, rather than a net, rate (as determined in accordance with [section RD 11(3)](../2007/97-income-tax-act-2007.md#DLM1519963) of the Income Tax Act 2007)
+**gross couple rate of jobseeker support**, in relation to any child support year, means the rate specified in clause (1)(e) of Schedule 9 of the Social Security Act 1964 and before any diminution based on income, in force on 1 January in the immediately preceding child support year, increased by the total amount of income tax deductions that would be required to make the rate a gross, rather than a net, rate (as determined in accordance with [section RD 11(3)](../2007/97-income-tax-act-2007.md#DLM1519963) of the Income Tax Act 2007)
 
-**gross married rate of unemployment benefit**, in relation to any child support year, means the rate specified in clause (1)(e) of Schedule 9 of the Social Security Act 1964 and before any diminution based on income, in force on 1 January in the immediately preceding child support year, increased by the total amount of income tax deductions that would be required to make the rate a gross, rather than a net, rate (as determined in accordance with [section RD 11(3)](../2007/97-income-tax-act-2007.md#DLM1519963) of the Income Tax Act 2007)
+**gross couple rate of supported living payment**, in relation to any child support year, means the rate (as specified in clause 1(f) of [Schedule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 and before any diminution based on income) of supported living payment in force on 1 January in the immediately preceding child support year, increased by the total amount of income tax deductions that would be required to make the rate a gross, rather than a net, rate (as determined in accordance with [section RD 11(3)](../2007/97-income-tax-act-2007.md#DLM1519963) of the Income Tax Act 2007)
 
-**gross single rate of invalid's benefit**, in relation to any child support year, means the rate (as specified in paragraph (b) of Schedule 6 of the Social Security Act 1964 and before any diminution based on income) of invalid's benefit in force on 1 January in the immediately preceding child support year, increased by the total amount of income tax deductions that would be required to make the rate a gross, rather than a net rate (as determined in accordance with [section RD 11(3)](../2007/97-income-tax-act-2007.md#DLM1519963) of the Income Tax Act 2007).
+**gross single rate of supported living payment**, in relation to any child support year, means the rate (as specified in clause 1(b) of Schedule 6 of the Social Security Act 1964 and before any diminution based on income) of supported living payment in force on 1 January in the immediately preceding child support year, increased by the total amount of income tax deductions that would be required to make the rate a gross, rather than a net rate (as determined in accordance with [section RD 11(3)](../2007/97-income-tax-act-2007.md#DLM1519963) of the Income Tax Act 2007).
 
 <details><summary>Amendment history</summary>
 
+- Section 30(2): amended, on 15 July 2013, by [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 30(2)(a): substituted, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
-- Section 30(3): amended, on 1 July 2001, by [section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 30(3): amended, on 15 July 2013, by [section 65(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 30(3): amended, on 15 July 2013, by [section 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 30(3)(a): substituted, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 30(4): substituted, on 4 June 2004 (applying in respect of 2005–06 and subsequent child support years), by [section 22(1)](../2004/52-taxation-working-for-families-act-2004.md#DLM299805) of the Taxation (Working for Families) Act 2004 (2004 No 52).
+- Section 30(4)(a): amended, on 15 July 2013, by [section 65(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 30(4)(a): amended, on 15 July 2013, by [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 30(4)(b): amended, on 1 April 2006, by [section 3(1)](../2005/93-child-support-amendment-act-no-2-2005.md#DLM361135) of the Child Support Amendment Act (No 2) 2005 (2005 No 93).
 - Section 30(4A): inserted, on 4 June 2004 (applying in respect of 2005–06 and subsequent child support years), by [section 22(1)](../2004/52-taxation-working-for-families-act-2004.md#DLM299805) of the Taxation (Working for Families) Act 2004 (2004 No 52).
 - Section 30(4B): substituted, on 26 September 2006, by [section 9(1)](../2006/42-child-support-amendment-act-2006.md#DLM380684) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 30(5) **dependent child** paragraph (c): repealed, on 13 March 1992, by section 2(1) of the Child Support Amendment Act 1992 (1992 No 7).
 - Section 30(5) **dependent child** paragraph (f): substituted, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
-- Section 30(5): **gross married rate of community wage**: repealed, on 1 July 2001, by [section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 30(5) **gross married rate of invalid's benefit**: amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 30(5) **gross married rate of invalid's benefit**: amended (with effect on 10 May 1996), on 23 September 1996, by [section 3(1)](../1997/76-child-support-amendment-act-no-3-1997.md#DLM413131) of the Child Support Amendment Act (No 3) 1997 (1997 No 76).
-- Section 30(5) **gross married rate of unemployment benefit**: inserted, on 1 July 2001, by [section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 30(5) **gross married rate of unemployment benefit**: amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 30(5) **gross married rate of unemployment benefit**: amended, on 1 April 2006, by [section 3(6)](../2005/93-child-support-amendment-act-no-2-2005.md#DLM361135) of the Child Support Amendment Act (No 2) 2005 (2005 No 93).
-- Section 30(5) **gross single rate of invalid's benefit**: amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 30(5) **gross couple rate of jobseeker support**: amended, on 15 July 2013, by [section 65(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 30(5) **gross couple rate of jobseeker support**: amended, on 15 July 2013, by [section 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 30(5) **gross couple rate of jobseeker support**: amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 30(5) **gross couple rate of jobseeker support**: amended, on 1 April 2006, by [section 3(6)](../2005/93-child-support-amendment-act-no-2-2005.md#DLM361135) of the Child Support Amendment Act (No 2) 2005 (2005 No 93).
+- Section 30(5) **gross couple rate of supported living payment**: amended, on 15 July 2013, by [section 65(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 30(5) **gross couple rate of supported living payment**: amended, on 15 July 2013, by [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 30(5) **gross couple rate of supported living payment**: amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 30(5) **gross single rate of supported living payment**: amended, on 15 July 2013, by [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 30(5) **gross single rate of supported living payment**: amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -8781,7 +8791,7 @@ Every objection made under Part 6 of the principal Act before the commencement o
 
 ### 1 General
 
-This is a reprint of the Child Support Act 1991. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Child Support Act 1991. The reprint incorporates all the amendments to the Act as at 15 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -8821,6 +8831,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13): [sections 65(2)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), [86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), [97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), [114](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), [129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md)
 
 [Child Support Amendment Act 2013](../2013/12-child-support-amendment-act-2013.md#DLM4071702) (2013 No 12)
 
