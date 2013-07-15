@@ -10,9 +10,9 @@ gazetted: "2003-09-04"
 
 # Social Welfare (Reciprocity with the Netherlands) Order 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/216-social-welfare-reciprocity-with-the-netherlands-order-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/216-social-welfare-reciprocity-with-the-netherlands-order-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/216-social-welfare-reciprocity-with-the-netherlands-order-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/216/en/2007-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/216-social-welfare-reciprocity-with-the-netherlands-order-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/216-social-welfare-reciprocity-with-the-netherlands-order-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/216-social-welfare-reciprocity-with-the-netherlands-order-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/216/en/2013-07-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2007
+**Version as at:** 15 July 2013
 
 Silvia Cartwright, Governor-General
 
@@ -56,10 +56,22 @@ This order comes into force on 1 November 2003.
 
 (4) The provisions contained in the diplomatic notes between the Government of New Zealand and the Government of the Kingdom of the Netherlands (which amend the agreement referred to in subclause (1) and are set out in [Schedule 4](#DLM1044702)) have force and effect so far as they relate to New Zealand.
 
+(5) A reference (however expressed) in either of the following to a widow's benefit, or a domestic purposes benefit paid to a widower, under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) in relation to New Zealand must on and after 15 July 2013 (unless the savings provisions in clause 3 of Schedule 32 of the Social Security Act 1964 apply) be read as a reference to sole parent support under the Social Security Act 1964 for a woman or, as the case requires, a man, whose spouse or partner has died:
+
+- (a) a provision of a document set out in any of [Schedules 1 to 4](#DLM204693):
+- (b) a provision of a document related to the operation on or after 15 July 2013 of this order.
+
+(6) A reference (however expressed) in either of the following to an invalid's benefit under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) in relation to New Zealand must on and after 15 July 2013 be read as a reference to a supported living payment on the ground of sickness, injury, disability, or total blindness under the Social Security Act 1964:
+
+- (a) a provision of a document set out in any of [Schedules 1 to 4](#DLM204693):
+- (b) a provision of a document related to the operation on or after 15 July 2013 of this order.
+
 <details><summary>Amendment history</summary>
 
 - Clause 3(1): amended, on 1 November 2007, by [clause 4(1)](../2007/270-social-welfare-reciprocity-with-the-netherlands-amendment-order-2007.md#DLM972896) of the Social Welfare (Reciprocity with the Netherlands) Amendment Order 2007 (SR 2007/270).
 - Clause 3(4): added, on 1 November 2007, by [clause 4(2)](../2007/270-social-welfare-reciprocity-with-the-netherlands-amendment-order-2007.md#DLM972896) of the Social Welfare (Reciprocity with the Netherlands) Amendment Order 2007 (SR 2007/270).
+- Clause 3(5): inserted, on 15 July 2013, by [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Clause 3(6): inserted, on 15 July 2013, by [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -69,7 +81,7 @@ This order comes into force on 1 November 2003.
 
 The provisions of the following enactments have effect subject to such modifications as may be required for the purpose of giving effect to the agreement, notes, and protocol referred to in [clause 3](#DLM204689):
 
-- (a) the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md):
+- (a) the Social Welfare (Transitional Provisions) Act 1990:
 - (b) the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md):
 - (c) [Part 1](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM113985) of the New Zealand Superannuation and Retirement Income Act 2001:
 - (d) the regulations and orders in force under those Acts.
@@ -214,7 +226,7 @@ Unless otherwise provided this Agreement shall apply to all persons who are or h
 
 If a person who is ordinarily resident in the Netherlands is entitled to receive New Zealand superannuation or a veteran's pension under Article 6, the amount of that benefit shall be calculated in accordance with the following formula:
 
-![Image](216-social-welfare-reciprocity-with-the-netherlands-order-2003/reg_nzl_pub.2003_216_end_sch.1_conv_bdy_pt.ii_art.8_eqn.1_gph.22_v1.jpg)
+![formula](216-social-welfare-reciprocity-with-the-netherlands-order-2003/reg_nzl_pub.2003_216_end_sch.1_conv_bdy_pt.ii_art.8_eqn.1_gph.22_v1.jpg)
 
 where “Y” equals:
 
@@ -272,7 +284,7 @@ subject to the following provisions:
 
 If a person who is ordinarily resident in the Netherlands is entitled to receive a widow's benefit, a domestic purposes benefit paid to a widower or an invalid's benefit as a result of Article 6, the amount of that benefit shall be calculated in accordance with the following formula:
 
-![Image](216-social-welfare-reciprocity-with-the-netherlands-order-2003/reg_nzl_pub.2003_216_end_sch.1_conv_bdy_pt.ii_art.9_eqn.3_gph.23_v1.jpg)
+![formula](216-social-welfare-reciprocity-with-the-netherlands-order-2003/reg_nzl_pub.2003_216_end_sch.1_conv_bdy_pt.ii_art.9_eqn.3_gph.23_v1.jpg)
 
 subject to the following provisions:
 
@@ -746,7 +758,7 @@ Date of notification in *Gazette*: 4 September 2003.
 
 ### 1 General
 
-This is a reprint of the Social Welfare (Reciprocity with the Netherlands) Order 2003. The reprint incorporates all the amendments to the order as at 1 November 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Social Welfare (Reciprocity with the Netherlands) Order 2003. The reprint incorporates all the amendments to the order as at 15 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -787,6 +799,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-[Social Welfare (Reciprocity with the Netherlands) Amendment Order 2007 (SR 2007/270)](../2007/270-social-welfare-reciprocity-with-the-netherlands-amendment-order-2007.md#DLM972887)
+Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13): [sections 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), [97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md)
+
+[Social Welfare (Reciprocity with the Netherlands) Amendment Order 2007](../2007/270-social-welfare-reciprocity-with-the-netherlands-amendment-order-2007.md#DLM972887) (SR 2007/270)
 
 New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42): [section 9(2)](../../../act/public/2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494)
