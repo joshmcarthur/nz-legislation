@@ -10,9 +10,9 @@ gazetted: "1996-05-30"
 
 # Social Security (Period of Income Assessment) Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/128-social-security-period-of-income-assessment-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/128-social-security-period-of-income-assessment-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/128-social-security-period-of-income-assessment-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/128/en/2005-04-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/128-social-security-period-of-income-assessment-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/128-social-security-period-of-income-assessment-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/128-social-security-period-of-income-assessment-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/128/en/2013-07-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 April 2005
+**Version as at:** 15 July 2013
 
 Michael Hardie Boys, Governor-General
 
@@ -65,14 +65,17 @@ Pursuant to [section 132](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 |  | **Benefit** | **Weeks over which income to be determined** |
 | --- | --- | --- |
-| 1 | Widow's benefit |  |
-|  | Invalid's benefit |  |
-|  | Domestic purposes benefit |  |
-|  | New Zealand superannuation (in respect of any rate set out in [clause 2](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM115004) of Schedule 1 of the New Zealand Superannuation and Retirement Income Act 2001) or veteran's pension (in respect of any rate set out in [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of Schedule 11 of the War Pensions Act 1954 or in respect of any rate set out in [clause 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of that schedule in the case of a veteran's pension that is subject to abatement under [section 74D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of that Act) | in each case, 52 weeks |
+| 1 | Supported living payment |  |
+|  | Sole parent support |  |
+|  | Jobseeker support paid at the rate in clause 1(ab), (ba), or (c) of [Schedule 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 |  |
+|  | New Zealand superannuation (in respect of any rate set out in clause 2 of [Schedule 1](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM115004) of the New Zealand Superannuation and Retirement Income Act 2001) or veteran's pension (in respect of any rate set out in clause 2 of [Schedule 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 or in respect of any rate set out in clause 1 of that schedule in the case of a veteran's pension that is subject to abatement under [section 74D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of that Act) | in each case, 52 weeks |
 | 2 | Any other benefit | 1 week |
 
 <details><summary>Amendment history</summary>
 
+- Schedule item 1: amended, on 15 July 2013, by [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Schedule item 1: amended, on 15 July 2013, by [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Schedule item 1: amended, on 15 July 2013, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/259-social-security-period-of-income-assessment-amendment-regulations-2013.md) of the Social Security (Period of Income Assessment) Amendment Regulations 2013 (SR 2013/259).
 - Schedule item 1: amended, on 21 April 2005, by [section 9(2)](../../../act/public/2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Schedule item 1: amended, on 15 April 2005, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Schedule item 1: amended, on 15 April 2003, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
@@ -89,7 +92,7 @@ Date of notification in *Gazette*: 30 May 1996.
 
 ### 1 General
 
-This is a reprint of the Social Security (Period of Income Assessment) Regulations 1996. The reprint incorporates all the amendments to the regulations as at 21 April 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Social Security (Period of Income Assessment) Regulations 1996. The reprint incorporates all the amendments to the regulations as at 15 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -129,6 +132,10 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Social Security (Period of Income Assessment) Amendment Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/259-social-security-period-of-income-assessment-amendment-regulations-2013.md) (SR 2013/259)
+
+Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13): [sections 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), [97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md)
 
 New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42): [section 9(2)](../../../act/public/2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494)
 
