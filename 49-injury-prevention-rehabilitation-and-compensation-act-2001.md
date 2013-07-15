@@ -9,9 +9,9 @@ assent: "2001-09-19"
 
 # Accident Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2013-07-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 15 July 2013
 
 **Former title:** Injury Prevention, Rehabilitation, and Compensation Act 2001
 
@@ -6149,7 +6149,7 @@ SR 1996/196 r 26
 - (a) if the Corporation knows that this section applies; or
 - (b) if requested to do so by that department.
 
-(5) For the purposes of this section, an excess benefit payment includes a payment of any part of a married rate of benefit that is paid to the spouse or partner of the person who established the claim to the benefit.
+(5) For the purposes of this section, an excess benefit payment includes a payment of any part of a couple rate of benefit that is paid to the spouse or partner of the person who established the claim to the benefit.
 
 (6) Any amount that is treated under this section as having been paid in respect of any treatment, service, rehabilitation, related transport, compensation, grant, or allowance is deemed for all purposes to have been so paid.
 
@@ -6157,6 +6157,7 @@ SR 1996/196 r 26
 
 <details><summary>Amendment history</summary>
 
+- Section 252(5): amended, on 15 July 2013, by [section 65(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 252(5): amended, on 26 April 2005, by [section 8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
 
 </details>
@@ -10265,11 +10266,11 @@ the Corporation may recover the difference, either as a debt due to it or by ded
 
 - (a) for a person under 18 years of age, the amount as at 1 July each year which is the greater of—
   - (i) the minimum weekly adult rate prescribed under [section 4](../1983/115-minimum-wage-act-1983.md#DLM74414) of the Minimum Wage Act 1983; or
-  - (ii) 125% of the rate for a single person under the age of 18 years of invalid's benefit under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); or
+  - (ii) 125% of the rate for a single person under the age of 18 years and without dependent children of supported living payment under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); or
   - (iii) the higher of the amounts calculated under subparagraphs (i) and (ii) as at 1 July in the preceding year.
 - (b) for a person 18 years of age or over, the amount as at 1 July each year which is the greater of—
   - (i) the minimum weekly adult rate prescribed under [section 4](../1983/115-minimum-wage-act-1983.md#DLM74414) of the Minimum Wage Act 1983; or
-  - (ii) 125% of the rate for a single person over the age of 18 years of invalid's benefit under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); or
+  - (ii) 125% of the rate for a single person over the age of 18 years and without dependent children of supported living payment under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); or
   - (iii) the higher of the amounts calculated under subparagraphs (i) and (ii) as at 1 July in the preceding year.
 
 (4) *\[Repealed\]*
@@ -10294,8 +10295,10 @@ the Corporation may recover the difference, either as a debt due to it or by ded
 - Schedule 1 clause 42(2): amended, on 1 July 2010, by [section 47(1)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417566) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Schedule 1 clause 42(3): substituted, on 1 July 2005, by [section 60(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Schedule 1 clause 42(3)(a)(i): replaced, on 1 May 2013, by [section 6(2)](../2013/8-minimum-wage-starting-out-wage-amendment-act-2013.md#DLM4752325) of the Minimum Wage (Starting-out Wage) Amendment Act 2013 (2013 No 8).
+- Schedule 1 clause 42(3)(a)(ii): amended, on 15 July 2013, by [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Schedule 1 clause 42(3)(b): amended, on 1 July 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
 - Schedule 1 clause 42(3)(b)(i): replaced, on 1 May 2013, by [section 6(3)](../2013/8-minimum-wage-starting-out-wage-amendment-act-2013.md#DLM4752325) of the Minimum Wage (Starting-out Wage) Amendment Act 2013 (2013 No 8).
+- Schedule 1 clause 42(3)(b)(ii): amended, on 15 July 2013, by [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Schedule 1 clause 42(4): repealed, on 1 July 2005, by [section 60(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Schedule 1 clause 42(5): repealed, on 1 July 2005, by [section 60(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Schedule 1 clause 42(6): repealed, on 1 July 2005, by [section 60(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
@@ -12739,7 +12742,7 @@ To avoid doubt, clause 49 of Schedule 1 of the principal Act (as amended by this
 
 ### 1 General
 
-This is a reprint of the Accident Compensation Act 2001. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Accident Compensation Act 2001. The reprint incorporates all the amendments to the Act as at 15 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -12779,6 +12782,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13): [sections 65(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), [97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md)
 
 Education Amendment Act 2013 (2013 No 34): [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md)
 
