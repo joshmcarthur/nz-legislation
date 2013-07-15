@@ -9,9 +9,9 @@ assent: "1993-05-17"
 
 # Privacy Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2013-07-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 15 July 2013
 
 **Assent:** 17 May 1993
 
@@ -3080,7 +3080,7 @@ the agency cannot reasonably be required to meet the time limit.
   - (ii) stating that the individual has 5 working days from the receipt of the notice in which to show cause why the action should not be taken; and
 - (b) until the expiration of those 5 working days.
 
-(1A) Nothing in subsection (1) shall prevent the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) from immediately suspending a sickness, training, unemployment, independent youth, or emergency benefit, or a job search allowance, paid to an individual where the discrepancy arises in respect of departure information supplied to that department pursuant to [section 280](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, and where, before or immediately after the decision to suspend, the department gives the individual written notice—
+(1A) Nothing in subsection (1) shall prevent the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) from immediately suspending sole parent support, the supported living payment, an emergency benefit, jobseeker support, a young parent payment, or a youth payment, paid to an individual where the discrepancy arises in respect of departure information supplied to that department pursuant to [section 280](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, and where, before or immediately after the decision to suspend, the department gives the individual written notice—
 
 - (a) specifying particulars of the discrepancy and the suspension of benefit, and any other adverse action the department proposes to take; and
 - (b) stating that the individual has 5 working days from the receipt of the notice to show cause why the benefit ought not to have been suspended or why the adverse action should not be taken, or both—
@@ -3139,6 +3139,7 @@ and the other adverse action must not be taken until expiration of those 5 worki
 - Section 103(1): amended, on 9 April 2008, by [section 7(2)](../2008/24-corrections-social-assistance-amendment-act-2008.md#DLM1149914) of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
 - Section 103(1): amended, on 10 April 2006, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/11-privacy-amendment-act-2006.md) of the Privacy Amendment Act 2006 (2006 No 11).
 - Section 103(1A): inserted, on 30 June 1993, by section 2(2) of the Privacy Amendment Act 1993 (1993 No 59).
+- Section 103(1A): amended, on 15 July 2013, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 103(1A): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 103(1A): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 103(1B): inserted, on 1 April 2005, by [section 24(2)](../2004/52-taxation-working-for-families-act-2004.md#DLM299809) of the Taxation (Working for Families) Act 2004 (2004 No 52).
@@ -4192,13 +4193,14 @@ Documents held by local authorities and containing authorities for the carrying 
 | Housing Restructuring and Tenancy Matters Act 1992 | [Section 68](../1992/76-housing-restructuring-act-1992.md#DLM269892) |
 | Immigration Act 2009 | [Sections 294](../2009/51-immigration-act-2009.md#DLM1441042), [295](../2009/51-immigration-act-2009.md#DLM1441050), [298](../2009/51-immigration-act-2009.md#DLM1441073), [299](../2009/51-immigration-act-2009.md#DLM1441080), and [300](../2009/51-immigration-act-2009.md#DLM2391009) |
 | Motor Vehicle Sales Act 2003 | [Sections 120](../2003/12-motor-vehicle-sales-act-2003.md#DLM188912) to [123](../2003/12-motor-vehicle-sales-act-2003.md#DLM188915) |
-| Social Security Act 1964 | [Sections 126A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and [126AB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) |
+| Social Security Act 1964 | [Sections 126A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [126AB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and 126AC |
 | Social Welfare (Transitional Provisions) Act 1990 | [Section 19D(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) |
 | Student Loan Scheme Act 2011 | [Section 208](../2011/62-student-loan-scheme-act-2011.md#DLM3180423) |
 | Tax Administration Act 1994 | [Sections 46A](../1994/166-tax-administration-act-1994.md#DLM351507), [82](../1994/166-tax-administration-act-1994.md#DLM352455), [83](../1994/166-tax-administration-act-1994.md#DLM352608), [84](../1994/166-tax-administration-act-1994.md#DLM352639), [85](../1994/166-tax-administration-act-1994.md#DLM352681), [85A](../1994/166-tax-administration-act-1994.md#DLM352698), [85B](../1994/166-tax-administration-act-1994.md#DLM352812), [85E](../1994/166-tax-administration-act-1994.md#DLM352830), [85G](../1994/166-tax-administration-act-1994.md#DLM352853), and [85H](../1994/166-tax-administration-act-1994.md#DLM352871) |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3: amended, on 15 July 2013, by [section 136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Schedule 3: amended, on 2 April 2013, by [section 76](../2012/123-electronic-identity-verification-act-2012.md#DLM1777925) of the Electronic Identity Verification Act 2012 (2012 No 123).
 - Schedule 3: amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Schedule 3: amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
@@ -4694,7 +4696,7 @@ A data controller should be accountable for complying with measures which give e
 
 ### 1 General
 
-This is a reprint of the Privacy Act 1993. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Privacy Act 1993. The reprint incorporates all the amendments to the Act as at 15 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -4736,6 +4738,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Land Transport Management Amendment Act 2013 (2013 No 35): [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359)
+
+Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13): [sections 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), [136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md)
 
 Student Loan Scheme Amendment Act 2013 (2013 No 10): [section 50](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683027)
 
